@@ -34,6 +34,13 @@ async function pide(url,opt,urlGet){try{const r=await fetch(url,opt);const j=awa
   catch(e){if(e.http||!urlGet||!window.AndroidNet||typeof netGet!=='function')throw e;
     const r=await netGet(urlGet);let j=null;try{j=JSON.parse(r.body);}catch(x){}if(!j||(r.code&&r.code>=400))throw new Error((j&&j.error&&(j.error.message||j.error))||('error '+r.code));return j;}}
 
+/* 📊 contador del GPS (lo ve el ⭐ Panel): +1 en estadisticas/AAAA-MM-DD y AAAA-MM por cada ruta o búsqueda
+   que gasta cupo de HeiGIT. Anónimo, como el contador de uso (cuenta.js). */
+function apunta(campo){try{const X=window.CMX;if(!X||!X.fsCommit)return;const d=new Date(),p=n=>String(n).padStart(2,'0'),dia=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+  const inc=doc=>({transform:{document:X.nom('estadisticas',doc),fieldTransforms:[{fieldPath:campo,increment:{integerValue:'1'}}]}});
+  X.fsCommit([inc(dia),inc(dia.slice(0,7))]).catch(()=>{});}catch(e){}}
+// rutas ya pedidas (10 min): cambiar de coche a bici y volver, o repetir destino, no gasta otra vez
+const CACHE={};
 let MODO=ls.get('bnaGpsModo','coche'),DEST=null,R=null,MAP=null,POS=null;
 const N={on:false,w:null,along:0,fuera:0,recalc:0,dicho:{},radar:{},wl:null,ac:null,sigue:true,lastBase:0,lastBaseP:null,vel:0,mapN:null,rot:0};
 const v3d=()=>ls.get('bnaGps3d',1)!==0;   // vista de conducción (girada e inclinada) o plano normal
@@ -122,6 +129,7 @@ async function busca(q){if(q.length<3)return;const n=++qN,key=await clave();if(!
   const f=POS?`&focus.point.lat=${POS[0]}&focus.point.lon=${POS[1]}`:'&focus.point.lat=42.8&focus.point.lon=-1.65',
     u=`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es${f}`;
   try{const j=await pide(u,{},u);if(n!==qN)return;
+    apunta('gpsBusca');
     const E=(j.features||[]).map(x=>({n:x.properties.name,pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[x.properties.locality||x.properties.county,x.properties.region].filter(Boolean).join(', ')}));
     cargaPueblos(()=>sugiere(q,E));}catch(e){}}
 function elige(p){DEST={n:p.n,pt:p.pt,sub:p.sub||''};$('gpsSug').innerHTML='';$('gpsQ').value=p.n;$('gpsQ').blur();
@@ -139,7 +147,9 @@ function posicion(){return new Promise((ok,ko)=>{if(!navigator.geolocation)retur
   navigator.geolocation.getCurrentPosition(p=>{POS=[p.coords.latitude,p.coords.longitude];ok(POS);},e=>ko(new Error(e.code===1?'Hace falta permiso de ubicación':'No se encuentra tu posición')),{enableHighAccuracy:true,timeout:15000,maximumAge:30000});});}
 
 /* ---------- ruta ---------- */
-async function pideRuta(desde,hasta){const key=await clave();if(!key)throw new Error('falta la clave de rutas');const pf=MODOS[MODO][0];
+async function pideRuta(desde,hasta,nueva){const key=await clave();if(!key)throw new Error('falta la clave de rutas');const pf=MODOS[MODO][0];
+  const ck=[pf,desde.map(v=>v.toFixed(3)).join(','),hasta.map(v=>v.toFixed(4)).join(',')].join('|');   // ~100 m alrededor de donde sales
+  if(!nueva&&CACHE[ck]&&Date.now()-CACHE[ck].t<10*60e3)return CACHE[ck].r;
   const urlGet=`${ORS}/v2/directions/${pf}?api_key=${encodeURIComponent(key)}&start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`;
   const j=await pide(`${ORS}/v2/directions/${pf}/geojson`,{method:'POST',headers:{Authorization:key,'Content-Type':'application/json',Accept:'application/geo+json'},
     body:JSON.stringify({coordinates:[[desde[1],desde[0]],[hasta[1],hasta[0]]],language:'es',instructions:true,units:'m',preference:'fastest',radiuses:[2000,2000]})},urlGet);
@@ -147,7 +157,7 @@ async function pideRuta(desde,hasta){const key=await clave();if(!key)throw new E
   const P=f.geometry.coordinates.map(c=>[c[1],c[0]]),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
   const S=(f.properties.segments||[]).flatMap(s=>s.steps||[]).map(s=>({tipo:s.type,nom:s.name&&s.name!=='-'?s.name:'',sal:s.exit_number,i:s.way_points[0],d:s.distance}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
-  const sm=f.properties.summary||{};return {P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0};}
+  const sm=f.properties.summary||{},r={P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0};apunta('gpsRuta');CACHE[ck]={t:Date.now(),r};return r;}
 const FL={0:'⬅️',1:'➡️',2:'↙️',3:'↘️',4:'↖️',5:'↗️',6:'⬆️',7:'🔄',8:'🔄',9:'↩️',10:'🏁',11:'⬆️',12:'↖️',13:'↗️'};
 function texto(s){const h=s.nom?` hacia ${s.nom}`:'';
   switch(s.tipo){case 0:return 'Gira a la izquierda'+h;case 1:return 'Gira a la derecha'+h;case 2:return 'Gira cerrado a la izquierda'+h;case 3:return 'Gira cerrado a la derecha'+h;
@@ -262,7 +272,7 @@ async function mueve(p){if(!N.on||!R)return;
   gira(N.fuera===0?rumboRuta():(p.coords.heading!=null&&N.vel>5?p.coords.heading:null));
   // fuera de la ruta: recalcular (como mucho cada 15 s)
   if(N.fuera>=3&&Date.now()-N.recalc>15e3){N.recalc=Date.now();msg('🔄 Recalculando la ruta…');pita(2);
-    try{R=await pideRuta(POS,DEST.pt);await avisos(R);Object.assign(N,{along:0,fuera:0,dicho:{},radar:{}});di('Ruta recalculada');msg('');}
+    try{R=await pideRuta(POS,DEST.pt,true);await avisos(R);Object.assign(N,{along:0,fuera:0,dicho:{},radar:{}});di('Ruta recalculada');msg('');}
     catch(e){msg('Sin conexión para recalcular. Vuelve a la ruta azul.',6000);}}
   // ¿he llegado?
   if(dist(POS,R.P[R.P.length-1])<35||R.km-N.along<25){$('gnFl').textContent='🏁';$('gnD').textContent='Has llegado';$('gnT').textContent=DEST.n;

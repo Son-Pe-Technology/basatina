@@ -83,7 +83,7 @@ function pinta(){const n=yo()?total():0;
   if(!f&&ini){f=document.createElement('button');f.id='sadBan';f.onclick=()=>showTab('superadm');ini.prepend(f);}
   if(f){const p=[];if(PEND.alertas)p.push(`${PEND.alertas} alerta${PEND.alertas>1?'s':''}`);if(PEND.denuncias)p.push(`${PEND.denuncias} denuncia${PEND.denuncias>1?'s':''}`);if(PEND.ia)p.push(`${PEND.ia} noticia${PEND.ia>1?'s':''} de la IA`);if(PEND.refranes)p.push(`${PEND.refranes} refrán${PEND.refranes>1?'es':''}`);
     f.innerHTML=`<span style="font-size:20px">🛡️</span><span style="flex:1;text-align:left"><b>Pendiente de aprobar</b><br><small>${X(p.join(' · '))}</small></span><span class="sadN2">${n}</span>`;}
-  if($('t-superadm')&&$('t-superadm').classList.contains('on')&&!document.activeElement?.matches?.('#sadKeys input, #sadIA input')){panel();claves();gastoIA();}}
+  if($('t-superadm')&&$('t-superadm').classList.contains('on')&&!document.activeElement?.matches?.('#sadKeys input, #sadIA input')){panel();claves();gastoIA();gpsUso();}}
 
 /* ---------- ⭐ Panel de administración ---------- */
 const st=document.createElement('style');st.textContent=`
@@ -145,6 +145,7 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
      <button data-ir="noticias">📰 Corregir noticias</button><button data-ir="ajustes">⚙️ Ajustes y avisos</button><button data-ir="cuenta">👤 Mi cuenta</button><button data-ir="creditos">📚 Fuentes y créditos</button>
      ${herr.map((b,i)=>`<button data-hx="${i}">${X(b.textContent.trim())}</button>`).join('')}</div></div>
    <div class="card" id="sadIA"><b>🤖 Gasto de la IA</b><div class="note">Cargando…</div></div>
+   <div class="card" id="sadGps"><b>🧭 Uso del GPS</b><div class="note">Cargando…</div></div>
    <div class="card" id="sadKeys"><b>🔐 Claves de servicios</b><div class="note">Cargando…</div></div>
    <div class="card"><b>🔑 Llave de GitHub</b><div class="note" style="margin-top:4px;line-height:1.5">${ghTok()?'✅ Este móvil tiene la llave.':'❌ Este móvil no tiene la llave.'} Sirve para editar contenidos, la agenda, las fotos y las noticias de la IA.
      Si la guardáis en la nube, vuestros otros móviles la cogen solos al entrar con vuestra cuenta. Solo la podéis leer Sonia y tú.</div>
@@ -160,7 +161,7 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
   el.querySelectorAll('[data-pa]').forEach(b=>b.onclick=()=>{try{let k=b.dataset.pa;if(k==='refran'){let v=0;try{v=AndroidNet.appVersion();}catch(e){}if(v<40)k='admin';}AndroidNet.probarAviso(k);toast('🔔 Prueba enviada: '+b.textContent);}catch(e){toast('❌ No se pudo lanzar la prueba');}});
   const pu=$('sadPu');if(pu)pu.onchange=()=>{puAdmin.pon(pu.checked);toast(pu.checked?'🔔 Te avisaremos de lo pendiente':'🔕 Avisos de lo pendiente apagados');};
   el.querySelectorAll('[data-hx]').forEach(b=>b.onclick=()=>{const h=herr[+b.dataset.hx];if(h)h.click();try{menu(false);}catch(e){}});
-  $('sadRf').onclick=async()=>{$('sadRf').disabled=true;await pendientes(true);panel();claves();gastoIA();};
+  $('sadRf').onclick=async()=>{$('sadRf').disabled=true;await pendientes(true);panel();claves();gastoIA();gpsUso();};
   const km=t=>{$('sadKm').textContent=t;};
   if($('sadGu'))$('sadGu').onclick=async()=>{km('Guardando…');try{const t=await C.cmTok();await C.fsPatch('admin','llaves',{gh:ghTok(),quien:s.nombre,cuando:new Date().toISOString()},t.it);km('✅ Guardada en la nube. Vuestros otros móviles la cogerán al entrar.');}catch(e){km('❌ No se pudo guardar ('+e.message+'). ¿Están publicadas las reglas nuevas?');}};
   $('sadQu').onclick=async()=>{if(!confirm('¿Quitar la llave de la nube? Los móviles que ya la tienen la siguen teniendo.'))return;km('Quitando…');try{const t=await C.cmTok();await C.fsDel('admin','llaves',t.it);km('🗑️ Quitada de la nube.');}catch(e){km('❌ '+e.message);}};
@@ -192,6 +193,18 @@ async function claves(){const el=$('sadKeys');if(!el||!window.bnClaves)return;le
 /* 🤖 gasto de la IA (24 nov. 2026): lo apunta el robot en noticias/ia_gasto.json; el crédito cargado se apunta aquí
    (Firestore admin/ia, solo administradores) para calcular lo que queda. Claude Console: platform.claude.com */
 const IA_WEB={saldo:'https://platform.claude.com/settings/billing',coste:'https://platform.claude.com/cost'};
+/* 🧭 uso del GPS (28 nov. 2026): lo apunta gps.js en estadisticas/ (gpsRuta, gpsBusca). Cupo gratis de HeiGIT: 2.000 rutas al día. */
+const GPS_CUPO=2000;
+async function gpsUso(){const el=$('sadGps');if(!el)return;let H={},M={};
+  const d=new Date(),p=n=>String(n).padStart(2,'0'),dia=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+  try{const t=await C.cmTok();H=C.decD(await C.fs('/estadisticas/'+dia,{},t.it));}catch(e){}
+  try{const t=await C.cmTok();M=C.decD(await C.fs('/estadisticas/'+dia.slice(0,7),{},t.it));}catch(e){}
+  const r=H.gpsRuta||0,b=H.gpsBusca||0,pc=Math.min(100,Math.round(r/GPS_CUPO*100)),col=pc>=90?'#c62828':pc>=60?'#ef6c00':'#2e7d32';
+  el.innerHTML=`<b>🧭 Uso del GPS</b>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px"><span><b style="font-size:22px;color:${col}">${r}</b> de ${GPS_CUPO} rutas hoy</span><span class="note">${pc} %</span></div>
+    <div style="height:10px;border-radius:5px;background:#e0e0e0;margin:6px 0;overflow:hidden"><div style="height:100%;width:${pc}%;background:${col}"></div></div>
+    <div class="note" style="line-height:1.5">🔎 Búsquedas de direcciones hoy: <b>${b}</b> (los pueblos de Navarra no cuentan).<br>📅 Este mes: <b>${M.gpsRuta||0}</b> rutas y <b>${M.gpsBusca||0}</b> búsquedas.<br>
+    El cupo se renueva cada día. Si se acaba, la gente puede seguir con «Abrir en Google Maps». ${pc>=60?'<br>⚠️ Os acercáis al límite: en account.heigit.org → «Request Upgrade» se puede pedir más.':''}</div>`;}
 async function gastoIA(){const el=$('sadIA');if(!el)return;let G={},A={};
   try{const r=await fetch(GH_RAW+'noticias/ia_gasto.json?t='+Math.floor(Date.now()/300000));if(r.ok)G=await r.json();}catch(e){}
   try{const t=await C.cmTok();A=C.decD(await C.fs('/admin/ia',{},t.it));}catch(e){}
@@ -214,8 +227,8 @@ async function gastoIA(){const el=$('sadIA');if(!el)return;let G={},A={};
     <div class="row" style="margin-top:8px;gap:6px;flex-wrap:wrap"><button class="btn pri" data-iaw="saldo">💳 Ver saldo / cargar</button><button class="btn" data-iaw="coste">📈 Gasto por días</button></div><div class="note" id="sadIAm"></div>`;
   el.querySelectorAll('[data-iaw]').forEach(b=>b.onclick=()=>{const u=IA_WEB[b.dataset.iaw];try{C.abre(u);}catch(e){window.open(u,'_blank');}});
   $('sadIAg').onclick=async()=>{const v=+$('sadIAc').value;if(!(v>=0))return $('sadIAm').textContent='Pon una cantidad.';$('sadIAm').textContent='Guardando…';
-    try{const t=await C.cmTok();await C.fsPatch('admin','ia',{cargado:v,cuando:new Date().toISOString()},t.it);gastoIA();}catch(e){$('sadIAm').textContent='❌ '+e.message;}};}
-svHook('superadm',async()=>{panel();claves();gastoIA();
+    try{const t=await C.cmTok();await C.fsPatch('admin','ia',{cargado:v,cuando:new Date().toISOString()},t.it);gastoIA();gpsUso();}catch(e){$('sadIAm').textContent='❌ '+e.message;}};}
+svHook('superadm',async()=>{panel();claves();gastoIA();gpsUso();
   // subtítulo propio en la cabecera (si no, saldría el de la escena «pueblo»)
   setTimeout(()=>{document.querySelectorAll('#t-superadm .pvsT small, #pvSec .pvsT small').forEach(e=>{if($('t-superadm').classList.contains('on'))e.textContent='Solo para Pedro y Sonia';});},150);
   await pendientes(true);});
