@@ -53,9 +53,86 @@ const TAMW=b=>{const k=Math.min(1.5,2048/Math.max(b.W,b.H));return `WIDTH=${Math
 const SAT=b=>`https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:4326&BBOX=${b.s},${b.w},${b.n},${b.e}&${TAMW(b)}&FORMAT=image/jpeg`;
 const CALLE=b=>`https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:4326&BBOX=${b.s},${b.w},${b.n},${b.e}&${TAMW(b)}&FORMAT=image/jpeg`;
 function fondo(){const t=sat()?'🗺️ Callejero':'🛰️ Satélite';['gnSat','gpsSat'].forEach(i=>{const b=$(i);if(b)b.textContent=t;});
-  [MAP,N.mapN].forEach(M=>{if(!M)return;const q=sat()?SAT:CALLE;if(M.wms!==q){M.wms=q;M.img=null;M.base();}});}
+  [MAP,N.mapN].forEach(M=>{if(!M)return;const q=sat()?SAT:CALLE;if(M.wms!==q){M.wms=q;M.img=null;M.base();}});
+  const m=ML.map;if(m&&m.getLayer&&m.getLayer('pnoa')){m.setLayoutProperty('pnoa','visibility',sat()?'visible':'none');if(m.getLayer('edificios'))m.setLayoutProperty('edificios','visibility',sat()?'none':'visible');}}
 function cambiaFondo(){ls.set('bnaGpsSat',sat()?0:1);fondo();}
 const v3d=()=>ls.get('bnaGps3d',1)!==0;   // vista de conducción (girada e inclinada) o plano normal
+
+/* 🗺️ MAPA PROPIO EN 3D (29 nov. 2026, Pedro: «que se vea como si fueras dentro del coche, dentro del GPS»).
+   Las calles se dibujan con MapLibre (son líneas, no una foto): se puede inclinar casi hasta el horizonte, con
+   cielo y edificios levantados, y los letreros siempre derechos y en castellano. Los mapas (Protomaps, sacados de
+   OpenStreetMap: España y Portugal) los sirve la Raspberry de casa en «rutas_casa»/mapa (programa go-pmtiles).
+   Si la Raspberry no los tiene, no contesta o el móvil no puede con el 3D, se usa el mapa del IGN de antes. */
+const ML={on:false,map:null,ok:null,t:0,cam:null,raf:0,hA:-1,R:null,cargado:false};
+const VACIO={type:'FeatureCollection',features:[]};
+const PNOA='https://www.ign.es/wmts/pnoa-ma?service=WMTS&request=GetTile&version=1.0.0&format=image/jpeg&layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}';
+const webgl=()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false;}};
+function carga(src,css){return new Promise((ok,ko)=>{const e=document.createElement(css?'link':'script');if(css){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
+// ¿hay mapa propio? (se mira al abrir el GPS y se recuerda 5 min; el programa del mapa, 1 MB, solo se carga si hace falta)
+async function hayMapa(){if(ML.ok!==null&&Date.now()-ML.t<5*60e3)return ML.ok;ML.t=Date.now();ML.ok=false;
+  const base=await casa();if(!base||!webgl())return false;
+  try{const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),5000);let tj;
+    try{const r=await fetch(base+'/mapa/espana.json',{signal:ctl.signal});if(!r.ok)return false;tj=await r.json();}finally{clearTimeout(t);}
+    if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}
+    if(!window.MAPA_CAPAS)await carga('mapa-estilo.js?v=1');
+    if(!window.maplibregl||!window.MAPA_CAPAS)return false;
+    ML.base=base;ML.max=Math.min(15,(tj&&tj.maxzoom)||15);ML.ok=true;}catch(e){console.log('mapa propio',e&&e.message);}
+  return ML.ok;}
+// el estilo: las capas de Protomaps + satélite del IGN (escondido) + la ruta, todo por debajo de los letreros
+function estilo(noche){const L=JSON.parse(JSON.stringify(MAPA_CAPAS[noche?'noche':'dia'])),sa=sat();
+  const ed=L.find(l=>l.id==='edificios');if(ed)ed.layout={visibility:sa?'none':'visible'};
+  const ancho=(a,b)=>['interpolate',['exponential',1.5],['zoom'],12,a,18,b],red={'line-cap':'round','line-join':'round'};
+  L.splice(L.findIndex(l=>l.id==='edificios'),0,{id:'pnoa',type:'raster',source:'pnoa',layout:{visibility:sa?'visible':'none'}});
+  L.splice(L.findIndex(l=>l.type==='symbol'),0,
+    {id:'hechoL',type:'line',source:'hecho',layout:red,paint:{'line-color':'#9aa3ab','line-width':ancho(5,22)}},
+    {id:'rutaB',type:'line',source:'ruta',layout:red,paint:{'line-color':'#0d47a1','line-width':ancho(8,34)}},
+    {id:'rutaL',type:'line',source:'ruta',layout:red,paint:{'line-color':'#2196f3','line-width':ancho(5,25)}},
+    {id:'destC',type:'circle',source:'dest',paint:{'circle-radius':10,'circle-color':'#c62828','circle-stroke-color':'#fff','circle-stroke-width':3,'circle-pitch-alignment':'map'}});
+  return {version:8,glyphs:'https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf',
+    sprite:'https://protomaps.github.io/basemaps-assets/sprites/v4/'+(noche?'dark':'light'),
+    sky:noche?{'sky-color':'#0b1a2e','horizon-color':'#2a3f55','fog-color':'#1d2733','sky-horizon-blend':.7,'horizon-fog-blend':.6,'fog-ground-blend':.5}
+             :{'sky-color':'#6fb2ea','horizon-color':'#d7e9f7','fog-color':'#eef2ea','sky-horizon-blend':.7,'horizon-fog-blend':.6,'fog-ground-blend':.5},
+    sources:{protomaps:{type:'vector',tiles:[ML.base+'/mapa/espana/{z}/{x}/{y}.mvt'],maxzoom:ML.max},
+      pnoa:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19},
+      ruta:{type:'geojson',data:VACIO},hecho:{type:'geojson',data:VACIO},dest:{type:'geojson',data:VACIO}},
+    layers:L};}
+// si a los 12 s el mapa nuevo no ha arrancado, se vuelve al del IGN
+function caeML(por){if(!ML.on)return;console.log('mapa propio fuera:',por);ML.on=false;$('gnMapa').classList.remove('ml');
+  try{ML.map&&ML.map.remove();}catch(e){}ML.map=null;ML.ok=false;ML.t=Date.now();canvasNav();fondo();sigue(true);}
+function mapaML(){const noche=nav.classList.contains('noche');
+  if(ML.map){if(ML.noche!==noche){ML.noche=noche;ML.map.setStyle(estilo(noche));}return ML.map;}
+  ML.noche=noche;ML.cargado=false;ML.cam=null;const c=POS||R.P[0];
+  const m=new maplibregl.Map({container:'gnML',style:estilo(noche),center:[c[1],c[0]],zoom:16,maxPitch:85,
+    attributionControl:false,fadeDuration:0,pixelRatio:Math.min(1.75,window.devicePixelRatio||1)});
+  ML.map=m;
+  m.on('load',()=>{ML.cargado=true;});
+  m.on('style.load',()=>{ML.hA=-1;rutaML(true);});
+  // si tocas el mapa, deja de seguirte hasta que pulses 🎯
+  ['dragstart','zoomstart','rotatestart','pitchstart'].forEach(ev=>m.on(ev,e=>{if(e&&e.originalEvent){N.sigue=false;$('gnCen').style.display='block';}}));
+  m.on('error',e=>{if(e&&e.sourceId==='pnoa'&&sat()&&++ML.satErr===6){ls.set('bnaGpsSat',0);fondo();msg('El satélite del IGN no carga ahora',5000);}});
+  ML.satErr=0;clearTimeout(ML.tt);ML.tt=setTimeout(()=>{if(!ML.cargado)caeML('no arranca');},12000);
+  return m;}
+const lin=P=>({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:P.map(p=>[p[1],p[0]])}});
+// la ruta: lo que queda en azul y lo ya hecho en gris (se repinta cada 8 m)
+function rutaML(forzar){const m=ML.map;if(!m||!R||!m.getSource||!m.getSource('ruta'))return;
+  if(!forzar&&ML.R===R&&Math.abs(N.along-ML.hA)<8)return;ML.R=R;ML.hA=N.along;
+  const C=R.C;let i=0;while(i<C.length-2&&C[i+1]<N.along)i++;const q=puntoEn(N.along);
+  m.getSource('hecho').setData(lin(R.P.slice(0,i+1).concat([q])));m.getSource('ruta').setData(lin([q].concat(R.P.slice(i+1))));
+  const f=R.P[R.P.length-1];m.getSource('dest').setData({type:'Feature',properties:{},geometry:{type:'Point',coordinates:[f[1],f[0]]}});}
+// la cámara: en 3D, a ras de carretera (72°), mirando hacia donde vas, con el coche abajo; más alta cuanto más rápido
+function camML(c,forzar){const m=ML.map;if(!m)return;const tres=v3d(),H=$('gnMapa').clientHeight,v=Math.min(N.vel,130)/130;
+  const dst={c:c.slice(),b:tres?N.rot:0,p:tres?72:0,z:tres?18-v*2.2:16.4-v*2.3,pad:tres?Math.round(H*.44):0};
+  cancelAnimationFrame(ML.raf);const A=ML.cam;
+  if(forzar||!A||dist(A.c,c)>400){ML.cam=dst;N.cen=dst.c;ponCam(dst);return;}
+  const t0=performance.now(),paso=t=>{const k=Math.min(1,(t-t0)/900),l=(a,b)=>a+(b-a)*k;
+    const x={c:[l(A.c[0],dst.c[0]),l(A.c[1],dst.c[1])],b:l(A.b,dst.b),p:l(A.p,dst.p),z:l(A.z,dst.z),pad:dst.pad};
+    ML.cam=x;N.cen=x.c;ponCam(x);if(k<1)ML.raf=requestAnimationFrame(paso);};
+  ML.raf=requestAnimationFrame(paso);}
+function ponCam(x){try{ML.map.jumpTo({center:[x.c[1],x.c[0]],bearing:x.b,pitch:x.p,zoom:x.z,padding:{top:x.pad,bottom:0,left:0,right:0}});}catch(e){}
+  // la flecha: en 3D, tumbada sobre la carretera; en plano, girada hacia donde vas
+  const y=$('gnYoS');if(y)y.style.transform=x.p>10?'perspective(160px) rotateX(50deg)':`rotate(${N.rot-x.b}deg)`;}
+function canvasNav(){if(N.mapN)return;N.mapN=NavMap('gpsNM',(x,P)=>{pintaRuta(x,P,N.along);punto(x,P);},()=>{});
+  ['pointerdown','wheel'].forEach(ev=>$('gpsNM').addEventListener(ev,()=>{N.sigue=false;$('gnCen').style.display='block';},true));}
 
 /* ---------- pantalla ---------- */
 const css=document.createElement('style');css.textContent=`
@@ -109,7 +186,13 @@ const css=document.createElement('style');css.textContent=`
 #gpsNav.noche .gnBot button{background:#2c3630;color:#eef}#gpsNav.noche .gnEta b{color:#81c784}#gpsNav.noche .gnVel{border-color:#81c784}
 #gpsNav.noche .gnCalle{background:rgba(30,38,33,.95);color:#fff}
 #gpsNav.noche .gnMapa.v3d{background:linear-gradient(180deg,#0e1f33 0,#2a3f55 140px,#3a4a44 220px)}
-#gpsNav.noche canvas{filter:brightness(.78) contrast(1.05)}`;
+#gpsNav.noche canvas{filter:brightness(.78) contrast(1.05)}
+/* mapa propio (MapLibre) */
+#gpsNav .gnML{position:absolute;inset:0;display:none}#gpsNav .gnMapa.ml .gnML{display:block}#gpsNav .gnMapa.ml .gnPl{display:none}
+#gpsNav .gnMapa.ml.v3d{perspective:none;background:none}#gpsNav .gnMapa.ml .gnYo{display:block}#gpsNav .gnMapa.ml:not(.v3d) .gnYo{top:50%}
+#gpsNav .gnYo svg{transform-origin:28px 34px}#gpsNav.noche .gnML canvas{filter:none}
+#gpsNav .gnAtr{position:absolute;right:8px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:3;font-size:9px;color:#333;background:rgba(255,255,255,.6);padding:1px 5px;border-radius:6px;display:none}
+#gpsNav .gnMapa.ml .gnAtr{display:block}`;
 document.head.appendChild(css);
 svSec('gps',`<div class="noFB">
 <div class="card"><b>🧭 ¿A dónde vas?</b>
@@ -127,7 +210,7 @@ svSec('gps',`<div class="noFB">
  <button class="gpsBig gris" id="gpsGm" type="button">Abrir en Google Maps</button>
 </div>
 <div class="card" id="gpsRec"></div>
-<div class="note">Rutas: © openrouteservice.org (HeiGIT) · mapa © OpenStreetMap · fondo © IGN. Radares y nieve: DGT. Sin tráfico en tiempo real. Conduce atento: las señales y los agentes mandan siempre sobre el GPS.</div>
+<div class="note">Rutas: © openrouteservice.org (HeiGIT) · mapa © OpenStreetMap · Protomaps · fondo © IGN. Radares y nieve: DGT. Sin tráfico en tiempo real. Conduce atento: las señales y los agentes mandan siempre sobre el GPS.</div>
 </div>`);
 try{TITLES.gps='🧭 GPS';PVS_ESC.gps='carretera';}catch(e){}
 // icono del menú (brújula, verde), como los demás apartados
@@ -136,7 +219,7 @@ try{ICK.gps='compass';ICC.gps='#2e7d32';}catch(e){}try{BNK.gps='i-mapa';BNF.gps=
 const nav=document.createElement('div');nav.id='gpsNav';nav.innerHTML=`
 <div class="gnArr"><div class="gnTop"><div class="gnFl" id="gnFl"></div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
 <div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div></div>
-<div class="gnMapa" id="gnMapa"><div class="gnPl" id="gnPl"><canvas id="gpsNM" data-dpr="1.25"></canvas></div><div class="gnYo"><svg width="56" height="66" viewBox="0 0 56 66"><defs><linearGradient id="gnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3ff"/><stop offset="1" stop-color="#1259b8"/></linearGradient></defs><ellipse cx="28" cy="60" rx="15" ry="4.5" fill="rgba(0,0,0,.28)"/><path d="M28 5 50 55 28 43 6 55Z" fill="url(#gnG)" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/></svg></div><button class="gnVista" id="gnVista" type="button"></button><button class="gnSat" id="gnSat" type="button"></button><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div><div class="gnCalle" id="gnCalle"></div></div>
+<div class="gnMapa" id="gnMapa"><div class="gnML" id="gnML"></div><div class="gnAtr">© OpenStreetMap · Protomaps</div><div class="gnPl" id="gnPl"><canvas id="gpsNM" data-dpr="1.25"></canvas></div><div class="gnYo"><svg id="gnYoS" width="56" height="66" viewBox="0 0 56 66"><defs><linearGradient id="gnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3ff"/><stop offset="1" stop-color="#1259b8"/></linearGradient></defs><ellipse cx="28" cy="60" rx="15" ry="4.5" fill="rgba(0,0,0,.28)"/><path d="M28 5 50 55 28 43 6 55Z" fill="url(#gnG)" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/></svg></div><button class="gnVista" id="gnVista" type="button"></button><button class="gnSat" id="gnSat" type="button"></button><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div><div class="gnCalle" id="gnCalle"></div></div>
 <div class="gnBot"><div class="gnVel" id="gnVel">0<small>km/h</small></div><div class="gnEta"><b id="gnEta">—</b><div id="gnRest">—</div></div>
 <button type="button" id="gnVoz" aria-label="Voz">🔊</button><button type="button" class="gnFin" id="gnFin">Salir</button></div>`;
 document.body.appendChild(nav);
@@ -307,15 +390,17 @@ $('gpsGo').onclick=empieza;
 async function empieza(){if(!R)return;Object.assign(N,{on:true,along:0,fuera:0,recalc:0,dicho:{},radar:{},sigue:true,lastBase:0,lastBaseP:null,vel:0});
   nav.classList.add('on');$('gnVoz').textContent=voz()?'🔊':'🔇';$('gnCen').style.display='none';
   try{history.pushState({gps:1},'');}catch(e){}
-  if(!N.mapN){N.mapN=NavMap('gpsNM',(x,P)=>{pintaRuta(x,P,N.along);punto(x,P);},()=>{});
-    ['pointerdown','wheel'].forEach(ev=>$('gpsNM').addEventListener(ev,()=>{N.sigue=false;$('gnCen').style.display='block';},true));}
-  fondo();
-  N.rot=0;N.cen=null;N.prox=null;gira(rumboRuta());const h=new Date().getHours();nav.classList.toggle('noche',h>=20||h<7);setTimeout(()=>sigue(true),60);
+  const h=new Date().getHours();nav.classList.toggle('noche',h>=20||h<7);N.rot=0;N.cen=null;N.prox=null;gira(rumboRuta());
+  // el mapa: el propio en 3D si la Raspberry lo tiene; si no, el del IGN
+  ML.on=await hayMapa();$('gnMapa').classList.toggle('ml',ML.on);
+  if(ML.on){try{mapaML();ML.R=null;}catch(e){console.log(e);ML.on=false;$('gnMapa').classList.remove('ml');}}
+  if(!ML.on)canvasNav();
+  fondo();setTimeout(()=>sigue(true),60);
   try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(true);}catch(e){}
   try{if(navigator.wakeLock)N.wl=await navigator.wakeLock.request('screen');}catch(e){}
   N.w=navigator.geolocation.watchPosition(mueve,e=>msg(e.code===1?'Hace falta permiso de ubicación':'Buscando la señal del GPS…'),{enableHighAccuracy:true,maximumAge:1000,timeout:20000});
   di('Vamos a '+DEST.n);actualiza();}
-function para(){if(!N.on)return;N.on=false;nav.classList.remove('on');try{navigator.geolocation.clearWatch(N.w);}catch(e){}
+function para(){if(!N.on)return;N.on=false;cancelAnimationFrame(ML.raf);nav.classList.remove('on');try{navigator.geolocation.clearWatch(N.w);}catch(e){}
   try{N.wl&&N.wl.release();}catch(e){}N.wl=null;try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(false);}catch(e){}
   try{window.speechSynthesis&&speechSynthesis.cancel();}catch(e){}msg('');}
 $('gnFin').onclick=()=>{para();try{if(history.state&&history.state.gps)history.back();}catch(e){}};
@@ -323,12 +408,13 @@ window.addEventListener('popstate',()=>{if(N.on)para();});   // botón «atrás�
 $('gnVoz').onclick=()=>{ls.set('bnaGpsVoz',voz()?0:1);$('gnVoz').textContent=voz()?'🔊':'🔇';};
 $('gnCen').onclick=()=>{N.sigue=true;$('gnCen').style.display='none';sigue(true);};
 document.addEventListener('visibilitychange',async()=>{if(N.on&&!document.hidden&&navigator.wakeLock&&!N.wl){try{N.wl=await navigator.wakeLock.request('screen');}catch(e){}}});
-const _st=showTab;showTab=function(t){if(N.on&&t!=='gps')para();const r=_st.apply(this,arguments);if(t==='gps'){recientes();cargaPueblos(()=>{});}return r;};
+const _st=showTab;showTab=function(t){if(N.on&&t!=='gps')para();const r=_st.apply(this,arguments);if(t==='gps'){recientes();cargaPueblos(()=>{});hayMapa();}return r;};
 
 /* Vista de conducción: el lienzo es un cuadrado mucho mayor que la pantalla, centrado en ti (al 72 % de alto),
    girado para que la dirección de la marcha quede hacia arriba e inclinado hacia el horizonte (CSS 3D).
    Plano: el lienzo ocupa justo el hueco, con el norte arriba. Los mapas sacan el alto de data-h. */
 function altoMapa(){const c=$('gpsNM'),box=$('gnMapa'),W=box.clientWidth,H=box.clientHeight;if(H<50)return;const tres=v3d();
+  if(ML.on){box.classList.toggle('v3d',tres);$('gnVista').textContent=tres?'📐 2D':'🚗 3D';try{ML.map&&ML.map.resize();}catch(e){}return;}
   box.classList.toggle('v3d',tres);$('gnVista').textContent=tres?'📐 2D':'🚗 3D';
   const S=tres?Math.round(Math.max(W,H)*2.3):H,w=tres?S+'px':'100%';
   if(+c.dataset.h!==S||c.style.width!==w){c.dataset.h=S;c.setAttribute('height',S);c.style.width=w;
@@ -347,7 +433,9 @@ window.addEventListener('resize',()=>{if(N.on){altoMapa();sigue(true);}});
 function anima(M,c){cancelAnimationFrame(N.raf);const a=N.cen,t0=performance.now();
   const paso=t=>{const k=Math.min(1,(t-t0)/900);N.cen=[a[0]+(c[0]-a[0])*k,a[1]+(c[1]-a[1])*k];M.la=N.cen[0];M.lo=N.cen[1];M.draw();if(k<1)N.raf=requestAnimationFrame(paso);};
   N.raf=requestAnimationFrame(paso);}
-function sigue(forzar){const M=N.mapN;altoMapa();if(!M||(!N.sigue&&!forzar))return;
+function sigue(forzar){const M=N.mapN;altoMapa();
+  if(ML.on){if(!ML.map||(!N.sigue&&!forzar))return;camML((POS&&N.fuera===0&&R)?puntoEn(N.along):(POS||R.P[0]),forzar);return;}
+  if(!M||(!N.sigue&&!forzar))return;
   // en la ruta, el coche va pegado a la carretera; fuera de ella, donde diga el GPS
   const c=(POS&&N.fuera===0&&R)?puntoEn(N.along):(POS||R.P[0]);
   // más lejos cuanto más rápido (parado se ven unos 900 m; a 120 km/h, unos 3,5 km)
@@ -395,7 +483,7 @@ function actualiza(){if(!R)return;
   // lo que queda: km y hora de llegada (al ritmo de la ruta)
   const quedan=Math.max(0,R.km-N.along),seg=R.seg*quedan/Math.max(1,R.km);
   $('gnEta').textContent=fHora(seg);$('gnRest').textContent='llegada · '+fMin(seg)+' · '+fKm(quedan);
-  if(N.mapN)N.mapN.draw();}
+  if(ML.on)rutaML();else if(N.mapN)N.mapN.draw();}
 
 recientes();
 })();
