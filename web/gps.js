@@ -157,7 +157,7 @@ async function buscaCasa(base,q){const la=POS?POS[0]:42.8,lo=POS?POS[1]:-1.65,u=
   const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),5000);
   let j;try{j=await pide(u,{signal:ctl&&ctl.signal},u);}finally{clearTimeout(t);}
   return (j.features||[]).filter(x=>x.geometry&&x.geometry.coordinates).map(x=>{const p=x.properties||{},calle=[limpia(p.street),p.housenumber].filter(Boolean).join(' ');
-    return {n:limpia(p.name)||calle||p.city||'Sitio',pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[p.name&&calle?calle:'',p.city||p.county,p.state].filter(Boolean).join(', ')};});}
+    return {n:limpia(p.name)||calle||p.city||'Sitio',pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[p.name&&calle?calle:'',limpia(p.city||p.county),limpia(p.state)].filter(Boolean).join(', ')};});}
 async function busca(q){if(q.length<3)return;const n=++qN,base=await casa();
   if(base){try{const E=await buscaCasa(base,q);if(n!==qN)return;if(E.length){cargaPueblos(()=>sugiere(q,E));return;}}catch(e){console.log('buscador casa',e&&e.message);}}
   const key=await clave();if(!key||n!==qN)return;
