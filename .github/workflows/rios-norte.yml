@@ -1,0 +1,40 @@
+# 🌊 Ríos del norte (Bidasoa, Baztan, Ezkurra, Zeberia y Urumea) cada 10 minutos (tools/rios_norte.py).
+# Datos del Gobierno de Navarra. Publica norte.json en la rama «rios-norte» (un solo commit que se sustituye cada vez).
+# La app lo lee con web/rios-norte.js.
+name: Ríos del norte (Bidasoa)
+on:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+  push:
+    branches: [main]
+    paths: ['tools/rios_norte.py', '.github/workflows/rios-norte.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: rios-norte
+jobs:
+  norte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Bajar lo publicado la última vez
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: rios-norte
+          path: prev
+      - name: Leer las estaciones
+        run: python3 tools/rios_norte.py
+      - name: Publicar en la rama «rios-norte»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b rios-norte
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Ríos del norte (Gobierno de Navarra)"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" rios-norte
