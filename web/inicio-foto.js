@@ -61,8 +61,8 @@
 
   const quieto=()=>window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   // qué fotos salen: la marcada para el Inicio la primera y luego las más nuevas (hasta 12)
-  function lista(G){const F=(G&&G.fotos||[]).filter(f=>f&&f.url);
-    F.sort((a,b)=>((b.ts||b.d||'')).localeCompare(a.ts||a.d||''));
+  function lista(G){const F=(G&&G.fotos||[]).filter(f=>f&&f.url&&(!window.foVive||foVive(f,G)));   // 28 nov.: caducan a las 24 h salvo destacadas
+    F.sort((a,b)=>((b.pub||b.ts||b.d||'')).localeCompare(a.pub||a.ts||a.d||''));
     const i=F.findIndex(f=>f.id===G.inicio);if(i>0)F.unshift(F.splice(i,1)[0]);
     return F.slice(0,12);}
 

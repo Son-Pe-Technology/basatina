@@ -4240,7 +4240,13 @@ document.getElementById('kyClS').onclick=async()=>{const m=document.getElementBy
   catch(e){m.textContent='❌ No se pudo guardar: '+e.message;}};
 
 /* ================= 🖼️ FOTOS DE LA GENTE ================= */
-const foList=()=>(FOG.fotos||[]).slice().sort((a,b)=>(b.d||'').localeCompare(a.d||''));
+/* 28 nov. 2026 (lo pidió Pedro): las fotos de la Cuadrilla caducan a las 24 h de publicarse, salvo las destacadas
+   (ganadoras del reto y la puesta en el Inicio). No se borran del archivo: solo dejan de salir. pub = cuándo se publicó. */
+const FO_VIDA=24*36e5;
+const foPub=f=>Date.parse(f.pub||f.ts||((f.d||'2000-01-01')+'T12:00:00'))||0;
+function foVive(f,G){G=G||FOG||{};return !!f&&(f.gana||G.inicio===f.id||Date.now()<foPub(f)+FO_VIDA);}
+window.foVive=foVive;
+const foList=()=>(FOG.fotos||[]).filter(f=>foVive(f)).sort((a,b)=>foPub(b)-foPub(a));
 function foTop(){const r=foReto(),g=(FOG.fotos||[]).filter(f=>f.gana).sort((a,b)=>(b.d||'').localeCompare(a.d||''))[0],ig=FOG.instagram,ht=arEsc(FOG.hashtag);
   let h='';
   if(r)h+=`<div class="card" style="border:2px solid var(--acc2)"><b>🏆 Reto del mes: ${arEsc(r.t)}</b><div class="note">${r.d?arEsc(r.d)+'<br>':''}${r.hasta?'Puedes participar hasta el '+foFecha(r.hasta)+'. ':''}La foto ganadora sale destacada aquí.</div>${TECH?`<div class="row"><button class="btn pri" onclick="showTab('enviar')">📤 Participar</button></div>`:`<div class="note" style="margin-top:6px">📸 Para participar, sube tu foto a Instagram con <b>${ht}</b>.</div>`}</div>`;
@@ -4251,8 +4257,8 @@ function foTop(){const r=foReto(),g=(FOG.fotos||[]).filter(f=>f.gana).sort((a,b)
 function foRender(){if(!FOG)return;foTop();
   const L=foList(),el=document.getElementById('foGal');
   el.style.display=FOVISTA==='g'?'':'none';document.getElementById('foMapC').style.display=FOVISTA==='m'?'':'none';
-  if(FOVISTA==='g')el.innerHTML=L.length?`<div class="foGrid">${L.map(f=>`<img loading="lazy" src="${arEsc(cldT(f.url,'c_fill,w_400,h_400,q_auto,f_auto'))}" alt="${arEsc(f.lugar||'')}" data-id="${arEsc(f.id)}">`).join('')}</div><div class="note" style="margin:6px">${L.length} foto${L.length>1?'s':''}. Toca una para verla en grande.</div>`
-    :`<div class="card"><div class="note">Todavía no hay fotos. ¡Sube la tuya a Instagram con ${arEsc(FOG.hashtag)} y puede salir aquí! 📸</div></div>`;
+  if(FOVISTA==='g')el.innerHTML=L.length?`<div class="foGrid">${L.map(f=>`<img loading="lazy" src="${arEsc(cldT(f.url,'c_fill,w_400,h_400,q_auto,f_auto'))}" alt="${arEsc(f.lugar||'')}" data-id="${arEsc(f.id)}">`).join('')}</div><div class="note" style="margin:6px">⏳ Cada foto sale 24 horas (las ganadoras del reto se quedan). ${L.length} foto${L.length>1?'s':''}. Toca una para verla en grande.</div>`
+    :`<div class="card"><div class="note">Ahora mismo no hay fotos (cada una sale 24 horas). ¡Sube la tuya a Instagram con ${arEsc(FOG.hashtag)} y puede salir aquí! 📸</div></div>`;
   el.querySelectorAll('img[data-id]').forEach(i=>i.onclick=()=>foOpen(i.dataset.id));
   if(FOVISTA==='m'){if(!FOM){FOM=NavMap('foc',foDraw,foTap);mapBtns('foc',FOM);}setTimeout(()=>{FOM.draw();FOM.base();},40);
     const n=L.filter(f=>f.la).length;document.getElementById('foMapN').textContent=n?`${n} foto${n>1?'s':''} en el mapa. Toca un punto para verla. Los sitios son aproximados.`:'Todavía no hay fotos con sitio en el mapa.';}}
@@ -4303,7 +4309,7 @@ async function foPend(){const el=document.getElementById('foPendL'),c=await cldC
     if(b.dataset.a==='pdf'){foJustificante(Object.assign({},k,{id:x.public_id,url:url(x),estado:'Pendiente de revisar'}));return;}
     if(b.dataset.a==='ok'&&!k.ok){alert('Esta foto no tiene la autorización aceptada: no se puede publicar.');return;}
     card.querySelectorAll('button').forEach(z=>z.disabled=true);
-    try{if(b.dataset.a==='ok')await glEdit(G=>{if(!G.fotos.some(f=>f.id===x.public_id))G.fotos.push({id:x.public_id,url:url(x),lugar:k.lugar||'',alias:k.alias||'',desc:k.desc||'',d:(x.created_at||foHoy()).slice(0,10),...(k.la?{la:+k.la,lo:+k.lo}:{}),...(k.reto?{reto:1}:{}),ok:k.ok,...(k.ts?{ts:k.ts}:{})});},'Foto publicada: '+(k.lugar||x.public_id));
+    try{if(b.dataset.a==='ok')await glEdit(G=>{if(!G.fotos.some(f=>f.id===x.public_id))G.fotos.push({id:x.public_id,url:url(x),pub:new Date().toISOString(),lugar:k.lugar||'',alias:k.alias||'',desc:k.desc||'',d:(x.created_at||foHoy()).slice(0,10),...(k.la?{la:+k.la,lo:+k.lo}:{}),...(k.reto?{reto:1}:{}),ok:k.ok,...(k.ts?{ts:k.ts}:{})});},'Foto publicada: '+(k.lugar||x.public_id));
       else await glEdit(G=>{if(!G.descartadas.includes(x.public_id))G.descartadas.push(x.public_id);},'Foto descartada');
       card.innerHTML=`<div class="note">${b.dataset.a==='ok'?'✅ Publicada. Ya sale en la galería y en el Inicio.':'🚫 Descartada. Bórrala también en Cloudinary cuando puedas.'}</div>`;foRender();}
     catch(e){card.querySelectorAll('button').forEach(z=>z.disabled=false);toast('❌ '+e.message);}});}
@@ -4342,7 +4348,7 @@ async function igSend(){const m=document.getElementById('igM'),b=document.getEle
     const r=await fetch(`https://api.cloudinary.com/v1_1/${encodeURIComponent(c.cloud)}/image/upload`,{method:'POST',body:fd}),j=await r.json().catch(()=>({}));
     if(!r.ok||!j.secure_url)throw new Error((j.error&&j.error.message)||('error '+r.status));
     m.textContent='💾 Apuntándola en la galería…';
-    await glEdit(G=>{if(!G.fotos.some(f=>f.id===j.public_id))G.fotos.push({id:j.public_id,url:j.secure_url,lugar,alias:'@'+autor,desc,d:foHoy(),
+    await glEdit(G=>{if(!G.fotos.some(f=>f.id===j.public_id))G.fotos.push({id:j.public_id,url:j.secure_url,pub:new Date().toISOString(),lugar,alias:'@'+autor,desc,d:foHoy(),
       src:'instagram',ig:link||('https://www.instagram.com/'+autor+'/'),ok:'Permiso del autor en Instagram · subida por '+(edName()||'administrador'),ts:new Date().toISOString()});},'Foto de Instagram: '+(lugar||j.public_id));
     m.innerHTML='✅ <b>Publicada.</b> Sale en todos los móviles en unos minutos.';
     IGFOTO=null;document.getElementById('igPrev').style.display='none';['igL','igA','igU','igD'].forEach(id=>document.getElementById(id).value='');document.getElementById('igOk').checked=false;foRender();}
@@ -5216,7 +5222,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="tiempo-ahora.js?v=b3520c55"></script>
 <script src="accesos-libres.js?v=f1f843a4"></script>
 <script src="inicio-fotos.js?v=43e094b5"></script>
-<script src="inicio-foto.js?v=66a3ea87"></script>
+<script src="inicio-foto.js?v=c93063e9"></script>
 <script src="inicio-centro.js?v=d748e248"></script>
 <script src="ia-noticias.js?v=f2f3b891"></script>
 <script src="inicio-vivo.js?v=cc153909"></script>
