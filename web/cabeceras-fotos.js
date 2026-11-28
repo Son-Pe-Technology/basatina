@@ -71,20 +71,24 @@ window.cfFoto=t=>CF[t]?CF[t][0]:null;window.cfCred=t=>CF[t]||null;
 setTimeout(()=>{for(const k in CF){const i=new Image();i.src=CF[k][0];}},8000);
 // 28 nov. 2026 (Pedro): la firma de cada foto en su esquina, como en el menú («© Sonia»)
 const FIRMA={[P]:'Pedrito',[S]:'Sonia'};
+// fotos puestas desde el móvil (fotos-propias.js, las escribe la app): mandan sobre CF
+const FP=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return x&&x.f?[x.f,x.q||'',x.a||'',PR,'']:null;};
+const CFX=t=>FP(t)||CF[t];
+window.cfRepinta=()=>{try{if(typeof BNTAB!=='undefined'){cab(BNTAB);cred(BNTAB);}}catch(e){}};
 function firma(el,f){let e=el.querySelector(':scope>.cfFirma');if(!f){if(e)e.remove();return;}
   if(!e){e=document.createElement('em');e.className='cfFirma';el.appendChild(e);}e.textContent='© '+(f[2]?(FIRMA[f[2]]||f[2]):'Foto libre');}
 const CF_SUB={mascotas:'Los de cuatro patas también son de casa'};   // subtítulo propio (si no, el de la escena)
-function cab(t){const el=$('pvSec');if(!el)return;const f=CF[t];firma(el,f);
+function cab(t){const el=$('pvSec');if(!el)return;const f=CFX(t);firma(el,f);
   if(CF_SUB[t]){const sm=el.querySelector('.pvsT small');if(sm)sm.textContent=CF_SUB[t];}
   if(f){el.classList.add('cfFoto');el.style.backgroundImage=`url("${f[0]}")`;try{if(PVSraf){cancelAnimationFrame(PVSraf);PVSraf=0;}}catch(e){}}   // sin animación debajo: ahorra batería
   else if(el.classList.contains('cfFoto')){el.classList.remove('cfFoto');el.style.backgroundImage='';}}
-function cred(t){const f=CF[t];if(!f)return;const sec=document.querySelector('section.on')||$('t-'+t);if(!sec)return;
+function cred(t){const f=CFX(t);if(!f)return;const sec=document.querySelector('section.on')||$('t-'+t);if(!sec)return;
   let d=sec.querySelector(':scope>.cfCred');if(!d){d=document.createElement('div');d.className='cfCred';sec.appendChild(d);}
   const [,q,a,l,u]=f;d.innerHTML=a?`📷 Cabecera: ${q}, ${u?`<a href="${u}" target="_blank" rel="noopener">${a}</a>`:a} (${l}).`:`📷 Cabecera: ${q}.`;   // sin autor: solo qué es
   d.querySelectorAll('a').forEach(x=>x.onclick=e=>{if(window.amAbre){e.preventDefault();amAbre(x.href);}});}
 const _st=showTab;showTab=function(t){_st.apply(this,arguments);try{cab(t);cred(t);}catch(e){console.log('cabeceras',e);}};
 // al volver a la app, la animación puede haber vuelto a arrancar
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BNTAB!=='undefined'&&CF[BNTAB])setTimeout(()=>cab(BNTAB),50);});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BNTAB!=='undefined'&&CFX(BNTAB))setTimeout(()=>cab(BNTAB),50);});
 })();
 /* =====================================================================
    🔍 FOTO ENTERA AL TOCAR LA CABECERA (25 nov. 2026, lo pidió Pedro)
@@ -103,7 +107,8 @@ function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.
   // las fotos enteras NO van sueltas en web/ (el actualizador las bajaría a todos los móviles): están en
   // web/fotos-full/ y se piden a GitHub solo cuando alguien toca la cabecera. Sin internet, se ve la cabecera.
   img.onerror=()=>{img.onerror=null;img.src=m[1];};
-  img.src=CF_FULL.has(t)?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/fotos-full/foto-full-${t}.webp`:m[1];
+  const fx=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];
+  img.src=fx&&fx.full?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/${fx.full}`:CF_FULL.has(t)?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/fotos-full/foto-full-${t}.webp`:m[1];
   const cr=document.querySelector('section.on>.cfCred');if(tx)tx.innerHTML=cr?`<div style="font-size:13px;opacity:.85">${cr.innerHTML}</div>`:'';
   box.style.display='flex';}
 function pon(){const el=document.getElementById('pvSec');if(!el||el.dataset.cfZ)return;el.dataset.cfZ=1;
