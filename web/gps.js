@@ -153,7 +153,7 @@ function sugiere(q,ext){const k=norm(q),L=pueblos().filter(p=>p.k.includes(k)).s
   $('gpsSug').innerHTML=LOC.map((p,i)=>`<button type="button" class="gpsS" data-i="${i}">📍 ${X(p.n)}<small>${X(p.sub||'')}</small></button>`).join('')||'<div class="note">Buscando…</div>';
   $('gpsSug').querySelectorAll('.gpsS').forEach(b=>b.onclick=()=>elige(LOC[+b.dataset.i]));}
 /* 🔎 buscador propio (Photon en la Raspberry, en …/buscar/api). Si no contesta en 5 s o no encuentra nada, HeiGIT (Pelias). */
-async function buscaCasa(base,q){const la=POS?POS[0]:42.8,lo=POS?POS[1]:-1.65,u=`${base}/buscar/api?q=${encodeURIComponent(q)}&lang=es&limit=6&lat=${la}&lon=${lo}`;
+async function buscaCasa(base,q){const la=POS?POS[0]:42.8,lo=POS?POS[1]:-1.65,u=`${base}/buscar/api?q=${encodeURIComponent(q)}&limit=6&lat=${la}&lon=${lo}`;   // Photon no admite lang=es: nombres del mapa tal cual (limpia() deja el castellano)
   const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),5000);
   let j;try{j=await pide(u,{signal:ctl&&ctl.signal},u);}finally{clearTimeout(t);}
   return (j.features||[]).filter(x=>x.geometry&&x.geometry.coordinates).map(x=>{const p=x.properties||{},calle=[limpia(p.street),p.housenumber].filter(Boolean).join(' ');
