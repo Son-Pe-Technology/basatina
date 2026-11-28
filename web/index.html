@@ -1129,7 +1129,7 @@ document.getElementById('menuBtn').onclick=()=>menu(true);document.getElementByI
 document.querySelectorAll('#drawer button[data-t]').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 document.querySelectorAll('[data-hq]').forEach(b=>b.onclick=()=>{showTab('libre');setTimeout(()=>{fitView();animateQ(+b.dataset.hq);},150);});
 function LH(c){if(!c.dataset.h)c.dataset.h=c.getAttribute('height');return +c.dataset.h;}
-function fitCanvas(c){const r=window.devicePixelRatio||1,w=c.clientWidth,h=LH(c);c.width=w*r;c.height=h*r;c.style.height=h+'px';const x=c.getContext('2d');x.setTransform(r,0,0,r,0,0);return x;}
+function fitCanvas(c){const r=Math.min(window.devicePixelRatio||1,+c.dataset.dpr||9)/* data-dpr: tope de nitidez para lienzos muy grandes (GPS 3D) */,w=c.clientWidth,h=LH(c);c.width=w*r;c.height=h*r;c.style.height=h+'px';const x=c.getContext('2d');x.setTransform(r,0,0,r,0,0);return x;}
 function phaseOf(q){
   if(q<150)return['Normal','#3ccf7a'];
   if(q<250)return['Alerta','#ffd84d'];
@@ -5252,6 +5252,6 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="reyno.js?v=eb706037"></script>
 <script src="fotos-admin.js?v=5abdc9db"></script>
 <script src="rios-norte.js?v=0c42b87e"></script>
-<script src="gps.js?v=5148b078"></script>
+<script src="gps.js?v=ac410733"></script>
 </body>
 </html>
