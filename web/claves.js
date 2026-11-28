@@ -16,7 +16,7 @@
 (function(){
 if(!window.CMX)return;
 const C=window.CMX;
-const CL_N=['aemet','tomtom','plantnet','rainbow','web3forms','web3forms_alertas','ors'];   // ors: rutas del GPS (28 nov. 2026)
+const CL_N=['aemet','tomtom','plantnet','rainbow','web3forms','web3forms_alertas','ors','rutas_casa'];   // rutas_casa: dirección del servidor de rutas de la Raspberry   // ors: rutas del GPS (28 nov. 2026)
 let CL=null,CL_P=null;
 // lee claves/app una vez por sesión
 function clLoad(forzar){if(CL&&!forzar)return Promise.resolve(CL);if(CL_P&&!forzar)return CL_P;
