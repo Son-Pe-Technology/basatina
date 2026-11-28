@@ -68,32 +68,45 @@ const css=document.createElement('style');css.textContent=`
 #t-gps .gpsRes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:8px 0}
 #t-gps .gpsRes b{display:block;font-size:20px}#t-gps .gpsRes span{font-size:12px;opacity:.7}
 #t-gps .gpsAv{padding:10px;border-radius:12px;margin:6px 0;font-size:14px;color:#111}
-#gpsNav{position:fixed;inset:0;z-index:9000;background:#dfe6ec;display:none;flex-direction:column;color:#111}
-#gpsNav.on{display:flex}
-#gpsNav .gnMapa{position:relative;flex:1 1 0;min-height:0;overflow:hidden}
+#gpsNav{position:fixed;inset:0;z-index:9000;background:#dfe6ec;display:none;color:#111}
+#gpsNav.on{display:block}
+#gpsNav .gnMapa{position:absolute;inset:0;overflow:hidden}
 #gpsNav canvas{position:absolute;left:0;top:0;width:100%;display:block;touch-action:none;border-radius:0!important}
-#gpsNav .gnTop{background:#1b5e20;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
-#gpsNav .gnFl{font-size:46px;line-height:1;min-width:56px;text-align:center}
-#gpsNav .gnD{font-size:30px;font-weight:800;line-height:1.05}#gpsNav .gnT{font-size:17px;font-weight:600;margin-top:2px}
-#gpsNav .gnSig{display:none;background:#2e7d32;color:#fff;font-size:14px;padding:6px 14px}
-#gpsNav .gnRad{display:none;background:#b71c1c;color:#fff;font-weight:800;font-size:17px;padding:10px 14px;text-align:center}
-#gpsNav .gnBot{background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;box-shadow:0 -2px 8px rgba(0,0,0,.15)}
-#gpsNav .gnVel{width:58px;height:58px;border-radius:50%;border:3px solid #333;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:20px;line-height:1}
-#gpsNav .gnVel small{font-size:10px;font-weight:600}
-#gpsNav .gnEta b{font-size:20px;color:#1b5e20}#gpsNav .gnEta div{font-size:13px;opacity:.75}
-#gpsNav .gnBot button{border:1px solid #ccc;background:#fff;border-radius:12px;padding:10px 12px;font-size:18px;color:#111}
-#gpsNav .gnBot button.gnFin{background:#c62828;color:#fff;border-color:#c62828;font-weight:800;font-size:15px}
-#gpsNav .gnMapa.v3d{perspective:480px;perspective-origin:50% 0%;background:linear-gradient(180deg,#9cc9ee 0,#d6e8f5 70px,#e3ebe0 120px)}
+#gpsNav .gnArr{position:absolute;left:10px;right:10px;top:calc(10px + env(safe-area-inset-top));z-index:5;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+#gpsNav .gnTop{background:linear-gradient(135deg,#1b5e20,#2e7d32);color:#fff;border-radius:22px;padding:14px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+#gpsNav .gnFl{width:64px;height:64px;flex:0 0 64px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.12);border-radius:16px}
+#gpsNav .gnFl svg{width:54px;height:54px}
+#gpsNav .gnD{font-size:34px;font-weight:900;line-height:1;letter-spacing:-.5px}
+#gpsNav .gnT{font-size:18px;font-weight:600;margin-top:5px;line-height:1.2}
+#gpsNav .gnSig{display:none;align-self:flex-start;background:#103a14;color:#fff;font-size:14px;font-weight:700;padding:6px 12px 6px 8px;border-radius:14px;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+#gpsNav .gnSig svg{width:22px;height:22px;vertical-align:-6px;margin-right:6px}
+#gpsNav .gnRad{display:none;align-self:center;background:#c62828;color:#fff;font-weight:800;font-size:16px;padding:9px 18px;border-radius:22px;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+#gpsNav .gnCalle{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100px + env(safe-area-inset-bottom));z-index:4;background:rgba(255,255,255,.96);color:#14301a;font-weight:800;font-size:15px;padding:7px 16px;border-radius:18px;box-shadow:0 2px 8px rgba(0,0,0,.25);max-width:62%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:none}
+#gpsNav .gnBot{position:absolute;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:5;background:#fff;border-radius:24px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#gpsNav .gnVel{width:58px;height:58px;border-radius:50%;border:4px solid #2e7d32;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:21px;line-height:1}
+#gpsNav .gnVel small{font-size:10px;font-weight:700;opacity:.7}
+#gpsNav .gnEta b{font-size:23px;color:#1b5e20;font-weight:900}#gpsNav .gnEta div{font-size:13px;opacity:.75;margin-top:1px}
+#gpsNav .gnBot button{border:0;background:#eef2ee;border-radius:16px;padding:11px 13px;font-size:18px;color:#111}
+#gpsNav .gnBot button.gnFin{background:#c62828;color:#fff;font-weight:800;font-size:15px;padding:11px 16px}
+#gpsNav .gnMapa.v3d{perspective:480px;perspective-origin:50% 0%;background:linear-gradient(180deg,#8fc3ec 0,#cfe4f4 140px,#e3ebe0 220px)}
 #gpsNav .gnPl{position:absolute;left:0;top:0;width:100%;height:100%}
 #gpsNav .gnMapa.v3d .gnPl{transform-origin:50% 50%;clip-path:inset(0 0 30% 0);pointer-events:none}
 #gpsNav .gnMapa.v3d canvas{transform-origin:50% 50%;transition:transform .9s linear}
 #gpsNav .gnYo{position:absolute;left:50%;top:72%;width:0;height:0;display:none;z-index:2}
-#gpsNav .gnYo svg{position:absolute;left:-22px;top:-26px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+#gpsNav .gnYo::before{content:'';position:absolute;left:-30px;top:-30px;width:60px;height:60px;border-radius:50%;background:rgba(30,136,229,.25);animation:gnLat 2s ease-out infinite}
+@keyframes gnLat{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+#gpsNav .gnYo svg{position:absolute;left:-28px;top:-34px}
 #gpsNav .gnMapa.v3d .gnYo{display:block}
-#gpsNav .gnVista{position:absolute;left:12px;bottom:14px;height:44px;padding:0 14px;border-radius:22px;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-weight:800;font-size:15px;color:#111;z-index:3}
-#gpsNav .gnSat{position:absolute;left:12px;bottom:66px;height:44px;padding:0 14px;border-radius:22px;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-weight:800;font-size:15px;color:#111;z-index:3}
-#gpsNav .gnCen{position:absolute;right:12px;bottom:14px;width:52px;height:52px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:22px;display:none}
-#gpsNav .gnMsg{position:absolute;left:12px;right:12px;top:40%;background:rgba(0,0,0,.78);color:#fff;border-radius:14px;padding:14px;text-align:center;font-weight:700;display:none}`;
+#gpsNav .gnVista,#gpsNav .gnSat{position:absolute;left:12px;height:44px;padding:0 14px;border-radius:22px;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-weight:800;font-size:14px;color:#111;z-index:3}
+#gpsNav .gnVista{bottom:calc(150px + env(safe-area-inset-bottom))}#gpsNav .gnSat{bottom:calc(202px + env(safe-area-inset-bottom))}
+#gpsNav .gnCen{position:absolute;right:12px;bottom:calc(150px + env(safe-area-inset-bottom));width:52px;height:52px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:22px;display:none;z-index:3}
+#gpsNav .gnMsg{position:absolute;left:12px;right:12px;top:42%;background:rgba(0,0,0,.8);color:#fff;border-radius:16px;padding:14px;text-align:center;font-weight:700;display:none;z-index:6}
+/* de noche: menos brillo para no deslumbrar */
+#gpsNav.noche .gnBot,#gpsNav.noche .gnVista,#gpsNav.noche .gnSat,#gpsNav.noche .gnCen{background:#1e2621;color:#eef}
+#gpsNav.noche .gnBot button{background:#2c3630;color:#eef}#gpsNav.noche .gnEta b{color:#81c784}#gpsNav.noche .gnVel{border-color:#81c784}
+#gpsNav.noche .gnCalle{background:rgba(30,38,33,.95);color:#fff}
+#gpsNav.noche .gnMapa.v3d{background:linear-gradient(180deg,#0e1f33 0,#2a3f55 140px,#3a4a44 220px)}
+#gpsNav.noche canvas{filter:brightness(.78) contrast(1.05)}`;
 document.head.appendChild(css);
 svSec('gps',`<div class="noFB">
 <div class="card"><b>🧭 ¿A dónde vas?</b>
@@ -118,9 +131,9 @@ try{TITLES.gps='🧭 GPS';PVS_ESC.gps='carretera';}catch(e){}
 try{ICK.gps='compass';ICC.gps='#2e7d32';}catch(e){}try{BNK.gps='i-mapa';BNF.gps='g';}catch(e){}
 
 const nav=document.createElement('div');nav.id='gpsNav';nav.innerHTML=`
-<div class="gnTop"><div class="gnFl" id="gnFl">⬆️</div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
-<div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div>
-<div class="gnMapa" id="gnMapa"><div class="gnPl" id="gnPl"><canvas id="gpsNM" data-dpr="1.25"></canvas></div><div class="gnYo"><svg width="44" height="52" viewBox="0 0 44 52"><path d="M22 2 41 48 22 38 3 48Z" fill="#1e88e5" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg></div><button class="gnVista" id="gnVista" type="button"></button><button class="gnSat" id="gnSat" type="button"></button><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div></div>
+<div class="gnArr"><div class="gnTop"><div class="gnFl" id="gnFl"></div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
+<div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div></div>
+<div class="gnMapa" id="gnMapa"><div class="gnPl" id="gnPl"><canvas id="gpsNM" data-dpr="1.25"></canvas></div><div class="gnYo"><svg width="56" height="66" viewBox="0 0 56 66"><defs><linearGradient id="gnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3ff"/><stop offset="1" stop-color="#1259b8"/></linearGradient></defs><ellipse cx="28" cy="60" rx="15" ry="4.5" fill="rgba(0,0,0,.28)"/><path d="M28 5 50 55 28 43 6 55Z" fill="url(#gnG)" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/></svg></div><button class="gnVista" id="gnVista" type="button"></button><button class="gnSat" id="gnSat" type="button"></button><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div><div class="gnCalle" id="gnCalle"></div></div>
 <div class="gnBot"><div class="gnVel" id="gnVel">0<small>km/h</small></div><div class="gnEta"><b id="gnEta">—</b><div id="gnRest">—</div></div>
 <button type="button" id="gnVoz" aria-label="Voz">🔊</button><button type="button" class="gnFin" id="gnFin">Salir</button></div>`;
 document.body.appendChild(nav);
@@ -194,6 +207,16 @@ async function pideRuta(desde,hasta,nueva){const pf=MODOS[MODO][0];
   const S=(f.properties.segments||[]).flatMap(s=>s.steps||[]).map(s=>({tipo:s.type,nom:limpia(s.name),sal:s.exit_number,i:s.way_points[0],d:s.distance}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
   const sm=f.properties.summary||{},r={P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0,de:'heigit'};apunta('gpsRuta');CACHE[ck]={t:Date.now(),r};return r;}
+/* flechas de maniobra dibujadas (blancas, 48×48), por tipo de OpenRouteService; las de la izquierda son las de la derecha en espejo */
+const FD={rec:'<path d="M24 42V9"/><path d="M14 19 24 9l10 10"/>',der:'<path d="M15 42V25q0-9 9-9h15"/><path d="M31 8l8 8-8 8"/>',
+  sua:'<path d="M18 42V29L34 13"/><path d="M24 12h11v11"/>',cer:'<path d="M15 6v22q0 8 8 9l13 1"/><path d="M29 30l7 8-7 7"/>',
+  vue:'<path d="M31 42V19q0-10-9.5-10T12 19v13"/><path d="M5 26l7 7 7-7"/>',
+  rot:'<circle cx="24" cy="22" r="9"/><path d="M24 42V31"/><path d="M30.5 15.5 38 8"/><path d="M30 8h8v8"/>',
+  fin:'<path d="M24 45s14-13 14-25a14 14 0 1 0-28 0c0 12 14 25 14 25z" fill="#fff" stroke="none"/><circle cx="24" cy="20" r="5.5" fill="#2e7d32" stroke="none"/>'};
+function flecha(t,sal){const izq=[0,2,4,12].includes(t),k={0:'der',1:'der',2:'cer',3:'cer',4:'sua',5:'sua',12:'sua',13:'sua',9:'vue',7:'rot',8:'rot',10:'fin'}[t]||'rec';
+  let g=FD[k];if(izq)g='<g transform="translate(48 0) scale(-1 1)">'+g+'</g>';
+  if(k==='rot'&&sal)g+=`<text x="24" y="26.5" text-anchor="middle" font-size="11" font-weight="900" fill="#fff" stroke="none" font-family="system-ui">${+sal}</text>`;
+  return `<svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${g}</svg>`;}
 const FL={0:'⬅️',1:'➡️',2:'↙️',3:'↘️',4:'↖️',5:'↗️',6:'⬆️',7:'🔄',8:'🔄',9:'↩️',10:'🏁',11:'⬆️',12:'↖️',13:'↗️'};
 function texto(s){const h=s.nom?` hacia ${s.nom}`:'';
   switch(s.tipo){case 0:return 'Gira a la izquierda'+h;case 1:return 'Gira a la derecha'+h;case 2:return 'Gira cerrado a la izquierda'+h;case 3:return 'Gira cerrado a la derecha'+h;
@@ -231,11 +254,22 @@ async function calcula(){if(!DEST)return;const res=$('gpsRes');$('gpsRuta').styl
 
 /* ---------- mapas ---------- */
 function pintaRuta(x,P,hecho){if(!R)return;const L=R.P;x.lineCap='round';x.lineJoin='round';
-  [['#fff',9],['#1565c0',5.5]].forEach(([c,w])=>{x.beginPath();L.forEach((q,i)=>{const [a,b]=P(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b);});x.strokeStyle=c;x.lineWidth=w;x.stroke();});
-  if(hecho>0){x.beginPath();for(let i=0;i<L.length&&R.C[i]<=hecho;i++){const [a,b]=P(L[i][0],L[i][1]);i?x.lineTo(a,b):x.moveTo(a,b);}x.strokeStyle='#90a4ae';x.lineWidth=5.5;x.stroke();}
+  const traza=()=>{x.beginPath();L.forEach((q,i)=>{const [a,b]=P(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b);});};
+  [['#0b3d91',12],['#2196f3',7.5],['rgba(255,255,255,.35)',2]].forEach(([c,w])=>{traza();x.strokeStyle=c;x.lineWidth=w;x.stroke();});
+  if(hecho>0){x.beginPath();for(let i=0;i<L.length&&R.C[i]<=hecho;i++){const [a,b]=P(L[i][0],L[i][1]);i?x.lineTo(a,b):x.moveTo(a,b);}
+    const q=puntoEn(hecho),[qa,qb]=P(q[0],q[1]);x.lineTo(qa,qb);x.strokeStyle='#6b7a86';x.lineWidth=12;x.stroke();x.strokeStyle='#a9b5bf';x.lineWidth=7.5;x.stroke();}
+  // el sitio del próximo giro
+  if(N.on&&N.prox!=null&&L[N.prox]){const [a,b]=P(L[N.prox][0],L[N.prox][1]);x.beginPath();x.arc(a,b,9,0,7);x.fillStyle='#fff';x.fill();x.lineWidth=4;x.strokeStyle='#0b3d91';x.stroke();}
   if(MODO==='coche')(R.rad||[]).forEach(r=>{const [a,b]=P(r.pt[0],r.pt[1]);x.fillStyle='#212121';x.fillRect(a-9,b-9,18,18);x.font='12px system-ui';x.textAlign='center';x.fillText('📸',a,b+4);});
   const [ex,ey]=P(L[L.length-1][0],L[L.length-1][1]);x.font='26px system-ui';x.textAlign='center';x.fillText('🏁',ex+8,ey-4);x.textAlign='left';}
-function punto(x,P){if(!POS||(N.on&&v3d()))return;const [a,b]=P(POS[0],POS[1]);x.beginPath();x.arc(a,b,11,0,7);x.fillStyle='#1e88e5';x.fill();x.lineWidth=3.5;x.strokeStyle='#fff';x.stroke();}
+function punto(x,P){if(!POS||(N.on&&v3d()))return;const q=N.on&&N.cen?N.cen:POS,[a,b]=P(q[0],q[1]);
+  if(!N.on){x.beginPath();x.arc(a,b,11,0,7);x.fillStyle='#1e88e5';x.fill();x.lineWidth=3.5;x.strokeStyle='#fff';x.stroke();return;}
+  // navegando en plano: flecha que apunta hacia donde vas
+  x.save();x.translate(a,b);x.rotate(N.rot*Math.PI/180);x.beginPath();x.moveTo(0,-17);x.lineTo(13,15);x.lineTo(0,8);x.lineTo(-13,15);x.closePath();
+  x.fillStyle='#1e88e5';x.fill();x.lineWidth=3.5;x.lineJoin='round';x.strokeStyle='#fff';x.stroke();x.restore();}
+// punto de la ruta a «m» metros de la salida (para pintar el coche encima de la carretera)
+function puntoEn(m){const C=R.C,P=R.P;let i=0;while(i<C.length-2&&C[i+1]<m)i++;const t=C[i+1]>C[i]?Math.max(0,Math.min(1,(m-C[i])/(C[i+1]-C[i]))):0;
+  return [P[i][0]+(P[i+1]?P[i+1][0]-P[i][0]:0)*t,P[i][1]+(P[i+1]?P[i+1][1]-P[i][1]:0)*t];}
 function dibuja(){if(!MAP){MAP=NavMap('gpsMap',(x,P)=>{pintaRuta(x,P,0);punto(x,P);},()=>{});fondo();}
   let s=90,n=-90,w=180,e=-180;R.P.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});setTimeout(()=>MAP.fit(s,n,w,e),30);}
 $('gpsGm').onclick=()=>{if(!DEST)return;const m={coche:'driving',bici:'bicycling',pie:'walking'}[MODO];
@@ -260,7 +294,7 @@ async function empieza(){if(!R)return;Object.assign(N,{on:true,along:0,fuera:0,r
   if(!N.mapN){N.mapN=NavMap('gpsNM',(x,P)=>{pintaRuta(x,P,N.along);punto(x,P);},()=>{});
     ['pointerdown','wheel'].forEach(ev=>$('gpsNM').addEventListener(ev,()=>{N.sigue=false;$('gnCen').style.display='block';},true));}
   fondo();
-  N.rot=0;gira(rumboRuta());setTimeout(()=>sigue(true),60);
+  N.rot=0;N.cen=null;N.prox=null;gira(rumboRuta());const h=new Date().getHours();nav.classList.toggle('noche',h>=20||h<7);setTimeout(()=>sigue(true),60);
   try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(true);}catch(e){}
   try{if(navigator.wakeLock)N.wl=await navigator.wakeLock.request('screen');}catch(e){}
   N.w=navigator.geolocation.watchPosition(mueve,e=>msg(e.code===1?'Hace falta permiso de ubicación':'Buscando la señal del GPS…'),{enableHighAccuracy:true,maximumAge:1000,timeout:20000});
@@ -293,10 +327,17 @@ function rumboRuta(){const P=R.P,C=R.C;let i=0;while(i<C.length-2&&C[i+1]<N.alon
   return Math.atan2((b[1]-a[1])*KLO(a[0]),(b[0]-a[0])*KLA)*180/Math.PI;}
 function gira(b){if(b==null||isNaN(b))return;const d=((b-N.rot)%360+540)%360-180;if(Math.abs(d)>2)N.rot+=d;}
 window.addEventListener('resize',()=>{if(N.on){altoMapa();sigue(true);}});
-function sigue(forzar){const M=N.mapN;altoMapa();if(!M||(!N.sigue&&!forzar))return;const c=POS||R.P[0];M.la=c[0];M.lo=c[1];
+// de una posición a la siguiente en 0,9 s, sin saltos (si el salto es muy grande, va directo)
+function anima(M,c){cancelAnimationFrame(N.raf);const a=N.cen,t0=performance.now();
+  const paso=t=>{const k=Math.min(1,(t-t0)/900);N.cen=[a[0]+(c[0]-a[0])*k,a[1]+(c[1]-a[1])*k];M.la=N.cen[0];M.lo=N.cen[1];M.draw();if(k<1)N.raf=requestAnimationFrame(paso);};
+  N.raf=requestAnimationFrame(paso);}
+function sigue(forzar){const M=N.mapN;altoMapa();if(!M||(!N.sigue&&!forzar))return;
+  // en la ruta, el coche va pegado a la carretera; fuera de ella, donde diga el GPS
+  const c=(POS&&N.fuera===0&&R)?puntoEn(N.along):(POS||R.P[0]);
   // más lejos cuanto más rápido (parado se ven unos 900 m; a 120 km/h, unos 3,5 km)
   const tres=v3d(),cv=$('gpsNM'),mpp=.55+Math.min(N.vel,130)/120*1.1,   // metros por punto de pantalla: más cerca despacio
-    ancho=tres?mpp*cv.clientWidth/KLO(c[0]):Math.min(.045,Math.max(.012,.012+N.vel/120*.033));M.z=Math.max(1,Math.min(200,(NB.e-NB.w)/ancho));M.draw();
+    ancho=tres?mpp*cv.clientWidth/KLO(c[0]):Math.min(.045,Math.max(.012,.012+N.vel/120*.033));M.z=Math.max(1,Math.min(200,(NB.e-NB.w)/ancho));
+  if(forzar||!N.cen||dist(N.cen,c)>400){cancelAnimationFrame(N.raf);N.cen=c.slice();M.la=c[0];M.lo=c[1];M.draw();}else anima(M,c);
   if(forzar||!N.lastBaseP||dist(c,N.lastBaseP)>Math.max(200,ancho*KLO(c[0])*.3)||Date.now()-N.lastBase>25e3){N.lastBase=Date.now();N.lastBaseP=c.slice();M.base();}}
 
 async function mueve(p){if(!N.on||!R)return;
@@ -313,7 +354,7 @@ async function mueve(p){if(!N.on||!R)return;
     try{R=await pideRuta(POS,DEST.pt,true);await avisos(R);Object.assign(N,{along:0,fuera:0,dicho:{},radar:{}});di('Ruta recalculada');msg('');}
     catch(e){msg('Sin conexión para recalcular. Vuelve a la ruta azul.',6000);}}
   // ¿he llegado?
-  if(dist(POS,R.P[R.P.length-1])<35||R.km-N.along<25){$('gnFl').textContent='🏁';$('gnD').textContent='Has llegado';$('gnT').textContent=DEST.n;
+  if(dist(POS,R.P[R.P.length-1])<35||R.km-N.along<25){$('gnFl').innerHTML=flecha(10);$('gnD').textContent='Has llegado';$('gnCalle').style.display='none';$('gnT').textContent=DEST.n;
     $('gnEta').textContent='¡Ya estás!';$('gnRest').textContent='';$('gnRad').style.display=$('gnSig').style.display='none';
     if(!N.dicho.fin){N.dicho.fin=1;di('Has llegado a tu destino',2);}sigue();return;}
   actualiza();sigue();}
@@ -321,8 +362,11 @@ async function mueve(p){if(!N.on||!R)return;
 function actualiza(){if(!R)return;
   // la próxima maniobra: el primer paso que empieza por delante de donde estoy
   const S=R.S;let k=S.findIndex(s=>s.at>N.along+5&&s.tipo!==11);if(k<0)k=S.length-1;const s=S[k],falta=Math.max(0,s.at-N.along);
-  $('gnFl').textContent=FL[s.tipo]||'⬆️';$('gnD').textContent=fKm(falta);$('gnT').textContent=s.tipo===10?'Sigue hasta tu destino':texto(s);
-  const s2=S[k+1],junto=s2&&s2.at-s.at<250&&s.tipo!==10;$('gnSig').style.display=junto?'block':'none';if(junto)$('gnSig').textContent='Luego: '+(FL[s2.tipo]||'')+' '+texto(s2);
+  N.prox=s.tipo===10?null:s.i;
+  const fl=s.tipo+'|'+(s.sal||'');if($('gnFl').dataset.f!==fl){$('gnFl').dataset.f=fl;$('gnFl').innerHTML=flecha(s.tipo,s.sal);}$('gnD').textContent=fKm(falta);
+  // la calle por la que vas ahora (la del último paso que ya has pasado)
+  let ya=null;for(const z of S){if(z.at<=N.along+5)ya=z;else break;}const cal=ya&&ya.nom;$('gnCalle').style.display=cal?'block':'none';if(cal)$('gnCalle').textContent=cal;$('gnT').textContent=s.tipo===10?'Sigue hasta tu destino':texto(s);
+  const s2=S[k+1],junto=s2&&s2.at-s.at<250&&s.tipo!==10;$('gnSig').style.display=junto?'inline-block':'none';if(junto)$('gnSig').innerHTML='Luego '+flecha(s2.tipo,s2.sal)+X(texto(s2));
   // avisos: lejos (según la velocidad), cerca y «ahora»
   const lejos=N.vel>70?1000:N.vel>40?500:300,cerca=N.vel>70?300:120;
   if(s.tipo!==10)[['l',lejos,`Dentro de ${fKm(falta>950?Math.round(falta/100)*100:Math.round(falta/50)*50)}, ${texto(s).replace(/^./,c=>c.toLowerCase())}`],['c',cerca,texto(s)],['y',40,'Ahora, '+texto(s).replace(/^./,c=>c.toLowerCase())]].some(([q,lim,t])=>{
@@ -334,7 +378,7 @@ function actualiza(){if(!R)return;
   else rb.style.display='none';
   // lo que queda: km y hora de llegada (al ritmo de la ruta)
   const quedan=Math.max(0,R.km-N.along),seg=R.seg*quedan/Math.max(1,R.km);
-  $('gnEta').textContent='Llegada '+fHora(seg);$('gnRest').textContent=fKm(quedan)+' · '+fMin(seg);
+  $('gnEta').textContent=fHora(seg);$('gnRest').textContent='llegada · '+fMin(seg)+' · '+fKm(quedan);
   if(N.mapN)N.mapN.draw();}
 
 recientes();
