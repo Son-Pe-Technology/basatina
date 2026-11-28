@@ -19,6 +19,8 @@
         <package android:name="org.plantnet" />
         <package android:name="org.inaturalist.android" />
         <intent><action android:name="android.media.action.IMAGE_CAPTURE" /></intent>
+        <!-- 🧭 GPS: la voz de las indicaciones (Android 11+ necesita poder ver el servicio de voz) -->
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
     </queries>
 
     <application

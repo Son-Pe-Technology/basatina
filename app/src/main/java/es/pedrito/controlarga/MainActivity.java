@@ -142,6 +142,8 @@ public class MainActivity extends Activity {
             }
         });
         web.addJavascriptInterface(new Net(), "AndroidNet");
+        // 🧭 GPS (gps.js): voz para las indicaciones y pantalla siempre encendida mientras se conduce
+        web.addJavascriptInterface(new Voz(), "AndroidVoz");
         // tamaño de letra elegido en Ajustes
         s.setTextZoom(getSharedPreferences("rio", MODE_PRIVATE).getInt("zoom", 100));
         web.loadUrl(startUrl());
@@ -586,5 +588,39 @@ public class MainActivity extends Activity {
                 startActivity(Intent.createChooser(i, "Compartir"));
             });
         }
+    }
+
+    /* 🧭 GPS (28 nov. 2026): AndroidVoz.habla(texto) lee en voz alta (castellano) y
+       AndroidVoz.pantalla(true/false) mantiene la pantalla encendida mientras se navega. */
+    private android.speech.tts.TextToSpeech tts;
+    private boolean ttsOk = false;
+    public class Voz {
+        @JavascriptInterface
+        public void habla(final String t) {
+            if (t == null || t.isEmpty()) return;
+            runOnUiThread(() -> {
+                if (tts == null) {
+                    tts = new android.speech.tts.TextToSpeech(MainActivity.this, st -> {
+                        ttsOk = st == android.speech.tts.TextToSpeech.SUCCESS;
+                        if (ttsOk) { tts.setLanguage(new java.util.Locale("es", "ES")); tts.speak(t, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "gps"); }
+                    });
+                    return;
+                }
+                if (ttsOk) tts.speak(t, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "gps");
+            });
+        }
+        @JavascriptInterface
+        public void pantalla(final boolean on) {
+            runOnUiThread(() -> {
+                if (on) getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+                else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+            });
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (tts != null) { tts.stop(); tts.shutdown(); tts = null; }
+        super.onDestroy();
     }
 }

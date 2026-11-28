@@ -103,7 +103,7 @@ const _at=window.basatinaAtras;if(typeof _at==='function')window.basatinaAtras=f
 // al cambiar de pantalla, se cierra
 const _st=showTab;showTab=function(){if(ABIERTO)ABIERTO.cerrar();const r=_st.apply(this,arguments);setTimeout(repasa,300);return r;};
 
-const MF_NO=new Set(['cmPick','arpc','dipc','mtr']);   // mtr: el mapa del Inicio se queda como está
+const MF_NO=new Set(['cmPick','arpc','dipc','mtr','gpsNM']);   // gpsNM: el mapa del GPS ya va a pantalla completa   // mtr: el mapa del Inicio se queda como está
 const MF_FI={coMapA:'coSelI',prMap:'prInfo',mtr:null,rdc:null};
 try{const _NM=NavMap;NavMap=function(id){const M=_NM.apply(this,arguments);if(!MF_NO.has(id))setTimeout(()=>mfMapa(id,()=>M,id in MF_FI?MF_FI[id]:undefined),0);return M;};}catch(e){}
 mfMapa('sic',()=>typeof SIM!=='undefined'?SIM:null,'siFicha','🌍 Terremotos y fallas');
