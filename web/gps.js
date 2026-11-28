@@ -48,9 +48,12 @@ let MODO=ls.get('bnaGpsModo','coche'),DEST=null,R=null,MAP=null,POS=null;
 const N={on:false,w:null,along:0,fuera:0,recalc:0,dicho:{},radar:{},wl:null,ac:null,sigue:true,lastBase:0,lastBaseP:null,vel:0,mapN:null,rot:0};
 /* 🛰️ fondo de satélite: ortofoto PNOA del IGN (la misma de las rutas de NA a Pie). Si falla, NavMap vuelve al mapa. */
 const sat=()=>ls.get('bnaGpsSat',0)===1;
-const SAT=b=>`https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:4326&BBOX=${b.s},${b.w},${b.n},${b.e}&WIDTH=${Math.round(b.W*1.5)}&HEIGHT=${Math.round(b.H*1.5)}&FORMAT=image/jpeg`;
+// el IGN no da imágenes de más de ~2.000 puntos: en la vista 3D el lienzo es enorme, así que se pide como mucho 2.048 de lado
+const TAMW=b=>{const k=Math.min(1.5,2048/Math.max(b.W,b.H));return `WIDTH=${Math.round(b.W*k)}&HEIGHT=${Math.round(b.H*k)}`;};
+const SAT=b=>`https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:4326&BBOX=${b.s},${b.w},${b.n},${b.e}&${TAMW(b)}&FORMAT=image/jpeg`;
+const CALLE=b=>`https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:4326&BBOX=${b.s},${b.w},${b.n},${b.e}&${TAMW(b)}&FORMAT=image/jpeg`;
 function fondo(){const t=sat()?'🗺️ Callejero':'🛰️ Satélite';['gnSat','gpsSat'].forEach(i=>{const b=$(i);if(b)b.textContent=t;});
-  [MAP,N.mapN].forEach(M=>{if(!M)return;const q=sat()?SAT:null;if(M.wms!==q){M.wms=q;M.img=null;M.base();}});}
+  [MAP,N.mapN].forEach(M=>{if(!M)return;const q=sat()?SAT:CALLE;if(M.wms!==q){M.wms=q;M.img=null;M.base();}});}
 function cambiaFondo(){ls.set('bnaGpsSat',sat()?0:1);fondo();}
 const v3d=()=>ls.get('bnaGps3d',1)!==0;   // vista de conducción (girada e inclinada) o plano normal
 
@@ -149,7 +152,15 @@ function sugiere(q,ext){const k=norm(q),L=pueblos().filter(p=>p.k.includes(k)).s
   LOC=[...L,...ext.filter(e=>!L.some(p=>dist(p.pt,e.pt)<300))].slice(0,9);
   $('gpsSug').innerHTML=LOC.map((p,i)=>`<button type="button" class="gpsS" data-i="${i}">📍 ${X(p.n)}<small>${X(p.sub||'')}</small></button>`).join('')||'<div class="note">Buscando…</div>';
   $('gpsSug').querySelectorAll('.gpsS').forEach(b=>b.onclick=()=>elige(LOC[+b.dataset.i]));}
-async function busca(q){if(q.length<3)return;const n=++qN,key=await clave();if(!key)return;
+/* 🔎 buscador propio (Photon en la Raspberry, en …/buscar/api). Si no contesta en 5 s o no encuentra nada, HeiGIT (Pelias). */
+async function buscaCasa(base,q){const la=POS?POS[0]:42.8,lo=POS?POS[1]:-1.65,u=`${base}/buscar/api?q=${encodeURIComponent(q)}&lang=default&limit=6&lat=${la}&lon=${lo}`;   // Photon no admite «es»: lang=default da los nombres del mapa («Navarra / Nafarroa») y limpia() deja el castellano; sin lang, usaría el inglés del navegador
+  const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),5000);
+  let j;try{j=await pide(u,{signal:ctl&&ctl.signal},u);}finally{clearTimeout(t);}
+  return (j.features||[]).filter(x=>x.geometry&&x.geometry.coordinates).map(x=>{const p=x.properties||{},calle=[limpia(p.street),p.housenumber].filter(Boolean).join(' ');
+    return {n:limpia(p.name)||calle||p.city||'Sitio',pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[p.name&&calle?calle:'',limpia(p.city||p.county),limpia(p.state)].filter(Boolean).join(', ')};});}
+async function busca(q){if(q.length<3)return;const n=++qN,base=await casa();
+  if(base){try{const E=await buscaCasa(base,q);if(n!==qN)return;if(E.length){cargaPueblos(()=>sugiere(q,E));return;}}catch(e){console.log('buscador casa',e&&e.message);}}
+  const key=await clave();if(!key||n!==qN)return;
   const f=POS?`&focus.point.lat=${POS[0]}&focus.point.lon=${POS[1]}`:'&focus.point.lat=42.8&focus.point.lon=-1.65',
     u=`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es${f}`;
   try{const j=await pide(u,{},u);if(n!==qN)return;
@@ -179,8 +190,13 @@ function poly6(t){const P=[];let i=0,la=0,lo=0;while(i<t.length){let r=0,s=0,b;d
   r=0;s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);lo+=r&1?~(r>>1):r>>1;P.push([la/1e6,lo/1e6]);}return P;}
 // «Bake plaza/Plaza de la Paz/Bake plaza» → «Plaza de la Paz» (en OpenStreetMap las calles de Navarra llevan los dos idiomas)
 const CAST=/^(calle|plaza|avenida|avda|paseo|carretera|camino|ronda|traves[ií]a|bajada|cuesta|glorieta|rotonda|puente|parque|pol[ií]gono|urbanizaci[oó]n|barrio|plazuela|callej[oó]n|autov[ií]a|autopista)\b/i;
-function limpia(n){n=String(n||'').trim();if(!n||n==='-')return '';if(!n.includes('/'))return n;
-  const L=[...new Set(n.split('/').map(x=>x.trim()).filter(Boolean))];return L.find(x=>CAST.test(x))||L[0];}
+// recibe un nombre o la lista de nombres de la calle; se queda con el castellano si lo hay
+const EUS=/\s+(kalea|etorbidea|plaza|pasealekua|errepidea|bidea|zeharbidea|enparantza|karrika)$/i;
+function limpia(n){const T=(Array.isArray(n)?n:[n]).flatMap(x=>String(x||'').split('/')).map(x=>x.trim()).filter(x=>x&&x!=='-');
+  const L=[...new Set(T)];if(!L.length)return '';
+  let c=L.find(x=>CAST.test(x)&&!EUS.test(x))||L.find(x=>CAST.test(x))||L.find(x=>!EUS.test(x))||L[0];
+  if(CAST.test(c)&&EUS.test(c))c=c.replace(EUS,'');   // «Calle Bernardino Tirapu kalea» → «Calle Bernardino Tirapu»
+  return c;}
 async function deCasa(base,desde,hasta){
   const q={locations:[{lat:desde[0],lon:desde[1]},{lat:hasta[0],lon:hasta[1]}],costing:VC[MODO],units:'kilometers',language:'es-ES',directions_options:{units:'kilometers',language:'es-ES'}};
   const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),9000);   // si la Raspberry no contesta en 9 s, a HeiGIT
@@ -188,7 +204,7 @@ async function deCasa(base,desde,hasta){
   finally{clearTimeout(t);}
   const L=j&&j.trip&&j.trip.legs&&j.trip.legs[0];if(!L||!L.shape)throw new Error('sin ruta');
   const P=poly6(L.shape),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
-  const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia((m.street_names||m.begin_street_names||[])[0]),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000}));
+  const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia(m.street_names&&m.street_names.length?m.street_names:(m.begin_street_names||[])),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
   const sm=j.trip.summary||{};return {P,C,S,km:sm.length?sm.length*1000:C[C.length-1],seg:sm.time||0,de:'casa'};}
 
@@ -314,7 +330,7 @@ const _st=showTab;showTab=function(t){if(N.on&&t!=='gps')para();const r=_st.appl
    Plano: el lienzo ocupa justo el hueco, con el norte arriba. Los mapas sacan el alto de data-h. */
 function altoMapa(){const c=$('gpsNM'),box=$('gnMapa'),W=box.clientWidth,H=box.clientHeight;if(H<50)return;const tres=v3d();
   box.classList.toggle('v3d',tres);$('gnVista').textContent=tres?'📐 2D':'🚗 3D';
-  const S=tres?Math.round(Math.max(W,H)*2.6):H,w=tres?S+'px':'100%';
+  const S=tres?Math.round(Math.max(W,H)*2.3):H,w=tres?S+'px':'100%';
   if(+c.dataset.h!==S||c.style.width!==w){c.dataset.h=S;c.setAttribute('height',S);c.style.width=w;
     const pl=$('gnPl');pl.style.width=tres?S+'px':'100%';pl.style.height=tres?S+'px':'100%';
     pl.style.left=tres?Math.round((W-S)/2)+'px':'0';pl.style.top=tres?Math.round(H*.72-S/2)+'px':'0';if(N.mapN){N.mapN.draw();N.lastBaseP=null;}}
