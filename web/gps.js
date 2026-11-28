@@ -53,8 +53,8 @@ const css=document.createElement('style');css.textContent=`
 #t-gps .gpsAv{padding:10px;border-radius:12px;margin:6px 0;font-size:14px;color:#111}
 #gpsNav{position:fixed;inset:0;z-index:9000;background:#dfe6ec;display:none;flex-direction:column;color:#111}
 #gpsNav.on{display:flex}
-#gpsNav .gnMapa{position:relative;flex:1;display:flex;min-height:0}
-#gpsNav canvas{flex:1;width:100%;height:100%;display:block;touch-action:none}
+#gpsNav .gnMapa{position:relative;flex:1 1 0;min-height:0;overflow:hidden}
+#gpsNav canvas{position:absolute;left:0;top:0;width:100%;display:block;touch-action:none;border-radius:0!important}
 #gpsNav .gnTop{background:#1b5e20;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
 #gpsNav .gnFl{font-size:46px;line-height:1;min-width:56px;text-align:center}
 #gpsNav .gnD{font-size:30px;font-weight:800;line-height:1.05}#gpsNav .gnT{font-size:17px;font-weight:600;margin-top:2px}
@@ -219,7 +219,9 @@ $('gnCen').onclick=()=>{N.sigue=true;$('gnCen').style.display='none';sigue(true)
 document.addEventListener('visibilitychange',async()=>{if(N.on&&!document.hidden&&navigator.wakeLock&&!N.wl){try{N.wl=await navigator.wakeLock.request('screen');}catch(e){}}});
 const _st=showTab;showTab=function(t){if(N.on&&t!=='gps')para();const r=_st.apply(this,arguments);if(t==='gps'){recientes();cargaPueblos(()=>{});}return r;};
 
-function sigue(forzar){const M=N.mapN;if(!M||(!N.sigue&&!forzar))return;const c=POS||R.P[0];M.la=c[0];M.lo=c[1];
+function altoMapa(){const c=$('gpsNM'),h=Math.round(c.parentElement.clientHeight);if(h>50&&+c.dataset.h!==h){c.dataset.h=h;c.setAttribute('height',h);if(N.mapN)N.mapN.draw();}}
+window.addEventListener('resize',()=>{if(N.on){altoMapa();sigue(true);}});
+function sigue(forzar){const M=N.mapN;altoMapa();if(!M||(!N.sigue&&!forzar))return;const c=POS||R.P[0];M.la=c[0];M.lo=c[1];
   // más lejos cuanto más rápido (parado se ven unos 900 m; a 120 km/h, unos 3,5 km)
   const ancho=Math.min(.045,Math.max(.012,.012+N.vel/120*.033));M.z=Math.max(1,Math.min(200,(NB.e-NB.w)/ancho));M.draw();
   if(forzar||!N.lastBaseP||dist(c,N.lastBaseP)>Math.max(200,ancho*KLO(c[0])*.3)||Date.now()-N.lastBase>25e3){N.lastBase=Date.now();N.lastBaseP=c.slice();M.base();}}
