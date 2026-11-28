@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
   push:
-    branches: [main, bidasoa-descubre]
+    branches: [main]
     paths: ['tools/rios_norte.py', '.github/workflows/rios-norte.yml']
   workflow_dispatch:
 permissions:
