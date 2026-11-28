@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "700cdf72e5fc",
+   "pub": "2026-11-28T22:00Z",
+   "titulo": "Aritz Maestre explora la narrativa visual en las Jornadas de Videojuegos",
+   "texto": "Las VI Jornadas de Videojuegos y Creación Digital de Navarra acogen hoy en Baluarte una charla de Aritz Maestre, profesor de Creanavarra especializado en arte digital y modelado 3D. Su intervención abordará cómo construir mundos cinematográficos a través del diseño artístico y las herramientas digitales. Maestre combina su labor docente con proyectos profesionales en la creación de personajes y entornos digitales, coordinando además el área de Diseño y Desarrollo de Videojuegos del centro. Las jornadas, que se celebran hasta mañana, reúnen a profesionales e interesados en la industria del videojuego.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/negocios-al-dia/aritz-maestre-profesor-de-creanavarra-comparte-su-vision-sobre-la-creacion-de-mundos-cinematograficos-en-las-vi-jornadas-de-videojuegos-y-creacion-digital-de-navarra/"
+    }
+   ]
+  },
+  {
    "id": "ed0f7a11beb1",
    "pub": "2026-11-28T18:48Z",
    "titulo": "Rescatan a una senderista lesionada en Lardilur",
@@ -723,24 +737,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/recibimiento-en-el-palacio-de-navarra-a-los-33-pelotaris-navarros-que-brillaron-en-el-mundial-de-argentina/"
-    }
-   ]
-  },
-  {
-   "id": "9b507c45d26f",
-   "pub": "2026-11-26T04:01Z",
-   "titulo": "Robos en Gorráiz generan malestar vecinal por falta de respuestas",
-   "texto": "La Asociación de Vecinos de Gorráiz ha expresado su preocupación tras nuevos robos en el barrio. Según el Diario de Navarra, se han producido sustracciones de joyas y dinero. Los vecinos denuncian la falta de actuaciones concretas de la Policía Municipal y el Ayuntamiento ante esta situación. La asociación ha pedido soluciones preventivas y mayor presencia de fuerzas de seguridad en la zona.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/25/nueva-robo-joyas-dinero-gorraiz-gota-colmado-vaso-843710-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-opinion/politicamente-incorrectos-gorraiz-se-blinda/"
     }
    ]
   }
