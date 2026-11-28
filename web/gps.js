@@ -87,6 +87,8 @@ svSec('gps',`<div class="noFB">
 <div class="note">Rutas: © openrouteservice.org (HeiGIT) · mapa © OpenStreetMap · fondo © IGN. Radares y nieve: DGT. Sin tráfico en tiempo real. Conduce atento: las señales y los agentes mandan siempre sobre el GPS.</div>
 </div>`);
 try{TITLES.gps='🧭 GPS';PVS_ESC.gps='carretera';}catch(e){}
+// icono del menú (brújula, verde), como los demás apartados
+try{ICK.gps='compass';ICC.gps='#2e7d32';}catch(e){}try{BNK.gps='i-mapa';BNF.gps='g';}catch(e){}
 
 const nav=document.createElement('div');nav.id='gpsNav';nav.innerHTML=`
 <div class="gnTop"><div class="gnFl" id="gnFl">⬆️</div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
