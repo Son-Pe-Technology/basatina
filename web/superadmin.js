@@ -174,7 +174,8 @@ const SA_K=[['aemet','🌦️ AEMET','Radar, rayos y aludes. También va en GitH
   ['plantnet','🌿 Pl@ntNet','Identificar plantas con una foto.','https://my.plantnet.org/account/settings'],
   ['rainbow','🌧️ Rainbow','Radar con previsión de lluvia (opcional).','https://www.rainbow.ai/'],
   ['web3forms','✉️ Web3Forms · participa@','Buzón de sugerencias y participación.','https://web3forms.com/'],
-  ['web3forms_alertas','✉️ Web3Forms · alertas@','Correo de las alertas ciudadanas.','https://web3forms.com/']];
+  ['web3forms_alertas','✉️ Web3Forms · alertas@','Correo de las alertas ciudadanas.','https://web3forms.com/'],
+  ['ors','🧭 Rutas del GPS (OpenRouteService)','Calcular la ruta más rápida en Moverse → GPS. Gratis: 2.000 rutas al día.','https://account.heigit.org/']];
 async function claves(){const el=$('sadKeys');if(!el||!window.bnClaves)return;let E={};
   try{E=await window.bnClaves.estado();}catch(e){el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note">❌ No se pudieron leer (${X(e.message)}).</div>`;return;}
   el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note" style="margin-top:4px;line-height:1.5">Todas juntas. Se guardan en vuestra base de datos (no en GitHub). Pega la nueva y dale a Guardar: la app la usa al momento en todos los móviles.</div>`+

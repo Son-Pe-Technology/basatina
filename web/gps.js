@@ -1,0 +1,263 @@
+/* =====================================================================
+   🧭 GPS BASATINA (28 nov. 2026, lo pidió Pedro: «le pones a dónde quieres ir, te marca la carretera
+   más rápida y la llevas tipo Google Maps»). Menú → Moverse → GPS.
+   1. Destino: pueblos de Navarra (pueblos.js, al momento y sin gastar nada) o cualquier dirección o
+      sitio de España (buscador Pelias de HeiGIT). También vale gpsIr(lat,lon,nombre) desde otras pantallas.
+   2. Ruta más rápida en coche, bici o a pie: OpenRouteService de HeiGIT (mapa de OpenStreetMap).
+      OJO: la dirección vieja api.openrouteservice.org se apagó en nov. 2026; ahora es api.heigit.org.
+      Clave «ors» en Firestore claves/app (⭐ Panel → Claves de servicios). Gratis: 2.000 rutas al día.
+      Si el navegador no deja (CORS), la app la pide por el «puente» nativo (netGet, GET con api_key).
+   3. Antes de salir: km, tiempo y hora de llegada, y lo que BasatiNA sabe de esa ruta: radares fijos
+      (DGT/OSM) y carreteras con nieve o cadenas (DGT, carreteras/vialidad.json).
+   4. «Empezar»: pantalla completa que te sigue, con la próxima maniobra en grande, distancia, velocidad,
+      km y hora de llegada. Avisa con pitido y vibración, y con voz si el móvil sabe hablar (la APK
+      siguiente trae AndroidVoz). Si te sales más de 50 m, recalcula sola. Aviso de radar a 600 m.
+   Límites: solo con la app abierta y la pantalla encendida (se pide que no se apague); sin tráfico en
+   tiempo real ni carriles. Para eso está el botón «Abrir en Google Maps».
+   ===================================================================== */
+(function(){
+if(typeof svSec!=='function'||typeof NavMap!=='function')return;
+const $=id=>document.getElementById(id);
+const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ORS='https://api.heigit.org/openrouteservice',PELIAS='https://api.heigit.org/pelias/v1';
+const MODOS={coche:['driving-car','🚗 Coche','en coche'],bici:['cycling-regular','🚲 Bici','en bici'],pie:['foot-walking','🚶 A pie','a pie']};
+const ls={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const KLA=110540,KLO=la=>111320*Math.cos(la*Math.PI/180);
+const dist=(a,b)=>Math.hypot((a[0]-b[0])*KLA,(a[1]-b[1])*KLO(a[0]));
+const fKm=m=>m<950?Math.max(0,Math.round(m/10)*10)+' m':(m/1000).toFixed(m<9500?1:0).replace('.',',')+' km';
+const fMin=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0')+' min';};
+const fHora=s=>{const d=new Date(Date.now()+s*1000);return d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');};
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const clave=async()=>{try{return typeof keyGet==='function'?String((await keyGet('ors'))||'').trim():'';}catch(e){return '';}};
+// pide JSON: primero normal; si falla (CORS), por el puente nativo de la app (solo GET)
+async function pide(url,opt,urlGet){try{const r=await fetch(url,opt);const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error((j.error&&(j.error.message||j.error))||('error '+r.status)),{http:1});return j;}
+  catch(e){if(e.http||!urlGet||!window.AndroidNet||typeof netGet!=='function')throw e;
+    const r=await netGet(urlGet);let j=null;try{j=JSON.parse(r.body);}catch(x){}if(!j||(r.code&&r.code>=400))throw new Error((j&&j.error&&(j.error.message||j.error))||('error '+r.code));return j;}}
+
+let MODO=ls.get('bnaGpsModo','coche'),DEST=null,R=null,MAP=null,POS=null;
+const N={on:false,w:null,along:0,fuera:0,recalc:0,dicho:{},radar:{},wl:null,ac:null,sigue:true,lastBase:0,lastBaseP:null,vel:0,mapN:null};
+
+/* ---------- pantalla ---------- */
+const css=document.createElement('style');css.textContent=`
+#t-gps .gpsBus input{width:100%;box-sizing:border-box;padding:14px;border-radius:14px;border:2px solid var(--line,#ccc);font-size:17px;background:#fff;color:#111}
+#t-gps .gpsS{display:block;width:100%;text-align:left;padding:12px;border:1px solid var(--line,#ddd);border-radius:12px;background:#fff;color:#111;margin:6px 0;font-size:15px}
+#t-gps .gpsS small{display:block;opacity:.65;font-size:12px}
+#t-gps .gpsSeg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+#t-gps .gpsSeg button{padding:12px 6px;border-radius:12px;border:1px solid var(--line,#ccc);background:#fff;color:#111;font-weight:700;font-size:15px}
+#t-gps .gpsSeg button.on{background:#3d6b35;color:#fff;border-color:#3d6b35}
+#t-gps .gpsBig{width:100%;padding:15px;border-radius:14px;border:0;background:#2e7d32;color:#fff;font-weight:800;font-size:17px;margin-top:8px}
+#t-gps .gpsBig:disabled{opacity:.45}
+#t-gps .gpsBig.gris{background:#fff;color:#111;border:1px solid var(--line,#ccc);font-weight:700;font-size:15px}
+#t-gps .gpsRes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:8px 0}
+#t-gps .gpsRes b{display:block;font-size:20px}#t-gps .gpsRes span{font-size:12px;opacity:.7}
+#t-gps .gpsAv{padding:10px;border-radius:12px;margin:6px 0;font-size:14px;color:#111}
+#gpsNav{position:fixed;inset:0;z-index:9000;background:#dfe6ec;display:none;flex-direction:column;color:#111}
+#gpsNav.on{display:flex}
+#gpsNav .gnMapa{position:relative;flex:1;display:flex;min-height:0}
+#gpsNav canvas{flex:1;width:100%;height:100%;display:block;touch-action:none}
+#gpsNav .gnTop{background:#1b5e20;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#gpsNav .gnFl{font-size:46px;line-height:1;min-width:56px;text-align:center}
+#gpsNav .gnD{font-size:30px;font-weight:800;line-height:1.05}#gpsNav .gnT{font-size:17px;font-weight:600;margin-top:2px}
+#gpsNav .gnSig{display:none;background:#2e7d32;color:#fff;font-size:14px;padding:6px 14px}
+#gpsNav .gnRad{display:none;background:#b71c1c;color:#fff;font-weight:800;font-size:17px;padding:10px 14px;text-align:center}
+#gpsNav .gnBot{background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;box-shadow:0 -2px 8px rgba(0,0,0,.15)}
+#gpsNav .gnVel{width:58px;height:58px;border-radius:50%;border:3px solid #333;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:20px;line-height:1}
+#gpsNav .gnVel small{font-size:10px;font-weight:600}
+#gpsNav .gnEta b{font-size:20px;color:#1b5e20}#gpsNav .gnEta div{font-size:13px;opacity:.75}
+#gpsNav .gnBot button{border:1px solid #ccc;background:#fff;border-radius:12px;padding:10px 12px;font-size:18px;color:#111}
+#gpsNav .gnBot button.gnFin{background:#c62828;color:#fff;border-color:#c62828;font-weight:800;font-size:15px}
+#gpsNav .gnCen{position:absolute;right:12px;bottom:14px;width:52px;height:52px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:22px;display:none}
+#gpsNav .gnMsg{position:absolute;left:12px;right:12px;top:40%;background:rgba(0,0,0,.78);color:#fff;border-radius:14px;padding:14px;text-align:center;font-weight:700;display:none}`;
+document.head.appendChild(css);
+svSec('gps',`<div class="noFB">
+<div class="card"><b>🧭 ¿A dónde vas?</b>
+ <div class="gpsBus" style="margin-top:8px"><input type="search" id="gpsQ" placeholder="Pueblo, dirección o sitio…" autocomplete="off" enterkeyhint="search"></div>
+ <div id="gpsSug"></div>
+ <div class="gpsSeg" id="gpsModo">${Object.entries(MODOS).map(([k,[,n]])=>`<button type="button" data-m="${k}">${n}</button>`).join('')}</div>
+ <div id="gpsDest"></div>
+</div>
+<div class="card" id="gpsRuta" style="display:none"><b>🛣️ La ruta más rápida</b>
+ <div class="gpsRes" id="gpsRes"></div>
+ <canvas id="gpsMap" class="amMap" style="height:300px"></canvas>
+ <div id="gpsAvisos"></div>
+ <button class="gpsBig" id="gpsGo" type="button" disabled>▶️ Empezar</button>
+ <button class="gpsBig gris" id="gpsGm" type="button">Abrir en Google Maps</button>
+</div>
+<div class="card" id="gpsRec"></div>
+<div class="note">Rutas: © openrouteservice.org (HeiGIT) · mapa © OpenStreetMap · fondo © IGN. Radares y nieve: DGT. Sin tráfico en tiempo real. Conduce atento: las señales y los agentes mandan siempre sobre el GPS.</div>
+</div>`);
+try{TITLES.gps='🧭 GPS';PVS_ESC.gps='carretera';}catch(e){}
+
+const nav=document.createElement('div');nav.id='gpsNav';nav.innerHTML=`
+<div class="gnTop"><div class="gnFl" id="gnFl">⬆️</div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
+<div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div>
+<div class="gnMapa"><canvas id="gpsNM"></canvas><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div></div>
+<div class="gnBot"><div class="gnVel" id="gnVel">0<small>km/h</small></div><div class="gnEta"><b id="gnEta">—</b><div id="gnRest">—</div></div>
+<button type="button" id="gnVoz" aria-label="Voz">🔊</button><button type="button" class="gnFin" id="gnFin">Salir</button></div>`;
+document.body.appendChild(nav);
+
+/* ---------- destino ---------- */
+let PB=null,LOC=[],tBus=null,qN=0;
+function pueblos(){if(PB)return PB;const P=window.PUEBLOS&&PUEBLOS.pueblos;if(!P)return [];PB=P.map(p=>({n:p.n,pt:p.pt,k:norm(p.n),sub:'Navarra'}));return PB;}
+function cargaPueblos(cb){if(window.PUEBLOS)return cb();const s=document.createElement('script');s.src='pueblos.js';s.onload=cb;document.body.appendChild(s);}
+$('gpsQ').addEventListener('input',()=>{clearTimeout(tBus);const q=$('gpsQ').value.trim();if(q.length<2){$('gpsSug').innerHTML='';return;}
+  cargaPueblos(()=>sugiere(q,[]));tBus=setTimeout(()=>busca(q),500);});
+$('gpsQ').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(tBus);busca($('gpsQ').value.trim());}});
+function sugiere(q,ext){const k=norm(q),L=pueblos().filter(p=>p.k.includes(k)).sort((a,b)=>(b.k.startsWith(k)-a.k.startsWith(k))||a.n.length-b.n.length).slice(0,5);
+  LOC=[...L,...ext.filter(e=>!L.some(p=>dist(p.pt,e.pt)<300))].slice(0,9);
+  $('gpsSug').innerHTML=LOC.map((p,i)=>`<button type="button" class="gpsS" data-i="${i}">📍 ${X(p.n)}<small>${X(p.sub||'')}</small></button>`).join('')||'<div class="note">Buscando…</div>';
+  $('gpsSug').querySelectorAll('.gpsS').forEach(b=>b.onclick=()=>elige(LOC[+b.dataset.i]));}
+async function busca(q){if(q.length<3)return;const n=++qN,key=await clave();if(!key)return;
+  const f=POS?`&focus.point.lat=${POS[0]}&focus.point.lon=${POS[1]}`:'&focus.point.lat=42.8&focus.point.lon=-1.65',
+    u=`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es${f}`;
+  try{const j=await pide(u,{},u);if(n!==qN)return;
+    const E=(j.features||[]).map(x=>({n:x.properties.name,pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[x.properties.locality||x.properties.county,x.properties.region].filter(Boolean).join(', ')}));
+    cargaPueblos(()=>sugiere(q,E));}catch(e){}}
+function elige(p){DEST={n:p.n,pt:p.pt,sub:p.sub||''};$('gpsSug').innerHTML='';$('gpsQ').value=p.n;$('gpsQ').blur();
+  const rec=ls.get('bnaGpsRec',[]).filter(x=>x.n!==p.n);rec.unshift(DEST);ls.set('bnaGpsRec',rec.slice(0,6));recientes();calcula();}
+function recientes(){const rec=ls.get('bnaGpsRec',[]),el=$('gpsRec');
+  el.innerHTML='<b>🕘 Últimos destinos</b>'+(rec.length?rec.map((p,i)=>`<button type="button" class="gpsS" data-r="${i}">📍 ${X(p.n)}${p.sub?`<small>${X(p.sub)}</small>`:''}</button>`).join(''):'<div class="note">Aquí saldrán los sitios a los que vayas.</div>');
+  el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>elige(rec[+b.dataset.r]));}
+$('gpsModo').querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.m===MODO);b.onclick=()=>{MODO=b.dataset.m;ls.set('bnaGpsModo',MODO);
+  $('gpsModo').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(DEST)calcula();};});
+// desde otras pantallas: gpsIr(lat, lon, 'Nombre')
+window.gpsIr=(la,lo,n)=>{showTab('gps');setTimeout(()=>elige({n:n||'Destino',pt:[+la,+lo]}),80);};
+
+/* ---------- posición ---------- */
+function posicion(){return new Promise((ok,ko)=>{if(!navigator.geolocation)return ko(new Error('Este móvil no da la ubicación'));
+  navigator.geolocation.getCurrentPosition(p=>{POS=[p.coords.latitude,p.coords.longitude];ok(POS);},e=>ko(new Error(e.code===1?'Hace falta permiso de ubicación':'No se encuentra tu posición')),{enableHighAccuracy:true,timeout:15000,maximumAge:30000});});}
+
+/* ---------- ruta ---------- */
+async function pideRuta(desde,hasta){const key=await clave();if(!key)throw new Error('falta la clave de rutas');const pf=MODOS[MODO][0];
+  const urlGet=`${ORS}/v2/directions/${pf}?api_key=${encodeURIComponent(key)}&start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`;
+  const j=await pide(`${ORS}/v2/directions/${pf}/geojson`,{method:'POST',headers:{Authorization:key,'Content-Type':'application/json',Accept:'application/geo+json'},
+    body:JSON.stringify({coordinates:[[desde[1],desde[0]],[hasta[1],hasta[0]]],language:'es',instructions:true,units:'m',preference:'fastest',radiuses:[2000,2000]})},urlGet);
+  const f=j.features&&j.features[0];if(!f)throw new Error('no hay ruta');
+  const P=f.geometry.coordinates.map(c=>[c[1],c[0]]),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
+  const S=(f.properties.segments||[]).flatMap(s=>s.steps||[]).map(s=>({tipo:s.type,nom:s.name&&s.name!=='-'?s.name:'',sal:s.exit_number,i:s.way_points[0],d:s.distance}));
+  S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
+  const sm=f.properties.summary||{};return {P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0};}
+const FL={0:'⬅️',1:'➡️',2:'↙️',3:'↘️',4:'↖️',5:'↗️',6:'⬆️',7:'🔄',8:'🔄',9:'↩️',10:'🏁',11:'⬆️',12:'↖️',13:'↗️'};
+function texto(s){const h=s.nom?` hacia ${s.nom}`:'';
+  switch(s.tipo){case 0:return 'Gira a la izquierda'+h;case 1:return 'Gira a la derecha'+h;case 2:return 'Gira cerrado a la izquierda'+h;case 3:return 'Gira cerrado a la derecha'+h;
+    case 4:return 'Gira ligeramente a la izquierda'+h;case 5:return 'Gira ligeramente a la derecha'+h;case 6:return 'Sigue recto'+h;
+    case 7:return s.sal?`En la rotonda, toma la ${s.sal}.ª salida${h}`:'Entra en la rotonda'+h;case 8:return 'Sal de la rotonda'+h;case 9:return 'Da la vuelta'+h;
+    case 10:return 'Has llegado a tu destino';case 11:return 'Sal'+(s.nom?' por '+s.nom:'');case 12:return 'Mantente a la izquierda'+h;case 13:return 'Mantente a la derecha'+h;}
+  return 'Sigue'+h;}
+
+/* ---------- lo que BasatiNA sabe de la ruta ---------- */
+// distancia (m) de un punto a la ruta y en qué metro de la ruta cae
+function enRuta(pt,Rt,desde){let best=1e9,at=0;const P=Rt.P,k=KLO(pt[0]);for(let i=Math.max(0,desde||0);i<P.length-1;i++){const a=P[i],b=P[i+1];
+    const ax=(a[1]-pt[1])*k,ay=(a[0]-pt[0])*KLA,dx=(b[1]-a[1])*k,dy=(b[0]-a[0])*KLA,L2=dx*dx+dy*dy;
+    let t=L2?-(ax*dx+ay*dy)/L2:0;t=Math.max(0,Math.min(1,t));const d=Math.hypot(ax+t*dx,ay+t*dy);if(d<best){best=d;at=Rt.C[i]+t*(Rt.C[i+1]-Rt.C[i]);}}
+  return [best,at];}
+async function avisos(Rt){const A=[];
+  await new Promise(r=>typeof radLoad==='function'?radLoad(r):r());
+  Rt.rad=((window.RADARES&&RADARES.L)||[]).filter(x=>(x.t==='fijo'||x.t==='tramo')&&x.pt).map(x=>{const [d,at]=enRuta(x.pt,Rt);return d<45?Object.assign({at},x):null;}).filter(Boolean).sort((a,b)=>a.at-b.at)
+    .filter((x,i,L)=>!L.slice(0,i).some(y=>Math.abs(y.at-x.at)<150));   // la DGT da uno por sentido: uno por sitio
+  if(MODO==='coche'&&Rt.rad.length)A.push(['#fdecea',`📸 <b>${Rt.rad.length} radar${Rt.rad.length>1?'es':''} en tu ruta</b>: `+Rt.rad.slice(0,5).map(x=>`${X(x.car||x.n)}${x.pk?' km '+X(x.pk):''}${x.t==='tramo'?' (tramo)':''}`).join(' · ')+(Rt.rad.length>5?'…':'')]);
+  try{const V=typeof jsLoad==='function'?await jsLoad('carreteras/vialidad.json',{L:[]},true):{L:[]};
+    (V.L||[]).forEach(v=>{if((v.pts||[]).some(p=>enRuta(p,Rt)[0]<150)){const c=(v.que||[]).join(' ');
+      A.push(['#e3f2fd',`❄️ <b>${X(v.car)}</b>${v.mun&&v.mun.length?' ('+X(v.mun.join(', '))+')':''}: ${/Chains/.test(c)?'cadenas o neumáticos de invierno':/snow/i.test(c)?'nieve en la calzada':'tiempo adverso'}. Mira «Tiempo en carretera».`]);}});}catch(e){}
+  return A;}
+
+async function calcula(){if(!DEST)return;const res=$('gpsRes');$('gpsRuta').style.display='';$('gpsAvisos').innerHTML='';$('gpsGo').disabled=true;R=null;
+  const nota=t=>res.innerHTML=`<div class="note" style="grid-column:1/-1">${t}</div>`;
+  $('gpsDest').innerHTML=`<div class="note">Destino: <b>${X(DEST.n)}</b>${DEST.sub?' · '+X(DEST.sub):''}</div>`;nota('⏳ Calculando la ruta…');
+  if(!(await clave()))return nota('🔑 Falta la <b>clave de rutas</b>. Un administrador la pone en ⭐ Panel de administración → Claves de servicios → «Rutas del GPS». Mientras, puedes abrirla en Google Maps.');
+  try{await posicion();}catch(e){return nota('📍 '+X(e.message)+'. Activa la ubicación y vuelve a elegir el destino.');}
+  try{R=await pideRuta(POS,DEST.pt);}catch(e){return nota('❌ No he podido calcular la ruta ('+X(e.message)+').');}
+  res.innerHTML=`<div><b>${fKm(R.km)}</b><span>distancia</span></div><div><b>${fMin(R.seg)}</b><span>${MODOS[MODO][2]}</span></div><div><b>${fHora(R.seg)}</b><span>llegada</span></div>`;
+  $('gpsGo').disabled=false;dibuja();
+  const A=await avisos(R);$('gpsAvisos').innerHTML=A.map(([c,t])=>`<div class="gpsAv" style="background:${c}">${t}</div>`).join('')||`<div class="gpsAv" style="background:#e8f5e9">✅ ${MODO==='coche'?'Ni radares fijos ni nieve':'Sin nieve ni cortes conocidos'} en esta ruta.</div>`;
+  if(MAP)MAP.draw();}
+
+/* ---------- mapas ---------- */
+function pintaRuta(x,P,hecho){if(!R)return;const L=R.P;x.lineCap='round';x.lineJoin='round';
+  [['#fff',9],['#1565c0',5.5]].forEach(([c,w])=>{x.beginPath();L.forEach((q,i)=>{const [a,b]=P(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b);});x.strokeStyle=c;x.lineWidth=w;x.stroke();});
+  if(hecho>0){x.beginPath();for(let i=0;i<L.length&&R.C[i]<=hecho;i++){const [a,b]=P(L[i][0],L[i][1]);i?x.lineTo(a,b):x.moveTo(a,b);}x.strokeStyle='#90a4ae';x.lineWidth=5.5;x.stroke();}
+  if(MODO==='coche')(R.rad||[]).forEach(r=>{const [a,b]=P(r.pt[0],r.pt[1]);x.fillStyle='#212121';x.fillRect(a-9,b-9,18,18);x.font='12px system-ui';x.textAlign='center';x.fillText('📸',a,b+4);});
+  const [ex,ey]=P(L[L.length-1][0],L[L.length-1][1]);x.font='26px system-ui';x.textAlign='center';x.fillText('🏁',ex+8,ey-4);x.textAlign='left';}
+function punto(x,P){if(!POS)return;const [a,b]=P(POS[0],POS[1]);x.beginPath();x.arc(a,b,11,0,7);x.fillStyle='#1e88e5';x.fill();x.lineWidth=3.5;x.strokeStyle='#fff';x.stroke();}
+function dibuja(){if(!MAP)MAP=NavMap('gpsMap',(x,P)=>{pintaRuta(x,P,0);punto(x,P);},()=>{});
+  let s=90,n=-90,w=180,e=-180;R.P.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});setTimeout(()=>MAP.fit(s,n,w,e),30);}
+$('gpsGm').onclick=()=>{if(!DEST)return;const m={coche:'driving',bici:'bicycling',pie:'walking'}[MODO];
+  const u=`https://www.google.com/maps/dir/?api=1&destination=${DEST.pt[0]},${DEST.pt[1]}&travelmode=${m}`;try{if(typeof foOpenUrl==='function')return foOpenUrl(u);}catch(e){}window.open(u,'_blank');};
+
+/* ---------- avisos: voz, pitido y vibración ---------- */
+const voz=()=>ls.get('bnaGpsVoz',1)!==0;
+function pita(n){try{N.ac=N.ac||new (window.AudioContext||window.webkitAudioContext)();const t=N.ac.currentTime;for(let k=0;k<(n||1);k++){const o=N.ac.createOscillator(),g=N.ac.createGain();o.frequency.value=880;o.connect(g);g.connect(N.ac.destination);
+    g.gain.setValueAtTime(.0001,t+k*.25);g.gain.exponentialRampToValueAtTime(.4,t+k*.25+.02);g.gain.exponentialRampToValueAtTime(.0001,t+k*.25+.18);o.start(t+k*.25);o.stop(t+k*.25+.2);}}catch(e){}
+  try{navigator.vibrate&&navigator.vibrate(n>1?[120,80,120]:150);}catch(e){}}
+function di(t,n){if(!voz())return pita(n);
+  try{if(window.AndroidVoz&&AndroidVoz.habla){AndroidVoz.habla(t);return;}}catch(e){}
+  try{if(window.speechSynthesis&&speechSynthesis.getVoices().some(v=>/^es/i.test(v.lang))){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-ES';speechSynthesis.speak(u);return;}}catch(e){}
+  pita(n);}
+function msg(t,ms){const m=$('gnMsg');m.textContent=t||'';m.style.display=t?'block':'none';clearTimeout(msg.t);if(t&&ms)msg.t=setTimeout(()=>m.style.display='none',ms);}
+
+/* ---------- navegación ---------- */
+$('gpsGo').onclick=empieza;
+async function empieza(){if(!R)return;Object.assign(N,{on:true,along:0,fuera:0,recalc:0,dicho:{},radar:{},sigue:true,lastBase:0,lastBaseP:null,vel:0});
+  nav.classList.add('on');$('gnVoz').textContent=voz()?'🔊':'🔇';$('gnCen').style.display='none';
+  try{history.pushState({gps:1},'');}catch(e){}
+  if(!N.mapN){N.mapN=NavMap('gpsNM',(x,P)=>{pintaRuta(x,P,N.along);punto(x,P);},()=>{});
+    ['pointerdown','wheel'].forEach(ev=>$('gpsNM').addEventListener(ev,()=>{N.sigue=false;$('gnCen').style.display='block';},true));}
+  setTimeout(()=>sigue(true),60);
+  try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(true);}catch(e){}
+  try{if(navigator.wakeLock)N.wl=await navigator.wakeLock.request('screen');}catch(e){}
+  N.w=navigator.geolocation.watchPosition(mueve,e=>msg(e.code===1?'Hace falta permiso de ubicación':'Buscando la señal del GPS…'),{enableHighAccuracy:true,maximumAge:1000,timeout:20000});
+  di('Vamos a '+DEST.n);actualiza();}
+function para(){if(!N.on)return;N.on=false;nav.classList.remove('on');try{navigator.geolocation.clearWatch(N.w);}catch(e){}
+  try{N.wl&&N.wl.release();}catch(e){}N.wl=null;try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(false);}catch(e){}
+  try{window.speechSynthesis&&speechSynthesis.cancel();}catch(e){}msg('');}
+$('gnFin').onclick=()=>{para();try{if(history.state&&history.state.gps)history.back();}catch(e){}};
+window.addEventListener('popstate',()=>{if(N.on)para();});   // botón «atrás» del móvil
+$('gnVoz').onclick=()=>{ls.set('bnaGpsVoz',voz()?0:1);$('gnVoz').textContent=voz()?'🔊':'🔇';};
+$('gnCen').onclick=()=>{N.sigue=true;$('gnCen').style.display='none';sigue(true);};
+document.addEventListener('visibilitychange',async()=>{if(N.on&&!document.hidden&&navigator.wakeLock&&!N.wl){try{N.wl=await navigator.wakeLock.request('screen');}catch(e){}}});
+const _st=showTab;showTab=function(t){if(N.on&&t!=='gps')para();const r=_st.apply(this,arguments);if(t==='gps'){recientes();cargaPueblos(()=>{});}return r;};
+
+function sigue(forzar){const M=N.mapN;if(!M||(!N.sigue&&!forzar))return;const c=POS||R.P[0];M.la=c[0];M.lo=c[1];
+  // más lejos cuanto más rápido (parado se ven unos 900 m; a 120 km/h, unos 3,5 km)
+  const ancho=Math.min(.045,Math.max(.012,.012+N.vel/120*.033));M.z=Math.max(1,Math.min(200,(NB.e-NB.w)/ancho));M.draw();
+  if(forzar||!N.lastBaseP||dist(c,N.lastBaseP)>Math.max(200,ancho*KLO(c[0])*.3)||Date.now()-N.lastBase>25e3){N.lastBase=Date.now();N.lastBaseP=c.slice();M.base();}}
+
+async function mueve(p){if(!N.on||!R)return;
+  POS=[p.coords.latitude,p.coords.longitude];const acc=p.coords.accuracy||30;
+  if(p.coords.speed!=null&&p.coords.speed>=0)N.vel=p.coords.speed*3.6;
+  $('gnVel').innerHTML=Math.round(N.vel)+'<small>km/h</small>';
+  // dónde estoy en la ruta (buscando desde un poco antes de donde iba, para no saltar en idas y vueltas)
+  let i0=0;while(i0<R.C.length-2&&R.C[i0+1]<N.along-300)i0++;
+  const [d,at]=enRuta(POS,R,i0);
+  if(d>Math.max(50,acc*1.5))N.fuera++;else{N.fuera=0;if(!$('gnMsg').dataset.fijo)msg('');N.along=Math.max(N.along,at);}
+  // fuera de la ruta: recalcular (como mucho cada 15 s)
+  if(N.fuera>=3&&Date.now()-N.recalc>15e3){N.recalc=Date.now();msg('🔄 Recalculando la ruta…');pita(2);
+    try{R=await pideRuta(POS,DEST.pt);await avisos(R);Object.assign(N,{along:0,fuera:0,dicho:{},radar:{}});di('Ruta recalculada');msg('');}
+    catch(e){msg('Sin conexión para recalcular. Vuelve a la ruta azul.',6000);}}
+  // ¿he llegado?
+  if(dist(POS,R.P[R.P.length-1])<35||R.km-N.along<25){$('gnFl').textContent='🏁';$('gnD').textContent='Has llegado';$('gnT').textContent=DEST.n;
+    $('gnEta').textContent='¡Ya estás!';$('gnRest').textContent='';$('gnRad').style.display=$('gnSig').style.display='none';
+    if(!N.dicho.fin){N.dicho.fin=1;di('Has llegado a tu destino',2);}sigue();return;}
+  actualiza();sigue();}
+
+function actualiza(){if(!R)return;
+  // la próxima maniobra: el primer paso que empieza por delante de donde estoy
+  const S=R.S;let k=S.findIndex(s=>s.at>N.along+5&&s.tipo!==11);if(k<0)k=S.length-1;const s=S[k],falta=Math.max(0,s.at-N.along);
+  $('gnFl').textContent=FL[s.tipo]||'⬆️';$('gnD').textContent=fKm(falta);$('gnT').textContent=s.tipo===10?'Sigue hasta tu destino':texto(s);
+  const s2=S[k+1],junto=s2&&s2.at-s.at<250&&s.tipo!==10;$('gnSig').style.display=junto?'block':'none';if(junto)$('gnSig').textContent='Luego: '+(FL[s2.tipo]||'')+' '+texto(s2);
+  // avisos: lejos (según la velocidad), cerca y «ahora»
+  const lejos=N.vel>70?1000:N.vel>40?500:300,cerca=N.vel>70?300:120;
+  if(s.tipo!==10)[['l',lejos,`Dentro de ${fKm(falta>950?Math.round(falta/100)*100:Math.round(falta/50)*50)}, ${texto(s).replace(/^./,c=>c.toLowerCase())}`],['c',cerca,texto(s)],['y',40,'Ahora, '+texto(s).replace(/^./,c=>c.toLowerCase())]].some(([q,lim,t])=>{
+    const id=k+q;if(falta<=lim&&!N.dicho[id]&&!(q==='l'&&falta<cerca)){N.dicho[id]=1;di(t,q==='y'?2:1);return true;}return false;});
+  // radares por delante (solo en coche)
+  const rd=MODO==='coche'&&(R.rad||[]).find(r=>r.at>N.along&&r.at-N.along<600),rb=$('gnRad');
+  if(rd){rb.style.display='block';rb.textContent=`📸 Radar ${rd.t==='tramo'?'de tramo ':''}a ${fKm(rd.at-N.along)}${rd.vel?' · '+rd.vel+' km/h':''}`;
+    if(!N.radar[rd.at]){N.radar[rd.at]=1;di('Atención, radar'+(rd.t==='tramo'?' de tramo':'')+' a '+fKm(Math.round((rd.at-N.along)/50)*50),2);}}
+  else rb.style.display='none';
+  // lo que queda: km y hora de llegada (al ritmo de la ruta)
+  const quedan=Math.max(0,R.km-N.along),seg=R.seg*quedan/Math.max(1,R.km);
+  $('gnEta').textContent='Llegada '+fHora(seg);$('gnRest').textContent=fKm(quedan)+' · '+fMin(seg);
+  if(N.mapN)N.mapN.draw();}
+
+recientes();
+})();

@@ -25,7 +25,7 @@ const M6_GRUPOS=[
  ['Hoy','foto-inicio-acc-cerca.webp',['mtiempo','noticias','cerca']],
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
- ['Moverse','foto-incid-burguete.webp',['incid','gas','bus']],
+ ['Moverse','foto-incid-burguete.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) */
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
@@ -47,7 +47,7 @@ const M6_FAM={
 const M6_SUB={mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias','Titulares y noticias curiosas'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
  tiempo:['El tiempo','Ahora, radar, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['NA a Pie','Rutas a pie, en bici, en moto y de picnic'],
- incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
+ gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos, cocina y museos'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
