@@ -41,7 +41,10 @@ const CF={
  sismo:['foto-cab2-sismo.webp','Foz de Lumbier',S,PR,''],
  medic:['foto-cab2-medic2.webp','margarita entre la hierba',S,PR,''],
  // 25 nov. 2026 (3.ª tanda): 7 cabeceras más, elegidas por Pedro (Actividad sísmica cambia de foto)
- gas:['foto-cab2-gas.webp','gasolinera de noche (foto libre)','','',''],
+ gas:['foto-cab2-gas.webp','surtidores de una gasolinera',S,PR,''],
+ camaras:['foto-cab2-camaras.webp','cámaras de vigilancia en lo alto de un poste',S,PR,''],
+ transp:['foto-cab2-transp.webp','punto de recarga rápida (CCS y CHAdeMO)',S,PR,''],
+ buzon:['foto-cab2-buzon.webp','buzón antiguo junto a una puerta de piedra',M,PR,''],
  cultura:['foto-cab2-cultura.webp','Plaza del Castillo de Pamplona al atardecer',S,PR,''],
  cines:['foto-cab2-cines.webp','sala de cine (foto libre)','','',''],
  deporte:['foto-cab2-deporte.webp','partido de pelota en el frontón Labrit (Pamplona)',P,PR,''],
@@ -91,7 +94,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BN
    se enseña la de la cabecera. Para añadir una: guárdala en web/fotos-full/ y pon la sección en CF_FULL.
    ===================================================================== */
 (function(){
-const CF_FULL=new Set(['noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas']);
+const CF_FULL=new Set(['noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;
