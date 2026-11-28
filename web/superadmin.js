@@ -176,7 +176,8 @@ const SA_K=[['aemet','🌦️ AEMET','Radar, rayos y aludes. También va en GitH
   ['rainbow','🌧️ Rainbow','Radar con previsión de lluvia (opcional).','https://www.rainbow.ai/'],
   ['web3forms','✉️ Web3Forms · participa@','Buzón de sugerencias y participación.','https://web3forms.com/'],
   ['web3forms_alertas','✉️ Web3Forms · alertas@','Correo de las alertas ciudadanas.','https://web3forms.com/'],
-  ['ors','🧭 Rutas del GPS (OpenRouteService)','Calcular la ruta más rápida en Moverse → GPS. Gratis: 2.000 rutas al día.','https://account.heigit.org/']];
+  ['ors','🧭 Rutas del GPS (OpenRouteService)','Calcular la ruta más rápida en Moverse → GPS. Gratis: 2.000 rutas al día. Es la reserva si no contesta la Raspberry.','https://account.heigit.org/'],
+  ['rutas_casa','🏠 Servidor de rutas propio (Raspberry)','Dirección https de vuestra Raspberry (Tailscale Funnel), p. ej. https://basatina-rutas….ts.net. El GPS la usa primero: gratis y sin límite.','https://login.tailscale.com/admin/machines']];
 async function claves(){const el=$('sadKeys');if(!el||!window.bnClaves)return;let E={};
   try{E=await window.bnClaves.estado();}catch(e){el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note">❌ No se pudieron leer (${X(e.message)}).</div>`;return;}
   el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note" style="margin-top:4px;line-height:1.5">Todas juntas. Se guardan en vuestra base de datos (no en GitHub). Pega la nueva y dale a Guardar: la app la usa al momento en todos los móviles.</div>`+
@@ -199,11 +200,11 @@ async function gpsUso(){const el=$('sadGps');if(!el)return;let H={},M={};
   const d=new Date(),p=n=>String(n).padStart(2,'0'),dia=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
   try{const t=await C.cmTok();H=C.decD(await C.fs('/estadisticas/'+dia,{},t.it));}catch(e){}
   try{const t=await C.cmTok();M=C.decD(await C.fs('/estadisticas/'+dia.slice(0,7),{},t.it));}catch(e){}
-  const r=H.gpsRuta||0,b=H.gpsBusca||0,pc=Math.min(100,Math.round(r/GPS_CUPO*100)),col=pc>=90?'#c62828':pc>=60?'#ef6c00':'#2e7d32';
+  const casa=H.gpsCasa||0,r=H.gpsRuta||0,b=H.gpsBusca||0,pc=Math.min(100,Math.round(r/GPS_CUPO*100)),col=pc>=90?'#c62828':pc>=60?'#ef6c00':'#2e7d32';
   el.innerHTML=`<b>🧭 Uso del GPS</b>
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px"><span><b style="font-size:22px;color:${col}">${r}</b> de ${GPS_CUPO} rutas hoy</span><span class="note">${pc} %</span></div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px"><span><b style="font-size:22px;color:${col}">${r}</b> de ${GPS_CUPO} rutas de HeiGIT hoy</span><span class="note">${pc} %</span></div>
     <div style="height:10px;border-radius:5px;background:#e0e0e0;margin:6px 0;overflow:hidden"><div style="height:100%;width:${pc}%;background:${col}"></div></div>
-    <div class="note" style="line-height:1.5">🔎 Búsquedas de direcciones hoy: <b>${b}</b> (los pueblos de Navarra no cuentan).<br>📅 Este mes: <b>${M.gpsRuta||0}</b> rutas y <b>${M.gpsBusca||0}</b> búsquedas.<br>
+    <div class="note" style="line-height:1.5">🏠 Rutas de vuestra Raspberry hoy: <b>${casa}</b> (gratis, no gastan cupo)${M.gpsCasa?` · este mes ${M.gpsCasa}`:''}.<br>🔎 Búsquedas de direcciones hoy: <b>${b}</b> (los pueblos de Navarra no cuentan).<br>📅 Este mes: <b>${M.gpsRuta||0}</b> rutas y <b>${M.gpsBusca||0}</b> búsquedas.<br>
     El cupo se renueva cada día. Si se acaba, la gente puede seguir con «Abrir en Google Maps». ${pc>=60?'<br>⚠️ Os acercáis al límite: en account.heigit.org → «Request Upgrade» se puede pedir más.':''}</div>`;}
 async function gastoIA(){const el=$('sadIA');if(!el)return;let G={},A={};
   try{const r=await fetch(GH_RAW+'noticias/ia_gasto.json?t='+Math.floor(Date.now()/300000));if(r.ok)G=await r.json();}catch(e){}

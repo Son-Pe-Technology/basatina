@@ -28,6 +28,9 @@ const fKm=m=>m<950?Math.max(0,Math.round(m/10)*10)+' m':(m/1000).toFixed(m<9500?
 const fMin=s=>{const m=Math.max(1,Math.round(s/60));return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0')+' min';};
 const fHora=s=>{const d=new Date(Date.now()+s*1000);return d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');};
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+// 🏠 servidor de rutas propio (Valhalla en la Raspberry de casa, publicado con Tailscale Funnel). La dirección va en
+// Firestore claves/app → «rutas_casa» (⭐ Panel → Claves de servicios), no en el repositorio, que es público.
+const casa=async()=>{try{return typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){return '';}};
 const clave=async()=>{try{return typeof keyGet==='function'?String((await keyGet('ors'))||'').trim():'';}catch(e){return '';}};
 // pide JSON: primero normal; si falla (CORS), por el puente nativo de la app (solo GET)
 async function pide(url,opt,urlGet){try{const r=await fetch(url,opt);const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error((j.error&&(j.error.message||j.error))||('error '+r.status)),{http:1});return j;}
@@ -155,17 +158,42 @@ function posicion(){return new Promise((ok,ko)=>{if(!navigator.geolocation)retur
   navigator.geolocation.getCurrentPosition(p=>{POS=[p.coords.latitude,p.coords.longitude];ok(POS);},e=>ko(new Error(e.code===1?'Hace falta permiso de ubicación':'No se encuentra tu posición')),{enableHighAccuracy:true,timeout:15000,maximumAge:30000});});}
 
 /* ---------- ruta ---------- */
-async function pideRuta(desde,hasta,nueva){const key=await clave();if(!key)throw new Error('falta la clave de rutas');const pf=MODOS[MODO][0];
+/* ---------- rutas de la Raspberry (Valhalla) ---------- */
+const VC={coche:'auto',bici:'bicycle',pie:'pedestrian'};
+// tipos de maniobra de Valhalla → los de OpenRouteService que usa la pantalla (flechas y textos)
+const VT={1:11,2:11,3:11,4:10,5:10,6:10,7:6,8:6,9:5,10:1,11:3,12:9,13:9,14:2,15:0,16:4,17:6,18:5,19:4,20:5,21:4,22:6,23:13,24:12,25:6,26:7,27:8,37:6,38:6};
+function poly6(t){const P=[];let i=0,la=0,lo=0;while(i<t.length){let r=0,s=0,b;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);la+=r&1?~(r>>1):r>>1;
+  r=0;s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);lo+=r&1?~(r>>1):r>>1;P.push([la/1e6,lo/1e6]);}return P;}
+// «Bake plaza/Plaza de la Paz/Bake plaza» → «Plaza de la Paz» (en OpenStreetMap las calles de Navarra llevan los dos idiomas)
+const CAST=/^(calle|plaza|avenida|avda|paseo|carretera|camino|ronda|traves[ií]a|bajada|cuesta|glorieta|rotonda|puente|parque|pol[ií]gono|urbanizaci[oó]n|barrio|plazuela|callej[oó]n|autov[ií]a|autopista)\b/i;
+function limpia(n){n=String(n||'').trim();if(!n||n==='-')return '';if(!n.includes('/'))return n;
+  const L=[...new Set(n.split('/').map(x=>x.trim()).filter(Boolean))];return L.find(x=>CAST.test(x))||L[0];}
+async function deCasa(base,desde,hasta){
+  const q={locations:[{lat:desde[0],lon:desde[1]},{lat:hasta[0],lon:hasta[1]}],costing:VC[MODO],units:'kilometers',language:'es-ES',directions_options:{units:'kilometers',language:'es-ES'}};
+  const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),9000);   // si la Raspberry no contesta en 9 s, a HeiGIT
+  let j;try{j=await pide(base+'/route',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(q),signal:ctl&&ctl.signal},base+'/route?json='+encodeURIComponent(JSON.stringify(q)));}
+  finally{clearTimeout(t);}
+  const L=j&&j.trip&&j.trip.legs&&j.trip.legs[0];if(!L||!L.shape)throw new Error('sin ruta');
+  const P=poly6(L.shape),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
+  const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia((m.street_names||m.begin_street_names||[])[0]),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000}));
+  S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
+  const sm=j.trip.summary||{};return {P,C,S,km:sm.length?sm.length*1000:C[C.length-1],seg:sm.time||0,de:'casa'};}
+
+async function pideRuta(desde,hasta,nueva){const pf=MODOS[MODO][0];
   const ck=[pf,desde.map(v=>v.toFixed(3)).join(','),hasta.map(v=>v.toFixed(4)).join(',')].join('|');   // ~100 m alrededor de donde sales
   if(!nueva&&CACHE[ck]&&Date.now()-CACHE[ck].t<10*60e3)return CACHE[ck].r;
+  // 1.º la Raspberry de casa (gratis y sin límite); si no contesta o el sitio cae fuera de su mapa, HeiGIT
+  const base=await casa();
+  if(base){try{const r=await deCasa(base,desde,hasta);apunta('gpsCasa');CACHE[ck]={t:Date.now(),r};return r;}catch(e){console.log('rutas casa',e&&e.message);}}
+  const key=await clave();if(!key)throw new Error(base?'el servidor de rutas no contesta':'falta la clave de rutas');
   const urlGet=`${ORS}/v2/directions/${pf}?api_key=${encodeURIComponent(key)}&start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`;
   const j=await pide(`${ORS}/v2/directions/${pf}/geojson`,{method:'POST',headers:{Authorization:key,'Content-Type':'application/json',Accept:'application/geo+json'},
     body:JSON.stringify({coordinates:[[desde[1],desde[0]],[hasta[1],hasta[0]]],language:'es',instructions:true,units:'m',preference:'fastest',radiuses:[2000,2000]})},urlGet);
   const f=j.features&&j.features[0];if(!f)throw new Error('no hay ruta');
   const P=f.geometry.coordinates.map(c=>[c[1],c[0]]),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
-  const S=(f.properties.segments||[]).flatMap(s=>s.steps||[]).map(s=>({tipo:s.type,nom:s.name&&s.name!=='-'?s.name:'',sal:s.exit_number,i:s.way_points[0],d:s.distance}));
+  const S=(f.properties.segments||[]).flatMap(s=>s.steps||[]).map(s=>({tipo:s.type,nom:limpia(s.name),sal:s.exit_number,i:s.way_points[0],d:s.distance}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
-  const sm=f.properties.summary||{},r={P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0};apunta('gpsRuta');CACHE[ck]={t:Date.now(),r};return r;}
+  const sm=f.properties.summary||{},r={P,C,S,km:sm.distance||C[C.length-1],seg:sm.duration||0,de:'heigit'};apunta('gpsRuta');CACHE[ck]={t:Date.now(),r};return r;}
 const FL={0:'⬅️',1:'➡️',2:'↙️',3:'↘️',4:'↖️',5:'↗️',6:'⬆️',7:'🔄',8:'🔄',9:'↩️',10:'🏁',11:'⬆️',12:'↖️',13:'↗️'};
 function texto(s){const h=s.nom?` hacia ${s.nom}`:'';
   switch(s.tipo){case 0:return 'Gira a la izquierda'+h;case 1:return 'Gira a la derecha'+h;case 2:return 'Gira cerrado a la izquierda'+h;case 3:return 'Gira cerrado a la derecha'+h;
@@ -193,7 +221,7 @@ async function avisos(Rt){const A=[];
 async function calcula(){if(!DEST)return;const res=$('gpsRes');$('gpsRuta').style.display='';$('gpsAvisos').innerHTML='';$('gpsGo').disabled=true;R=null;
   const nota=t=>res.innerHTML=`<div class="note" style="grid-column:1/-1">${t}</div>`;
   $('gpsDest').innerHTML=`<div class="note">Destino: <b>${X(DEST.n)}</b>${DEST.sub?' · '+X(DEST.sub):''}</div>`;nota('⏳ Calculando la ruta…');
-  if(!(await clave()))return nota('🔑 Falta la <b>clave de rutas</b>. Un administrador la pone en ⭐ Panel de administración → Claves de servicios → «Rutas del GPS». Mientras, puedes abrirla en Google Maps.');
+  if(!(await clave())&&!(await casa()))return nota('🔑 Falta la <b>clave de rutas</b>. Un administrador la pone en ⭐ Panel de administración → Claves de servicios → «Rutas del GPS». Mientras, puedes abrirla en Google Maps.');
   try{await posicion();}catch(e){return nota('📍 '+X(e.message)+'. Activa la ubicación y vuelve a elegir el destino.');}
   try{R=await pideRuta(POS,DEST.pt);}catch(e){return nota('❌ No he podido calcular la ruta ('+X(e.message)+').');}
   res.innerHTML=`<div><b>${fKm(R.km)}</b><span>distancia</span></div><div><b>${fMin(R.seg)}</b><span>${MODOS[MODO][2]}</span></div><div><b>${fHora(R.seg)}</b><span>llegada</span></div>`;
