@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "632e063abd97",
+   "pub": "2026-11-28T22:02Z",
+   "titulo": "Navarra reúne a sus comunidades en Argentina para reforzar lazos",
+   "texto": "El XII Encuentro de Centros Navarros concluyó este fin de semana en Bolívar, provincia de Buenos Aires, con la participación de delegaciones de las cuatro asociaciones del país. Ana Ollo, vicepresidenta del Gobierno de Navarra, encabezó la cita institucional junto a representantes de los centros de Bolívar, Buenos Aires, Mendoza y Rosario. Argentina alberga al mayor número de navarros registrados en el extranjero: 9.614 personas, según datos de 2025. El encuentro, que se desarrolla cada cuatro años alternando sedes, incluyó actos de homenaje a los fundadores del centro bolivarense, celebrado en 1954, así como actividades culturales con música, danza y expresiones tradicionales navarras y criollas.",
+   "pueblo": "Bolívar (Argentina)",
+   "cat": "Navarros por el mundo",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/las-comunidades-navarras-de-argentina-celebran-su-xii-encuentro-plurianual-en-bolivar-con-la-presencia-de-ana-ollo/"
+    }
+   ]
+  },
+  {
    "id": "700cdf72e5fc",
    "pub": "2026-11-28T22:00Z",
    "titulo": "Aritz Maestre explora la narrativa visual en las Jornadas de Videojuegos",
@@ -723,20 +737,6 @@
     {
      "f": "Navarra Capital",
      "u": "https://navarracapital.es/la-pareja-que-dejo-las-aulas-y-una-fundicion-para-cuidar-con-musica-a-600-ovejas-y-una-manada-de-ponis-en-lizarraga/"
-    }
-   ]
-  },
-  {
-   "id": "fc4f7e600c91",
-   "pub": "2026-11-26T04:01Z",
-   "titulo": "Navarra homenajea a 33 pelotaris tras triunfar en el Mundial",
-   "texto": "La presidenta María Chivite Navascués ha recibido en el Palacio de Navarra a los 33 deportistas navarros que participaron en el XX Campeonato Mundial de Pelota Vasca, celebrado del 15 al 24 de octubre en Buenos Aires y Colonia del Sacramento. La delegación navarra fue decisiva en que España revalidara el título mundial con 18 medallas: siete oros, nueve platas y dos bronces. Según Chivite, la pelota vasca goza de buena salud en Navarra gracias al trabajo de federaciones, clubes y asociaciones. La presidenta realizó una mención especial al papel de las mujeres pelotaris.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/recibimiento-en-el-palacio-de-navarra-a-los-33-pelotaris-navarros-que-brillaron-en-el-mundial-de-argentina/"
     }
    ]
   }
