@@ -55,7 +55,7 @@ const CALLE=b=>`https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.
 function fondo(){const t=sat()?'🗺️ Callejero':'🛰️ Satélite';['gnSat','gpsSat'].forEach(i=>{const b=$(i);if(b)b.textContent=t;});
   [MAP,N.mapN].forEach(M=>{if(!M)return;const q=sat()?SAT:CALLE;if(M.wms!==q){M.wms=q;M.img=null;M.base();}});
   const m=ML.map;if(m&&m.getLayer&&m.getLayer('pnoa')){m.setLayoutProperty('pnoa','visibility',sat()?'visible':'none');if(m.getLayer('edificios'))m.setLayoutProperty('edificios','visibility',sat()?'none':'visible');}}
-function cambiaFondo(){ls.set('bnaGpsSat',sat()?0:1);fondo();}
+function cambiaFondo(){ls.set('bnaGpsSat',sat()?0:1);fondo();if(N.on&&ML.on)sigue(true);}
 const v3d=()=>ls.get('bnaGps3d',1)!==0;   // vista de conducción (girada e inclinada) o plano normal
 
 /* 🗺️ MAPA PROPIO EN 3D (29 nov. 2026, Pedro: «que se vea como si fueras dentro del coche, dentro del GPS»).
@@ -79,7 +79,7 @@ async function hayMapa(){if(ML.ok!==null&&Date.now()-ML.t<5*60e3)return ML.ok;ML
     ML.base=base;ML.max=Math.min(15,(tj&&tj.maxzoom)||15);ML.ok=true;}catch(e){console.log('mapa propio',e&&e.message);}
   return ML.ok;}
 // el estilo: las capas de Protomaps + satélite del IGN (escondido) + la ruta, todo por debajo de los letreros
-function estilo(noche){const L=JSON.parse(JSON.stringify(MAPA_CAPAS[noche?'noche':'dia'])),sa=sat();
+function estilo(noche){const L=JSON.parse(JSON.stringify(MAPA_CAPAS[noche?'noche':'dia'])).filter(l=>!['pois','address_label'].includes(l.id)),sa=sat();   // conduciendo, sin iconos de tiendas ni números de portal
   const ed=L.find(l=>l.id==='edificios');if(ed)ed.layout={visibility:sa?'none':'visible'};
   const ancho=(a,b)=>['interpolate',['exponential',1.5],['zoom'],12,a,18,b],red={'line-cap':'round','line-join':'round'};
   L.splice(L.findIndex(l=>l.id==='edificios'),0,{id:'pnoa',type:'raster',source:'pnoa',layout:{visibility:sa?'visible':'none'}});
@@ -121,7 +121,7 @@ function rutaML(forzar){const m=ML.map;if(!m||!R||!m.getSource||!m.getSource('ru
   const f=R.P[R.P.length-1];m.getSource('dest').setData({type:'Feature',properties:{},geometry:{type:'Point',coordinates:[f[1],f[0]]}});}
 // la cámara: en 3D, a ras de carretera (72°), mirando hacia donde vas, con el coche abajo; más alta cuanto más rápido
 function camML(c,forzar){const m=ML.map;if(!m)return;const tres=v3d(),H=$('gnMapa').clientHeight,v=Math.min(N.vel,130)/130;
-  const dst={c:c.slice(),b:tres?N.rot:0,p:tres?72:0,z:tres?18-v*2.2:16.4-v*2.3,pad:tres?Math.round(H*.44):0};
+  const dst={c:c.slice(),b:tres?N.rot:0,p:tres?(sat()?52:72):0,/* el satélite muy tumbado se estira y queda borroso */z:tres?18-v*2.2:16.4-v*2.3,pad:tres?Math.round(H*.44):0};
   cancelAnimationFrame(ML.raf);const A=ML.cam;
   if(forzar||!A||dist(A.c,c)>400){ML.cam=dst;N.cen=dst.c;ponCam(dst);return;}
   const t0=performance.now(),paso=t=>{const k=Math.min(1,(t-t0)/900),l=(a,b)=>a+(b-a)*k;
