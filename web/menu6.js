@@ -190,6 +190,11 @@ function coloca(){let nuevos=false;
   // los botones al grupo que les toca
   M6_GRUPOS.forEach(([k,,L])=>{const sub=grid.querySelector(`.dsub[data-m6s="${k}"]`);L.forEach(t=>{let b=btn(t);
     if(!b&&t==='juegos'){b=document.createElement('button');b.dataset.t='juegos';b.dataset.emo='🎲 ';b.dataset.txt='Juegos';b.innerHTML='<span>Juegos</span>';b.onclick=()=>{showTab('juegos');try{menu(false);}catch(e){}};}
+    // 28 nov. 2026: pantallas nuevas que no tienen botón en el menú de siempre (p. ej. el GPS): se crea aquí
+    if(!b&&document.getElementById('t-'+t)){const n=(M6_SUB[t]&&M6_SUB[t][0])||t,mod=[...sub.querySelectorAll(':scope>button')].find(x=>x.querySelector('.mfLt'));
+      if(mod){b=mod.cloneNode(true);b.removeAttribute('id');b.querySelectorAll('img.mfLi').forEach(i=>i.outerHTML='<span class="mfLi"></span>');}   // con la misma forma que sus vecinos
+      else{b=document.createElement('button');b.innerHTML='<span>'+X(n)+'</span>';}
+      b.dataset.t=t;b.dataset.txt=n;b.classList.remove('on');b.onclick=()=>{showTab(t);try{menu(false);}catch(e){}};}
     if(b&&b.parentElement!==sub){sub.appendChild(b);nuevos=true;}if(b)texto(b,t);});
     // orden fijo
     L.forEach(t=>{const b=sub.querySelector(`button[data-t="${t}"]`);if(b)sub.appendChild(b);});});
