@@ -1,5 +1,5 @@
 {
-"t": "2026-11-28T19:17Z",
+"t": "2026-11-28T20:09Z",
 "turno": "2026-11-28-n",
 "dest": [
 {
@@ -129,6 +129,13 @@
 "f": "Telecinco",
 "d": "2026-11-28T19:00Z",
 "p": 4
+},
+{
+"t": "La surrealista escena en un partido de fútbol: un hincha invade el terreno de juego montado en un patinete",
+"u": "https://www.20minutos.es/deportes/surrealista-escena-partido-futbol-polonia-hincha-invade-terreno-juego-montado-patinete-electrico_7067124_0.html",
+"f": "20minutos",
+"d": "2026-11-28T19:47Z",
+"p": 3
 },
 {
 "t": "Un asalto insólito: Entran a robar en un bar de Castellón tres veces en una misma noche",
@@ -303,13 +310,6 @@
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMTd2R0dXZGNiamtYSjBPYXVGWDkzcTJWcXlXN09hODJiWDVWRXlKZGhxbVQtU3lSWW5lZ2pmVVZ6bXgzLXkwZG5GcGdJYVdyMlJKTQ?oc=5",
 "f": "Cadena SER",
 "d": "2026-11-27T06:29Z",
-"p": 2
-},
-{
-"t": "La divertida teoría de Julio Salinas sobre las canas de Roberto Leal: \"Tienes mucho estrés aquí\"",
-"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUFQ0QUk1N2daM0tVakdEUUlRVXQzY3p0ZVBBd1AzOTJvb1VVS20wMUUteURBQm5BU0gxMmVMcnA1Y1FZa3JGWS1GRm1XenJiMXpOWTE4NHhrb3NqQ2R3LTVpaml4M1dmWk5zQ0NHeXNEdjdIdjJJc1FkWllIcldXSWJLazZaR29PdzA2ZzBRa3ppNTh1QTkyVGFqeXY3NXVIeExhM0VHeW1VOERLMG5qd1RGWDBwRWFxYkZITzFtWTd6eTR2OUZ1eURjaEc1dnlRcG5DVkJzVVU2VVNyc2N4NHVDdkZnXzRCTTI2NnRZQdIB7wFBVV95cUxNMjlBdVNaZTBhSnZNQWN1Ml9LbVYxOEVLU3lZY3JoU3VOcHNhc0l3bE1zdzdERG9WMG91c1FjUnl1RkliZnpBQW5NRENaTU9CTnlJazc1Z3UwQl83Q0RPVHl1UG5xY0ExQTBjeHI1TEs1MUltcFNWaG51TVFyRkVJZEtFY0lFejlTcENTV2pWQ0JzbVJhSkN5aXNpbnh5NGNOOWVfZG9BWWg0T2JPU0NqQVVycmY3RE1TZ2pIbXFKQ01BU3dtU2JFdXVjNHR3d0dBSWVLMHVWTFAtNGVGRVJtMHhFdWpaNnUwRThsanY4Yw?oc=5",
-"f": "Antena 3",
-"d": "2026-11-26T19:45Z",
 "p": 2
 }
 ]
