@@ -1,14 +1,7 @@
 {
-"t": "2026-11-29T13:25Z",
-"turno": "2026-11-29-t",
+"t": "2026-11-29T19:17Z",
+"turno": "2026-11-29-n",
 "dest": [
-{
-"k": "2026-11-25-n",
-"t": "Dos amigos escalan una montaña de 6.000 m y juegan al ajedrez para batir un récord insólito",
-"u": "https://www.20minutos.es/gonzoo/blogs/becario/dos-amigos-escalan-una-montana-6-000-m-juegan-ajedrez-para-batir-un-record-insolito_7065655_0.html",
-"f": "20minutos",
-"d": "2026-11-25T12:33Z"
-},
 {
 "k": "2026-11-26-m",
 "t": "Pan Baobao, el leopardo con sobrepeso viral de China, no volverá a estar a dieta: \"A su edad, ya no conviene que pierda peso\"",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQN0FnSG9lUndmYmkzLURFSUtPUUhfd3hMT2xicVB6TUtDbUZlTDBqOUVhNFA4ME5vT2FvQnRzd0NSb3pJTm8tRlQ0bWZ0NU1YSWtXLTBVVW5rMllkMllYM1FZTWRSaTVTbzc5UFJIWnozSXZrNTlxYng2TFRMQ3o3bjAyYm5iM1BzYUFPenZoS0s2WXBXWDZZRmZWb1JyeFNSenY5M016b2x6eUhGVjlBRkNnNWx0QVoxZnBKeDdKM21QWlZ6QUFzQUN3ekV3eUVMbWhESm1WbDhWZTFWU0lTZHhfSUxsT0t5bnpEenRncUJqengzQmNQdFI1am11eDdNQUpNcEtja2hGWEFGMm5nQ9IBpAJBVV95cUxPUlktUlFvT2tYSThUMWVHcVFTZ3NaenV0ZGRSMlBVblZTam9YZFNrbURlZUpmYTdfX1BWd2Q0c1FyS1FZQXg1VkFBd2N2cHhqcC0zYzdiQWhBS3dZM1NHT0luSF9uajktSF9qY1ZsRGRERnJrZE4tbF9URHNMSW1hZi10eXlrbFAtV3p2WFR2R3hQTWx2RjdUR3Y0M0dGbWRiOVppaXowUFFvXzV6eDNqTWFiRXQ2Z0l2QWJ2VGtoaWpBaEMzYzI0VE1fQnZVa0FTN0tHNDY0SzY1emNNY2NVTGdTMkxqLWkyNThkZHFvMU9EZVg2QVFVUF9yWmRHLVRFMjFwRFk2QlZnY3dTZENGamZpNnJpUGZWX3pGMmlvQkFrWG9a?oc=5",
 "f": "La Razón",
 "d": "2026-11-29T07:38Z"
+},
+{
+"k": "2026-11-29-n",
+"t": "La insólita y surrealista odisea de Roca Rey vestido de luces en plena autopista",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTU4OThSeUtjcmhXdU8tbGc4emxsRnJkcGVUb3VCMWs2UlJ4WEc0ZDB5R3pFU1FhT3V0dWI0NGQySmVQWUtwNVQ4Uk1xOUFsMS04WjlpX29PVlRpQUtTTGNleGc5UDF4TU54bVRLOVduWG9iODhwZzEtMjd0cGZsUFBtaE9wbzVYcEZ3X3Y0MnFDd3FuQkNWMkNiZUh1RXZCZVpUSGVXWUlMLTBpMnV0YU1Dbw?oc=5",
+"f": "Aplausos.es",
+"d": "2026-11-29T18:33Z"
 }
 ],
 "items": [
@@ -96,11 +96,32 @@
 "p": 6
 },
 {
+"t": "La insólita y surrealista odisea de Roca Rey vestido de luces en plena autopista",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTU4OThSeUtjcmhXdU8tbGc4emxsRnJkcGVUb3VCMWs2UlJ4WEc0ZDB5R3pFU1FhT3V0dWI0NGQySmVQWUtwNVQ4Uk1xOUFsMS04WjlpX29PVlRpQUtTTGNleGc5UDF4TU54bVRLOVduWG9iODhwZzEtMjd0cGZsUFBtaE9wbzVYcEZ3X3Y0MnFDd3FuQkNWMkNiZUh1RXZCZVpUSGVXWUlMLTBpMnV0YU1Dbw?oc=5",
+"f": "Aplausos.es",
+"d": "2026-11-29T18:33Z",
+"p": 5
+},
+{
+"t": "La divertida anécdota de Marc Márquez con el Rey: \"Qué pasa, Felipe\"",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaTVQUmk0UW0wTHM1V2l6YkJ0UkdKX2FiVHE2Q0k2ZG1SNWp4aGlHVThTem4wN1Rxa0xSR0tCcFAzaUVaWXBmaDJWd1QxYVRrdGtWQlZuRDR5XzdfYXJXclhJcmFEYTdMeGVjZ2VjeTg1bkF6TUpxZ0dSUDlMUXNYa3MtRG8yaENEX29ibV9JcHVxcldrc3YtZEJHajB3bFNnSDhBc3d5M0lVTVNra3lNWTJON1RPX1BUb0Vlc0o4SGRpXzRiSVpDLWdMMDEySU3SAeMBQVVfeXFMTmdQS01IQTVXcHFaU1FZb0xwNG1mUThxV1ZNeE80ZlRfQnpmb1lxQ3ltekctWEYzOTAxa1B6UkpjRWt0Mzg2dkQ1MTBHZlVxR093Y3kxR0gtZC11WmYtWVJkcjJPaDRrX29yYnF1SmxNQWQtcWR3MFhwQnhZRllhZmVLdDBHQW1fSWJwcW9udnZnQXpPZ1BPSkx1QWFXOUhuLTZGYWQ2ekJhVGNjbnJGbm5wZFBwckdBM1hOTFJ6ckt6ZV9uZnN3d0xralBGZWhiSzhJTU1IQURHekRjckZqelFOdXM?oc=5",
+"f": "La Razón",
+"d": "2026-11-29T16:21Z",
+"p": 5
+},
+{
+"t": "El 'yate de Batman' sorprende haciendo escala en el puerto deportivo de Aguadulce, Almería: un salón de 70 metros cuadrados, jacuzzi y un piano",
+"u": "https://www.telecinco.es/noticias/andalucia/20261129/yate-batman-escala-aguadulce-jacuzzi-fibra-carbono_18_020822444.html",
+"f": "Telecinco",
+"d": "2026-11-29T15:42Z",
+"p": 5
+},
+{
 "t": "Cerrarán el Paseo Los Próceres para intentar Récord Guinness de la Banda de Marcha más grande del mundo",
 "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXRra1BYNkRUTFJyRGg3SXRyS2hDajI3alN5cTVfV1lmcGEtU3ZDZlo3Q2dXS0tUczRTejJCeFFKMzNHTmFXZDBsUDVfaDJwdXZxUVZfZ0Z1ekV3ZUdQTk1EY2c2UFd1M25zYmZsNDNqd2pOeUowYTBGcnBoalVxYWlRNWs4TVpMTGxtWFhiU1cwdk8xRUg0dXJZVWQwVEZGMHBCbFVzU19qc2JELS10Zi03dkcycW13SG1PQVIzT2o?oc=5",
 "f": "Alnavío",
 "d": "2026-11-28T13:59Z",
-"p": 6
+"p": 5
 },
 {
 "t": "Nombres españoles que cambian por completo al viajar a otro país: las confusiones más curiosas",
@@ -117,17 +138,17 @@
 "p": 5
 },
 {
+"t": "Vigo repartirá 2.500 euros en tarjetas regalo a los cortometrajes que mejor plasmen su Navidad: condiciones, categorías y plazos",
+"u": "https://www.telecinco.es/noticias/galicia/20261129/concurso-cortometrajes-90-segundos-navidad-vigo-pontevedra_18_020820689.html",
+"f": "Telecinco",
+"d": "2026-11-29T17:30Z",
+"p": 4
+},
+{
 "t": "Se anuncia cuál es la ilusión óptica del año: ¿las dos ruedas giran a distinta velocidad o a la misma?",
 "u": "https://www.telecinco.es/noticias/curioso/20261129/ilusion-optica-ano-ruedas-giran-distinto-misma-velocidad_18_020807174.html",
 "f": "Telecinco",
 "d": "2026-11-29T06:00Z",
-"p": 4
-},
-{
-"t": "El proyecto malagueño de Laveta y Samuel Párraga: gafas de sol hechas con madera de barrica y aroma a vino que se venden por 250 euros",
-"u": "https://www.telecinco.es/noticias/andalucia/20261128/gafas-sol-madera-barrica-vino-laveta-samuel-parraga_18_020813378.html",
-"f": "Telecinco",
-"d": "2026-11-28T19:00Z",
 "p": 4
 },
 {
@@ -136,6 +157,41 @@
 "f": "elDiario.es",
 "d": "2026-11-27T22:26Z",
 "p": 4
+},
+{
+"t": "El lamento de Jagoba Arrasate y la anécdota de Javier Aguirre con su goleador",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/29/lamento-jagoba-arrasate-anecdota-javier-aguirre-goleador-844217-32.html",
+"f": "Diario de Navarra",
+"d": "2026-11-29T18:51Z",
+"p": 3
+},
+{
+"t": "Dos coincidencias curiosas en una mesa de Eratsun: \"Estamos entretenidos, ya queda menos\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/11/29/dos-coincidencias-curiosas-mesa-eratsun-entretenidos-queda-844198-25.html",
+"f": "Diario de Navarra",
+"d": "2026-11-29T16:10Z",
+"p": 3
+},
+{
+"t": "La anécdota de Márquez con el rey Felipe VI tras su última carrera de MotoGP: \"La patinada se ha salvado\"",
+"u": "https://www.20minutos.es/deportes/deportes_motor/motogp/anecdota-marc-marquez-con-rey-felipe-vi-tras-su-ultima-carrera-motogp-patinada-se-ha-salvado_7067249_0.html",
+"f": "20minutos",
+"d": "2026-11-29T15:58Z",
+"p": 3
+},
+{
+"t": "El curioso \"maniquí\" que se ocultaba en la Antecámara de la tumba de Tutankamón",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjhJSEtEMXV4d3RldU1yN3d4UTdTa3ZPR3pESS0yOHRtT2lGYmM1MkpIQzZmLU0yMUVtT21uUk80ZEM2ZHZzUFFvQ2hyTmZvQS1nWmRlRVpZRVgtbjZjNWtiTmNleVRVV3FOSDdhZ0JaVjRCV05JcGxSekw0WGIzeC12cXhQM0FrOXdSWXJJZTF4N1JVSTdlUEE1UlMzTlNEVEpwd2x5eTcxakNnMHpUWjNlZ3oybnc5aENiN09EenI?oc=5",
+"f": "Historia National Geographic",
+"d": "2026-11-29T15:00Z",
+"p": 3
+},
+{
+"t": "VÍDEONOTICIA 'El universo freudiano de Dalí', la exposición del Museo Thyssen que invita a adentrarse en la mente del genio surrealista",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ0Y0b0RDVHBoeExCVm5uOG9BdHNpSHE3S3JfMVByT2RMbDJmUUdYSlRNdjBYLThWMEFKQXJFSXdRNGhZampkUEdlVGFuc1lVcWRLNS1rcnhZWmxCaVBjbzMxVnc4S2swYloxNXI2cS1zZVQxU2ctTkFEQjhUS3VTR2tIbjRjcUg0UXAzWFNZakFNSTZ0T01JdVFUZXM3UUExLXhWTFBpclg2TEdaQWVmYWVZSVU3d1ZqRlREajZhbnRGbWw0UzFfNXZ5Q1BmQkJZTjl6MG4wQURjM2MtanBYcGZsbDVZYTh1N2Y2cg?oc=5",
+"f": "Aragón Play",
+"d": "2026-11-29T13:44Z",
+"p": 3
 },
 {
 "t": "El curioso valle de ocho kilómetros de diámetro que es un antiguo cráter cuya única salida es el mar",
@@ -166,52 +222,10 @@
 "p": 3
 },
 {
-"t": "Un asalto insólito: Entran a robar en un bar de Castellón tres veces en una misma noche",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGVuYXVmZlVMWHFWMnp1aGM3NUc0RHI0NmVoc2xZek5HaHhld2o3QXdlTFd4WnBRdF9HUjFWRGlxRmV2TjB6N2lRb1ZvZ3Z2QktlU0tZdHpvX1dNYmk0bWNMVzVUcHpZeTZmc3d2UHB4T213S2M1QVdPZElETGh6VG1lU0JJVy0xRE41bzVhVy1ZN193Umx6a0owcUZLMHpETVNmM1BQRE5GUXPSAbABQVVfeXFMTjNxX21kQWNsU19VaGI0UGJTaUJtTUFlcVplZHhwTzZPMHNtR1NkaFRwejZjMlV3Y05HdVRKVldZNmV5bFZqMEJqVHctUXluNnhhSFVBWnF1U3Rpc2Y3dmhEdU0xdTdZMUtubkRKcnhwSVktTkdmSWo5c21sYUgtTVJuTElEcmQ4N01jS0Y5cVkwNUE3WlMwMDJNV0w1a1BFQ0pUQ1Z0czNnNXkxZ0NWdkI?oc=5",
-"f": "El Periódico Mediterráneo",
-"d": "2026-11-28T18:34Z",
-"p": 3
-},
-{
-"t": "Quedar con tus amigos para limpiar la casa: la curiosa costumbre sueca que convierte las tareas domésticas en un plan social",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbDM2bUJMYzFXdm00NDhkbXlNZnh0Nk1TTUk2a1VSS1JfeWhTQWw5ajRVamJINkYxVXJOMkhNMVJxRkpSSGRtcnRGSl9MR2dOOWV3U3I4UlNnTU9aQ25JYXZCWHZ6YjhUUDZua0o2dVZtQ0V0Y3ItNXpPWWRlMkNOU1BUdXl6N3VmYjk3cU0zMUVzVjBYaU1oTnB1dlNYd3Z4TFBKZ05vSWtxaFZ5OW0zLVFQd25KWXlKNEHSAboBQVVfeXFMTmVBSFMwZXBlamVLRFhFQkV1c0ZVUXFoNFVBS21hYnFNdFhyTWFMZjZFSlZneGVpWTA3R1pXamRkTXhacjM3WEJ6VXQ3TTNuQXZtWUNnRHJxUTlxaWVOM2phS2lkYk53dVpJa2ZJNzladVB2aVlob01SVDdmaXBjTTNJMGxKOENCWkVlZlNjc1k3eXR2ZjJZdk9Ic3ZVZnMweDZDQXVpVWdpT3VHZkp6RW13VGtVUEZrUDR3?oc=5",
-"f": "El Periódico",
-"d": "2026-11-28T16:00Z",
-"p": 3
-},
-{
-"t": "Un final surrealista para el último sprint de Marc Márquez",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2R3UGVyT1M5T0dHQ09nQnZTTHRyNzZ5WDktWk5UdWp1dmlkTFN3S2dmZHJ2dTlsX1Y3UjZ1QVkydlFGeTZKeXpJRTRXQ3gxSW8yMXRiQlppQmk1NFlDQTFfSk5XRDdDSGQ0aWZ1ZloyRkktcEpoS09vWXE3NXpGeGt6OERQdEZnc282ckp3T0FKWVFkSTY3b19LYWU1Qkt4TmpWVVZHWGFSZ3FXVG1KYXg5alY?oc=5",
-"f": "Món Esport",
-"d": "2026-11-28T15:09Z",
-"p": 3
-},
-{
-"t": "¿Necesitan abrigo los perros en invierno? Las claves para saber si tu mascota tiene frío",
-"u": "https://www.antena3.com/noticias/sociedad/necesitan-abrigo-perros-invierno-claves-saber-mascota-tiene-frio_202611286b0ae916c0d5c85b96c9b60f.html",
-"f": "Antena 3",
-"d": "2026-11-28T14:45Z",
-"p": 3
-},
-{
-"t": "El surrealista incidente en la última carrera al sprint de Marc Márquez: su moto arde antes del inicio y sufre quemaduras en la pierna",
-"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbkxBRThyTjF6bFpRc3VSbFRjSjlENkQ5Zzh6NThQSXhLTnlZRVhleWFYcXI3Q0hzdWtxMDdiZlY4TXAwZUtXckdpVUIweHJMU0pRNlJ0SUl1Wm9Ra1NrNzRDUFRkLU9VUEZzaF9xNjBhYVN0cHhHeUlRaGlEV1dwdEhSVFl6SDlCZWh3Y21Nc3VnMXdsSjE3UFM2ekF3Nm9QdlRtb1hqT0ZJRG9uSjJLTHJHQUgtbUt6a0xJamZNbWNhYlc1R0JVaTNwOHpNRnhzbW9nZ0Zxd1ZMX1VTNGx4UXBwZ0RaSVRIR1pGX25yWnpnX1Nsc1lSakdYVjJJSE5fdEwteTdqNzk?oc=5",
-"f": "20 Minutos",
-"d": "2026-11-28T14:34Z",
-"p": 3
-},
-{
-"t": "Surrealista: ¡A Marc Márquez se le incendia la moto en la salida de la Sprint!",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0k4SndDMnE2Sm9Lck1hTm1nT1R1TXZ5VWFKSy16cXFvX1o4aVpIRTRlSWg5QnJVcEZqZ01JaVl5ZDlNUDdRVEl2R2lWcEZfa3BYOUlqd3g0bTlHVG5oLWc1TUpPUE5FcmlhSERPUVYwNWlkT0pQa21VNnQtYlVxRmZINUlnUDc1bGt5a2lJZW5CcE1O?oc=5",
-"f": "Motorbike Magazine",
-"d": "2026-11-28T14:22Z",
-"p": 3
-},
-{
-"t": "Fredi Álvarez, el drama de entrenar con doce jugadores y el estado anímico de Bajcetic: \"No daba crédito\"",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVBuLW5FOXZ3azlRMThyTzZ1OXQ2MVlXT1RoN0w2MWRZSmN0eTFYeGtDRW5RRnZEN0NfSmlSUDhqb3llN1ppdkhRc0daSlVKOWtOUFp6UDRWbS1oZm9nWnV0eTNMc3ZDdi1zMEptcFhvaVF2S2JLSGpSTmdHX1VjSFp2Q0p4RlNTOWZ6XzJsWG9sanhZek15QzJjNHFvQzVIT3pFSGpxaFFsUEJTSUNqdk1BeWVzcmdoSzJRUnhmaDlsNmdxWVRxNFNNR0QyOWw5N2fSAdcBQVVfeXFMT0FzUTRMbzhtbDVfaHlzOURjZDJBa2Z4aTlvUVZ1ZzNRNkxnRzdaYXRfei1SeG9UbjJrS3B2ZDJrRHE1Rmg2bUhrOEtXb082d29GdlFFNWhKMS1TTVVWRTVFTjVzTG05aDhpUWZVNDRVa3JyclRELWoyb3FzT1Q3enNxekktYVNBRkxwZTcxbXE5R1lxQ21GdHJsY1E0NFN3U0pQVU9CTHNHcmtDZ0VEejhGLWRrVVd2bkctLUZZNC0xOGNRT0FiOGZsWXRPNmExQTVBd3VyWkU?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-11-28T14:05Z",
+"t": "El proyecto malagueño de Laveta y Samuel Párraga: gafas de sol hechas con madera de barrica y aroma a vino que se venden por 250 euros",
+"u": "https://www.telecinco.es/noticias/andalucia/20261128/gafas-sol-madera-barrica-vino-laveta-samuel-parraga_18_020813378.html",
+"f": "Telecinco",
+"d": "2026-11-28T19:00Z",
 "p": 3
 },
 {
@@ -229,24 +243,59 @@
 "p": 3
 },
 {
-"t": "Malinin establece un nuevo récord mundial en un Programa Corto de patinaje artístico sobre hielo",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmw5OTJsYkN3MDc0S1NRVmFfNGRKU1ZLdUpfVVN4ZUVSQ2xGTGllU053LWdjM2FNVWlXY19zVHEwdWk0el82OVdHNDNRY2J0cTFyRl9hS1pKcndFazZtVDMyNWhrODhXaDdQZDJnb3UzNVBJRGNmRjUzOEFsOTBXVE9iRFZKM1p5SjgzVW1JcTRfeGFsbk1WeGZxMVZHYkRBS3JZbmxRZEFIU1pXbVRmZ1k3eFRheEdYSDQySFpDWk55SXpINTB4Vm5FMDZjM2cxZlN0NHVleXFGUQ?oc=5",
-"f": "Europa Press",
-"d": "2026-11-27T13:49Z",
-"p": 3
+"t": "Un asalto insólito: Entran a robar en un bar de Castellón tres veces en una misma noche",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGVuYXVmZlVMWHFWMnp1aGM3NUc0RHI0NmVoc2xZek5HaHhld2o3QXdlTFd4WnBRdF9HUjFWRGlxRmV2TjB6N2lRb1ZvZ3Z2QktlU0tZdHpvX1dNYmk0bWNMVzVUcHpZeTZmc3d2UHB4T213S2M1QVdPZElETGh6VG1lU0JJVy0xRE41bzVhVy1ZN193Umx6a0owcUZLMHpETVNmM1BQRE5GUXPSAbABQVVfeXFMTjNxX21kQWNsU19VaGI0UGJTaUJtTUFlcVplZHhwTzZPMHNtR1NkaFRwejZjMlV3Y05HdVRKVldZNmV5bFZqMEJqVHctUXluNnhhSFVBWnF1U3Rpc2Y3dmhEdU0xdTdZMUtubkRKcnhwSVktTkdmSWo5c21sYUgtTVJuTElEcmQ4N01jS0Y5cVkwNUE3WlMwMDJNV0w1a1BFQ0pUQ1Z0czNnNXkxZ0NWdkI?oc=5",
+"f": "El Periódico Mediterráneo",
+"d": "2026-11-28T18:34Z",
+"p": 2
+},
+{
+"t": "Quedar con tus amigos para limpiar la casa: la curiosa costumbre sueca que convierte las tareas domésticas en un plan social",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbDM2bUJMYzFXdm00NDhkbXlNZnh0Nk1TTUk2a1VSS1JfeWhTQWw5ajRVamJINkYxVXJOMkhNMVJxRkpSSGRtcnRGSl9MR2dOOWV3U3I4UlNnTU9aQ25JYXZCWHZ6YjhUUDZua0o2dVZtQ0V0Y3ItNXpPWWRlMkNOU1BUdXl6N3VmYjk3cU0zMUVzVjBYaU1oTnB1dlNYd3Z4TFBKZ05vSWtxaFZ5OW0zLVFQd25KWXlKNEHSAboBQVVfeXFMTmVBSFMwZXBlamVLRFhFQkV1c0ZVUXFoNFVBS21hYnFNdFhyTWFMZjZFSlZneGVpWTA3R1pXamRkTXhacjM3WEJ6VXQ3TTNuQXZtWUNnRHJxUTlxaWVOM2phS2lkYk53dVpJa2ZJNzladVB2aVlob01SVDdmaXBjTTNJMGxKOENCWkVlZlNjc1k3eXR2ZjJZdk9Ic3ZVZnMweDZDQXVpVWdpT3VHZkp6RW13VGtVUEZrUDR3?oc=5",
+"f": "El Periódico",
+"d": "2026-11-28T16:00Z",
+"p": 2
+},
+{
+"t": "Un final surrealista para el último sprint de Marc Márquez",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2R3UGVyT1M5T0dHQ09nQnZTTHRyNzZ5WDktWk5UdWp1dmlkTFN3S2dmZHJ2dTlsX1Y3UjZ1QVkydlFGeTZKeXpJRTRXQ3gxSW8yMXRiQlppQmk1NFlDQTFfSk5XRDdDSGQ0aWZ1ZloyRkktcEpoS09vWXE3NXpGeGt6OERQdEZnc282ckp3T0FKWVFkSTY3b19LYWU1Qkt4TmpWVVZHWGFSZ3FXVG1KYXg5alY?oc=5",
+"f": "Món Esport",
+"d": "2026-11-28T15:09Z",
+"p": 2
+},
+{
+"t": "¿Necesitan abrigo los perros en invierno? Las claves para saber si tu mascota tiene frío",
+"u": "https://www.antena3.com/noticias/sociedad/necesitan-abrigo-perros-invierno-claves-saber-mascota-tiene-frio_202611286b0ae916c0d5c85b96c9b60f.html",
+"f": "Antena 3",
+"d": "2026-11-28T14:45Z",
+"p": 2
+},
+{
+"t": "El surrealista incidente en la última carrera al sprint de Marc Márquez: su moto arde antes del inicio y sufre quemaduras en la pierna",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbkxBRThyTjF6bFpRc3VSbFRjSjlENkQ5Zzh6NThQSXhLTnlZRVhleWFYcXI3Q0hzdWtxMDdiZlY4TXAwZUtXckdpVUIweHJMU0pRNlJ0SUl1Wm9Ra1NrNzRDUFRkLU9VUEZzaF9xNjBhYVN0cHhHeUlRaGlEV1dwdEhSVFl6SDlCZWh3Y21Nc3VnMXdsSjE3UFM2ekF3Nm9QdlRtb1hqT0ZJRG9uSjJLTHJHQUgtbUt6a0xJamZNbWNhYlc1R0JVaTNwOHpNRnhzbW9nZ0Zxd1ZMX1VTNGx4UXBwZ0RaSVRIR1pGX25yWnpnX1Nsc1lSakdYVjJJSE5fdEwteTdqNzk?oc=5",
+"f": "20 Minutos",
+"d": "2026-11-28T14:34Z",
+"p": 2
+},
+{
+"t": "Surrealista: ¡A Marc Márquez se le incendia la moto en la salida de la Sprint!",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0k4SndDMnE2Sm9Lck1hTm1nT1R1TXZ5VWFKSy16cXFvX1o4aVpIRTRlSWg5QnJVcEZqZ01JaVl5ZDlNUDdRVEl2R2lWcEZfa3BYOUlqd3g0bTlHVG5oLWc1TUpPUE5FcmlhSERPUVYwNWlkT0pQa21VNnQtYlVxRmZINUlnUDc1bGt5a2lJZW5CcE1O?oc=5",
+"f": "Motorbike Magazine",
+"d": "2026-11-28T14:22Z",
+"p": 2
+},
+{
+"t": "Fredi Álvarez, el drama de entrenar con doce jugadores y el estado anímico de Bajcetic: \"No daba crédito\"",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVBuLW5FOXZ3azlRMThyTzZ1OXQ2MVlXT1RoN0w2MWRZSmN0eTFYeGtDRW5RRnZEN0NfSmlSUDhqb3llN1ppdkhRc0daSlVKOWtOUFp6UDRWbS1oZm9nWnV0eTNMc3ZDdi1zMEptcFhvaVF2S2JLSGpSTmdHX1VjSFp2Q0p4RlNTOWZ6XzJsWG9sanhZek15QzJjNHFvQzVIT3pFSGpxaFFsUEJTSUNqdk1BeWVzcmdoSzJRUnhmaDlsNmdxWVRxNFNNR0QyOWw5N2fSAdcBQVVfeXFMT0FzUTRMbzhtbDVfaHlzOURjZDJBa2Z4aTlvUVZ1ZzNRNkxnRzdaYXRfei1SeG9UbjJrS3B2ZDJrRHE1Rmg2bUhrOEtXb082d29GdlFFNWhKMS1TTVVWRTVFTjVzTG05aDhpUWZVNDRVa3JyclRELWoyb3FzT1Q3enNxekktYVNBRkxwZTcxbXE5R1lxQ21GdHJsY1E0NFN3U0pQVU9CTHNHcmtDZ0VEejhGLWRrVVd2bkctLUZZNC0xOGNRT0FiOGZsWXRPNmExQTVBd3VyWkU?oc=5",
+"f": "Metropolitano.gal",
+"d": "2026-11-28T14:05Z",
+"p": 2
 },
 {
 "t": "El curioso caso de Koné, el extremo vinculado con el Granada CF que renovó con el Ceuta",
 "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnQ3YS1XWU9zMlAxeHV5eHJMcWR6aHFnUTBYNjhwZVVVYXZ0MHRQbmg3WW5IQW5zaS0zN0otUUpOMUw2UVVkSjFaVkUwYXB2S2RhWVJzTU5WWkFNbm5HMFJDTUxXa2JjbEVBRnhJNlNtQUhaQ2RELWNGSDVkQjhXQjhGTjRFano2VFlqMW5zN3RaaG4tdFozUFhUY1NZUjJVWnMzZXREaELSAa4BQVVfeXFMTXFBUFppUno5V2oxNTVFc25sS2tDUkhnRjhHekJvWUoxVTN3RWhlVU9ZaGJEaGNRd3BKNGdScW9oejZMbzBUWmxqVGx1X1NXXzdBaGVWcUQwM3pSN21TdDlJWmtSR0lvYl9GN1hjMl95a0gxNno4X1ZWYXZfN2hQWmItTEM1cUp3dW9tZlNzX2xnSXE0MG5abl93UU1tQng5VHdzenZHUWdHQk1DOFF3?oc=5",
 "f": "Ideal",
 "d": "2026-11-28T11:55Z",
-"p": 2
-},
-{
-"t": "\"Para que las croquetas salgan perfectas, ten cuidado con echar sal por el jamón, que se encarga de soltar su propia grasa y sal\"",
-"u": "https://www.20minutos.es/gastronomia/recetas/alfonsa-cocinera-para-croquetas-salgan-perfectas-cuidado-sal-jamon-soltar-grasa-sal_7052894_0.html",
-"f": "20minutos",
-"d": "2026-11-28T11:00Z",
 "p": 2
 },
 {
@@ -271,10 +320,10 @@
 "p": 2
 },
 {
-"t": "Pérez-Reverte, el Mediterráneo y un curioso repaso a la historia del siglo XX",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaTVNaDRwUzV3a2o4TURsYncyYU9GbjI3ZGIxcWltNW5DcWlIRThSUmhLMGpjSG1VaHRoc2hCMGRwWnkyU3M5bFVQVWdFYmRKb2ZWTVN0SVhNb2oyREZPa052RFJyX0E0cUxOcllPTlJtU2dYc25PZzJNdm96VlRTLVdoMDBHMno0UTJlbXhJT1BCdHcyR3NydjdhUEVxR0RtUURjTzhnRERrOWlDbE1HVzhfR2padjlkLXJtODk4WmwtRlNXWEHSAcsBQVVfeXFMUDhWcGNaT3lsSzZNSmdYMVk2M0tfYk1TTVk2VEJfcDBGLXZGWkRtUXkyYVZlUy04UmM1RHBKblEwdk1SSlN1cjQxM3VkQUZZVTNCUnBsRjNKVDRSYWZod3hFN1ZaUGZ4TVFaVGJ0RmRscE8wQjNEdS1pVWFINjdPQ1c0aWtTYm1yekxEemYzQllENzNGMFp3dW1aWk4yTndvRFVSaU5fZEdwNEpkUXNqZFdtY1NHQWNOcDB5amM3VXVVZlA2UUZmNFlaVUE?oc=5",
-"f": "El Norte de Castilla",
-"d": "2026-11-28T08:42Z",
+"t": "El curioso plan de Russell para la carrera de Qatar: «Intentaré no terminar contra el muro»",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeFBkeTFkYXBZYWxkUHRLZWFsNmdjR1d2cnpBVXM0YkFKRENhenM3Z3ZFZUx4YndWSGpsaHl1RXR0elZaUHU4NV95eF80ZjRYZ2JrLTNoS2FubkI3MHZjQWJ3WUdsMGppaEZQZEltbW9GVjdxU2JfUFZrY0lKUFJYRndQTEh6Z3FGeTdTLTRrTGp2bk41T0hURl9xR3dRa09KZDFoOWFQWG1XVU1RbHgxNEgzZlI?oc=5",
+"f": "TheBestF1.es",
+"d": "2026-11-28T08:00Z",
 "p": 2
 },
 {
@@ -282,13 +331,6 @@
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObi1UeXdiejVYUUx1X0xOU3lER3hpREZzZS0zZEtzTWpqT2tUTjFiYkg4REI3eDdLWVRlNUtfNkFMUV8xczJVUGdlZ0d1YkpRUGY3aFJ4NV9zSkNIb1RBSFpNV2VDaTFUTS1tTkQzZ0VXc2FvQVNEdV9ocjZqLVZPd1NUZDZxanRnMVJ1eXFCc181RnI3YmotNTk3a2Q5REp3TnkxVA?oc=5",
 "f": "Málaga Hoy",
 "d": "2026-11-28T05:44Z",
-"p": 2
-},
-{
-"t": "El estadio del sur de Madrid que llevó al Getafe por toda Europa y que esconde una curiosa historia",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNGdOeDNhbzYySDNHUzN3QkNNcGJzeXRIZzZORHdmZ1NuLTVLZWI3WUlZWFR2Q0RldEJtRWZGeGxHcnc1TmNZaEJvUnhBUm1iaW82Y1ZYLUxaRWI3aU53R1FhTUtaUEdUREpKNnlKSEx3VlJtajV6Szhvc2hTWEVDYW9pZ2V6REZYMnNoZ0YySWhvejBlVFBCNGhtUGVEZmw3eFdMSWNib2xCX0RVRF9tNG42MEdBSnRkUVZPaGJuWHFleDQ?oc=5",
-"f": "Madridinforma",
-"d": "2026-11-27T19:02Z",
 "p": 2
 }
 ]
