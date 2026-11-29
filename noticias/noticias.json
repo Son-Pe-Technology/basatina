@@ -1,5 +1,5 @@
 {
-"t": "2026-11-29T11:07Z",
+"t": "2026-11-29T12:04Z",
 "items": [
 {
 "t": "Pamplona sale a la calle por San Saturnino",
@@ -34,13 +34,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-identifican-tras-dar-positivo-en-drogas-en-un-control-en-tudela-y-acaba-detenida-estaba-buscada-por-un-juzgado-de-madrid/",
 "f": "Pamplona Actual",
 "d": "2026-11-29T09:02Z",
-"c": "Sucesos"
-},
-{
-"t": "Detenida en Tudela una mujer reclamada por un juzgado de Madrid tras dar positivo en drogas en un control",
-"u": "https://www.europapress.es/navarra/noticia-detenida-tudela-mujer-reclamada-juzgado-madrid-dar-positivo-drogas-control-20261129095650.html",
-"f": "Europa Press",
-"d": "2026-11-29T08:56Z",
 "c": "Sucesos"
 },
 {
@@ -191,20 +184,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Aritz Maestre revela su enfoque en mundos cinematográficos en las VI Jornadas de Videojuegos de Navarra",
-"u": "https://pamplonaactual.com/negocios-al-dia/aritz-maestre-profesor-de-creanavarra-comparte-su-vision-sobre-la-creacion-de-mundos-cinematograficos-en-las-vi-jornadas-de-videojuegos-y-creacion-digital-de-navarra/",
-"f": "Pamplona Actual",
-"d": "2026-11-28T18:13Z",
-"c": "Cultura"
-},
-{
-"t": "Mujer de 53 años sufre atropello en la avenida Yerri de Estella y queda herida",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/herida-una-mujer-de-53-anos-tras-sufrir-un-atropello-en-la-avenida-yerri-de-estella/",
-"f": "Pamplona Actual",
-"d": "2026-11-28T18:07Z",
-"c": "Sucesos"
-},
-{
 "t": "Magnesio navarro para recuperar suelos contaminados por mercurio",
 "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/11/28/magnesio-navarro-recuperar-suelos-contaminados-mercurio-dnexclusivo-844115-26.html",
 "f": "Diario de Navarra",
@@ -226,20 +205,6 @@
 "c": "Navarra"
 },
 {
-"t": "Rescatan en Larraun a mujer de 50 años herida durante senderismo en Lardilur",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/rescatan-por-tierra-a-una-mujer-de-50-anos-herida-mientras-hacia-senderismo-en-lardilur-en-larraun/",
-"f": "Pamplona Actual",
-"d": "2026-11-28T15:52Z",
-"c": "Sucesos"
-},
-{
-"t": "Bomberos controlan incendio en campana extractora en la calle Arcadio María Larraona de Pamplona",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/bomberos-sofocan-el-incendio-de-una-campana-extractora-en-la-calle-arcadio-maria-larraona-de-pamplona/",
-"f": "Pamplona Actual",
-"d": "2026-11-28T15:48Z",
-"c": "Sucesos"
-},
-{
 "t": "Evacuados 84 pasajeros de un tren detenido en Aldaba tras detectarse olor a humo en su interior",
 "u": "https://www.europapress.es/navarra/noticia-evacuados-84-pasajeros-tren-detenido-aldaba-20261128142909.html",
 "f": "Europa Press",
@@ -258,13 +223,6 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/28/francia-condecora-primera-vez-historia-agente-policia-foral-844091-15.html",
 "f": "Diario de Navarra",
 "d": "2026-11-28T11:24Z",
-"c": "Sucesos"
-},
-{
-"t": "Dos heridos al caer su coche al río para esquivar una manada de jabalíes en Erro",
-"u": "https://www.europapress.es/navarra/noticia-dos-heridos-caer-coche-rio-esquivar-manada-jabalies-erro-20261128112745.html",
-"f": "Europa Press",
-"d": "2026-11-28T10:27Z",
 "c": "Sucesos"
 },
 {
@@ -406,27 +364,6 @@
 "f": "Navarra Capital",
 "d": "2026-11-27T12:35Z",
 "c": "Navarra"
-},
-{
-"t": "El Plan de Actuación ante Nevadas del Ayuntamiento de Pamplona prevé cuatro niveles de emergencia para garantizar la seguridad y la movilidad en la ciudad",
-"u": "https://www.pamplona.es/actualidad/noticias/el-plan-de-actuacion-ante-nevadas-del-ayuntamiento-de-pamplona-preve-cuatro",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-11-27T11:49Z",
-"c": "Navarra"
-},
-{
-"t": "El nuevo servicio Biziki funcionará con tarifa por tramos tanto para los abonos, anual o mensual, como para el sistema de pago por uso",
-"u": "https://www.pamplona.es/actualidad/noticias/el-nuevo-servicio-biziki-funcionara-con-tarifa-por-tramos-tanto-para-los-abonos",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-11-27T11:47Z",
-"c": "Navarra"
-},
-{
-"t": "Abiertas las candidaturas para el Premio “Documental Eurorregional”, dotado con 6.000 euros",
-"u": "https://navarracapital.es/abiertas-las-candidaturas-para-el-premio-documental-eurorregional-dotado-con-6-000-euros/",
-"f": "Navarra Capital",
-"d": "2026-11-27T11:32Z",
-"c": "Economía"
 }
 ]
 }
