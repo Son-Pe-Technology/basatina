@@ -594,6 +594,40 @@ public class MainActivity extends Activity {
        AndroidVoz.pantalla(true/false) mantiene la pantalla encendida mientras se navega. */
     private android.speech.tts.TextToSpeech tts;
     private boolean ttsOk = false;
+    /* 29 nov. 2026, Pedro: que la voz del GPS se oiga por los altavoces del coche y no se pise con Spotify.
+       1. La voz se marca como «voz de navegación» (USAGE_ASSISTANCE_NAVIGATION_GUIDANCE): Android y el coche
+          (por Bluetooth) la tratan como las indicaciones de Google Maps.
+       2. Antes de hablar se pide el «foco de audio» de forma pasajera y permitiendo bajar el volumen
+          (AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK): Spotify u otra música baja mientras habla y se devuelve al terminar. */
+    private android.media.AudioManager am;
+    private android.media.AudioFocusRequest foco;   // Android 8+
+    private final android.media.AudioManager.OnAudioFocusChangeListener focoL = f -> {};
+    private void pideFoco() {
+        if (am == null) am = (android.media.AudioManager) getSystemService(AUDIO_SERVICE);
+        if (am == null) return;
+        if (android.os.Build.VERSION.SDK_INT >= 26) {
+            if (foco == null) foco = new android.media.AudioFocusRequest.Builder(android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK)
+                    .setAudioAttributes(attrsVoz()).setOnAudioFocusChangeListener(focoL).build();
+            am.requestAudioFocus(foco);
+        } else {
+            am.requestAudioFocus(focoL, android.media.AudioManager.STREAM_MUSIC, android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK);
+        }
+    }
+    private void sueltaFoco() {
+        if (am == null) return;
+        if (android.os.Build.VERSION.SDK_INT >= 26) { if (foco != null) am.abandonAudioFocusRequest(foco); }
+        else am.abandonAudioFocus(focoL);
+    }
+    private android.media.AudioAttributes attrsVoz() {
+        return new android.media.AudioAttributes.Builder()
+                .setUsage(android.media.AudioAttributes.USAGE_ASSISTANCE_NAVIGATION_GUIDANCE)
+                .setContentType(android.media.AudioAttributes.CONTENT_TYPE_SPEECH).build();
+    }
+    private void dice(String t) {
+        pideFoco();
+        tts.speak(t, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "gps");
+    }
+
     public class Voz {
         @JavascriptInterface
         public void habla(final String t) {
@@ -602,11 +636,21 @@ public class MainActivity extends Activity {
                 if (tts == null) {
                     tts = new android.speech.tts.TextToSpeech(MainActivity.this, st -> {
                         ttsOk = st == android.speech.tts.TextToSpeech.SUCCESS;
-                        if (ttsOk) { tts.setLanguage(new java.util.Locale("es", "ES")); tts.speak(t, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "gps"); }
+                        if (!ttsOk) return;
+                        tts.setLanguage(new java.util.Locale("es", "ES"));
+                        tts.setAudioAttributes(attrsVoz());
+                        // al terminar (o si falla), la música vuelve a su volumen
+                        tts.setOnUtteranceProgressListener(new android.speech.tts.UtteranceProgressListener() {
+                            @Override public void onStart(String id) {}
+                            @Override public void onDone(String id) { if (tts == null || !tts.isSpeaking()) sueltaFoco(); }
+                            @Override public void onError(String id) { sueltaFoco(); }
+                            @Override public void onStop(String id, boolean interrumpido) { if (tts == null || !tts.isSpeaking()) sueltaFoco(); }
+                        });
+                        dice(t);
                     });
                     return;
                 }
-                if (ttsOk) tts.speak(t, android.speech.tts.TextToSpeech.QUEUE_FLUSH, null, "gps");
+                if (ttsOk) dice(t);
             });
         }
         @JavascriptInterface
@@ -621,6 +665,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onDestroy() {
         if (tts != null) { tts.stop(); tts.shutdown(); tts = null; }
+        sueltaFoco();
         super.onDestroy();
     }
 }
