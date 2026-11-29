@@ -1,14 +1,7 @@
 {
-"t": "2026-11-28T20:09Z",
-"turno": "2026-11-28-n",
+"t": "2026-11-29T07:38Z",
+"turno": "2026-11-29-m",
 "dest": [
-{
-"k": "2026-11-25-m",
-"t": "El vídeo viral que prueba que en un bar de Vitoria \"te sale más caro el azúcar si eres árabe\": \"No tengo nada en contra de ellos, pero les cobramos 10 céntimos más\"",
-"u": "https://www.telecinco.es/noticias/euskadi/20261125/bar-vitoria-racismo-arabes-recargo-azucar-video-viral_18_020797858.html",
-"f": "Telecinco",
-"d": "2026-11-25T04:30Z"
-},
 {
 "k": "2026-11-25-t",
 "t": "Wilco actuará en INSÓLITO el 16 de junio con su gira ‘WilcoWorld Tour 2027’",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXRra1BYNkRUTFJyRGg3SXRyS2hDajI3alN5cTVfV1lmcGEtU3ZDZlo3Q2dXS0tUczRTejJCeFFKMzNHTmFXZDBsUDVfaDJwdXZxUVZfZ0Z1ekV3ZUdQTk1EY2c2UFd1M25zYmZsNDNqd2pOeUowYTBGcnBoalVxYWlRNWs4TVpMTGxtWFhiU1cwdk8xRUg0dXJZVWQwVEZGMHBCbFVzU19qc2JELS10Zi03dkcycW13SG1PQVIzT2o?oc=5",
 "f": "Alnavío",
 "d": "2026-11-28T13:59Z"
+},
+{
+"k": "2026-11-29-m",
+"t": "Nombres españoles que cambian por completo al viajar a otro país: las confusiones más curiosas",
+"u": "https://www.telecinco.es/noticias/curioso/20261128/nombres-espanoles-cambian-viajar-otro-pais-confusiones-curiosas_18_020611596.html",
+"f": "Telecinco",
+"d": "2026-11-28T09:00Z"
 }
 ],
 "items": [
@@ -103,13 +103,6 @@
 "p": 6
 },
 {
-"t": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real",
-"u": "https://www.eldiario.es/tecnologia/ia-ia-campana-desata-avalancha-memes-silencia-impacto-real_1_13695902.html",
-"f": "elDiario.es",
-"d": "2026-11-27T22:26Z",
-"p": 5
-},
-{
 "t": "El pequeño pueblo de Zaragoza con un curioso récord Guinness: 29 habitantes y un reconocimiento mundial",
 "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb1VDXzlCX3ozSGl4aHhfVk1fREdzY2EzQ25IWUowMW9YVlRrdW9wb3NSTDBkRURYRW1CVURSM2NtZ3dNSlM2dnJFeFoyd21DeURJZ3VsMkh3cnY5cDdkMnAzNUtLZ1FqblNKSklMSnpzWk1LOVBQRjlnLU53dEdzSEFoVXpNTjFsYkZMZkZxMUdzV1k3dk9TYzJOUUtjYU9VNXRFZXBHMk5nTmZodVlMUllISW13OUpIZVJWTEZyOGZ4TEVpZ0phUnZoaTVfamJIX1M3ZzRhMGpaZXIwYTJScHc1TTdveDdwWk5v0gHwAUFVX3lxTE9PWXVMOUItUi1ESHV0LS1DUl94M0JPaEVBejZlY1pHYVF6MlktQ2VoVzFYbk14UVdYTVY3Y0p3YjI5ZG5RVEhkR3ZFbWRGbmo3aU0xbXFLdHZnajVqc1dieGZvaHVyODNZNFN1dzJoYUNCeHZpdnh4bkh6RGVCakMxa0tuVjMxNnp5LVBUbWRRbkY4Y1c0aWxTOVBlSkY2MHg2eFdBMS1sRHV3NFhvTG1KaXpGcWRPSTRLSjNscF9JVmw2VXpQUDc1a2RnUDFlaEtoU3hNcGViWXluWjBJT2dnNVZ0b20wSURIN19vdjFtYg?oc=5",
 "f": "Heraldo de Aragón",
@@ -117,11 +110,11 @@
 "p": 5
 },
 {
-"t": "Del récord Guinness de Aitana Bonmatí a la memoria de Almudena Grandes: la agenda semanal de 'Las Top 100'",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN3l1UmstQXRRZTN4UmhEdDVWUmRDenRfN1VyaEJhUlpKaWo4dEpnRWMtLUVZQk5BemRQUFV0OVNRalhCNF83TWlNcjlCQ01vN1ZWT1lnZWhDdHBNZlNXMkprVVlwd0RRbUFXcEk0LURJbjlRLUxmak1qaUFpdWtvZU5WbTBmb0RqOThfRVNOVTE1RHZHZHZTMUtneGtxUWtvcnRkV0xzbU9RQl9QZGo0alZ6QlZIajVFd1VPQmI2STVlMHNOVzBRbHMxY3lSZnprdEpISzg0cldCSHpxRmxn0gHkAUFVX3lxTE5SUUlKeGxMUXBWaWZVY0JzQVVrVVZtVFlQS0tYVjN2eG9rcjk0QTlPcTlCdXY4NS1qQnd3WUotcThfRWh0ZTdKOWoyUV9GWm5tTTZXVHh0dVNITFhjSkV6V2dwSkd0V0FrUmNTODZJMWNtN0xRbWlOdG9MRGZrYmxJbE80aUlFeU0yai1iRkFiSEpqcGJkS28zVGQxdzNJRDJNUnpnS1JCLWJZSTdmdVRLNDZGczlKUXZfV0ZnNG1jellJcUktRTdUXzc5QjF3ZlRFT1NsMVBvcjlNemhDTTA5S0pJUg?oc=5",
-"f": "El Español",
-"d": "2026-11-26T06:50Z",
-"p": 5
+"t": "Se anuncia cuál es la ilusión óptica del año: ¿las dos ruedas giran a distinta velocidad o a la misma?",
+"u": "https://www.telecinco.es/noticias/curioso/20261129/ilusion-optica-ano-ruedas-giran-distinto-misma-velocidad_18_020807174.html",
+"f": "Telecinco",
+"d": "2026-11-29T06:00Z",
+"p": 4
 },
 {
 "t": "El proyecto malagueño de Laveta y Samuel Párraga: gafas de sol hechas con madera de barrica y aroma a vino que se venden por 250 euros",
@@ -129,6 +122,27 @@
 "f": "Telecinco",
 "d": "2026-11-28T19:00Z",
 "p": 4
+},
+{
+"t": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real",
+"u": "https://www.eldiario.es/tecnologia/ia-ia-campana-desata-avalancha-memes-silencia-impacto-real_1_13695902.html",
+"f": "elDiario.es",
+"d": "2026-11-27T22:26Z",
+"p": 4
+},
+{
+"t": "El pueblo de Catalunya con un nombre muy curioso que esconde una historia fascinante",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUlJMzlGMjhlbmRMUEJoamhxZmFpaTlOQ2VLSnpkRFhGYzdzYTVScWdNd2xwZDU2NWVxSTdvWTNrLXFmSzRFakEwTUlXRnJkQzlHNFJOWHhEcFR3dzdfTlA0akYwSks5dHFlcFJ6aks2bFE1dlFBTlFaWktnbVI3Z3ZTdEplYng4RGFSX0J4Qi10UmgtWmVOcGRWSXN1Mk5sdW45dURfelc5Z0dyQ2FBSlJrb3UxYzFyY2Rmd3cza1U?oc=5",
+"f": "El Nacional.cat",
+"d": "2026-11-29T04:30Z",
+"p": 3
+},
+{
+"t": "El precioso refugio de montaña de Iñigo Errejón que está a dos horas de Madrid y que tiene un curioso nombre",
+"u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT3JIcnNnVXd3T01lWXpNVFgzazBTYjNERVh6MmY4ZmxLRV9zODRfdld3dFhKZTlqa3Z2RGkwc3BVYjI3bWJfWkVUaDhSRTkzU0VJbE1qT0JvbktRZWM3M1hEQ2hwWUhLMUxvVzBjLXhJT00yQ0daRW9MOFIwamVvZC1ybnNwZ2EwelRjRVdhVTFTakh1eTV1clo5Z0tqU1BoR09rNzZSbjFqUzFycGMwdDd6aVhicGh5MFd0czNjNWNMOW9qZ0VZQ2FucG0zVHgxcnR6aXoyWWc2Nno3dVdRc09IamQ4TVFtajhJQlliREgwd9IB8gFBVV95cUxOT3JIcnNnVXd3T01lWXpNVFgzazBTYjNERVh6MmY4ZmxLRV9zODRfdld3dFhKZTlqa3Z2RGkwc3BVYjI3bWJfWkVUaDhSRTkzU0VJbE1qT0JvbktRZWM3M1hEQ2hwWUhLMUxvVzBjLXhJT00yQ0daRW9MOFIwamVvZC1ybnNwZ2EwelRjRVdhVTFTakh1eTV1clo5Z0tqU1BoR09rNzZSbjFqUzFycGMwdDd6aVhicGh5MFd0czNjNWNMOW9qZ0VZQ2FucG0zVHgxcnR6aXoyWWc2Nno3dVdRc09IamQ4TVFtajhJQlliREgwdw?oc=5",
+"f": "Heraldo de Aragón",
+"d": "2026-11-29T04:00Z",
+"p": 3
 },
 {
 "t": "La surrealista escena en un partido de fútbol: un hincha invade el terreno de juego montado en un patinete",
@@ -243,13 +257,6 @@
 "p": 3
 },
 {
-"t": "Brazdeikis: \"La ACB es extremadamente competitiva, es divertida\"",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObi1UeXdiejVYUUx1X0xOU3lER3hpREZzZS0zZEtzTWpqT2tUTjFiYkg4REI3eDdLWVRlNUtfNkFMUV8xczJVUGdlZ0d1YkpRUGY3aFJ4NV9zSkNIb1RBSFpNV2VDaTFUTS1tTkQzZ0VXc2FvQVNEdV9ocjZqLVZPd1NUZDZxanRnMVJ1eXFCc181RnI3YmotNTk3a2Q5REp3TnkxVA?oc=5",
-"f": "Málaga Hoy",
-"d": "2026-11-28T05:44Z",
-"p": 3
-},
-{
 "t": "\"Einstein suspendía Matemáticas\": un bulo que lleva décadas circulando pese a estar desmentido por la historia",
 "u": "https://www.telecinco.es/noticias/curioso/20261127/einstein-suspendia-matematicas-origen-bulo-historico_18_020611548.html",
 "f": "Telecinco",
@@ -271,6 +278,13 @@
 "p": 3
 },
 {
+"t": "Brazdeikis: \"La ACB es extremadamente competitiva, es divertida\"",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObi1UeXdiejVYUUx1X0xOU3lER3hpREZzZS0zZEtzTWpqT2tUTjFiYkg4REI3eDdLWVRlNUtfNkFMUV8xczJVUGdlZ0d1YkpRUGY3aFJ4NV9zSkNIb1RBSFpNV2VDaTFUTS1tTkQzZ0VXc2FvQVNEdV9ocjZqLVZPd1NUZDZxanRnMVJ1eXFCc181RnI3YmotNTk3a2Q5REp3TnkxVA?oc=5",
+"f": "Málaga Hoy",
+"d": "2026-11-28T05:44Z",
+"p": 2
+},
+{
 "t": "El estadio del sur de Madrid que llevó al Getafe por toda Europa y que esconde una curiosa historia",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNGdOeDNhbzYySDNHUzN3QkNNcGJzeXRIZzZORHdmZ1NuLTVLZWI3WUlZWFR2Q0RldEJtRWZGeGxHcnc1TmNZaEJvUnhBUm1iaW82Y1ZYLUxaRWI3aU53R1FhTUtaUEdUREpKNnlKSEx3VlJtajV6Szhvc2hTWEVDYW9pZ2V6REZYMnNoZ0YySWhvejBlVFBCNGhtUGVEZmw3eFdMSWNib2xCX0RVRF9tNG42MEdBSnRkUVZPaGJuWHFleDQ?oc=5",
 "f": "Madridinforma",
@@ -286,30 +300,9 @@
 },
 {
 "t": "De George Washington a 'Matrix': las referencias culturales del insólito atuendo de Ada Colau en el debate",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVjF6bDlyNUFRb1NFdThHekhmdFRiNGFxWmk3LWhpeXptcmNhRzd2UWRLNmlxLUc2S2oycGxuM25YY25WRjNFSjJoQ3JTYjBHR0FIWjJIcDhmRDZRTGVoQWd2UnZXTTFmdnIyVGlEVTNNQU5SRmJQZ2wxNklfLXhyM1FjZGRzdEw4eTV6SHpQTEt0YVI1RGdzbnQzV3FYaU9OZ2h0TnhoN29YLVc5N0xZSUJkYnhUNmNvU2h0V09hcEk2M0FTSXhpWDVhaWt6NGxj0gHWAUFVX3lxTE02MFM4RXR3ekQ2ODh0ZmNXODE2MU11bmdUMjdmWTFoLUFiN0JMcGNWcFRkRHNhbnlTYlg0czJDZVdKU1NsaXFtSWhSLXp2YmFGLXVYNm53MlllR3c2VHBiaUd2alNHYk5WUXhQTEtzOEtISzZZV1pNQlMtNkdjZWxQV0tNTTZLV0FGZG43Qzl6aGt5VGxMUFprTFQyWFpjV29yZ01qSXlRYVN6bUtXRnBDdVV5Z2VEeXdXdC1hQUJURFVrTmZKMWtLN0gzTEdOSXM2azk3b3c?oc=5",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNjBTOEV0d3pENjg4dGZjVzgxNjFNdW5nVDI3ZlkxaC1BYjdCTHBjVnBUZERzYW55U2JYNHMyQ2VXSlNTbGlxbUloUi16dmJhRi11WDZudzJZZUd3NlRwYmlHdmpTR2JOVlF4UExLczhLSEs2WVdaTUJTLTZHY2VsUFdLTU02S1dBRmRuN0M5emhreVRsTFBaa0xUMlhaY1dvcmdNakl5UWFTem1LV0ZwQ3VVeWdlRHl3V3QtYUFCVERVa05mSjFrSzdIM0xHTklzNms5N2930gHWAUFVX3lxTE02MFM4RXR3ekQ2ODh0ZmNXODE2MU11bmdUMjdmWTFoLUFiN0JMcGNWcFRkRHNhbnlTYlg0czJDZVdKU1NsaXFtSWhSLXp2YmFGLXVYNm53MlllR3c2VHBiaUd2alNHYk5WUXhQTEtzOEtISzZZV1pNQlMtNkdjZWxQV0tNTTZLV0FGZG43Qzl6aGt5VGxMUFprTFQyWFpjV29yZ01qSXlRYVN6bUtXRnBDdVV5Z2VEeXdXdC1hQUJURFVrTmZKMWtLN0gzTEdOSXM2azk3b3c?oc=5",
 "f": "El Debate",
 "d": "2026-11-27T11:04Z",
-"p": 2
-},
-{
-"t": "El surrealista motivo por el que los Mossos tuvieron que desalojar una estación de tren en Barcelona",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVlp0R1owbnVzd0o1SUV0dHhIRTVmZXlpLXNKc3h3cE81QVdYcThjWHRpQWtoUHZOSjZEUnVvRWluVWZ6T0NraXRlYXNyejZ4M0VabklaSUVQYzdRMUU3TU1QR0VEdmloRFZRbFZfZkdPb0ZSdHN3aUx0MFMxMWlaeFRIWEJRQWVIVWhoNFdBTlZHNmJfelQxZEZnTmJJRUdaM3l5c1R0NTVSeWtmeHhtRkFUT3c3WDFXLVJJY0RzQkxvLThMNXFEZHJLMEdtOFRmcHhHSDhTRC1MZHNVdFdRWHpNTFEzd0ZlRXg0S9IB8gFBVV95cUxOcHd6UFFsa1hrMW1yYWNvbGlVLWZUeGs0V1FCX0xSTW9aTHlsNV9mZXc4RWEwcGltYnA4cUZrb3g4Y2hyUHRDc0hDZkc2ZXVtY3JwTE1sMEV1ZVpZTl9SMHc0LW01Qk1XQUlkSHRQZm1ZZTJNblB3TVRTUEI1NTdjZjFaREF3ZUFYQ1FaTWdERFhySnRzWGNlUkJ6Rkk4Q2pQdVJiaWhIUlc3UXc0bkhLZmw0OTFuQUhpdlhXMVhBVEtJZ0JweE1JWEhuYTZaQWt0VGVKT08tOVFuNGNYcThoVUxJaEo5S1Z2ODM0LXVaV2JCUQ?oc=5",
-"f": "Cadena 100",
-"d": "2026-11-27T07:35Z",
-"p": 2
-},
-{
-"t": "El curioso cartel que ha aparecido en un pueblo de Burgos",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemZIRDVRcVJkaUhMd3V1eGx6YWNOb1p5UUZ5ZG95MDJ2a3JpS2JjUU00eFk1cU9wUnJUN2hUTzY2MlF5amJTRVl5czg1N09TSmRfOGdsWS1hVTRLT0otNU9BNklRd0FVWmhmWHZkdi1MN0hDQ1RQWFE2Ry1wRk1FNG9IUlE2OGItRUxDYkUwZHpKSTVNV25xN21SRkNKZWR3ZmfSAacBQVVfeXFMTUc1Ri1zOWVBdGtyLUtyN3RCQXRSN0JFbVUxTDAzNF9xcENwNVZScllPeXRScFZhcFRocVo1VlJpZzk4MDJrN0Fza1BJQURMQlVlZnlSTjlRMnNGUnhvVllPbGs3Y0pjWEQ1NVVjMWxKLURUMEVNTXNvZ05RSWJtd1Y5ZkZSVGl2ekV4QUowMzZ2LU5IX0ZEZ1JsQVBvVTQ4S0ZJTTBXWTQ?oc=5",
-"f": "BURGOSconecta",
-"d": "2026-11-27T07:01Z",
-"p": 2
-},
-{
-"t": "Tarantino, Fincher y Brad Pitt decepcionan con una secuela tan divertida como irregular",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsMTd2R0dXZGNiamtYSjBPYXVGWDkzcTJWcXlXN09hODJiWDVWRXlKZGhxbVQtU3lSWW5lZ2pmVVZ6bXgzLXkwZG5GcGdJYVdyMlJKTQ?oc=5",
-"f": "Cadena SER",
-"d": "2026-11-27T06:29Z",
 "p": 2
 }
 ]
