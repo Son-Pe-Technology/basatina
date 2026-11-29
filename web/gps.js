@@ -12,8 +12,9 @@
    4. «Empezar»: pantalla completa que te sigue, con la próxima maniobra en grande, distancia, velocidad,
       km y hora de llegada. Avisa con pitido y vibración, y con voz si el móvil sabe hablar (la APK
       siguiente trae AndroidVoz). Si te sales más de 50 m, recalcula sola. Aviso de radar a 600 m.
+   5. Vista de cruce (29 nov. 2026): antes de una salida o cruce, cartel azul y carriles buenos (ver «VISTA DE CRUCE»).
    Límites: solo con la app abierta y la pantalla encendida (se pide que no se apague); sin tráfico en
-   tiempo real ni carriles. Para eso está el botón «Abrir en Google Maps».
+   tiempo real. Para eso está el botón «Abrir en Google Maps».
    ===================================================================== */
 (function(){
 if(typeof svSec!=='function'||typeof NavMap!=='function')return;
@@ -191,6 +192,7 @@ const css=document.createElement('style');css.textContent=`
 #gpsNav .gnML{position:absolute;inset:0;display:none}#gpsNav .gnMapa.ml .gnML{display:block}#gpsNav .gnMapa.ml .gnPl{display:none}
 #gpsNav .gnMapa.ml.v3d{perspective:none;background:none}#gpsNav .gnMapa.ml .gnYo{display:block}#gpsNav .gnMapa.ml:not(.v3d) .gnYo{top:50%}
 #gpsNav .gnYo svg{transform-origin:28px 34px}#gpsNav.noche .gnML canvas{filter:none}
+#gpsNav .gnCruce{display:none;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.85)}
 #gpsNav .gnAtr{position:absolute;right:8px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:3;font-size:9px;color:#333;background:rgba(255,255,255,.6);padding:1px 5px;border-radius:6px;display:none}
 #gpsNav .gnMapa.ml .gnAtr{display:block}`;
 document.head.appendChild(css);
@@ -218,7 +220,7 @@ try{ICK.gps='compass';ICC.gps='#2e7d32';}catch(e){}try{BNK.gps='i-mapa';BNF.gps=
 
 const nav=document.createElement('div');nav.id='gpsNav';nav.innerHTML=`
 <div class="gnArr"><div class="gnTop"><div class="gnFl" id="gnFl"></div><div style="flex:1;min-width:0"><div class="gnD" id="gnD">—</div><div class="gnT" id="gnT">Buscando tu posición…</div></div></div>
-<div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div></div>
+<div class="gnCruce" id="gnCruce"></div><div class="gnSig" id="gnSig"></div><div class="gnRad" id="gnRad"></div></div>
 <div class="gnMapa" id="gnMapa"><div class="gnML" id="gnML"></div><div class="gnAtr">© OpenStreetMap · Protomaps</div><div class="gnPl" id="gnPl"><canvas id="gpsNM" data-dpr="1.25"></canvas></div><div class="gnYo"><svg id="gnYoS" width="56" height="66" viewBox="0 0 56 66"><defs><linearGradient id="gnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3ff"/><stop offset="1" stop-color="#1259b8"/></linearGradient></defs><ellipse cx="28" cy="60" rx="15" ry="4.5" fill="rgba(0,0,0,.28)"/><path d="M28 5 50 55 28 43 6 55Z" fill="url(#gnG)" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/></svg></div><button class="gnVista" id="gnVista" type="button"></button><button class="gnSat" id="gnSat" type="button"></button><button class="gnCen" id="gnCen" type="button" aria-label="Centrar">🎯</button><div class="gnMsg" id="gnMsg"></div><div class="gnCalle" id="gnCalle"></div></div>
 <div class="gnBot"><div class="gnVel" id="gnVel">0<small>km/h</small></div><div class="gnEta"><b id="gnEta">—</b><div id="gnRest">—</div></div>
 <button type="button" id="gnVoz" aria-label="Voz">🔊</button><button type="button" class="gnFin" id="gnFin">Salir</button></div>`;
@@ -287,9 +289,61 @@ async function deCasa(base,desde,hasta){
   finally{clearTimeout(t);}
   const L=j&&j.trip&&j.trip.legs&&j.trip.legs[0];if(!L||!L.shape)throw new Error('sin ruta');
   const P=poly6(L.shape),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));
-  const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia(m.street_names&&m.street_names.length?m.street_names:(m.begin_street_names||[])),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000}));
+  const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia(m.street_names&&m.street_names.length?m.street_names:(m.begin_street_names||[])),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000,cartel:cartel(m.sign)}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
-  const sm=j.trip.summary||{};return {P,C,S,km:sm.length?sm.length*1000:C[C.length-1],seg:sm.time||0,de:'casa'};}
+  const sm=j.trip.summary||{},r={P,C,S,km:sm.length?sm.length*1000:C[C.length-1],seg:sm.time||0,de:'casa',L:[]};
+  if(MODO==='coche')carriles(base,q,r);   // los carriles llegan aparte y sin hacer esperar (si no llegan, solo sale el cartel)
+  return r;}
+
+/* 🛣️ VISTA DE CRUCE (29 nov. 2026, Pedro: «¿se podría hacer una vista así en el GPS?», como la de Garmin).
+   No es una foto: se dibuja con los datos de OpenStreetMap que ya tiene el Valhalla de la Raspberry.
+   - Cartel: Valhalla da en cada maniobra «sign» → número de salida (junction:ref), carretera (destination:ref)
+     y destinos (destination). Sale en un cartel azul, como los de las autovías.
+   - Carriles: solo vienen en la respuesta «formato OSRM» de Valhalla (turn:lanes de OSM), así que se pide
+     una segunda vez en ese formato y se apunta en qué metro de la ruta está cada cruce con carriles.
+   Si no hay datos, no se inventa nada: sin carriles sale solo el cartel; sin cartel ni carriles, la flecha
+   de siempre. Con HeiGIT (la reserva) no hay vista de cruce porque no da estos datos. */
+function cartel(sg){if(!sg)return null;
+  const t=a=>(a||[]).map(e=>String(e&&e.text||'').trim()).filter(Boolean),uno=a=>[...new Set(a)];
+  const num=t(sg.exit_number_elements)[0]||'',ref=uno(t(sg.exit_branch_elements)).slice(0,2),
+    hacia=uno(t(sg.exit_toward_elements).concat(t(sg.exit_name_elements)).flatMap(x=>x.split(/\s*;\s*/))).slice(0,3);
+  return num||ref.length||hacia.length?{num,ref,hacia}:null;}
+async function carriles(base,q,r){
+  const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),8000);
+  try{const qo=Object.assign({},q,{format:'osrm'});
+    const j=await pide(base+'/route',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(qo),signal:ctl&&ctl.signal},base+'/route?json='+encodeURIComponent(JSON.stringify(qo)));
+    const St=(j&&j.routes&&j.routes[0]&&j.routes[0].legs||[]).flatMap(l=>l.steps||[]);
+    St.forEach(s=>(s.intersections||[]).forEach(x=>{const ln=x.lanes;if(!ln||ln.length<2||ln.length>8||!x.location)return;
+      const [d,at]=enRuta([x.location[1],x.location[0]],r);if(d<30)r.L.push({at,ln});}));
+    r.L.sort((a,b)=>a.at-b.at);}
+  catch(e){console.log('carriles',e&&e.message);}finally{clearTimeout(t);}}
+// los carriles que tocan a una maniobra: el cruce con carriles más cercano, desde 80 m antes hasta 25 m después
+function carrilesDe(s){if(!R||!R.L||!R.L.length||!s)return null;let m=null,b=1e9;
+  R.L.forEach(x=>{const d=x.at-s.at;if(d>-80&&d<25&&Math.abs(d)<b){b=Math.abs(d);m=x.ln;}});
+  return m&&m.some(l=>l.valid||l.active)&&!m.every(l=>l.valid||l.active)?m:null;}   // si valen todos los carriles, no aporta nada
+// indicación de OSRM → tipo de flecha de la pantalla
+const IND={'straight':6,'right':1,'sharp right':3,'slight right':5,'left':0,'sharp left':2,'slight left':4,'uturn':9,'merge to left':4,'merge to right':5};
+const corta=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
+function vistaCruce(s,ln,falta,noche){const cs=s.cartel,Lc=cs?(cs.hacia.length?cs.hacia:(s.nom?[s.nom]:[])):[],hc=34+Lc.length*24,
+    W=360,hz=cs?Math.max(60,8+hc+12):60,H=hz+130,bl=24,br=336,tl=152,tr=208;   // el horizonte baja si el cartel es alto, para que no tape la carretera
+  const xa=(f,y)=>{const k=(y-hz)/(H-hz);return (tl+(tr-tl)*f)*(1-k)+(bl+(br-bl)*f)*k;};
+  let g=`<rect width="${W}" height="${hz}" fill="${noche?'#152a40':'#8fc3ec'}"/><rect y="${hz}" width="${W}" height="${H-hz}" fill="${noche?'#2f3d33':'#7a9a5a'}"/>`+
+    `<polygon points="${bl},${H} ${br},${H} ${tr},${hz} ${tl},${hz}" fill="${noche?'#3a3f44':'#55595c'}"/>`;
+  const n=ln?ln.length:2;
+  if(ln)ln.forEach((l,i)=>{if(!(l.valid||l.active))return;const a=i/n,b=(i+1)/n;
+    g+=`<polygon points="${xa(a,H)},${H} ${xa(b,H)},${H} ${xa(b,hz)},${hz} ${xa(a,hz)},${hz}" fill="#e040c8" opacity=".55"/>`;});
+  for(let i=0;i<=n;i++){const f=i/n,borde=i===0||i===n;g+=`<line x1="${xa(f,H)}" y1="${H}" x2="${xa(f,hz)}" y2="${hz}" stroke="#fff" stroke-width="${borde?3:2.5}"${borde?'':' stroke-dasharray="14 12"'}/>`;}
+  if(ln)ln.forEach((l,i)=>{const ok=l.valid||l.active,ind=ok&&l.valid_indication?l.valid_indication:(l.indications||['straight'])[0],y=H-44,c=xa((i+.5)/n,y+20),z=Math.min(40,(br-bl)/n*.7);
+    g+=flecha(IND[ind]!=null?IND[ind]:6).replace('<svg ',`<svg x="${c-z/2}" y="${y+(40-z)/2}" width="${z}" height="${z}" opacity="${ok?1:.45}" `);});
+  else{const der=[1,3,5,11,13].includes(s.tipo),izq=[0,2,4,12].includes(s.tipo);   // sin carriles: flecha grande hacia el lado de la maniobra, sin pintar carriles
+    if(der||izq){const sx=izq?-1:1,c=W/2;g+=`<path d="M${c-18} ${H} L${c+18} ${H} L${c+sx*70} ${hz+40} L${c+sx*92} ${hz+48} L${c+sx*100} ${hz+16} L${c+sx*62} ${hz+22} L${c+sx*74} ${hz+30} Z" fill="#e040c8" opacity=".9"/>`;}}
+  if(cs){const L=Lc;
+    g+=`<rect x="10" y="8" width="260" height="${hc}" rx="7" fill="#1f5fbf" stroke="#fff" stroke-width="3"/>`;
+    let x=20;if(cs.num){const w=22+cs.num.length*9;g+=`<rect x="10" y="8" width="${w}" height="24" rx="5" fill="#fff"/><text x="${10+w/2}" y="25" text-anchor="middle" font-size="14" font-weight="900" fill="#1f5fbf">${X(cs.num)}</text>`;x=10+w+8;}
+    cs.ref.forEach(rf=>{const w=14+rf.length*8.5;g+=`<rect x="${x}" y="13" width="${w}" height="20" rx="3" fill="#fff"/><text x="${x+w/2}" y="28" text-anchor="middle" font-size="13" font-weight="800" fill="#1f5fbf">${X(rf)}</text>`;x+=w+6;});
+    L.forEach((d,i)=>g+=`<text x="22" y="${58+i*24}" font-size="20" font-weight="800" fill="#fff">${X(corta(d,22))}</text>`);}
+  g+=`<rect x="${W-84}" y="10" width="76" height="28" rx="14" fill="rgba(0,0,0,.72)"/><text x="${W-46}" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">${fKm(falta)}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block" font-family="system-ui,sans-serif">${g}</svg>`;}
 
 async function pideRuta(desde,hasta,nueva){const pf=MODOS[MODO][0];
   const ck=[pf,desde.map(v=>v.toFixed(3)).join(','),hasta.map(v=>v.toFixed(4)).join(',')].join('|');   // ~100 m alrededor de donde sales
@@ -402,7 +456,7 @@ async function empieza(){if(!R)return;Object.assign(N,{on:true,along:0,fuera:0,r
   di('Vamos a '+DEST.n);actualiza();}
 function para(){if(!N.on)return;N.on=false;cancelAnimationFrame(ML.raf);nav.classList.remove('on');try{navigator.geolocation.clearWatch(N.w);}catch(e){}
   try{N.wl&&N.wl.release();}catch(e){}N.wl=null;try{if(window.AndroidVoz&&AndroidVoz.pantalla)AndroidVoz.pantalla(false);}catch(e){}
-  try{window.speechSynthesis&&speechSynthesis.cancel();}catch(e){}msg('');}
+  try{window.speechSynthesis&&speechSynthesis.cancel();}catch(e){}msg('');$('gnCruce').style.display='none';}
 $('gnFin').onclick=()=>{para();try{if(history.state&&history.state.gps)history.back();}catch(e){}};
 window.addEventListener('popstate',()=>{if(N.on)para();});   // botón «atrás» del móvil
 $('gnVoz').onclick=()=>{ls.set('bnaGpsVoz',voz()?0:1);$('gnVoz').textContent=voz()?'🔊':'🔇';};
@@ -471,6 +525,11 @@ function actualiza(){if(!R)return;
   // la calle por la que vas ahora (la del último paso que ya has pasado)
   let ya=null;for(const z of S){if(z.at<=N.along+5)ya=z;else break;}const cal=ya&&ya.nom;$('gnCalle').style.display=cal?'block':'none';if(cal)$('gnCalle').textContent=cal;$('gnT').textContent=s.tipo===10?'Sigue hasta tu destino':texto(s);
   const s2=S[k+1],junto=s2&&s2.at-s.at<250&&s.tipo!==10;$('gnSig').style.display=junto?'inline-block':'none';if(junto)$('gnSig').innerHTML='Luego '+flecha(s2.tipo,s2.sal)+X(texto(s2));
+  // 🛣️ vista de cruce: al acercarte a una maniobra con cartel o carriles (más pronto cuanto más rápido vas)
+  const ln=s.tipo!==10?carrilesDe(s):null,vc=$('gnCruce'),limV=N.vel>70?800:N.vel>40?400:200;
+  if((s.cartel||ln)&&s.tipo!==10&&falta<=limV){const kv=k+'|'+Math.round(falta/10)+'|'+(ln?1:0)+'|'+nav.classList.contains('noche');
+    if(vc.dataset.k!==kv){vc.dataset.k=kv;vc.innerHTML=vistaCruce(s,ln,falta,nav.classList.contains('noche'));}vc.style.display='block';}
+  else{vc.style.display='none';vc.dataset.k='';}
   // avisos: lejos (según la velocidad), cerca y «ahora»
   const lejos=N.vel>70?1000:N.vel>40?500:300,cerca=N.vel>70?300:120;
   if(s.tipo!==10)[['l',lejos,`Dentro de ${fKm(falta>950?Math.round(falta/100)*100:Math.round(falta/50)*50)}, ${texto(s).replace(/^./,c=>c.toLowerCase())}`],['c',cerca,texto(s)],['y',40,'Ahora, '+texto(s).replace(/^./,c=>c.toLowerCase())]].some(([q,lim,t])=>{
