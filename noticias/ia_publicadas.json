@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "672b89ba4deb",
+   "pub": "2026-11-29T21:47Z",
+   "titulo": "Dos heridos leves en una salida de vía en las Bardenas Reales",
+   "texto": "Un vehículo se salió de la carretera este domingo a las 16:44 horas en Calamocho, en las Bardenas Reales, dejando dos heridos leves. Ambas personas fueron trasladadas al Hospital Reina Sofía de Tudela. Acudieron al lugar los Bomberos de Tudela, dos ambulancias y la Policía Foral.",
+   "pueblo": "Calamocho (Bardenas Reales)",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/29/dos-heridos-leves-salida-bardenas-reales-844229-22.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/dos-heridos-leves-tras-salirse-de-la-via-un-vehiculo-en-calamocho-en-las-bardenas-reales/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "08e655b5aa60",
    "pub": "2026-11-29T18:51Z",
    "titulo": "Rescatan a esquiador tras lesionarse en Panticosa",
@@ -753,26 +772,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "3a1e356a0143",
-   "pub": "2026-11-26T21:54Z",
-   "titulo": "Bomberos de Navarra incorpora seis suboficiales y treinta cabos",
-   "texto": "El Servicio de Bomberos de Navarra ha incorporado recientemente a seis nuevos suboficiales y treinta cabos en diversos parques de la región. Los suboficiales se distribuyen entre la Sección Operativa (tres), Formación (uno), Sangüesa (uno) y Lodosa (uno). La mayoría de los cabos, dieciséis, se destinan al parque de Lodosa-Peralta, mientras que el resto se reparte entre Sangüesa, Oronoz, Altsasu, Estella y Tudela. Además, el Gobierno foral y los sindicatos han acordado convocar cuarenta plazas de bombero en la Oferta Pública de Empleo de 2026 para anticiparse a futuras jubilaciones.",
-   "pueblo": "Navarra",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/seis-nuevos-suboficiales-y-30-cabos-del-servicio-de-bomberos-de-navarra-toman-posesion-de-su-cargo/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/26/seis-nuevos-suboficiales-30-cabos-servicio-bomberos-navarra-toman-posesion-cargo-843841-15.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-11-29T18:51Z"
+ "t": "2026-11-29T21:47Z"
 }
