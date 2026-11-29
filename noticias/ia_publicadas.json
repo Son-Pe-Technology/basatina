@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "6da2a2ba3fac",
+   "pub": "2026-11-29T07:08Z",
+   "titulo": "Hombres G llena Navarra Arena en su gira 2026",
+   "texto": "La banda de pop español Hombres G actuó el viernes en Navarra Arena dentro de su gira «Los Mejores Años de Nuestra Vida 2026», que comenzó el 16 de mayo en Albacete. El concierto reunió a seguidores de varias generaciones que llenaron el recinto y acompañaron a la agrupación en sus canciones más conocidas. La actuación en Pamplona se produjo tras meses de actuaciones en principales ciudades y festivales españoles.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/11/28/hombres-g-mejores-anos-844155-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-hombres-g-hace-pasarlo-muy-bien-al-publico-congregado-en-el-navarra-arena/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "469badb66ed8",
+   "pub": "2026-11-29T07:08Z",
+   "titulo": "Los Iruña'ko exponen 70 años de historia con sus himnos de peñas",
+   "texto": "El Archivo Real y General de Navarra inaugura una exposición dedicada a Los Iruña'ko en el Civivox Condestable, conmemorando siete décadas desde su primera grabación de himnos de peñas pamplonesas en 1956. La muestra, abierta hasta el 19 de diciembre, recorre la trayectoria del grupo musical navarro a través de fotografías, discos y documentos cedidos al archivo en 2023 por familiares de sus integrantes. La exposición forma parte del ciclo Otoño Archimusical 2026, que también marca el 150 aniversario del compositor Valentín Larrea Iturbe.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/los-irunako-protagonizan-una-exposicion-por-los-70-anos-de-la-primera-grabacion-de-los-himnos-de-las-penas/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-irunako-protagonizan-exposicion-70-aniversario-primera-grabacion-himnos-penas-20261128124640.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "ad6b07f0ad58",
+   "pub": "2026-11-29T07:08Z",
+   "titulo": "Estella celebra el III Día del Cordero con actos sobre ganadería y gastronomía",
+   "texto": "La localidad acogió el sábado 28 de noviembre una jornada dedicada a la IGP Cordero de Navarra en el marco de las Ferias de San Andrés. El programa incluyó rutas guiadas sobre el trabajo de los pastores, exhibiciones de ganado, coloquios sobre la evolución del oficio y mesas redondas con cocineros que abordaron tradición gastronómica y nuevas recetas. Se sirvieron más de 900 raciones de guiso de cordero a dos euros, cuyos beneficios fueron para la Kinta del '98 de Estella. El evento buscó fortalecer la conexión entre el producto, sus productores y los consumidores.",
+   "pueblo": "Estella",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/el-iii-dia-del-cordero-de-navarra-refuerza-en-estella-el-vinculo-entre-gastronomia-y-origen/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-iii-dia-cordero-navarra-reconoce-estella-labor-pastores-20261128183234.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "632e063abd97",
    "pub": "2026-11-28T22:02Z",
    "titulo": "Navarra reúne a sus comunidades en Argentina para reforzar lazos",
@@ -697,49 +754,7 @@
      "u": "https://navarracapital.es/la-navarra-cira-world-prodein-gana-el-architecture-masterprize-2026-de-illumination/"
     }
    ]
-  },
-  {
-   "id": "11567e48c0b2",
-   "pub": "2026-11-26T11:25Z",
-   "titulo": "Ysium Medical busca socios europeos para proyectos de formación sanitaria",
-   "texto": "La empresa navarra de simuladores médicos Ysium Medical se ha inscrito en la plataforma EDF Partner Pool para acceder a financiación del Fondo Europeo de Defensa. Paula Romano, con experiencia en ensayos clínicos, coordenará la búsqueda de aliados internacionales para desarrollar propuestas de investigación. La compañía, que fabrica dispositivos de alto realismo para entrenar profesionales sanitarios, aspira a liderar un consorcio europeo en 2027. El programa europeo dotado con casi 7.300 millones hasta 2027 financia proyectos colaborativos entre entidades de varios países.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-navarra-ysium-medical-ficha-a-paula-romano-como-responsable-de-proyectos-europeos/"
-    }
-   ]
-  },
-  {
-   "id": "9c652b53d4e9",
-   "pub": "2026-11-26T09:20Z",
-   "titulo": "Grupo Virto gana la primera edición de 'La Voz de la Empresa Familiar'",
-   "texto": "El coro de Grupo Virto se llevó el premio principal en la gala final de 'La Voz de la Empresa Familiar', celebrada en el Hotel Tres Reyes de Pamplona. La iniciativa, impulsada por ADEFAN y Acción Social de Caja Rural de Navarra, reunió a más de 70 participantes de empresas y organizaciones que formaron varios coros. En la final compitieron Grupo Virto, Zabala Innovation, Jacar Navarra y Navarrabiomed, además del coro de Caja Rural de Navarra. El proyecto buscaba reforzar vínculos entre compañeros a través de la música, bajo la dirección de StudioCarlota.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/grupo-virto-gana-la-gran-final-de-la-voz-de-la-empresa-familiar/"
-    }
-   ]
-  },
-  {
-   "id": "9b2f3783847c",
-   "pub": "2026-11-26T09:20Z",
-   "titulo": "Una pareja navarra cría 600 ovejas y ponis en Lizarraga con música",
-   "texto": "Leire y Jon dejaron sus trabajos como maestra de inglés y operario de fundición para dedicarse a la ganadería en Lizarraga. Gestionan Lurzuri Elkartea, una explotación con 600 ovejas, 17 ponis, 4 vacas, un caballo y otras especies que el año pasado produjo 55.000 litros de leche. Ambos reconocen las dificultades del sector: costes altos, burocracia, falta de relevo generacional y trabajo sin descanso. A pesar de ello, planean ampliar su producción y abrir una quesería y un espacio educativo para escolares. «Incluso les ponemos música a los animales para que estén tranquilos», cuentan.",
-   "pueblo": "Lizarraga",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-pareja-que-dejo-las-aulas-y-una-fundicion-para-cuidar-con-musica-a-600-ovejas-y-una-manada-de-ponis-en-lizarraga/"
-    }
-   ]
   }
  ],
- "t": "2026-11-28T18:48Z"
+ "t": "2026-11-29T07:08Z"
 }
