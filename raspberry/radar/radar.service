@@ -1,0 +1,12 @@
+# Lanza una vez el programa del radar (lo llama radar.timer cada 10 minutos).
+[Unit]
+Description=BasatiNA: bajar el radar de AEMET
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza (así no se llena la microSD por error)
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=pedro
+ExecStart=/usr/bin/python3 /home/pedro/radar/radar.py

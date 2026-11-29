@@ -1,0 +1,10 @@
+# Cada 10 minutos, 3 minutos después de la decena (00:03, 00:13...), para dar tiempo a AEMET a publicar.
+[Unit]
+Description=BasatiNA: radar de AEMET cada 10 minutos
+
+[Timer]
+OnCalendar=*:03/10
+Persistent=true
+
+[Install]
+WantedBy=timers.target
