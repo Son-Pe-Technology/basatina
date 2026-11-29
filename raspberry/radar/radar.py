@@ -15,6 +15,7 @@ Con esas imágenes, más adelante, la Raspberry calculará su propia previsión 
   a intentar en la siguiente vuelta, a los 10 minutos.
 - Si la imagen es igual que la anterior (AEMET aún no ha sacado una nueva), no se guarda repetida.
 - Datos de AEMET: uso libre citando la fuente («© AEMET»).
+- 29 nov. 2026: además, el radar de Kapildui de Euskalmet (ver kapildui.py), más cerca de Navarra y con más detalle.
 
 Dónde queda todo:
   /datos/radar/<radar>/AAAA/MM/DD/<radar>_AAAAMMDD_HHMM.<gif|png|jpg>   (hora UTC, la de AEMET)
@@ -132,6 +133,13 @@ def main():
             baja_radar(radar, clave)
         except Exception as e:   # un radar que falla no impide bajar el otro
             apunta(f"{radar}: error {type(e).__name__}: {e}")
+    # 29 nov. 2026: radar de Kapildui (Euskalmet), en su propio archivo (kapildui.py). Si falla, no afecta a AEMET.
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import kapildui
+        kapildui.vuelta(apunta)
+    except Exception as e:
+        apunta(f"kapildui: error {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
