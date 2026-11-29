@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "4fed2ea8b927",
+   "pub": "2026-11-29T09:53Z",
+   "titulo": "Detenida en Tudela una mujer reclamada por la justicia madrileña",
+   "texto": "La Policía Foral ha detenido a una mujer en Tudela durante un control de tráfico en la madrugada del sábado. Los agentes identificaron a los ocupantes del vehículo y realizaron pruebas de estupefacientes, en las que ella dio positivo en cannabis y anfetaminas. Al consultar los antecedentes, comprobaron que existía una orden judicial del Juzgado de Instrucción de Madrid en su contra por presunta estafa. Ha sido trasladada a las dependencias policiales tudelanas y quedará a disposición de la autoridad judicial, según la Policía Foral.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-identifican-tras-dar-positivo-en-drogas-en-un-control-en-tudela-y-acaba-detenida-estaba-buscada-por-un-juzgado-de-madrid/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-detenida-tudela-mujer-reclamada-juzgado-madrid-dar-positivo-drogas-control-20261129095650.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/29/detenida-mujer-30-anos-reclamada-juzgado-madrid-dar-positivo-drogas-control-preventivo-844175-22.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "6da2a2ba3fac",
    "pub": "2026-11-29T07:08Z",
    "titulo": "Hombres G llena Navarra Arena en su gira 2026",
@@ -740,21 +763,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "4a9dc991b20b",
-   "pub": "2026-11-26T11:25Z",
-   "titulo": "Cira World gana el Architecture MasterPrize 2026 por su colección Lar",
-   "texto": "La empresa navarra Cira World ha recibido el premio Product Design Award 2026 en la categoría de Iluminación de los Architecture MasterPrize, unos galardones internacionales con sede en Los Ángeles. El reconocimiento premia su primera colección, Lar, compuesta por lámparas y un cubilete diseñados a partir de extintores fuera de uso que se transforman en objetos de diseño. Las piezas se fabrican en talleres navarros y cada una incluye un pasaporte digital que certifica su origen y proceso de elaboración. La ceremonia de entrega tuvo lugar en el Museo Guggenheim Bilbao, donde acudieron Sonia Moneo, fundadora de Cira World, y Silvia García, responsable de Calidad, Medio Ambiente y Operaciones.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-navarra-cira-world-prodein-gana-el-architecture-masterprize-2026-de-illumination/"
-    }
-   ]
   }
  ],
- "t": "2026-11-29T07:08Z"
+ "t": "2026-11-29T09:53Z"
 }
