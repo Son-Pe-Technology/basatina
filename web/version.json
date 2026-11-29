@@ -1,5 +1,5 @@
 {
- "version": 695,
+ "version": 696,
  "apk": 40,
  "files": {
   "abiertos.js": "0830fa50a1bb83b340398c10a00d3865ae7584ed",
@@ -35,6 +35,7 @@
   "curiosas.js": "7291e3870bd25337b93b2f079825a2ca2c8302cc",
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
+  "elecciones.js": "3f010bad34744a659d7c1b420322475005fcc3c4",
   "empleo-desap.js": "a7597bc2fee5c359f985ad9822f727708f63fed4",
   "energia.js": "c5140afaf27e269b32edb396983990f3fbc267ea",
   "especies.js": "14766c6ec2d2af25fa9fc68d06afc43f25e1bc8a",
@@ -238,7 +239,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "69deb5ed474fadddad667329099fd501389301f1",
-  "index.html": "bb16dfe6fe9c20d06779df3a1bb8887934fbbc8c",
+  "index.html": "2f9bc6f3ab1f97247ffcd043ef1769c6529cc8d3",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "43e094b5a678203c304dd03af2b300c61e3a2e0f",
