@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "id": "08e655b5aa60",
+   "pub": "2026-11-29T18:51Z",
+   "titulo": "Rescatan a esquiador tras lesionarse en Panticosa",
+   "texto": "Un practicante de esquí de montaña originario de Pamplona sufrió una caída que le provocó un esguince de rodilla en el Pico Garmo Negro, en Panticosa (Huesca), el domingo por la tarde. El incidente ocurrió alrededor de las 14:20 horas en el Collado de Argualas. Tras la alerta, se movilizaron medios de rescate de la zona, incluido un helicóptero de la Unidad Aérea de Huesca que localizó al afectado y a su acompañante. La aeronave lo trasladó hasta la helisuperficie de Panticosa, desde donde fue llevado en vehículo oficial al Balneario. Desde allí se dirigió por su cuenta al hospital para recibir asistencia médica, según informó el servicio de emergencias.",
+   "pueblo": "Panticosa",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/rescatado-esquiador-pamplones-44-anos-esguince-rodilla-pico-garmo-negro-panticosa-844208-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/rescatan-en-helicoptero-a-un-esquiador-de-pamplona-herido-en-la-rodilla-en-el-garmo-negro-en-panticosa/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "fe725e28ae98",
+   "pub": "2026-11-29T18:51Z",
+   "titulo": "Osasuna empata sin goles en Mestalla tras anulación del VAR",
+   "texto": "Osasuna se trajo un punto de Valencia tras terminar 1-1 en Mestalla. Rubén García adelantó a los rojillos en la segunda mitad, pero Hugo Duro igualó diez minutos después. En el minuto 88, el VAR anuló un gol de Osambela por contacto previo del balón en el brazo. El entrenador Jagoba Arrasate reconoció que, aunque fue desafortunado, la decisión se ajusta al reglamento. Osasuna afronta ahora la Copa del Rey el jueves ante Amorebieta y recibe al Elche el domingo.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/arrasate-acepta-el-empate-en-mestalla-es-mano-con-el-reglamento-es-mano/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-saca-un-punto-en-mestalla-y-ve-como-el-var-le-anula-un-gol-en-el-minuto-88/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/29/asi-clasificacion-empate-osasuna-valencia-844191-32.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "0ecf4a852ee8",
+   "pub": "2026-11-29T18:51Z",
+   "titulo": "La Policía Foral recomienda tres ajustes de privacidad en WhatsApp",
+   "texto": "La Policía Foral de Navarra ha emitido este domingo recomendaciones para proteger la privacidad en WhatsApp ante dudas sobre rastreo de ubicación. El cuerpo aclaró que la dirección IP de un móvil solo revela una localización regional aproximada, no la ubicación exacta del usuario. Para mayor seguridad, aconseja mantener actualizados el sistema operativo y la aplicación, activar la protección de IP en las llamadas y desactivar las vistas previas de enlaces. Según la Policía Foral, estas medidas básicas ofrecen protección suficiente para usar la mensajería sin riesgos.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/la-policia-foral-tranquiliza-sobre-el-rastreo-por-ip-y-recomienda-tres-ajustes-de-privacidad-en-whatsapp/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/noticias/alerta-sobre-privacidad-whatsapp-tres-ajustes-esenciales-da-policia-protegido-20261129_3484420.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/policia-foral-manda-mensaje-tranquilidad-dudas-privacidad-suscitado-ultima-version-whatsapp-844187-15.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "8bef06ae7a7e",
    "pub": "2026-11-29T15:44Z",
    "titulo": "San Saturnino y elecciones coinciden en Pamplona",
@@ -707,71 +772,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "ad849b8814e2",
-   "pub": "2026-11-26T18:57Z",
-   "titulo": "Konekta arranca su cuarta edición para mejorar la empleabilidad de 270 personas",
-   "texto": "El Ayuntamiento de Pamplona y el Gobierno de Navarra impulsan una nueva fase del programa de activación laboral Konekta, dirigida a buscadores de empleo inscritos en el Servicio Navarro de Empleo. El proyecto, dotado con 382.031 euros, combina diagnósticos personalizados, tutorías individuales y formación en competencias digitales y laborales. Los participantes recibirán clases de informática básica, búsqueda de información online y manejo de herramientas digitales en grupos de máximo 20 personas. En la edición anterior, que terminó en octubre tras 13 meses, 101 de los 270 participantes consiguieron empleo con 116 contratos suscritos.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/konekta-busca-activar-laboralmente-a-270-demandantes-de-empleo-de-pamplona/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/arranca-la-cuarta-edicion-del-proyecto-konekta-que-busca-la-activacion-laboral"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5242c1ce29af",
-   "pub": "2026-11-26T16:02Z",
-   "titulo": "Comienzan las obras de la A-15 con paso para fauna entre Cintruénigo y Tudela",
-   "texto": "Ya se ejecutan los trabajos en el primer tramo de la autovía A-15 entre Cintruénigo y Tudela, con un presupuesto total de 143,7 millones de euros. Las tareas iniciales incluyen la reposición de caminos, drenaje y preparación de zonas de extracción de material. El elemento más destacado es un paso superior multifuncional sobre la actual AP-15 con una sección de seis metros dedicada al cruce de fauna, que se construirá en un año por 10,68 millones. Este paso permitirá mantener la circulación mientras avanzan las demás obras. Los siguientes tramos están en diferentes fases, según el Gobierno de Navarra y el Ministerio de Transportes.",
-   "pueblo": "Cintruénigo, Tudela",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/26/marcha-obras-autovia-15-conectara-navarra-madrid-843872-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/arrancan-las-obras-de-la-a-15-entre-cintruenigo-y-tudela-con-un-paso-de-fauna-de-1068-millones/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/magazine/sociedad/2026/11/26/alerta-posible-presencia-trozos-vidrio-bolsas-frutos-secos-marcas-843856-106.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "423ca3fb8735",
-   "pub": "2026-11-26T13:46Z",
-   "titulo": "Detenido en Milagro tras apuñalar a otro por una discusión sobre dinero",
-   "texto": "La Guardia Civil ha arrestado a un hombre acusado de herir con arma blanca a otro en Milagro. Los hechos sucedieron cuando ambos discutieron tras una petición intimidatoria de cinco euros que fue rechazada. La víctima resultó con una herida en la pierna y fue atendida primero en el Centro de Salud local; después fue trasladada al Hospital Reina Sofía de Tudela para recibir puntos de sutura y finalmente le dieron el alta. El presunto agresor fue identificado y detenido pocas horas después en la zona del embarcadero, según informó la Guardia Civil.",
-   "pueblo": "Milagro",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/detienen-hombre-apunalar-milagro-discusion-cinco-euros-20261126_3482630.html"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/detenido-hombre-milagro-apunalar-negarse-darle-cinco-euros-20261126_3482648.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/detenido-en-milagro-un-hombre-por-herir-con-un-arma-blanca-a-otro-tras-pedirle-cinco-euros/"
-    }
-   ]
   }
  ],
- "t": "2026-11-29T15:44Z"
+ "t": "2026-11-29T18:51Z"
 }
