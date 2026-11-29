@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "8bef06ae7a7e",
+   "pub": "2026-11-29T15:44Z",
+   "titulo": "San Saturnino y elecciones coinciden en Pamplona",
+   "texto": "Pamplona ha vivido hoy dos citas simultáneas: la festividad de su patrón y la jornada de votaciones. Los gigantes y cabezudos recorrieron desde las 9:30 varias calles del centro partiendo de la estación de autobuses para confluir con la Corporación municipal en la plaza Consistorial. El cortejo procesional se puso en marcha a las 10:15 en dirección a la catedral, donde se celebró misa a las 11:00. Pasadas las 12:20, la comparsa y el grupo Duguna Folklore Taldea bailaron en la plaza Consistorial en honor a la ciudad. Los colegios electorales permanecieron operativos hasta las 20:00, lo que permitió compatibilizar la participación en ambos eventos.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/11/29/fotos-bailes-duguna-comparsa-gigantes-cabezudos-san-saturnino.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-pamplona-celebra-san-saturnino/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/29/pamplona-sale-calle-san-saturnino-844178-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/en-directo-procesion-de-san-saturnino-2026/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "4fed2ea8b927",
    "pub": "2026-11-29T09:53Z",
    "titulo": "Detenida en Tudela una mujer reclamada por la justicia madrileña",
@@ -744,26 +771,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/detenido-en-milagro-un-hombre-por-herir-con-un-arma-blanca-a-otro-tras-pedirle-cinco-euros/"
     }
    ]
-  },
-  {
-   "id": "7520f5c0b994",
-   "pub": "2026-11-26T13:18Z",
-   "titulo": "Cuatro heridos en un accidente de tráfico en la NA-2410 de Olazti",
-   "texto": "Un choque entre dos vehículos ha dejado cuatro personas heridas este jueves por la mañana en la NA-2410, a la altura del kilómetro 32 en la zona de la Barranca. El aviso llegó a las 06:30 al teléfono de emergencias. Bomberos de Alsasua, equipos médicos, ambulancias y la Guardia Civil se desplazaron hasta el lugar y trasladaron a los afectados al Hospital Universitario de Navarra. Según la Guardia Civil, todos presentan pronóstico reservado.",
-   "pueblo": "Olazti",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/cuatro-heridos-al-chocar-dos-vehiculos-en-una-rotonda-de-la-na-2410-en-olazti/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-cuatro-personas-trasladadas-colisionar-dos-vehiculos-na-2410-olazagutia-20261126103024.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-11-29T09:53Z"
+ "t": "2026-11-29T15:44Z"
 }
