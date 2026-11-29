@@ -1,0 +1,31 @@
+# 🗳️ Elecciones generales 29-N (29 nov. 2026): participación y escrutinio de Navarra (tools/elecciones.py).
+# Cada tanda lee la web de resultados de Interior cada 90 s durante casi 6 horas y publica elecciones.json
+# en la rama «elecciones» cuando cambia. Las tandas se relevan solas (la nueva cancela a la anterior).
+# Después del 30 de noviembre ya no se lanza: se puede borrar este archivo.
+name: Elecciones 29-N en Navarra
+on:
+  schedule:
+    - cron: '40 12 29 11 *'
+    - cron: '20 18 29 11 *'
+    - cron: '0 0 30 11 *'
+  push:
+    branches: [main]
+    paths: ['tools/elecciones.py', '.github/workflows/elecciones.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: elecciones
+  cancel-in-progress: true
+jobs:
+  elecciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Leer los resultados de Interior y publicarlos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -u tools/elecciones.py --bucle 340
