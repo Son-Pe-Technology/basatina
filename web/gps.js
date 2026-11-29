@@ -103,7 +103,7 @@ function caeML(por){if(!ML.on)return;console.log('mapa propio fuera:',por);ML.on
 function mapaML(){const noche=nav.classList.contains('noche');
   if(ML.map){if(ML.noche!==noche){ML.noche=noche;ML.map.setStyle(estilo(noche));}return ML.map;}
   ML.noche=noche;ML.cargado=false;ML.cam=null;const c=POS||R.P[0];
-  const m=new maplibregl.Map({container:'gnML',style:estilo(noche),center:[c[1],c[0]],zoom:16,maxPitch:85,
+  const m=new maplibregl.Map({container:'gnML',style:estilo(noche),center:[c[1],c[0]],zoom:16,maxPitch:85,maxZoom:20,
     attributionControl:false,fadeDuration:0,pixelRatio:Math.min(1.75,window.devicePixelRatio||1)});
   ML.map=m;
   m.on('load',()=>{ML.cargado=true;});
@@ -122,7 +122,10 @@ function rutaML(forzar){const m=ML.map;if(!m||!R||!m.getSource||!m.getSource('ru
   const f=R.P[R.P.length-1];m.getSource('dest').setData({type:'Feature',properties:{},geometry:{type:'Point',coordinates:[f[1],f[0]]}});}
 // la cámara: en 3D, a ras de carretera (72°), mirando hacia donde vas, con el coche abajo; más alta cuanto más rápido
 function camML(c,forzar){const m=ML.map;if(!m)return;const tres=v3d(),H=$('gnMapa').clientHeight,v=Math.min(N.vel,130)/130;
-  const dst={c:c.slice(),b:tres?N.rot:0,p:tres?(sat()?52:72):0,/* el satélite muy tumbado se estira y queda borroso */z:tres?18-v*2.2:16.4-v*2.3,pad:tres?Math.round(H*.44):0};
+  /* 29 nov. 2026, Pedro: «no sale a ras de suelo». Vista de conductor, como los Garmin: la cámara casi tumbada (82°)
+     y muy cerca (zoom alto), así se ve la carretera de frente, los edificios levantados y el horizonte con cielo.
+     El coche va abajo (pad 58 %) para ver más carretera por delante. Más rápido → algo más alto para ver más lejos. */
+  const dst={c:c.slice(),b:tres?N.rot:0,p:tres?(sat()?52:82-v*6):0,/* el satélite muy tumbado se estira y queda borroso */z:tres?(sat()?18-v*2.2:19.6-v*1.8):16.4-v*2.3,pad:tres?Math.round(H*(sat()?.44:.58)):0};
   cancelAnimationFrame(ML.raf);const A=ML.cam;
   if(forzar||!A||dist(A.c,c)>400){ML.cam=dst;N.cen=dst.c;ponCam(dst);return;}
   const t0=performance.now(),paso=t=>{const k=Math.min(1,(t-t0)/900),l=(a,b)=>a+(b-a)*k;
