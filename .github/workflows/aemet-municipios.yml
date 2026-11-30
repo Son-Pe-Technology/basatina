@@ -1,0 +1,43 @@
+# 🏛️ Previsión oficial de AEMET para los 272 municipios de Navarra (tools/aemet_municipios.py). Tres veces al día.
+# Publica un archivo por municipio (m/31001.json…) en la rama «aemet» (un solo commit que se sustituye cada vez).
+# La app lo lee con web/tiempo-detalle.js. Las horas (UTC) van después de que AEMET renueve sus predicciones.
+name: AEMET por municipios
+on:
+  schedule:
+    - cron: '37 6,12,18 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/aemet_municipios.py', '.github/workflows/aemet-municipios.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: aemet-municipios
+jobs:
+  aemet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            web/pueblos.js
+          sparse-checkout-cone-mode: false
+      - name: Recuperar lo publicado antes (si AEMET falla en un municipio, se queda el de antes)
+        run: |
+          git clone -q --depth 1 --branch aemet "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" viejo 2>/dev/null || true
+          mkdir -p pub && [ -d viejo/m ] && cp -r viejo/m pub/ || true
+      - name: Pedir la previsión a AEMET
+        env:
+          AEMET_KEY: ${{ secrets.AEMET_KEY }}
+        run: python3 tools/aemet_municipios.py
+      - name: Publicar en la rama «aemet»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b aemet
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Previsión de AEMET por municipios"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" aemet

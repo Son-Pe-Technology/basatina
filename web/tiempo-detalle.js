@@ -36,7 +36,10 @@ const st=document.createElement('style');st.textContent=`
 .tdTab td{padding:5px 4px;text-align:center;border-top:1px solid #eef1ec;white-space:nowrap}
 .tdTab tr.dia td{background:#f6f8f5;text-align:left;font-weight:700;color:${V};padding:6px 8px}
 .tdTab tr.ll td.mm{color:#1565c0;font-weight:700}.tdTab td.r1{color:#e65100;font-weight:700}.tdTab td.r2{color:#c62828;font-weight:800}
-.tdW{display:inline-flex;align-items:center;gap:3px}`;
+.tdW{display:inline-flex;align-items:center;gap:3px}
+.tdTab tr.ar td:first-child{box-shadow:inset 4px 0 0 #3d7031}
+.tdAe{margin-top:8px}.tdAe .f{display:grid;grid-template-columns:76px 1fr auto;gap:6px;align-items:center;padding:8px 2px;border-top:1px solid #eef1ec;font-size:13.5px}
+.tdAe .f:first-child{border-top:0}.tdAe .f .t{font-weight:800;font-size:15px;text-align:right}`;
 document.head.appendChild(st);
 
 /* ---------- viento: dirección, nombre y fuerza ---------- */
@@ -61,7 +64,7 @@ function refill(){['tTown','cTown','saTown'].forEach(id=>{const s=$(id);if(s&&s.
 function ponPueblo(p){const nom=p.n,la=+p.pt[0],lo=+p.pt[1];
   // si es uno de la lista de siempre, se usa ese
   let i=TOWNS.slice(0,TOWNS_BASE).findIndex(t=>norm(t[0])===norm(nom)||nom.split(' / ').some(x=>norm(x)===norm(t[0]))||(Math.abs(t[1]-la)<.004&&Math.abs(t[2]-lo)<.005));
-  if(i<0){TOWNS.length=TOWNS_BASE;TOWNS.push([nom,la,lo]);i=TOWNS_BASE;try{localStorage.setItem('townExtra',JSON.stringify([nom,la,lo]));}catch(e){}}
+  if(i<0){TOWNS.length=TOWNS_BASE;TOWNS.push([nom,la,lo,p.m]);i=TOWNS_BASE;try{localStorage.setItem('townExtra',JSON.stringify([nom,la,lo,p.m]));}catch(e){}}
   refill();setTown(i);TW=null;tiempoFetch();}
 window.bnaPonPueblo=ponPueblo;
 (function buscador(){const ref=$('tTown');if(!ref||$('tdBusca'))return;const fila=ref.parentNode.classList.contains('taFila')?ref.parentNode:ref;
@@ -87,14 +90,25 @@ window.bnaPonPueblo=ponPueblo;
     b.disabled=false;};})();
 
 /* ---------- 3 · la consulta a Open‑Meteo, con viento, presión, nubes y visibilidad ---------- */
+// AROME de Météo‑France (30 nov. 2026, lo pidió Pedro): el modelo más fino que llega a Navarra (1,5 km), unas 36‑42 horas.
+// Es el que mejor saca el viento, las rachas y la lluvia en el monte. Se pide aparte y, hora a hora, sustituye a lo de
+// Open‑Meteo «best match» donde tiene dato. Si falla o no tiene datos, se queda todo como estaba.
+const AR_M=['meteofrance_arome_france_hd','meteofrance_arome_france'],AR_V=['temperature_2m','precipitation','wind_speed_10m','wind_gusts_10m','wind_direction_10m','relative_humidity_2m'];
+function arome(j,ja){const marca={};try{if(!ja||!ja.hourly||!j.hourly)return marca;const H=j.hourly,A=ja.hourly,pos={};H.time.forEach((t,i)=>pos[t]=i);
+    (A.time||[]).forEach((t,k)=>{const i=pos[t];if(i==null)return;
+      for(const v of AR_V){if(!H[v])continue;for(const m of AR_M){const x=(A[v+'_'+m]||A[v]||[])[k];if(x!=null){H[v][i]=x;marca[t]=marca[t]||(m.endsWith('_hd')?'1,5':'2,5');break;}}}});}catch(e){}
+  return marca;}
 tiempoFetch=async function(){const t=TOWNS[TOWN]||TOWNS[0],now=$('tNow');if(!TW)now.innerHTML='<div class="note">Cargando el tiempo de '+E(t[0])+'…</div>';
   const u=`${OM}?latitude=${t[1]}&longitude=${t[2]}`+
     `&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,wind_direction_10m,weather_code,precipitation,pressure_msl,cloud_cover,visibility`+
     `&hourly=temperature_2m,precipitation,precipitation_probability,weather_code,freezing_level_height,wind_speed_10m,wind_gusts_10m,wind_direction_10m,relative_humidity_2m,snowfall`+
     `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset,snowfall_sum,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,precipitation_hours`+
     `&past_days=1&forecast_days=7${TZ}`;
-  const j=await getJSON(u);if(!j||!j.current){now.innerHTML='<div class="note">❌ No se pudo cargar el tiempo ahora. Prueba en un rato.</div>';return;}
-  TW={j,town:t[0],la:t[1]};tiempoRender();extraRender();};
+  // a la vez, el modelo AROME de Météo‑France (1,5 km y, si no llega, 2,5 km) para las próximas horas
+  const ua=`${OM}?latitude=${t[1]}&longitude=${t[2]}&hourly=${AR_V.join(',')}&models=${AR_M.join(',')}&forecast_hours=48${TZ}`;
+  const [j,ja]=await Promise.all([getJSON(u),getJSON(ua,0)]);if(!j||!j.current){now.innerHTML='<div class="note">❌ No se pudo cargar el tiempo ahora. Prueba en un rato.</div>';return;}
+  const ar=arome(j,ja);
+  TW={j,town:t[0],la:t[1],ar};tiempoRender();extraRender();};
 
 /* ---------- 4 · lo que se pinta ---------- */
 function tarjetas(){let a=$('tdAhora'),h=$('tdHoras');const sec=$('t-tiempo');if(!sec)return;
@@ -130,11 +144,11 @@ function horas(el){const {j}=TW,h=j.hourly,n=new Date(),key=ymd(n)+'T'+String(n.
       filas+=`<tr class="dia"><td colspan="8">${d===hoy?'<span>Hoy</span> · ':d===ymd(md)?'<span>Mañana</span> · ':''}<span>${DL[dt.getDay()]}</span> ${dt.getDate()}</td></tr>`;}
     const mm=h.precipitation[i]||0,pp=h.precipitation_probability?h.precipitation_probability[i]:null,g=h.wind_direction_10m[i],v=h.wind_speed_10m[i],r=h.wind_gusts_10m[i],sn=h.snowfall?h.snowfall[i]||0:0;
     const k=g==null?-1:dirI(g),rc=r>=70?'r2':r>=50?'r1':'';
-    filas+=`<tr class="${mm>=.1?'ll':''}"><td><b>${String(H).padStart(2,'0')}h</b></td><td style="font-size:18px">${wxIcon(h.weather_code[i],H)}</td><td><b>${Math.round(h.temperature_2m[i])}°</b></td>
+    filas+=`<tr class="${mm>=.1?'ll':''} ${TW.ar&&TW.ar[t]?'ar':''}"><td><b>${String(H).padStart(2,'0')}h</b></td><td style="font-size:18px">${wxIcon(h.weather_code[i],H)}</td><td><b>${Math.round(h.temperature_2m[i])}°</b></td>
       <td class="mm">${mm>=.1?fmtN(mm,1):'—'}${sn>=.1?` <span class="note">(${fmtN(sn,1)} cm)</span>`:''}</td><td>${pp!=null?pp+' %':'—'}</td>
       <td><span class="tdW">${flecha(g,15)}${k>=0?D8[k]:''} ${Math.round(v)}</span></td><td class="${rc}">${Math.round(r)}</td><td>${h.relative_humidity_2m?h.relative_humidity_2m[i]+' %':'—'}</td></tr>`;}
   el.innerHTML=`<b>Hora a hora (próximas 48 horas)</b>
-  <div class="note">Lluvia en mm (litros por m²) en cada hora y, si nieva, en cm. Viento y rachas en km/h; la flecha marca hacia dónde sopla. Rachas de 50 o más en naranja y de 70 o más en rojo.</div>
+  <div class="note">Lluvia en mm (litros por m²) en cada hora y, si nieva, en cm. Viento y rachas en km/h; la flecha marca hacia dónde sopla. Rachas de 50 o más en naranja y de 70 o más en rojo.</div>${Object.keys(TW.ar||{}).length?`<div class="note" style="margin-top:4px"><span style="display:inline-block;width:4px;height:12px;background:#3d7031;vertical-align:middle;margin-right:5px"></span><span>Las horas con raya verde vienen del modelo AROME de Météo‑France (1,5 km), el más fino para el viento y la lluvia en el monte.</span></div>`:''}
   <div class="tdTab"><table><thead><tr><th>Hora</th><th>Cielo</th><th>Temp.</th><th>Lluvia</th><th>Prob.</th><th>Viento</th><th>Rachas</th><th>Humedad</th></tr></thead><tbody>${filas}</tbody></table></div>`;}
 
 // viento en los 7 días: se añade a cada fila de «Próximos 7 días»
@@ -145,10 +159,35 @@ function dias(){const d=TW.j.daily,hoy=ymd(new Date()),rows=document.querySelect
     sp.innerHTML=`${ph>0?` · ${Math.round(ph)} <span>h de lluvia</span>`:''}<br><span class="tdW">${flecha(g,13)} <span>viento</span> ${k>=0?D8[k]+' ':''}${Math.round(d.wind_speed_10m_max[i])} km/h · <span>rachas</span> ${Math.round(d.wind_gusts_10m_max[i])}</span>`;
     s.appendChild(sp);});}
 
+
+/* ---------- 5 · previsión oficial de AEMET del municipio (30 nov. 2026, lo pidió Pedro) ----------
+   La prepara el robot tools/aemet_municipios.py tres veces al día (un archivo por municipio en la rama «aemet»):
+   los móviles no preguntan nunca a AEMET, así la clave no se pasa de su límite por muchos usuarios que haya. */
+const AE_URL='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/aemet/m/';const AEC={};
+function municipio(t,cb){if(t[3])return cb(String(t[3]));
+  cargaPueblos(()=>{let best=null,bd=1e9;for(const q of lista()){const d=(q.pt[0]-t[1])**2+((q.pt[1]-t[2])*.73)**2;if(d<bd){bd=d;best=q;}}cb(best&&best.m?String(best.m):null);});}
+const per=(L,i)=>{if(!L||!L.length)return null;const a=L.find(x=>x[0]==='00-24');return a||L[0];};
+async function aemetCard(){const sec=$('t-tiempo'),t=TOWNS[TOWN];if(!sec||!t)return;let el=$('tdAemet');
+  if(!el){el=document.createElement('div');el.className='card';el.id='tdAemet';const d=$('tDays');const c=d&&d.closest('.card');(c||$('tdHoras')||sec.lastElementChild).after(el);}
+  const quien=TOWN+'|'+t[0];el.dataset.q=quien;
+  municipio(t,async m=>{if(!m||el.dataset.q!==quien){if(!m)el.style.display='none';return;}const cod='31'+m.padStart(3,'0');
+    let J=AEC[cod];if(!J||Date.now()-J.at>30*60e3){const r=await getJSON(AE_URL+cod+'.json',0);if(r&&r.dias){J={r,at:Date.now()};AEC[cod]=J;}}
+    if(el.dataset.q!==quien)return;if(!J){el.style.display='none';return;}el.style.display='';
+    const r=J.r,hoy=ymd(new Date()),DL=['dom','lun','mar','mié','jue','vie','sáb'];
+    const filas=r.dias.filter(d=>d.f>=hoy).map(d=>{const dt=new Date(d.f+'T12:00'),c=per(d.cielo),v=per(d.viento),pp=(d.pp||[]).map(x=>x[1]).filter(x=>x!=null),ra=(d.racha||[]).map(x=>x[1]).filter(x=>x!=null),co=per(d.cota);
+      const extra=[pp.length?`<span>lluvia</span> ${Math.max(...pp)} %`:'',v&&v[1]&&v[1]!=='C'?`<span>viento</span> ${v[1]} ${v[2]} km/h`:v&&v[1]==='C'?'<span>calma</span>':'',ra.length?`<span>rachas</span> ${Math.max(...ra)}`:'',co&&co[1]?`<span>cota de nieve</span> ${co[1]} m`:''].filter(Boolean).join(' · ');
+      return `<div class="f"><b>${d.f===hoy?'<span>Hoy</span>':`<span>${DL[dt.getDay()]}</span> ${dt.getDate()}`}</b><div><div>${E(c?c[1]:'')}</div><div class="note">${extra}</div></div><div class="t">${d.tx!=null?d.tx+'°':''} <span class="note">${d.tn!=null?d.tn+'°':''}</span></div></div>`;}).join('');
+    const el2=r.elab?new Date(r.elab).toLocaleString(LOC,{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+    el.innerHTML=`<b><span>Previsión oficial de AEMET</span> · ${E(r.n||'')}</b>
+      <div class="note"><span>Es la del municipio entero, para compararla con la de arriba.</span>${el2?` <span>Elaborada:</span> ${el2}.`:''}</div>
+      <div class="tdAe">${filas}</div>
+      <div class="note" style="margin-top:6px">© AEMET · <a href="#" class="bnaSrcA" data-url="https://www.aemet.es/es/eltiempo/prediccion/municipios/${norm(r.n||'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-id${cod}" style="color:var(--acc);text-decoration:underline">Ver en aemet.es ↗</a></div>`;});}
+
 function pinta(){if(typeof TW==='undefined'||!TW||!TW.j||!TW.j.current)return;const T=tarjetas();if(!T)return;
   try{if(TW.j.current.wind_direction_10m!==undefined)ahora(T[0]);else T[0].innerHTML='';}catch(e){}
   try{if(TW.j.hourly.wind_direction_10m)horas(T[1]);}catch(e){}
-  try{dias();}catch(e){}}
+  try{dias();}catch(e){}
+  try{aemetCard();}catch(e){}}
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{pinta();}catch(e){}return r;};
 // si la pantalla ya tenía datos de antes (consulta vieja, sin viento), se vuelve a pedir con todo
 if(typeof TW!=='undefined'&&TW&&TW.j&&TW.j.current&&TW.j.current.wind_direction_10m===undefined)TW=null;
