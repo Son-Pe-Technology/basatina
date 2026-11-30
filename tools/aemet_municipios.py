@@ -23,7 +23,12 @@ KEY = os.environ.get('AEMET_KEY', '').strip()
 API = 'https://opendata.aemet.es/opendata/api/'
 UA = {'User-Agent': 'BasatiNA/1.0 (+https://basatina.es)', 'Accept': 'application/json'}
 PUB = os.environ.get('AEMET_PUB', 'pub')
-PAUSA = 1.3   # segundos entre consultas, para no pasar del límite por minuto de AEMET
+PAUSA = 2.5   # segundos entre municipios: AEMET corta si se le pide demasiado por minuto (cada municipio son 2 consultas)
+TOPE = 38 * 60   # 30 nov. 2026: a los 38 minutos se para y publica lo que tenga (el robot tiene 50 de margen);
+                 # la siguiente vez empieza por los municipios que falten o tengan la previsión más vieja
+
+
+FRENOS = [0]
 
 
 def baja(u, timeout=40):
@@ -43,6 +48,7 @@ def aemet(path):
             j = json.loads(baja(API + path + '?api_key=' + urllib.parse.quote(KEY)))
             est = j.get('estado')
             if est == 429:
+                FRENOS[0] += 1
                 print('   AEMET: demasiadas consultas, espero 60 s'); time.sleep(60); continue
             if est != 200:
                 print('  ', path, '→', est, j.get('descripcion')); return None
@@ -50,6 +56,7 @@ def aemet(path):
             return json.loads(baja(j['datos']))
         except urllib.error.HTTPError as e:
             if e.code == 429:
+                FRENOS[0] += 1
                 print('   AEMET: 429, espero 60 s'); time.sleep(60); continue
             print('   intento', i + 1, 'falló:', e); time.sleep(8)
         except Exception as e:
@@ -108,8 +115,16 @@ def main():
         print('Sin clave de AEMET: falta el secreto AEMET_KEY en GitHub'); return 0
     M = municipios()
     os.makedirs(os.path.join(PUB, 'm'), exist_ok=True)
-    bien = 0
-    for k in sorted(M):
+    bien, t0 = 0, time.time()
+    # primero los que no tienen archivo y luego los más viejos
+    def edad(k):
+        f = os.path.join(PUB, 'm', '31%03d.json' % k)
+        return os.path.getmtime(f) if os.path.exists(f) else 0
+    orden = sorted(M, key=edad)
+    print(f'{len(M)} municipios; ya había {sum(1 for k in M if edad(k))} archivos de antes')
+    for n, k in enumerate(orden):
+        if time.time() - t0 > TOPE:
+            print(f'Tope de tiempo: se publican los {bien} renovados; el resto, la próxima vez'); break
         cod = '31%03d' % k
         j = aemet('prediccion/especifica/municipio/diaria/' + cod)
         if j:
@@ -124,7 +139,7 @@ def main():
             print('  ', cod, M[k], 'sin datos (se queda el de antes)')
         time.sleep(PAUSA)
     json.dump({'gen': int(time.time()), 'municipios': bien, 'total': len(M)}, open(os.path.join(PUB, 'estado.json'), 'w'))
-    print(f'Listo: {bien} de {len(M)} municipios')
+    print(f'Listo: {bien} de {len(M)} municipios renovados en {int(time.time() - t0)} s (AEMET frenó {FRENOS[0]} veces)')
     if bien:
         open('cambio', 'w').write('ok')
     return 0
