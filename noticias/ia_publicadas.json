@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "f8f4a8250763",
+   "pub": "2026-11-30T19:49Z",
+   "titulo": "Una autora navarra de 15 años publica su primer libro de una trilogía de fantasía",
+   "texto": "Amaia Álvarez Coello, residente en Burlada, lanza esta Navidad el primer volumen de una serie de aventuras y humor dirigida al público juvenil. La obra incorpora elementos de diseño pensados para facilitar la lectura a personas neurodivergentes: tipografía con líneas cortas, espaciado marcado e ilustraciones elaboradas por la propia autora. Uno de los personajes principales se comunica en inglés, lo que añade dinamismo a la trama e introduce el idioma de forma natural. El libro se comercializa a través de Amazon y también directamente desde su perfil de Instagram, donde la autora prepara ejemplares personalizados. La joven ha generado comunidad en redes sociales tras la acogida de su anterior novela.",
+   "pueblo": "Burlada",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-joven-escritora-e-ilustradora-navarra-amaia-alvarez-coello-regresa-esta-navidad-con-el-inicio-de-su-primera-trilogia-de-fantasia-e-inclusion/"
+    }
+   ]
+  },
+  {
    "id": "13e7f6a84e32",
    "pub": "2026-11-30T16:03Z",
    "titulo": "Accidente laboral en empresa agroalimentaria de Etxarren",
@@ -766,25 +780,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/el-pabellon-de-mixtos-acoge-la-exposicion-colectiva-azalerak-que-reune-las"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "001886a960ae",
-   "pub": "2026-11-27T10:55Z",
-   "titulo": "Un incendio daña dos vehículos y la fachada de un edificio en Pitillas",
-   "texto": "Un incendio afectó a dos coches y la fachada de un inmueble en Pitillas la madrugada de hoy. El aviso llegó a las 05:48 horas. Según las primeras investigaciones, el fuego se originó en un vehículo antiguo y se propagó al otro coche estacionado cerca, alcanzando también el edificio próximo. No se registraron heridos. La Guardia Civil y los bomberos actuaron en el lugar.",
-   "pueblo": "Pitillas",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/11/27/incendio-dos-vehiculos-pitillas-afecta-fachada-edificio-843970-24.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/un-incendio-calcina-dos-vehiculos-en-pitillas-y-dana-la-fachada-de-un-edificio/"
     }
    ],
    "auto": true
