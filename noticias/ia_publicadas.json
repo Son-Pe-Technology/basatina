@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "b7552dd916cf",
+   "pub": "2026-11-30T13:16Z",
+   "titulo": "Herido un conductor en colisión entre dos camiones en la PA-30",
+   "texto": "Un conductor resultó herido esta mañana al chocar dos camiones articulados en la PA-30, a la altura de Tajonar, en el Valle de Aranguren, según la Policía Foral. El accidente ocurrió a las 09:34 en el kilómetro 0,600, en sentido Huarte, cuando uno de los vehículos alcanzó al otro por detrás. El herido fue trasladado a un hospital sin que se haya especificado aún la gravedad de sus lesiones. El suceso causó retenciones en la carretera y en la incorporación desde la A-15, donde agentes de la Policía Foral regulaban el tráfico e investigaban las causas.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/30/herido-conductor-colision-alcance-dos-camiones-pa-30-tajonar-provocando-retenciones-844281-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/un-camionero-herido-en-una-colision-por-alcance-entre-dos-camiones-en-la-pa-30-a-la-altura-de-tajonar/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "f5b94f069875",
+   "pub": "2026-11-30T13:16Z",
+   "titulo": "Carpintero, elegido Toro Jugoso de San Fermín 2026",
+   "texto": "El toro Carpintero, de la ganadería José Escolar Gil, ha ganado el concurso Toro Jugoso organizado por la Sociedad Gastronómica Gazteluleku. El ejemplar de 610 kilos fue lidiado el 11 de julio por Antonio Ferrera. El fallo se conoció el domingo tras una cata en Pamplona en la que el cocinero Julen Bergantiños preparó carrilleras de toro al chocolate con eucalipto y boniato de ocho ganaderías. Es la segunda vez que la ganadería de Escolar Gil obtiene este premio: ya lo logró en 2016 con otro ejemplar.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/11/30/carpintero-ganaderia-jose-escolar-gil-gana-concurso-toro-jugoso-feria-san-fermin-2026-844280-109.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-san-fermin/el-toro-carpintero-de-escolar-gil-conquista-el-paladar-del-jurado-del-toro-jugoso-de-san-fermin-2026/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "d1d5aaea0c2d",
    "pub": "2026-11-30T07:34Z",
    "titulo": "Una profesional navarra impulsa proyectos en el Banco Mundial desde Viena",
@@ -740,35 +778,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "043361540893",
-   "pub": "2026-11-27T07:45Z",
-   "titulo": "National Geographic premia la exposición sobre templarios en Navarra",
-   "texto": "La muestra Templarios y hospitalarios en la Navarra medieval ha ganado el premio a Mejor exposición sobre Historia en España en la III edición de los Premios +Historia de National Geographic. Los lectores de la revista eligieron entre treinta candidaturas el ganador de esta categoría. La exposición, promovida por el Archivo Real y General de Navarra y la Universidad de Navarra, se pudo ver entre noviembre de 2024 y abril de 2025. Julia Pavón, catedrática de Historia Medieval y decana de Filosofía y Letras de la Universidad de Navarra, resaltó que el galardón visibiliza la investigación sobre órdenes militares. La gala de entrega de premios tendrá lugar en febrero en Córdoba.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-exposicion-sobre-los-templarios-del-archivo-de-navarra-y-la-universidad-galardonada-en-los-premios-de-national/"
-    }
-   ]
-  },
-  {
-   "id": "c810f72f76bc",
-   "pub": "2026-11-26T22:38Z",
-   "titulo": "Grosso, elegida mejor cadena de pizza artesanal del mundo",
-   "texto": "La pizzería Grosso, con local en Pamplona, ha ganado el primer puesto en el ranking 50 Top World Artisan Pizza Chains 2026, anunciado el 25 de noviembre en Milán. Es la tercera ocasión en que la empresa española logra este reconocimiento, tras obtenerlo también en 2023 y 2024. Según su cofundador Hugo Rodríguez de Prada, el premio supone «un orgullo, pero sobre todo una responsabilidad». La cadena, fundada en 2017, cuenta con 50 locales en España y elabora sus pizzas siguiendo la tradición napolitana, con masas de fermentación larga e ingredientes importados de Italia.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/una-cadena-con-un-restaurante-en-el-centro-de-pamplona-elegida-la-mejor-de-pizza-artesanal-del-mundo/"
-    }
-   ]
   }
  ],
- "t": "2026-11-30T07:34Z"
+ "t": "2026-11-30T13:16Z"
 }
