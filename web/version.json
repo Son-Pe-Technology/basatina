@@ -1,8 +1,8 @@
 {
- "version": 705,
+ "version": 706,
  "apk": 41,
  "files": {
-  "abiertos.js": "0830fa50a1bb83b340398c10a00d3865ae7584ed",
+  "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
   "accesos-libres.js": "f1f843a4acffad81389a751c814dc51397de181c",
   "agenda.js": "d217eb1da429425e2cfb8a4c63541f3568df3541",
   "aitaball-mesa.webp": "f974a2f72d10f17465d523896aaa6b5ddd5dfabb",
