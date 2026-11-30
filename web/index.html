@@ -1115,7 +1115,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
-<script src="idiomas.js?v=cf3bd10d"></script>
+<script src="idiomas.js?v=b5b1b0b8"></script>
 <script src="eu.js?v=8e229a63"></script>
 <script src="plegables.js?v=b6359312"></script>
 <script>
@@ -1821,6 +1821,8 @@ const DOW=LANG==='eu'?EU_DOW:['dom','lun','mar','mié','jue','vie','sáb'],MES=L
 function wDesc(c){if(c==null)return'';if(c===0)return'Despejado';if(c<=2)return'Poco nuboso';if(c===3)return'Cubierto';if(c===45||c===48)return'Niebla';
   if(c>=95)return'Tormenta';if(c>=85)return'Chubascos de nieve';if(c>=80)return'Chubascos';if(c>=71)return'Nieve';if(c>=61)return'Lluvia';if(c>=51)return'Llovizna';return'';}
 let TOWN=0;try{TOWN=+(localStorage.getItem('town')||0)||0;}catch(e){}
+// 30 nov. 2026: cualquier pueblo de Navarra (tiempo-detalle.js). El elegido fuera de la lista va en un hueco extra al final de TOWNS
+const TOWNS_BASE=TOWNS.length;try{const x=JSON.parse(localStorage.getItem('townExtra')||'null');if(x&&x[0]&&isFinite(x[1])&&isFinite(x[2]))TOWNS.push([String(x[0]),+x[1],+x[2]]);}catch(e){}if(!TOWNS[TOWN])TOWN=0;
 function fillTowns(sel){sel.innerHTML=TOWNS.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');sel.value=TOWN;}
 function setTown(i){TOWN=+i;try{localStorage.setItem('town',TOWN);}catch(e){}document.getElementById('tTown').value=TOWN;document.getElementById('cTown').value=TOWN;
   try{if(typeof isBna==='function'&&isBna()){PVD=null;pvLoad();}}catch(e){}}   // el tiempo del inicio sigue al pueblo elegido
@@ -5254,5 +5256,6 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="rios-norte.js?v=0c42b87e"></script>
 <script src="gps.js?v=83f012bc"></script>
 <script src="elecciones.js?v=3f010bad"></script>
+<script src="tiempo-detalle.js?v=9a6e346a"></script>
 </body>
 </html>
