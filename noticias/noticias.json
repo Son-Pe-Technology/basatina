@@ -1,12 +1,61 @@
 {
-"t": "2026-11-30T12:45Z",
+"t": "2026-11-30T14:11Z",
 "items": [
+{
+"t": "Un hombre de 35 años ingresa al HUN tras sufrir accidente laboral en Obanos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/un-hombre-de-35-anos-trasladado-al-hun-tras-un-accidente-laboral-en-obanos/",
+"f": "Pamplona Actual",
+"d": "2026-11-30T13:48Z",
+"c": "Sucesos"
+},
+{
+"t": "Mujer de 59 años hospitalizada tras caída en empresa agroalimentaria de Etxarren",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/una-mujer-de-59-anos-trasladada-al-hun-tras-caer-desde-su-altura-en-una-empresa-agroalimentaria-de-etxarren/",
+"f": "Pamplona Actual",
+"d": "2026-11-30T13:35Z",
+"c": "Economía"
+},
+{
+"t": "Estas son las actividades que dan hoy la bienvenida a la Navidad en Pamplona",
+"u": "https://cadenaser.com/navarra/2026/11/30/estas-son-las-actividades-que-dan-la-bienvenida-hoy-a-la-navidad-en-pamplona-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-11-30T13:26Z",
+"c": "Navarra"
+},
+{
+"t": "Hacienda cambia las normas para 2027 y sube a miles de autónomos en 1.000 euros la deducción por gastos difíciles de justificar: aumenta un 5% la deducción en el IRPF",
+"u": "https://www.cope.es/actualidad/economia/noticias/hacienda-cambia-normas-2027-sube-miles-autonomos-1-000-euros-deduccion-gastos-dificiles-justificar-aumenta-5-deduccion-irpf-20261129_3482623.html",
+"f": "COPE",
+"d": "2026-11-30T13:07Z",
+"c": "Economía"
+},
+{
+"t": "La jota es vida: Aroa Osés, la voz que reina en Tudela con el Premio Comunidad Foral de Navarra",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/jota-vida-aroa-oses-voz-reina-tudela-premio-comunidad-foral-navarra-20261130_3485072.html",
+"f": "COPE",
+"d": "2026-11-30T13:04Z",
+"c": "Navarra"
+},
 {
 "t": "De la detección rápida de patógenos en los alimentos a prolongar la vida útil de la comida para mascotas",
 "u": "https://navarracapital.es/de-la-deteccion-rapida-de-patogenos-en-los-alimentos-a-prolongar-la-vida-util-de-la-comida-para-mascotas/",
 "f": "Navarra Capital",
 "d": "2026-11-30T12:39Z",
 "c": "Navarra"
+},
+{
+"t": "Herida una mujer de 59 años en un accidente laboral en una empresa agroalimentaria de Etxarren",
+"u": "https://www.europapress.es/navarra/noticia-herida-mujer-59-anos-accidente-laboral-empresa-agroalimentaria-etxarren-20261130133809.html",
+"f": "Europa Press",
+"d": "2026-11-30T12:38Z",
+"c": "Sucesos"
+},
+{
+"t": "LaLiga da a conocer el horario para el Osasuna-Villarreal: esta vez, en sábado",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/30/laliga-da-conocer-horario-osasuna-villarreal-vez-sabado-844293-32.html",
+"f": "Diario de Navarra",
+"d": "2026-11-30T12:37Z",
+"c": "Deportes"
 },
 {
 "t": "El mercado de apuestas deportivas enfrenta desafíos regulatorios en España",
@@ -16,17 +65,17 @@
 "c": "Navarra"
 },
 {
+"t": "Herido leve un varón de 35 años en un accidente laboral en Obanos",
+"u": "https://www.europapress.es/navarra/noticia-herido-leve-varon-35-anos-accidente-laboral-obanos-20261130133446.html",
+"f": "Europa Press",
+"d": "2026-11-30T12:34Z",
+"c": "Sucesos"
+},
+{
 "t": "El impacto del programa Aftercare en las empresas de la Zona Media de Navarra",
 "u": "https://navarracapital.es/el-impacto-del-programa-aftercare-en-las-empresas-de-la-zona-media-de-navarra/",
 "f": "Navarra Capital",
 "d": "2026-11-30T12:22Z",
-"c": "Economía"
-},
-{
-"t": "Hacienda cambia las normas para 2027 y sube a miles de autónomos en 1.000 euros la deducción por gastos difíciles de justificar: aumenta un 5% la deducción en el IRPF",
-"u": "https://www.cope.es/actualidad/economia/noticias/hacienda-cambia-normas-2027-sube-miles-autonomos-1-000-euros-deduccion-gastos-dificiles-justificar-aumenta-5-deduccion-irpf-20261129_3482623.html",
-"f": "COPE",
-"d": "2026-11-30T12:17Z",
 "c": "Economía"
 },
 {
@@ -156,13 +205,6 @@
 "c": "Navarra"
 },
 {
-"t": "\"Para el país es un momento venturoso porque se acabó la legislatura que nunca debió haber empezado\"",
-"u": "https://www.cope.es/programas/herrera-en-cope/monologo-de-las-8-de-herrera/monologos/pais-momento-venturoso-acabo-legislatura-nunca-debio-haber-empezado-20261130_3484705.html",
-"f": "COPE",
-"d": "2026-11-30T07:34Z",
-"c": "Navarra"
-},
-{
 "t": "Estos son los partidos más votados en cada municipio de Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/son-partidos-votados-municipio-navarra-844271-15.html",
 "f": "Diario de Navarra",
@@ -237,13 +279,6 @@
 "u": "https://www.europapress.es/navarra/noticia-elma-saiz-juan-cruz-cigudosa-leticia-san-martin-sergio-sayas-eneka-maiz-cinco-diputados-navarra-20261129231654.html",
 "f": "Europa Press",
 "d": "2026-11-29T22:16Z",
-"c": "Navarra"
-},
-{
-"t": "El 10% de los divorcios contenciosos genera el 90% del trabajo en los juzgados",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/10-divorcios-contenciosos-genera-90-trabajo-juzgados-dnexclusivo-843628-15.html",
-"f": "Diario de Navarra",
-"d": "2026-11-29T18:00Z",
 "c": "Navarra"
 },
 {
