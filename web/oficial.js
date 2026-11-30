@@ -90,7 +90,8 @@
   };
   const datosTxt=t=>DATOS[t]?`<br>📚 Datos: ${DATOS[t]}.`:'';
   window.BNA_DATOS=DATOS;
-  const AVISO='BasatiNA es una app independiente y NO oficial. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público.';
+  /* 30 nov. 2026 (Pedro): en positivo, sin «app no oficial»; sigue cumpliendo Google Play (decir que no somos un organismo público + enlazar las fuentes) */
+  const AVISO='BasatiNA es un proyecto independiente de Son&amp;Pe Technology Systems. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público.';
   const AVISO2='Los datos públicos se toman de sus fuentes oficiales, que puedes consultar en los enlaces. Ante cualquier riesgo, haz caso siempre a los avisos oficiales.';
 
   function abrir(u){try{if(typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.openUrl)window.AndroidNet.openUrl(u);else window.open(u,'_blank');}catch(e){window.open(u,'_blank');}}
@@ -115,11 +116,11 @@
 
   // pantalla «Fuentes oficiales»
   const sec=document.createElement('section');sec.id='t-fuentes';
-  sec.innerHTML=`<div class="bnaOfi"><b>ℹ️ App no oficial</b>${AVISO}<br><br>${AVISO2}</div>
+  sec.innerHTML=`<div class="bnaOfi"><b>ℹ️ Proyecto independiente</b>${AVISO}<br><br>${AVISO2}</div>
 <div class="card"><b>🏛️ Fuentes oficiales de los datos públicos</b><div class="bnaFList">${Object.keys(FUENTES).map(k=>{const f=FUENTES[k];return `<a href="#" data-url="${f[1]}" class="bnaSrcA">${f[0]} ↗<small>${f[2]} · ${f[1]}</small></a>`;}).join('')}</div></div>
 <div class="card"><div class="note">BasatiNA es un proyecto gratuito y sin ánimo de lucro de Son&amp;Pe Technology Systems. Contacto: <a href="mailto:participa@basatina.es" style="color:var(--acc)">participa@basatina.es</a>. Otras fuentes no públicas (Open‑Meteo, OpenStreetMap, RainViewer…) están en «📚 Fuentes y créditos».</div></div>`;
   const last=document.querySelectorAll('section');(last[last.length-1]||document.body).after(sec);
-  if(typeof TITLES!=='undefined')TITLES.fuentes='🏛️ Fuentes oficiales · App no oficial';
+  if(typeof TITLES!=='undefined')TITLES.fuentes='🏛️ Fuentes oficiales';
   // botón en el menú, junto a «Fuentes y créditos»
   const cr=document.querySelector('#drawer button[data-t="creditos"]');
   if(cr&&!document.querySelector('#drawer button[data-t="fuentes"]')){const b=document.createElement('button');b.dataset.t='fuentes';b.textContent='🏛️ Fuentes oficiales';b.onclick=()=>showTab('fuentes');cr.before(b);}
@@ -127,7 +128,7 @@
   // tarjeta fija en Inicio y en «Acerca de»
   function tarjeta(id){const s=document.getElementById(id);if(!s||s.querySelector('.bnaOfi'))return;
     const d=document.createElement('div');d.className='bnaOfi';
-    d.innerHTML=`<b>ℹ️ App no oficial</b>${AVISO}<br><button class="bnaOfiBtn">🏛️ Ver fuentes oficiales</button>`;
+    d.innerHTML=`<b>ℹ️ Proyecto independiente</b>${AVISO}<br><button class="bnaOfiBtn">🏛️ Ver fuentes oficiales</button>`;
     d.querySelector('button').onclick=()=>showTab('fuentes');s.prepend(d);}
 
   // fuente de cada pantalla con datos públicos: abajo del todo y en letra pequeña, como en Inicio
@@ -136,7 +137,7 @@
   function franja(t){const k=SRC_TAB[t]||[];if(!k.length&&!DATOS[t])return;const sid=(t==='sim'||t==='libre')?'mapa':t;const s=document.getElementById('t-'+sid);if(!s)return;
     const vieja=s.querySelector(':scope>.bnaSrc');if(vieja)vieja.remove();
     let d=s.querySelector(':scope>.bnaPieSrc');if(!d){d=document.createElement('div');d.className='bnaPie bnaPieSrc';
-      d.innerHTML=`${k.length?`🏛️ Fuente oficial: ${k.map(enlace).join(' · ')}<br>`:''}ℹ️ BasatiNA no es una app oficial. <a href="#" onclick="showTab('fuentes');return false" style="color:var(--acc);text-decoration:underline">Más información</a>${datosTxt(t)}`;}
+      d.innerHTML=`${k.length?`🏛️ Fuente oficial: ${k.map(enlace).join(' · ')}<br>`:''}ℹ️ BasatiNA es un proyecto independiente. <a href="#" onclick="showTab('fuentes');return false" style="color:var(--acc);text-decoration:underline">Más información</a>${datosTxt(t)}`;}
     s.appendChild(d);}
   const franjaLuego=t=>{franja(t);setTimeout(()=>franja(t),1500);setTimeout(()=>franja(t),5000);};
 
@@ -145,7 +146,7 @@
     if(!d){d=document.createElement('div');d.className='bnaPie';
       /* 26 nov. 2026 (Pedro): más discreto: dos líneas cortas (el aviso entero está en «Fuentes oficiales» y al abrir la app por primera vez) */
       const fu=k=>`<a href="#" data-url="${FUENTES[k][1]}" class="bnaSrcA">${FUENTES[k][0].split(' · ')[0]}</a>`;
-      d.innerHTML=`ℹ️ BasatiNA es una app independiente y no oficial: no está vinculada a ningún organismo público. <a href="#" onclick="showTab('fuentes');return false">Fuentes oficiales</a>: ${['aemet','saih','navarra'].map(fu).join(' · ')}${DATOS.mtiempo?`<br>Datos: ${DATOS.mtiempo}.`:''}`;}
+      d.innerHTML=`ℹ️ BasatiNA es un proyecto independiente, sin relación con ningún organismo público. <a href="#" onclick="showTab('fuentes');return false">Fuentes oficiales</a>: ${['aemet','saih','navarra'].map(fu).join(' · ')}${DATOS.mtiempo?`<br>Datos: ${DATOS.mtiempo}.`:''}`;}
     s.appendChild(d);}
   const _st=showTab;showTab=function(t){_st(t);try{if(t==='mtiempo')pie();if(t==='about')tarjeta('t-about');franjaLuego(t);}catch(e){}};
   pie();setTimeout(pie,1500);setTimeout(pie,5000);tarjeta('t-about');
@@ -154,7 +155,7 @@
   // aviso la primera vez que se abre la app
   let visto=false;try{visto=localStorage.getItem('bnaNoOficial')==='1';}catch(e){}
   if(!visto){const m=document.createElement('div');m.id='bnaOfiModal';
-    m.innerHTML=`<div><div style="font-size:18px;font-weight:800;margin-bottom:8px">ℹ️ App no oficial</div><p>${AVISO}</p><p>${AVISO2}</p>
+    m.innerHTML=`<div><div style="font-size:18px;font-weight:800;margin-bottom:8px">ℹ️ Proyecto independiente</div><p>${AVISO}</p><p>${AVISO2}</p>
 <button class="bnaOfiBtn" id="bnaOfiOk">Entendido</button> <button class="bnaOfiBtn" id="bnaOfiVer" style="background:none;color:var(--acc);border:1px solid var(--acc)">Ver fuentes oficiales</button></div>`;
     document.body.appendChild(m);
     const cerrar=()=>{try{localStorage.setItem('bnaNoOficial','1');}catch(e){}m.remove();};

@@ -19,7 +19,7 @@
   const LEG=[
   ['📜','Aviso legal',()=>`
 <p><b>Quién está detrás.</b> BasatiNA (app y web basatina.es) es un proyecto gratuito y sin ánimo de lucro de <b>Son&amp;Pe Technology Systems</b> (marca registrada). Titular: Pedro Iglesias Goñi · Navarra (España). Contacto: ${mail}.</p>
-<p><b>App no oficial.</b> BasatiNA es independiente: no representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público. Los datos públicos se muestran tal como los publican sus fuentes, pueden tener retrasos o errores y no sustituyen a los avisos oficiales. En una emergencia, llama al <b>112</b>.</p>
+<p><b>Proyecto independiente.</b> BasatiNA no representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público. Los datos públicos se muestran tal como los publican sus fuentes, pueden tener retrasos o errores y no sustituyen a los avisos oficiales. En una emergencia, llama al <b>112</b>.</p>
 <p><b>Propiedad intelectual.</b> El nombre, el logo y el diseño de BasatiNA y de Son&amp;Pe son de sus titulares. Los datos de terceros son de sus fuentes y se usan según sus licencias. Las fotos de la comunidad siguen siendo de quien las hizo.</p>
 <p><b>Ley aplicable:</b> la española.</p>
 <p>Texto completo: ${a(W+'aviso-legal.html')}</p>`],

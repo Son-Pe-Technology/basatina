@@ -71,7 +71,7 @@ public class Principal extends Pantalla {
         ip.texto = String.valueOf(peso);
         hueco(6); t("Toca «Tu peso» para cambiarlo: sirve para calcular las kcal.", 10, GRIS, false);
         if (d.tTiempo > 0) t("Tiempo de las " + DateFormat.format("HH:mm", d.tTiempo), 10, GRIS, false);
-        hueco(4); t("Datos: Open‑Meteo, IGN, RainViewer, OpenStreetMap e IDENA. App no oficial.", 10, GRIS, false);
+        hueco(4); t("Datos: Open‑Meteo, IGN, RainViewer, OpenStreetMap e IDENA. Proyecto independiente.", 10, GRIS, false);
     }
 
     void abreMapa(boolean radar) {
