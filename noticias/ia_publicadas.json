@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "13e7f6a84e32",
+   "pub": "2026-11-30T16:03Z",
+   "titulo": "Accidente laboral en empresa agroalimentaria de Etxarren",
+   "texto": "Una trabajadora sufrió una caída el lunes por la mañana en una empresa agroalimentaria de Etxarren, en el Valle de Arakil, alrededor de las 10:30. Presentaba una contusión costal y fue trasladada al Hospital Universitario de Navarra con pronóstico reservado. Los servicios de emergencia y la Policía Foral acudieron al lugar.",
+   "pueblo": "Etxarren",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/una-mujer-de-59-anos-trasladada-al-hun-tras-caer-desde-su-altura-en-una-empresa-agroalimentaria-de-etxarren/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-herida-mujer-59-anos-accidente-laboral-empresa-agroalimentaria-etxarren-20261130133809.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e821ee7658b8",
    "pub": "2026-11-30T14:39Z",
    "titulo": "Desmantelan una red de tráfico de drogas en Cintruénigo junto a zona infantil",
@@ -769,26 +788,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "19541b93f955",
-   "pub": "2026-11-27T10:06Z",
-   "titulo": "Herido leve en colisión entre dos vehículos en Lodosa",
-   "texto": "Una persona resultó herida leve en una colisión entre dos coches la noche del jueves en Lodosa, en la intersección de avenida de la Ribera y paseo El Ferial, a las 21:36 horas. El herido presentaba contusión facial y fue trasladado al Hospital García Orcoyen de Estella, mientras otras dos personas recibieron atención en el lugar. Bomberos, ambulancia, equipo médico y Guardia Civil acudieron al suceso, que también afectó al cableado eléctrico.",
-   "pueblo": "Lodosa",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/herido-leve-un-joven-de-22-anos-tras-una-colision-entre-dos-vehiculos-en-lodosa/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/11/27/herido-leve-colision-dos-vehiculos-lodosa-843953-19.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-11-30T13:16Z"
+ "t": "2026-11-30T16:03Z"
 }
