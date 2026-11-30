@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "175ca2ece387",
+   "pub": "2026-11-30T14:39Z",
+   "titulo": "Empresas navarras crean ingredientes de alto valor a partir de leguminosas",
+   "texto": "El proyecto Legunova, liderado por el clúster agroalimentario NAGRIFOOD, ha completado su segundo año de trabajo transformando subproductos de guisante, garbanzo, lenteja y haba en ingredientes funcionales y bioestimulantes. Empresas como Grupo AN, Delso, Tutti Food Group, Caviar Pirinea y Cocuus, junto con CNTA y universidades navarras, han desarrollado procesos de fermentación que mejoran las propiedades nutricionales de la cascarilla de guisante, extractos con compuestos bioactivos para agricultura sostenible, e ingredientes texturizados para alimentos de origen vegetal como espaguetis con salsa boloñesa. Los avances abren nuevas cadenas de valor y reducen desperdicios en la producción agroalimentaria regional, con financiación del Gobierno de Navarra y fondos FEDER.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/de-la-deteccion-rapida-de-patogenos-en-los-alimentos-a-prolongar-la-vida-util-de-la-comida-para-mascotas/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/los-nuevos-ingredientes-y-alimentos-creados-por-empresas-navarras-con-subproductos-de-leguminosas/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/el-proyecto-legunova-convierte-la-cascarilla-de-guisante-en-ingredientes-bioestimulantes-y-alimentos-de-valor-anadido/"
+    }
+   ]
+  },
+  {
    "id": "b7552dd916cf",
    "pub": "2026-11-30T13:16Z",
    "titulo": "Herido un conductor en colisión entre dos camiones en la PA-30",
@@ -756,25 +778,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-cizur/extinguido-un-incendio-en-una-empresa-de-astrain/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "8988471d5ac7",
-   "pub": "2026-11-27T10:06Z",
-   "titulo": "Tres entidades galardonadas en los Premios de Innovación Social de Pamplona 2026",
-   "texto": "La Fundación Koine-Aequalitas, Médicos del Mundo Navarra y la Fundación ASPACE Navarra han recibido los Premios de Innovación Social del Ayuntamiento de Pamplona en su edición 2026, cuya entrega tuvo lugar el jueves en Civivox Condestable. Koine-Aequalitas obtuvo el primer premio de 1.500 euros por un proyecto que incorpora mediadores migrantes en las Unidades de Barrio para mejorar la atención de los servicios públicos. Médicos del Mundo y ASPACE Navarra recibieron sendos accésits de 750 euros por iniciativas de empoderamiento de mujeres jóvenes afrodescendientes y promoción de vocaciones STEM en personas con parálisis cerebral, respectivamente. La Asociación Navarra de Laringectomizados fue reconocida con una mención especial por su aplicación gratuita de comunicación aumentativa. La convocatoria reunió 11 candidaturas sobre inclusión social, convivencia intercultural y accesibilidad.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/los-premios-de-innovacion-social-de-pamplona-distinguen-a-koine-aequalitas-medicos-del-mundo-y-aspace-navarra/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/los-premios-de-innovacion-social-2026-del-ayuntamiento-de-pamplona-distinguen"
     }
    ],
    "auto": true
