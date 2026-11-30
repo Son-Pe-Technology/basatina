@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "id": "d1d5aaea0c2d",
+   "pub": "2026-11-30T07:34Z",
+   "titulo": "Una profesional navarra impulsa proyectos en el Banco Mundial desde Viena",
+   "texto": "Ingrid Jaklitsch, que se enamoró de Pamplona durante sus estudios en la Universidad de Navarra, trabaja desde hace quince años en el Banco Mundial como project manager y analista financiera. Ha coordinado iniciativas en África, Asia Central y Europa enfocadas en mejorar vivienda, acceso a agua potable y educación en países en desarrollo. Tras trabajar desde Washington, se trasladó recientemente a Viena, donde coordina proyectos en Europa y Asia Central.",
+   "pueblo": "Pamplona",
+   "cat": "Navarros por el mundo",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-navarra-de-corazon-que-ayuda-a-paises-desfavorecidos-desde-el-banco-mundial/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "672b89ba4deb",
    "pub": "2026-11-29T21:47Z",
    "titulo": "Dos heridos leves en una salida de vía en las Bardenas Reales",
@@ -753,26 +768,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/una-cadena-con-un-restaurante-en-el-centro-de-pamplona-elegida-la-mejor-de-pizza-artesanal-del-mundo/"
     }
    ]
-  },
-  {
-   "id": "6d1b2965f0c0",
-   "pub": "2026-11-26T21:54Z",
-   "titulo": "Pacientes de clínica dental protestan en Pamplona por cierre repentino",
-   "texto": "Alrededor de 600 personas afectadas por el cierre de una clínica dental se concentraron en la plaza del Ayuntamiento de Pamplona para exigir soluciones a las instituciones públicas. El centro, adquirido por el Grupo Oralis en 2018, entró recientemente en concurso de acreedores. Los pacientes denuncian varios perjuicios: algunos pagaron tratamientos completos por adelantado sin poder recuperar el dinero, otros continúan pagando préstamos bancarios por intervenciones sin terminar, y muchos tienen dificultades para acceder a sus historiales clínicos. Bajo el lema «¡Solución ya!», la concentración reclama intervención de las autoridades sanitarias y de Consumo.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/solucion-ya-los-afectados-por-el-cierre-de-los-arcos-deprit-alzan-la-voz-en-una-concentracion-en-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/26/afectados-cierre-clinica-dental-arcos-deprit-piden-solucion-pamplona-843907-16.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-11-29T21:47Z"
+ "t": "2026-11-30T07:34Z"
 }
