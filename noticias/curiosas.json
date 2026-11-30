@@ -1,14 +1,7 @@
 {
-"t": "2026-11-30T07:59Z",
-"turno": "2026-11-30-m",
+"t": "2026-11-30T13:45Z",
+"turno": "2026-11-30-t",
 "dest": [
-{
-"k": "2026-11-26-t",
-"t": "Del récord Guinness de Aitana Bonmatí a la memoria de Almudena Grandes: la agenda semanal de 'Las Top 100'",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPN3l1UmstQXRRZTN4UmhEdDVWUmRDenRfN1VyaEJhUlpKaWo4dEpnRWMtLUVZQk5BemRQUFV0OVNRalhCNF83TWlNcjlCQ01vN1ZWT1lnZWhDdHBNZlNXMkprVVlwd0RRbUFXcEk0LURJbjlRLUxmak1qaUFpdWtvZU5WbTBmb0RqOThfRVNOVTE1RHZHZHZTMUtneGtxUWtvcnRkV0xzbU9RQl9QZGo0alZ6QlZIajVFd1VPQmI2STVlMHNOVzBRbHMxY3lSZnprdEpISzg0cldCSHpxRmxn0gHkAUFVX3lxTE5SUUlKeGxMUXBWaWZVY0JzQVVrVVZtVFlQS0tYVjN2eG9rcjk0QTlPcTlCdXY4NS1qQnd3WUotcThfRWh0ZTdKOWoyUV9GWm5tTTZXVHh0dVNITFhjSkV6V2dwSkd0V0FrUmNTODZJMWNtN0xRbWlOdG9MRGZrYmxJbE80aUlFeU0yai1iRkFiSEpqcGJkS28zVGQxdzNJRDJNUnpnS1JCLWJZSTdmdVRLNDZGczlKUXZfV0ZnNG1jellJcUktRTdUXzc5QjF3ZlRFT1NsMVBvcjlNemhDTTA5S0pJUg?oc=5",
-"f": "El Español",
-"d": "2026-11-26T06:50Z"
-},
 {
 "k": "2026-11-26-n",
 "t": "“Un perro me mordió”: la surrealista anécdota de David Broncano cuando fue a votar por correo",
@@ -85,19 +78,33 @@
 "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU05LaWgwMmdDX1VPRzFHT2dYZzY1cWNFZFhmUE0zM19MZnRhSklBMk55dlpMMlN2X1dUOExsU3gzVzZSSU85eGdqNWdKLTA1b29Wa2VWTFFjVEhvLUlqaTBudXIzWHpOSXNJRkE3NU9jdXMwbDhEWndPd29weEk1TXBNSWNCNWkyMkdDTklrUS05UE1xcVU5U0xMMkFTaktiQUxQX3ZFUmVIdi1QRHNQb3NKN2h4WDVZTGFReGlTYS1LdlRV0gHKAUFVX3lxTE93WUJxa3ZTWFBSSGhpcnZYU1ZLcGFNbTVGZWQtclNnaGRXSFlNeWJYck1FSUtHODhRX0tKSVU0eGh5d0R2cG9LNmdHMGxyaG1OM2hJNk8zS044R1RxNEJFa0ZLUlFja3J6eVVmamtmbGdKdnF0TEdNT3BrWnd1bjB0RnBOOUw5bUdRWDh6TG9rSkxzMWFNM1VtWnNGWUUzbDMyQng5ODhjTFZ0TGNXLUl0bndVS1piU0FkaGNLa2kwaFlZNVBub0V1VUE?oc=5",
 "f": "La Vanguardia",
 "d": "2026-11-30T06:19Z"
+},
+{
+"k": "2026-11-30-t",
+"t": "Alicante despliega su Belén Gigante de récord Guinness para la inauguración de este viernes",
+"u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRjE1TkROTTJHWGxmcDgtc0tEV0JaSVU4SnBVbm0yR3p3WnZhZ0lfM3V4bm04TnlNeXVwVXJHaFJiWjJMX19ZTTEzV1REVXROZlFCaVNPRmdXak9MSGNTNmQ5SUdMT20xek1iaUJSSmZNb0tDckloWnh2VHllTmRzNUNIaHZxZWd3SWtfNHlFU2ZzQ1NFYWw2enhHSVAxMEJhNXczcmtka3c2cFZDTnNKalNnUHBEMk9pNk1zcU1Tb2o2U2ppZTM5Q1pIcnZ3bWU4MmRGR1JKcnZHUHBsNDJUQjJjMURtYjVsbW9OLUZPR3RyWjJxNWREXzFSU2FfMDR1M1d5dEtzTHZMd9IBjwJBVV95cUxOSDFJLXo2UEhaT3djQTVjb2xNYldNQVFtUDlvaXZSaERhLWpDZlNkWUVHYlYzeGQ5c1ZFdmIwUjhYR3JBak5adDdaSldtQWl6N3dNOXlDa3RoczM2c0MtMjVha1dnZ0RjajFRaEpmTkdpYmlZeVJHd3F1Zjd3UmExVmZPUUFsRWkyWFh1aGNUbEcxb0hKcFk0U1dDT0t5bGFHMXEyQVlZLVdKVTFYUENvcTVYSkJXbVZzRkl2UEljcmRzU19TTTVJenBSZlhTWVZ6Z3ZuVTVudll5R2t6Z0xYVTZoUThQQUlMWXBKdGp0UVh6MGJqazVISlBsUXVtZkNRbmw1dDFiT2ZpU1c1dVhR?oc=5",
+"f": "COPE",
+"d": "2026-11-30T11:55Z"
 }
 ],
 "items": [
 {
+"t": "Alicante despliega su Belén Gigante de récord Guinness para la inauguración de este viernes",
+"u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRjE1TkROTTJHWGxmcDgtc0tEV0JaSVU4SnBVbm0yR3p3WnZhZ0lfM3V4bm04TnlNeXVwVXJHaFJiWjJMX19ZTTEzV1REVXROZlFCaVNPRmdXak9MSGNTNmQ5SUdMT20xek1iaUJSSmZNb0tDckloWnh2VHllTmRzNUNIaHZxZWd3SWtfNHlFU2ZzQ1NFYWw2enhHSVAxMEJhNXczcmtka3c2cFZDTnNKalNnUHBEMk9pNk1zcU1Tb2o2U2ppZTM5Q1pIcnZ3bWU4MmRGR1JKcnZHUHBsNDJUQjJjMURtYjVsbW9OLUZPR3RyWjJxNWREXzFSU2FfMDR1M1d5dEtzTHZMd9IBjwJBVV95cUxOSDFJLXo2UEhaT3djQTVjb2xNYldNQVFtUDlvaXZSaERhLWpDZlNkWUVHYlYzeGQ5c1ZFdmIwUjhYR3JBak5adDdaSldtQWl6N3dNOXlDa3RoczM2c0MtMjVha1dnZ0RjajFRaEpmTkdpYmlZeVJHd3F1Zjd3UmExVmZPUUFsRWkyWFh1aGNUbEcxb0hKcFk0U1dDT0t5bGFHMXEyQVlZLVdKVTFYUENvcTVYSkJXbVZzRkl2UEljcmRzU19TTTVJenBSZlhTWVZ6Z3ZuVTVudll5R2t6Z0xYVTZoUThQQUlMWXBKdGp0UVh6MGJqazVISlBsUXVtZkNRbmw1dDFiT2ZpU1c1dVhR?oc=5",
+"f": "COPE",
+"d": "2026-11-30T11:55Z",
+"p": 6
+},
+{
 "t": "Venezuela bate el récord Guinness de la banda de marcha más grande del mundo",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU05LaWgwMmdDX1VPRzFHT2dYZzY1cWNFZFhmUE0zM19MZnRhSklBMk55dlpMMlN2X1dUOExsU3gzVzZSSU85eGdqNWdKLTA1b29Wa2VWTFFjVEhvLUlqaTBudXIzWHpOSXNJRkE3NU9jdXMwbDhEWndPd29weEk1TXBNSWNCNWkyMkdDTklrUS05UE1xcVU5U0xMMkFTaktiQUxQX3ZFUmVIdi1QRHNQb3NKN2h4WDVZTGFReGlTYS1LdlRV0gHKAUFVX3lxTE93WUJxa3ZTWFBSSGhpcnZYU1ZLcGFNbTVGZWQtclNnaGRXSFlNeWJYck1FSUtHODhRX0tKSVU0eGh5d0R2cG9LNmdHMGxyaG1OM2hJNk8zS044R1RxNEJFa0ZLUlFja3J6eVVmamtmbGdKdnF0TEdNT3BrWnd1bjB0RnBOOUw5bUdRWDh6TG9rSkxzMWFNM1VtWnNGWUUzbDMyQng5ODhjTFZ0TGNXLUl0bndVS1piU0FkaGNLa2kwaFlZNVBub0V1VUE?oc=5",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU05LaWgwMmdDX1VPRzFHT2dYZzY1cWNFZFhmUE0zM19MZnRhSklBMk55dlpMMlN2X1dUOExsU3gzVzZSSU85eGdqNWdKLTA1b29Wa2VWTFFjVEhvLUlqaTBudXIzWHpOSXNJRkE3NU9jdXMwbDhEWndPd29weEk1TXBNSWNCNWkyMkdDTklrUS05UE1xcVU5U0xMMkFTaktiQUxQX3ZFUmVIdi1QRHNQb3NKN2h4WDVZTGFReGlTYS1LdlRV?oc=5",
 "f": "La Vanguardia",
 "d": "2026-11-30T06:19Z",
 "p": 6
 },
 {
 "t": "Venezuela reúne a más de 13.000 músicos para romper el récord Guinness de la banda más grande",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzU4N2NtZThOSWVGdncwMndQbGVFanZmYzhpQ0x5bkUtMmJRRDY1aGZvWnA4aW11WjNVbS0zVjVaeXF0VWZDLUptVURmVEJxRkhCUDhvSzRsS0tGTERvSmh6TldHTXJsX0g4R0ZKVkdTV3NPd08wbVk1QnlKalJGTWdvNVFoc1ZDZXJZOWVVVzB2QXVrNnMxN2Q5RHR2OTAzN0NiMnhaWG5GNTdXd0RtSFV0cGVubmEwTXRNTzltTTZuRjRydGFJWdIBzgFBVV95cUxQcXNDWThlME9EQTJPMF9KN3NiV085WXpYSldCT0FTVVZzSmZZQ1M4T2NBYTE5TDlPemx4UHpEZWtTUlViZ21XT2tlN2xmMFdLUHJGU1BpeS02U1RRa2Rka3ZpMXJWR1djSEktY2tWRmEyQXRERHdTcmYwSERXZFpvOEhKOTNBTE85eFJuMm13NkNBNlhtYmpYLUdFR3dNdEdqVGcyWXZQemFlYjVKblB3eG9KQmk0bk0tNkNra01CcnVCMjNIUmI3OVlVc3ZTUQ?oc=5",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcXNDWThlME9EQTJPMF9KN3NiV085WXpYSldCT0FTVVZzSmZZQ1M4T2NBYTE5TDlPemx4UHpEZWtTUlViZ21XT2tlN2xmMFdLUHJGU1BpeS02U1RRa2Rka3ZpMXJWR1djSEktY2tWRmEyQXRERHdTcmYwSERXZFpvOEhKOTNBTE85eFJuMm13NkNBNlhtYmpYLUdFR3dNdEdqVGcyWXZQemFlYjVKblB3eG9KQmk0bk0tNkNra01CcnVCMjNIUmI3OVlVc3ZTUdIBzgFBVV95cUxQcXNDWThlME9EQTJPMF9KN3NiV085WXpYSldCT0FTVVZzSmZZQ1M4T2NBYTE5TDlPemx4UHpEZWtTUlViZ21XT2tlN2xmMFdLUHJGU1BpeS02U1RRa2Rka3ZpMXJWR1djSEktY2tWRmEyQXRERHdTcmYwSERXZFpvOEhKOTNBTE85eFJuMm13NkNBNlhtYmpYLUdFR3dNdEdqVGcyWXZQemFlYjVKblB3eG9KQmk0bk0tNkNra01CcnVCMjNIUmI3OVlVc3ZTUQ?oc=5",
 "f": "El Español",
 "d": "2026-11-29T22:12Z",
 "p": 6
@@ -124,11 +131,60 @@
 "p": 5
 },
 {
+"t": "El curioso hongo que crece en el lugar más inesperado, ¿sabes cuál?",
+"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDJ3OTc1b0tOTXFwSzhOdkdaZ3NJdWR3aXdRS3JQRUNPR05ibXhjTm53VjQtYjVmUlVPLUlBZDlvRFpuVGRTY1BXZnI0Y3NnbF9HM0ZnUEliZmdTRXQzOF9nSXNwazZlQXFFVzc1QTNKVkdlaS1MVk1ERURzcE9Wa2Y3UEMwdEU2TGp1TUF0QUYwQ1Zlc1BpX0pMeEROMWZrNFV3TzhIMEdmcEl1cnNJSm5hdXdFc3RNdVB0VGxMS0NEWTYxWHdzd0xQa3B5QVd2cTUw0gHYAUFVX3lxTE5FOXJJTHpPWHllY05CNlF6bFItaUxERkJYbEMxc3ZRNWNtVUtha1cwUDJyR2V3THlYMUVWLWNPbzl2RUkwRWxKVzZHMHhEMmRvdG5uaERvakJVVjZoMkx5MkVVM0dON01IX1pTamI1TW1YVEJUd3RsWFFmWEc0eVFiWDJmTnhfc05rSE01ZlljSEw3WDJxYngtMXU1SUVvd0hIUFpEbUI5engya3pzdHJDOHN5TXdwTUo0bkdWZVNmZDZvREFXd0tvTnFJSXc3TGVWMkkyclZ0bg?oc=5",
+"f": "La Vanguardia",
+"d": "2026-11-30T10:00Z",
+"p": 4
+},
+{
 "t": "Vigo repartirá 2.500 euros en tarjetas regalo a los cortometrajes que mejor plasmen su Navidad: condiciones, categorías y plazos",
 "u": "https://www.telecinco.es/noticias/galicia/20261129/concurso-cortometrajes-90-segundos-navidad-vigo-pontevedra_18_020820689.html",
 "f": "Telecinco",
 "d": "2026-11-29T17:30Z",
 "p": 4
+},
+{
+"t": "El 'Hallssonazo' se hace viral",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTJiU0hUTGlhQ05vUGJKR3NzNEIyWnA3OHBfR0NWXzk0aGpqQ0JCencyLVJ3UmxMNmw2RTRQOFVxZGw4RkVBYmM1Vm9MTl91WGE2b1YySE43eFhHazdNSlA3SUpVTWkwUi04Nk5GbGlJNWhpWVNrSzV0SW93cGxVSXBlaEVReWJnMVJsQWNWRE9LUy1EemfSAZsBQVVfeXFMTmpMbHZOVmY5NTh4RUd6dmRXOC1BM1ZMU3VBQ1VlaU9LcDFoSGg2RHJUMzF6NFJ4U3FYMGpmbk5uX0poRUJtYmZ0eWZKT3laTEJWZ24xcGNfZms5VXZOTWg5LWFvYUt0eTVtajFDa0xVSjNpM2dTUFgwVFJiVlRFNW8weXFnZkZsOERfckloNlkwemJlTGxDRlVoUzQ?oc=5",
+"f": "El Periódico Extremadura",
+"d": "2026-11-30T13:09Z",
+"p": 3
+},
+{
+"t": "El curioso empate técnico del 29N en una población del Camp de Morvedre",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalMxdmh5dnQzTUJ5RlJJMExXZUYtVXkyTU5Gam9Ud0c2NnVzY0VrTlpOVXJVcUc4cnhuS0pCbndWM0ZicnZoV0VUNXRGVThBdWI2WXBvYTA3dmhJMnAxM2E1RWZjSVR1bVYwOFNUR2ZzdjhIM2txME1oUVphclNFZjRQbzEtdVpBTkhvUk9VM1hrQk1NNlFnVTBoYUctczRz0gGmAUFVX3lxTE9HWndNakxQekpfcERIVzlxWkFoSG9LZnBvQzJqd2xhZkM2NUNBYk43TVhBU1U5ZXI1MUdYcHM2WDFqc3NIWFZSUVIyYXFQQ0lLNEg3bzNRaF85LUR6NzJVUUpFZFhhZzVWblItdGdXM0EzTW1QMjZ2ajIyN2oxanhnc2k1NExCTUpnSnRMbEVDZkpwc1d5QmxvcjJiaDZrWjdVdGdqeGc?oc=5",
+"f": "Levante-EMV",
+"d": "2026-11-30T12:31Z",
+"p": 3
+},
+{
+"t": "El homenaje de la actriz Kristen Bell a su marido se hace viral otra vez, y la gente se fija en un detalle",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQUzNtVnJ1V2RPQ3NCX3NVOU1udXZ5UFI0d3l4NmI2Q2dwQnYwanppejF5ckdaSmtGM0piaFQ3c0xtYUJkR21ZNnVNM2twdTJWd08tWFV4QkJxT042YzNSQ1k2MnliX1A0MUFxLU9uLWsxelVzNEE?oc=5",
+"f": "Panda Curioso",
+"d": "2026-11-30T12:29Z",
+"p": 3
+},
+{
+"t": "'Resident Evil' (2026) en streaming: dónde ver la entrega más salvaje y divertida de la saga zombie",
+"u": "https://www.20minutos.es/cinemania/noticias/resident-evil-2026-streaming-donde-ver-pelicula_7065278_0.html",
+"f": "20minutos",
+"d": "2026-11-30T11:31Z",
+"p": 3
+},
+{
+"t": "La 'Historia Mínima': el insólito vuelo de Larry Walters",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbllRZE1XN2V6X0N5NFRJWHIxOHEwU3dsMGJhcTA2TjJLNzlka0pHMXdwSXNEb0xnaTZGdkwwYmJUSkw2VmIxRmRkUUlGOWItU25IUFMzUzlGc2c0WmlMcU11NGVtb3UwaXEtd2F1VUl3b01TcWNpa0MzYUdvN1RHbEh6UjdLMzNoZlRnVGd4YnpoaFA2ZlFYblVNendyRm5PM2UxSGpQUQ?oc=5",
+"f": "RTVE.es",
+"d": "2026-11-30T05:24Z",
+"p": 3
+},
+{
+"t": "El insólito secuestro de Fangio antes de un Gran Premio de Fórmula 1 por los hombres de Fidel Castro",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZElWWE92R2xiS0hpX19ZUExRdmNNZW9DNHdZZUtjQ19uOVViSEd2eW5WWHZESWMwTmtlckw0NG1LQjREWmpjVGI3aGdnN1EyWlI1UW9pN1V3QnVVcEZYb1F0aTR2SXFkVlE4VVJVNmVwTGV3R1IzMEtwdER5dzNTTWM3OWlNV2xabVg0TThYaVpNVHpEWXRmclF0MmRMNTdrZnZCcFJGNEFlSVRnQ2JNckViekpDYTRnRHVPMS13TkxLaVZEWHBSONIBzgFBVV95cUxQZUs1NlRjSlgxbzRzb2JfWnpwckdqSThDOUdzV3lwaDV3T0JBTTR5eVJPNlk3c08xQlQzeUdVUHR0Q2hqTEpNYkpSdXVGZXppQ3FFcmpWQUVOdVd5eTU4NEIzTnJ3ZXNGc3Nfd0RJYUJjTDVsYlAxZEZqM2Nmc1BfcXpRZGF6M01BcVg0aGcwOGtZQi0zb0RiY1duZEc1ejhNdkpSdEV6azBrR1NVQ0J6bkZ3UV9ZdzlwQ0VsS3ExMUJodGZ0cC1pYW4wWkhYQQ?oc=5",
+"f": "El Debate",
+"d": "2026-11-30T01:54Z",
+"p": 3
 },
 {
 "t": "El lamento de Jagoba Arrasate y la anécdota de Javier Aguirre con su goleador",
@@ -145,10 +201,10 @@
 "p": 3
 },
 {
-"t": "El curioso valle de ocho kilómetros de diámetro que es un antiguo cráter cuya única salida es el mar",
-"u": "https://www.eldiario.es/viajes/curioso-valle-ocho-kilometros-diametro-antiguo-crater-cuya-unica-salida-mar-pm_1_13701980.html",
-"f": "elDiario.es",
-"d": "2026-11-29T11:30Z",
+"t": "El curioso \"maniquí\" que se ocultaba en la Antecámara de la tumba de Tutankamón",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjhJSEtEMXV4d3RldU1yN3d4UTdTa3ZPR3pESS0yOHRtT2lGYmM1MkpIQzZmLU0yMUVtT21uUk80ZEM2ZHZzUFFvQ2hyTmZvQS1nWmRlRVpZRVgtbjZjNWtiTmNleVRVV3FOSDdhZ0JaVjRCV05JcGxSekw0WGIzeC12cXhQM0FrOXdSWXJJZTF4N1JVSTdlUEE1UlMzTlNEVEpwd2x5eTcxakNnMHpUWjNlZ3oybnc5aENiN09EenI?oc=5",
+"f": "Historia National Geographic",
+"d": "2026-11-29T15:00Z",
 "p": 3
 },
 {
@@ -173,13 +229,6 @@
 "p": 3
 },
 {
-"t": "Azúcar Moreno aclara que sí son hermanas después de su broma viral en un pódcast",
-"u": "https://www.20minutos.es/gente/azucar-moreno-aclaran-que-si-son-hermanas-tras-su-broma-viral-un-podcast-entramos-juego-por-divertirnos_7066784_0.html",
-"f": "20minutos",
-"d": "2026-11-27T14:03Z",
-"p": 3
-},
-{
 "t": "Malinin establece un nuevo récord mundial en un Programa Corto de patinaje artístico sobre hielo",
 "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmw5OTJsYkN3MDc0S1NRVmFfNGRKU1ZLdUpfVVN4ZUVSQ2xGTGllU053LWdjM2FNVWlXY19zVHEwdWk0el82OVdHNDNRY2J0cTFyRl9hS1pKcndFazZtVDMyNWhrODhXaDdQZDJnb3UzNVBJRGNmRjUzOEFsOTBXVE9iRFZKM1p5SjgzVW1JcTRfeGFsbk1WeGZxMVZHYkRBS3JZbmxRZEFIU1pXbVRmZ1k3eFRheEdYSDQySFpDWk55SXpINTB4Vm5FMDZjM2cxZlN0NHVleXFGUQ?oc=5",
 "f": "Europa Press",
@@ -187,17 +236,17 @@
 "p": 3
 },
 {
-"t": "El rover que debía trabajar dos años y lleva más de 14 en Marte: el lanzamiento de Curiosity cumple 15 años",
-"u": "https://www.20minutos.es/tecnologia/actualidad/curiosity-15-anos-lanzamiento-rover-nasa-marte_7066261_0.html",
-"f": "20minutos",
-"d": "2026-11-29T05:09Z",
+"t": "El precioso refugio de montaña de Iñigo Errejón que está a dos horas de Madrid y que tiene un curioso nombre",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRTJVMGxTTmxqU1l4cmM1RlBiQTZfMmhESHpnQllobFRrYzY1YmFrRG5laUNlcWh6WC0yZmlCWUYyZS0zMEhpR2RLTTFid1hoclMyY25FUUlZWU1zeHY1bmtacDZhTlBHekRqWWRBWjdJb2l0b1MyVUdCM0Q2eUQ4N09LcWhHbXFsbWM1SFlsZHhGOEFIeUVJVnJ6LU5JWU1SOF8zSVZhQ09ka1dnQWQ2ZUU4ZE52eFBrb1BjNlJPbkg1emRNbmx3dEVadElhbVI4N3g5MTliMGgyV29GZmd0Z3VPX0hsekdtdGhKS9IB8gFBVV95cUxOT3JIcnNnVXd3T01lWXpNVFgzazBTYjNERVh6MmY4ZmxLRV9zODRfdld3dFhKZTlqa3Z2RGkwc3BVYjI3bWJfWkVUaDhSRTkzU0VJbE1qT0JvbktRZWM3M1hEQ2hwWUhLMUxvVzBjLXhJT00yQ0daRW9MOFIwamVvZC1ybnNwZ2EwelRjRVdhVTFTakh1eTV1clo5Z0tqU1BoR09rNzZSbjFqUzFycGMwdDd6aVhicGh5MFd0czNjNWNMOW9qZ0VZQ2FucG0zVHgxcnR6aXoyWWc2Nno3dVdRc09IamQ4TVFtajhJQlliREgwdw?oc=5",
+"f": "Heraldo de Aragón",
+"d": "2026-11-29T04:00Z",
 "p": 2
 },
 {
-"t": "Fredi Álvarez, el drama de entrenar con doce jugadores y el estado anímico de Bajcetic: \"No daba crédito\"",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVBuLW5FOXZ3azlRMThyTzZ1OXQ2MVlXT1RoN0w2MWRZSmN0eTFYeGtDRW5RRnZEN0NfSmlSUDhqb3llN1ppdkhRc0daSlVKOWtOUFp6UDRWbS1oZm9nWnV0eTNMc3ZDdi1zMEptcFhvaVF2S2JLSGpSTmdHX1VjSFp2Q0p4RlNTOWZ6XzJsWG9sanhZek15QzJjNHFvQzVIT3pFSGpxaFFsUEJTSUNqdk1BeWVzcmdoSzJRUnhmaDlsNmdxWVRxNFNNR0QyOWw5N2fSAdcBQVVfeXFMT0FzUTRMbzhtbDVfaHlzOURjZDJBa2Z4aTlvUVZ1ZzNRNkxnRzdaYXRfei1SeG9UbjJrS3B2ZDJrRHE1Rmg2bUhrOEtXb082d29GdlFFNWhKMS1TTVVWRTVFTjVzTG05aDhpUWZVNDRVa3JyclRELWoyb3FzT1Q3enNxekktYVNBRkxwZTcxbXE5R1lxQ21GdHJsY1E0NFN3U0pQVU9CTHNHcmtDZ0VEejhGLWRrVVd2bkctLUZZNC0xOGNRT0FiOGZsWXRPNmExQTVBd3VyWkU?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-11-28T14:05Z",
+"t": "Un asalto insólito: Entran a robar en un bar de Castellón tres veces en una misma noche",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGVuYXVmZlVMWHFWMnp1aGM3NUc0RHI0NmVoc2xZek5HaHhld2o3QXdlTFd4WnBRdF9HUjFWRGlxRmV2TjB6N2lRb1ZvZ3Z2QktlU0tZdHpvX1dNYmk0bWNMVzVUcHpZeTZmc3d2UHB4T213S2M1QVdPZElETGh6VG1lU0JJVy0xRE41bzVhVy1ZN193Umx6a0owcUZLMHpETVNmM1BQRE5GUXPSAbABQVVfeXFMTjNxX21kQWNsU19VaGI0UGJTaUJtTUFlcVplZHhwTzZPMHNtR1NkaFRwejZjMlV3Y05HdVRKVldZNmV5bFZqMEJqVHctUXluNnhhSFVBWnF1U3Rpc2Y3dmhEdU0xdTdZMUtubkRKcnhwSVktTkdmSWo5c21sYUgtTVJuTElEcmQ4N01jS0Y5cVkwNUE3WlMwMDJNV0w1a1BFQ0pUQ1Z0czNnNXkxZ0NWdkI?oc=5",
+"f": "El Periódico Mediterráneo",
+"d": "2026-11-28T18:34Z",
 "p": 2
 }
 ]
