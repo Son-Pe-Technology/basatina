@@ -1,5 +1,5 @@
 {
- "version": 713,
+ "version": 714,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -239,7 +239,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "d823ca97953c1d53740585cb0dea02abfd61f90a",
+  "index.html": "e21906d3a60ee7fa8b7a150a13b659e1d5edc33b",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "43e094b5a678203c304dd03af2b300c61e3a2e0f",
@@ -324,7 +324,7 @@
   "temas.js": "c2500f8225ab7abe98a33a5341f8196b1f8a7f61",
   "territorio.js": "fbb4202f86cc78ace2bc43ceeb1db8f98031fea7",
   "tiempo-ahora.js": "b3520c554649c2005efb9cde73127bc38a4edf60",
-  "tiempo-detalle.js": "b838b18226719a7bd25ff9cebf43ae25cded6009",
+  "tiempo-detalle.js": "1b14983c6a89069704553f037dfd890869e40aa5",
   "tiendas.js": "b94d22f0dbd2cff8aa3b817c646e45ac4dfd5bb5",
   "tit-ambulancia-hospital-c08a7760ffc.webp": "c6090b2bd385ca9de10de9cef81b04bcae3ae255",
   "tit-ambulancia-hospital-cf18ca2992d.webp": "eeb9f255c67aa6146cc4c95e92c5c7aad3c31e8d",
