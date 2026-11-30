@@ -70,6 +70,16 @@ def municipios():
     return {int(k): v['n'] for k, v in d['municipios'].items()}
 
 
+def tx(v):
+    """AEMET a veces mezcla UTF-8 y Latin-1 en la misma respuesta y salen cosas como «AbÃ¡rzuza»: se recompone."""
+    if not isinstance(v, str):
+        return v
+    try:
+        return v.encode('latin-1').decode('utf-8')
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return v
+
+
 def num(v):
     try:
         return int(float(v))
@@ -97,7 +107,7 @@ def compacta(dato):
         dias.append({
             'f': (d.get('fecha') or '')[:10],
             'tx': num(t.get('maxima')), 'tn': num(t.get('minima')),
-            'cielo': [[x.get('periodo', '00-24'), x.get('descripcion')] for x in d.get('estadoCielo') or [] if x.get('descripcion')],
+            'cielo': [[x.get('periodo', '00-24'), tx(x.get('descripcion'))] for x in d.get('estadoCielo') or [] if x.get('descripcion')],
             'pp': [[a, num(b)] for a, b in lista(d.get('probPrecipitacion'))],
             'cota': [[a, num(b)] for a, b in lista(d.get('cotaNieveProv'))],
             'viento': [[x.get('periodo', '00-24'), x.get('direccion'), num(x.get('velocidad'))] for x in d.get('viento') or []
@@ -106,7 +116,7 @@ def compacta(dato):
             'hr': [num((d.get('humedadRelativa') or {}).get('minima')), num((d.get('humedadRelativa') or {}).get('maxima'))],
             'uv': num(d.get('uvMax')),
         })
-    return {'n': p.get('nombre'), 'elab': p.get('elaborado'), 'dias': dias,
+    return {'n': tx(p.get('nombre')), 'elab': p.get('elaborado'), 'dias': dias,
             'fuente': '© AEMET', 'web': 'https://www.aemet.es/es/eltiempo/prediccion/municipios'}
 
 
