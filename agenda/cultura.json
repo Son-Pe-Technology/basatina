@@ -92,19 +92,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "paexposicionelviajedetucamisetacivivoxjusl20261104",
-   "t": "El viaje de tu camiseta",
-   "cat": "expo",
-   "f": "2026-11-04",
-   "ff": "2026-11-28",
-   "h": "",
-   "lugar": "Civivox Jus la Rocha",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-el-viaje-de-tu-camiseta-civivox-jus-la-rocha",
-   "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "paciclodesesionesmonograficasescueladefemi20261105",
    "t": "Escuela de Feminismos - Mapeando la machosfera: una mirada feminista al antifeminismo digital",
    "cat": "otros",
@@ -235,84 +222,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "paencuentrojuvenilelefectomatildacasadelaj20261127",
-   "t": "El Efecto Matilda",
-   "cat": "charla",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "18:30",
-   "lugar": "Casa de la Juventud del Ayuntamiento de Pamplona",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/encuentro-juvenil-el-efecto-matilda-casa-de-la-juventud",
-   "desc": "Encuentro juvenil",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "cnanunciodelfallodelxxxiiiconcursofotograf20261127",
-   "t": "Anuncio del fallo del XXXIII Concurso fotográfico “Andrés Muñoz Garde",
-   "cat": "otros",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Biblioteca de Navarra. Sala Planta 1",
-   "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/entrega-de-premios/anuncio-del-fallo-del-xxxiii-concurso-fotografico-andres-munoz-garde",
-   "desc": "",
-   "src": "Cultura Navarra"
-  },
-  {
-   "id": "papresentaciondelibroesnatualahilbibliotec20261127",
-   "t": "Esnatu ala hil",
-   "cat": "charla",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Biblioteca Pública de la Txantrea",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/presentacion-de-libro-esnatu-ala-hil-biblioteca-txantrea",
-   "desc": "Presentación de libro",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pateatromanosarribasociedadlimitadaent20261127",
-   "t": "Manos arriba Sociedad Limitada",
-   "cat": "teatro",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Escuela Navarra de Teatro (ENT)",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/teatro-manos-arriba-sociedad-limitada-ent",
-   "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pamonologoalexodoghertyteatrogayarre20261127",
-   "t": "Alex O\"Dogherty",
-   "cat": "teatro",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "20:30",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/monologo-alex-odogherty-teatro-gayarre",
-   "desc": "Monólogo",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pacuentacuentoseninglesaroundworld020261127",
-   "t": "Around the world",
-   "cat": "teatro",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "",
-   "lugar": "El Corte Inglés",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/cuentacuentos-en-ingles-around-world-0",
-   "desc": "Cuentacuentos en inglés",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "cnexposiciondelxxxiiiconcursofotograficoan20261127",
    "t": "Exposición del XXXIII Concurso fotográfico “Andrés Muñoz Garde",
    "cat": "expo",
@@ -323,32 +232,6 @@
    "pueblo": "Pamplona",
    "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/exposiciones/exposicion-del-xxxiii-concurso-fotografico-andres-munoz-garde",
    "desc": "Exposición",
-   "src": "Cultura Navarra"
-  },
-  {
-   "id": "pafestivalcivivoxinthemappingmesaredondacr20261127",
-   "t": "Mesa redonda - Creando con la primera infancia",
-   "cat": "charla",
-   "f": "2026-11-27",
-   "ff": "",
-   "h": "",
-   "lugar": "Civivox Mendillorri",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/festival-civivoxinthemapping-mesa-redonda-creando-con-la-primera-infancia",
-   "desc": "Festival #CivivoxInTheMapping",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "cnalgoenmedio220261128",
-   "t": "Algo en medio",
-   "cat": "otros",
-   "f": "2026-11-28",
-   "ff": "",
-   "h": "11:30",
-   "lugar": "Biblioteca de Navarra. Sala polivalente",
-   "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-11-28/taller/algo-en-medio-2",
-   "desc": "Taller de escritura y arte",
    "src": "Cultura Navarra"
   },
   {
@@ -375,32 +258,6 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-conciertos-la-pamplonesa-grandes-coros-de-zarzuela-teatro-gayarre",
    "desc": "Ciclo de conciertos",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "paconciertomalubaluarte020261128",
-   "t": "Malú",
-   "cat": "concierto",
-   "f": "2026-11-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Baluarte - Palacio de Congresos y Auditorio de Navarra",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/concierto-malu-baluarte-0",
-   "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pafestivalcivivoxinthemappingteatroparpade20261128",
-   "t": "Teatro - Parpadeo",
-   "cat": "teatro",
-   "f": "2026-11-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Civivox Mendillorri",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/festival-civivoxinthemapping-teatro-parpadeo-civivox-mendillorri",
-   "desc": "Festival #CivivoxInTheMapping",
    "src": "Ayuntamiento de Pamplona"
   },
   {
@@ -2315,5 +2172,5 @@
    "src": "Cultura Navarra"
   }
  ],
- "act": "2026-11-27 06:28"
+ "act": "2026-11-30 06:46"
 }
