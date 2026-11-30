@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "e821ee7658b8",
+   "pub": "2026-11-30T14:39Z",
+   "titulo": "Desmantelan una red de tráfico de drogas en Cintruénigo junto a zona infantil",
+   "texto": "La Policía Foral ha desmontado dos estructuras de distribución de estupefacientes en Cintruénigo, una de ellas funcionando desde un establecimiento de hostelería próximo a un parque donde juegan menores. Cuatro personas han sido detenidas y una quinta queda investigada por delito contra la salud pública; los cinco pertenecen al mismo núcleo familiar. Las pesquisas arrancaron en septiembre tras detectar movimiento sospechoso; en octubre se ejecutó la operación con participación de especialistas de Tudela y Pamplona. Se incautaron cocaína, marihuana y hachís, así como básculas, envoltorios para dosis, dinero y tres armas de cuarta categoría. El caso sigue tramitándose ante el juzgado de Tudela.",
+   "pueblo": "Cintruénigo",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/pillado-robar-productos-valor-83-euros-supermercado-tudela-20261130_3485002.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/30/desarticulan-dos-puntos-droga-localidad-navarra-estaban-parque-infantil-844287-22.html"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/cae-clan-familiar-vendia-droga-bar-parque-infantil-cintruenigo-20261130_3484895.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/desmantelan-en-cintruenigo-dos-puntos-de-venta-de-droga-uno-en-un-bar-junto-a-un-parque-infantil/"
+    }
+   ]
+  },
+  {
    "id": "175ca2ece387",
    "pub": "2026-11-30T14:39Z",
    "titulo": "Empresas navarras crean ingredientes de alto valor a partir de leguminosas",
@@ -759,25 +785,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/11/27/herido-leve-colision-dos-vehiculos-lodosa-843953-19.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5cd93ee799d2",
-   "pub": "2026-11-27T10:06Z",
-   "titulo": "Bomberos extingue un incendio en una empresa de Astráin sin heridos",
-   "texto": "Un incendio se declaró en la madrugada del viernes en una empresa de Astráin, movilizando a los Bomberos de Navarra y la Guardia Civil. El fuego comenzó a las 01:58 horas en el filtro de una máquina y fue controlado a las 03:30 horas. Aproximadamente 15 trabajadores evacuaron las instalaciones sin registrarse daños personales. Según los primeros indicios, el incendio se originó por un mal funcionamiento del equipo. Las llamas no se propagaron a otras zonas de la nave, aunque el humo generado requirió ventilación de las instalaciones.",
-   "pueblo": "Astráin",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/27/extinguido-incendio-empresa-astrain-843950-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-cizur/extinguido-un-incendio-en-una-empresa-de-astrain/"
     }
    ],
    "auto": true
