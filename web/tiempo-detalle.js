@@ -166,6 +166,8 @@ function dias(){const d=TW.j.daily,hoy=ymd(new Date()),rows=document.querySelect
 const AE_URL='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/aemet/m/';const AEC={};
 function municipio(t,cb){if(t[3])return cb(String(t[3]));
   cargaPueblos(()=>{let best=null,bd=1e9;for(const q of lista()){const d=(q.pt[0]-t[1])**2+((q.pt[1]-t[2])*.73)**2;if(d<bd){bd=d;best=q;}}cb(best&&best.m?String(best.m):null);});}
+// tildes mal guardadas por AEMET («AbÃ¡rzuza» → «Abárzuza»); el robot ya lo corrige, esto es para los archivos viejos
+const fx=v=>{if(typeof v!=='string'||!/[ÃÂ]/.test(v))return v;try{return decodeURIComponent(escape(v));}catch(e){return v;}};
 const per=(L,i)=>{if(!L||!L.length)return null;const a=L.find(x=>x[0]==='00-24');return a||L[0];};
 async function aemetCard(){const sec=$('t-tiempo'),t=TOWNS[TOWN];if(!sec||!t)return;let el=$('tdAemet');
   if(!el){el=document.createElement('div');el.className='card';el.id='tdAemet';const d=$('tDays');const c=d&&d.closest('.card');(c||$('tdHoras')||sec.lastElementChild).after(el);}
@@ -176,12 +178,12 @@ async function aemetCard(){const sec=$('t-tiempo'),t=TOWNS[TOWN];if(!sec||!t)ret
     const r=J.r,hoy=ymd(new Date()),DL=['dom','lun','mar','mié','jue','vie','sáb'];
     const filas=r.dias.filter(d=>d.f>=hoy).map(d=>{const dt=new Date(d.f+'T12:00'),c=per(d.cielo),v=per(d.viento),pp=(d.pp||[]).map(x=>x[1]).filter(x=>x!=null),ra=(d.racha||[]).map(x=>x[1]).filter(x=>x!=null),co=per(d.cota);
       const extra=[pp.length?`<span>lluvia</span> ${Math.max(...pp)} %`:'',v&&v[1]&&v[1]!=='C'?`<span>viento</span> ${v[1]} ${v[2]} km/h`:v&&v[1]==='C'?'<span>calma</span>':'',ra.length?`<span>rachas</span> ${Math.max(...ra)}`:'',co&&co[1]?`<span>cota de nieve</span> ${co[1]} m`:''].filter(Boolean).join(' · ');
-      return `<div class="f"><b>${d.f===hoy?'<span>Hoy</span>':`<span>${DL[dt.getDay()]}</span> ${dt.getDate()}`}</b><div><div>${E(c?c[1]:'')}</div><div class="note">${extra}</div></div><div class="t">${d.tx!=null?d.tx+'°':''} <span class="note">${d.tn!=null?d.tn+'°':''}</span></div></div>`;}).join('');
+      return `<div class="f"><b>${d.f===hoy?'<span>Hoy</span>':`<span>${DL[dt.getDay()]}</span> ${dt.getDate()}`}</b><div><div>${E(c?fx(c[1]):'')}</div><div class="note">${extra}</div></div><div class="t">${d.tx!=null?d.tx+'°':''} <span class="note">${d.tn!=null?d.tn+'°':''}</span></div></div>`;}).join('');
     const el2=r.elab?new Date(r.elab).toLocaleString(LOC,{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
-    el.innerHTML=`<b><span>Previsión oficial de AEMET</span> · ${E(r.n||'')}</b>
+    el.innerHTML=`<b><span>Previsión oficial de AEMET</span> · ${E(fx(r.n||''))}</b>
       <div class="note"><span>Es la del municipio entero, para compararla con la de arriba.</span>${el2?` <span>Elaborada:</span> ${el2}.`:''}</div>
       <div class="tdAe">${filas}</div>
-      <div class="note" style="margin-top:6px">© AEMET · <a href="#" class="bnaSrcA" data-url="https://www.aemet.es/es/eltiempo/prediccion/municipios/${norm(r.n||'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-id${cod}" style="color:var(--acc);text-decoration:underline">Ver en aemet.es ↗</a></div>`;});}
+      <div class="note" style="margin-top:6px">© AEMET · <a href="#" class="bnaSrcA" data-url="https://www.aemet.es/es/eltiempo/prediccion/municipios/${norm(fx(r.n||'').split('/')[0]).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-id${cod}" style="color:var(--acc);text-decoration:underline">Ver en aemet.es ↗</a></div>`;});}
 
 function pinta(){if(typeof TW==='undefined'||!TW||!TW.j||!TW.j.current)return;const T=tarjetas();if(!T)return;
   try{if(TW.j.current.wind_direction_10m!==undefined)ahora(T[0]);else T[0].innerHTML='';}catch(e){}
