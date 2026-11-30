@@ -155,7 +155,7 @@ function pinta(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.b
   const html=`<div class="elTop"><div class="elIco">🗳️</div><div style="flex:1;min-width:0"><div class="elT">Elecciones generales · Navarra</div>
      <div class="elS">${estado()}</div></div></div>
     ${partTabla()}${aviso()}${congreso(D&&D.cong)}${senado(D&&D.sen)}
-    <div class="elPie">${leido} · Datos provisionales del Ministerio del Interior, sin comentarios ni valoraciones. BasatiNA no es una web oficial.
+    <div class="elPie">${leido} · Datos provisionales del Ministerio del Interior, sin comentarios ni valoraciones. BasatiNA es un proyecto independiente, sin relación con ningún organismo público.
      <br><a href="${OFICIAL}" target="_blank" rel="noopener">Ver los resultados oficiales</a></div>`;
   if(c.dataset.h!==html){c.innerHTML=html;c.dataset.h=html;}
   // encima de «La Historia de un Reyno» (o del título «Ahora en Navarra» si no está)
