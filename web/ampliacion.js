@@ -144,14 +144,10 @@ async function amBaro(){const el=$('ppBaro');if(!el)return;const t=TOWNS[TOWN];l
 (function(){const o=$('amBaroC');if(o)o.remove();})();
 
 // 2b · pronóstico por horas (la gráfica sigue; se elige con dos botones)
-let HMODE=lsGet('amHm','g'),HX=null;
-(function(){const cv=$('tH');if(!cv)return;const card=cv.closest('.card'),lg=card.querySelector('.note');
-  card.querySelector('b').insertAdjacentHTML('afterend','<div class="seg amSeg" id="amHSeg"><button class="btn" data-m="g">📈 Gráfica</button><button class="btn" data-m="h">🕐 Por horas</button></div>');
-  card.insertAdjacentHTML('beforeend','<div id="amHL" style="display:none"></div>');
-  const set=m=>{HMODE=m;lsSet('amHm',m);card.querySelectorAll('#amHSeg button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
-    cv.style.display=lg.style.display=m==='g'?'':'none';$('amHL').style.display=m==='h'?'':'none';if(m==='h')amHoras();else if(typeof tiempoRender==='function')tiempoRender();};
-  card.querySelectorAll('#amHSeg button').forEach(b=>b.onclick=()=>set(b.dataset.m));set(HMODE);
-  if(typeof tiempoRender==='function'){const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);if(HMODE==='h')amHoras();return r;};}})();
+// 30 nov. 2026 (Pedro): quitada la pestaña «Por horas»; la sustituye «Hora a hora (próximas 48 horas)» de tiempo-detalle.js,
+// que trae más datos. La gráfica de 24 horas se queda siempre a la vista (sin los dos botones).
+let HMODE='g',HX=null;
+(function(){const o=$('amHSeg');if(o)o.remove();const l=$('amHL');if(l)l.remove();const cv=$('tH');if(cv){cv.style.display='';const n=cv.closest('.card')&&cv.closest('.card').querySelector('.note');if(n)n.style.display='';}})();
 async function amHoras(){const el=$('amHL');if(!el||typeof TW==='undefined'||!TW)return;const t=TOWNS[TOWN],key=TOWN+'|'+Math.floor(Date.now()/18e5);
   if(!HX||HX.k!==key){el.innerHTML='<div class="note">Cargando…</div>';
     const j=await getJSON(`${OM}?latitude=${t[1]}&longitude=${t[2]}&hourly=wind_speed_10m,wind_gusts_10m,relative_humidity_2m,apparent_temperature&forecast_days=3${TZ}`);HX={k:key,j};}

@@ -8,7 +8,7 @@ Google rechazó la app el 20 nov. 2026 por «afirmaciones engañosas: no se han 
 
 ---
 
-⚠️ AVISO: BasatiNA es una app NO OFICIAL. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET, a la DGT, al Ministerio del Interior ni a ningún otro organismo público. Es un proyecto privado y sin ánimo de lucro. Para avisos y decisiones importantes, consulta siempre la fuente oficial. En una emergencia, llama al 112.
+ℹ️ BasatiNA es un proyecto independiente de Son&Pe Technology Systems. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET, a la DGT, al Ministerio del Interior ni a ningún otro organismo público. Es un proyecto privado y sin ánimo de lucro. Para avisos y decisiones importantes, consulta siempre la fuente oficial. En una emergencia, llama al 112.
 
 BasatiNA · Navarra en tu bolsillo
 
