@@ -1,5 +1,5 @@
 {
-"t": "2026-12-01T04:26Z",
+"t": "2026-12-01T06:59Z",
 "items": [
 {
 "t": "De abuelos a nietos: la historia de un mesón que sigue conquistando Ujué",
@@ -30,13 +30,6 @@
 "c": "Navarra"
 },
 {
-"t": "Horario de los supermercados de Pamplona, El Corte Inglés, E.Leclerc e Itaroa en el puente de diciembre 2026",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/horario-supermercados-pamplona-corte-ingles-e-leclerc-e-itaroa-puente-diciembre-2026-843961-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-01T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Un navarro, máximo goleador de los Kansas City Roos",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/01/navarro-maximo-goleador-kansas-city-roos-844316-31.html",
 "f": "Diario de Navarra",
@@ -56,6 +49,34 @@
 "f": "Diario de Navarra",
 "d": "2026-12-01T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Horario de los supermercados de Pamplona, El Corte Inglés, E.Leclerc e Itaroa en el puente de diciembre 2026",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/horario-supermercados-pamplona-corte-ingles-e-leclerc-e-itaroa-puente-diciembre-2026-843961-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-01T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Cumplir la normativa es trabajar con más seguridad y confianza",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/cumplir-normativa-trabajar-seguridad-confianza-843979-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-01T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Un hermano quiere vender y otro no: la solución para desbloquear una vivienda heredada en Navarra",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/01/hermano-quiere-vender-no-solucion-desbloquear-vivienda-heredada-navarra-843731-101.html",
+"f": "Diario de Navarra",
+"d": "2026-12-01T04:00Z",
+"c": "Economía"
+},
+{
+"t": "Doctor Faustus, banda musical de Irurtzun: “Desgraciadamente, parece que la humanidad no aprende nada”",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/01/doctor-faustus-banda-musical-irurtzun-desgraciadamente-parece-humanidad-no-aprende-844331-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-01T04:00Z",
+"c": "Cultura"
 },
 {
 "t": "30 NOV 2026 | EL PARTIDAZO DE COPE",
@@ -119,13 +140,6 @@
 "f": "Pamplona Actual",
 "d": "2026-11-30T18:55Z",
 "c": "Cultura"
-},
-{
-"t": "Los navarros gastarán 339 euros en Navidad, 28 más que el año pasado",
-"u": "https://cadenaser.com/navarra/2026/11/30/los-navarros-gastaran-339-euros-en-navidad-28-mas-que-el-ano-pasado-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-11-30T18:29Z",
-"c": "Economía"
 },
 {
 "t": "Kosse mantiene vivo el arte de coser con tecnología y pasión por cada historia en sus puntadas",
@@ -226,13 +240,6 @@
 "c": "Sucesos"
 },
 {
-"t": "LaLiga da a conocer el horario para el Osasuna-Villarreal: esta vez, en sábado",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/30/laliga-da-conocer-horario-osasuna-villarreal-vez-sabado-844293-32.html",
-"f": "Diario de Navarra",
-"d": "2026-11-30T12:37Z",
-"c": "Deportes"
-},
-{
 "t": "El mercado de apuestas deportivas enfrenta desafíos regulatorios en España",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-notas-de-prensa/el-mercado-de-las-apuestas-deportivas-y-los-retos-de-su-regulacion-en-espana/",
 "f": "Pamplona Actual",
@@ -275,13 +282,6 @@
 "c": "Navarra"
 },
 {
-"t": "Cómo vota realmente la comarca de Pamplona: así es el voto calle a calle",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/30/vota-realmente-comarca-pamplona-asi-calle-calle-844286-16.html",
-"f": "Diario de Navarra",
-"d": "2026-11-30T11:20Z",
-"c": "Navarra"
-},
-{
 "t": "Aplicaciones ofrecen primer mes gratis para captar usuarios y aumentar suscriptores",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/por-que-tantas-aplicaciones-regalan-el-primer-mes/",
 "f": "Pamplona Actual",
@@ -317,8 +317,8 @@
 "c": "Economía"
 },
 {
-"t": "Estos son los partidos más votados en cada municipio de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/son-partidos-votados-municipio-navarra-844271-15.html",
+"t": "¿Cómo es tu relación con el dinero?",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/30/relacion-dinero-843718-15.html",
 "f": "Diario de Navarra",
 "d": "2026-11-30T04:00Z",
 "c": "Navarra"
@@ -356,13 +356,6 @@
 "u": "https://www.europapress.es/navarra/noticia-elma-saiz-juan-cruz-cigudosa-leticia-san-martin-sergio-sayas-eneka-maiz-cinco-diputados-navarra-20261129231654.html",
 "f": "Europa Press",
 "d": "2026-11-29T22:16Z",
-"c": "Navarra"
-},
-{
-"t": "La plantilla del COA Echegaray denuncia el \"colapso\" del centro",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/29/plantilla-coa-echegaray-denuncia-colapso-centro-dnexclusivo-844203-16.html",
-"f": "Diario de Navarra",
-"d": "2026-11-29T18:00Z",
 "c": "Navarra"
 },
 {
