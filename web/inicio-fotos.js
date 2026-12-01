@@ -19,6 +19,9 @@ const $=id=>document.getElementById(id);
 const IF_FOTOS=false;
 const IF_CAB_INI=true;
 const IF_ACC_ON=true;   // 23 nov. 2026 (noche): vuelven las fotos de los accesos directos, con fotos nuevas de Pedro   // 23 nov. 2026 (noche): Pedro vuelve a querer el paisaje arriba, solo en el Inicio
+// 1 dic. 2026 (Pedro): foto fija arriba en la portada, sea la estación que sea (hayedo en otoño). Para volver a las
+// fotos de cada estación, dejar IF_CAB_FIJA=''.
+const IF_CAB_FIJA='foto-inicio-hayedo.webp';
 const IF_CAB={otono:'foto-inicio-otono.webp',invierno:'foto-inicio-invierno.webp',primavera:'foto-inicio-primavera.webp',verano:'foto-inicio-verano.webp'};
 const ifEst=()=>{const m=new Date().getMonth()+1;return m>=3&&m<=5?'primavera':m>=6&&m<=8?'verano':m>=9&&m<=11?'otono':'invierno';};
 // clave del acceso directo (BNL de index.html) → foto
@@ -33,6 +36,7 @@ const IF_ACC={tiempo:'foto-inicio-acc-tiempo.webp',caudal:'foto-inicio-acc-rios.
 const IF_RIO={arga:'foto-inicio-rio-arga.webp',irati:'foto-inicio-rio-irati.webp',ega:'foto-inicio-rio-ega.webp',aragon:'foto-inicio-rio-aragon.webp',ebro:'foto-inicio-rio-ebro.webp'};
 const IF_CRED=[
  ['Titulares de hoy: niño vendedor de periódicos (foto antigua)','foto libre','dominio público',''],
+ ['Cabecera: hayedo en otoño (1 dic. 2026)','Pedro Iglesias Goñi','foto propia',''],
  ['Cabecera de otoño: hayedo','Pedro Iglesias Goñi','foto propia',''],
  ['Cabecera de invierno: nevada en el parque','Pedro Iglesias Goñi','foto propia',''],
  ['Cabecera de primavera: doble arcoíris','Pedro Iglesias Goñi','foto propia',''],
@@ -98,7 +102,7 @@ document.head.appendChild(st);
 const enIni=()=>typeof isBna==='function'&&isBna()&&(typeof BNTAB==='undefined'||BNTAB==='mtiempo');
 // 22 nov. 2026: la barra de arriba (logo y hora) lleva el paisaje de la estación en TODAS las pantallas (más baja fuera del Inicio)
 function ifCab(){const on=enIni(),top=typeof isBna==='function'&&isBna();document.body.classList.toggle('ifIni',on);document.body.classList.toggle('ifTop',top&&(IF_FOTOS||(IF_CAB_INI&&on)));
-  if(top)document.body.style.setProperty('--ifCab',`url("${IF_CAB[ifEst()]}")`);}
+  if(top)document.body.style.setProperty('--ifCab',`url("${IF_CAB_FIJA||IF_CAB[ifEst()]}")`);}
 // 27 nov. 2026: si el acceso no tiene foto en IF_ACC, coge la de la cabecera de su sección (cabeceras-fotos.js)
 // y si tampoco hay cabecera, una foto libre provisional (accesos-libres.js, robot tools/fotos_accesos_libres.py)
 const ifLib=k=>(window.ACC_LIBRES&&ACC_LIBRES[k])||null;

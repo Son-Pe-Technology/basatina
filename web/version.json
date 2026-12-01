@@ -1,5 +1,5 @@
 {
- "version": 729,
+ "version": 730,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -167,6 +167,7 @@
   "foto-inicio-acc-tiempo.webp": "585641f165d439b201dec8fe653c918adf30148e",
   "foto-inicio-acc-vivienda.webp": "504d4ba22b5b98f3a83ddd9c34126b30bd17ccb8",
   "foto-inicio-acc-voluntariado.webp": "ccce6b2da0aa9457921a9c769c07678f2d5d1ca7",
+  "foto-inicio-hayedo.webp": "01a3e9cf73081827980c4a1f4d6b726cba011fa3",
   "foto-inicio-invierno.webp": "c4557e657f90452f517b09b364ba4a32a619afcc",
   "foto-inicio-otono.webp": "db0493bd8c8f06ab99643d88a6031fea3396dba1",
   "foto-inicio-primavera.webp": "d6e842b2810ae4635910c68d39e603a2a5543bd5",
@@ -238,10 +239,10 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "690f038efb3c63e85429fad8bedfb3bff88c5e09",
+  "index.html": "ca4716e607b52ea4d427a55f56e57609e367493e",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
-  "inicio-fotos.js": "43e094b5a678203c304dd03af2b300c61e3a2e0f",
+  "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
   "inicio-vivo.js": "cc153909045bc9d63e176ea21a235c218248f790",
   "jspdf.min.js": "d93ad20f62817f83e2f98822b1701a3024b55f3b",
   "juego-fijo.js": "5cd1df00d4ff6c20b12c406a27ff0fe3c00a04f9",
