@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "795e5c42dd72",
+   "pub": "2026-12-01T11:43Z",
+   "titulo": "El XI Ciclo de Cine Ruso proyecta 'Al estilo jazz' en Pamplona",
+   "texto": "La comedia rusa 'Al estilo jazz' llegará a Pamplona el 9 de diciembre dentro del XI Ciclo de Cine Ruso. La proyección, en versión original subtitulada al castellano, será a las 18:30 en Civivox Condestable y entrada gratuita. El director del Ciclo, Miguel Suárez del Cerro, presentará la sesión. La película ganó el premio Golden Rook en el Festival 'Window to Europe' de Vyborg en 2010 y el Gran Premio del Público en 'Vivat, Cinema of Russia' de San Petersburgo en 2011, consolidándose como una de las comedias más aclamadas del cine ruso reciente.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-casco-viejo/al-estilo-jazz-comedia-premiada-en-festivales-rusos-llega-a-pamplona-el-9-de-diciembre-dentro-del-ciclo-de-cine-ruso/"
+    }
+   ]
+  },
+  {
    "id": "3b1b71ea0dcb",
    "pub": "2026-12-01T08:27Z",
    "titulo": "El Lechuguero de Cascante busca nuevo dueño tras 70 años",
@@ -758,24 +772,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/la-calle-concepcion-benitez-se-cortara-al-trafico-el-lunes-y-el-martes-para"
-    }
-   ]
-  },
-  {
-   "id": "4684c318ea7a",
-   "pub": "2026-11-27T14:47Z",
-   "titulo": "Desmantelan red de distribución de droga en Tudela con dos detenidos",
-   "texto": "La Policía Foral ha detenido a dos personas en una operación contra el tráfico de drogas en Tudela. Los arrestos ocurrieron el 19 de noviembre tras una investigación iniciada en octubre que detectó movimiento sospechoso en un huerto cercano a la localidad. Durante los registros en sus domicilios, los agentes hallaron 11 kilos de marihuana, cocaína, ketamina, MDMA y aceite de hachís, junto con material de envasado, básculas y documentación con registros de ventas. Según cálculos policiales, estas sustancias hubieran generado más de 70.000 euros en el mercado ilícito. También se incautaron efectivo, teléfonos y otros objetos. El juzgado de Tudela ha ordenado su puesta en disposición a la espera de juicio.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-policia-foral-desarticula-un-punto-de-venta-de-droga-en-tudela-y-detiene-a-dos-personas/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/27/desmantelan-punto-venta-droga-tudela-70-000-euros-estupefacientes-machete-843987-22.html"
     }
    ]
   }
