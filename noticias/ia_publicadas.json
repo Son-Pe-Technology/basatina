@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "76176e56db7f",
+   "pub": "2026-12-01T22:42Z",
+   "titulo": "Rescatados dos senderistas perdidos en la Higa de Monreal",
+   "texto": "El Grupo de Rescate Técnico de bomberos localizó este martes a dos excursionistas extraviados en la Higa de Monreal. Según el gobierno foral, se recibió el aviso a las 18:40 horas. Los senderistas fueron hallados en buen estado de salud, por lo que no requirieron atención médica ni traslado. Los equipos de rescate los acompañaron hasta su vehículo.",
+   "pueblo": "Higa de Monreal",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/rescatados-dos-senderistas-higa-monreal-844466-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/rescatan-a-dos-personas-que-se-habian-perdido-en-la-higa-de-monreal/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "40fa8d843f9e",
+   "pub": "2026-12-01T22:42Z",
+   "titulo": "Un operario resulta herido al caer desde 10 metros en una obra de Berrioplano",
+   "texto": "Un trabajador sufrió una caída desde aproximadamente 10 metros de altura en una construcción de Oteiza, en Berrioplano, el martes alrededor de las 17:51 horas. Los sanitarios lo atendieron en el lugar y lo trasladaron al Hospital Universitario de Navarra con un traumatismo en una pierna, presentando un estado catalogado como reservado. La Guardia Civil se encargó de las diligencias para esclarecer las circunstancias del accidente y verificar el cumplimiento de las medidas de seguridad en la obra.",
+   "pueblo": "Berrioplano",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berrioplano/herido-un-trabajador-de-23-anos-tras-caer-desde-unos-10-metros-de-altura-en-una-obra-de-oteiza-berrioplano/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/herido-trabajador-23-anos-caer-10-metros-altura-obra-oteiza-844449-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "27d079f19290",
    "pub": "2026-12-01T21:28Z",
    "titulo": "Ocho jóvenes pamploneses conocen las instituciones europeas en Bruselas",
@@ -739,45 +777,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "ad6fc2085857",
-   "pub": "2026-11-28T12:57Z",
-   "titulo": "Dos heridos al caer un coche al río Erro al esquivar jabalíes",
-   "texto": "Un vehículo con cuatro ocupantes se salió de la carretera NA-2330 en Erro en la madrugada de este sábado tras intentar evitar una manada de jabalíes, cayendo al cauce del río. El accidente ocurrió alrededor de las 01:18 horas en el punto kilométrico 14. Los bomberos de Burguete rescataron a los cuatro ocupantes; dos fueron trasladados al Hospital Universitario de Navarra con contusiones leves, mientras que los otros dos no requirieron hospitalización.",
-   "pueblo": "Erro",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/11/28/dos-heridos-caer-coche-rio-esquivar-manada-jabalies-erro-844092-25.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-sangesa-y-pirineos/dos-heridos-tras-caer-al-rio-erro-tras-salirse-de-la-via-al-esquivar-una-manada-de-jabalies/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "22dd8d815dae",
-   "pub": "2026-11-28T12:57Z",
-   "titulo": "Motorista herido en caída en una rotonda de Noáin",
-   "texto": "Un motorista sufrió una caída este sábado por la mañana en una rotonda de la PA-31 en Noáin, en el kilómetro 2,6. Fue trasladado al Hospital Universitario de Navarra con una contusión dorsal. Según Pamplona Actual, acudieron al lugar Bomberos de Cordovilla, Policía Foral y Policía Municipal. Su estado médico permanece en evaluación.",
-   "pueblo": "Noáin",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-noain-beriain/una-accidente-en-la-rotonda-de-la-pa-31-en-noain-deja-un-motorista-herido-de-64-anos-trasladado-al-hun/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-herido-motorista-64-anos-sufrir-caida-noain-20261128113121.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-01T19:57Z"
+ "t": "2026-12-01T22:42Z"
 }
