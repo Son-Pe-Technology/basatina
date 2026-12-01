@@ -1,10 +1,12 @@
-# 🏛️ Previsión oficial de AEMET para los 272 municipios de Navarra (tools/aemet_municipios.py). Tres veces al día.
+# 🏛️ Previsión oficial de AEMET para los 272 municipios de Navarra (tools/aemet_municipios.py). Cada 4 horas.
 # Publica un archivo por municipio (m/31001.json…) en la rama «aemet» (un solo commit que se sustituye cada vez).
 # La app lo lee con web/tiempo-detalle.js. Las horas (UTC) van después de que AEMET renueve sus predicciones.
 name: AEMET por municipios
 on:
   schedule:
-    - cron: '37 6,12,18 * * *'
+    # cada 4 horas (1 dic. 2026): en cada pasada da tiempo a renovar unos 190 municipios (AEMET no deja ir más rápido)
+    # y se empieza por los más viejos, así ninguno pasa de unas 8 horas sin renovar
+    - cron: '37 2,6,10,14,18,22 * * *'
   push:
     branches: [main]
     paths: ['tools/aemet_municipios.py', '.github/workflows/aemet-municipios.yml']
