@@ -1,5 +1,5 @@
 {
- "version": 723,
+ "version": 724,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -306,7 +306,7 @@
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
   "rutas-ui.js": "2569c1733e467ab872e8fd5eda3b0d910f345583",
-  "rutas.js": "3ec26bdd7cf1dcdc5bafbeddafe235357c95365f",
+  "rutas.js": "8855cfd98a728a2bded611f14ef249f4bdb4b885",
   "servicios-ui.js": "e855a8e81b2c7a7bc117bb38c8d9310e619b7fe2",
   "servicios.js": "3fceaf65b00adee7da7842140593c4dac4796b16",
   "seta.svg": "35a4b97d267a6d106f67b400620c70cd79609803",
