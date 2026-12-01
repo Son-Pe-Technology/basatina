@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "48f52443c98c",
+   "pub": "2026-12-01T06:52Z",
+   "titulo": "Pamplona inaugura la Navidad con conciertos y decoración luminosa",
+   "texto": "La capital navarra encendió hoy sus adornos festivos con el espectáculo Argiluna, que reunió a cientos de personas en la Plaza Consistorial. El evento, trasladado al 30 de noviembre por las elecciones del domingo anterior, contó con actuaciones musicales desde los balcones municipales y una inversión de 49.000 euros. La jornada comenzó con la banda Odol Gaztea Brass Band, seguida de la cantante Anne Etchegoyen junto a un coro infantil, y concluyó con una composición del chelista Ignacio García acompañado por músicos de la Ópera de Cámara de Navarra. A partir de las 18:35 horas se activó la iluminación en 87 vías y plazas del centro y barrios, con más de trescientos elementos decorativos que brillarán hasta el 6 de enero en horario nocturno.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-encendio-de-luces-e-inauguracion-del-belen-municipal/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/videos/navarra/pamplona-comarca/2026/11/30/video-encendido-navideno-plaza-castillo.html"
+    }
+   ]
+  },
+  {
    "id": "f8f4a8250763",
    "pub": "2026-11-30T19:49Z",
    "titulo": "Una autora navarra de 15 años publica su primer libro de una trilogía de fantasía",
@@ -761,25 +779,6 @@
     {
      "f": "Cadena SER",
      "u": "https://cadenaser.com/navarra/2026/11/27/como-funcionara-el-nuevo-servicio-biziki-en-pamplona-y-comarca-radio-pamplona/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "2c31079c54c7",
-   "pub": "2026-11-27T13:14Z",
-   "titulo": "Nueve creadoras navarras muestran cine y arte audiovisual en 'Azalerak'",
-   "texto": "El Pabellón de Mixtos de la Ciudadela acoge desde hoy viernes la exposición colectiva 'Azalerak' hasta el 14 de febrero. La muestra reúne trabajos audiovisuales y cinematográficos de nueve artistas navarras y un colectivo que exploran la materialidad de las imágenes desde distintos enfoques: territorio, cuidados, cuerpos y memoria. El espacio combina proyecciones en bucle con una sala de cine que ofrece películas en sesiones matinales (11:30 y 12:30 h.) y de tarde (18:00 y 19:15 h.), de martes a sábado, con matinales también los domingos y festivos. Las autoras colaboran entre sí no solo en la dirección, sino en funciones como fotografía y montaje.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/nueve-creadoras-navarras-exploran-el-cine-y-el-audiovisual-en-azalerak-nueva-exposicion-del-pabellon-de-mixtos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-pabellon-de-mixtos-acoge-la-exposicion-colectiva-azalerak-que-reune-las"
     }
    ],
    "auto": true
