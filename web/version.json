@@ -1,5 +1,5 @@
 {
- "version": 724,
+ "version": 725,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -37,7 +37,7 @@
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "elecciones.js": "1d7658937671f5d2357fe3bd6f53ad53b2f2591c",
   "empleo-desap.js": "a7597bc2fee5c359f985ad9822f727708f63fed4",
-  "energia.js": "d8ff4faa83b2e5530771ff64241ccdbc0475c96e",
+  "energia.js": "0d5521f055b727a507fd5d0baaaf32a6ac3bd4ff",
   "especies.js": "14766c6ec2d2af25fa9fc68d06afc43f25e1bc8a",
   "eu.js": "8e229a636cb951e1bd9586b969d6e0270e38e9a6",
   "filas-botones.js": "1f332105dc256a4d1d7f26eb8f5fa22625686c6e",
