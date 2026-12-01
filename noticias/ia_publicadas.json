@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "e83f11047e0f",
+   "pub": "2026-12-01T14:05Z",
+   "titulo": "Ariel Rot traerá su gira de 50 años al Teatro Gayarre el 14 de mayo",
+   "texto": "El músico argentino afincado en España llegará a Pamplona el 14 de mayo de 2027 dentro de su gira «Vals de los recuerdos. 50 aniversario», que recorre diez ciudades españolas entre abril y mayo. Será la novena de las citas del tour, que comenzará el 2 de abril en València y terminará el 29 de mayo en Barcelona. Rot, figura clave del rock en español tras su paso por Tequila y Los Rodríguez además de su carrera en solitario, celebrará su trayectoria con un repertorio que abarca distintas etapas de su carrera. Las entradas se comercializarán desde el 3 de diciembre a las 12.00 horas a través de www.valsdelosrecuerdos.com.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/01/ariel-rot-incluye-pamplona-gira-celebracion-50-anos-carrera-musical-844395-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/ariel-rot-actuara-en-el-teatro-gayarre-de-pamplona-el-14-de-mayo-con-su-gira-vals-de-los-recuerdos/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "2a29e424bb37",
+   "pub": "2026-12-01T14:05Z",
+   "titulo": "Los ocho aparcamientos subterráneos de Pamplona suben precios un 4,8% a partir de enero",
+   "texto": "El Ayuntamiento de Pamplona ha aprobado nuevas tarifas para sus ocho aparcamientos públicos subterráneos, que se aplicarán desde el 1 de enero de 2027. El aumento del 4,8% se basa en la evolución del IPC de los doce meses previos, entre octubre de 2025 y octubre de 2026. Afecta a los aparcamientos de Plaza del Castillo, Audiencia, Carlos III, Rincón de la Aduana, Blanca de Navarra, Zona Hospitalaria, Plaza de Toros y Estación de Autobuses. Las empresas gestoras solicitaron esta actualización de acuerdo con lo previsto en los pliegos reguladores.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/ocho-aparcamientos-subterraneos-pamplona-incrementan-4-8-tarifas-2027-844404-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ocho-aparcamientos-subterraneos-pamplona-aumentan-48-tarifas-canones-2027-20261201125855.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/los-ocho-aparcamientos-subterraneos-actualizan-sus-tarifas-y-canones-para-2027-con-un-incremento-del-48-segun-el-ipc/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/los-ocho-aparcamientos-subterraneos-actualizan-sus-tarifas-y-canones-para-2027"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "8deb2a71114c",
+   "pub": "2026-12-01T14:05Z",
+   "titulo": "Navarra activa plan de protección sanitaria contra el frío hasta marzo",
+   "texto": "El Instituto de Salud Pública y Laboral de Navarra ha puesto en marcha un programa de prevención de riesgos por bajas temperaturas que se mantendrá activo hasta el 31 de marzo. El dispositivo busca reducir problemas de salud derivados del frío, desde hipotermia hasta agravamiento de enfermedades crónicas, caídas e intoxicaciones por monóxido de carbono. Navarra cuenta con cuatro zonas de alerta con temperaturas umbral diferenciadas: -4,0 °C en la Vertiente Cantábrica, -4,4 °C en el Pirineo, -3,1 °C en el Centro y -1,4 °C en la Ribera del Ebro. Durante el invierno anterior se registraron 7 casos de hipotermia y 178 reacciones dermatológicas, principalmente sabañones. El organismo recomienda proteger a personas sin hogar, mayores, trabajadores al aire libre y quienes padecen enfermedades crónicas, además de ventilar bien espacios con braseros o chimeneas.",
+   "pueblo": "Navarra",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/salud-activa-el-plan-de-actuaciones-preventivas-por-bajas-temperaturas-que-estara-operativo-hasta-el-31-de-marzo/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-salud-activa-plan-actuaciones-preventivas-bajas-temperaturas-estara-operativo-31-marzo-20261201115834.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "6d2b737a8c1f",
+   "pub": "2026-12-01T14:05Z",
+   "titulo": "La Casa de la Juventud organiza tres talleres de cocina navideña del 14 al 16 de diciembre",
+   "texto": "La Casa de la Juventud de Pamplona programará tres jornadas de talleres culinarios navideños los días 14, 15 y 16 de diciembre, de 19 a 20.30 horas. Cada sesión abordará una parte diferente del menú: entrantes el lunes, platos principales el martes y postres el miércoles. Las recetas serán saludables, sencillas y económicas, impartidas por Pablo García González. Las inscripciones, gratuitas pero obligatorias, están abiertas desde hoy para jóvenes de 14 a 30 años en la propia Casa de la Juventud. Esta actividad inaugura una programación navideña que se extenderá hasta el 4 de enero con cine, esgrima y un torneo de videojuegos, todas sin coste.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-casa-de-la-juventud-ensenara-a-cocinar-un-menu-navideno-saludable-y-economico-en-tres-talleres-gratuitos/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/tres-talleres-de-cocina-navidena-en-la-casa-de-la-juventud-descubriran-del-14"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "795e5c42dd72",
    "pub": "2026-12-01T11:43Z",
    "titulo": "El XI Ciclo de Cine Ruso proyecta 'Al estilo jazz' en Pamplona",
@@ -705,76 +789,7 @@
      "u": "https://www.europapress.es/navarra/noticia-2025-diagnosticaron-navarra-21-casos-vih-cuatro-sida-20261127101844.html"
     }
    ]
-  },
-  {
-   "id": "1564c039704c",
-   "pub": "2026-11-27T16:52Z",
-   "titulo": "Kunak gana el premio internacional de Cepyme por su expansión global",
-   "texto": "La empresa navarra Kunak ha recibido el Premio Pyme Desarrollo Internacional de Cepyme por su crecimiento en mercados exteriores. La compañía, que exportaba a cinco países en 2020, opera ahora en más de 90 mercados y sus ventas internacionales representan el 77 % de su facturación total. Entre 2023 y 2025, estas ventas crecieron un 96 %, según señaló el CEO y cofundador Javier Fernández durante la entrega del galardón.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-navarra-kunak-gana-el-premio-pyme-desarrollo-internacional-de-cepyme/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-empresa-de-cascante-sola-cocinas-abre-su-primera-tienda-en-pamplona/"
-    }
-   ]
-  },
-  {
-   "id": "efc0b1118c99",
-   "pub": "2026-11-27T16:52Z",
-   "titulo": "Gurpea Group aspira a facturar 45 millones en 2027",
-   "texto": "Pedro Odériz dirige desde hace casi una década Gurpea Group, firma pamplonesa dedicada a procesos de automatización y labores de mantenimiento en sector industrial. La compañía, fundada en 2004, cuenta actualmente con unos 400 trabajadores y ronda los 38 millones de euros de ingresos anuales. Recientemente adquirió Teknics, empresa catalana que atravesaba dificultades, e integró a su cincuentena de empleados. Con delegaciones en Barbatáin, Tafalla, Vitoria, Barcelona y México, Gurpea Group ya ha ejecutado proyectos en Francia, Polonia, Estados Unidos, Australia y Alemania. El grupo trabaja ahora por superar los 45 millones de euros de facturación el próximo año y estudia nuevas líneas de negocio para diversificar su actividad.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/el-pamplones-que-sono-con-ser-michael-jordan-y-hoy-gerencia-gurpea-group/"
-    }
-   ]
-  },
-  {
-   "id": "a0eaf8a1588c",
-   "pub": "2026-11-27T15:59Z",
-   "titulo": "Grupo AN factura 1.568 millones y crea 220 empleos en zonas rurales",
-   "texto": "La cooperativa agroalimentaria navarra cerró su ejercicio entre julio de 2025 y junio de 2026 con una facturación de 1.568 millones de euros, un 13,62 % más que el año anterior. La plantilla creció en 220 personas, llegando a 2.263 trabajadores, principalmente en áreas rurales. Los recursos propios aumentaron un 9,14 % hasta 179 millones de euros, mientras que el beneficio alcanzó 14,88 millones. El Grupo AN, que agrupa 177 cooperativas socias e integra a unos 35.000 agricultores y ganaderos, atribuyó este crecimiento a la buena cosecha de cereal de 2025 y al aumento de ventas en secciones como Carburantes y Avícola.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/el-grupo-navarro-an-factura-1-568-millones-un-1362-mas-y-crea-220-nuevos-empleos/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/11/27/grupo-an-177-cooperativas-8-comunidades-cierra-ejercicio-25-26-ventas-1-568-millones-843910-84.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "75cb8f0d7483",
-   "pub": "2026-11-27T14:56Z",
-   "titulo": "Corte de tráfico en Concepción Benítez el lunes y martes por obras de asfaltado",
-   "texto": "El Ayuntamiento de Pamplona interrumpirá la circulación en Concepción Benítez a partir del lunes 30 de noviembre desde las 7.30 horas para renovar el pavimento del tramo entre Aróstegui y Teodoro Ochoa de Alda. Las tareas de asfaltado se extenderán hasta el martes por la tarde, cuando está previsto reabrir la vía si las condiciones meteorológicas lo permiten. El consistorio ha elegido una jornada festiva para minimizar molestias a conductores. Los trabajos incluirán fresado del firme el lunes y señalización vial el martes, con especial cuidado en una curva de pronunciada pendiente. La inversión alcanza 64.710 euros y ejecutará la empresa Asfaltos Biurrun SA. Esta es la segunda fase del proyecto; en 2025 se completó la primera, y la tercera está prevista para 2027.",
-   "pueblo": "Pamplona",
-   "cat": "Pamplona",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/la-calle-concepcion-benitez-se-cortara-al-trafico-el-lunes-y-el-martes-por-el-asfaltado-de-su-tramo-sur/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/la-calle-concepcion-benitez-se-cortara-al-trafico-el-lunes-y-el-martes-para"
-    }
-   ]
   }
  ],
- "t": "2026-12-01T08:27Z"
+ "t": "2026-12-01T14:05Z"
 }
