@@ -11,7 +11,7 @@
    - Encima, flechas que se mueven con el viento y marcan hacia dónde va (antes eran puntos con estela, 1 dic. 2026) y,
      si se quiere, flechas fijas en cada punto con los km/h; color según la fuerza.
    - Barra de horas: ahora y las próximas 12 horas.
-   - Se abre con el botón «Ver en 3D» de la pestaña «Viento» del mapa de la portada y desde El tiempo.
+   - Se abre desde la pestaña «Viento» del mapa de la portada (se despliega: «En el mapa» / «En 3D») y desde El tiempo.
    Ojo: AROME calcula el viento cada 1,5 km: se ve cómo el aire se encauza por los valles y rodea las sierras,
    no cada barranco.
    ===================================================================== */
@@ -37,8 +37,7 @@ const css=document.createElement('style');css.textContent=`
 #vt3Pie .v3Bt .btn{padding:6px 10px;font-size:13px}
 #vt3Est{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:5;background:rgba(11,17,24,.8);color:#fff;border-radius:14px;padding:6px 12px;font-size:13px;display:none;white-space:nowrap}
 .v3Pue{font:700 12px/1 system-ui;color:#fff;text-shadow:0 1px 3px #000,0 0 6px #000;pointer-events:none;white-space:nowrap}
-.v3Pue:before{content:'';display:inline-block;width:6px;height:6px;border-radius:3px;background:#fff;margin-right:4px;vertical-align:1px;box-shadow:0 0 3px #000}
-.v3Abrir{position:absolute;right:8px;top:50px;z-index:6;height:44px;border-radius:22px;border:0;background:#fff;color:#2f4a2a;font:800 14px/44px system-ui;padding:0 14px;box-shadow:0 2px 8px rgba(0,0,0,.3);display:none}`;
+.v3Pue:before{content:'';display:inline-block;width:6px;height:6px;border-radius:3px;background:#fff;margin-right:4px;vertical-align:1px;box-shadow:0 0 3px #000}`;
 document.head.appendChild(css);
 
 /* ---------- colores según la fuerza del viento (km/h) ---------- */
@@ -187,11 +186,19 @@ async function abrir(centro){if(V)return;
 window.viento3d=abrir;
 
 /* ---------- por dónde se entra ---------- */
-// 1) en el mapa de la portada, con la pestaña «Viento»: botón «Ver en 3D»
-(function(){const mw=$('mtWrap');if(!mw)return;const b=document.createElement('button');b.className='v3Abrir';b.type='button';b.textContent='Ver en 3D';
-  b.onclick=e=>{e.stopPropagation();abrir();};mw.appendChild(b);
-  const vis=()=>{b.style.display=(typeof MTL!=='undefined'&&MTL==='viento'&&!document.getElementById('ptBox'))?'block':'none';};
-  document.addEventListener('click',()=>setTimeout(vis,60));vis();setInterval(vis,1500);})();
+// 1) en el mapa de la portada: al pulsar la pestaña «Viento» se despliega para elegir «En el mapa» o «En 3D»
+//    (1 dic. 2026, lo pidió Pedro; antes era un botón suelto «Ver en 3D» encima del mapa)
+(function(){const mw=$('mtWrap'),bv=document.querySelector('.mtb[data-l="viento"]');if(!mw||!bv)return;
+  if(!/▾/.test(bv.textContent))bv.textContent=bv.textContent.trim()+' ▾';
+  const m=document.createElement('div');m.id='vt3Menu';
+  m.style.cssText='display:none;position:absolute;z-index:8;background:var(--panel,#fff);border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;min-width:170px;box-shadow:0 4px 14px rgba(0,0,0,.2)';
+  const op=(t,f)=>{const b=document.createElement('button');b.className='btn';b.type='button';b.textContent=t;b.style.cssText='display:block;width:100%;border:0;border-radius:0;text-align:left';b.onclick=e=>{e.stopPropagation();m.style.display='none';f();};return b;};
+  m.appendChild(op('En el mapa',()=>{}));m.appendChild(op('En 3D (satélite y relieve)',()=>abrir()));
+  mw.appendChild(m);
+  const sitio=()=>{const r=bv.getBoundingClientRect(),w=mw.getBoundingClientRect();m.style.left=Math.max(4,Math.min(r.left-w.left,w.width-174))+'px';m.style.top=(r.bottom-w.top+4)+'px';};
+  bv.onclick=e=>{e.stopPropagation();const ya=m.style.display!=='none';if(typeof mtSetLayer==='function')mtSetLayer('viento');if(typeof mtDayMenu==='function')mtDayMenu(false);
+    if(ya){m.style.display='none';return;}sitio();m.style.display='block';};
+  document.addEventListener('click',e=>{if(!m.contains(e.target))m.style.display='none';});})();
 // 2) en El tiempo, debajo de «Viento ahora»
 function botonTiempo(){const a=$('tdAhora');if(!a||a.querySelector('.v3T'))return;const b=document.createElement('button');b.className='btn pri v3T';b.type='button';
   b.style.cssText='margin-top:10px;width:100%';b.textContent='Ver el viento en 3D entre los montes';

@@ -4,8 +4,8 @@
      Tocar un pueblo o un río sigue abriendo lo suyo. (El de «Hoy», «Lluvia», «Viento» y «Ríos» ya era quieto;
      el del «Radar» se movía y ahora también se queda quieto.)
    - Con el botón ⛶ (esquina de abajo a la derecha) se abre a pantalla completa, con sus pestañas:
-       · Hoy, Lluvia, Viento y Ríos: el mapa ocupa todo el alto y con ＋ / － se hace más grande;
-         se recorre arrastrando con el dedo.
+       · Hoy, Lluvia, Viento y Ríos: el mapa ocupa todo el alto; se agranda y se reduce con dos dedos
+         (desde el 1 dic. 2026, sin botones ＋/－) y se recorre arrastrando con un dedo.
        · Radar: se mueve y se acerca con los dedos, como en la pantalla del radar.
    - «✕ Cerrar» o el «atrás» del móvil lo devuelven a su sitio.
    ===================================================================== */
@@ -17,10 +17,9 @@ const css=document.createElement('style');css.textContent=`
 #ptBox{position:fixed;inset:0;z-index:99990;background:#0b1118;display:flex;flex-direction:column}
 #ptBox .ptCab{display:flex;align-items:center;gap:8px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 #ptBox .ptCab b{flex:1;font-size:16px;color:#1d1d1d}
-#ptBox .ptCab .ptZ{width:44px;height:40px;padding:0;font-size:22px;font-weight:800}
-#ptBox .ptZona{flex:1;overflow:auto;position:relative;-webkit-overflow-scrolling:touch}
+#ptBox .ptZona{flex:1;overflow:auto;position:relative;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y}
 #ptBox #mtWrap{border-radius:0!important;margin:0 auto}
-#ptBox #mtc{border-radius:0!important}
+#ptBox #mtc{border-radius:0!important;touch-action:pan-x pan-y!important}
 #ptBox .ptAmp{display:none}
 #ptBox #mtBar{position:fixed!important;top:calc(max(10px,env(safe-area-inset-top)) + 58px)!important;left:6px!important;right:6px!important;z-index:7}
 #ptBox #mtLeg{position:fixed!important;bottom:10px!important;left:8px!important;right:8px!important;z-index:7}`;
@@ -47,27 +46,47 @@ function ajusta(mantener){if(!ABIERTO)return;const z=ABIERTO.zona,zw=z.clientWid
   const cx=(z.scrollLeft+zw/2)/Math.max(1,z.scrollWidth),cy=(z.scrollTop+zh/2)/Math.max(1,z.scrollHeight);
   const rr=$('mtr');if(rr)rr.style.touchAction=radar?'none':'pan-y';
   if(radar){mw.style.width=zw+'px';const r=$('mtr');if(r){r.dataset.h=zh;const M=window.MTR_M;if(M){M.draw();M.base&&M.base();}}}
-  else{const base=Math.max(zw,Math.round(zh*aspecto()));mw.style.width=Math.round(base*F)+'px';mtDraw();}
+  else{const base=Math.max(zw,Math.round(zh*aspecto())),c=$('mtc');mw.style.width=Math.round(base*F)+'px';
+    // muy grande, el lienzo no puede tener toda la nitidez del móvil (se quedaría sin memoria): tope de ~4000 puntos de ancho
+    if(c)c.dataset.dpr=Math.max(1,Math.min(3,4000/(base*F))).toFixed(2);mtDraw();}
   if(mantener){z.scrollLeft=cx*z.scrollWidth-zw/2;z.scrollTop=cy*z.scrollHeight-zh/2;}
   else{z.scrollLeft=(z.scrollWidth-zw)/2;z.scrollTop=(z.scrollHeight-zh)/2;}
-  ABIERTO.zIn.disabled=radar||F>=3;ABIERTO.zOut.disabled=radar||F<=1;}
+}
+// 1 dic. 2026 (Pedro): sin botones ＋/－: se agranda y se reduce con dos dedos sobre el mapa (de ×1 a ×4).
+// Mientras se pellizca se estira la imagen (va fluido) y, al soltar, se vuelve a dibujar nítida a ese tamaño.
+function pellizco(z){let d0=0,F0=1,mx=0,my=0,sx=0,sy=0,act=false,raf=0;
+  const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  const radar=()=>typeof MTL!=='undefined'&&MTL==='radar';
+  const ini=e=>{if(e.touches.length!==2||radar())return;act=true;d0=dist(e.touches);F0=F;const r=z.getBoundingClientRect();
+    mx=(e.touches[0].clientX+e.touches[1].clientX)/2-r.left;my=(e.touches[0].clientY+e.touches[1].clientY)/2-r.top;
+    // punto del mapa que queda entre los dedos (en proporción), para que no se escape al agrandar
+    sx=(z.scrollLeft+mx)/z.scrollWidth;sy=(z.scrollTop+my)/z.scrollHeight;e.preventDefault();};
+  const mov=e=>{if(!act||e.touches.length!==2)return;e.preventDefault();const f=Math.max(1,Math.min(4,F0*dist(e.touches)/d0));
+    if(Math.abs(f-F)<.01)return;F=f;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
+      const zw=z.clientWidth,zh=z.clientHeight,base=Math.max(zw,Math.round(zh*aspecto()));mw.style.width=Math.round(base*F)+'px';
+      const c=$('mtc');if(c)c.style.height=Math.round(base*F/aspecto())+'px';
+      z.scrollLeft=sx*z.scrollWidth-mx;z.scrollTop=sy*z.scrollHeight-my;});};
+  const fin=e=>{if(!act||e.touches.length>=2)return;act=false;const c=$('mtc');if(c)c.style.height='';ajusta(true);};
+  z.addEventListener('touchstart',ini,{passive:false});z.addEventListener('touchmove',mov,{passive:false});z.addEventListener('touchend',fin);z.addEventListener('touchcancel',fin);
+  return ()=>{z.removeEventListener('touchstart',ini);z.removeEventListener('touchmove',mov);z.removeEventListener('touchend',fin);z.removeEventListener('touchcancel',fin);};}
 function abrir(){if(ABIERTO)return;F=1;
   const sitio=document.createComment('mapa portada');mw.before(sitio);
   const box=document.createElement('div');box.id='ptBox';
-  box.innerHTML=`<div class="ptCab"><b>Mapa del tiempo</b><button class="btn ptZ" type="button" aria-label="Alejar">－</button><button class="btn ptZ" type="button" aria-label="Acercar">＋</button><button class="btn pri" type="button">✕ Cerrar</button></div><div class="ptZona"></div>`;
+  box.innerHTML=`<div class="ptCab"><b>Mapa del tiempo</b><button class="btn pri" type="button">✕ Cerrar</button></div><div class="ptZona"></div>`;
   document.body.appendChild(box);const zona=box.querySelector('.ptZona');zona.appendChild(mw);
   // la barra de «pasar las horas» de la lluvia (horas-mapa.js) va con el mapa
   const mh=$('mhBar'),sitioH=document.createComment('horas');if(mh){mh.before(sitioH);box.appendChild(mh);}
-  const [zOut,zIn,cerrarB]=box.querySelectorAll('.ptCab button');
+  const cerrarB=box.querySelector('.ptCab button');
   const r=$('mtr'),h0=r?r.dataset.h:undefined,w0=mw.style.width;
   document.documentElement.style.overflow='hidden';
   const tabs=()=>setTimeout(()=>ajusta(false),60);
   mw.querySelectorAll('.mtb').forEach(x=>x.addEventListener('click',tabs));
   const rs=()=>ajusta(true);window.addEventListener('resize',rs);
-  ABIERTO={zona,zIn,zOut,cerrar(){window.removeEventListener('resize',rs);mw.querySelectorAll('.mtb').forEach(x=>x.removeEventListener('click',tabs));
-    sitio.replaceWith(mw);if(mh)sitioH.replaceWith(mh);box.remove();if(r)r.style.touchAction='pan-y';mw.style.width=w0;if(r){if(h0===undefined)delete r.dataset.h;else r.dataset.h=h0;}
+  const pinza=pellizco(zona);
+  ABIERTO={zona,cerrar(){pinza();window.removeEventListener('resize',rs);mw.querySelectorAll('.mtb').forEach(x=>x.removeEventListener('click',tabs));
+    sitio.replaceWith(mw);if(mh)sitioH.replaceWith(mh);delete mtc.dataset.dpr;box.remove();if(r)r.style.touchAction='pan-y';mw.style.width=w0;if(r){if(h0===undefined)delete r.dataset.h;else r.dataset.h=h0;}
     document.documentElement.style.overflow='';ABIERTO=null;setTimeout(()=>{mtDraw();const M=window.MTR_M;if(M){M.draw();M.base&&M.base();}},40);}};
-  zIn.onclick=()=>{F=Math.min(3,F*1.5);ajusta(true);};zOut.onclick=()=>{F=Math.max(1,F/1.5);ajusta(true);};cerrarB.onclick=()=>ABIERTO&&ABIERTO.cerrar();
+  cerrarB.onclick=()=>ABIERTO&&ABIERTO.cerrar();
   setTimeout(()=>ajusta(false),40);}
 window.ptMapaAbrir=abrir;
 // el «atrás» del móvil y el cambio de pantalla lo cierran
