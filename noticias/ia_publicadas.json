@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "27d079f19290",
+   "pub": "2026-12-01T21:28Z",
+   "titulo": "Ocho jóvenes pamploneses conocen las instituciones europeas en Bruselas",
+   "texto": "Un grupo de estudiantes de Pamplona participa esta semana en el programa 'Destino Europa: de Pamplona a Bruselas', una iniciativa municipal que ya cumple su sexta edición. Los ocho viajeros, seleccionados entre una veintena de candidatos por sus mejores proyectos, llegaron el lunes a la capital belga y permanecerán allí hasta el viernes. Durante su estancia están visitando la Oficina Permanente de Navarra ante la UE, el Consejo de la Unión Europea y el Comité Europeo de las Regiones, donde presentan sus trabajos. En los próximos días completarán la experiencia con visitas al Parlamento Europeo, el Parlamentarium y la Casa de la Historia Europea, además de reunirse con residentes navarros en Bruselas. El programa, financiado por Erasmus+ de la Comisión Europea, premia a jóvenes de entre 14 y 17 años que participaron en formaciones previas en la Casa de la Juventud durante septiembre y octubre.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/ocho-jovenes-de-pamplona-viajan-a-bruselas-para-conocer-las-instituciones-europeas-con-el-programa-destino-europa/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/ocho-jovenes-visitan-esta-semana-en-bruselas-las-instituciones-europeas-gracias"
+    }
+   ]
+  },
+  {
    "id": "93af587871bd",
    "pub": "2026-12-01T19:57Z",
    "titulo": "Un camión queda atrapado bajo un puente ferroviario en Arazuri y causa retenciones",
@@ -756,25 +774,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-herido-motorista-64-anos-sufrir-caida-noain-20261128113121.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "91365f25cd40",
-   "pub": "2026-11-28T12:57Z",
-   "titulo": "La Guardia Civil intercepta a un conductor de moto eléctrica en Castejón",
-   "texto": "Patrullas de la Guardia Civil de Navarra interceptaron en Castejón a un conductor de motocicleta eléctrica que no obedeció las indicaciones de los agentes e intentó escapar. El vehículo fue localizado en las inmediaciones de una balsa durante un servicio de prevención, tras quejas vecinales por conducción peligrosa. Efectivos del Destacamento de Tráfico de Tudela realizaron comprobaciones y formularon varias denuncias por infracciones administrativas, según la Guardia Civil.",
-   "pueblo": "Castejón",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-guardia-civil-intercepta-en-castejon-una-moto-electrica-cuyo-conductor-trato-de-eludir-a-los-agentes/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-denunciado-conductor-motocicleta-electrica-intento-huir-guardia-civil-castejon-20261128104836.html"
     }
    ],
    "auto": true
