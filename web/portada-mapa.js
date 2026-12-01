@@ -47,28 +47,31 @@ function ajusta(mantener){if(!ABIERTO)return;const z=ABIERTO.zona,zw=z.clientWid
   const rr=$('mtr');if(rr)rr.style.touchAction=radar?'none':'pan-y';
   if(radar){mw.style.width=zw+'px';const r=$('mtr');if(r){r.dataset.h=zh;const M=window.MTR_M;if(M){M.draw();M.base&&M.base();}}}
   else{const base=Math.max(zw,Math.round(zh*aspecto())),c=$('mtc');mw.style.width=Math.round(base*F)+'px';
-    // muy grande, el lienzo no puede tener toda la nitidez del móvil (se quedaría sin memoria): tope de ~4000 puntos de ancho
-    if(c)c.dataset.dpr=Math.max(1,Math.min(3,4000/(base*F))).toFixed(2);mtDraw();}
-  if(mantener){z.scrollLeft=cx*z.scrollWidth-zw/2;z.scrollTop=cy*z.scrollHeight-zh/2;}
+    // muy grande, el lienzo no puede tener toda la nitidez del móvil (se quedaría sin memoria): tope de ~3000 puntos de ancho (así se dibuja más rápido)
+    if(c)c.dataset.dpr=Math.max(1,Math.min(2.5,3000/(base*F))).toFixed(2);mtDraw();}
+  if(mantener==='nada'){}
+  else if(mantener){z.scrollLeft=cx*z.scrollWidth-zw/2;z.scrollTop=cy*z.scrollHeight-zh/2;}
   else{z.scrollLeft=(z.scrollWidth-zw)/2;z.scrollTop=(z.scrollHeight-zh)/2;}
 }
 // 1 dic. 2026 (Pedro): sin botones ＋/－: se agranda y se reduce con dos dedos sobre el mapa (de ×1 a ×4).
-// Mientras se pellizca se estira la imagen (va fluido) y, al soltar, se vuelve a dibujar nítida a ese tamaño.
-function pellizco(z){let d0=0,F0=1,mx=0,my=0,sx=0,sy=0,act=false,raf=0;
+// Para que vaya fluido, mientras se pellizca NO se vuelve a dibujar nada: solo se «amplía la foto» con la tarjeta
+// gráfica (transform: scale), que no cuesta. Al soltar los dedos se dibuja una sola vez, nítida, a ese tamaño.
+function pellizco(z){let d0=0,F0=1,mx=0,my=0,ox=0,oy=0,s=1,act=false,raf=0;
   const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
   const radar=()=>typeof MTL!=='undefined'&&MTL==='radar';
-  const ini=e=>{if(e.touches.length!==2||radar())return;act=true;d0=dist(e.touches);F0=F;const r=z.getBoundingClientRect();
+  const ini=e=>{if(e.touches.length!==2||radar())return;act=true;d0=dist(e.touches);F0=F;s=1;const r=z.getBoundingClientRect();
     mx=(e.touches[0].clientX+e.touches[1].clientX)/2-r.left;my=(e.touches[0].clientY+e.touches[1].clientY)/2-r.top;
-    // punto del mapa que queda entre los dedos (en proporción), para que no se escape al agrandar
-    sx=(z.scrollLeft+mx)/z.scrollWidth;sy=(z.scrollTop+my)/z.scrollHeight;e.preventDefault();};
-  const mov=e=>{if(!act||e.touches.length!==2)return;e.preventDefault();const f=Math.max(1,Math.min(4,F0*dist(e.touches)/d0));
-    if(Math.abs(f-F)<.01)return;F=f;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
-      const zw=z.clientWidth,zh=z.clientHeight,base=Math.max(zw,Math.round(zh*aspecto()));mw.style.width=Math.round(base*F)+'px';
-      const c=$('mtc');if(c)c.style.height=Math.round(base*F/aspecto())+'px';
-      z.scrollLeft=sx*z.scrollWidth-mx;z.scrollTop=sy*z.scrollHeight-my;});};
-  const fin=e=>{if(!act||e.touches.length>=2)return;act=false;const c=$('mtc');if(c)c.style.height='';ajusta(true);};
+    // punto del mapa (dentro de mtWrap) que queda entre los dedos: se amplía desde ahí, así no se escapa
+    ox=z.scrollLeft+mx-mw.offsetLeft;oy=z.scrollTop+my-mw.offsetTop;
+    mw.style.transformOrigin=ox+'px '+oy+'px';mw.style.willChange='transform';e.preventDefault();};
+  const mov=e=>{if(!act||e.touches.length!==2)return;e.preventDefault();
+    s=Math.max(1/F0,Math.min(4/F0,dist(e.touches)/d0));cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{mw.style.transform='scale('+s+')';});};
+  const fin=e=>{if(!act||e.touches.length>=2)return;act=false;cancelAnimationFrame(raf);
+    const Fn=Math.max(1,Math.min(4,F0*s));const k=Fn/F0;mw.style.transform='';mw.style.willChange='';F=Fn;
+    // se dibuja una vez al nuevo tamaño y se coloca para que lo que había entre los dedos siga ahí
+    ajusta('nada');z.scrollLeft=ox*k+mw.offsetLeft-mx;z.scrollTop=oy*k+mw.offsetTop-my;};
   z.addEventListener('touchstart',ini,{passive:false});z.addEventListener('touchmove',mov,{passive:false});z.addEventListener('touchend',fin);z.addEventListener('touchcancel',fin);
-  return ()=>{z.removeEventListener('touchstart',ini);z.removeEventListener('touchmove',mov);z.removeEventListener('touchend',fin);z.removeEventListener('touchcancel',fin);};}
+  return ()=>{mw.style.transform='';z.removeEventListener('touchstart',ini);z.removeEventListener('touchmove',mov);z.removeEventListener('touchend',fin);z.removeEventListener('touchcancel',fin);};}
 function abrir(){if(ABIERTO)return;F=1;
   const sitio=document.createComment('mapa portada');mw.before(sitio);
   const box=document.createElement('div');box.id='ptBox';
