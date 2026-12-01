@@ -8,7 +8,8 @@
    - El viento: rejilla de puntos de la zona que se está mirando, del modelo AROME de Météo‑France (1,5 km) a través de
      Open‑Meteo (el más fino para Navarra; si no tiene dato, la combinación de modelos de siempre). Al moverte o acercarte
      se pide la rejilla de la zona nueva (con más detalle cuanto más cerca). Se recuerda 10 min por zona.
-   - Encima, partículas que corren con el viento (dejan estela) y, si se quiere, flechas en cada punto; color según la fuerza.
+   - Encima, flechas que se mueven con el viento y marcan hacia dónde va (antes eran puntos con estela, 1 dic. 2026) y,
+     si se quiere, flechas fijas en cada punto con los km/h; color según la fuerza.
    - Barra de horas: ahora y las próximas 12 horas.
    - Se abre con el botón «Ver en 3D» de la pestaña «Viento» del mapa de la portada y desde El tiempo.
    Ojo: AROME calcula el viento cada 1,5 km: se ve cómo el aire se encauza por los valles y rodea las sierras,
@@ -83,7 +84,7 @@ async function abrir(centro){if(V)return;
     <div id="vt3Pie"><div class="v3F"><span>Hora</span><input type="range" id="vt3R" min="0" max="${HORAS-1}" value="0" step="1"><span class="vt3H" id="vt3H">Ahora</span></div>
      <div class="v3Ley">${ESC.map((e,i)=>`<span style="background:${e[1]}">${e[0]}${i===ESC.length-1?'+':''}</span>`).join('')}</div>
      <div class="note" style="margin-top:4px"><span>Viento en km/h a 10 m del suelo.</span> <span id="vt3Mod"></span></div>
-     <div class="v3Bt"><button class="btn on" type="button" id="vt3P">Partículas</button><button class="btn" type="button" id="vt3F">Flechas</button><button class="btn" type="button" id="vt3N">Toda Navarra</button><button class="btn" type="button" id="vt3I">Inclinar</button></div></div></div>`;
+     <div class="v3Bt"><button class="btn on" type="button" id="vt3P">Flechas que se mueven</button><button class="btn" type="button" id="vt3F">Ver los km/h</button><button class="btn" type="button" id="vt3N">Toda Navarra</button><button class="btn" type="button" id="vt3I">Inclinar</button></div></div></div>`;
   document.body.appendChild(box);document.documentElement.style.overflow='hidden';
   const est=t=>{const e=$('vt3Est');e.textContent=t||'';e.style.display=t?'block':'none';};
   V={box,map:null,g:null,h:0,raf:0,P:[],part:true,fle:false,cv:null,cf:null,cerrar:null,pide:0};
@@ -151,19 +152,28 @@ async function abrir(centro){if(V)return;
     else{map.addSource('viento',{type:'canvas',canvas:cv,coordinates:co,animate:true});
       map.addLayer({id:'viento',type:'raster',source:'viento',paint:{'raster-fade-duration':0,'raster-opacity':1,'raster-resampling':'linear'}});}}
   /* partículas (en puntos del lienzo) */
-  function semilla(){const n=Math.round(Math.min(2200,cv.width*cv.height/260));V.P=[];for(let i=0;i<n;i++)V.P.push(nueva());}
-  function nueva(){return {x:Math.random()*cv.width,y:Math.random()*cv.height,age:Math.random()*90|0};}
+  /* 1 dic. 2026 (Pedro): en vez de puntos con estela, FLECHAS que se mueven con el aire y marcan su dirección.
+     Tamaño según el lienzo (se ven igual de grandes te acerques o no) y un poco más largas cuanto más sopla;
+     aparecen y desaparecen poco a poco para que no «salten». */
+  const VIDA=170;
+  function semilla(){const L=cv.width/20,n=Math.round(Math.max(60,Math.min(320,cv.width*cv.height/(L*L*5.5))));V.P=[];for(let i=0;i<n;i++)V.P.push(nueva(true));}
+  function nueva(azar){return {x:Math.random()*cv.width,y:Math.random()*cv.height,age:azar?Math.random()*VIDA|0:0};}
   const geo=(x,y)=>{const b=V.g.b;return [b.w+(b.e-b.w)*x/cv.width,b.n-(b.n-b.s)*y/cv.height];};
+  function flecha(x,px,py,ang,L,col,al){x.save();x.globalAlpha=al;x.translate(px,py);x.rotate(ang);
+    // cola
+    x.lineCap='round';x.lineWidth=L*.22;x.strokeStyle='rgba(0,0,0,.55)';x.beginPath();x.moveTo(-L*.55,0);x.lineTo(L*.1,0);x.stroke();
+    x.lineWidth=L*.13;x.strokeStyle=col;x.beginPath();x.moveTo(-L*.55,0);x.lineTo(L*.1,0);x.stroke();
+    // punta
+    x.beginPath();x.moveTo(L*.55,0);x.lineTo(L*.02,-L*.32);x.lineTo(L*.12,0);x.lineTo(L*.02,L*.32);x.closePath();
+    x.fillStyle=col;x.fill();x.lineWidth=L*.06;x.strokeStyle='rgba(0,0,0,.65)';x.stroke();x.restore();}
   function paso(){if(!V)return;V.raf=requestAnimationFrame(paso);if(!V.g)return;
-    const x=cv.getContext('2d'),W=cv.width,H=cv.height;
-    // la estela se va borrando poco a poco
-    x.globalCompositeOperation='destination-in';x.fillStyle=V.part?'rgba(0,0,0,.92)':'rgba(0,0,0,0)';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over';
-    if(V.part){x.lineWidth=2.4;x.lineCap='round';
-      // misma velocidad en pantalla te acerques o no: ~1,5 puntos del lienzo por fotograma con 10 m/s
-      const f=.15;
+    const x=cv.getContext('2d'),W=cv.width,H=cv.height;x.clearRect(0,0,W,H);
+    if(V.part){const L0=W/20,f=.18;   // ~1,8 puntos del lienzo por fotograma con 10 m/s
       for(const p of V.P){const [lo,la]=geo(p.x,p.y),w=vientoEn(V.g,V.h,lo,la);p.age++;
-        if(!w||p.age>100||p.x<0||p.y<0||p.x>W||p.y>H){Object.assign(p,nueva(),{age:0});continue;}
-        const nx=p.x+w[0]*f,ny=p.y-w[1]*f;x.strokeStyle=color(w[2]);x.beginPath();x.moveTo(p.x,p.y);x.lineTo(nx,ny);x.stroke();p.x=nx;p.y=ny;}}
+        if(!w||p.age>VIDA||p.x<-L0||p.y<-L0||p.x>W+L0||p.y>H+L0){Object.assign(p,nueva(false));continue;}
+        p.x+=w[0]*f;p.y-=w[1]*f;
+        const al=Math.min(1,p.age/18,(VIDA-p.age)/18),L=L0*(.75+Math.min(.6,w[2]/60));
+        flecha(x,p.x,p.y,Math.atan2(-w[1],w[0]),L,color(w[2]),al);}}
     if(V.fle)flechas(x);}
   V.raf=requestAnimationFrame(paso);
   /* flechas en cada punto de la rejilla, con la velocidad en km/h */

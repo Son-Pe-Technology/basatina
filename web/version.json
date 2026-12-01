@@ -1,5 +1,5 @@
 {
- "version": 718,
+ "version": 719,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -239,7 +239,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "81d4ad506647a06bc0d1e39c2411e894fe043e0b",
+  "index.html": "f8cd8dbf109dd7a820b71069f4c9582330874f5a",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "43e094b5a678203c304dd03af2b300c61e3a2e0f",
@@ -450,7 +450,7 @@
   "titulares-fotos.js": "84579637a46f9baf3de33c91784b1d8e51f6f602",
   "titulares-fotos.json": "0fce3acf19ad9894f83bb6454425d7e24c6bf6ad",
   "viaje.js": "3df5a52c453a65e2e5eca393f6260df62c63c6de",
-  "viento3d.js": "8ff52294cd33c4e754c78134bd42b059e502376c",
+  "viento3d.js": "e7915714c8046af52d742ad6c7a0b21e32f9aa1d",
   "vivienda.js": "ce3e6e7063d10a77745f92621c0474b4b4355dc3",
   "voluntariado.js": "30e1b2f4a98a9fa5c46773ab5e80e809b36294c0",
   "zorionak.js": "a9fec4e16eb8f929e914a46858b916ce90040fc1"
