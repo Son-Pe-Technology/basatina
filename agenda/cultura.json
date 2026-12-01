@@ -105,19 +105,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "pafestivalcivivoxinthemappingexposicionado20261105",
-   "t": "Exposición - Adolfo Lacunza e Iñaki Porto",
-   "cat": "expo",
-   "f": "2026-11-05",
-   "ff": "2026-11-29",
-   "h": "",
-   "lugar": "Civivox Mendillorri",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/festival-civivoxinthemapping-exposicion-adolfo-lacunza-e-inaki-porto-civivox",
-   "desc": "Festival #CivivoxInTheMapping",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "pacicloculturalgoragorafest202620261106",
    "t": "Ciclo cultural Gora-Gora Fest 2026",
    "cat": "otros",
@@ -233,97 +220,6 @@
    "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/exposiciones/exposicion-del-xxxiii-concurso-fotografico-andres-munoz-garde",
    "desc": "Exposición",
    "src": "Cultura Navarra"
-  },
-  {
-   "id": "pasansaturnino2026conciertogaladezarzuelat20261128",
-   "t": "Concierto - Gala de Zarzuela",
-   "cat": "concierto",
-   "f": "2026-11-28",
-   "ff": "2026-11-29",
-   "h": "",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/san-saturnino-2026-concierto-gala-de-zarzuela-teatro-gayarre",
-   "desc": "San Saturnino 2026",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "paciclodeconciertoslapamplonesagrandescoro20261128",
-   "t": "La Pamplonesa - Grandes coros de zarzuela",
-   "cat": "coro",
-   "f": "2026-11-28",
-   "ff": "2026-11-29",
-   "h": "",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-conciertos-la-pamplonesa-grandes-coros-de-zarzuela-teatro-gayarre",
-   "desc": "Ciclo de conciertos",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pasansaturnino2026comparsadegigantesycabez20261129",
-   "t": "Comparsa de Gigantes y Cabezudos",
-   "cat": "otros",
-   "f": "2026-11-29",
-   "ff": "",
-   "h": "09:30",
-   "lugar": "",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/san-saturnino-2026-comparsa-de-gigantes-y-cabezudos",
-   "desc": "San Saturnino 2026",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pateatroeneuskeraberriromunduberribatent20261129",
-   "t": "Berriro mundu berri bat",
-   "cat": "teatro",
-   "f": "2026-11-29",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Escuela Navarra de Teatro (ENT)",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/teatro-en-euskera-berriro-mundu-berri-bat-ent",
-   "desc": "Teatro en euskera",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "paconciertomocedadesylospanchosbaluarte20261129",
-   "t": "Mocedades y los Panchos",
-   "cat": "concierto",
-   "f": "2026-11-29",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Baluarte - Palacio de Congresos y Auditorio de Navarra",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/concierto-mocedades-y-los-panchos-baluarte",
-   "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pasansaturnino2026actos20261129",
-   "t": "Actos",
-   "cat": "otros",
-   "f": "2026-11-29",
-   "ff": "",
-   "h": "",
-   "lugar": "",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/san-saturnino-2026-actos",
-   "desc": "San Saturnino 2026",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "parallyfotograficoyculturalsansaturnino20220261129",
-   "t": "Rally Fotográfico y Cultural San Saturnino 2026",
-   "cat": "otros",
-   "f": "2026-11-29",
-   "ff": "",
-   "h": "",
-   "lugar": "Sociedad Cultural Deportivo Recreativa Anaitasuna",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/rally-fotografico-y-cultural-san-saturnino-2026",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona"
   },
   {
    "id": "pateatrounexorcismopopteatrogayarre20261201",
@@ -2172,5 +2068,5 @@
    "src": "Cultura Navarra"
   }
  ],
- "act": "2026-11-30 06:46"
+ "act": "2026-12-01 07:46"
 }
