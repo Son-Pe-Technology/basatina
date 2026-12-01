@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "3b1b71ea0dcb",
+   "pub": "2026-12-01T08:27Z",
+   "titulo": "El Lechuguero de Cascante busca nuevo dueño tras 70 años",
+   "texto": "El histórico restaurante cascantino El Lechuguero ha anunciado el traspaso del negocio en busca de alguien con pasión por la hostelería. Fundado en 1956 como cantina de vinos y licores, el establecimiento ha pasado por tres generaciones de propietarios y se ha convertido en referencia gastronómica local. Su propuesta culinaria combina la tradición y los productos de la tierra con toques de modernidad. En agosto fue homenajeado en las fiestas de Cascante por su vinculación con la localidad, y sus actuales propietarios esperan que el relevo continúe con la esencia del proyecto.",
+   "pueblo": "Cascante",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/01/abuelos-nietos-historia-meson-sigue-conquistando-ujue-843976-109.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-historico-restaurante-de-cascante-que-busca-relevo-tras-70-anos-de-andadura/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "b61f517b6e51",
+   "pub": "2026-12-01T08:27Z",
+   "titulo": "Pamplona inaugura un belén navideño ambientado en la antigua Pompelo",
+   "texto": "La Asociación de Belenistas de Pamplona ha instalado en el zaguán de la Casa Consistorial una representación del nacimiento de Jesús contextualizada en la histórica Pompelo. El acto inaugural tuvo lugar el lunes a cargo del alcalde. La escena incluye figuras detalladas y un panel informativo bilingüe (castellano y euskera) ampliable mediante código QR. La exposición se adelantó de su fecha habitual por las elecciones generales del domingo. Desde este martes está abierta al público de 8:00 a 20:00 horas de lunes a viernes, y de 10:00 a 20:00 los fines de semana.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/belen-muestra-dia-pompelo-844341-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-pamplona-inaugura-un-belen-inspirado-en-pompelo-en-el-zaguan-de-la-casa-consistorial/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "48f52443c98c",
    "pub": "2026-12-01T06:52Z",
    "titulo": "Pamplona inaugura la Navidad con conciertos y decoración luminosa",
@@ -740,49 +778,7 @@
      "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/27/desmantelan-punto-venta-droga-tudela-70-000-euros-estupefacientes-machete-843987-22.html"
     }
    ]
-  },
-  {
-   "id": "642f288086e0",
-   "pub": "2026-11-27T13:14Z",
-   "titulo": "Pamplona activa su plan invernal con cuatro fases de respuesta",
-   "texto": "El Ayuntamiento de Pamplona ha puesto en marcha su Plan de Actuación ante Nevadas para 2026-2027, un dispositivo con cuatro niveles progresivos según la intensidad de las precipitaciones y heladas. El nivel 0 se activa ante predicciones adversas; el nivel 1 ante nieve o hielo leve; el nivel 2 ante acumulaciones de 2 a 20 centímetros, y el nivel 3 ante más de 20 centímetros con graves disrupciones. La campaña cuenta con 660 toneladas de sal almacenadas, tres tractores, un camión, cuatro pick-ups y barredoras para casi 200 kilómetros de vías, además de 252 sacos de sal para escuelas, centros de salud e instalaciones deportivas. Este año, empleados de programas sociales municipales han participado en la preparación de los recursos. El plan coordina a múltiples organismos públicos y privados, y pide a vecinos y comercios colaborar limpiando aceras y priorizando el transporte público en episodios de mal tiempo.",
-   "pueblo": "Pamplona",
-   "cat": "Pamplona",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/11/27/pamplona-pone-en-marcha-el-plan-de-actuacion-ante-nevadas-26-27-con-4-niveles-de-emergencia-radio-pamplona/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-pone-marcha-plan-actuacion-nevadas-26-27-preve-niveles-emergencia-20261127131358.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-plan-de-actuacion-ante-nevadas-del-ayuntamiento-de-pamplona-preve-cuatro"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "4ed14e95485b",
-   "pub": "2026-11-27T13:14Z",
-   "titulo": "Biziki lanza el sistema de bicicletas eléctricas en Pamplona y comarca",
-   "texto": "El Ayuntamiento de Pamplona y la Mancomunidad de la Comarca presentaron las tarifas y normas del nuevo servicio de bicicletas eléctricas compartidas Biziki, gestionado por Nextbike. El sistema funciona 24 horas diarios en 14 municipios, con acceso desde aplicación móvil desde los 16 años. Los primeros 30 minutos son gratuitos; después hay cinco tramos tarifarios. Los abonos cuestan 35 euros anuales o 15 euros mensuales, mientras que el pago por uso suma 30 céntimos de desanclaje más tarifa por tramos. Las bicicletas deben devolverse en 24 horas máximo. Una hora de uso con abono cuesta 90 céntimos, frente a 1,40 euros del anterior sistema Ride On.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/el-nuevo-servicio-biziki-funcionara-con-tarifa-por-tramos-tanto-para-los-abonos-anual-o-mensual-como-para-el-sistema-de/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/11/27/como-funcionara-el-nuevo-servicio-biziki-en-pamplona-y-comarca-radio-pamplona/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-11-30T16:03Z"
+ "t": "2026-12-01T08:27Z"
 }
