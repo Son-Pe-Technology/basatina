@@ -1,6 +1,86 @@
 {
  "items": [
   {
+   "id": "530256042a65",
+   "pub": "2026-12-01T16:56Z",
+   "titulo": "Navarra amplía a 11 millones las subvenciones para coches eléctricos",
+   "texto": "El Gobierno foral ha presentado un nuevo programa de incentivos para la compra de vehículos eléctricos e instalación de puntos de recarga con presupuesto más que duplicado. Las ayudas, vigentes retroactivamente desde el 1 de noviembre, buscan beneficiar a unos 2.000 navarros. El programa incluye agilización administrativa con plazo medio de 35 días para el abono. Los incentivos alcanzan hasta 5.000 euros para turismos eléctricos europeos y hasta 5.500 para furgonetas, con cantidades menores para vehículos ensamblados fuera de la UE. El plazo de solicitud se abre hasta octubre de 2027 para vehículos y agosto de 2027 para infraestructuras.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/unos-2-000-navarros-se-beneficiaran-de-las-nuevas-ayudas-al-vehiculo-electrico/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/01/navarra-duplica-creces-ayudas-vehiculo-electrico-aplica-1-noviembre-844376-84.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "975274400294",
+   "pub": "2026-12-01T16:56Z",
+   "titulo": "Navarra abre solicitudes para 56 viviendas protegidas en tres municipios",
+   "texto": "El Gobierno de Navarra ha puesto en marcha este martes un proceso para distribuir 56 viviendas protegidas: 24 destinadas a compra en Lezkairu (Pamplona) y 32 para alquiler en Lumbier y Sangüesa. Las solicitudes se aceptarán hasta el 10 de diciembre por vía telemática. Las viviendas de compra tienen entre uno y tres dormitorios, con una reservada para personas con discapacidad superior al 65%. Las 32 de alquiler, promovidas por Nasuvinsa, incluyen modalidades joven y asequible. Los sorteos públicos, que sumarán 15 en total, se celebrarán el 18 de diciembre a las 11.30 horas y se podrán seguir en directo en YouTube.",
+   "pueblo": "Pamplona, Lumbier, Sangüesa",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-de-navarra-abre-un-nuevo-procedimiento-para-la-adjudicacion-de-56-viviendas-protegidas-para-compra-y/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/nuevo-procedimiento-adjudicacion-56-viviendas-protegidas-compra-alquiler-844417-15.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "33ab291955ac",
+   "pub": "2026-12-01T16:56Z",
+   "titulo": "Un incendio obliga a desalojar a una veintena de personas en Etxabakoitz",
+   "texto": "Se registró este martes alrededor del mediodía en la antigua ikastola Jaso del barrio pamplonés de Etxabakoitz. Como medida preventiva, fueron desalojadas aproximadamente veinte personas que ocupaban el inmueble y sus alrededores. Varias dotaciones de Bomberos trabajan en la extinción del fuego, mientras que la Policía Municipal y la Policía Foral controlan la seguridad, han acordonado la zona y gestionan el tráfico. Las autoridades piden a los vecinos que no se acerquen para no dificultar el trabajo de los servicios de emergencia.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/desalojadas-20-personas-nuevo-incendio-mediodia-antigua-ikastola-jaso-echavacoiz-844411-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-evacuada-veintena-personas-incendio-antigua-ikastola-ocupada-etxabakoitz-20261201134419.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/un-incendio-obliga-a-evacuar-al-menos-a-veinte-personas-en-el-inmueble-ocupado-de-la-antigua-ikastola-jaso-en-etxabakoitz/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "c0095a842cab",
+   "pub": "2026-12-01T16:56Z",
+   "titulo": "Pamplona convoca una plaza de médico especialista en Medicina del Trabajo",
+   "texto": "El Ayuntamiento de Pamplona ha aprobado una oposición para cubrir una plaza de médico especialista en Medicina del Trabajo de nivel A. Los aspirantes deben ser ciudadanos de la Unión Europea y poseer el título de especialista en esta materia. Las solicitudes se presentarán en la Sede Electrónica municipal en un plazo de veinte días desde la publicación en el Boletín Oficial de Navarra, con una tasa de 26 euros. La prueba selectiva, prevista a partir de febrero de 2027, incluye un examen psicotécnico y la resolución de casos clínicos prácticos, ambos puntuados sobre 50 puntos con una puntuación mínima de 25 para no quedar eliminado.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-convoca-una-plaza-de-medico-especialista-en-medicina-del-trabajo-con-oposicion-desde-febrero/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-convoca-una-plaza-de-medicoa-especialista-de"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e83f11047e0f",
    "pub": "2026-12-01T14:05Z",
    "titulo": "Ariel Rot traerá su gira de 50 años al Teatro Gayarre el 14 de mayo",
@@ -710,86 +790,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "2955dcdc9c68",
-   "pub": "2026-11-28T09:53Z",
-   "titulo": "Ocho entidades navarras crean combustibles verdes desde residuos agroalimentarios",
-   "texto": "El proyecto GREENPATH, coordinado por TAFCO METAWIRELESS e integrado por ocho organismos navarros, transforma desechos de la agroindustria en energía limpia. Tras dos años de investigación, ha logrado generar gas de síntesis mediante microondas a partir de materiales como la cascarilla de avena, con resultados prometedores para su uso en pilas de combustible. La Universidad Pública de Navarra prevé comenzar la producción experimental de metanol renovable a principios de 2027 en su campus de Tudela, mientras que otras líneas avanzan en sistemas de almacenamiento energético y análisis de sostenibilidad. El proyecto, financiado por el Gobierno de Navarra y fondos FEDER, demuestra que estos residuos pueden convertirse en recursos estratégicos para una economía más circular.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-medio-ambiente/ocho-entidades-navarras-avanzan-en-convertir-subproductos-agroalimentarios-en-gas-y-metanol-renovables/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/greenpath-preve-producir-metanol-renovable-a-partir-de-subproductos-agroalimentarios-en-2027/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e7607dfe3267",
-   "pub": "2026-11-27T21:55Z",
-   "titulo": "Navarra inicia vacunación contra el VRS en adultos vulnerables",
-   "texto": "El Servicio Navarro de Salud ha puesto en marcha esta semana la inmunización frente al virus respiratorio sincitial en población adulta de riesgo. La campaña se dirige primero a aproximadamente 870 personas con patologías que las hacen especialmente vulnerables, seguidas de mayores de 80 años institucionalizados. El VRS provoca infecciones respiratorias graves en ancianos y personas con condiciones de riesgo, especialmente en otoño e invierno. Las vacunas se administrarán en hospitales de Pamplona, Tudela y Estella-Lizarra, así como en centros de salud, con previsión de completar la primera fase durante diciembre. Las reacciones adversas más frecuentes son leves: dolor en el lugar de punción, cansancio, dolor de cabeza y molestias musculares que ceden en uno o dos días.",
-   "pueblo": "Navarra",
-   "cat": "Salud",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/navarra-empieza-a-vacunar-contra-el-vrs-a-adultos-con-unas-870-personas-de-muy-alto-riesgo-como-primeras-destinatarias/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/27/navarra-inicia-vacunacion-frente-virus-respiratorio-sincitial-vrs-adultos-mayor-riesgo-enfermedad-grave-844023-15.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-navarra-inicia-vacunacion-frente-virus-respiratorio-sincitial-adultos-mayor-riesgo-enfermedad-grave-20261127135212.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "1ffcd4d70c98",
-   "pub": "2026-11-27T18:57Z",
-   "titulo": "Estreno de 'Berriro Mundu Berri Bat', ganadora del concurso teatral infantil",
-   "texto": "La Escuela Navarra de Teatro presenta este domingo, 29 de noviembre, a las 18 horas la obra 'Berriro Mundu Berri Bat', de May Gorostiaga, ganadora en euskera del XXXV Concurso de Textos Teatrales para público infantil. La compañía del autor dirigirá la función, recomendada a partir de 4 años con una duración de una hora. Los personajes Sorkun y Ekine inventan en el ático mientras luchan contra el Sr. Oscuro, que intenta apagar su creatividad. Las entradas cuestan 8 euros en taquilla o web de la ENT; grupos superiores a cinco personas pagan 6 euros.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-escuela-navarra-de-teatro-estrena-este-domingo-berriro-mundu-berri-bat-de-may-gorostiaga-obra-ganadora-del-concurso/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/la-escuela-navarra-de-teatro-estrena-este-domingo-berriro-mundu-berri-bat-de"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "00ee7e5082d1",
-   "pub": "2026-11-27T16:53Z",
-   "titulo": "Navarra registra solo 13 casos de VIH en diez meses de 2026, cifra histórica",
-   "texto": "Navarra continúa reduciendo nuevas infecciones de VIH. Entre enero y octubre de 2026 se diagnosticaron 13 casos, frente a 19 en el mismo periodo de 2025, según el Instituto de Salud Pública y Laboral de Navarra. En 2025, la comunidad registró 21 nuevas infecciones, muy por debajo de la tasa nacional de 6,6 casos por 100.000 habitantes. Con motivo del Día Mundial de la Lucha contra el Sida, el Departamento de Salud destaca programas de prevención como la profilaxis pre-exposición, que actualmente siguen 262 personas. Pese a los avances, el diagnóstico tardío sigue siendo un desafío: el 53% de los casos se detectan en etapas avanzadas.",
-   "pueblo": "Navarra",
-   "cat": "Salud",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/salud-insiste-en-la-prevencion-deteccion-precoz-y-educacion-afectivo-sexual-para-prevenir-las-infecciones-de-vih-que/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-2025-diagnosticaron-navarra-21-casos-vih-cuatro-sida-20261127101844.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-01T14:05Z"
+ "t": "2026-12-01T16:56Z"
 }
