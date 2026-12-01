@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "974ffd7e7c17",
+   "pub": "2026-12-01T17:52Z",
+   "titulo": "Youssef Khoui gana el premio Navarra de Colores 2026 por su labor en convivencia",
+   "texto": "El Departamento de Vivienda, Juventud y Políticas Migratorias del Gobierno de Navarra ha reconocido a Youssef Khoui Nakhil con el galardón Navarra de Colores 2026, que se entregará el 18 de diciembre en el Palacio de Navarra coincidiendo con el Día Internacional de las Personas Migrantes. Khoui Nakhil llegó a Berriozar hace 38 años desde Marruecos y ha dedicado décadas a trabajar con menores y jóvenes a través del deporte, además de acompañar a recién llegados en su integración. Es cofundador de la ONG SOS Racismo desde finales de los noventa. El jurado también ha otorgado sendos accésits a María Fernanda Barrantes y Aiwei Huang Huang, una mención especial al Consorcio África Imprescindible Navarra y tres reconocimientos adicionales a asociaciones y personas por su contribución a la convivencia intercultural.",
+   "pueblo": "Berriozar",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/youssef-khoui-nakhil-premio-navarra-de-colores-2026-al-final-cabemos-todos-podemos-convivir-todos/"
+    }
+   ]
+  },
+  {
    "id": "39b019780b5b",
    "pub": "2026-12-01T17:52Z",
    "titulo": "El Supremo condena a un rapero por amenazas a la Policía Municipal",
@@ -765,28 +779,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/detenidos-dos-hombres-en-la-rochapea-por-presunto-trafico-de-drogas-tras-hallar-cocaina-heroina-y-hachis/"
-    }
-   ]
-  },
-  {
-   "id": "f2bcd8e11054",
-   "pub": "2026-11-28T10:26Z",
-   "titulo": "La Policía Foral interviene armas en un taller de toldos de Villatuerta",
-   "texto": "Agentes de la Policía Foral inspeccionaron este jueves un establecimiento de Villatuerta autorizado para reparar toldos y localizaron numerosas armas de varios tipos: réplicas, airsoft, blancas y objetos potencialmente prohibidos. Durante el registro también hallaron indicios de que el local se utilizaba como taller de reparación de vehículos —actividad no autorizada— e indicios de consumo de drogas. El operativo, coordinado desde la Comisaría de Estella, se llevó a cabo tras comprobar hace un mes que el establecimiento funcionaba fuera de horario. La Policía Foral ha levantado actas administrativas y trasladará los hechos a las autoridades competentes.",
-   "pueblo": "Villatuerta",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/11/28/intervenidas-armas-inspeccion-comercio-toldos-utilizaba-taller-vehiculos-villatuerta-844083-19.html"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/tenia-licencia-reparar-toldos-policia-encuentra-arsenal-armas-drogas-taller-20261128_3484180.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/la-policia-foral-interviene-numerosas-armas-en-un-local-de-villatuerta-autorizado-para-reparar-toldos/"
     }
    ]
   }
