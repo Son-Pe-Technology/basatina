@@ -1,14 +1,7 @@
 {
-"t": "2026-12-01T14:29Z",
-"turno": "2026-12-01-t",
+"t": "2026-12-01T20:26Z",
+"turno": "2026-12-01-n",
 "dest": [
-{
-"k": "2026-11-27-n",
-"t": "\"Einstein suspendía Matemáticas\": un bulo que lleva décadas circulando pese a estar desmentido por la historia",
-"u": "https://www.telecinco.es/noticias/curioso/20261127/einstein-suspendia-matematicas-origen-bulo-historico_18_020611548.html",
-"f": "Telecinco",
-"d": "2026-11-27T19:00Z"
-},
 {
 "k": "2026-11-28-m",
 "t": "Todo con la IA pero sin la IA: la campaña desata una avalancha de memes y silencia su impacto real",
@@ -85,12 +78,19 @@
 "u": "https://www.telecinco.es/noticias/curioso/20261201/por-que-se-dice-salud-estornudar-origen-expresion_18_020611577.html",
 "f": "Telecinco",
 "d": "2026-12-01T05:15Z"
+},
+{
+"k": "2026-12-01-n",
+"t": "La curiosa tradición navideña de Pilar Rubio: por qué coloca dos árboles de Navidad en su casa",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDNZdlVJVmFLNUdMTnA0Yl9ZN0ZRbExYOVJCZ3VjOXhwNWVGTGNzMTkwZHE0Zy1MVXlLZ0J1YVBPRk02bVR3Ull2X0JMSkFHQ0Jvak5RS0ZqcFBHbzdkOXRubkxvYUdmS3BrTFBtc1VoZktlOU5icnpCRG82NDZvTDN4NGxJSEtMX1dYWGVWUzE2NFk4SktLdUotTEhDZFVYUmxNclhXbGlYMXBGQktrRlRPM1lJalAwSDJiaWdVN1ZXN2lQ?oc=5",
+"f": "Vanitatis",
+"d": "2026-12-01T11:11Z"
 }
 ],
 "items": [
 {
 "t": "Toni Calafell nuevo Récord Guinness del mundo jugando a pádel 53 horas sin parar",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1RlU0t2UXM5N29TeXVPVEN3X1V4cnNKSlFwZ3lZS0hYaFZ0MW5TbHlpQnVqUHFZdkhSRWhWcXZaZWVDdlI3VV83VVJvaUZFTC10ZXVWcThJSmhCa0U4VjUtYTJBczQxdFN2YXhOVFpXT1VTOERtUC0tOXdLVzBCUzItR1dMbWc1Z0l5ZS05bE1aODI0amt5anI3QmxzRklPVFgxbFVPaV9lWllVc29mWmtydGl4Nl9waWk2NzRWUndNb1k3R1RQN3FpQXlQaHpNeXZsM2RB?oc=5",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1RlU0t2UXM5N29TeXVPVEN3X1V4cnNKSlFwZ3lZS0hYaFZ0MW5TbHlpQnVqUHFZdkhSRWhWcXZaZWVDdlI3VV83VVJvaUZFTC10ZXVWcThJSmhCa0U4VjUtYTJBczQxdFN2YXhOVFpXT1VTOERtUC0tOXdLVzBCUzItR1dMbWc1Z0l5ZS05bE1aODI0amt5anI3QmxzRklPVFgxbFVPaV9lWllVc29mWmtydGl4Nl9waWk2NzRWUndNb1k3R1RQN3FpQXlQaHpNeXZsM2RB0gHWAUFVX3lxTFBibUhHRXpITWV5aFhnRG8tUzE4cmpONHJicHRseUs1aUFHbnlqSHFjdmt5Ung0Y0wtaURxeTB1NE5iSzladGROcV9panhtQzhEQ19KZ2JFZ2hhdmk2LUtQYXVRZjM1RVBkQ2lWTVYyTkwwclN1MjlIRklUS0k0Njd3TmJMZTMxT1dQNVJmRThNVjlzVzVBc3d0d1BuTnJEWFRGNWpUYVJRWjRjUUlEcHRQQUtKQlBQSTdOSEVrSjZCV2NmSTJvNUFja2EzLXNTUTNxcUlMc0E?oc=5",
 "f": "Ultima Hora",
 "d": "2026-12-01T03:48Z",
 "p": 6
@@ -131,32 +131,11 @@
 "p": 4
 },
 {
-"t": "La insólita y surrealista odisea de Roca Rey vestido de luces en plena autopista",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjdhbTQ1RmczdHMtTTBVWjBXdXZuczkySGhTNDNpZTUwQmxHc3lIcWZNS2JvOWd3ZjM3YzMxN0dHZXNHNlU4YzlIeW5uTFprcjBZSVlzMEwtZXpiWlJVMWNKdm9fWm1qck9HQTI2UV9USDNvU1ZuTnoxUGZIYWE3Wm9jWF9VYTdDYW96enQtaE9QZ2xkMkNKcEVsUjdZblNsRF95dUs3M0_SAa4BQVVfeXFMUEFUR2FTNENDVE9MeFhHZ0tDSW9IcWVtc3NZNnJGcUhvZEV0TUFjbUdHdnIwTlFDUHIwQmh6eVJJUUI4R3M3Zlp0ZjVSWk5pNWlQYzY4NzBYaWY5c2VhbG9RdnJuY1hkQjFtbVdyOG1DNGMyTG15NXhCaEpmTUs3ZVlhbjhQaHgzUjhRWjUtbkJKZ0FiMXE4UnJzRnpKc0N2eGN3MV9nN2JlN1U3VTVR?oc=5",
-"f": "Aplausos.es",
-"d": "2026-11-29T18:32Z",
-"p": 4
-},
-{
-"t": "La divertida anécdota de Marc Márquez con el Rey: \"Qué pasa, Felipe\"",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaTVQUmk0UW0wTHM1V2l6YkJ0UkdKX2FiVHE2Q0k2ZG1SNWp4aGlHVThTem4wN1Rxa0xSR0tCcFAzaUVaWXBmaDJWd1QxYVRrdGtWQlZuRDR5XzdfYXJXclhJcmFEYTdMeGVjZ2VjeTg1bkF6TUpxZ0dSUDlMUXNYa3MtRG8yaENEX29ibV9JcHVxcldrc3YtZEJHajB3bFNnSDhBc3d5M0lVTVNra3lNWTJON1RPX1BUb0Vlc0o4SGRpXzRiSVpDLWdMMDEySU3SAeMBQVVfeXFMTmdQS01IQTVXcHFaU1FZb0xwNG1mUThxV1ZNeE80ZlRfQnpmb1lxQ3ltekctWEYzOTAxa1B6UkpjRWt0Mzg2dkQ1MTBHZlVxR093Y3kxR0gtZC11WmYtWVJkcjJPaDRrX29yYnF1SmxNQWQtcWR3MFhwQnhZRllhZmVLdDBHQW1fSWJwcW9udnZnQXpPZ1BPSkx1QWFXOUhuLTZGYWQ2ekJhVGNjbnJGbm5wZFBwckdBM1hOTFJ6ckt6ZV9uZnN3d0xralBGZWhiSzhJTU1IQURHekRjckZqelFOdXM?oc=5",
-"f": "La Razón",
-"d": "2026-11-29T16:21Z",
-"p": 4
-},
-{
 "t": "El 'yate de Batman' sorprende haciendo escala en el puerto deportivo de Aguadulce, Almería: un salón de 70 metros cuadrados, jacuzzi y un piano",
 "u": "https://www.telecinco.es/noticias/andalucia/20261129/yate-batman-escala-aguadulce-jacuzzi-fibra-carbono_18_020822444.html",
 "f": "Telecinco",
 "d": "2026-11-29T15:42Z",
 "p": 4
-},
-{
-"t": "El curioso motivo por el que el chocolate hace ‘clac’ al partirse: la ciencia detrás de un sonido cotidiano",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDhBNXB5akpCOFAta3dHVEh5UF9kTGFISTVmWHU5aW9FdUFMRUxZcU1QWnNBZGpMc1FjM013MkRZT21CUGpyOEMtT3JYSEg3ZlIzQUpTUUV6dmhWRUNxbFhDWjNNbDVRM1dJV0JGeEI4OTNsVFNuODZDUGROWmdOYnRiZTZ1RXlfV0RqT1o5TXVjaXZJc05TMWpRWDRFNTRxNnFVdE02WTRLc0ZkTjRyTk9YLUh1ZHo5MGtXRVN5OTNKOWx3MElFb281NXotSzkycExNMDVn?oc=5",
-"f": "hoy aragón",
-"d": "2026-12-01T13:16Z",
-"p": 3
 },
 {
 "t": "La curiosa tradición navideña de Pilar Rubio: por qué coloca dos árboles de Navidad en su casa",
@@ -173,13 +152,6 @@
 "p": 3
 },
 {
-"t": "La odisea de 12 horas de Nerea Garmendia para llegar de Madrid a San Sebastián: «Este vuelo va a ser divertido»",
-"u": "https://www.elcorreo.com/gente-estilo/odisea-horas-nerea-garmendia-llegar-madrid-san-20261201113353-nt.html",
-"f": "El Correo",
-"d": "2026-12-01T10:33Z",
-"p": 3
-},
-{
 "t": "Mérida revisa sus límites territoriales: el curioso punto del mapa que comparte con otros tres municipios",
 "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXMxWFRBU1NUZ2JIRWV4TFNIRHhKN0ZZMUJGQUd0NmFNTUZoSkx1UDJpU0tZWnlHcmVfQ0Z5Wm5vT2xrWkRaOXpoa3Q4Z00yVWt5aGRZeWtjOXRZeG9qTy1YdUZVZGhibzQwNUZ5Q0V4NmJDTXZoNFMxeXdXUkNoWXA1N0I4TnBsZ2JnWXFLYzJNRUxpTkFLMlNkZVJnZ3B6aHBmeEdiLU16Z0lqUWpITHdreXF3d9IBuwFBVV95cUxOM3JJdTZHTTRnYmo2aFdLVzNZeklLMnVQLTJlV1VfQ1Y4aW1qTHh2RlRKb0ExbGtWNG93SzlkY2V4T19zTnI5bUZIbDQ1N0pvY3d4Yl9TYUZGS2xZOTF6ZGY5SzR1eFdMZ3p0OWZMcGFwTzBHb0hYWjBpMzVoemJtVEoyMHFUbWtabXYxVkJ4Y18zbUc1T29iMEd3ZGo3b1U2Y2FXOUdLQkJZZjdkc05acnpTNVk4NGtIVFdv?oc=5",
 "f": "El Periódico Extremadura",
@@ -188,7 +160,7 @@
 },
 {
 "t": "La teoría más surrealista sobre el descenso de la natalidad a nivel mundial: \"Es que si se te obliga a juntarte...\"",
-"u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNLTlHN0NlUzlUTDBvODFETll3UWJ4RzdzLU9Ha252S09lQ3dReEt3RHU2UVk3cHlBSnhzLXBlWmdvamlUUFVrOWFNQjRKRHlobk5NVFZqeGRBdE5lTThURkN5YVY5azhHUEx1S3ByV1BfcE5pd0cxRW9vcVBzVDA3RHpVSk9QTFQtZGlwUUJGVFR3UHNVWnBRbG1ubkdyVUtmQ1ZnZDdnVXkzelZUVEszWnBtTjlSTW1iRWFxM2RUa19WdFUwSzg2Z3VxTkJvbVJHUEdhOXpQN0U3VFdra2YxVmNheGFTSm5vaDh0VXRFSGdqRkF2eWYxNW5XQW00bnlzbmNFeXowRHVwZ9IBigJBVV95cUxNLTlHN0NlUzlUTDBvODFETll3UWJ4RzdzLU9Ha252S09lQ3dReEt3RHU2UVk3cHlBSnhzLXBlWmdvamlUUFVrOWFNQjRKRHlobk5NVFZqeGRBdE5lTThURkN5YVY5azhHUEx1S3ByV1BfcE5pd0cxRW9vcVBzVDA3RHpVSk9QTFQtZGlwUUJGVFR3UHNVWnBRbG1ubkdyVUtmQ1ZnZDdnVXkzelZUVEszWnBtTjlSTW1iRWFxM2RUa19WdFUwSzg2Z3VxTkJvbVJHUEdhOXpQN0U3VFdra2YxVmNheGFTSm5vaDh0VXRFSGdqRkF2eWYxNW5XQW00bnlzbmNFeXowRHVwZw?oc=5",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYUE5UjNPeU5QdDZLQU8tSmZwcTRoSjAwTGV6WG1LVGk1WDQzbW9nMmpSWUVpVm5zd2swSHd5TjI2bG1TQnp1aE04WU1Jb1RnRU10OXBlbEN1eUVaOHZPOWc5a3pnR0hIYnY3ZDkyc0J5RGxrcFhSajFKNUotaEpxeHFhczNOZ3NlNWl5WEctamluSkZRWFlDMW1CMTdpc0wzeTNZRTRINVhCVEdSSlBDaGpmbUF5ZTRjV0VIdE1zMmhaNmZjSkJyRXlKMGVhYlN6Z09wRmgyY0dvOVo0ZjVUTE8yTGpSUFI2NkhoYVJnMTdaTExzdVHSAYoCQVVfeXFMTS05RzdDZVM5VEwwbzgxRE5Zd1FieEc3cy1PR2tudktPZUN3UXhLd0R1NlFZN3B5QUp4cy1wZVpnb2ppVFBVazlhTUI0SkR5aG5OTVRWanhkQXROZU04VEZDeWFWOWs4R1BMdUtwcldQX3BOaXdHMUVvb3FQc1QwN0R6VUpPUExULWRpcFFCRlRUd1BzVVpwUWxtbm5HclVLZkNWZ2Q3Z1V5M3pWVFRLM1pwbU45Uk1tYkVhcTNkVGtfVnRVMEs4Nmd1cU5Cb21SR1BHYTl6UDdFN1RXa2tmMVZjYXhhU0pub2g4dFV0RUhnakZBdnlmMTVuV0FtNG55c25jRXl6MER1cGc?oc=5",
 "f": "Cadena SER",
 "d": "2026-12-01T10:19Z",
 "p": 3
@@ -208,31 +180,10 @@
 "p": 3
 },
 {
-"t": "Paula, de 23 años, se hace viral por dejar su trabajo tras un solo día: \"Tanto tiempo buscando y no me gusta\"",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CV29icEUzTGlfZGdtV2NLN0pQMEVCZHlNOUl1VGJLNWNVbWN5YlJCR1MwM2x0azM0dEMydjdfTVdOdXJYREp2b1U5Tkg5UUZURkIwM1dSbTVhVWczc2IzM2FuRjBGNl9YUS05SDVZNTc?oc=5",
-"f": "Qué.es",
-"d": "2026-12-01T07:24Z",
-"p": 3
-},
-{
 "t": "Hallazgo insólito en la Almadrabeta: encontradas 4 tortugas en una misma revisión",
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTS1oMmQzcnhtQnR1YWZRYTNHZml3ajNEdzNER0w0X0k2dl9NYV93N0pDOG5GZ3FNREVDaHh5NmpzN0owTm1ZVjZiNGo2dzZsWDhiTG1WWUlUd2R2dDZlWWt4T3VxalhBa1c5WTJVZ09Qb0ZXZGl5WmpZZFNDSkRIbXZOaV9HMkJjSHY0UDlqeFUyVl9CWlhfeUNpdDVOWmVqcWRhbA?oc=5",
 "f": "El Faro de Ceuta",
 "d": "2026-11-30T21:42Z",
-"p": 3
-},
-{
-"t": "Método 30-30-30: la rutina viral que está cambiando la forma de empezar el día",
-"u": "https://www.20minutos.es/mujer/estar-bien/metodo-30-30-30-rutina-viral-que-esta-cambiando-forma-empezar-dia_7053493_0.html",
-"f": "20minutos",
-"d": "2026-11-30T17:00Z",
-"p": 3
-},
-{
-"t": "El insólito caso del 'Doctor Giráldez'",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnBld0NobTE0U1hXbUIwODVIRjFET28yUEdRaXA1Rk1UdzFBX0JNRWpveUZUaDRtUks2Uy1ld29Ib3FDcXVJQXpIeG5wejFadVBSREp1Rl9RbnBPcy1fSTlBOHZHZk01c0w0SHUzX3JVZzJRZFNiem0zcUt2TlVia2UzR1hzUHdYUEZFdG5ZTFNTT0RoWkZBeXYyMNIBoAFBVV95cUxPb25hTzdUZ1YtdDN5TjBOaWFzZy1nbHdpRVpTa0xYeXdsQS1Va2wzT3BsSEw5cW10Y1VUVXA4Rk9fUE5raE4tcXJsQ0FrTUxMTVlHcTF1SUx0WWMtcWNTRlNqdFNpNHFOOEM0bUwtTVFZOVpWYmlrTXB5RC00czFZQTJveTljajFpVnFVaXNjWGZVaVE0TzFOSDdFZmRubldY?oc=5",
-"f": "Faro de Vigo",
-"d": "2026-11-30T14:59Z",
 "p": 3
 },
 {
@@ -264,11 +215,11 @@
 "p": 3
 },
 {
-"t": "El proyecto malagueño de Laveta y Samuel Párraga: gafas de sol hechas con madera de barrica y aroma a vino que se venden por 250 euros",
-"u": "https://www.telecinco.es/noticias/andalucia/20261128/gafas-sol-madera-barrica-vino-laveta-samuel-parraga_18_020813378.html",
-"f": "Telecinco",
-"d": "2026-11-28T19:00Z",
-"p": 3
+"t": "El insólito caso del 'Doctor Giráldez'",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnBld0NobTE0U1hXbUIwODVIRjFET28yUEdRaXA1Rk1UdzFBX0JNRWpveUZUaDRtUks2Uy1ld29Ib3FDcXVJQXpIeG5wejFadVBSREp1Rl9RbnBPcy1fSTlBOHZHZk01c0w0SHUzX3JVZzJRZFNiem0zcUt2TlVia2UzR1hzUHdYUEZFdG5ZTFNTT0RoWkZBeXYyMNIBoAFBVV95cUxPb25hTzdUZ1YtdDN5TjBOaWFzZy1nbHdpRVpTa0xYeXdsQS1Va2wzT3BsSEw5cW10Y1VUVXA4Rk9fUE5raE4tcXJsQ0FrTUxMTVlHcTF1SUx0WWMtcWNTRlNqdFNpNHFOOEM0bUwtTVFZOVpWYmlrTXB5RC00czFZQTJveTljajFpVnFVaXNjWGZVaVE0TzFOSDdFZmRubldY?oc=5",
+"f": "Faro de Vigo",
+"d": "2026-11-30T14:59Z",
+"p": 2
 },
 {
 "t": "El 'Hallssonazo' se hace viral",
@@ -299,6 +250,13 @@
 "p": 2
 },
 {
+"t": "La 'Historia Mínima': el insólito vuelo de Larry Walters",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbllRZE1XN2V6X0N5NFRJWHIxOHEwU3dsMGJhcTA2TjJLNzlka0pHMXdwSXNEb0xnaTZGdkwwYmJUSkw2VmIxRmRkUUlGOWItU25IUFMzUzlGc2c0WmlMcU11NGVtb3UwaXEtd2F1VUl3b01TcWNpa0MzYUdvN1RHbEh6UjdLMzNoZlRnVGd4YnpoaFA2ZlFYblVNendyRm5PM2UxSGpQUQ?oc=5",
+"f": "RTVE.es",
+"d": "2026-11-30T05:24Z",
+"p": 2
+},
+{
 "t": "El insólito secuestro de Fangio antes de un Gran Premio de Fórmula 1 por los hombres de Fidel Castro",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZElWWE92R2xiS0hpX19ZUExRdmNNZW9DNHdZZUtjQ19uOVViSEd2eW5WWHZESWMwTmtlckw0NG1LQjREWmpjVGI3aGdnN1EyWlI1UW9pN1V3QnVVcEZYb1F0aTR2SXFkVlE4VVJVNmVwTGV3R1IzMEtwdER5dzNTTWM3OWlNV2xabVg0TThYaVpNVHpEWXRmclF0MmRMNTdrZnZCcFJGNEFlSVRnQ2JNckViekpDYTRnRHVPMS13TkxLaVZEWHBSONIBzgFBVV95cUxQZUs1NlRjSlgxbzRzb2JfWnpwckdqSThDOUdzV3lwaDV3T0JBTTR5eVJPNlk3c08xQlQzeUdVUHR0Q2hqTEpNYkpSdXVGZXppQ3FFcmpWQUVOdVd5eTU4NEIzTnJ3ZXNGc3Nfd0RJYUJjTDVsYlAxZEZqM2Nmc1BfcXpRZGF6M01BcVg0aGcwOGtZQi0zb0RiY1duZEc1ejhNdkpSdEV6azBrR1NVQ0J6bkZ3UV9ZdzlwQ0VsS3ExMUJodGZ0cC1pYW4wWkhYQQ?oc=5",
 "f": "El Debate",
@@ -310,20 +268,6 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/11/29/dos-coincidencias-curiosas-mesa-eratsun-entretenidos-queda-844198-25.html",
 "f": "Diario de Navarra",
 "d": "2026-11-29T16:10Z",
-"p": 2
-},
-{
-"t": "Fredi Álvarez, el drama de entrenar con doce jugadores y el estado anímico de Bajcetic: \"No daba crédito\"",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVBuLW5FOXZ3azlRMThyTzZ1OXQ2MVlXT1RoN0w2MWRZSmN0eTFYeGtDRW5RRnZEN0NfSmlSUDhqb3llN1ppdkhRc0daSlVKOWtOUFp6UDRWbS1oZm9nWnV0eTNMc3ZDdi1zMEptcFhvaVF2S2JLSGpSTmdHX1VjSFp2Q0p4RlNTOWZ6XzJsWG9sanhZek15QzJjNHFvQzVIT3pFSGpxaFFsUEJTSUNqdk1BeWVzcmdoSzJRUnhmaDlsNmdxWVRxNFNNR0QyOWw5N2fSAdcBQVVfeXFMT0FzUTRMbzhtbDVfaHlzOURjZDJBa2Z4aTlvUVZ1ZzNRNkxnRzdaYXRfei1SeG9UbjJrS3B2ZDJrRHE1Rmg2bUhrOEtXb082d29GdlFFNWhKMS1TTVVWRTVFTjVzTG05aDhpUWZVNDRVa3JyclRELWoyb3FzT1Q3enNxekktYVNBRkxwZTcxbXE5R1lxQ21GdHJsY1E0NFN3U0pQVU9CTHNHcmtDZ0VEejhGLWRrVVd2bkctLUZZNC0xOGNRT0FiOGZsWXRPNmExQTVBd3VyWkU?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-11-28T15:19Z",
-"p": 2
-},
-{
-"t": "Un final surrealista para el último sprint de Marc Márquez",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2R3UGVyT1M5T0dHQ09nQnZTTHRyNzZ5WDktWk5UdWp1dmlkTFN3S2dmZHJ2dTlsX1Y3UjZ1QVkydlFGeTZKeXpJRTRXQ3gxSW8yMXRiQlppQmk1NFlDQTFfSk5XRDdDSGQ0aWZ1ZloyRkktcEpoS09vWXE3NXpGeGt6OERQdEZnc282ckp3T0FKWVFkSTY3b19LYWU1Qkt4TmpWVVZHWGFSZ3FXVG1KYXg5alY?oc=5",
-"f": "Món Esport",
-"d": "2026-11-28T15:09Z",
 "p": 2
 }
 ]
