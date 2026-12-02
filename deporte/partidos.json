@@ -1,1007 +1,6 @@
 {
  "partidos": [
   {
-   "id": "fnb58709",
-   "dep": "balonc",
-   "comp": "Copa Navarra femenina",
-   "o": 9,
-   "loc": "San Ignacio-Premo",
-   "vis": "Valle Aranguren Ibarra Mutilbasket",
-   "f": "2026-11-18",
-   "h": "20:15",
-   "lugar": "Pdvo. San Ignacio, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "65-51"
-  },
-  {
-   "id": "vl2",
-   "dep": "voley",
-   "comp": "Segunda Femenina País Vasco (fem.)",
-   "loc": "Ibararte",
-   "vis": "Navarvoley",
-   "f": "2026-11-19",
-   "h": "18:30",
-   "lugar": "Zubiri",
-   "url": "https://www.nafarkirola.com/noticia/voley/681",
-   "res": "",
-   "o": 4
-  },
-  {
-   "id": "xota2",
-   "dep": "sala",
-   "comp": "Liga Prime Futsal (masc.)",
-   "loc": "Osasuna Magna Xota",
-   "vis": "O Parrulo Ferrol",
-   "f": "2026-11-20",
-   "h": "19:30",
-   "lugar": "Pabellón Anaitasuna (Pamplona)",
-   "url": "https://futsal.rfef.es/equipo/magna-xota-fs/20/2026/info",
-   "res": "",
-   "o": 1
-  },
-  {
-   "id": "bm1613615",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "Beti-Onak",
-   "vis": "BM Ardoi B",
-   "f": "2026-11-20",
-   "h": "",
-   "lugar": "Polideportivo Municipal Hnos. Indurain",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039694&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "bm1613617",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "Club Balonmano Burlada",
-   "vis": "Anaitazarra",
-   "f": "2026-11-21",
-   "h": "14:00",
-   "lugar": "Polideportivo Elizgibela",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039694&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "fnb55817",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Óptica Azpilicueta Navarro Villoslada",
-   "vis": "Valle de Egües A",
-   "f": "2026-11-21",
-   "h": "16:00",
-   "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "55-54"
-  },
-  {
-   "id": "fnb55969",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "San Ignacio",
-   "vis": "C.D. Universidad de Navarra",
-   "f": "2026-11-21",
-   "h": "16:00",
-   "lugar": "Pdvo. San Ignacio, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "69-43"
-  },
-  {
-   "id": "fbv99796",
-   "dep": "balonc",
-   "comp": "2ª División femenina (vasco-navarra)",
-   "o": 5,
-   "loc": "Hostal Lola Gazte Berriak",
-   "vis": "Spirit Hotels & Apartments Santutxu",
-   "f": "2026-11-21",
-   "h": "16:00",
-   "lugar": "Pol. Idaki, Ansoain",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "50-45"
-  },
-  {
-   "id": "fbv99855",
-   "dep": "balonc",
-   "comp": "2ª División femenina (vasco-navarra)",
-   "o": 5,
-   "loc": "Lagunak",
-   "vis": "Liceo Monjardin",
-   "f": "2026-11-21",
-   "h": "16:00",
-   "lugar": "Pdvo. Municipal Barañain, Barañain",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "67-48"
-  },
-  {
-   "id": "ru1",
-   "dep": "rugby",
-   "comp": "División de Honor B (masc.)",
-   "loc": "Universitario de Bilbao",
-   "vis": "La Única RT",
-   "f": "2026-11-21",
-   "h": "16:00",
-   "lugar": "Polideportivo Errekalde (Bilbao)",
-   "url": "https://resultadosrugby.isquad.es/calendario2.php?id=1300&seleccion=0",
-   "res": "",
-   "o": 2
-  },
-  {
-   "id": "fnb55456",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Muthiko Alaiak",
-   "vis": "Txoribeltz Sanduzelai",
-   "f": "2026-11-21",
-   "h": "16:30",
-   "lugar": "Pdvo. Iribarren, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "58-52"
-  },
-  {
-   "id": "fnb56051",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "CB Noain Blanco",
-   "vis": "Gazte Berriak",
-   "f": "2026-11-21",
-   "h": "16:30",
-   "lugar": "Pdvo. Mun. Noain, Noain",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "51-49"
-  },
-  {
-   "id": "fbv99853",
-   "dep": "balonc",
-   "comp": "2ª División femenina (vasco-navarra)",
-   "o": 5,
-   "loc": "Tabirako Baque",
-   "vis": "Elaborados Naturales Valle de Egüés",
-   "f": "2026-11-21",
-   "h": "16:30",
-   "lugar": "Polideportivo Landako, Durango",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "53-71"
-  },
-  {
-   "id": "fnb55655",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "San Cernin",
-   "vis": "Ademar Maristas",
-   "f": "2026-11-21",
-   "h": "17:00",
-   "lugar": "Pdvo. San Cernin, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "74-64"
-  },
-  {
-   "id": "fnb55513",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Cbsa el Navarrico",
-   "vis": "Larraona Claret",
-   "f": "2026-11-21",
-   "h": "17:00",
-   "lugar": "Alfonso X el Sabio, San Adrián",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "49-61"
-  },
-  {
-   "id": "fbv99182",
-   "dep": "balonc",
-   "comp": "1ª División masculina (vasco-navarra)",
-   "o": 4,
-   "loc": "Baskonia",
-   "vis": "Elaborados Naturales Valle de Egüés",
-   "f": "2026-11-21",
-   "h": "17:00",
-   "lugar": "Pol. Mendizorroza, Vitoria-Gasteiz",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "78-80"
-  },
-  {
-   "id": "pro2",
-   "dep": "futbol",
-   "comp": "Segunda Federación (masc.)",
-   "loc": "Osasuna Promesas",
-   "vis": "Barbastro",
-   "f": "2026-11-21",
-   "h": "17:00",
-   "lugar": "Tajonar",
-   "url": "https://www.osasuna.es/partidos-osasuna",
-   "res": "",
-   "o": 3
-  },
-  {
-   "id": "fnb55819",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Payvi Taberna Sanduzelai",
-   "vis": "CDB Gares",
-   "f": "2026-11-21",
-   "h": "17:15",
-   "lugar": "Pdvo. San Jorge, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "54-47"
-  },
-  {
-   "id": "fnb56099",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "Mendillorri Egües",
-   "vis": "Sagrado Corazón",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo. Olaz, Olaz",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "49-48"
-  },
-  {
-   "id": "fnb56743",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Anaquel IES Valle del Ebro Genesis",
-   "vis": "San Ignacio",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo. IES V. del Ebro, Tudela",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "61-67"
-  },
-  {
-   "id": "fnb55338",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "Liceo Monjardín",
-   "vis": "CBASK",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo. Liceo Monjardín, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "89-82"
-  },
-  {
-   "id": "fnb55818",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Larraona Claret",
-   "vis": "CB Noain Azul",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo Larraona, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "47-41"
-  },
-  {
-   "id": "fnb56100",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "La Mordida Mutilbasket",
-   "vis": "Navarro Villoslada C",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo. Irulegi, Mutilva",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "46-62"
-  },
-  {
-   "id": "fbv99799",
-   "dep": "balonc",
-   "comp": "2ª División femenina (vasco-navarra)",
-   "o": 5,
-   "loc": "Navasket 2df",
-   "vis": "Mazarredo Fisioterapia Unamuno",
-   "f": "2026-11-21",
-   "h": "18:00",
-   "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "56-51"
-  },
-  {
-   "id": "fnb55341",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "CB Noain",
-   "vis": "Navarro Villoslada A",
-   "f": "2026-11-21",
-   "h": "18:30",
-   "lugar": "Pdvo. Mun. Noain, Noain",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "96-68"
-  },
-  {
-   "id": "fbv99797",
-   "dep": "balonc",
-   "comp": "2ª División femenina (vasco-navarra)",
-   "o": 5,
-   "loc": "Axa Ortiz de Zarate Amurrio",
-   "vis": "Megacalzado Ardoi",
-   "f": "2026-11-21",
-   "h": "18:45",
-   "lugar": "Col. Lucas Rey, Amurrio",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "54-76"
-  },
-  {
-   "id": "fnb55652",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "CB Oncineda SK",
-   "vis": "CBP Selco Electronica",
-   "f": "2026-11-21",
-   "h": "19:00",
-   "lugar": "Pdvo. Lizarreria, Estella/Lizarra",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "62-91"
-  },
-  {
-   "id": "fnb55552",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "San Cernin",
-   "vis": "Humiclima",
-   "f": "2026-11-21",
-   "h": "19:00",
-   "lugar": "Pdvo. San Cernin, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "100-77"
-  },
-  {
-   "id": "fnb56101",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "Navasket Sf'y78",
-   "vis": "Liceo Monjardin H",
-   "f": "2026-11-21",
-   "h": "19:20",
-   "lugar": "Pdvo. Rochapea, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "49-61"
-  },
-  {
-   "id": "fbv99631",
-   "dep": "balonc",
-   "comp": "1ª División femenina (vasco-navarra)",
-   "o": 4,
-   "loc": "Hotel Iriguibel Navarro Villoslada",
-   "vis": "San Ignacio - Premo",
-   "f": "2026-11-21",
-   "h": "19:30",
-   "lugar": "Pol. Iribarren, Pamplona/Iruña",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "35-69"
-  },
-  {
-   "id": "ard2",
-   "dep": "balonc",
-   "comp": "Tercera FEB (masc.)",
-   "loc": "Ardoi",
-   "vis": "CB Solares",
-   "f": "2026-11-21",
-   "h": "19:45",
-   "lugar": "Zizur (Zizur Mayor)",
-   "url": "https://www.feb.es/competiciones/calendario/tercerafeb/3/2026",
-   "res": "",
-   "o": 3
-  },
-  {
-   "id": "fnb55727",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Navarro Villoslada B",
-   "vis": "Larraona Claret",
-   "f": "2026-11-21",
-   "h": "19:45",
-   "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "50-54"
-  },
-  {
-   "id": "fnb55653",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Burlada A",
-   "vis": "Berriozar MKE",
-   "f": "2026-11-21",
-   "h": "20:00",
-   "lugar": "Pdvo. Elizgibela, Burlada",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "81-44"
-  },
-  {
-   "id": "fbv99178",
-   "dep": "balonc",
-   "comp": "1ª División masculina (vasco-navarra)",
-   "o": 4,
-   "loc": "Navasket 1dm",
-   "vis": "Disdira Bitxitegia Isb",
-   "f": "2026-11-21",
-   "h": "20:15",
-   "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "94-92"
-  },
-  {
-   "id": "bm1613671",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "BM Noain",
-   "vis": "Erreka",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Polideportivo Municipal de Noain",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039695&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613673",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "Alde Zaharreko Kluba",
-   "vis": "Grafometal Sporting Viana",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Polideportivo Municipal Rochapea",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039695&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613726",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "Ekipiño-Bm. Lizarreria-Fisioterapia Indartu",
-   "vis": "BM Ardoi",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Carpa Oncineda Idza",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039696&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613728",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "Uharte",
-   "vis": "Replasa Beti-Onak",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Polideportivo Ugarrandia (uharte)",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039696&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613561",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "Cantolagua",
-   "vis": "Bm.lizarreria-Automoviles Manolo",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Frontón Cantolagua",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039693&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "bm1613614",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "Club Balonmano Tafalla",
-   "vis": "BM Bardenas",
-   "f": "2026-11-21",
-   "h": "",
-   "lugar": "Fronton Ereta",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039694&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "fnb56052",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "Navarro Villoslada B",
-   "vis": "Inregal Ardoi",
-   "f": "2026-11-22",
-   "h": "11:00",
-   "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "56-37"
-  },
-  {
-   "id": "fnb55971",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Lagunak",
-   "vis": "CB Oncineda SK",
-   "f": "2026-11-22",
-   "h": "11:45",
-   "lugar": "Pdvo. Mun. Barañain, Barañáin",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "46-40"
-  },
-  {
-   "id": "fnb55510",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Liceo Monjardín \"B\"",
-   "vis": "CB Noain",
-   "f": "2026-11-22",
-   "h": "12:00",
-   "lugar": "Pdvo. Liceo Monjardín, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "73-62"
-  },
-  {
-   "id": "fnb55512",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Megacalzado Ardoi",
-   "vis": "Payvi Taberna Sanduzelai",
-   "f": "2026-11-22",
-   "h": "12:15",
-   "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "82-78"
-  },
-  {
-   "id": "fnb55455",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "CB Cendea de Galar",
-   "vis": "NAVASKET SM'old",
-   "f": "2026-11-22",
-   "h": "12:30",
-   "lugar": "Pdvo. Municipal Esquiroz, Esquiroz",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "73-63"
-  },
-  {
-   "id": "fbv99632",
-   "dep": "balonc",
-   "comp": "1ª División femenina (vasco-navarra)",
-   "o": 4,
-   "loc": "Next Fertility Araski",
-   "vis": "Valle de Aranguren Ibarra Mutilbasket",
-   "f": "2026-11-22",
-   "h": "12:30",
-   "lugar": "Pol. Mendizorroza, Vitoria-Gasteiz",
-   "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": "68-50"
-  },
-  {
-   "id": "fnb56050",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "NAVASKET SF'new",
-   "vis": "Burlada",
-   "f": "2026-11-22",
-   "h": "16:00",
-   "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "65-75"
-  },
-  {
-   "id": "fnb55822",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Megacalzado Ardoi",
-   "vis": "Liceo Monjardin M",
-   "f": "2026-11-22",
-   "h": "16:00",
-   "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "40-42"
-  },
-  {
-   "id": "fnb55511",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Lagunak A",
-   "vis": "Berriozar MKE",
-   "f": "2026-11-22",
-   "h": "16:00",
-   "lugar": "Pdvo. Lagunak, Barañáin",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "72-73"
-  },
-  {
-   "id": "fnb55553",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "San Ignacio -Nasabi",
-   "vis": "Larraona Claret",
-   "f": "2026-11-22",
-   "h": "17:00",
-   "lugar": "Pdvo. San Ignacio, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "80-87"
-  },
-  {
-   "id": "fnb55726",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Lagunak B",
-   "vis": "Azk Alde Zaharreko Kluba",
-   "f": "2026-11-22",
-   "h": "18:00",
-   "lugar": "Pdvo. Lagunak, Barañáin",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "56-63"
-  },
-  {
-   "id": "fnb55724",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Cantolagua",
-   "vis": "CDB Gares",
-   "f": "2026-11-22",
-   "h": "18:00",
-   "lugar": "Pdvo. Mun. Sangüesa, Sangüesa",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "47-53"
-  },
-  {
-   "id": "fnb55970",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "NAVASKET SF'old",
-   "vis": "Cantolagua",
-   "f": "2026-11-22",
-   "h": "18:00",
-   "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "55-33"
-  },
-  {
-   "id": "fnb56379",
-   "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "Mendillorri Calasanz",
-   "vis": "Liceo Monjardin\"s\"",
-   "f": "2026-11-22",
-   "h": "18:00",
-   "lugar": "Pdvo. Calasanz, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "56-44"
-  },
-  {
-   "id": "fnb55337",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "Megacalzado Ardoi",
-   "vis": "Mutilbasket",
-   "f": "2026-11-22",
-   "h": "18:00",
-   "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "87-76"
-  },
-  {
-   "id": "eg2",
-   "dep": "balonc",
-   "comp": "Tercera FEB (masc.)",
-   "loc": "Ulacia ZKE",
-   "vis": "Valle de Egüés",
-   "f": "2026-11-22",
-   "h": "18:30",
-   "lugar": "",
-   "url": "https://www.feb.es/competiciones/calendario/tercerafeb/3/2026",
-   "res": "",
-   "o": 3
-  },
-  {
-   "id": "osa0",
-   "dep": "futbol",
-   "comp": "LaLiga (masc.)",
-   "loc": "Osasuna",
-   "vis": "Málaga",
-   "f": "2026-11-22",
-   "h": "18:30",
-   "lugar": "El Sadar (Pamplona)",
-   "url": "https://www.osasuna.es/partidos-osasuna",
-   "res": "",
-   "o": 1
-  },
-  {
-   "id": "osw3",
-   "dep": "futbol",
-   "comp": "Primera Federación (fem.)",
-   "loc": "Real Sociedad B W",
-   "vis": "Osasuna W",
-   "f": "2026-11-22",
-   "h": "18:30",
-   "lugar": "",
-   "url": "https://www.osasuna.es/partidos-osasuna",
-   "res": "",
-   "o": 2
-  },
-  {
-   "id": "anm2",
-   "dep": "balonm",
-   "comp": "División de Honor Plata (masc.)",
-   "loc": "Agustinos Alicante",
-   "vis": "Anaitasuna",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "",
-   "url": "https://balonmano.isquad.es/imprimir_calendario_v3.php?id=1038106",
-   "res": "",
-   "o": 2
-  },
-  {
-   "id": "anw2",
-   "dep": "balonm",
-   "comp": "División de Honor Oro (fem.)",
-   "loc": "BM Ikasa Boadilla",
-   "vis": "Anaitasuna",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "",
-   "url": "https://balonmano.isquad.es/imprimir_calendario_v3.php?id=1038106",
-   "res": "",
-   "o": 2
-  },
-  {
-   "id": "bm1613670",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "Transportes Royo Calasancio",
-   "vis": "Baztango Kirol Taldeak",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Polideportivo Padres Escolapios",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039695&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613672",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "AD San Juan",
-   "vis": "ECA Malkaitz",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Agrupación Deportiva San Juan",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039695&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613727",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "BM. Loyola",
-   "vis": "UDC Txantrea KKE",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Polideportivo Colegio San Ignacio Nº1",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039696&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613729",
-   "dep": "balonm",
-   "comp": "1ª Nacional femenina (fase navarra)",
-   "o": 5,
-   "loc": "Anaitasuna",
-   "vis": "Lagunak",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Pabellon Anaitasuna",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039696&id_categoria=3029&id_competicion=211481",
-   "res": ""
-  },
-  {
-   "id": "bm1613558",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "Lagunak",
-   "vis": "Anaitasuna",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Polideportivo Municipal de Baraain",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039693&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "bm1613559",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "CDB Atalaya",
-   "vis": "Uharte",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Complejo Deportivo Las Luchas",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039693&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "bm1613560",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "UDC Txantrea KKE",
-   "vis": "BM Noain",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Piscinas UDC Txantrea KKE",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039693&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "bm1613616",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "BM Ardoi A",
-   "vis": "BM. Loyola",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Polideportivo Municipal de Zizur Mayor",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039694&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "tud3",
-   "dep": "futbol",
-   "comp": "Segunda Federación (masc.)",
-   "loc": "Tudelano",
-   "vis": "Peña Sport",
-   "f": "2026-11-22",
-   "h": "",
-   "lugar": "Ciudad de Tudela",
-   "url": "https://www.diariosur.es/deportes/futbol/liga-segunda-rfef-grupo-2/2026-2027/calendario-sd.html",
-   "res": "",
-   "o": 3
-  },
-  {
-   "id": "vl1",
-   "dep": "voley",
-   "comp": "Liga Navarra Sénior (masc.)",
-   "loc": "Liga Navarra Sénior, jornada 1",
-   "vis": "Estadio Larrabide (Pamplona)",
-   "f": "2026-11-24",
-   "h": "11:30",
-   "lugar": "Estadio Larrabide (Pamplona)",
-   "url": "https://www.nafarkirola.com/noticia/voley/832",
-   "res": "",
-   "o": 5
-  },
-  {
-   "id": "bm1613618",
-   "dep": "balonm",
-   "comp": "2ª Nacional masculina (fase navarra)",
-   "o": 6,
-   "loc": "BM Ardoi A",
-   "vis": "Club Balonmano Burlada",
-   "f": "2026-11-24",
-   "h": "20:15",
-   "lugar": "Polideportivo Municipal de Zizur Mayor",
-   "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039694&id_categoria=3029&id_competicion=211482",
-   "res": ""
-  },
-  {
-   "id": "fnb55825",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Liceo Monjardin M",
-   "vis": "Lagunak",
-   "f": "2026-11-24",
-   "h": "20:30",
-   "lugar": "Pdvo. Liceo Monjardín, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": "70-44"
-  },
-  {
-   "id": "pel2511202618001",
-   "dep": "pelota",
-   "comp": "Pala corta individual · 2ª · semifinales",
-   "o": 3,
-   "loc": "DUAR (I. Ugarte)",
-   "vis": "DUAR (M. Zabalza)",
-   "f": "2026-11-25",
-   "h": "18:00",
-   "lugar": "Pamplona - Frontón Labrit",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2511202618002",
-   "dep": "pelota",
-   "comp": "Pala corta individual · 2ª · semifinales",
-   "o": 3,
-   "loc": "OBERENA (U. Gorostieta)",
-   "vis": "TXARUTA (A. Olabe)",
-   "f": "2026-11-25",
-   "h": "18:00",
-   "lugar": "Pamplona - Frontón Labrit",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2511202618003",
-   "dep": "pelota",
-   "comp": "Pala corta individual · 1ª · semifinales",
-   "o": 2,
-   "loc": "TENIS (X. Sanchez)",
-   "vis": "LARRAINA (I. Perez)",
-   "f": "2026-11-25",
-   "h": "18:00",
-   "lugar": "Pamplona - Frontón Labrit",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2511202618004",
-   "dep": "pelota",
-   "comp": "Pala corta individual · 1ª · semifinales",
-   "o": 2,
-   "loc": "SAN JUAN (M. Berrogui)",
-   "vis": "SAN JUAN (J. Mendizabal)",
-   "f": "2026-11-25",
-   "h": "18:00",
-   "lugar": "Pamplona - Frontón Labrit",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2511202619301",
-   "dep": "pelota",
-   "comp": "Mano parejas fem. cuartos de · final",
-   "o": 4,
-   "loc": "OBERENA (M. Crespo - G. Imaz)",
-   "vis": "ADOS PILOTA (I. Iriarte - O. Ruiz)",
-   "f": "2026-11-25",
-   "h": "19:30",
-   "lugar": "Leitza - Amazabal",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
    "id": "fnb55611",
    "dep": "balonc",
    "comp": "1ª Autonómica masculina",
@@ -1012,176 +11,7 @@
    "h": "20:30",
    "lugar": "Pdvo. Salesianos, Sarriguren",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "pel26112026- !Horario provisional-",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (S. Biurrun)",
-   "vis": "Descanso",
-   "f": "2026-11-26",
-   "h": "- !Horario provisional",
-   "lugar": "-",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202618002",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "AMAYA (J. Lopez - I. Santesteban)",
-   "vis": "SAN JUAN (X. Arteta - A. San Martin)",
-   "f": "2026-11-26",
-   "h": "18:00",
-   "lugar": "Pamplona - Amaya F2",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202618003",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "AMAYA (C. Asiain - M. Nuin)",
-   "vis": "ARANPILOTA (A. Iturri - L. Garceche)",
-   "f": "2026-11-26",
-   "h": "18:00",
-   "lugar": "Pamplona - Amaya F2",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202618301",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas fase descenso 1 · 1ª",
-   "o": 2,
-   "loc": "F. LOPEZ (A. Cumba - R. Martinez)",
-   "vis": "AMAYA (A. Jaime - R. Santesteban)",
-   "f": "2026-11-26",
-   "h": "18:30",
-   "lugar": "Pamplona - López",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202620001",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas fase descenso 1 · 2ª",
-   "o": 3,
-   "loc": "ARANPILOTA (A. Sanz - U. Goienaga)",
-   "vis": "F. LOPEZ (X. Ros - I. Pina)",
-   "f": "2026-11-26",
-   "h": "20:00",
-   "lugar": "Mutilva Baja - Polideportivo",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202620151",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "MUTILENDAKO (F. Barandiaran - I. Xalbador)",
-   "vis": "SAN JUAN (I. Ardanaz - F. Jimeno)",
-   "f": "2026-11-26",
-   "h": "20:15",
-   "lugar": "Salinas de Pamplona - Mutilendako",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202620301",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "BETI ONAK (U. Elizalde - I. Mariezkurrena)",
-   "vis": "IRURTZUN (A. Salaberria - A. Lizarraga)",
-   "f": "2026-11-26",
-   "h": "20:30",
-   "lugar": "Villava - Lorenzo Goikoa",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2611202621001",
-   "dep": "pelota",
-   "comp": "Paleta goma fem. trinkete · 1ª",
-   "o": 2,
-   "loc": "DOS PAREDES (I. Arbizu - L. Artazcoz)",
-   "vis": "DOS PAREDES (M. Larraza - U. Murillo)",
-   "f": "2026-11-26",
-   "h": "21:00",
-   "lugar": "Pamplona - Mendillorri-Trinkete",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2711202616009",
-   "dep": "pelota",
-   "comp": "Cesta punta individual masc.",
-   "o": 4,
-   "loc": "NOAIN (O. Aguas)",
-   "vis": "CABANILLAS (U. Arellano)",
-   "f": "2026-11-27",
-   "h": "16:00",
-   "lugar": "Noain - Escuelas",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2711202617301",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas fase descenso 1 · División de Honor",
-   "o": 1,
-   "loc": "F. LOPEZ (I. Razquin - M. Contin)",
-   "vis": "AMAYA (D. Albiasu - A. Erburu)",
-   "f": "2026-11-27",
-   "h": "17:30",
-   "lugar": "Pamplona - López",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2711202618001",
-   "dep": "pelota",
-   "comp": "Mano parejas fem. cuartos de · final",
-   "o": 4,
-   "loc": "UMORE ONA (A. Sagardui - J. Sotil)",
-   "vis": "OBERENA (A. Arrastia - L. Oscoz)",
-   "f": "2026-11-27",
-   "h": "18:00",
-   "lugar": "Goizueta - Escuelas",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel271120261900 !Horario provisional1",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "ARANPILOTA (A. Goñi - I. Santesteban)",
-   "vis": "SAN JUAN (J. Tapia - A. Garde)",
-   "f": "2026-11-27",
-   "h": "19:00 !Horario provisional",
-   "lugar": "Aranguren - Aranguren Pueblo",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2711202620001",
-   "dep": "pelota",
-   "comp": "Paleta goma fem. trinkete · 1ª",
-   "o": 2,
-   "loc": "LARRAUN (M. Eguzkiza - M. Galartza)",
-   "vis": "AUÑAMENDI  (N. Eciolaza - H. Argain)",
-   "f": "2026-11-27",
-   "h": "20:00",
-   "lugar": "Lekunberri - Trinkete",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "87-63"
   },
   {
    "id": "fnb55973",
@@ -1194,33 +24,7 @@
    "h": "20:15",
    "lugar": "Pdvo. Mun. Sangüesa, Sangüesa",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "pel2711202620151",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas fase descenso 1 · División de Honor",
-   "o": 1,
-   "loc": "F. LOPEZ (G. Alzuarte - M. Igoa)",
-   "vis": "F. LOPEZ (J. Erburu - J. Eslava)",
-   "f": "2026-11-27",
-   "h": "20:15",
-   "lugar": "Pamplona - López",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2711202621001",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "BETI ONAK (S. Yaniz - A. Mina)",
-   "vis": "LARRAUN (U. Astiz - I. Garaño)",
-   "f": "2026-11-27",
-   "h": "21:00",
-   "lugar": "Villava - Lorenzo Goikoa",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "35-55"
   },
   {
    "id": "xota3",
@@ -1236,175 +40,6 @@
    "o": 1
   },
   {
-   "id": "pel2811202609303",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "IRURTZUN (K. Murgiondo - J. Lazkoz)",
-   "vis": "LAGUNAK (X. Irisarri - A. Garrido)",
-   "f": "2026-11-28",
-   "h": "09:30",
-   "lugar": "Irurtzun - Bi Aizpe 1",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610004",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. fase de descenso 1 · 2ª",
-   "o": 3,
-   "loc": "ULTZAMA (A. Martikorena - M. Perez)",
-   "vis": "LAGUNAK (A. Beloki - J. Lacabe)",
-   "f": "2026-11-28",
-   "h": "10:00",
-   "lugar": "Larraintzar - Ulzama",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610005",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "ULTZAMA (I. Landiribar - G. Otxandorena)",
-   "vis": "BETI ONAK (A. Romero - E. Santesteban)",
-   "f": "2026-11-28",
-   "h": "10:00",
-   "lugar": "Larraintzar - Ulzama",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610001",
-   "dep": "pelota",
-   "comp": "Mano parejas trinkete cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "ARKUPE, P. E. (I. Etxabarri - J. Tabar)",
-   "vis": "ZUGARRALDE (A. Alduntzin - A. Lerga)",
-   "f": "2026-11-28",
-   "h": "10:00",
-   "lugar": "Pamplona - Mendillorri-Trinkete",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610002",
-   "dep": "pelota",
-   "comp": "Mano parejas trinkete cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "ESTERIBAR (A. Arbizu - K. Gil)",
-   "vis": "ULTZAMA (G. Otxandorena - A. Zaranton)",
-   "f": "2026-11-28",
-   "h": "10:00",
-   "lugar": "Pamplona - Mendillorri-Trinkete",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610003",
-   "dep": "pelota",
-   "comp": "Mano parejas trinkete cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "BETI ONAK (I. Ibarra - R. Fernandez)",
-   "vis": "BETI ONAK (H. Jamar - I. Barbajero)",
-   "f": "2026-11-28",
-   "h": "10:00",
-   "lugar": "Pamplona - Mendillorri-Trinkete",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610301",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas ida · División de Honor · semifinales",
-   "o": 1,
-   "loc": "F. LOPEZ (A. Galarza - J. Aguirre)",
-   "vis": "F. LOPEZ (I. Oficialdegui - J. Ezquer)",
-   "f": "2026-11-28",
-   "h": "10:30",
-   "lugar": "Pamplona - López",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202610301",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "AMAYA (I. Aisa - D. Vitoria)",
-   "vis": "ARANPILOTA (O. Glaria - I. Aristu)",
-   "f": "2026-11-28",
-   "h": "10:30",
-   "lugar": "Pamplona - Amaya F2",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202611001",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "SAN MIGUEL (I. Barbarin - O. Zudaire)",
-   "vis": "LARRAUN (O. Iriarte - L. Navarro)",
-   "f": "2026-11-28",
-   "h": "11:00",
-   "lugar": "Estella - Remontival",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202611002",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "SAN MIGUEL (J. Ochotorena - X. Mateo)",
-   "vis": "ZUGARRALDE (M. Baleztena - A. Agirre)",
-   "f": "2026-11-28",
-   "h": "11:00",
-   "lugar": "Estella - Remontival",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202611301",
-   "dep": "pelota",
-   "comp": "Paleta goma individual fem. · semifinales",
-   "o": 4,
-   "loc": "LARRAUN (M. Galartza)",
-   "vis": "AUÑAMENDI  (E. Zabalza)",
-   "f": "2026-11-28",
-   "h": "11:30",
-   "lugar": "Biscarret - Biscarret",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel281120261130 !Horario provisional2",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas fase descenso 1 · 2ª",
-   "o": 3,
-   "loc": "SAN JUAN (J. Larumbe - I. Sanz)",
-   "vis": "P.P.SAN SEBASTIAN (M. Agerri - O. Mateo)",
-   "f": "2026-11-28",
-   "h": "11:30 !Horario provisional",
-   "lugar": "Pamplona - San Juan Verde",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202612001",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "AMAYA (S. Martinez - I. Bariain)",
-   "vis": "MUTILENDAKO (E. Salvador - R. Amoztegi)",
-   "f": "2026-11-28",
-   "h": "12:00",
-   "lugar": "Pamplona - Amaya F2",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
    "id": "fnb55972",
    "dep": "balonc",
    "comp": "1ª Autonómica femenina",
@@ -1415,7 +50,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Sarriguren, Sarriguren",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "73-54"
   },
   {
    "id": "fnb56055",
@@ -1428,7 +63,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Liceo Monjardín, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "40-56"
   },
   {
    "id": "fnb55342",
@@ -1441,7 +76,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Mun - Edif. Idaki, Ansoáin",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "75-62"
   },
   {
    "id": "fnb55657",
@@ -1454,7 +89,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Berriozar, Berriozar",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "47-80"
   },
   {
    "id": "fnb55830",
@@ -1467,7 +102,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "48-53"
   },
   {
    "id": "fbv99639",
@@ -1480,7 +115,7 @@
    "h": "16:00",
    "lugar": "C.C. Ibaiondo, Vitoria-Gasteiz",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "66-42"
   },
   {
    "id": "fbv99800",
@@ -1493,7 +128,7 @@
    "h": "16:00",
    "lugar": "Pol. Colegio Berrio Otxoa, Bilbao",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "70-61"
   },
   {
    "id": "ru2",
@@ -1509,19 +144,6 @@
    "o": 2
   },
   {
-   "id": "pel281120261630 !Horario provisional1",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas ida · División de Honor · semifinales",
-   "o": 1,
-   "loc": "SAN JUAN (J. Linzoain - I. Aznarez)",
-   "vis": "SAN JUAN (X. Legarra - D. Andueza)",
-   "f": "2026-11-28",
-   "h": "16:30 !Horario provisional",
-   "lugar": "Pamplona - San Juan Verde",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
    "id": "fnb55345",
    "dep": "balonc",
    "comp": "2ª División masculina (fase navarra)",
@@ -1532,7 +154,7 @@
    "h": "17:00",
    "lugar": "Pdvo. Zelandi, Altsasu/Alsasua",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "77-89"
   },
   {
    "id": "fnb57459",
@@ -1545,7 +167,7 @@
    "h": "17:00",
    "lugar": "Alfonso X el Sabio, San Adrián",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "82-54"
   },
   {
    "id": "fbv99856",
@@ -1558,98 +180,7 @@
    "h": "17:00",
    "lugar": "Pol. Sologana, Ullibari-Arrazua",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617001",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. fase de descenso 1 · 1ª",
-   "o": 2,
-   "loc": "OBERENA (I. Olza - P. Cordon)",
-   "vis": "BETI ONAK (I. Larumbe - A. Torrecillas)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Pamplona - Oberena Frontón Baldo Peralta",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617002",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. - ida · División de Honor · semifinales",
-   "o": 1,
-   "loc": "OBERENA (O. Canabal - J. Cuairan)",
-   "vis": "IRURTZUN (I. Igoa - A. Arbizu)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Pamplona - Oberena Frontón Baldo Peralta",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617003",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. - ida · División de Honor · semifinales",
-   "o": 1,
-   "loc": "OBERENA (F. Oscoz - A. Balerdi)",
-   "vis": "IRURTZUN (I. Olaetxea - E. Santesteban)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Pamplona - Oberena Frontón Baldo Peralta",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617002",
-   "dep": "pelota",
-   "comp": "Cesta punta individual masc.",
-   "o": 4,
-   "loc": "CABANILLAS (I. Perez)",
-   "vis": "NOAIN (X. Alzate)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Cabanillas - Municipal",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617003",
-   "dep": "pelota",
-   "comp": "Cesta punta individual masc.",
-   "o": 4,
-   "loc": "CABANILLAS (A. Anton)",
-   "vis": "NOAIN (I. Sarasate)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Cabanillas - Municipal",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617004",
-   "dep": "pelota",
-   "comp": "Cesta punta individual masc.",
-   "o": 4,
-   "loc": "CABANILLAS (I. Asiain)",
-   "vis": "NOAIN (P. Lazcano)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Cabanillas - Municipal",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617005",
-   "dep": "pelota",
-   "comp": "Cesta punta individual masc.",
-   "o": 4,
-   "loc": "CABANILLAS (L. Alonso)",
-   "vis": "CABANILLAS (A. Ontoria)",
-   "f": "2026-11-28",
-   "h": "17:00",
-   "lugar": "Cabanillas - Municipal",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "60-72"
   },
   {
    "id": "fnb55516",
@@ -1662,46 +193,7 @@
    "h": "17:15",
    "lugar": "Pdvo. San Jorge, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617302",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "LARRAUN (I. Nazabal - E. Galarza)",
-   "vis": "LAGUNAK (D. Landa - I. Elizegi)",
-   "f": "2026-11-28",
-   "h": "17:30",
-   "lugar": "Lekunberri - Jaian Jai",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617303",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. fase de descenso 1 · División de Honor",
-   "o": 1,
-   "loc": "LARRAUN (J. Sotil - I. Galartza)",
-   "vis": "ZUGARRALDE (E. Anso - B. Villanueva)",
-   "f": "2026-11-28",
-   "h": "17:30",
-   "lugar": "Lekunberri - Jaian Jai",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2811202617304",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. cuartos de · 2ª · final",
-   "o": 3,
-   "loc": "LARRAUN (A. Eguzkiza - X. Telletxea)",
-   "vis": "ZUGARRALDE (E. Eguaras - A. Lerga)",
-   "f": "2026-11-28",
-   "h": "17:30",
-   "lugar": "Lekunberri - Jaian Jai",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "70-73"
   },
   {
    "id": "fnb55731",
@@ -1714,7 +206,7 @@
    "h": "18:00",
    "lugar": "Pdvo. Elizgibela, Burlada",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "82-68"
   },
   {
    "id": "fnb55343",
@@ -1727,7 +219,7 @@
    "h": "18:00",
    "lugar": "Pdvo Larraona, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "81-84"
   },
   {
    "id": "fnb55517",
@@ -1740,7 +232,7 @@
    "h": "18:00",
    "lugar": "Pdvo. Berriozar, Berriozar",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "59-67"
   },
   {
    "id": "fbv99859",
@@ -1753,7 +245,7 @@
    "h": "18:00",
    "lugar": "Pol. Sarriguren, Sarriguren",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "70-54"
   },
   {
    "id": "fbv99185",
@@ -1766,7 +258,7 @@
    "h": "18:00",
    "lugar": "Pol.fadura, Getxo",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "85-81"
   },
   {
    "id": "fnb55658",
@@ -1779,20 +271,7 @@
    "h": "18:30",
    "lugar": "Pdvo. Mun. Peralta, Peralta",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "pel2811202618301",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. fase de descenso 1 · 2ª",
-   "o": 3,
-   "loc": "ZUGARRALDE (H. Urmeneta - A. Maiza)",
-   "vis": "BETI ONAK (A. Bidaurreta - R. Fernandez)",
-   "f": "2026-11-28",
-   "h": "18:30",
-   "lugar": "Burlada - Askatasuna 1",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "93-85"
   },
   {
    "id": "ard3",
@@ -1818,7 +297,7 @@
    "h": "19:30",
    "lugar": "Pdvo. Mun. Puente, Puente la Reina/Gares",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "59-61"
   },
   {
    "id": "eg3",
@@ -1844,7 +323,7 @@
    "h": "20:00",
    "lugar": "Pdvo. IES V. del Ebro, Tudela",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "68-66"
   },
   {
    "id": "fnb56057",
@@ -1857,7 +336,7 @@
    "h": "20:00",
    "lugar": "Pdvo. Mun - Edif. Idaki, Ansoáin",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "52-43"
   },
   {
    "id": "fnb59313",
@@ -1870,20 +349,20 @@
    "h": "20:00",
    "lugar": "Pdvo. Irulegi, Mutilva",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "57-91"
   },
   {
    "id": "fnb55515",
    "dep": "balonc",
    "comp": "1ª Autonómica masculina",
    "o": 6,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Blanco",
    "vis": "Megacalzado Ardoi",
    "f": "2026-11-28",
    "h": "20:00",
    "lugar": "Pdvo Larraona, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "52-72"
   },
   {
    "id": "fnb55656",
@@ -1896,7 +375,7 @@
    "h": "20:00",
    "lugar": "Pdvo. Oberena, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "68-46"
   },
   {
    "id": "fbv99638",
@@ -1909,7 +388,7 @@
    "h": "20:00",
    "lugar": "Pdvo. San Ignacio, Pamplona/Iruña",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "80-71"
   },
   {
    "id": "bm1613730",
@@ -1925,97 +404,6 @@
    "res": ""
   },
   {
-   "id": "pel29112026- !Horario provisional-",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (L. Rodriguez)",
-   "vis": "Descanso",
-   "f": "2026-11-29",
-   "h": "- !Horario provisional",
-   "lugar": "-",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel29112026- !Horario provisional-",
-   "dep": "pelota",
-   "comp": "Mano parejas fem. cuartos de · final",
-   "o": 4,
-   "loc": "ERREKA (A. Ibarrola - N. Vertiz)",
-   "vis": "ARKUPE, P. E. (A. Martinez - A. Martinez)",
-   "f": "2026-11-29",
-   "h": "- !Horario provisional",
-   "lugar": "-",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202600001",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (L. Rodriguez)",
-   "vis": "NOAIN (S. Biurrun)",
-   "f": "2026-11-29",
-   "h": "00:00",
-   "lugar": "Noain - Bidezarra",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202600002",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (S. Marin)",
-   "vis": "NOAIN (M. Hualde)",
-   "f": "2026-11-29",
-   "h": "00:00",
-   "lugar": "Noain - Bidezarra",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202600003",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (I. Otaegui)",
-   "vis": "NOAIN (S. Biurrun)",
-   "f": "2026-11-29",
-   "h": "00:00",
-   "lugar": "Noain - Bidezarra",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202600004",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (M. Hualde)",
-   "vis": "NOAIN (L. Rodriguez)",
-   "f": "2026-11-29",
-   "h": "00:00",
-   "lugar": "Noain - Bidezarra",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202600005",
-   "dep": "pelota",
-   "comp": "Cesta punta individual fem.",
-   "o": 4,
-   "loc": "NOAIN (I. Otaegui)",
-   "vis": "NOAIN (S. Marin)",
-   "f": "2026-11-29",
-   "h": "00:00",
-   "lugar": "Noain - Bidezarra",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
    "id": "fnb56380",
    "dep": "balonc",
    "comp": "2ª Autonómica femenina",
@@ -2026,7 +414,7 @@
    "h": "10:00",
    "lugar": "Pdvo. Elizgibela, Burlada",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "83-53"
   },
   {
    "id": "fnb56102",
@@ -2039,33 +427,7 @@
    "h": "10:00",
    "lugar": "Pdvo. Liceo Monjardín, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "pel2911202610153",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "BORTZIRIAK (E. Telletxea - B. Mitxelena)",
-   "vis": "F. LOPEZ (M. Echeguia - I. Iparraguirre)",
-   "f": "2026-11-29",
-   "h": "10:15",
-   "lugar": "Bera - Eztegara",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202610301",
-   "dep": "pelota",
-   "comp": "Mano parejas masc. fase de descenso 1 · División de Honor",
-   "o": 1,
-   "loc": "LAGUNAK (F. Arribillaga - P. Oscoz)",
-   "vis": "ULTZAMA (P. Aldaz - J. Murillo)",
-   "f": "2026-11-29",
-   "h": "10:30",
-   "lugar": "Barañain - Retegi",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "63-45"
   },
   {
    "id": "fnb55458",
@@ -2078,7 +440,7 @@
    "h": "12:00",
    "lugar": "Pdvo. Sarriguren, Sarriguren",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "55-73"
   },
   {
    "id": "fnb55659",
@@ -2091,7 +453,7 @@
    "h": "12:00",
    "lugar": "Pdvo. Sarriguren, Sarriguren",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "101-66"
   },
   {
    "id": "fnb56056",
@@ -2104,7 +466,7 @@
    "h": "12:15",
    "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "34-59"
   },
   {
    "id": "fnb55614",
@@ -2117,7 +479,7 @@
    "h": "12:30",
    "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "63-74"
   },
   {
    "id": "osa1",
@@ -2143,7 +505,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Teresianas, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "76-83"
   },
   {
    "id": "fnb59294",
@@ -2156,7 +518,7 @@
    "h": "16:00",
    "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "74-62"
   },
   {
    "id": "fnb55974",
@@ -2169,7 +531,7 @@
    "h": "17:00",
    "lugar": "Pdvo. Mun. Puente, Puente la Reina/Gares",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "52-61"
   },
   {
    "id": "fbv99637",
@@ -2182,20 +544,7 @@
    "h": "17:00",
    "lugar": "Pdvo. Mutilva, Mutilva",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
-  },
-  {
-   "id": "pel291120261730 !Horario provisional1",
-   "dep": "pelota",
-   "comp": "Paleta goma masc. parejas cuartos de · 1ª · final",
-   "o": 2,
-   "loc": "SAN JUAN (A. Urtasun - H. Tapia)",
-   "vis": "ARANPILOTA (I. Mujika - I. Zubialde)",
-   "f": "2026-11-29",
-   "h": "17:30 !Horario provisional",
-   "lugar": "Pamplona - San Juan Verde",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "62-63"
   },
   {
    "id": "fnb56104",
@@ -2208,7 +557,7 @@
    "h": "18:00",
    "lugar": "Pdvo. Sagrado Corazon, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "48-39"
   },
   {
    "id": "fbv99803",
@@ -2221,7 +570,7 @@
    "h": "18:00",
    "lugar": "Pdvo. Municipal Zizur Mayor, Zizur Mayor",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "56-67"
   },
   {
    "id": "fbv99857",
@@ -2234,7 +583,7 @@
    "h": "18:00",
    "lugar": "Liceo Monjardin, Pamplona/Iruña",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
+   "res": "63-65"
   },
   {
    "id": "fbv99187",
@@ -2247,33 +596,7 @@
    "h": "18:00",
    "lugar": "Pol. Sarriguren, Sarriguren",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
-   "res": ""
-  },
-  {
-   "id": "pel2911202618001",
-   "dep": "pelota",
-   "comp": "Frontenis fem. · 2ª · final",
-   "o": 3,
-   "loc": "MUTILENDAKO (A. Mateo - S. Errea)",
-   "vis": "MUTILENDAKO (A. Aldanondo - P. Ordoñez)",
-   "f": "2026-11-29",
-   "h": "18:00",
-   "lugar": "Salinas de Pamplona - Mutilendako",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
-  },
-  {
-   "id": "pel2911202618002",
-   "dep": "pelota",
-   "comp": "Frontenis fem. · 1ª · final",
-   "o": 2,
-   "loc": "MUTILENDAKO (I. Salvador - A. Juandeaburre)",
-   "vis": "MUTILENDAKO (P. Iriarte - L. Alvarez)",
-   "f": "2026-11-29",
-   "h": "18:00",
-   "lugar": "Salinas de Pamplona - Mutilendako",
-   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
-   "res": ""
+   "res": "85-71"
   },
   {
    "id": "anm3",
@@ -2481,7 +804,7 @@
    "h": "20:45",
    "lugar": "Ait Sport Center, Torres de Elorz",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
+   "res": "47-52"
   },
   {
    "id": "fnb58838",
@@ -2523,6 +846,71 @@
    "res": ""
   },
   {
+   "id": "pel0512202617001",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (R. Bailo)",
+   "vis": "CABANILLAS (I. Perez)",
+   "f": "2026-12-05",
+   "h": "17:00",
+   "lugar": "Noain - Escuelas",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0512202617002",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (D. Ontoria)",
+   "vis": "CABANILLAS (I. Asiain)",
+   "f": "2026-12-05",
+   "h": "17:00",
+   "lugar": "Noain - Escuelas",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0512202617003",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (I. Palacios)",
+   "vis": "CABANILLAS (L. Alonso)",
+   "f": "2026-12-05",
+   "h": "17:00",
+   "lugar": "Noain - Escuelas",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0512202617001",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "CABANILLAS (M. Azpiroz)",
+   "vis": "CABANILLAS (A. Anton)",
+   "f": "2026-12-05",
+   "h": "17:00",
+   "lugar": "Cabanillas - Municipal",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0512202617002",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "CABANILLAS (I. Jimenez)",
+   "vis": "NOAIN (O. Aguas)",
+   "f": "2026-12-05",
+   "h": "17:00",
+   "lugar": "Cabanillas - Municipal",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
    "id": "eg4",
    "dep": "balonc",
    "comp": "Tercera FEB (masc.)",
@@ -2534,6 +922,97 @@
    "url": "https://www.feb.es/competiciones/calendario/tercerafeb/3/2026",
    "res": "",
    "o": 3
+  },
+  {
+   "id": "pel06122026- !Horario provisional-",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (X. Alzate)",
+   "vis": "Descanso",
+   "f": "2026-12-06",
+   "h": "- !Horario provisional",
+   "lugar": "-",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel06122026- !Horario provisional-",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "CABANILLAS (U. Arellano)",
+   "vis": "Descanso",
+   "f": "2026-12-06",
+   "h": "- !Horario provisional",
+   "lugar": "-",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel06122026- !Horario provisional-",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "CABANILLAS (A. Ontoria)",
+   "vis": "Descanso",
+   "f": "2026-12-06",
+   "h": "- !Horario provisional",
+   "lugar": "-",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel06122026- !Horario provisional-",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (I. Sarasate)",
+   "vis": "Descanso",
+   "f": "2026-12-06",
+   "h": "- !Horario provisional",
+   "lugar": "-",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel06122026- !Horario provisional-",
+   "dep": "pelota",
+   "comp": "Cesta punta individual masc.",
+   "o": 4,
+   "loc": "NOAIN (P. Lazcano)",
+   "vis": "Descanso",
+   "f": "2026-12-06",
+   "h": "- !Horario provisional",
+   "lugar": "-",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0612202612001",
+   "dep": "pelota",
+   "comp": "Paleta goma fem. trinkete · 1ª",
+   "o": 2,
+   "loc": "DOS PAREDES (N. Esparza - O. Sarasibar)",
+   "vis": "LARRAUN (M. Eguzkiza - M. Galartza)",
+   "f": "2026-12-06",
+   "h": "12:00",
+   "lugar": "Pamplona - Mendillorri-Trinkete",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
+  },
+  {
+   "id": "pel0612202616001",
+   "dep": "pelota",
+   "comp": "Paleta goma fem. trinkete · 1ª",
+   "o": 2,
+   "loc": "AUÑAMENDI  (N. Eciolaza - H. Argain)",
+   "vis": "DOS PAREDES (I. Arbizu - L. Artazcoz)",
+   "f": "2026-12-06",
+   "h": "16:00",
+   "lugar": "Garralda - Trinkete",
+   "url": "https://fnpelota.com/pub/cartelera.asp?idioma=ca",
+   "res": ""
   },
   {
    "id": "anw3",
@@ -2731,19 +1210,6 @@
    "res": ""
   },
   {
-   "id": "fnb55832",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Payvi Taberna Sanduzelai",
-   "vis": "Óptica Azpilicueta Navarro Villoslada",
-   "f": "2026-12-12",
-   "h": "17:15",
-   "lugar": "Pdvo. San Jorge, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
    "id": "fnb56106",
    "dep": "balonc",
    "comp": "2ª Autonómica femenina",
@@ -2879,7 +1345,7 @@
    "comp": "2ª Autonómica masculina",
    "o": 7,
    "loc": "Azk Alde Zaharreko Kluba",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Rojo",
    "f": "2026-12-12",
    "h": "19:30",
    "lugar": "Pdvo. Buztintxuri, Pamplona/Iruña",
@@ -3139,7 +1605,7 @@
    "comp": "1ª Autonómica masculina",
    "o": 6,
    "loc": "Lagunak A",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Blanco",
    "f": "2026-12-13",
    "h": "18:00",
    "lugar": "Pdvo. Lagunak, Barañáin",
@@ -3446,19 +1912,6 @@
    "res": ""
   },
   {
-   "id": "fnb55979",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Óptica Azpilicueta Navarro Villoslada",
-   "vis": "San Ignacio",
-   "f": "2026-12-19",
-   "h": "16:00",
-   "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
    "id": "fnb55558",
    "dep": "balonc",
    "comp": "2ª División masculina (fase navarra)",
@@ -3468,6 +1921,19 @@
    "f": "2026-12-19",
    "h": "16:00",
    "lugar": "Pdvo. Irulegi, Mutilva",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "fnb55737",
+   "dep": "balonc",
+   "comp": "2ª Autonómica masculina",
+   "o": 7,
+   "loc": "Navarro Villoslada B",
+   "vis": "CDB Gares",
+   "f": "2026-12-19",
+   "h": "16:00",
+   "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -3563,15 +2029,28 @@
    "res": ""
   },
   {
-   "id": "fnb55841",
+   "id": "fnb55617",
    "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
+   "comp": "1ª Autonómica masculina",
    "o": 6,
-   "loc": "CDB Gares",
-   "vis": "Megacalzado Ardoi",
+   "loc": "Anaquel IES Valle del Ebro Genesis",
+   "vis": "Valle de Egües A",
    "f": "2026-12-19",
-   "h": "17:30",
-   "lugar": "Pdvo. Mun. Puente, Puente la Reina/Gares",
+   "h": "18:00",
+   "lugar": "Pdvo. IES V. del Ebro, Tudela",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "fnb55667",
+   "dep": "balonc",
+   "comp": "2ª Autonómica masculina",
+   "o": 7,
+   "loc": "Burlada A",
+   "vis": "CB Oncineda SK",
+   "f": "2026-12-19",
+   "h": "18:00",
+   "lugar": "Pdvo. Elizgibela, Burlada",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -3680,6 +2159,19 @@
    "res": ""
   },
   {
+   "id": "fnb55841",
+   "dep": "balonc",
+   "comp": "1ª Autonómica femenina",
+   "o": 6,
+   "loc": "CDB Gares",
+   "vis": "Megacalzado Ardoi",
+   "f": "2026-12-19",
+   "h": "19:00",
+   "lugar": "Pdvo. Mun. Puente, Puente la Reina/Gares",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
    "id": "fnb56108",
    "dep": "balonc",
    "comp": "2ª Autonómica femenina",
@@ -3693,14 +2185,14 @@
    "res": ""
   },
   {
-   "id": "fnb55737",
+   "id": "fnb55979",
    "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Navarro Villoslada B",
-   "vis": "CDB Gares",
+   "comp": "1ª Autonómica femenina",
+   "o": 6,
+   "loc": "Óptica Azpilicueta Navarro Villoslada",
+   "vis": "San Ignacio",
    "f": "2026-12-19",
-   "h": "19:45",
+   "h": "19:30",
    "lugar": "Pdvo. Iribarren, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
@@ -3715,32 +2207,6 @@
    "f": "2026-12-19",
    "h": "19:45",
    "lugar": "Pdvo. Ermitagaña, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "fnb55617",
-   "dep": "balonc",
-   "comp": "1ª Autonómica masculina",
-   "o": 6,
-   "loc": "Anaquel IES Valle del Ebro Genesis",
-   "vis": "Valle de Egües A",
-   "f": "2026-12-19",
-   "h": "20:00",
-   "lugar": "Pdvo. IES V. del Ebro, Tudela",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "fnb55667",
-   "dep": "balonc",
-   "comp": "2ª Autonómica masculina",
-   "o": 7,
-   "loc": "Burlada A",
-   "vis": "CB Oncineda SK",
-   "f": "2026-12-19",
-   "h": "20:00",
-   "lugar": "Pdvo. Elizgibela, Burlada",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -3762,7 +2228,7 @@
    "dep": "balonc",
    "comp": "1ª Autonómica masculina",
    "o": 6,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Blanco",
    "vis": "Liceo Monjardín \"B\"",
    "f": "2026-12-19",
    "h": "20:00",
@@ -3892,7 +2358,7 @@
    "dep": "balonc",
    "comp": "2ª Autonómica masculina",
    "o": 7,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Rojo",
    "vis": "NAVASKET SM'new",
    "f": "2026-12-20",
    "h": "12:00",
@@ -3901,12 +2367,12 @@
    "res": ""
   },
   {
-   "id": "fnb56065",
+   "id": "fnb55359",
    "dep": "balonc",
-   "comp": "2ª Autonómica femenina",
-   "o": 7,
-   "loc": "Inregal Ardoi",
-   "vis": "Gazte Berriak",
+   "comp": "2ª División masculina (fase navarra)",
+   "o": 5,
+   "loc": "Megacalzado Ardoi",
+   "vis": "Liceo Monjardín",
    "f": "2026-12-20",
    "h": "12:15",
    "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
@@ -3923,6 +2389,19 @@
    "f": "2026-12-20",
    "h": "16:00",
    "lugar": "Pdvo. Sarriguren, Sarriguren",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "fnb56065",
+   "dep": "balonc",
+   "comp": "2ª Autonómica femenina",
+   "o": 7,
+   "loc": "Inregal Ardoi",
+   "vis": "Gazte Berriak",
+   "f": "2026-12-20",
+   "h": "16:00",
+   "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -3975,19 +2454,6 @@
    "f": "2026-12-20",
    "h": "18:00",
    "lugar": "Pdvo. Calasanz, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
-   "id": "fnb55359",
-   "dep": "balonc",
-   "comp": "2ª División masculina (fase navarra)",
-   "o": 5,
-   "loc": "Megacalzado Ardoi",
-   "vis": "Liceo Monjardín",
-   "f": "2026-12-20",
-   "h": "18:00",
-   "lugar": "Pdvo. Mun. Zizur Mayor, Zizur Mayor",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -4239,6 +2705,19 @@
    "res": ""
   },
   {
+   "id": "fnb55832",
+   "dep": "balonc",
+   "comp": "1ª Autonómica femenina",
+   "o": 6,
+   "loc": "Payvi Taberna Sanduzelai",
+   "vis": "Óptica Azpilicueta Navarro Villoslada",
+   "f": "2026-12-21",
+   "h": "20:30",
+   "lugar": "Pdvo. San Jorge, Pamplona/Iruña",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
    "id": "fnb55975",
    "dep": "balonc",
    "comp": "1ª Autonómica femenina",
@@ -4478,7 +2957,7 @@
    "comp": "1ª Autonómica masculina",
    "o": 6,
    "loc": "Berriozar MKE",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Blanco",
    "f": "2027-01-09",
    "h": "18:00",
    "lugar": "Pdvo. Berriozar, Berriozar",
@@ -4621,7 +3100,7 @@
    "comp": "2ª Autonómica masculina",
    "o": 7,
    "loc": "CDB Gares",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Rojo",
    "f": "2027-01-09",
    "h": "19:30",
    "lugar": "Pdvo. Mun. Puente, Puente la Reina/Gares",
@@ -5465,7 +3944,7 @@
    "dep": "balonc",
    "comp": "1ª Autonómica masculina",
    "o": 6,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Blanco",
    "vis": "Payvi Taberna Sanduzelai",
    "f": "2027-01-16",
    "h": "20:00",
@@ -5556,7 +4035,7 @@
    "dep": "balonc",
    "comp": "2ª Autonómica masculina",
    "o": 7,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Rojo",
    "vis": "Burlada B",
    "f": "2027-01-17",
    "h": "12:00",
@@ -5973,7 +4452,7 @@
    "comp": "1ª Autonómica masculina",
    "o": 6,
    "loc": "CB Noain",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Blanco",
    "f": "2027-01-23",
    "h": "16:30",
    "lugar": "Pdvo. Mun. Noain, Noain",
@@ -6098,19 +4577,6 @@
    "res": ""
   },
   {
-   "id": "fnb55861",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "Larraona Claret",
-   "vis": "Megacalzado Ardoi",
-   "f": "2027-01-23",
-   "h": "18:00",
-   "lugar": "Pdvo Larraona, Pamplona/Iruña",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
    "id": "fnb55536",
    "dep": "balonc",
    "comp": "1ª Autonómica masculina",
@@ -6120,6 +4586,19 @@
    "f": "2027-01-23",
    "h": "18:00",
    "lugar": "Pdvo. Berriozar, Berriozar",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "fnb55861",
+   "dep": "balonc",
+   "comp": "1ª Autonómica femenina",
+   "o": 6,
+   "loc": "Larraona Claret",
+   "vis": "Megacalzado Ardoi",
+   "f": "2027-01-23",
+   "h": "18:00",
+   "lugar": "Pdvo Larraona, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
    "res": ""
   },
@@ -6181,7 +4660,7 @@
    "comp": "2ª Autonómica masculina",
    "o": 7,
    "loc": "Cantolagua",
-   "vis": "Larraona Claret",
+   "vis": "Larraona Claret Rojo",
    "f": "2027-01-23",
    "h": "19:00",
    "lugar": "Pdvo. Mun. Sangüesa, Sangüesa",
@@ -6986,7 +5465,7 @@
    "dep": "balonc",
    "comp": "2ª Autonómica masculina",
    "o": 7,
-   "loc": "Larraona Claret",
+   "loc": "Larraona Claret Rojo",
    "vis": "Zona Media Tafalla",
    "f": "2027-01-31",
    "h": "12:00",
@@ -7121,6 +5600,71 @@
    "f": "2027-02-06",
    "h": "20:15",
    "lugar": "Col.jesuitas, Bilbao",
+   "url": "https://basketbasko.com/es/liga-primera-nacional/",
+   "res": ""
+  },
+  {
+   "id": "fbv99241",
+   "dep": "balonc",
+   "comp": "1ª División masculina (vasco-navarra)",
+   "o": 4,
+   "loc": "Urgatzi",
+   "vis": "Navasket 1dm",
+   "f": "2027-02-13",
+   "h": "18:00",
+   "lugar": "Ikastola Olabide, Vitoria-Gasteiz",
+   "url": "https://basketbasko.com/es/liga-primera-nacional/",
+   "res": ""
+  },
+  {
+   "id": "fbv99243",
+   "dep": "balonc",
+   "comp": "1ª División masculina (vasco-navarra)",
+   "o": 4,
+   "loc": "Elaborados Naturales Valle de Egüés",
+   "vis": "Disdira Bitxitegia Isb",
+   "f": "2027-02-13",
+   "h": "18:00",
+   "lugar": "Pol. Sarriguren, Sarriguren",
+   "url": "https://basketbasko.com/es/liga-primera-nacional/",
+   "res": ""
+  },
+  {
+   "id": "fbv99692",
+   "dep": "balonc",
+   "comp": "1ª División femenina (vasco-navarra)",
+   "o": 4,
+   "loc": "San Ignacio - Premo",
+   "vis": "Universidad Deusto Loiola Indautxu",
+   "f": "2027-02-13",
+   "h": "20:00",
+   "lugar": "Pdvo. San Ignacio, Pamplona/Iruña",
+   "url": "https://basketbasko.com/es/liga-primera-nacional/",
+   "res": ""
+  },
+  {
+   "id": "fbv99693",
+   "dep": "balonc",
+   "comp": "1ª División femenina (vasco-navarra)",
+   "o": 4,
+   "loc": "Valle de Aranguren Ibarra Mutilbasket",
+   "vis": "Vascons Getxo",
+   "f": "2027-02-14",
+   "h": "17:00",
+   "lugar": "Pdvo. Mutilva, Mutilva",
+   "url": "https://basketbasko.com/es/liga-primera-nacional/",
+   "res": ""
+  },
+  {
+   "id": "fbv99696",
+   "dep": "balonc",
+   "comp": "1ª División femenina (vasco-navarra)",
+   "o": 4,
+   "loc": "Gernika Kesb",
+   "vis": "Hotel Iriguibel Navarro Villoslada",
+   "f": "2027-02-14",
+   "h": "18:00",
+   "lugar": "Pol. Maloste, Gernika-Lumo",
    "url": "https://basketbasko.com/es/liga-primera-nacional/",
    "res": ""
   }
