@@ -37,7 +37,7 @@ PALETA = {
     (115, 255, 32): 0.15, (53, 212, 32): 0.25, (0, 170, 0): 0.35, (0, 85, 0): 0.45,
     (0, 255, 255): 0.75, (0, 170, 255): 1.25, (0, 85, 255): 1.75,
 }
-VIEJA_MIN = 90   # una imagen de hace más de 90 minutos (sin lluvia, kapildui.py solo baja cada hora) ya no vale para «ahora» ni para «última hora»
+VIEJA_MIN = 150  # una imagen de hace más de 2 h y media (sin lluvia, kapildui.py solo baja cada hora y Euskalmet va con ~30 min de retraso) ya no vale para «ahora» ni para «última hora»
 
 
 def apunta(texto):
