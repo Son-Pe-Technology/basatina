@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "c736465d3965",
+   "pub": "2026-12-02T16:42Z",
+   "titulo": "El paro sube en Navarra por sexto mes consecutivo hasta 31.111 desempleados",
+   "texto": "Navarra cerró noviembre con 31.111 personas sin empleo, diecinueve más que en octubre, según el Gobierno de Navarra. A nivel anual, el incremento es de 1.899 desempleados, un 6,5 % más que hace un año. El Ejecutivo foral atribuye parte del aumento a un proceso de regularización extraordinaria que en noviembre sumó 504 nuevas inscripciones en el desempleo. En contraste, se formalizaron 26.708 contratos, la mejor cifra para un noviembre desde 2021 y un 20,8 % superior al mismo mes de 2025. El desempleo de larga duración descendió por décimo mes consecutivo en términos anuales.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-paro-sube-por-sexto-mes-consecutivo-en-navarra/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-paro-sube-navarra-19-personas-noviembre-total-desempleados-situa-31111-20261202090518.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "661720ae42d9",
    "pub": "2026-12-02T14:08Z",
    "titulo": "La Reina Letizia homenajea al guionista Rafael Azcona en Tudela",
@@ -772,26 +791,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "469badb66ed8",
-   "pub": "2026-11-29T07:08Z",
-   "titulo": "Los Iruña'ko exponen 70 años de historia con sus himnos de peñas",
-   "texto": "El Archivo Real y General de Navarra inaugura una exposición dedicada a Los Iruña'ko en el Civivox Condestable, conmemorando siete décadas desde su primera grabación de himnos de peñas pamplonesas en 1956. La muestra, abierta hasta el 19 de diciembre, recorre la trayectoria del grupo musical navarro a través de fotografías, discos y documentos cedidos al archivo en 2023 por familiares de sus integrantes. La exposición forma parte del ciclo Otoño Archimusical 2026, que también marca el 150 aniversario del compositor Valentín Larrea Iturbe.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/los-irunako-protagonizan-una-exposicion-por-los-70-anos-de-la-primera-grabacion-de-los-himnos-de-las-penas/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-irunako-protagonizan-exposicion-70-aniversario-primera-grabacion-himnos-penas-20261128124640.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-02T14:08Z"
+ "t": "2026-12-02T16:42Z"
 }
