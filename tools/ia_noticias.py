@@ -216,7 +216,8 @@ con los hechos que cuentan varios medios. Reglas obligatorias:
   («según la Policía Foral»).
 - Sin política ni opiniones. Tono neutro, claro, para todo el mundo.
 - NUNCA: suicidios, agresiones o delitos sexuales (sí concentraciones contra ellas), los curas, la Iglesia como institución o las religiones (las romerías, procesiones y fiestas SÍ), ni
-  menores salvo sus logros. Si el tema es uno de esos, "apta": false.
+  menores salvo sus logros, ni NADA de toros: corridas, toreros, ferias taurinas, novilladas, rejones, vaquillas, capeas
+  ni toros ensogados o de fuego (BasatiNA está totalmente en contra del maltrato animal; sí las protestas en contra). Si el tema es uno de esos, "apta": false.
 - 3 a 5 frases. Titular de máximo 90 caracteres, sin clickbait.
 Responde SOLO con JSON:
 {"titulo":"…","texto":"…","pueblo":"…","cat":"Navarra|Pamplona|Navarros por el mundo|Deportes|Cultura|Economía|Sociedad|Medio ambiente|Salud|Educación|Sucesos|El tiempo","datos":[{"dato":"…","coinciden":true}],"dudas":["…"],"personales":false,"apta":true}
@@ -234,7 +235,8 @@ Tu trabajo: dejarla lista para publicar SIN revisión humana, o decir que no se 
 - Sucesos (accidentes, heridos, detenciones, robos, incendios, rescates, juicios…): SÍ se pueden publicar, pero
   ANÓNIMOS: quita nombres y apellidos de particulares, edades, nacionalidad u origen, calle o portal exactos y
   matrículas. Solo lo esencial, sin morbo, «presunto» si no hay sentencia, y quién lo informa («según la Policía Foral»).
-- "publicable": false si hay muertos, suicidio, delitos sexuales, menores, armas o un caso de violencia machista;
+- "publicable": false si hay muertos, suicidio, delitos sexuales, menores, armas, un caso de violencia machista, o si
+  trata de toros (corridas, toreros, ferias taurinas, vaquillas…; BasatiNA está en contra del maltrato animal);
   si es política u opinión; o si te queda cualquier duda.
 - Estilo: neutro, 3 a 5 frases, titular de máximo 90 caracteres, «según X» si un dato solo lo da un medio.
 Responde SOLO con JSON:
