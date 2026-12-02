@@ -2,7 +2,7 @@
    🎉 DÍA DE NAVARRA (3 de diciembre) · 2 dic. 2026, lo pidió Pedro
    Solo el 3 de diciembre (hora del móvil), arriba del todo en la portada:
    - La bandera de Navarra ondeando (dibujada aquí, sin imágenes de fuera): fondo rojo y el escudo de las
-     cadenas con la esmeralda en el centro, SIN corona, como pidió Pedro.
+     cadenas por toda la tela (como la bandera del Reino de Navarra) con la esmeralda en el centro, SIN corona.
    - El Himno de Navarra (Himno de las Cortes, versión instrumental de Wikimedia Commons, licencia libre).
      El móvil no deja que una app suene sola sin que la persona toque algo, así que intenta sonar al abrir
      y, si el móvil no lo deja, suena con el primer toque en la pantalla. Solo una vez al día: después
@@ -38,40 +38,40 @@ function pintaBandera(F,nuevo){const x=F.getContext('2d');
   const ru=nuevo(128,128),rq=ru.getContext('2d'),im=rq.createImageData(128,128);let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
   for(let i=0;i<im.data.length;i+=4){const v=rnd()<.5?0:255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=Math.round(rnd()*14);}rq.putImageData(im,0,0);
   x.fillStyle=x.createPattern(ru,'repeat');x.fillRect(0,0,FW,FH);
-  const cx=FW/2,cy=FH/2+4,w=380,h=466;
-  function forma(ins){const x0=cx-w/2+ins,x1=cx+w/2-ins,y0=cy-h/2+ins,r=(x1-x0)/2,yb=cy+h/2-ins-r,P=[];
-    const seg=(a,b,n)=>{for(let i=0;i<n;i++)P.push([a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n]);};
-    seg([x0,y0],[x1,y0],60);seg([x1,y0],[x1,yb],60);for(let i=0;i<=80;i++){const t=i/80*Math.PI;P.push([cx+r*Math.cos(t),yb+r*Math.sin(t)]);}
-    seg([x0,yb],[x0,y0],60);P.push([x0,y0]);return {P,x0,x1,y0,r,yb};}
-  const camino=P=>{x.beginPath();P.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.closePath();};
-  // escudo: campo rojo algo más oscuro, sombra suave y borde de oro
-  const S=forma(0);x.save();x.shadowColor='rgba(0,0,0,.35)';x.shadowBlur=14;x.shadowOffsetY=4;camino(S.P);x.fillStyle='#b80f17';x.fill();x.restore();
-  const gs=x.createRadialGradient(cx-60,cy-90,20,cx,cy,h*.7);gs.addColorStop(0,'rgba(255,255,255,.10)');gs.addColorStop(1,'rgba(0,0,0,.12)');camino(S.P);x.fillStyle=gs;x.fill();
-  const oro=(a,b)=>{const g=x.createLinearGradient(a[0],a[1],b[0],b[1]);g.addColorStop(0,'#fff4b8');g.addColorStop(.35,'#f2c63a');g.addColorStop(.7,'#c8941a');g.addColorStop(1,'#7a5508');return g;};
-  camino(S.P);x.lineWidth=11;x.strokeStyle='#6b4a06';x.stroke();x.lineWidth=7;x.strokeStyle=oro([cx-w/2,cy-h/2],[cx+w/2,cy+h/2]);x.stroke();
-  // eslabones: uno de frente (anillo) y otro de canto, con luz arriba a la izquierda y sombra debajo
-  function eslabon(px,py,a,L,canto){x.save();x.translate(px,py);x.rotate(a);
-    x.save();x.translate(1.5,2.5);x.beginPath();canto?x.ellipse(0,0,L*.5,L*.12,0,0,7):x.ellipse(0,0,L*.53,L*.31,0,0,7);x.lineWidth=canto?3:L*.2;x.strokeStyle='rgba(0,0,0,.35)';canto?(x.fillStyle='rgba(0,0,0,.35)',x.fill()):x.stroke();x.restore();
-    const g=x.createLinearGradient(0,-L*.35,0,L*.35);g.addColorStop(0,'#fff6c4');g.addColorStop(.3,'#f4c83c');g.addColorStop(.65,'#c38f16');g.addColorStop(1,'#6e4c06');
-    x.beginPath();
-    if(canto){x.ellipse(0,0,L*.5,L*.12,0,0,7);x.fillStyle=g;x.fill();x.lineWidth=1.2;x.strokeStyle='#5a3d04';x.stroke();}
-    else{x.ellipse(0,0,L*.52,L*.3,0,0,7);x.lineWidth=L*.2+2;x.strokeStyle='#5a3d04';x.stroke();x.lineWidth=L*.2;x.strokeStyle=g;x.stroke();
-      x.beginPath();x.ellipse(0,-L*.02,L*.42,L*.22,0,Math.PI*1.1,Math.PI*1.7);x.lineWidth=1.6;x.strokeStyle='rgba(255,255,240,.85)';x.stroke();}
+  // cadenas por toda la bandera (como la del Reino): orla junto al borde, cruz y aspa hasta la esmeralda del centro
+  const cx=FW/2,cy=FH/2,m=FH*.075,x0=m,x1=FW-m,y0=m,y1=FH-m,c=[cx,cy];
+  const oro=(a,b)=>{const g=x.createLinearGradient(a[0],a[1],b[0],b[1]);g.addColorStop(0,'#fff6b0');g.addColorStop(.4,'#f7d81c');g.addColorStop(.75,'#e0b40c');g.addColorStop(1,'#9a7300');return g;};
+  const GOLD='#f4d41a',OSC='#6e5200';
+  function anillo(px,py,r,gr){x.save();x.beginPath();x.arc(px+1.5,py+2.5,r,0,7);x.lineWidth=gr+3;x.strokeStyle='rgba(0,0,0,.3)';x.stroke();
+    x.beginPath();x.arc(px,py,r,0,7);x.lineWidth=gr+3;x.strokeStyle=OSC;x.stroke();x.lineWidth=gr;x.strokeStyle=oro([px-r,py-r],[px+r,py+r]);x.stroke();
+    x.beginPath();x.arc(px,py,r,Math.PI*1.05,Math.PI*1.45);x.lineWidth=1.5;x.strokeStyle='rgba(255,255,230,.9)';x.stroke();x.restore();}
+  function eslabon(px,py,a,L){x.save();x.translate(px,py);x.rotate(a);const rx=L/2,ry=L*.1;
+    // eslabón largo y estrecho con los extremos en gancho
+    const forma=()=>{x.beginPath();x.moveTo(-rx+ry,-ry);x.lineTo(rx-ry,-ry);x.arc(rx-ry,0,ry,-Math.PI/2,Math.PI/2);x.lineTo(-rx+ry,ry);x.arc(-rx+ry,0,ry,Math.PI/2,Math.PI*1.5);};
+    x.save();x.translate(1.5,2.5);forma();x.lineWidth=8;x.strokeStyle='rgba(0,0,0,.28)';x.stroke();x.restore();
+    forma();x.lineWidth=11;x.strokeStyle=OSC;x.stroke();x.lineWidth=7.5;x.strokeStyle=oro([0,-ry],[0,ry]);x.stroke();
+    x.beginPath();x.moveTo(-rx+ry*1.2,-ry);x.lineTo(rx-ry*1.2,-ry);x.lineWidth=1.3;x.strokeStyle='rgba(255,255,225,.85)';x.stroke();
     x.restore();}
-  function cadena(P,L){let resto=0,n=0;for(let i=1;i<P.length;i++){const [ax,ay]=P[i-1],[bx,by]=P[i],d=Math.hypot(bx-ax,by-ay);if(!d)continue;
-      const ang=Math.atan2(by-ay,bx-ax);let t=resto;while(t<d){eslabon(ax+(bx-ax)*t/d,ay+(by-ay)*t/d,ang,L,n++%2);t+=L*.74;}resto=t-d;}}
-  const L=27,O=forma(24);cadena(O.P,L);
-  const c=[cx,cy-16],ins=forma(42),fin=[[cx,ins.y0],[cx,ins.yb+ins.r],[ins.x0,c[1]],[ins.x1,c[1]],[ins.x0+5,ins.y0+5],[ins.x1-5,ins.y0+5],
-    [cx+ins.r*Math.cos(Math.PI*.78),ins.yb+ins.r*Math.sin(Math.PI*.78)],[cx+ins.r*Math.cos(Math.PI*.22),ins.yb+ins.r*Math.sin(Math.PI*.22)]];
-  fin.forEach(f=>{const a=Math.atan2(f[1]-c[1],f[0]-c[0]),r0=34;cadena([[c[0]+r0*Math.cos(a),c[1]+r0*Math.sin(a)],f],L);});
-  // esmeralda tallada en un engaste de oro
-  const R=30;x.save();x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=8;x.shadowOffsetY=3;x.beginPath();x.arc(c[0],c[1],R+7,0,7);x.fillStyle=oro([c[0]-R,c[1]-R],[c[0]+R,c[1]+R]);x.fill();x.restore();
-  x.beginPath();x.arc(c[0],c[1],R+7,0,7);x.lineWidth=2;x.strokeStyle='#5a3d04';x.stroke();
-  const ge=x.createRadialGradient(c[0]-9,c[1]-10,3,c[0],c[1],R);ge.addColorStop(0,'#c8ffd8');ge.addColorStop(.35,'#2fbf5f');ge.addColorStop(.8,'#0c6b2c');ge.addColorStop(1,'#053d18');
+  // una cadena entre dos puntos: eslabones largos unidos por argollas pequeñas, ajustada para que encaje justa
+  function cadena(A,B,ini,fin){const d=Math.hypot(B[0]-A[0],B[1]-A[1])-ini-fin,ang=Math.atan2(B[1]-A[1],B[0]-A[0]),ux=Math.cos(ang),uy=Math.sin(ang);
+    const n=Math.max(1,Math.round(d/86)),U=d/n,ar=7.5;
+    for(let k=0;k<n;k++){const m0=ini+U*k,mc=m0+U/2;
+      eslabon(A[0]+ux*mc,A[1]+uy*mc,ang,U-ar*1.3);
+      if(k>0)anillo(A[0]+ux*m0,A[1]+uy*m0,ar,4);}}
+  const R1=21;   // argollas grandes de las esquinas y de los cruces de la orla
+  const esq=[[x0,y0],[cx,y0],[x1,y0],[x1,cy],[x1,y1],[cx,y1],[x0,y1],[x0,cy]];
+  for(let i=0;i<8;i++){const A=esq[i],B=esq[(i+1)%8];cadena(A,B,R1+4,R1+4);}
+  const RE=48;esq.forEach(P=>cadena(c,P,RE+6,R1+4));
+  esq.forEach(P=>anillo(P[0],P[1],R1,6));
+  // esmeralda tallada en su engaste, rodeada de una argolla
+  const R=34;anillo(c[0],c[1],RE,7);
+  x.save();x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=8;x.shadowOffsetY=3;x.beginPath();x.arc(c[0],c[1],R+7,0,7);x.fillStyle=oro([c[0]-R,c[1]-R],[c[0]+R,c[1]+R]);x.fill();x.restore();
+  x.beginPath();x.arc(c[0],c[1],R+7,0,7);x.lineWidth=2;x.strokeStyle=OSC;x.stroke();
+  const ge=x.createRadialGradient(c[0]-10,c[1]-11,3,c[0],c[1],R);ge.addColorStop(0,'#c8ffd8');ge.addColorStop(.35,'#2fbf5f');ge.addColorStop(.8,'#0c6b2c');ge.addColorStop(1,'#053d18');
   const oct=r=>{x.beginPath();for(let i=0;i<8;i++){const a=Math.PI/8+i*Math.PI/4;x.lineTo(c[0]+r*Math.cos(a),c[1]+r*Math.sin(a));}x.closePath();};
   oct(R);x.fillStyle='#138a3c';x.fill();oct(R);x.fillStyle=ge;x.fill();oct(R*.55);x.fillStyle='rgba(120,255,160,.25)';x.fill();x.lineWidth=1.2;x.strokeStyle='rgba(220,255,230,.6)';x.stroke();
   for(let i=0;i<8;i++){const a=Math.PI/8+i*Math.PI/4;x.beginPath();x.moveTo(c[0]+R*.55*Math.cos(a),c[1]+R*.55*Math.sin(a));x.lineTo(c[0]+R*Math.cos(a),c[1]+R*Math.sin(a));x.strokeStyle='rgba(0,40,10,.35)';x.stroke();}
-  x.beginPath();x.ellipse(c[0]-9,c[1]-11,7,4,-.6,0,7);x.fillStyle='rgba(255,255,255,.8)';x.fill();
+  x.beginPath();x.ellipse(c[0]-10,c[1]-12,8,4.5,-.6,0,7);x.fillStyle='rgba(255,255,255,.8)';x.fill();
 }
 pintaBandera(F,(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;});
 
