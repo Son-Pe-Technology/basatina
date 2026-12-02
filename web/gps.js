@@ -210,6 +210,7 @@ svSec('gps',`<div class="noFB">
 </div>
 <div class="card" id="gpsRuta" style="display:none"><b>🛣️ La ruta más rápida</b>
  <div class="gpsRes" id="gpsRes"></div>
+ <div id="gpsPerfil"></div>
  <canvas id="gpsMap" class="amMap" style="height:300px"></canvas>
  <button class="gpsBig gris" id="gpsSat" type="button" style="margin-top:6px"></button>
  <div id="gpsAvisos"></div>
@@ -289,6 +290,7 @@ function limpia(n){const T=(Array.isArray(n)?n:[n]).flatMap(x=>String(x||'').spl
   return c;}
 async function deCasa(base,desde,hasta){
   const q={locations:[{lat:desde[0],lon:desde[1]},{lat:hasta[0],lon:hasta[1]}],costing:VC[MODO],units:'kilometers',language:'es-ES',directions_options:{units:'kilometers',language:'es-ES'}};
+  if(MODO!=='coche')q.elevation_interval=30;   // ⛰️ andando y en bici: alturas cada 30 m para el perfil y el desnivel (2 dic. 2026)
   const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),9000);   // si la Raspberry no contesta en 9 s, a HeiGIT
   let j;try{j=await pide(base+'/route',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(q),signal:ctl&&ctl.signal},base+'/route?json='+encodeURIComponent(JSON.stringify(q)));}
   finally{clearTimeout(t);}
@@ -297,6 +299,7 @@ async function deCasa(base,desde,hasta){
   const S=(L.maneuvers||[]).map(m=>({tipo:VT[m.type]!=null?VT[m.type]:6,nom:limpia(m.street_names&&m.street_names.length?m.street_names:(m.begin_street_names||[])),sal:m.roundabout_exit_count,i:m.begin_shape_index||0,d:(m.length||0)*1000,cartel:cartel(m.sign)}));
   S.forEach(s=>s.at=C[Math.min(s.i,C.length-1)]);
   const sm=j.trip.summary||{},r={P,C,S,km:sm.length?sm.length*1000:C[C.length-1],seg:sm.time||0,de:'casa',L:[]};
+  const el=(L.elevation||[]).filter(v=>typeof v==='number'&&isFinite(v));if(el.length>2&&el.some(v=>v!==0))r.alt=el;
   if(MODO==='coche')carriles(base,q,r);   // los carriles llegan aparte y sin hacer esperar (si no llegan, solo sale el cartel)
   return r;}
 
@@ -399,16 +402,34 @@ async function avisos(Rt){const A=[];
       A.push(['#e3f2fd',`❄️ <b>${X(v.car)}</b>${v.mun&&v.mun.length?' ('+X(v.mun.join(', '))+')':''}: ${/Chains/.test(c)?'cadenas o neumáticos de invierno':/snow/i.test(c)?'nieve en la calzada':'tiempo adverso'}. Mira «Tiempo en carretera».`]);}});}catch(e){}
   return A;}
 
-async function calcula(){if(!DEST)return;const res=$('gpsRes');$('gpsRuta').style.display='';$('gpsAvisos').innerHTML='';$('gpsGo').disabled=true;R=null;
+async function calcula(){if(!DEST)return;const res=$('gpsRes');$('gpsRuta').style.display='';$('gpsAvisos').innerHTML='';$('gpsGo').disabled=true;R=null;if($('gpsPerfil'))$('gpsPerfil').innerHTML='';
   const nota=t=>res.innerHTML=`<div class="note" style="grid-column:1/-1">${t}</div>`;
   $('gpsDest').innerHTML=`<div class="note">Destino: <b>${X(DEST.n)}</b>${DEST.sub?' · '+X(DEST.sub):''}</div>`;nota('⏳ Calculando la ruta…');
   if(!(await clave())&&!(await casa()))return nota('🔑 Falta la <b>clave de rutas</b>. Un administrador la pone en ⭐ Panel de administración → Claves de servicios → «Rutas del GPS». Mientras, puedes abrirla en Google Maps.');
   try{await posicion();}catch(e){return nota('📍 '+X(e.message)+'. Activa la ubicación y vuelve a elegir el destino.');}
   try{R=await pideRuta(POS,DEST.pt);}catch(e){return nota('❌ No he podido calcular la ruta ('+X(e.message)+').');}
   res.innerHTML=`<div><b>${fKm(R.km)}</b><span>distancia</span></div><div><b>${fMin(R.seg)}</b><span>${MODOS[MODO][2]}</span></div><div><b>${fHora(R.seg)}</b><span>llegada</span></div>`;
+  perfil(R);
   $('gpsGo').disabled=false;dibuja();
   const A=await avisos(R);$('gpsAvisos').innerHTML=A.map(([c,t])=>`<div class="gpsAv" style="background:${c}">${t}</div>`).join('')||`<div class="gpsAv" style="background:#e8f5e9">✅ ${MODO==='coche'?'Ni radares fijos ni nieve':'Sin nieve ni cortes conocidos'} en esta ruta.</div>`;
   if(MAP)MAP.draw();}
+
+/* ⛰️ DESNIVEL Y PERFIL (2 dic. 2026, Pedro: «adelante con todas»). Andando y en bici, el servidor de casa
+   (Valhalla con alturas del terreno) da la altura cada 30 m de la ruta. Con eso se calcula cuánto se sube y
+   se baja y se dibuja el perfil. Las subidas y bajadas de menos de 3 m no se cuentan (son ruido del modelo
+   del terreno). Si la ruta viene de la reserva (HeiGIT) o en coche, no sale nada. */
+function perfil(r){const box=$('gpsPerfil');if(!box)return;const A=r&&r.alt;if(!A||A.length<3){box.innerHTML='';return;}
+  let sube=0,baja=0,ref=A[0];A.forEach(v=>{const d=v-ref;if(d>=3){sube+=d;ref=v;}else if(d<=-3){baja-=d;ref=v;}});
+  const mx=Math.max(...A),mn=Math.min(...A);
+  box.innerHTML=`<div class="gpsRes"><div><b>↗ ${Math.round(sube)} m</b><span>subida</span></div><div><b>↘ ${Math.round(baja)} m</b><span>bajada</span></div><div><b>${Math.round(mx)} m</b><span>altura máx.</span></div></div><canvas id="gpsPerfilC" style="width:100%;height:90px;display:block;margin-bottom:6px"></canvas>`;
+  const c=$('gpsPerfilC'),dp=window.devicePixelRatio||1,W=c.clientWidth||300,H=90;c.width=W*dp;c.height=H*dp;
+  const x=c.getContext('2d');x.scale(dp,dp);const lo=mn-(mx-mn)*.1-1,hi=mx+(mx-mn)*.1+1,
+    px=i=>i/(A.length-1)*W,py=v=>H-14-(v-lo)/(hi-lo)*(H-20);
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(46,125,50,.55)');g.addColorStop(1,'rgba(46,125,50,.08)');
+  x.beginPath();x.moveTo(0,H-14);A.forEach((v,i)=>x.lineTo(px(i),py(v)));x.lineTo(W,H-14);x.closePath();x.fillStyle=g;x.fill();
+  x.beginPath();A.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(0,py(v)));x.strokeStyle='#2e7d32';x.lineWidth=2;x.stroke();
+  x.fillStyle='#555';x.font='11px system-ui';x.textAlign='left';x.fillText(Math.round(mn)+' m',2,H-2);
+  x.textAlign='right';x.fillText(fKm(r.km),W-2,H-2);}
 
 /* ---------- mapas ---------- */
 function pintaRuta(x,P,hecho){if(!R)return;const L=R.P;x.lineCap='round';x.lineJoin='round';
