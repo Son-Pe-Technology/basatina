@@ -1,5 +1,5 @@
 {
- "version": 742,
+ "version": 743,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -34,6 +34,7 @@
   "cuenta.js": "4d9bc83347b90084db617fda039825a6ca296554",
   "curiosas.js": "7291e3870bd25337b93b2f079825a2ca2c8302cc",
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
+  "dia-navarra.js": "464a36952f7a03a3e0398b8bdf200e3dfafcc221",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "empleo-desap.js": "a7597bc2fee5c359f985ad9822f727708f63fed4",
   "energia.js": "d6a9e56505374337287ff654222b71fd87e7db23",
@@ -239,7 +240,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "a4d75ef863cbcc01ca77e613995e382dcf152d60",
+  "index.html": "15b8cd5a326a66e0c3c77333e4a01a7c00ae5721",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
