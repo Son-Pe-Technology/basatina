@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "93ccec0d4169",
+   "pub": "2026-12-02T17:59Z",
+   "titulo": "Tres heridos en un choque en la carretera NA-160 de Tudela",
+   "texto": "Un accidente de tráfico en la zona de Tudela ha dejado tres personas lesionadas este miércoles. La Policía Foral investiga lo sucedido en el kilómetro 8,3 de la vía que conecta Tudela y Fitero. El aviso llegó a SOS Navarra 112 poco después de las 14:14 horas, momento en el que se desplazaron bomberos, ambulancia y agentes al lugar. Los tres afectados fueron trasladados al Hospital Reina Sofía de Tudela con distintas lesiones internas y contusiones.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/tres-heridos-tras-chocar-dos-vehiculos-en-la-carretera-na-160-en-tudela/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/tres-personas-heridas-colision-dos-vehiculos-tudela-844563-22.html"
+    }
+   ]
+  },
+  {
    "id": "171cfddf351f",
    "pub": "2026-12-02T17:59Z",
    "titulo": "Choque entre tren y camión en Zaragoza: muere conductora tudelana",
@@ -746,29 +764,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/29/asi-clasificacion-empate-osasuna-valencia-844191-32.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "0ecf4a852ee8",
-   "pub": "2026-11-29T18:51Z",
-   "titulo": "La Policía Foral recomienda tres ajustes de privacidad en WhatsApp",
-   "texto": "La Policía Foral de Navarra ha emitido este domingo recomendaciones para proteger la privacidad en WhatsApp ante dudas sobre rastreo de ubicación. El cuerpo aclaró que la dirección IP de un móvil solo revela una localización regional aproximada, no la ubicación exacta del usuario. Para mayor seguridad, aconseja mantener actualizados el sistema operativo y la aplicación, activar la protección de IP en las llamadas y desactivar las vistas previas de enlaces. Según la Policía Foral, estas medidas básicas ofrecen protección suficiente para usar la mensajería sin riesgos.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/la-policia-foral-tranquiliza-sobre-el-rastreo-por-ip-y-recomienda-tres-ajustes-de-privacidad-en-whatsapp/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/alerta-sobre-privacidad-whatsapp-tres-ajustes-esenciales-da-policia-protegido-20261129_3484420.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/policia-foral-manda-mensaje-tranquilidad-dudas-privacidad-suscitado-ultima-version-whatsapp-844187-15.html"
     }
    ],
    "auto": true
