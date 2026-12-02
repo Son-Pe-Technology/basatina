@@ -3,7 +3,8 @@
    Solo el 3 de diciembre (hora del móvil), arriba del todo en la portada:
    - La bandera de Navarra ondeando (dibujada aquí, sin imágenes de fuera): fondo rojo y el escudo de las
      cadenas por toda la tela (como la bandera del Reino de Navarra) con la esmeralda en el centro, SIN corona.
-   - El Himno de Navarra (Himno de las Cortes, versión instrumental de Wikimedia Commons, licencia libre).
+   - El Himno de Navarra, versión coral «Himno de Navarra Coral.wav» de Gmendii (Wikimedia Commons, CC BY-SA 4.0),
+     guardado en el servidor de casa como /radar/himno.ogg; si no está, se coge el original de Wikimedia.
      El móvil no deja que una app suene sola sin que la persona toque algo, así que intenta sonar al abrir
      y, si el móvil no lo deja, suena con el primer toque en la pantalla. Solo una vez al día: después
      se pone y se quita con el botón 🔊 de la bandera.
@@ -113,7 +114,7 @@ function dibuja(x,W,H,t,F,quieto,nuevo,px){PX=px||1;
 const caja=document.createElement('div');caja.className='dnCaja';
 caja.innerHTML=`<canvas id="dnCv"></canvas><button class="dnSon" id="dnSon" type="button" aria-label="Himno de Navarra">🔊</button>
   <div class="dnTxt"><b>Zorionak, Nafarroa! · ¡Feliz Día de Navarra!</b><small>3 de diciembre · Nafarroaren Eguna</small>
-  <div class="dnCred">Himno de las Cortes (versión instrumental) · Wikimedia Commons</div></div>`;
+  <div class="dnCred">Himno de Navarra (versión coral) · Gmendii · CC BY-SA 4.0 · Wikimedia Commons</div></div>`;
 sec.insertBefore(caja,sec.firstChild);
 const cv=document.getElementById('dnCv');
 
@@ -128,8 +129,7 @@ requestAnimationFrame(pinta);
 window.addEventListener('resize',()=>{if(quieto){ult=0;requestAnimationFrame(pinta);}});
 
 /* ---------- el himno ---------- */
-const FUENTES=['https://upload.wikimedia.org/wikipedia/commons/1/13/Navarra_%28instrumental%29.ogg',
-  'https://commons.wikimedia.org/wiki/Special:FilePath/Navarra_%28instrumental%29.ogg'];
+const FUENTES=['https://upload.wikimedia.org/wikipedia/commons/0/04/Himno_de_Navarra_Coral.wav'];
 const au=new Audio();au.preload='auto';let fi=0;au.src=FUENTES[0];
 // primero el que está guardado en el servidor de casa (rutas_casa/radar/himno.ogg); si no, el de Wikimedia
 (async()=>{try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';
