@@ -1,6 +1,128 @@
 {
  "items": [
   {
+   "id": "661720ae42d9",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "La Reina Letizia homenajea al guionista Rafael Azcona en Tudela",
+   "texto": "La Reina Letizia participó ayer en Tudela en un acto dedicado al guionista Rafael Azcona, enmarcado en el ciclo 'Nuestros Clásicos' del Festival de Cine Ópera Prima. Durante el evento se proyectó 'El verdugo', film dirigido por Luis García Berlanga basado en un guion de Azcona, ante alumnado de centros educativos tudelanos. María Hervás moderó la ceremonia, en la que Juan Echanove recibió una placa conmemorativa en reconocimiento a su trayectoria junto al guionista. Completaron el acto el actor Jorge Sanz, la consejera de Cultura Rebeca Esnaola, el alcalde Alejandro Toquero y otras autoridades. Es la sexta ocasión en que la Reina asiste a esta iniciativa, que comenzó en 2021 para acercar clásicos del cine español a nuevas generaciones.",
+   "pueblo": "Tudela",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-reina-letizia-rinde-homenaje-en-tudela-a-rafael-azcona-con-la-proyeccion-de-el-verdugo/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-reina-letizia-participa-300-estudiantes-homenaje-guionista-rafael-azcona-tudela-20261202134717.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/reina-letizia-encuentra-tudela-presidir-homenaje-rafael-azcona-844530-22.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "09ddcb333251",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "La UNESCO reconoce la jota como Patrimonio Cultural Inmaterial",
+   "texto": "La jota ha sido incluida en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad, según la UNESCO. El Gobierno de Navarra celebrará este reconocimiento con un acto en el Palacio de Navarra. La decisión coincide con la constitución reciente de la Mesa de la Jota para impulsar su protección y difusión. Esta manifestación cultural del siglo XVIII se caracteriza por un ritmo ternario, coplas de ocho sílabas e instrumentos como guitarra, castañuelas y dulzainas, interpretada por hombres y mujeres de todas las edades.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/noticias/jota-navarra-celebra-declaracion-patrimonio-humanidad-unesco-declaracion-no-punto-final-impulso-proteger-evolucionar-mejorar-jota-20261202_3486693.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-unesco-reconoce-a-la-jota-como-patrimonio-cultural-inmaterial/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "fbf0f0a72895",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "Diez ganaderías confirmadas para la Feria del Toro de Pamplona 2027",
+   "texto": "La Casa de Misericordia ha anunciado las ganaderías que participarán en los Sanfermines de julio de 2027. Regresan Santiago Domecq Bohórquez (octava vez) y Núñez del Cuvillo (decimocuarta participación), junto a Jandilla, ganadora del premio a mejor ganadería en 2026, y La Palmosilla, que presentará dos toros premiados ese año. Completan el cartel José Escolar, Miura, Cebada Gago y Victoriano del Río en corridas a pie; El Capea-Carmen Lorenzo en rejones, y la navarra Pincha en novillada.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-san-fermin/santiago-domecq-y-nunez-del-cuvillo-regresan-a-la-feria-del-toro-de-pamplona-en-los-sanfermines-2027/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/02/domeqc-bohorquez-y-nunez-del-cuvillo-novedades-en-la-feria-del-toro-de-pamplona-de-2027-radio-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/02/son-ganaderias-confirmadas-feria-toro-san-fermin-2027-844549-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "6a1d11287f36",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "IRUHBI Pilota disputa mañana la semifinal de remonte en el frontón Labrit",
+   "texto": "El campeonato de remonte del proyecto IRUHBI Pilota alcanza su fase decisiva este jueves, 3 de diciembre, con la primera semifinal en el frontón Labrit a las 11:30 horas. Los enfrentamientos serán entre Ezkurra III-Mitxeo contra Zelaieta-Ion en horario matinal, que coincide con el Día de Navarra. La segunda semifinal se jugará el 10 de diciembre entre Uterga-Leatxe y Oses-Otano. Diecisiete remontistas de alto nivel han participado en las fases previas. El campeonato cierra con el partido por el tercer puesto el 17 de diciembre y la final el 20 de diciembre por la mañana.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-campeonato-de-remonte-organizado-en-el-marco-del-proyecto-iruhbi-entra-este-jueves-en-su-recta-final-con-la/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-campeonato-de-remonte-organizado-en-el-marco-del-proyecto-iruhbi-entra-este"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "44b4a6a48dfd",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "Pamplona coloca 15 señales de zona inundable en accesos a parques del Arga",
+   "texto": "El Ayuntamiento ha instalado quince señales de alerta en los accesos peatonales a la Magdalena, parques de Aranzadi y del Runa, y zona de Kosterapea. La iniciativa forma parte del Plan Municipal de Inundaciones y busca informar a vecinos y visitantes sobre el riesgo de crecida del río Arga en estas áreas de paseo habitual. Cuatro señales se han colocado en la Magdalena y otras cuatro en Aranzadi; el resto se distribuyen en Runa y Kosterapea. Las nuevas señales complementan las alertas por SMS y carteles existentes en aparcamientos, enfocándose ahora en recorridos peatonales.",
+   "pueblo": "Pamplona",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-instala-quince-senales-de-zona-inundable-en-los-accesos-peatonales-a-la-magdalena-y-a-los-parques-del-arga/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-refuerza-la-senaletica-de-zona-inundable-en-los"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "5978231b76c9",
+   "pub": "2026-12-02T14:08Z",
+   "titulo": "Iruña Ekintzaile cierra su edición 2026 con 170 participantes y apoyo a comercios",
+   "texto": "El programa Iruña Ekintzaile - Pamplona Emprende ha concluido este martes su edición anual con la participación de más de 170 personas. Organizado por el Ayuntamiento de Pamplona y CEIN, ha brindado asesoramiento personalizado a 46 negocios activos de la ciudad e impartido 12 sesiones formativas gratuitas sobre gestión económica, marketing digital y relevo generacional. El encuentro de clausura en el hotel Tres Reyes incluyó una ponencia de Sonia Romero sobre el valor del comercio local para la economía de proximidad. El programa también dedicó especial atención al relevo generacional con un taller dirigido tanto a propietarios que plantean transmitir su negocio como a personas interesadas en asumir actividades comerciales existentes.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/mas-de-170-personas-participan-en-iruna-ekintzaile-el-programa-de-pamplona-para-reforzar-el-comercio-local/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/mas-de-170-personas-participan-este-ano-en-el-programa-iruna-ekintzaile"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "a7d7ac11db19",
    "pub": "2026-12-02T11:14Z",
    "titulo": "El Choko de Remigio logra su primera estrella Michelin en Tudela",
@@ -669,119 +791,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "ad6b07f0ad58",
-   "pub": "2026-11-29T07:08Z",
-   "titulo": "Estella celebra el III Día del Cordero con actos sobre ganadería y gastronomía",
-   "texto": "La localidad acogió el sábado 28 de noviembre una jornada dedicada a la IGP Cordero de Navarra en el marco de las Ferias de San Andrés. El programa incluyó rutas guiadas sobre el trabajo de los pastores, exhibiciones de ganado, coloquios sobre la evolución del oficio y mesas redondas con cocineros que abordaron tradición gastronómica y nuevas recetas. Se sirvieron más de 900 raciones de guiso de cordero a dos euros, cuyos beneficios fueron para la Kinta del '98 de Estella. El evento buscó fortalecer la conexión entre el producto, sus productores y los consumidores.",
-   "pueblo": "Estella",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/el-iii-dia-del-cordero-de-navarra-refuerza-en-estella-el-vinculo-entre-gastronomia-y-origen/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-iii-dia-cordero-navarra-reconoce-estella-labor-pastores-20261128183234.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "632e063abd97",
-   "pub": "2026-11-28T22:02Z",
-   "titulo": "Navarra reúne a sus comunidades en Argentina para reforzar lazos",
-   "texto": "El XII Encuentro de Centros Navarros concluyó este fin de semana en Bolívar, provincia de Buenos Aires, con la participación de delegaciones de las cuatro asociaciones del país. Ana Ollo, vicepresidenta del Gobierno de Navarra, encabezó la cita institucional junto a representantes de los centros de Bolívar, Buenos Aires, Mendoza y Rosario. Argentina alberga al mayor número de navarros registrados en el extranjero: 9.614 personas, según datos de 2025. El encuentro, que se desarrolla cada cuatro años alternando sedes, incluyó actos de homenaje a los fundadores del centro bolivarense, celebrado en 1954, así como actividades culturales con música, danza y expresiones tradicionales navarras y criollas.",
-   "pueblo": "Bolívar (Argentina)",
-   "cat": "Navarros por el mundo",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/las-comunidades-navarras-de-argentina-celebran-su-xii-encuentro-plurianual-en-bolivar-con-la-presencia-de-ana-ollo/"
-    }
-   ]
-  },
-  {
-   "id": "700cdf72e5fc",
-   "pub": "2026-11-28T22:00Z",
-   "titulo": "Aritz Maestre explora la narrativa visual en las Jornadas de Videojuegos",
-   "texto": "Las VI Jornadas de Videojuegos y Creación Digital de Navarra acogen hoy en Baluarte una charla de Aritz Maestre, profesor de Creanavarra especializado en arte digital y modelado 3D. Su intervención abordará cómo construir mundos cinematográficos a través del diseño artístico y las herramientas digitales. Maestre combina su labor docente con proyectos profesionales en la creación de personajes y entornos digitales, coordinando además el área de Diseño y Desarrollo de Videojuegos del centro. Las jornadas, que se celebran hasta mañana, reúnen a profesionales e interesados en la industria del videojuego.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/negocios-al-dia/aritz-maestre-profesor-de-creanavarra-comparte-su-vision-sobre-la-creacion-de-mundos-cinematograficos-en-las-vi-jornadas-de-videojuegos-y-creacion-digital-de-navarra/"
-    }
-   ]
-  },
-  {
-   "id": "ed0f7a11beb1",
-   "pub": "2026-11-28T18:48Z",
-   "titulo": "Rescatan a una senderista lesionada en Lardilur",
-   "texto": "Una senderista sufrió un accidente en la zona de Lardilur, en Larraun, este sábado. El aviso llegó a las 12:44 horas. Los Bomberos de Alsasua, personal sanitario y una ambulancia se desplazaron al lugar para efectuar el rescate por tierra. La accidentada presenta una posible fractura de tobillo y ha sido trasladada al Hospital Universitario de Navarra con pronóstico reservado.",
-   "pueblo": "Larraun",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/rescatan-por-tierra-a-una-mujer-de-50-anos-herida-mientras-hacia-senderismo-en-lardilur-en-larraun/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-rescatada-senderista-lesionada-larraun-20261128163055.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "a84ca1e01f94",
-   "pub": "2026-11-28T15:46Z",
-   "titulo": "Evacuados 84 pasajeros de un tren detenido en Aldaba por olor a humo",
-   "texto": "Un tren con destino Vitoria se detuvo este sábado cerca de Aldaba, en la Cendea de Iza, tras detectarse olor a humo en su interior. Los 84 viajeros fueron desalojados y trasladados a la guardería de Zuasti mientras Bomberos inspeccionaba el convoy. Después de la revisión, los pasajeros continuaron su viaje en autobuses de Renfe. La circulación ferroviaria hacia Vitoria quedó interrumpida. Participaron en la operación Policía Foral, Guardia Civil y Bomberos de Navarra.",
-   "pueblo": "Aldaba",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/28/evacuados-84-pasajeros-tren-detenido-aldaba-844101-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/evacuados-84-viajeros-de-un-tren-detenido-en-aldaba-tras-detectarse-olor-a-humo-en-el-convoy/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-evacuados-84-pasajeros-tren-detenido-aldaba-20261128142909.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "77b2d49be415",
-   "pub": "2026-11-28T15:46Z",
-   "titulo": "Inmovilizado un camión dañado en la AP-15 en Castejón tras accidente en Francia",
-   "texto": "La Policía Foral inmovilizó el viernes por la noche un camión articulado en Castejón que circulaba por la AP-15 en condiciones peligrosas después de sufrir un accidente en Francia. Varios conductores alertaron al Centro de Mando y Coordinación de que el vehículo desprendía partes de la carrocería e invadía el carril contrario. Los agentes hallaron múltiples infracciones: conducción negligente, aristas cortantes con riesgo de desprendimiento, matrículas distintas en la cabeza tractora y el semirremolque, e ITV caducada. El vehículo quedó inmovilizado hasta su reparación y retirada segura.",
-   "pueblo": "Castejón",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/28/inmovilizado-camion-ap-15-desprendia-parte-carroceria-844100-22.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-policia-foral-inmoviliza-en-castejon-a-un-camionero-que-circulaba-por-la-ap-15-con-el-trailer-gravemente-danado-tras-un-accidente/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-inmovilizado-castejon-camion-circulaba-ap-15-gravemente-danado-accidente-20261128135224.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-02T11:14Z"
+ "t": "2026-12-02T14:08Z"
 }
