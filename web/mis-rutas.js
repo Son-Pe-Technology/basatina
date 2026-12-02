@@ -23,9 +23,14 @@ const fKm=m=>(m/1000).toFixed(m<10000?2:1).replace('.',',')+' km';
 const fH=h=>{const m=Math.round(h*60);return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0')+' min';};
 const ls={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}};
 async function casa(){try{return typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){return '';}}
+// pide a Valhalla: primero normal (POST); si el móvil lo corta (CORS), por el puente nativo de la app con GET ?json=…, como hace el GPS
 async function pide(url,datos,ms){const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),ms||15000);
   try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(datos),signal:ctl&&ctl.signal});
-    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error((j.error||'error '+r.status));return j;}finally{clearTimeout(t);}}
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error((j.error||'error '+r.status)),{http:1});return j;}
+  catch(e){if(e.http||!window.AndroidNet||typeof netGet!=='function')throw e;
+    const r=await netGet(url+'?json='+encodeURIComponent(JSON.stringify(datos)));let j=null;try{j=JSON.parse(r.body);}catch(x){}
+    if(!j||(r.code&&r.code>=400))throw new Error((j&&j.error)||('error '+r.code));return j;}
+  finally{clearTimeout(t);}}
 function poly6(t){let i=0,la=0,lo=0;const P=[];while(i<t.length){let b,r=0,s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);la+=r&1?~(r>>1):r>>1;
   r=0;s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);lo+=r&1?~(r>>1):r>>1;P.push([la/1e6,lo/1e6]);}return P;}
 const largo=L=>{let m=0;for(let i=1;i<L.length;i++)m+=dist(L[i-1],L[i]);return m;};
@@ -78,8 +83,8 @@ const DB={pts:[],modo:'pie',L:null,A:null,km:0,recta:false,n:0};
 async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}</b>
   <div class="note" style="margin:4px 0">${T('Toca el mapa para poner puntos: el camino se traza solo por sendas y pistas. Mueve el mapa con el dedo y amplía con dos dedos.')}</div>
   <div class="ruBtns" id="mrModo" style="margin:6px 0"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button></div>
-  <canvas id="mrMapa" class="amMap" style="height:360px"></canvas>
-  <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrDes">↶ ${T('Deshacer')}</button><button class="btn" id="mrCir">⟳ ${T('Volver al inicio')}</button></div>
+  <div class="ruBtns" style="margin-bottom:6px"><button class="btn" id="mrDes">↶ ${T('Deshacer')}</button><button class="btn" id="mrCir">⟳ ${T('Volver al inicio')}</button></div>
+  <canvas id="mrMapa" class="amMap" height="${Math.max(360,Math.round(innerHeight*.62))}" data-h="${Math.max(360,Math.round(innerHeight*.62))}" style="touch-action:none"></canvas>
   <div id="mrRes"></div><canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
   <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrGua">💾 ${T('Guardar en Mis salidas')}</button></div>
   <button class="btn" id="mrBor" style="width:100%;margin-top:6px">🗑️ ${T('Empezar de nuevo')}</button></div>`);
@@ -105,12 +110,12 @@ function traza(){clearTimeout(tTr);DB.L=null;DB.A=null;DB.km=largo(DB.pts);pinta
         costing_options:DB.modo==='bici'?{bicycle:{bicycle_type:'Mountain',use_roads:.2}}:{pedestrian:{use_tracks:1}},elevation_interval:20,units:'kilometers'});
       if(n!==DB.n)return;const legs=(j.trip&&j.trip.legs)||[];let L=[],A=[];
       legs.forEach(g=>{const p=poly6(g.shape||'');L=L.concat(L.length?p.slice(1):p);if(g.elevation)A=A.concat(A.length?g.elevation.slice(1):g.elevation);});
-      DB.L=L.length>1?L:null;DB.A=A.filter(v=>typeof v==='number').length>2?A:null;DB.km=DB.L?largo(DB.L):largo(DB.pts);DB.recta=!DB.L;}
-    catch(e){if(n!==DB.n)return;DB.recta=true;}
+      DB.L=L.length>1?L:null;DB.A=A.filter(v=>typeof v==='number').length>2?A:null;DB.km=DB.L?largo(DB.L):largo(DB.pts);DB.recta=!DB.L;DB.err='';}
+    catch(e){if(n!==DB.n)return;DB.recta=true;DB.err=String(e&&e.message||e).slice(0,120);}
     pinta();},400);}
 function pinta(){if(MAP)MAP.draw();const r=$('mrRes');if(!r)return;
   if(DB.pts.length<2){r.innerHTML=`<div class="note" style="margin-top:6px">${T('Pon al menos dos puntos.')}</div>`;perfil($('mrPerf'),null);return;}
-  r.innerHTML=resumen(DB.km,DB.A,DB.modo)+(DB.recta?`<div class="note">⚠️ ${T('Sin el servidor de rutas: va en línea recta entre los puntos y sin alturas.')}</div>`:'');
+  r.innerHTML=resumen(DB.km,DB.A,DB.modo)+(DB.recta?`<div class="note">⚠️ ${T('Sin el servidor de rutas: va en línea recta entre los puntos y sin alturas.')}${DB.err?' ('+DB.err.replace(/</g,'&lt;')+')':''}</div>`:'');
   perfil($('mrPerf'),DB.A,DB.km);}
 
 /* ---------- ⏺️ MIS SALIDAS (grabar) ---------- */
