@@ -16,7 +16,8 @@ DÓNDE CAE CADA PÍXEL: las imágenes son de 800 × 800 píxeles, un cuadrado de
 centrado en el radar. Los límites son los mismos con los que la app ya las pone en el mapa (index.html, EUSB).
 El radar ve unos 100 km a su alrededor: los pueblos más lejos (el extremo este de Navarra) quedan sin dato.
 
-QUÉ LLUVIA ES CADA COLOR: la API no da la leyenda. Se usa la escala de colores de los mapas de precipitación
+QUÉ LLUVIA ES CADA COLOR: la API no da la leyenda. Si calibra_radar.py ya ha aprendido algún color con los
+pluviómetros de AEMET (/datos/radar/calibracion/escala.json), se usa ese valor. Si no, Se usa la escala de colores de los mapas de precipitación
 de Euskalmet (0,1 · 0,2 · 0,3 · 0,4 · 0,5 · 1 · 1,5 · 2 … 10 mm, captura de Pedro del 2 dic. 2026), que
 coincide con los colores que salen en las imágenes del radar. Para cada tramo se usa el valor del medio.
 Los colores que no están en la tabla (lluvias más fuertes, aún no vistas) se estiman por su tono y se
@@ -132,8 +133,26 @@ def recientes(informe, ahora):
     return sorted(L, key=hora_de)
 
 
+ESCALA = "/datos/radar/calibracion/escala.json"   # la aprende calibra_radar.py con pluviómetros de AEMET
+
+
+def escala_aprendida():
+    """Sustituye en PALETA los colores que ya se han afinado con pluviómetros (si los hay)."""
+    try:
+        e = json.load(open(ESCALA, encoding="utf-8")).get("escala") or {}
+    except (OSError, ValueError):
+        return 0
+    for k, v in e.items():
+        try:
+            PALETA[tuple(int(x) for x in k.split(","))] = float(v)
+        except ValueError:
+            pass
+    return len(e)
+
+
 def main():
     from PIL import Image
+    afinados = escala_aprendida()
     ahora = datetime.datetime.now()
     hoy = ahora.date()
     P = [p for p in pueblos() if km((p[1], p[2]), CENTRO) <= ALCANCE_KM]
@@ -164,7 +183,7 @@ def main():
         out.append([n, la, lo, a, h, d])
     J = {"gen": int(time.time()), "t_int": t_int.strftime("%H:%M") if t_int else None,
          "t_acu": t_acu.strftime("%H:%M") if t_acu else None, "horas": len(horas),
-         "fuente": "Radar de Kapildui (© Euskalmet). Estimación del radar.", "p": out}
+         "fuente": "Radar de Kapildui (© Euskalmet). Estimación del radar.", "afinados": afinados, "p": out}
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     tmp = SALIDA + ".tmp"
     json.dump(J, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
