@@ -1,5 +1,5 @@
 {
- "version": 735,
+ "version": 736,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -239,7 +239,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "875bb5dfa5c7ee3896c765db47a4767a81515174",
+  "index.html": "64b5146c7442f650f324a5737298862fcfaf0d83",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -257,6 +257,7 @@
   "logo.png": "5a4acff3ebac8e7b2e2be74d99bf5a3652086fe3",
   "mapa-elevado.js": "9e3bae6222c198cdabbcd93a099f0634b4ade856",
   "mapa-estilo.js": "1fd27915209dcd2fb4d39399e0e1c3f2e7a4dfa5",
+  "mapas-off.js": "f2ed3830571fb98c31f3dfdab78aee239e0f18d8",
   "maplibre-gl.css": "7e27dfc94a21ae609f5bc4d533db4f60fc989dd8",
   "maplibre-gl.js": "243f9a9bb294d888617096f5caa9bc9e2788ba79",
   "mascotas.js": "05418208d94cc9fac739d4cef7f1fadd50fb8c3a",
