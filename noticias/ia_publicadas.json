@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "0357a50dac4e",
+   "pub": "2026-12-02T22:02Z",
+   "titulo": "Daniel Innerarity recibe la Medalla de Oro de Navarra",
+   "texto": "El filósofo Daniel Innerarity recibirá este jueves la Medalla de Oro de Navarra en una ceremonia presidida por María Chivite Navascués. El acto, que tendrá lugar a las 12:00 horas en el Patio Isabelino del Departamento de Cultura, Deporte y Turismo en Pamplona, forma parte de los actos de conmemoración del 3 de diciembre, festividad de la Comunidad Foral. Asistirán las principales autoridades de Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/en-directo-entrega-de-la-medalla-de-oro-de-navarra-al-filosofo-daniel-innerarity/"
+    }
+   ]
+  },
+  {
    "id": "57b61ff3aab5",
    "pub": "2026-12-02T22:01Z",
    "titulo": "Arrasate ve en la Copa del Rey un reto decisivo frente al Amorebieta",
@@ -744,25 +758,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/un-camionero-herido-en-una-colision-por-alcance-entre-dos-camiones-en-la-pa-30-a-la-altura-de-tajonar/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "f5b94f069875",
-   "pub": "2026-11-30T13:16Z",
-   "titulo": "Carpintero, elegido Toro Jugoso de San Fermín 2026",
-   "texto": "El toro Carpintero, de la ganadería José Escolar Gil, ha ganado el concurso Toro Jugoso organizado por la Sociedad Gastronómica Gazteluleku. El ejemplar de 610 kilos fue lidiado el 11 de julio por Antonio Ferrera. El fallo se conoció el domingo tras una cata en Pamplona en la que el cocinero Julen Bergantiños preparó carrilleras de toro al chocolate con eucalipto y boniato de ocho ganaderías. Es la segunda vez que la ganadería de Escolar Gil obtiene este premio: ya lo logró en 2016 con otro ejemplar.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/11/30/carpintero-ganaderia-jose-escolar-gil-gana-concurso-toro-jugoso-feria-san-fermin-2026-844280-109.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-san-fermin/el-toro-carpintero-de-escolar-gil-conquista-el-paladar-del-jurado-del-toro-jugoso-de-san-fermin-2026/"
     }
    ],
    "auto": true
