@@ -131,6 +131,9 @@ window.addEventListener('resize',()=>{if(quieto){ult=0;requestAnimationFrame(pin
 const FUENTES=['https://upload.wikimedia.org/wikipedia/commons/1/13/Navarra_%28instrumental%29.ogg',
   'https://commons.wikimedia.org/wiki/Special:FilePath/Navarra_%28instrumental%29.ogg'];
 const au=new Audio();au.preload='auto';let fi=0;au.src=FUENTES[0];
+// primero el que está guardado en el servidor de casa (rutas_casa/radar/himno.ogg); si no, el de Wikimedia
+(async()=>{try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';
+  if(b){FUENTES.unshift(b+'/radar/himno.ogg');fi=0;if(au.paused)au.src=FUENTES[0];}}catch(e){}})();
 au.addEventListener('error',()=>{if(++fi<FUENTES.length){au.src=FUENTES[fi];}});
 const bt=document.getElementById('dnSon'),pon=()=>bt.textContent=au.paused?'🔊':'⏸️';
 au.addEventListener('play',pon);au.addEventListener('pause',pon);au.addEventListener('ended',pon);
