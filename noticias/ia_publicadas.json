@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "a7d7ac11db19",
+   "pub": "2026-12-02T11:14Z",
+   "titulo": "El Choko de Remigio logra su primera estrella Michelin en Tudela",
+   "texto": "El restaurante tudelano El Choko de Remigio ha recibido su primera estrella Michelin, anunciado el martes en la ceremonia de Huesca. Los hermanos Luis y Juan Salcedo dirigen este espacio que apuesta por cocina basada en verduras de huerta navarra según sus ciclos naturales. La Guía Michelin ha destacado cómo el restaurante reinterpreta las hortalizas con técnica moderna, valorando productos como los tomates locales. El establecimiento acumula además un Sol Repsol y figura entre los ocho mejores gastronómicos de Navarra según la Guía Macarfi. Luis Salcedo fue elegido mejor chef de 2026 por InGastro y Diario de Navarra.",
+   "pueblo": "Tudela",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/el-choko-de-remigio-en-tudela-logra-su-primera-estrella-michelin-por-su-cocina-de-huerta/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/02/el-choko-de-remigio-consigue-su-primera-estrella-michelin-y-situa-a-tudela-en-el-mapa-de-la-alta-cocina-ser-tudela/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/01/choko-remigio-entra-olimpo-gastronomia-844461-109.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "76176e56db7f",
    "pub": "2026-12-01T22:42Z",
    "titulo": "Rescatados dos senderistas perdidos en la Higa de Monreal",
@@ -758,26 +781,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "80dee812155b",
-   "pub": "2026-11-28T12:57Z",
-   "titulo": "Policías navarros asisten a dos pasajeros con emergencias médicas en vuelo",
-   "texto": "Dos viajeros recibieron ayuda de tres integrantes de la Policía Nacional durante un vuelo hacia República Dominicana. Los agentes, que viajaban para ejecutar una orden de expulsión judicial, intervinieron cuando uno de los pasajeros sufrió un accidente en los servicios del avión y otro experimentó un desmayo. Ambas situaciones fueron controladas mediante técnicas de emergencia, permitiendo que el vuelo llegase a su destino sin retrasos. Al aterrizar, la tripulación y los pasajeros aplaudieron a los policías y se fotografiaron con ellos como recuerdo.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/28/tres-policias-navarra-viajan-republica-dominicana-expulsar-persona-acaban-aplausos-844094-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/tres-policias-nacionales-destinados-en-navarra-auxilian-a-dos-pasajeros-durante-un-vuelo-a-republica-dominicana/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-01T22:42Z"
+ "t": "2026-12-02T11:14Z"
 }
