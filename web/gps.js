@@ -217,6 +217,12 @@ svSec('gps',`<div class="noFB">
  <button class="gpsBig" id="gpsGo" type="button" disabled>▶️ Empezar</button>
  <button class="gpsBig gris" id="gpsGm" type="button">Abrir en Google Maps</button>
 </div>
+<div class="card" id="gpsIsoC"><b>⏱️ ¿Hasta dónde llego?</b>
+ <div class="note" style="margin:4px 0 6px">Desde donde estás y con el modo de arriba (coche, bici o a pie).</div>
+ <div class="gpsSeg" id="gpsIsoB"><button type="button" data-t="15">15 min</button><button type="button" data-t="30">30 min</button><button type="button" data-t="60">1 hora</button></div>
+ <div id="gpsIsoR"></div>
+ <canvas id="gpsIso" class="amMap" style="height:300px;display:none"></canvas>
+</div>
 <div class="card" id="gpsRec"></div>
 <div class="note">Rutas: © openrouteservice.org (HeiGIT) · mapa © OpenStreetMap · Protomaps · fondo © IGN. Radares y nieve: DGT. Sin tráfico en tiempo real. Conduce atento: las señales y los agentes mandan siempre sobre el GPS.</div>
 </div>`);
@@ -430,6 +436,42 @@ function perfil(r){const box=$('gpsPerfil');if(!box)return;const A=r&&r.alt;if(!
   x.beginPath();A.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(0,py(v)));x.strokeStyle='#2e7d32';x.lineWidth=2;x.stroke();
   x.fillStyle='#555';x.font='11px system-ui';x.textAlign='left';x.fillText(Math.round(mn)+' m',2,H-2);
   x.textAlign='right';x.fillText(fKm(r.km),W-2,H-2);}
+
+/* ⏱️ ¿HASTA DÓNDE LLEGO? — ISÓCRONAS (2 dic. 2026, Pedro: «adelante con todas»).
+   El servidor de casa (Valhalla) calcula la zona a la que se llega en X minutos desde tu posición, en coche,
+   en bici o a pie (el modo de arriba). Se dibujan dos anillos: la mitad del tiempo (oscuro) y el tiempo
+   entero (claro), y se cuentan los pueblos de Navarra que quedan dentro. Solo con el servidor de casa:
+   HeiGIT también sabe hacerlo, pero gasta cupo y no compensa. */
+let IMAP=null,ISO=null;
+const dentro=(pt,ring)=>{let c=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const [ai,oi]=ring[i],[aj,oj]=ring[j];
+  if(((oi>pt[1])!==(oj>pt[1]))&&(pt[0]<(aj-ai)*(pt[1]-oi)/(oj-oi)+ai))c=!c;}return c;};
+function anillos(f){const g=f&&f.geometry;if(!g)return [];const sw=r=>r.map(([lo,la])=>[la,lo]);
+  return g.type==='Polygon'?[sw(g.coordinates[0])]:g.type==='MultiPolygon'?g.coordinates.map(p=>sw(p[0])):[];}
+async function isocrona(t){const out=$('gpsIsoR'),cv=$('gpsIso');
+  $('gpsIsoB').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.t===t));
+  const msg=h=>{out.innerHTML=`<div class="note" style="margin-top:6px">${h}</div>`;};
+  const base=await casa();if(!base){cv.style.display='none';return msg('Esto solo funciona con el servidor de casa, y ahora no está configurado.');}
+  msg('⏳ Calculando…');
+  try{await posicion();}catch(e){cv.style.display='none';return msg('📍 '+X(e.message)+'. Activa la ubicación y vuelve a probar.');}
+  const q={locations:[{lat:POS[0],lon:POS[1]}],costing:VC[MODO],contours:[{time:Math.round(t/2)},{time:t}],polygons:true,denoise:.3,generalize:60};
+  const ctl=window.AbortController?new AbortController():null,tm=setTimeout(()=>ctl&&ctl.abort(),15000);
+  let j;try{j=await pide(base+'/isochrone',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(q),signal:ctl&&ctl.signal});}
+  catch(e){cv.style.display='none';return msg('❌ El servidor de casa no ha podido calcularlo ahora. Prueba dentro de un rato.');}finally{clearTimeout(tm);}
+  const F=(j&&j.features||[]).map(f=>({t:+(f.properties&&f.properties.contour)||0,R:anillos(f)})).filter(f=>f.R.length).sort((a,b)=>b.t-a.t);
+  if(!F.length){cv.style.display='none';return msg('No ha salido ninguna zona. ¿Estás fuera de Navarra y alrededores?');}
+  ISO={F,pos:POS.slice()};
+  cargaPueblos(()=>{const P=pueblos(),en=f=>P.filter(p=>f.R.some(r=>dentro(p.pt,r))),gran=en(F[0]),peq=F[1]?en(F[1]):[];
+    const cerca=gran.slice().sort((a,b)=>dist(a.pt,ISO.pos)-dist(b.pt,ISO.pos)).slice(0,12).map(p=>X(p.n));
+    out.innerHTML=`<div class="gpsRes"><div><b>${peq.length}</b><span>pueblos en ${Math.round(t/2)} min</span></div><div><b>${gran.length}</b><span>pueblos en ${t===60?'1 hora':t+' min'}</span></div><div><b>${MODOS[MODO][1].split(' ')[0]}</b><span>${MODOS[MODO][2]}</span></div></div>`+
+      (cerca.length?`<div class="note">Los más cercanos: ${cerca.join(', ')}${gran.length>12?'…':''}</div>`:'');
+    cv.style.display='';
+    if(!IMAP)IMAP=NavMap('gpsIso',(x,Pj)=>{if(!ISO)return;
+      ISO.F.forEach((f,k)=>{const [fc,lc]=k?['rgba(46,125,50,.38)','#1b5e20']:['rgba(102,187,106,.22)','#2e7d32'];
+        f.R.forEach(r=>{x.beginPath();r.forEach((q,i)=>{const [a,b]=Pj(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b);});x.closePath();x.fillStyle=fc;x.fill();x.strokeStyle=lc;x.lineWidth=2;x.stroke();});});
+      const [a,b]=Pj(ISO.pos[0],ISO.pos[1]);x.beginPath();x.arc(a,b,8,0,7);x.fillStyle='#1e88e5';x.fill();x.lineWidth=3;x.strokeStyle='#fff';x.stroke();},()=>{});
+    let s=90,n=-90,w=180,e=-180;ISO.F[0].R.forEach(r=>r.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);}));
+    setTimeout(()=>IMAP.fit(s,n,w,e),30);});}
+$('gpsIsoB').querySelectorAll('button').forEach(b=>b.onclick=()=>isocrona(+b.dataset.t));
 
 /* ---------- mapas ---------- */
 function pintaRuta(x,P,hecho){if(!R)return;const L=R.P;x.lineCap='round';x.lineJoin='round';
