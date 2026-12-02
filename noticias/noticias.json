@@ -1,6 +1,34 @@
 {
-"t": "2026-12-01T23:03Z",
+"t": "2026-12-02T00:57Z",
 "items": [
+{
+"t": "01 DIC 2026 | EL PARTIDAZO DE COPE",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/01-dic-2026-partidazo-cope-20261202_3486235.html",
+"f": "COPE",
+"d": "2026-12-02T00:50Z",
+"c": "Navarra"
+},
+{
+"t": "2ª PARTE | 01 DIC 2026 | EL PARTIDAZO DE COPE",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-01-dic-2026-partidazo-cope-20261202_3486230.html",
+"f": "COPE",
+"d": "2026-12-01T23:50Z",
+"c": "Navarra"
+},
+{
+"t": "Grupo Molins proyecta ampliar el suelo industrial de su planta de Castejón en 70.000 m2",
+"u": "https://navarracapital.es/grupo-molins-proyecta-ampliar-el-suelo-industrial-de-su-planta-de-castejon-en-70-000-m2/",
+"f": "Navarra Capital",
+"d": "2026-12-01T23:15Z",
+"c": "Economía"
+},
+{
+"t": "1ª PARTE | 01 DIC 2026 | EL PARTIDAZO DE COPE",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-01-dic-2026-partidazo-cope-20261202_3486220.html",
+"f": "COPE",
+"d": "2026-12-01T23:07Z",
+"c": "Navarra"
+},
 {
 "t": "Estos son los cuatro restaurantes de Navarra con estrella Michelin en la guía de 2027",
 "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/01/son-cuatro-restaurantes-navarra-estrella-michelin-guia-2027-844431-109.html",
@@ -63,13 +91,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-01T18:37Z",
 "c": "Sucesos"
-},
-{
-"t": "La factura electrónica obligatoria, el nuevo reto para empresas y autónomos en Navarra",
-"u": "https://cadenaser.com/navarra/2026/12/01/la-factura-electronica-obligatoria-el-nuevo-reto-para-empresas-y-autonomos-en-navarra-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-01T18:33Z",
-"c": "Deportes"
 },
 {
 "t": "Un camión atascado bajo las vías del tren causa retenciones en la A-15 y la NA-30 en Arazuri",
@@ -352,13 +373,6 @@
 "c": "Navarra"
 },
 {
-"t": "2ª PARTE | 30 NOV 2026 | EL PARTIDAZO DE COPE",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/2a-parte-30-nov-2026-partidazo-cope-20261201_3485419.html",
-"f": "COPE",
-"d": "2026-11-30T23:41Z",
-"c": "Navarra"
-},
-{
 "t": "El histórico restaurante de Cascante que busca relevo tras 70 años de andadura",
 "u": "https://navarracapital.es/el-historico-restaurante-de-cascante-que-busca-relevo-tras-70-anos-de-andadura/",
 "f": "Navarra Capital",
@@ -370,13 +384,6 @@
 "u": "https://navarracapital.es/la-emblematica-pasteleria-de-pamplona-zucitola-se-extingue-tras-el-concurso-de-acreedores/",
 "f": "Navarra Capital",
 "d": "2026-11-30T23:15Z",
-"c": "Navarra"
-},
-{
-"t": "1ª PARTE | 30 NOV 2026 | EL PARTIDAZO DE COPE",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/1a-parte-30-nov-2026-partidazo-cope-20261201_3485413.html",
-"f": "COPE",
-"d": "2026-11-30T23:09Z",
 "c": "Navarra"
 },
 {
@@ -413,27 +420,6 @@
 "f": "Navarra Capital",
 "d": "2026-11-30T09:40Z",
 "c": "Economía"
-},
-{
-"t": "29 NOV 2026 | EL TERTULIÓN DE LOS DOMINGOS",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/29-nov-2026-tertulion-domingos-20261130_3484674.html",
-"f": "COPE",
-"d": "2026-11-30T00:53Z",
-"c": "Navarra"
-},
-{
-"t": "La navarra “de corazón” que ayuda a países desfavorecidos desde el Banco Mundial",
-"u": "https://navarracapital.es/la-navarra-de-corazon-que-ayuda-a-paises-desfavorecidos-desde-el-banco-mundial/",
-"f": "Navarra Capital",
-"d": "2026-11-29T23:15Z",
-"c": "Navarra"
-},
-{
-"t": "Jorge Burgaleta: “Transformo la complejidad operativa en claridad estratégica y rentabilidad”",
-"u": "https://navarracapital.es/jorge-burgaleta-transformo-la-complejidad-operativa-en-claridad-estrategica-y-rentabilidad/",
-"f": "Navarra Capital",
-"d": "2026-11-29T23:15Z",
-"c": "Navarra"
 }
 ]
 }
