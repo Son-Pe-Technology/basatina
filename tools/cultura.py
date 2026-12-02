@@ -4,7 +4,9 @@
 #   · Ayuntamiento de Pamplona: https://www.pamplona.es/actualidad/eventos  (solo los del tema «Cultura»)
 # Los eventos que se meten a mano desde la app (id sin prefijo «cn»/«pa») se conservan siempre.
 # Si una fuente falla, se quedan sus eventos anteriores.
-import html, json, os, re, time, datetime, urllib.request
+import html, json, os, re, sys, time, datetime, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from reglas_noticias import prohibida   # 2 dic. 2026 (Pedro): nada de toros en la agenda, ni nada de lo que nunca se publica
 
 PATH = "agenda/cultura.json"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36 BasatiNA"}
@@ -172,6 +174,10 @@ for e in todo:
     if k not in vis:
         vis.add(k); uni.append(e)
 todo = uni
+# fuera los toros (corridas, ferias taurinas, vaquillas…) y lo demás que BasatiNA no publica nunca
+fuera = [e for e in todo if prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat")))]
+for e in fuera: print("  🚫", prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat"))), "·", e.get("t"))
+todo = [e for e in todo if e not in fuera]
 todo.sort(key=lambda e: (e["f"], e.get("h") or "99", e["t"]))
 os.makedirs("agenda", exist_ok=True)
 json.dump({"eventos": todo, "act": time.strftime("%Y-%m-%d %H:%M")}, open(PATH, "w"), ensure_ascii=False, indent=1)
