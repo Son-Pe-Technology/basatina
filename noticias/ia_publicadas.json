@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "171cfddf351f",
+   "pub": "2026-12-02T17:59Z",
+   "titulo": "Choque entre tren y camión en Zaragoza: muere conductora tudelana",
+   "texto": "Una mujer de Tudela ha fallecido este miércoles al colisionar su vehículo industrial con un convoy en el cruce ferroviario de El Burgo de Ebro (Zaragoza). El suceso ocurrió sobre las 10:10 horas en un paso a nivel sin barreras. El maquinista resultó herido y recibió atención médica. El tren, que pertenecía a la línea Zaragoza-Reus, viajaba vacío, por lo que no hubo más víctimas. Adif cortó la circulación ferroviaria entre las estaciones de La Cartuja y El Espartal. Las causas del accidente aún se desconocen.",
+   "pueblo": "El Burgo de Ebro (Zaragoza)",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/muere-una-vecina-de-tudela-de-49-anos-al-chocar-un-tren-contra-un-camion-en-un-paso-a-nivel-de-el-burgo-de-ebro-zaragoza/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/02/muere-camionera-vecina-tudela-arrollada-tren-paso-nivel-zaragoza-844517-122.html"
+    }
+   ]
+  },
+  {
    "id": "f93280da88de",
    "pub": "2026-12-02T17:58Z",
    "titulo": "Pablo Alborán trae su 'Tour Sinfónico' al Navarra Arena en mayo de 2027",
@@ -751,33 +769,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/policia-foral-manda-mensaje-tranquilidad-dudas-privacidad-suscitado-ultima-version-whatsapp-844187-15.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "8bef06ae7a7e",
-   "pub": "2026-11-29T15:44Z",
-   "titulo": "San Saturnino y elecciones coinciden en Pamplona",
-   "texto": "Pamplona ha vivido hoy dos citas simultáneas: la festividad de su patrón y la jornada de votaciones. Los gigantes y cabezudos recorrieron desde las 9:30 varias calles del centro partiendo de la estación de autobuses para confluir con la Corporación municipal en la plaza Consistorial. El cortejo procesional se puso en marcha a las 10:15 en dirección a la catedral, donde se celebró misa a las 11:00. Pasadas las 12:20, la comparsa y el grupo Duguna Folklore Taldea bailaron en la plaza Consistorial en honor a la ciudad. Los colegios electorales permanecieron operativos hasta las 20:00, lo que permitió compatibilizar la participación en ambos eventos.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/11/29/fotos-bailes-duguna-comparsa-gigantes-cabezudos-san-saturnino.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-pamplona-celebra-san-saturnino/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/29/pamplona-sale-calle-san-saturnino-844178-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/en-directo-procesion-de-san-saturnino-2026/"
     }
    ],
    "auto": true
