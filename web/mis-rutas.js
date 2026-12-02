@@ -160,11 +160,13 @@ async function ficha(id){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if
   if(s.tipo==='grabada'&&!s.ajustada){await ajusta(id);S=ls.get('bnaSalidas',[]);s=S.find(x=>x.id===id)||s;}
   abre(`<div class="card"><b>${s.tipo==='dibujada'?'✏️':'🥾'} ${X(s.n)}</b><div class="note">${new Date(s.f).toLocaleString('es-ES',{dateStyle:'long',timeStyle:'short'})}${s.tipo==='grabada'?(s.caminos?' · '+T('ajustada a los caminos'):s.ajustada?'':' · '+T('sin ajustar (falta conexión o servidor)')):''}</div>
     <canvas id="mrMapa" class="amMap" style="height:300px;margin-top:6px"></canvas>${resumen(s.km,s.alt,s.modo,s.dur)}<canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
+    <button class="btn" id="mr3d" style="width:100%;margin-top:6px;background:#1f3b57;border-color:#1f3b57;color:#fff;${window.vista3D?'':'display:none'}">🏔️ ${T('Ver en 3D')}</button>
     <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrBorS">🗑️ ${T('Borrar')}</button></div></div>`);
   $('mrVolver').onclick=salidas;
   MAP=mapa('mrMapa',(x,P)=>{linea(x,P,s.lin,s.tipo==='dibujada'?'#d32f2f':'#1e88e5',4);marca(x,P,s.lin[0],'#2e9e4f','S');marca(x,P,s.lin[s.lin.length-1],'#d32f2f','F');},null,s.lin);
   perfil($('mrPerf'),s.alt,s.km);
   $('mrGpx').onclick=()=>gpx(s.n,s.lin,s.alt);
+  $('mr3d').onclick=()=>window.vista3D&&window.vista3D({lin:s.lin,n:s.n,color:s.tipo==='dibujada'?'#ff3d00':'#2196f3'});
   $('mrBorS').onclick=()=>{if(!confirm(T('¿Borrar esta salida?')))return;ls.set('bnaSalidas',ls.get('bnaSalidas',[]).filter(x=>x.id!==id));salidas();};}
 
 $('mrDib').onclick=dibuja;
