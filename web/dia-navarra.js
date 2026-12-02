@@ -22,7 +22,8 @@ const css=document.createElement('style');css.textContent=`
 .dnCaja{margin:0 0 12px;border-radius:18px;overflow:hidden;background:#5fa2dc;box-shadow:0 6px 18px rgba(0,0,0,.18);position:relative}
 .dnCaja canvas{display:block;width:100%}
 .dnTxt{padding:10px 14px 12px;background:#fff;text-align:center}
-.dnTxt b{display:block;font-size:19px;color:#b3121b}
+.dnTxt b{display:block;font-size:clamp(26px,8vw,38px);line-height:1.1;font-weight:900;color:#b3121b;letter-spacing:.3px;text-shadow:0 2px 0 rgba(245,197,24,.55)}
+.dnTxt small{font-size:15px}
 .dnTxt small{display:block;color:#555;margin-top:2px}
 .dnSon{position:absolute;right:10px;top:10px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.3);font-size:22px;line-height:46px;padding:0}
 .dnCred{font-size:10.5px;color:#999;margin-top:4px}`;
@@ -113,7 +114,7 @@ function dibuja(x,W,H,t,F,quieto,nuevo,px){PX=px||1;
 /* ---------- la caja de la portada ---------- */
 const caja=document.createElement('div');caja.className='dnCaja';
 caja.innerHTML=`<canvas id="dnCv"></canvas><button class="dnSon" id="dnSon" type="button" aria-label="Himno de Navarra">🔊</button>
-  <div class="dnTxt"><b>Zorionak, Nafarroa! · ¡Feliz Día de Navarra!</b><small>3 de diciembre · Nafarroaren Eguna</small>
+  <div class="dnTxt"><b>Nafarroaren Egun zoriontsua!</b><small>¡Feliz Día de Navarra! · 3 de diciembre</small>
   <div class="dnCred">Himno de Navarra (versión coral) · Gmendii · CC BY-SA 4.0 · Wikimedia Commons</div></div>`;
 sec.insertBefore(caja,sec.firstChild);
 const cv=document.getElementById('dnCv');
