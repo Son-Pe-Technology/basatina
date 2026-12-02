@@ -27,6 +27,7 @@ try{const T={
  '¿Dónde va a llover en la próxima hora?':['Non egingo du euria hurrengo orduan?','Where will it rain in the next hour?','Où va-t-il pleuvoir dans l’heure ?'],
  'Sin lluvia prevista en Navarra en la próxima hora':['Ez da euririk espero Nafarroan hurrengo orduan','No rain expected in Navarre in the next hour','Pas de pluie prévue en Navarre dans l’heure'],
  'Previsión de modelo (Open-Meteo), orientativa. Ante el riesgo, haz caso a los avisos oficiales.':['Ereduaren iragarpena (Open-Meteo), gutxi gorabeherakoa. Arriskuaren aurrean, kasu egin abisu ofizialei.','Model forecast (Open-Meteo), for guidance only. When in danger, follow official warnings.','Prévision de modèle (Open-Meteo), indicative. En cas de risque, suivez les alertes officielles.'],
+ 'Medido por el radar':['Radarrak neurtua','Measured by radar','Mesuré par le radar'],'Última hora':['Azken ordua','Last hour','Dernière heure'],'Hoy':['Gaur','Today','Aujourd’hui'],'sin lluvia':['euririk ez','no rain','pas de pluie'],
  'ahora':['orain','now','maintenant'],'y':['eta','and','et'],'más':['gehiago','more','de plus']};
  const I=window.I18N||{};['eu','en','fr'].forEach((l,k)=>{if(!I[l])return;for(const s in T)if(!(s in I[l]))I[l][s]=T[s][k];});}catch(e){}
 
@@ -42,7 +43,10 @@ const st=document.createElement('style');st.textContent=`
 #lpBox .lpL b{display:block;font-size:14px;margin-bottom:6px}
 #lpBox .lpL div{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:3px 0}
 #lpBox .lpL div span:last-child{color:#5b6660;white-space:nowrap}
-#lpBox .note{margin-top:8px}`;
+#lpBox .note{margin-top:8px}
+#lpBox .lpR{margin:8px 0 10px}#lpBox .lpR>small{display:block;font-size:12px;color:#5b6660;margin-bottom:5px}
+#lpBox .lpR>div{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+#lpBox .lpR>div>div{background:#eef5fb;border-radius:12px;padding:7px 2px}#lpBox .lpR b{display:block;font-size:16px;color:#1d1d1d}#lpBox .lpR>div span{font-size:11px;color:#5b6660}`;
 document.head.appendChild(st);
 
 const hm=d=>d.toTimeString().slice(0,5);
@@ -82,14 +86,34 @@ function lista(){const j=J;if(!j||!j.p||Date.now()/1000-j.gen>3*3600)return '';c
   const v=L.slice(0,12).map(x=>`<div><span>${x.n}${x.sn?' ❄️':''}</span><span>${x.ya?'<span>ahora</span>':hm(x.t)} · <span>${tipo(x.mx)}</span></span></div>`).join('');
   return `<div class="lpL"><b><span>¿Dónde va a llover en la próxima hora?</span></b>${v}${L.length>12?`<div><span>… <span>y</span> ${L.length-12} <span>más</span></span><span></span></div>`:''}</div>`;}
 
+/* 📡 LLUVIA CAÍDA, MEDIDA POR EL RADAR (2 dic. 2026, Pedro: «adelante con todas»).
+   El servidor de casa calcula cada 10 minutos, con el radar de Kapildui (Euskalmet), cuánto llueve ahora,
+   cuánto ha llovido en la última hora y en todo el día en cada pueblo que cubre el radar
+   (raspberry/radar/lluvia_caida.py) y lo publica en «rutas_casa»/radar/lluvia_caida.json.
+   Si no hay servidor, el dato tiene más de 40 minutos o el pueblo queda fuera del radar, no sale nada. */
+let RJ=null,RJT=0;
+async function radarJ(){if(RJ&&Date.now()-RJT<5*60e3)return RJ;let base='';
+  try{base=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){}
+  if(!base)return null;
+  try{const r=await fetch(base+'/radar/lluvia_caida.json?t='+Math.floor(Date.now()/300000));if(r.ok){RJ=await r.json();RJT=Date.now();}}catch(e){}
+  return RJ;}
+function lineaRadar(R,la,lo){if(!R||!R.p||Date.now()/1000-R.gen>40*60)return '';
+  let b=null,bd=.05;for(const p of R.p){const d=dist(la,lo,p[1],p[2]);if(d<bd){bd=d;b=p;}}if(!b)return '';
+  const f=v=>v==null?'—':v<0.1?'0':v.toFixed(1).replace('.',','),ah=b[3];
+  const ahT=ah==null?'—':ah<0.1?'<span>sin lluvia</span>':`<span>${tipo(ah)}</span>`;
+  return `<div class="lpR"><small>📡 <span>Medido por el radar</span> (Euskalmet${R.t_acu?' · '+R.t_acu:''})</small><div>
+    <div><b>${ahT}</b><span><span>ahora</span>${ah!=null&&ah>=0.1?' · '+f(ah)+' mm/h':''}</span></div>
+    <div><b>${f(b[4])} mm</b><span><span>Última hora</span></span></div>
+    <div><b>${f(b[5])} mm</b><span><span>Hoy</span></span></div></div></div>`;}
+
 async function pinta(){let box=$('lpBox');
   if(!box){box=document.createElement('div');box.id='lpBox';const ex=$('tExtra');ex?ex.parentNode.insertBefore(box,ex):$('tNow').after(box);}
   let la,lo,nom;if(AQUI){la=AQUI.la;lo=AQUI.lo;nom='📍 <span>Donde estoy</span>';}
   else{const t=(typeof TOWNS!=='undefined'&&TOWNS[TOWN])||['Pamplona',42.8125,-1.6458];la=t[1];lo=t[2];nom=t[0];}
-  const S=await serie(la,lo);
+  const [S,RD]=await Promise.all([serie(la,lo),radarJ()]);
   if(!S||!S.length){box.style.display='none';return;}box.style.display='';
   box.innerHTML=`<div class="lpT"><span>🌧️ <span>Lluvia en las próximas 4 horas</span> · ${nom}</span><button id="lpYo">📍 <span>Donde estoy</span></button></div>
-    <div class="lpF">${frase(S)}</div>${barras(S)}${lista()}
+    ${lineaRadar(RD,la,lo)}<div class="lpF">${frase(S)}</div>${barras(S)}${lista()}
     <div class="note"><span>Previsión de modelo (Open-Meteo), orientativa. Ante el riesgo, haz caso a los avisos oficiales.</span></div>`;
   const yb=box.querySelector&&box.querySelector('#lpYo');if(yb)yb.onclick=async()=>{try{const p=await myPos();AQUI={la:p.la,lo:p.lo};pinta();}catch(e){toast&&toast(e.message);}};
 }
