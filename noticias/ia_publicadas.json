@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "f93280da88de",
+   "pub": "2026-12-02T17:58Z",
+   "titulo": "Pablo Alborán trae su 'Tour Sinfónico' al Navarra Arena en mayo de 2027",
+   "texto": "El cantante actúa en Pamplona el sábado 22 de mayo de 2027 con su nuevo proyecto \"Sinfønico\", que presenta sus canciones más conocidas con arreglos orquestales. Es la primera vez que Alborán explora un formato sinfónico en directo. El artista ha lanzado recientemente su propio sello discográfico, Sirona Music. Las entradas se venderán en preventa exclusiva para clientes de Santander Music a partir del 9 de diciembre, y en venta general desde el 11 de diciembre, ambas a las 13:00.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/pablo-alboran-regresa-al-navarra-arena-el-22-de-mayo-de-2027-con-su-gira-tour-sinfonico/"
+    }
+   ]
+  },
+  {
    "id": "8d24305781b1",
    "pub": "2026-12-02T17:58Z",
    "titulo": "Osasuna viaja a Amorebieta con 20 jugadores en Copa del Rey",
@@ -764,29 +778,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/en-directo-procesion-de-san-saturnino-2026/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "4fed2ea8b927",
-   "pub": "2026-11-29T09:53Z",
-   "titulo": "Detenida en Tudela una mujer reclamada por la justicia madrileña",
-   "texto": "La Policía Foral ha detenido a una mujer en Tudela durante un control de tráfico en la madrugada del sábado. Los agentes identificaron a los ocupantes del vehículo y realizaron pruebas de estupefacientes, en las que ella dio positivo en cannabis y anfetaminas. Al consultar los antecedentes, comprobaron que existía una orden judicial del Juzgado de Instrucción de Madrid en su contra por presunta estafa. Ha sido trasladada a las dependencias policiales tudelanas y quedará a disposición de la autoridad judicial, según la Policía Foral.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-identifican-tras-dar-positivo-en-drogas-en-un-control-en-tudela-y-acaba-detenida-estaba-buscada-por-un-juzgado-de-madrid/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-detenida-tudela-mujer-reclamada-juzgado-madrid-dar-positivo-drogas-control-20261129095650.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/29/detenida-mujer-30-anos-reclamada-juzgado-madrid-dar-positivo-drogas-control-preventivo-844175-22.html"
     }
    ],
    "auto": true
