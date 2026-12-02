@@ -7,8 +7,8 @@ kapildui.py y calcula, para cada pueblo de Navarra que cubre el radar:
   · ahora  → intensidad de la lluvia ahora (mm/h), del informe «intensity» (la imagen más reciente)
   · hora   → lluvia de la última hora (mm), del informe «last_accumulated» (Euskalmet ya la corrige con sus
              pluviómetros)
-  · hoy    → lluvia desde las 00:00 (mm): suma de las imágenes «last_accumulated» de las hh:50 (cada una
-             cubre una hora, sin solaparse)
+  · hoy    → lluvia desde las 00:00 (mm): suma de las imágenes «last_accumulated» que terminan en punto
+             (cada una cubre una hora entera, sin solaparse). Las horas de Euskalmet son UTC (ver hora_de).
 Deja el resultado en /datos/radar/publico/lluvia_caida.json, que el servidor publica en «rutas_casa»/radar/
 (nginx con permiso CORS) y que la app enseña en El tiempo.
 
@@ -37,7 +37,7 @@ PALETA = {
     (115, 255, 32): 0.15, (53, 212, 32): 0.25, (0, 170, 0): 0.35, (0, 85, 0): 0.45,
     (0, 255, 255): 0.75, (0, 170, 255): 1.25, (0, 85, 255): 1.75,
 }
-VIEJA_MIN = 75   # una imagen de hace más de 75 minutos ya no vale para «ahora» ni para «última hora»
+VIEJA_MIN = 90   # una imagen de hace más de 90 minutos (sin lluvia, kapildui.py solo baja cada hora) ya no vale para «ahora» ni para «última hora»
 
 
 def apunta(texto):
@@ -115,8 +115,21 @@ def imagenes(informe, dia):
 
 
 def hora_de(f):
+    """Hora (de España, sin zona) en que TERMINA el hueco de 10 minutos de la imagen.
+    Los nombres llevan la hora que da Euskalmet («LocalTime»), que en la práctica es UTC: el 2 dic. 2026 la
+    imagen más reciente era siempre de hace 25-35 minutos si se lee como UTC (y de hace 1 h y media si se
+    lee como hora española), igual que el retraso del mapa de pluviómetros de Euskalmet, que pone «UTC»."""
     m = re.search(r"_(\d{8})_(\d{4})\.png$", f)
-    return datetime.datetime.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M") + datetime.timedelta(minutes=10)
+    t = datetime.datetime.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M").replace(tzinfo=datetime.timezone.utc)
+    return (t + datetime.timedelta(minutes=10)).astimezone().replace(tzinfo=None)
+
+
+def recientes(informe, ahora):
+    """Imágenes de hoy y de ayer (por el cambio de día UTC), ordenadas por hora."""
+    L = []
+    for d in (ahora.date() - datetime.timedelta(days=1), ahora.date()):
+        L += imagenes(informe, d)
+    return sorted(L, key=hora_de)
 
 
 def main():
@@ -128,7 +141,7 @@ def main():
         apunta("sin pueblos dentro del alcance del radar"); return
 
     def ultima(informe):
-        L = imagenes(informe, hoy) or imagenes(informe, hoy - datetime.timedelta(days=1))
+        L = recientes(informe, ahora)
         if not L:
             return None, None
         f = L[-1]
@@ -138,7 +151,10 @@ def main():
 
     im_int, t_int = ultima("intensity")
     im_acu, t_acu = ultima("last_accumulated")
-    horas = [Image.open(f).convert("RGBA") for f in imagenes("last_accumulated", hoy) if f.endswith("50.png")]
+    medianoche = datetime.datetime.combine(hoy, datetime.time())
+    # una imagen por hora: la que termina en punto (cubre la hora anterior entera) y desde las 00:00 de aquí
+    horas = [Image.open(f).convert("RGBA") for f in recientes("last_accumulated", ahora)
+             if hora_de(f).minute == 0 and hora_de(f) > medianoche]
 
     out = []
     for n, la, lo in P:
