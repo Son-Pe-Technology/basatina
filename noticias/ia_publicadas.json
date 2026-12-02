@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "8d24305781b1",
+   "pub": "2026-12-02T17:58Z",
+   "titulo": "Osasuna viaja a Amorebieta con 20 jugadores en Copa del Rey",
+   "texto": "El Osasuna se desplaza este jueves a Urritxe para enfrentar al Amorebieta en la segunda ronda de la Copa del Rey. El partido, a partir de las 21:00 horas, contará con una convocatoria de 20 futbolistas. No podrán jugar Aitor Fernández, Abel Bretones y Rockson por lesiones. El técnico ha seleccionado dos porteros, cuatro defensas, nueve centrocampistas y cinco delanteros para el encuentro.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/02/rafa-fernandez-debutara-osasuna-844545-32.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cita-a-20-jugadores-para-visitar-al-amorebieta-en-la-segunda-eliminatoria-de-la-copa-del-rey/"
+    }
+   ]
+  },
+  {
    "id": "c736465d3965",
    "pub": "2026-12-02T16:42Z",
    "titulo": "El paro sube en Navarra por sexto mes consecutivo hasta 31.111 desempleados",
@@ -769,25 +787,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/29/detenida-mujer-30-anos-reclamada-juzgado-madrid-dar-positivo-drogas-control-preventivo-844175-22.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "6da2a2ba3fac",
-   "pub": "2026-11-29T07:08Z",
-   "titulo": "Hombres G llena Navarra Arena en su gira 2026",
-   "texto": "La banda de pop español Hombres G actuó el viernes en Navarra Arena dentro de su gira «Los Mejores Años de Nuestra Vida 2026», que comenzó el 16 de mayo en Albacete. El concierto reunió a seguidores de varias generaciones que llenaron el recinto y acompañaron a la agrupación en sus canciones más conocidas. La actuación en Pamplona se produjo tras meses de actuaciones en principales ciudades y festivales españoles.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/11/28/hombres-g-mejores-anos-844155-104.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-hombres-g-hace-pasarlo-muy-bien-al-publico-congregado-en-el-navarra-arena/"
     }
    ],
    "auto": true
