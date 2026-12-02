@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "15fb522326ad",
+   "pub": "2026-12-02T19:55Z",
+   "titulo": "Navarra autoriza un nuevo edificio de FP en Tudela por 9,6 millones",
+   "texto": "El Gobierno de Navarra ha aprobado este jueves la licitación de obras para levantar un centro de Formación Profesional en Tudela con un presupuesto de 9.662.343 euros. El inmueble, con 3.641 metros cuadrados, impartirá ciclos en tres áreas: administración, deporte y servicios a la comunidad. Esta inversión responde al incremento de demanda de FP en la Ribera en los últimos años, lo que ha motivado redistribuir la oferta formativa entre diversos centros educativos. El pago se ejecutará en dos tramos: 2.967.800 euros en 2027 y 6.694.543 euros en 2028.",
+   "pueblo": "Tudela",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/el-gobierno-foral-autoriza-licitar-por-96-millones-el-nuevo-centro-de-fp-de-tudela/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/navarra-da-luz-verde-nuevo-centro-fp-tudela-inversion-9-6-millones-euros-20261202_3486465.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "ae01631f7fbe",
+   "pub": "2026-12-02T19:55Z",
+   "titulo": "Doneztebe acoge el VII Torneo de Fútbol benéfico contra la ELA",
+   "texto": "El próximo martes 8 de diciembre, Doneztebe organiza un torneo infantil de fútbol a beneficio de la asociación ANELA, que atiende a personas con esclerosis lateral amiotrófica. Participarán las canteras de Osasuna, Real Sociedad, CD Doneztebe y CD Baztan, con partidos desde las 10:00 horas en el campo Iñaki Indart. La jornada incluye un stand informativo y un sorteo de premios donados por comercios locales. Los fondos recaudados financiarán servicios de fisioterapia, logopedia, trabajo social y préstamo de ayudas técnicas para los afectados y sus familias.",
+   "pueblo": "Doneztebe",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/el-vii-torneo-futbol-por-la-ela-reunira-en-doneztebe-a-las-canteras-de-osasuna-y-la-real-sociedad/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/futbol-ela-doneztebe-reune-canteras-elite-sortea-camiseta-nico-williams-20261202_3486851.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "db65ef79783e",
+   "pub": "2026-12-02T19:55Z",
+   "titulo": "Pamplona forma a docentes y familias para renaturalizar patios escolares",
+   "texto": "El Ayuntamiento de Pamplona desarrolla un programa de formación durante este curso para transformar los patios de los colegios Vázquez de Mella y Ermitagaña en refugios climáticos. Las sesiones, de dos horas cada una, incluyen cuatro jornadas para el profesorado —con participación de familias en las dos primeras— y una quinta abierta a familias y vecinos del barrio, prevista para otoño de 2027. Los temas abarcan desde pedagogía verde hasta observación de cambios educativos, con intervención de Alfredo Hoyuelos Planillo, director del organismo de Escuelas Infantiles. Previamente, docentes y familias visitan patios ya renaturalizados para conocer su viabilidad técnica y económica.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-forma-a-docentes-y-familias-de-dos-colegios-para-convertir-sus-patios-en-refugios-climaticos/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/seis-jornadas-formativas-permiten-conocer-los-beneficios-y-las-implicaciones"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "93ccec0d4169",
    "pub": "2026-12-02T17:59Z",
    "titulo": "Tres heridos en un choque en la carretera NA-160 de Tudela",
@@ -706,68 +763,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "672b89ba4deb",
-   "pub": "2026-11-29T21:47Z",
-   "titulo": "Dos heridos leves en una salida de vía en las Bardenas Reales",
-   "texto": "Un vehículo se salió de la carretera este domingo a las 16:44 horas en Calamocho, en las Bardenas Reales, dejando dos heridos leves. Ambas personas fueron trasladadas al Hospital Reina Sofía de Tudela. Acudieron al lugar los Bomberos de Tudela, dos ambulancias y la Policía Foral.",
-   "pueblo": "Calamocho (Bardenas Reales)",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/29/dos-heridos-leves-salida-bardenas-reales-844229-22.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/dos-heridos-leves-tras-salirse-de-la-via-un-vehiculo-en-calamocho-en-las-bardenas-reales/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "08e655b5aa60",
-   "pub": "2026-11-29T18:51Z",
-   "titulo": "Rescatan a esquiador tras lesionarse en Panticosa",
-   "texto": "Un practicante de esquí de montaña originario de Pamplona sufrió una caída que le provocó un esguince de rodilla en el Pico Garmo Negro, en Panticosa (Huesca), el domingo por la tarde. El incidente ocurrió alrededor de las 14:20 horas en el Collado de Argualas. Tras la alerta, se movilizaron medios de rescate de la zona, incluido un helicóptero de la Unidad Aérea de Huesca que localizó al afectado y a su acompañante. La aeronave lo trasladó hasta la helisuperficie de Panticosa, desde donde fue llevado en vehículo oficial al Balneario. Desde allí se dirigió por su cuenta al hospital para recibir asistencia médica, según informó el servicio de emergencias.",
-   "pueblo": "Panticosa",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/11/29/rescatado-esquiador-pamplones-44-anos-esguince-rodilla-pico-garmo-negro-panticosa-844208-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/rescatan-en-helicoptero-a-un-esquiador-de-pamplona-herido-en-la-rodilla-en-el-garmo-negro-en-panticosa/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "fe725e28ae98",
-   "pub": "2026-11-29T18:51Z",
-   "titulo": "Osasuna empata sin goles en Mestalla tras anulación del VAR",
-   "texto": "Osasuna se trajo un punto de Valencia tras terminar 1-1 en Mestalla. Rubén García adelantó a los rojillos en la segunda mitad, pero Hugo Duro igualó diez minutos después. En el minuto 88, el VAR anuló un gol de Osambela por contacto previo del balón en el brazo. El entrenador Jagoba Arrasate reconoció que, aunque fue desafortunado, la decisión se ajusta al reglamento. Osasuna afronta ahora la Copa del Rey el jueves ante Amorebieta y recibe al Elche el domingo.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/arrasate-acepta-el-empate-en-mestalla-es-mano-con-el-reglamento-es-mano/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-saca-un-punto-en-mestalla-y-ve-como-el-var-le-anula-un-gol-en-el-minuto-88/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/11/29/asi-clasificacion-empate-osasuna-valencia-844191-32.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-02T16:42Z"
+ "t": "2026-12-02T19:55Z"
 }
