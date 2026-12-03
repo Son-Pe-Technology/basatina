@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "947d5ba4d91c",
+   "pub": "2026-12-03T14:10Z",
+   "titulo": "La Oreja de Van Gogh aplaza concierto en Bilbao al 27 de diciembre",
+   "texto": "La banda ha reprogramado su actuación prevista para el 5 de diciembre en Bilbao. La vocalista Amaia Montero se recupera de un principio de neumonía siguiendo prescripción médica de reposo en su domicilio. El concierto tendrá lugar el 27 de diciembre a las 20:30 horas, y todas las entradas compradas para la fecha original seguirán siendo válidas sin necesidad de gestiones adicionales.",
+   "pueblo": "Bilbao",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/03/ingreso-amaia-montero-oreja-gogh-obliga-aplazar-concierto-bilbao-844646-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-oreja-de-van-gogh-aplaza-su-concierto-en-bilbao-al-27-de-diciembre-por-una-neumonia-de-amaia-montero/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "fa00692c2fe4",
+   "pub": "2026-12-03T14:10Z",
+   "titulo": "Cuatro nuevos Soletes de Navidad de Guía Repsol en Navarra",
+   "texto": "Guía Repsol ha reconocido cuatro establecimientos navarros con sus Soletes de Navidad 2026, una pegatina amarilla que destaca locales de hostelería por su buena relación calidad-precio y ambiente festivo. Los premiados son Arkupe en Elizondo, y en Pamplona Café Niza, Chuleteros Lezkairu y Haziaberri. Con estos nuevos reconocimientos, Navarra alcanza ya 104 Soletes. La presentación tuvo lugar hoy en Badajoz, dentro de una selección nacional de 280 locales repartidos por toda España.",
+   "pueblo": "Pamplona, Elizondo",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/03/cafe-historico-asador-dos-clasicos-locales-nuevos-soletes-guia-repsol-navarra-844634-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/cuatro-nuevos-soletes-de-navidad-en-navarra-tres-en-pamplona-iruna-y-uno-en-elizondo/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "31f7304cd84d",
    "pub": "2026-12-03T11:54Z",
    "titulo": "Jaione Echarri gana el Premio Michelin al Servicio de Sala",
@@ -708,52 +746,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-joven-escritora-e-ilustradora-navarra-amaia-alvarez-coello-regresa-esta-navidad-con-el-inicio-de-su-primera-trilogia-de-fantasia-e-inclusion/"
     }
    ]
-  },
-  {
-   "id": "13e7f6a84e32",
-   "pub": "2026-11-30T16:03Z",
-   "titulo": "Accidente laboral en empresa agroalimentaria de Etxarren",
-   "texto": "Una trabajadora sufrió una caída el lunes por la mañana en una empresa agroalimentaria de Etxarren, en el Valle de Arakil, alrededor de las 10:30. Presentaba una contusión costal y fue trasladada al Hospital Universitario de Navarra con pronóstico reservado. Los servicios de emergencia y la Policía Foral acudieron al lugar.",
-   "pueblo": "Etxarren",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/una-mujer-de-59-anos-trasladada-al-hun-tras-caer-desde-su-altura-en-una-empresa-agroalimentaria-de-etxarren/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-herida-mujer-59-anos-accidente-laboral-empresa-agroalimentaria-etxarren-20261130133809.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e821ee7658b8",
-   "pub": "2026-11-30T14:39Z",
-   "titulo": "Desmantelan una red de tráfico de drogas en Cintruénigo junto a zona infantil",
-   "texto": "La Policía Foral ha desmontado dos estructuras de distribución de estupefacientes en Cintruénigo, una de ellas funcionando desde un establecimiento de hostelería próximo a un parque donde juegan menores. Cuatro personas han sido detenidas y una quinta queda investigada por delito contra la salud pública; los cinco pertenecen al mismo núcleo familiar. Las pesquisas arrancaron en septiembre tras detectar movimiento sospechoso; en octubre se ejecutó la operación con participación de especialistas de Tudela y Pamplona. Se incautaron cocaína, marihuana y hachís, así como básculas, envoltorios para dosis, dinero y tres armas de cuarta categoría. El caso sigue tramitándose ante el juzgado de Tudela.",
-   "pueblo": "Cintruénigo",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/pillado-robar-productos-valor-83-euros-supermercado-tudela-20261130_3485002.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/11/30/desarticulan-dos-puntos-droga-localidad-navarra-estaban-parque-infantil-844287-22.html"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/cae-clan-familiar-vendia-droga-bar-parque-infantil-cintruenigo-20261130_3484895.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/desmantelan-en-cintruenigo-dos-puntos-de-venta-de-droga-uno-en-un-bar-junto-a-un-parque-infantil/"
-    }
-   ]
   }
  ],
- "t": "2026-12-03T11:21Z"
+ "t": "2026-12-03T14:10Z"
 }
