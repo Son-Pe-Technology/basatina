@@ -183,6 +183,51 @@ try:
     AJ = json.load(open("agenda/ajustes.json")).get("ev", {})
 except Exception:
     AJ = {}
+
+# 🤖 3 dic. 2026 (Pedro): la IA (la misma de las noticias, tools/ia.py) pone cada evento en su sitio: el tipo
+# (concierto, teatro…) y si es para los peques. Cada evento se mira UNA sola vez y se guarda en agenda/ia_cats.json,
+# así que solo gasta con los eventos nuevos (céntimos al mes). Lo que los administradores mueven a mano (AJ) manda
+# sobre la IA. Los eventos metidos a mano desde la app no se tocan.
+IA_PATH = "agenda/ia_cats.json"
+CATS = ("concierto", "teatro", "charla", "expo", "coro", "cine", "danza", "otros")
+SIS_IA = """Clasificas eventos de la agenda cultural de Navarra para la app BasatiNA. Para cada evento decides:
+- "cat": el tipo, uno de estos: concierto (música en directo, recitales, orquestas, bandas, jotas), teatro (teatro,
+  musicales, monólogos, circo, magia, títeres), charla (conferencias, presentaciones de libros, mesas redondas, clubes
+  de lectura, visitas guiadas), expo (exposiciones), coro (coros y corales), cine (proyecciones, ciclos de cine,
+  documentales), danza (danza, ballet, dantzas) u otros (todo lo demás: talleres, ferias, fiestas, actividades).
+- "pq": para quién es. 2 = pensado SOLO para niños y niñas o familias con peques (cuentacuentos, pintacaras,
+  hinchables, títeres infantiles, talleres infantiles, teatro infantil, ludotecas…). 1 = para todos los públicos y
+  también muy recomendable para ir con peques (p. ej. exposiciones de belenes, desfiles, cabalgatas, gigantes,
+  conciertos familiares). 0 = para adultos o público general sin interés especial para peques (y las visitas
+  escolares cerradas a colegios, que no son para el público).
+Te paso una línea JSON por evento. Contesta SOLO con un objeto JSON {"<id>": {"cat": "...", "pq": 0|1|2}, ...}
+con TODOS los ids que te paso, sin texto alrededor."""
+try:
+    IAC = json.load(open(IA_PATH, encoding="utf-8"))
+except Exception:
+    IAC = {}
+falta = [e for e in todo if str(e.get("id", "")).startswith(("cn", "pa")) and e["id"] not in IAC and e["id"] not in AJ]
+if falta and os.environ.get("ANTHROPIC_API_KEY"):
+    from ia import llamar, json_de, IAError, avisar_error
+    for i in range(0, len(falta), 40):
+        lote = falta[i:i + 40]; ids = {e["id"] for e in lote}
+        texto = "\n".join(json.dumps({"id": e["id"], "t": (e.get("t") or "")[:160], "desc": (e.get("desc") or "")[:220],
+                                      "lugar": (e.get("lugar") or "")[:80]}, ensure_ascii=False) for e in lote)
+        try:
+            r = json_de(llamar(SIS_IA, texto, max_tokens=40 * len(lote) + 300))
+        except IAError as x:
+            avisar_error(x); break
+        for k, v in (r.items() if isinstance(r, dict) else []):
+            if k in ids and isinstance(v, dict) and v.get("cat") in CATS and v.get("pq") in (0, 1, 2):
+                IAC[k] = {"cat": v["cat"], "pq": v["pq"]}
+    print("IA: clasificados", sum(1 for e in falta if e["id"] in IAC), "de", len(falta), "eventos nuevos")
+vivos = {e.get("id") for e in todo}
+IAC = {k: v for k, v in IAC.items() if k in vivos}   # se olvida de los eventos que ya han pasado
+json.dump(IAC, open(IA_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+for e in todo:
+    a = IAC.get(e.get("id"))
+    if a:
+        e["cat"], e["pq"] = a["cat"], a["pq"]
 for e in todo:
     a = AJ.get(e.get("id"))
     if a:
