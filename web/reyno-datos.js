@@ -1,5 +1,5 @@
 /* =====================================================================
-   📜 LA HISTORIA DE UN REYNO · contenido (28 nov. 2026, Pedro y Sonia)
+   📜 HISTORIA DE UN REYNO · contenido (28 nov. 2026, Pedro y Sonia)
    Textos de elaboración propia del equipo de BasatiNA. Aquí está todo lo que se lee:
      · pres: la presentación (portada).
      · tomos: los 16 tomos. «f» = cuándo se publica (hora de Madrid). Hasta esa hora sale como «Próximamente».
@@ -9,7 +9,7 @@
    Cronología: [['778','Carlomagno toma Pamplona'], …]
    ===================================================================== */
 window.REYNO={
- titulo:'La Historia de un Reyno',
+ titulo:'Historia de un Reyno',
  sub:'Del Reino de Pamplona a la Ley Paccionada',
  firma:'Equipo BasatiNA',
  pres:{

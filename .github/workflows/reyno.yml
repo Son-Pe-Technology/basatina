@@ -1,4 +1,4 @@
-# 📜 Aviso al móvil el sábado que sale cada tomo de «La Historia de un Reyno» (tools/reyno_aviso.py).
+# 📜 Aviso al móvil el sábado que sale cada tomo de «Historia de un Reyno» (tools/reyno_aviso.py).
 # Los sábados a las 9:05 UTC (10:05 en Madrid en invierno) o a mano desde Actions.
 name: Historia de un Reyno (aviso)
 on:
