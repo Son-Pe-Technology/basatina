@@ -319,3 +319,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 
 ### 🗳️ Elecciones generales 29-N (29 nov. 2026)
 - Tarjeta puntual de resultados en el Inicio (excepción a «sin política»). **Quitada el 1 dic. 2026 a petición de Pedro**: borrados `web/elecciones.js`, su `<script>`, `tools/elecciones*` y el robot `elecciones.yml` (queda la rama `elecciones`, sin uso).
+
+### 🍄 Índice setero (3 dic. 2026, idea de Pedro)
+- `web/setas.js` (se carga el último), pestaña «Índice setero» de la familia Flora y fauna (`M6_FAM.biodiversidad` en `menu6.js`).
+- Por **comarcas** (`SE_Z`, 11 puntos), nunca sitios concretos. Una sola consulta a Open‑Meteo para todas (lluvia, máx./mín. y humedad de 21 días atrás y 3 adelante), guardada 3 h en `localStorage` «bnSetas».
+- Cálculo orientativo 0–100 en `seCalc()`: lluvia de hace 5–20 días (40), lluvia últimos 5 días (15), temperatura media de la semana (30, mejor 9–17 °C), humedad (15), −8 por noche de helada (máx. −24), todo × peso del mes (`SE_MES`). Bajo < 30 · Medio 30–55 · Alto > 55. Cada comarca enseña el porqué y la tendencia de los próximos 3 días.
+- Lleva avisos de seguridad (112, Toxicología 91 562 04 20) y de permisos en los parques micológicos.
