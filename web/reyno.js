@@ -155,13 +155,16 @@ function portada(){const D=R(),P=D.pres||{},nx=prox();
   <div class="ryNota" style="margin:0 10px 16px">${E(P.nota)}</div>`;}
 function cuenta(t){const ms=Date.parse(t.f)-Date.now();if(ms<=0)return '';const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5);
   return `<br><i>faltan ${d?d+' día'+(d>1?'s':'')+(h?' y ':''):''}${h||!d?h+' hora'+(h!==1?'s':''):''}</i>`;}
+/* 3 dic. 2026 (Pedro): quiere una historia narrada, sin «I.», «2.», «III)»… delante de los apartados.
+   Se quitan los números romanos o de 1–2 cifras seguidos de . ) – - : (los años, de 3–4 cifras, se respetan). */
+const sinNum=x=>String(x||'').replace(/^\s*(?:[IVXLC]{1,6}|\d{1,2})\s*[.)\-–—:]\s+/,'');
 function tomo(t){const sx=(t.secs||[]);
   return `<button class="ryVolver" id="ryVolver">‹ Todos los tomos</button>
   <div class="ryPapel">
    <div class="ryPres">Tomo ${E(t.n)}</div>
    <div class="ryTit" style="font-size:28px">${E(t.t)}</div>
    <div class="ryOrn">❦ ✠ ❦</div>
-   ${sx.map((s,i)=>`<details class="rySec"${i===0?' open':''}><summary>${E(s.t)}</summary>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</details>`).join('')}
+   ${sx.map((s,i)=>`<details class="rySec"${i===0?' open':''}><summary>${E(sinNum(s.t))}</summary>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</details>`).join('')}
    ${(t.crono||[]).length?`<details class="rySec"><summary>Cronología</summary><div class="ryCrono">${t.crono.map(([a,b])=>`<div><b>${E(a)}</b>${E(b)}</div>`).join('')}</div></details>`:''}
    ${(t.fuentes||[]).length?`<details class="rySec"><summary>Fuentes</summary><ul class="ryLista">${t.fuentes.map(f=>`<li>${f}</li>`).join('')}</ul></details>`:''}
    ${firmaSello()}
