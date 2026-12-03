@@ -14,14 +14,23 @@ jobs:
   voz:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      TIENE_LLAVE: ${{ secrets.GCP_TTS_SA != '' }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet google-auth requests
+      - name: Sin la llave de Google (GCP_TTS_SA) no se hace nada
+        if: env.TIENE_LLAVE != 'true'
+        run: echo "Falta el secreto GCP_TTS_SA. No se genera ningún audio."
+      - name: Instalar
+        if: env.TIENE_LLAVE == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install --quiet google-auth requests
       - name: Generar los audios que falten
+        if: env.TIENE_LLAVE == 'true'
         env:
           GCP_TTS_SA: ${{ secrets.GCP_TTS_SA }}
         run: python3 tools/reyno_voz.py
       - name: Guardar
+        if: env.TIENE_LLAVE == 'true'
         run: |
           git config user.name "BasatiNA robot"; git config user.email "robot@basatina.es"
           git add docs/audio || true

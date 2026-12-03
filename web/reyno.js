@@ -14,6 +14,8 @@ const E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 const R=()=>window.REYNO||{tomos:[],pres:{}};
 const pub=t=>t.secs&&t.secs.length&&Date.now()>=Date.parse(t.f);
 const fecha=f=>new Date(f).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+/* 3 dic. 2026: la hora sale de la fecha de cada tomo (antes estaba escrita «10:00» a mano) */
+const hora=f=>new Date(f).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'});
 const prox=()=>R().tomos.find(t=>!pub(t));
 const ultimo=()=>[...R().tomos].reverse().find(pub);
 
@@ -141,7 +143,7 @@ function portada(){const D=R(),P=D.pres||{},nx=prox();
    <div class="ryTit">${E(D.titulo)}</div>
    <div class="rySub">${E(D.sub)}</div>
    <div class="ryOrn">❦ ✠ ❦</div>
-   ${nx?`<div class="ryCuenta">${nx.n==='0'&&!ultimo()?'Primer tomo':'Próximo tomo'}: <b>Tomo ${E(nx.n)}</b><br>${E(fecha(nx.f))}, a las 10:00${cuenta(nx)}</div>`:''}
+   ${nx?`<div class="ryCuenta">${nx.n==='0'&&!ultimo()?'Primer tomo':'Próximo tomo'}: <b>Tomo ${E(nx.n)}</b><br>${E(fecha(nx.f))}, a las ${hora(nx.f)}${cuenta(nx)}</div>`:''}
   </div>
   <div class="ryPapel">
    <div class="ryH">Presentación</div>
@@ -188,7 +190,7 @@ function pinta(){const v=$('ryV');if(!v)return;const t=VISTA!=null&&R().tomos.fi
   v.innerHTML=t?tomo(t):portada();
   v.querySelectorAll('.ryTomo').forEach(b=>b.onclick=()=>{const x=R().tomos.find(y=>y.n===b.dataset.n);
     if(x&&pub(x)){VISTA=x.n;try{localStorage.setItem('ryUlt',x.n);}catch(e){}pinta();window.scrollTo(0,0);}
-    else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las 10:00');});
+    else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las '+hora(x.f));});
   const vb=$('ryVolver');if(vb)vb.onclick=()=>{VISTA=null;audPara();pinta();window.scrollTo(0,0);};
   if(t)audMonta(t);else audPara();}
 
@@ -234,7 +236,7 @@ function home(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bn
   const html=`${nuevo?'<span class="ryNuevo">Nuevo</span>':''}<div class="ryPres">${u?'Tomo '+E(u.n)+' ya disponible':'Nuevo en BasatiNA'}</div>
     <div class="ryTit">Historia de un Reyno</div>
     <div class="rySub" style="font-size:16px">${u?E(u.t):'Del Reino de Pamplona a la Ley Paccionada, en 16 tomos'}</div>
-    ${nx?`<div class="ryNota" style="margin-top:8px">${nx.n==='0'&&!u?'Primer tomo':'Tomo '+E(nx.n)}: ${E(fecha(nx.f))}, 10:00</div>`:''}
+    ${nx?`<div class="ryNota" style="margin-top:8px">${nx.n==='0'&&!u?'Primer tomo':'Tomo '+E(nx.n)}: ${E(fecha(nx.f))}, ${hora(nx.f)}</div>`:''}
     <button class="ryBtn">${u?'Leer el tomo':'Leer la presentación'}</button>${sello(54,-12,'rsHome')}`;
   if(!c){c=document.createElement('article');c.id='ryHome';c.className='ryPapel noFB';c.onclick=()=>{const l=ultimo();VISTA=l&&nuevo?l.n:null;showTab('reyno');};}
   if(c.dataset.h!==html){c.innerHTML=html;c.dataset.h=html;}

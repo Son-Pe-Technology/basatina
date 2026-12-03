@@ -1,5 +1,5 @@
 {
- "version": 757,
+ "version": 758,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -241,7 +241,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "95ba6918510b62285b6ae99b3b956a6bccc95cd4",
+  "index.html": "d46e3bf22e6bf7c707eca026f4c2d84b664f1de5",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -304,7 +304,7 @@
   "reyno-garamond.woff2": "c3b16621adf8979441a09626be9f65c1a744bd6e",
   "reyno-sello-color.png": "e08df845d779b18c62755a61061f57afbbb17967",
   "reyno-sello-na.png": "4470a0b30217f0c1c4dfd4f4041cc6a4a3cad5b6",
-  "reyno.js": "eec1416b9c43b5dee6f3596076258a62e827a79b",
+  "reyno.js": "d2093d9895ff1b7c767be111bd9a3dd58a7f343a",
   "rios-norte.js": "0c42b87e2cd5b977ff8472d77a6574737db818b5",
   "rios-plus.js": "80278591f6fcb6b6fd60295cb8441d2081684d30",
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
