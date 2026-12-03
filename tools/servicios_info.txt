@@ -1,7 +1,7 @@
-Generado 2026-11-23 · farmacias 602 · espacios 207 · transporte 1037
+Generado 2026-12-03 · farmacias 602 · espacios 207 · transporte 1160
 ## DOTACI_Sym_Farmacias: 602 elementos · campos ['FEATURE', 'IDFARMACIA', 'TITULAR', 'DIRECCION', 'POBLACION', 'CMUNICIPIO', 'MUNICIPIO', 'ZONA', 'HELPBIDEA', 'X25830', 'Y25830', 'BEGINLIFE']
    ejemplo {"IDFARMACIA": "F00242", "TITULAR": "Pascual Echavarri, Miguel Angel", "DIRECCION": "CARRETERA  DE ARIZALA/ARITZALA ERREPIDEA, 1", "POBLACION": "Abárzuza / Abartzuza", "CMUNICIPIO": 2, "MUNICIPIO": "Abárzuza / Abartzuza", "ZONA": "Villatuerta", "HELPBIDEA": 325.0}
-catálogo WMS: 1364 capas
+catálogo WMS: 1365 capas
 
 # Capas del catálogo que parecen de espacios protegidos o transporte:
   SIGPAC_Pol_Humedales :: SIGPAC. Humedales y turberas
@@ -53,8 +53,8 @@ catálogo WMS: 1364 capas
    ejemplo {"CPARADA": 903, "PARADA": "Plaza de Labrit (centro)", "URL": "http://www.infotuc.es/visor/v1/todasllegadas.php?parada=903"}
 ## IDEMUN_Sym_Bus: 102 elementos · campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'PARADA', 'EMPRESA', 'LINEABUS', 'ORIGEN', 'DESTINO', 'TELEFONO', 'URL', 'BEGINLIFE']
    ejemplo {"CMUNICIPIO": 153, "MUNICIPIO": "Lesaka", "IDOBJECT": "153.001", "PARADA": "Calle Bitiria", "EMPRESA": "La Burundesa", "ORIGEN": "Pamplona / San Sebastian", "DESTINO": "San Sebastian / Pamplona", "TELEFONO": "948630261", "URL": "http://www.autobuseslaunion.com/es/index.asp"}
-## DOTACI_Sym_Paradas: 226 elementos · campos ['FEATURE', 'CPARADA', 'PARADA', 'DIRECCION', 'MUNICIPIO', 'ENTIDAD', 'X25830', 'Y25830', 'BEGINLIFE']
-   ejemplo {"CPARADA": 3031, "PARADA": "Pamplona/Iruña. Estación Bus. Yanguas y Miranda", "DIRECCION": "c/ Yanguas y Miranda 2 (Estación Bus)", "MUNICIPIO": "Pamplona / Iruña", "ENTIDAD": "PAMPLONA/IRUÑA (Pamplona/Iruña)"}
+## DOTACI_Sym_Paradas: 349 elementos · campos ['FEATURE', 'CPARADA', 'PARADA', 'DIRECCION', 'MUNICIPIO', 'ENTIDAD', 'X25830', 'Y25830', 'BEGINLIFE']
+   ejemplo {"CPARADA": 3177, "PARADA": "Irañeta. NA-2410 km 10,5 A", "DIRECCION": "NA-2410 km 10,5 A", "MUNICIPIO": "Irañeta", "ENTIDAD": "IRAÑETA (Irañeta)"}
 ## DOTACI_Sym_EmpresasBus: 33 elementos · campos ['FEATURE', 'EMPRESA', 'DIRECCION', 'CODPOSTAL', 'POBLACION', 'URL', 'EMAIL', 'TELEFONO', 'TELEFONO2', 'BEGINLIFE']
    ejemplo {"EMPRESA": "ALBERTO ELCARTE, S.L.", "DIRECCION": "PG. INDUSTRIAL 3-4", "CODPOSTAL": "31523", "POBLACION": "Ablitas", "URL": "https://autobuseselcarte.com/", "EMAIL": "comercial@autobuseselcarte.com", "TELEFONO": "948813358", "TELEFONO2": "626435889"}
 ## IDEMUN_Sym_Taxi: 10 elementos · campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'PARADATAXI', 'HORARIO', 'TELEFONO', 'URL', 'BEGINLIFE']
