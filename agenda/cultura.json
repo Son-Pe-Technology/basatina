@@ -40,7 +40,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bash-pamplona-en-movimiento-casa-de-la-juventud-0",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 2
+   "pq": 0
   },
   {
    "id": "cnterritoriospastoreados120261031",
@@ -68,7 +68,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-jesus-irisarri",
    "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paciclodesesionesmonograficasescueladefemi20261105",
@@ -96,7 +96,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-cultural-gora-gora-fest-2026",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paiiicicloculturalrecordarte20261108",
@@ -110,7 +110,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/iii-ciclo-cultural-record-arte",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "cnamaiamolinet20261109",
@@ -138,7 +138,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-kanthoria-eta-auto-tunea-un-viaje-por-la-historia-de-la-musica-en",
    "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paexposicionempoderandopersonassanandoment20261116",
@@ -152,7 +152,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-empoderando-personas-sanando-mentes-civivox-milagrosa",
    "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paexposicionluisascunce20261123",
@@ -222,7 +222,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-joseja-casado-0",
    "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paexposicionmaiteredondo20261201",
@@ -241,7 +241,7 @@
   {
    "id": "padiadenavarraconciertosfederaciondecorosd20261203",
    "t": "Conciertos",
-   "cat": "coro",
+   "cat": "concierto",
    "f": "2026-12-03",
    "ff": "",
    "h": "10:30",
@@ -250,7 +250,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-conciertos-federacion-de-coros-de-navarra",
    "desc": "Día de Navarra",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "pafestivalderemonte0312202620261203",
@@ -264,7 +264,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-03122026",
    "desc": "Festival de Remonte",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "padiadenavarraconciertocarlosvivesnavarraa20261203",
@@ -278,7 +278,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-concierto-carlos-vives-navarra-arena",
    "desc": "Día de Navarra",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paciclodeconciertoseuskadikoorkestrabaluar20261204",
@@ -320,7 +320,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/musical-jekyll-y-hyde-teatro-gayarre",
    "desc": "Musical",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "pamusicalannieteatrogayarre20261205",
@@ -474,7 +474,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-tarjeta-tunel-biblioteca-de-san-francisco",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 2
+   "pq": 0
   },
   {
    "id": "paciclodehumordateprisayosobrevivilaegbent20261211",
@@ -530,7 +530,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-el-senor-de-los-anillos-la-sinfonia-baluarte",
    "desc": "Concierto",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadconciertotrioarga20261213",
@@ -558,7 +558,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/talleres-de-cocina-navidena-casa-de-la-juventud",
    "desc": "Talleres de cocina navideña",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 2
+   "pq": 0
   },
   {
    "id": "pafan26festivaldeanimedenavarra20261214",
@@ -572,7 +572,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/fan-26-festival-de-anime-de-navarra",
    "desc": "FAN 26",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paconferencia100anosdefiestadeernestheming20261215",
@@ -614,7 +614,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/espectaculo-en-euskera-itzalen-tektonika-civivox-condestable",
    "desc": "Espectáculo en euskera",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadconciertospolemgirls20261215",
@@ -628,7 +628,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-spolem-girls",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "patallercollagebibliotecadesanfrancisco20261216",
@@ -642,7 +642,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-collage-biblioteca-de-san-francisco",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 2
+   "pq": 0
   },
   {
    "id": "pateatro7urte7anosteatrogayarre20261216",
@@ -670,7 +670,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-duo-illarguium",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "patallerbizitxokoreparatubicidiciembremuse20261217",
@@ -684,7 +684,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bizitxoko-repara-tu-bici-diciembre-museo-de-educacion-ambiental",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "pafestivalderemonte1712202620261217",
@@ -698,7 +698,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-17122026",
    "desc": "Festival de Remonte",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paconferenciajavierarmentiabibliotecadeyam20261217",
@@ -754,7 +754,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coro-de-hombres-gizonok",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paiiciclodemonologosfeministasfotoshormona20261218",
@@ -796,7 +796,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-rondalla-armonia",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondedonibanekogai20261219",
@@ -941,7 +941,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociaciong20261219",
    "t": "Navidad en la calle. Actuación de la Asociación Gayarre Amigos de la Ópera (AGAO)",
-   "cat": "teatro",
+   "cat": "coro",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -1006,12 +1006,12 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-blue-vibes",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "paciclodeconciertoslapamplonesaunanavidadv20261220",
    "t": "La Pamplonesa - Una Navidad a voces",
-   "cat": "coro",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "12:00",
@@ -1020,7 +1020,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-conciertos-la-pamplonesa-una-navidad-voces-teatro-gayarre",
    "desc": "Ciclo de conciertos",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "pafestivalderemonte2012202620261220",
@@ -1034,7 +1034,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-20122026",
    "desc": "Festival de Remonte",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondedonibanekogai20261220",
@@ -1193,7 +1193,7 @@
   {
    "id": "panavidadconciertoauladecantodelconservato20261220",
    "t": "Navidad. Concierto Aula de canto del Conservatorio Superior de Música de Navarra",
-   "cat": "coro",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1202,7 +1202,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-aula-de-canto-del-conservatorio-superior-de-musica-de-navarra",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadconciertocoralparroquiacorazondej20261220",
@@ -1216,7 +1216,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-parroquia-corazon-de-jesus",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondefolkkiss20261221",
@@ -1235,7 +1235,7 @@
   {
    "id": "panavidadenlacalleactuaciondeiturramakoerr20261221",
    "t": "Navidad en la calle. Actuación de Iturramako Erraldoiak-Atariandia",
-   "cat": "danza",
+   "cat": "otros",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1291,7 +1291,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261221",
    "t": "Navidad en la calle. Actuación de la Asociación Compañía de Danza Patricia Beltrán",
-   "cat": "danza",
+   "cat": "concierto",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1305,7 +1305,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261221",
    "t": "Navidad en la calle. Actuación de la Asociación Corrientes Navarras",
-   "cat": "danza",
+   "cat": "concierto",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1412,7 +1412,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-concierto-de-navidad-baluarte",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosescue20261222",
@@ -1510,7 +1510,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-de-camara-de-navarra",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadteatrodetiteresbambiunavidaenelbo20261222",
@@ -1538,7 +1538,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-sinfonietta-baluarte",
    "desc": "Concierto",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondeafosfillosdeb20261223",
@@ -1613,7 +1613,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
    "t": "Navidad en la calle. Actuación de la Asociación Compañía de Danza Patricia Beltrán",
-   "cat": "danza",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1627,7 +1627,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
    "t": "Navidad en la calle. Actuación de la Asociación Coro Gospel Alaikapela Abesbatza Elkartea",
-   "cat": "danza",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1641,7 +1641,7 @@
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
    "t": "Navidad en la calle. Actuación de la Asociación Corrientes Navarras",
-   "cat": "danza",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1706,7 +1706,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-sinfonietta-de-pamplona",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadescaperoomelcodiceperdido20261223",
@@ -1720,7 +1720,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-escape-room-el-codice-perdido",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 2
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondeazgaitariakir20261224",
@@ -1781,7 +1781,7 @@
   {
    "id": "panavidadtallerdeartesescenicaspamplonaena20261224",
    "t": "Navidad. Taller de artes escénicas: ¡Pamplona en acción!",
-   "cat": "otros",
+   "cat": "teatro",
    "f": "2026-12-24",
    "ff": "",
    "h": "",
@@ -2000,7 +2000,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-cine-bikes",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadconciertoquorumconcertoconjoakint20261226",
@@ -2014,12 +2014,12 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-quorum-concerto-con-joakin-taboada",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "panavidadcuentacuentosdenavidad20261226",
    "t": "Navidad. Cuentacuentos de Navidad",
-   "cat": "charla",
+   "cat": "teatro",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -2042,7 +2042,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-taller-de-velas-sostenibles-luz-del-arga",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 2
   },
   {
    "id": "panavidad2026espectaculofamiliarmonpetitci20261227",
@@ -2056,7 +2056,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-espectaculo-familiar-mon-petit-cirque-teatro-gayarre",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 2
   },
   {
    "id": "pafestivalsantaspascuas2026conciertosaldel20261227",
@@ -2210,7 +2210,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-la-bella-durmiente-el-musical-de-tus-recuerdos-teatro-gayarre",
    "desc": "Teatro",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 0
   },
   {
    "id": "pafestivalsantaspascuas2026conciertoenaute20261228",
@@ -2341,7 +2341,7 @@
   {
    "id": "panavidadenlacalleactuaciondelapiauniondea20261228",
    "t": "Navidad en la calle. Actuación de la Pía Unión de Auroros de Santa María",
-   "cat": "coro",
+   "cat": "concierto",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2364,7 +2364,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-taller-de-artesania-los-simbolos-perdidos",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 2
   },
   {
    "id": "panavidadteatroartilusiolamaquinadegreta20261228",
@@ -2378,7 +2378,7 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-teatro-artilusio-la-maquina-de-greta",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 1
+   "pq": 2
   },
   {
    "id": "cnkatixagoldarazena20270104",
@@ -2409,5 +2409,5 @@
    "pq": 0
   }
  ],
- "act": "2026-12-03 20:06"
+ "act": "2026-12-03 20:20"
 }
