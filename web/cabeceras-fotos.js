@@ -52,7 +52,7 @@ const CF={
  // 28 nov. 2026 (Pedro): Localidades y Comarcas, foto de Txus
  mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta','',PR,''],
  pueblos:['foto-cab2-pueblos.webp','Pirineo nevado y nieblas en los valles','Txus',CE,''],
- // 28 nov. 2026: La Historia de un Reyno
+ // 28 nov. 2026: Historia de un Reyno
  reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,'']
 };
 const st=document.createElement('style');st.textContent=`

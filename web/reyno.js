@@ -1,5 +1,5 @@
 /* =====================================================================
-   📜 LA HISTORIA DE UN REYNO (28 nov. 2026, lo pidieron Pedro y Sonia)
+   📜 HISTORIA DE UN REYNO (28 nov. 2026, lo pidieron Pedro y Sonia)
    Una obra en 16 tomos, uno cada sábado a las 10:00 (contenido en web/reyno-datos.js).
    Aspecto: papel viejo amarillento y letras antiguas (Cinzel, IM Fell English y EB Garamond,
    las tres libres con licencia OFL, guardadas en la app para que funcionen sin internet).
@@ -121,7 +121,7 @@ const firmaSello=()=>`<div class="ryFirmaS">${sello(150,-8)}<div class="ryFirmaT
 
 /* ---------- la pantalla ---------- */
 const sec=svSec('reyno','<div id="ryV" class="noFB"></div>');
-try{TITLES.reyno='La Historia de un Reyno';PVS_ESC.reyno='pueblo';}catch(e){}
+try{TITLES.reyno='Historia de un Reyno';PVS_ESC.reyno='pueblo';}catch(e){}
 let VISTA=null;   // null = portada; n = tomo
 function portada(){const D=R(),P=D.pres||{},nx=prox();
   return `<div class="ryPapel">
@@ -177,7 +177,7 @@ function pinta(){const v=$('ryV');if(!v)return;const t=VISTA!=null&&R().tomos.fi
 function home(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bnaNow');if(!now)return;
   let c=$('ryHome');const u=ultimo(),nx=prox(),nuevo=u&&Date.now()-Date.parse(u.f)<7*864e5;
   const html=`${nuevo?'<span class="ryNuevo">Nuevo</span>':''}<div class="ryPres">${u?'Tomo '+E(u.n)+' ya disponible':'Nuevo en BasatiNA'}</div>
-    <div class="ryTit">La Historia de un Reyno</div>
+    <div class="ryTit">Historia de un Reyno</div>
     <div class="rySub" style="font-size:16px">${u?E(u.t):'Del Reino de Pamplona a la Ley Paccionada, en 16 tomos'}</div>
     ${nx?`<div class="ryNota" style="margin-top:8px">${nx.n==='0'&&!u?'Primer tomo':'Tomo '+E(nx.n)}: ${E(fecha(nx.f))}, 10:00</div>`:''}
     <button class="ryBtn">${u?'Leer el tomo':'Leer la presentación'}</button>${sello(54,-12,'rsHome')}`;
@@ -192,7 +192,7 @@ setInterval(()=>{try{if($('t-mtiempo')&&$('t-mtiempo').classList.contains('on'))
 function menu6(){const g=$('bnaDGrid');if(!g||g.querySelector('[data-m6="Historia de un Reyno"]'))return;
   if(!g.querySelector('.dgroup.m6G'))return;   // el menú aún no está montado
   const d=document.createElement('div');d.className='dgroup m6G m6Solo m6Ft';d.dataset.m6='Historia de un Reyno';
-  d.innerHTML='<span data-k="Historia de un Reyno">La Historia de un Reyno</span><i>▸</i>';
+  d.innerHTML='<span data-k="Historia de un Reyno">Historia de un Reyno</span><i>▸</i>';
   d.onclick=e=>{e.stopPropagation();VISTA=null;showTab('reyno');try{menu(false);}catch(x){}};
   g.prepend(d);}
 const dg=$('bnaDGrid');if(dg)new MutationObserver(menu6).observe(dg,{childList:true});setTimeout(menu6,500);setTimeout(menu6,2500);
@@ -201,5 +201,5 @@ const _st=showTab;showTab=function(t){const r=_st.apply(this,arguments);
   if(t==='reyno'){pinta();const s=document.querySelector('#pvSec .pvsT small');if(s)s.textContent='Mil años de historia';}
   if(t==='mtiempo')setTimeout(home,300);return r;};
 setTimeout(home,1500);
-try{Object.assign(I18N.eu,{'La Historia de un Reyno':'Erresuma baten Historia'});}catch(e){}
+try{Object.assign(I18N.eu,{'Historia de un Reyno':'Erresuma baten Historia'});}catch(e){}
 })();
