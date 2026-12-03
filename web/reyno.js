@@ -192,7 +192,13 @@ function pinta(){const v=$('ryV');if(!v)return;const t=VISTA!=null&&R().tomos.fi
     if(x&&pub(x)){VISTA=x.n;try{localStorage.setItem('ryUlt',x.n);}catch(e){}pinta();window.scrollTo(0,0);}
     else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las '+hora(x.f));});
   const vb=$('ryVolver');if(vb)vb.onclick=()=>{VISTA=null;audPara();pinta();window.scrollTo(0,0);};
-  if(t)audMonta(t);else audPara();}
+  if(t){audMonta(t);ctTomo(t);}else audPara();}
+/* 📊 contador anónimo (3 dic. 2026, web/contador.js): cada tomo abierto y si se ha leído hasta el final (cuando se ve el sello) */
+const ctK=t=>String(t.n).toLowerCase().replace(/[^a-z0-9]/g,'');
+function ctTomo(t){try{if(!window.bnCuenta)return;bnCuenta('reyno-t'+ctK(t));
+  const v=$('ryV'),fin=v&&v.lastElementChild&&(v.lastElementChild.lastElementChild||v.lastElementChild);
+  if(!fin||!('IntersectionObserver' in window))return;
+  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();if(VISTA===t.n)bnCuenta('reyno-fin-t'+ctK(t));}},{threshold:0.5});io.observe(fin);}catch(e){}}
 
 /* ---------- 🎧 escuchar el tomo (3 dic. 2026) ----------
    Audio generado una vez por tools/reyno_voz.py (Google Chirp 3 HD) en https://basatina.es/audio/.
@@ -220,7 +226,7 @@ async function audMonta(t){const box=$('ryAud');if(!box)return;const L=await aud
   const marca=()=>{const c=AU.currentTime;let k=-1;pk.forEach((x,i)=>{if(c>=x)k=i;});
     document.querySelectorAll('#ryV .ryAp').forEach(a=>a.classList.toggle('ryLee',+a.dataset.i===k&&!AU.paused));};
   pl.onclick=()=>{if(AU.paused){AU.play().catch(()=>toast&&toast('No se ha podido cargar el audio. ¿Tienes internet?'));}else AU.pause();};
-  AU.onplay=()=>{pl.textContent='❚❚';marca();};AU.onpause=()=>{pl.textContent='▶';marca();};
+  AU.onplay=()=>{pl.textContent='❚❚';marca();try{if(window.bnCuenta)bnCuenta('reyno-oir-t'+ctK(t));}catch(e){}};AU.onpause=()=>{pl.textContent='▶';marca();};
   AU.ontimeupdate=()=>{r.value=AU.currentTime;tt.textContent=mmss(AU.currentTime)+' / '+mmss(A.seg);marca();};
   AU.onended=()=>{pl.textContent='▶';marca();};
   r.oninput=()=>ir(+r.value);

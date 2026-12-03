@@ -54,7 +54,7 @@
 <ul>
 <li>Tus ajustes (idioma, tema, pueblo elegido…) y tus datos de Mi Espacio.</li>
 <li>La sesión de tu cuenta, si has entrado (la gestiona Google Firebase).</li>
-<li>Qué día se contó tu visita en el contador anónimo de uso (sin ningún dato tuyo; lo puedes desactivar en «Preferencias de privacidad»).</li>
+<li>Qué día se contó tu visita en el contador anónimo de uso y qué secciones ya se han contado hoy (sin ningún dato tuyo; lo puedes desactivar en «Preferencias de privacidad»).</li>
 </ul>
 <p>Se borra todo al borrar los datos de la app o al desinstalarla (en la web, al borrar los datos del sitio en el navegador).</p>`],
 
@@ -85,7 +85,7 @@
   ['⚙️','Preferencias de privacidad',()=>`
 <p>Aquí decides tú:</p>
 <div class="bnaLegOpt"><label><input type="checkbox" class="bnaLegUso" ${noUso()?'':'checked'}> <b>Contar mi visita en el contador anónimo de uso</b></label>
-<small>Suma +1 a un total el primer día que abres la app cada día y cada mes. No envía ningún dato tuyo ni de tu móvil. Nos ayuda a saber si la app se usa.</small></div>
+<small>Suma +1 a un total el primer día que abres la app cada día y cada mes, y cada vez que abres una sección (por ejemplo, un tomo de Historia de un Reyno). No envía ningún dato tuyo ni de tu móvil. Nos ayuda a saber si la app se usa y qué partes gustan más.</small></div>
 <div class="bnaLegOpt"><b>📍 Ubicación, 📷 cámara y 🔔 notificaciones</b>
 <small>Son permisos del móvil: los das o los quitas en <b>Ajustes del móvil → Aplicaciones → BasatiNA → Permisos</b> (y Notificaciones).</small></div>
 <div class="bnaLegOpt"><b>📦 Mis datos guardados en este móvil</b>

@@ -209,6 +209,18 @@ service cloud.firestore {
         && mas1('activos') && mas1('app') && mas1('web') && mas1('nuevos') && mas1('gpsRuta') && mas1('gpsBusca') && mas1('gpsCasa');
     }
 
+    // ---------- 📊 contador de visitas por sección (3 dic. 2026) ----------
+    // contador/AAAA-MM-DD~seccion (p. ej. 2026-12-03~reyno o 2026-12-03~reyno-t0):
+    //   v = veces que se ha abierto ese día; d = móviles distintos ese día (el móvil solo recuerda
+    //   en qué secciones ya ha contado hoy). Igual que «estadisticas»: sin identificadores, sin
+    //   necesidad de entrar, solo +1 y solo en el día de hoy. Leer: solo administradores (regla de arriba).
+    match /contador/{id} {
+      allow create, update: if id.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}~[a-z0-9_-]{1,40}')
+        && fechaOk(id[0:10])
+        && request.resource.data.keys().hasOnly(['v', 'd'])
+        && mas1('v') && mas1('d');
+    }
+
     // ---------- 🏆 clasificación de los juegos (21 nov. 2026) ----------
     // clasif/{uid}: puntos de cada juego de quien tiene cuenta confirmada y quiere salir en la clasificación.
     // Público: el apodo y los puntos. Solo el dueño escribe; el apodo tiene que ser el suyo.

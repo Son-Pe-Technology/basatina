@@ -110,6 +110,8 @@ def main():
         X, Y, Z = 'pruebaX' + R, 'pruebaY' + R, 'pruebaZ' + R
         docs += [nom('avisos', i) for i in (X, Y, Z)] + [nom('avisos_priv', i) for i in (X, Y, Z)]
         RF1, RF2, RF3 = 'pruebaRf1' + R, 'pruebaRf2' + R, 'pruebaRf3' + R
+        CT = manana + '~prueba' + R
+        docs += [nom('contador', CT)]
         docs += [nom('refranes', i) for i in (RF1, RF2, RF3)]
         print('Cuentas de prueba creadas. Empiezan las pruebas:\n')
 
@@ -154,6 +156,15 @@ def main():
         prueba(31, 'Anónimo borra el refrán pendiente', 'denegado', lambda: commit([{'delete': nom('refranes', RF1)}], N['tok']))
         commit([{'update': {'name': nom('refranes', RF1), 'fields': {'estado': S('publicado')}}, 'updateMask': {'fieldPaths': ['estado']}}], adm)
         prueba(32, 'Sin entrar, lee el refrán ya publicado', 'permitido', lambda: pide(f"{FS}/refranes/{RF1}"))
+
+        # --- 📊 contador de visitas por sección (3 dic. 2026) ---
+        ct = lambda doc, campos: commit([{'transform': {'document': nom('contador', doc), 'fieldTransforms': [{'fieldPath': f, 'increment': I(n)} for f, n in campos]}}], None)
+        prueba(33, 'Sin entrar, suma +1 a una sección (visita y móvil)', 'permitido', lambda: ct(CT, [('v', 1), ('d', 1)]))
+        prueba(34, 'Sin entrar, suma +20 visitas de golpe', 'denegado', lambda: ct(CT, [('v', 20)]))
+        prueba(35, 'Sin entrar, mete un campo que no es del contador', 'denegado', lambda: ct(CT, [('quien', 1)]))
+        prueba(36, 'Sin entrar, suma a un día de hace un mes', 'denegado', lambda: ct('2026-01-01~prueba' + R, [('v', 1)]))
+        prueba(37, 'Sin entrar, lee el contador de secciones', 'denegado', lambda: pide(f"{FS}/contador/{CT}"))
+        prueba(38, 'A (con cuenta) lee el contador de secciones', 'denegado', lambda: pide(f"{FS}/contador/{CT}", tok=A['tok']))
     finally:
         # --- limpiar SIEMPRE ---
         try:
