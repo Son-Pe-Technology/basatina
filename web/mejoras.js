@@ -456,7 +456,7 @@ const PQ_S=[
  ['🌵','Bardenas Reales','Arguedas y Ribera','Un paisaje como de otro planeta. Pasa por el centro de información y haz la ruta por las pistas marcadas (en coche, bici o a pie). Lleva agua y gorra.',42.1858,-1.5208,'Todas',''],
  ['💧','Nacedero del Urederra','Baquedano','El río nace con aguas turquesa. Paseo de unas 2 horas ida y vuelta. Hay cupo diario y en temporada hay que reservar.',42.7684,-2.1100,'Desde 6 años','https://www.urederra.com'],
  ['🌲','Selva de Irati','Orbaizeta / Ochagavía','El gran hayedo. Desde las Casas de Irati salen paseos cortos y fáciles por el bosque y junto al embalse. Precioso en otoño.',42.9878,-1.1050,'Todas','']];
-const PQ_KW=/infantil|niñ[oa]s|famili|txiki|haur|cuentacuentos|títeres|titeres|marioneta|payas|magia|clown|ludoteca|peques|kids/i;
+const PQ_KW=/infantil|niñ[oa]s|famili|txiki|haur|cuentacuentos|títeres|titeres|marioneta|payas|magia|clown|ludoteca|peques|kids/i;window.PQ_KW=PQ_KW;   // lo usa también el panel «Mover» de la Agenda (index.html)
 let PQV='sitios',PQQ='',PQC=false,PQN=40;
 svSec('peques',`<div class="card"><b>🧸 Para los peques</b><div class="note">Planes para ir con niños por Navarra: sitios para visitar, parques infantiles, paseos fáciles y actividades infantiles de la agenda.</div>
   <div class="seg" id="pqSeg" style="margin-top:8px"><button class="btn on" data-v="sitios">🎈 Sitios</button><button class="btn" data-v="juegos">🛝 Parques</button><button class="btn" data-v="rutas">🥾 Paseos</button><button class="btn" data-v="agenda">🎭 Agenda</button></div>
@@ -482,10 +482,13 @@ async function pqRender(){const el=$('pqList'),q=N(PQQ);$('pqSeg').querySelector
         (L.length>PQN?`<div class="row"><button class="btn" id="pqMas">Ver más (${fmtN(L.length-PQN,0)})</button></div>`:'');
       el.querySelectorAll('[data-ru]').forEach(d=>d.onclick=()=>pqRuta(d.dataset.ru));const mb=$('pqMas');if(mb)mb.onclick=()=>{PQN+=40;pqRender();};});return;}
   // agenda infantil (agenda cultural)
-  el.innerHTML='<div class="note">Cargando la agenda…</div>';let G=null;try{G=await jsLoad('agenda/cultura.json',{eventos:[]});}catch(e){}
-  const hoy=hoyYmd(),E=((G&&G.eventos)||[]).filter(e=>(e.ff||e.f)>=hoy&&PQ_KW.test((e.t||'')+' '+(e.desc||'')+' '+(e.cat||''))).sort((a,b)=>(a.f<hoy?hoy:a.f).localeCompare(b.f<hoy?hoy:b.f));
-  el.innerHTML=E.length?E.slice(0,60).map(e=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>🎭 ${esc(e.t)}</b><div class="s">📅 ${e.ff&&e.ff!==e.f?'Hasta el '+fLarga(e.ff):fLarga(e.f)}${e.h?' · '+esc(e.h):''}</div><div class="s">📍 ${esc([e.lugar,e.pueblo].filter(Boolean).join(', '))}</div>${e.url?`<div class="s"><a href="${esc(e.url)}" target="_blank" rel="noopener">Más información ›</a></div>`:''}</div></div>`).join('')
-    :'<div class="note">Ahora mismo no hay actividades infantiles en la agenda cultural. Mira también la 🎭 Agenda cultural completa.</div><div class="row"><button class="btn" onclick="showTab(\'cultura\')">🎭 Ver la agenda cultural</button></div>';}
+  el.innerHTML='<div class="note">Cargando la agenda…</div>';let EV=[];try{EV=typeof agMezcla==='function'?await agMezcla():((await jsLoad('agenda/cultura.json',{eventos:[]})).eventos||[]);}catch(e){}
+  // 3 dic. 2026: lo que los administradores han movido manda (pq 1 o 2 sale; pq 0 no); si no, por palabras
+  const esPq=e=>e.pq!=null?+e.pq>0:PQ_KW.test((e.t||'')+' '+(e.desc||'')+' '+(e.cat||''));
+  const hoy=hoyYmd(),E=EV.filter(e=>(e.ff||e.f)>=hoy&&esPq(e)).sort((a,b)=>(a.f<hoy?hoy:a.f).localeCompare(b.f<hoy?hoy:b.f));
+  el.innerHTML=E.length?E.slice(0,60).map(e=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>🎭 ${esc(e.t)}</b><div class="s">📅 ${e.ff&&e.ff!==e.f?'Hasta el '+fLarga(e.ff):fLarga(e.f)}${e.h?' · '+esc(e.h):''}</div><div class="s">📍 ${esc([e.lugar,e.pueblo].filter(Boolean).join(', '))}</div>${e.url?`<div class="s"><a href="${esc(e.url)}" target="_blank" rel="noopener">Más información ›</a></div>`:''}${typeof TECH!=='undefined'&&TECH?`<div class="row"><button class="btn" data-pmv="${esc(e.id)}">Mover</button></div><div data-pmvc="${esc(e.id)}"></div>`:''}</div></div>`).join('')
+    :'<div class="note">Ahora mismo no hay actividades infantiles en la agenda cultural. Mira también la 🎭 Agenda cultural completa.</div><div class="row"><button class="btn" onclick="showTab(\'cultura\')">🎭 Ver la agenda cultural</button></div>';
+  el.querySelectorAll('[data-pmv]').forEach(b=>b.onclick=()=>{const ev=E.find(x=>x.id===b.dataset.pmv),c=el.querySelector(`[data-pmvc="${b.dataset.pmv}"]`);if(ev&&c&&window.agMover)agMover(ev,c,()=>pqRender());});}
 // abrir la ficha de una ruta en Escapadas
 function pqRuta(id){showTab('monte');let n=0;const t=setInterval(()=>{n++;try{if(typeof RU!=='undefined'&&RU.todas&&RU.todas.length){const r=RU.todas.find(x=>x.id===id);clearInterval(t);if(r&&typeof ruFicha==='function')ruFicha(r);return;}}catch(e){}if(n>40)clearInterval(t);},250);}
 $('pqSeg').querySelectorAll('button').forEach(b=>b.onclick=()=>{PQV=b.dataset.v;PQN=40;pqRender();});

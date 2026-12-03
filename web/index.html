@@ -4393,12 +4393,36 @@ function bzIr(tipo,plant){showTab('buzon');setTimeout(()=>{const b=[...document.
 const AG_PATH='agenda/cultura.json',AG_DEF={eventos:[]};
 const AG_CATS=[['','Todo','✨'],['concierto','Conciertos','🎵'],['teatro','Teatro','🎭'],['charla','Charlas','🎤'],['expo','Exposiciones','🖼️'],['coro','Coros','🎶'],['cine','Cine','🎬'],['danza','Danza','💃'],['otros','Otros','📌']];
 let AGCAT='',AGMES=null,AGSEL=null,AGED=null,AGPUE='';
+/* 3 dic. 2026 (Pedro): los administradores mueven eventos de pestaña. Lo que deciden va a agenda/ajustes.json
+   = {ev:{<id>:{cat, pq}}}, que el robot de la agenda (tools/cultura.py) respeta y la app aplica al momento.
+   cat = tipo en la Agenda (concierto, teatro…). pq = dónde sale: 0 solo en la Agenda, 1 en la Agenda y en
+   «Para los peques», 2 solo en «Para los peques». Sin pq, Para los peques los elige por palabras (PQ_KW). */
+const AJ_PATH='agenda/ajustes.json',AJ_DEF={ev:{}};
+async function agMezcla(fresh){const G=await jsLoad(AG_PATH,AG_DEF,fresh);let A=AJ_DEF;try{A=await jsLoad(AJ_PATH,AJ_DEF,fresh);}catch(e){}
+  const aj=(A&&A.ev)||{};return (G.eventos||[]).map(e=>aj[e.id]?Object.assign({},e,aj[e.id]):e);}
+window.agMezcla=agMezcla;
+const AG_DEST=[[0,'Solo en la Agenda'],[1,'En la Agenda y en Para los peques'],[2,'Solo en Para los peques']];
+// panel «Mover» de un evento (lo usan la Agenda y Para los peques)
+window.agMover=function(e,cont,listo){const pq=e.pq==null?(window.PQ_KW&&PQ_KW.test((e.t||'')+' '+(e.desc||'')+' '+(e.cat||''))?1:0):+e.pq;
+  cont.innerHTML=`<div class="agMv" style="margin-top:8px;padding:10px;border-radius:12px;background:rgba(61,112,49,.08)">
+    <div class="note"><b>¿Dónde sale?</b></div><div class="row agMvD" style="flex-wrap:wrap;gap:6px;margin-top:4px">${AG_DEST.map(([v,t])=>`<button class="btn${v===pq?' on':''}" data-pq="${v}">${t}</button>`).join('')}</div>
+    <div class="note" style="margin-top:8px"><b>Tipo en la Agenda</b></div><div class="row agMvC" style="flex-wrap:wrap;gap:6px;margin-top:4px">${AG_CATS.slice(1).map(c=>`<button class="btn${c[0]===e.cat?' on':''}" data-c="${c[0]}">${c[1]}</button>`).join('')}</div>
+    <div class="row" style="margin-top:8px"><button class="btn pri" data-g="1" style="flex:1">Guardar</button><button class="btn" data-x="1">Cancelar</button></div><div class="note" data-m="1"></div></div>`;
+  let selP=pq,selC=e.cat||'otros';const B=cont.querySelector('.agMv');
+  B.querySelectorAll('[data-pq]').forEach(b=>b.onclick=()=>{selP=+b.dataset.pq;B.querySelectorAll('[data-pq]').forEach(x=>x.classList.toggle('on',x===b));});
+  B.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{selC=b.dataset.c;B.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('on',x===b));});
+  B.querySelector('[data-x]').onclick=()=>{cont.innerHTML='';};
+  B.querySelector('[data-g]').onclick=async()=>{const m=B.querySelector('[data-m]');m.textContent='Guardando…';
+    try{await jsEdit(AJ_PATH,AJ_DEF,d=>{d.ev=d.ev||{};d.ev[e.id]={cat:selC,pq:selP,t:(e.t||'').slice(0,60)};},'Agenda: mover «'+(e.t||'').slice(0,40)+'»');
+      m.textContent='Guardado. Sale así en todos los móviles en unos minutos.';setTimeout(()=>{cont.innerHTML='';if(listo)listo();},700);}
+    catch(x){m.textContent='No se ha podido guardar: '+x.message;}};};
 const agNorm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const agPueOk=e=>!AGPUE||agNorm((e.pueblo||'')+' '+(e.lugar||'')).includes(agNorm(AGPUE));
 const agIco=c=>(AG_CATS.find(x=>x[0]===c)||AG_CATS[8])[2];
 const agEnDia=(e,d)=>e.f===d||(e.ff&&e.f<=d&&e.ff>=d);
 async function agRender(){const G=await jsLoad(AG_PATH,AG_DEF),hoy=hoyYmd();if(!AGMES)AGMES=hoy.slice(0,7);if(!AGSEL)AGSEL=hoy;
-  const E=(G.eventos||[]).filter(e=>(!AGCAT||e.cat===AGCAT)&&agPueOk(e));
+  const EM=await agMezcla();
+  const E=EM.filter(e=>+e.pq!==2&&(!AGCAT||e.cat===AGCAT)&&agPueOk(e));
   { const dl=document.getElementById('agPueL'),P=[...new Set((G.eventos||[]).map(e=>(e.pueblo||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
     if(dl&&dl.children.length!==P.length)dl.innerHTML=P.map(p=>`<option value="${esc(p)}">`).join('');
     const pi=document.getElementById('agPue');if(pi&&!pi.oninput)pi.oninput=()=>{AGPUE=pi.value.trim();agRender();};
@@ -4420,10 +4444,12 @@ async function agRender(){const G=await jsLoad(AG_PATH,AG_DEF),hoy=hoyYmd();if(!
     <div class="s">${e.ff&&e.ff!==e.f?'Del '+foFecha(e.f)+' al '+foFecha(e.ff):fLarga(e.f)}${e.h?' · '+esc(e.h)+' h':''}</div>
     <div class="s">📍 ${esc(e.lugar||'')}${e.pueblo?(e.lugar?', ':'')+esc(e.pueblo):''}</div>${e.desc?`<div class="s">${esc(e.desc)}</div>`:''}
     ${urlOk(e.url)?`<div class="s"><a href="${esc(e.url)}" target="_blank">🔗 Más información / entradas</a></div>`:''}
-    ${TECH?`<div class="row"><button class="btn" data-ed="${esc(e.id)}">✏️ Editar</button></div>`:''}</div></div>`;
+    ${+e.pq===1?'<div class="s">🧸 También en Para los peques</div>':''}
+    ${TECH?`<div class="row"><button class="btn" data-mv="${esc(e.id)}">Mover</button><button class="btn" data-ed="${esc(e.id)}">✏️ Editar</button></div><div data-mvc="${esc(e.id)}"></div>`:''}</div></div>`;
   const fies=(typeof abFiestas==='function'?abFiestas(AGSEL):[]).filter(p=>!AGPUE||agNorm(p).includes(agNorm(AGPUE)));
   document.getElementById('agDia').innerHTML=`<b>📅 ${fLarga(AGSEL)}</b>${fies.length?`<div class="note" style="margin:4px 0">🎉 <b>Fiesta local</b> en ${fies.slice(0,25).map(esc).join(', ')}${fies.length>25?' y '+(fies.length-25)+' más':''} <span class="note">(calendario oficial de festivos)</span></div>`:''}${del.length?del.map(fila).join(''):'<div class="note">No tenemos nada apuntado este día.</div>'}
     ${prox.length?'<div style="margin-top:12px"><b>Próximamente</b></div>'+prox.map(fila).join(''):''}`;
+  document.querySelectorAll('#agDia [data-mv]').forEach(b=>b.onclick=()=>{const ev=EM.find(x=>x.id===b.dataset.mv),c=b.closest('.st').querySelector('[data-mvc]');if(ev&&c)agMover(ev,c,()=>agRender());});
   document.querySelectorAll('#agDia [data-ed]').forEach(b=>b.onclick=()=>{AGED=(G.eventos||[]).find(x=>x.id===b.dataset.ed)||null;agAdmin();document.getElementById('agAdm').scrollIntoView({behavior:'smooth'});});
   if(TECH)agAdmin();}
 function agAdmin(){const el=document.getElementById('agAdm'),e=AGED||{f:AGSEL||hoyYmd(),cat:'concierto'};
@@ -5187,7 +5213,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="efemerides.js?v=b4dea96e"></script>
 <script src="rutas-ui.js?v=2569c173"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=123b0e6b"></script>
+<script src="mejoras.js?v=f54058c8"></script>
 <script src="comunidad.js?v=81665073"></script>
 <script src="cuenta.js?v=4d9bc833"></script>
 <script src="claves.js?v=244e3135"></script>
@@ -5229,12 +5255,12 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="inicio-centro.js?v=d748e248"></script>
 <script src="ia-noticias.js?v=f2f3b891"></script>
 <script src="inicio-vivo.js?v=cc153909"></script>
-<script src="menu6.js?v=959a1215"></script>
+<script src="menu6.js?v=d93e47c0"></script>
 <script src="cuadrilla.js?v=e1a9d1fe"></script>
 <script src="superadmin.js?v=748a0c00"></script>
 <script src="perfil-foto.js?v=1fb34f35"></script>
 <script src="fotos-propias.js?v=90281991"></script>
-<script src="cabeceras-fotos.js?v=e2491596"></script>
+<script src="cabeceras-fotos.js?v=dba96485"></script>
 <script src="atras.js?v=cc33948e"></script>
 <script src="cierre.js?v=88ceb10f"></script>
 <script src="ajustes-plegable.js?v=f28194ff"></script>
@@ -5248,7 +5274,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 
 <script src="pestanas-filas.js?v=49c26a4c"></script>
 <script src="retoques-28nov.js?v=d3519d0c"></script>
-<script src="botones-mapas.js?v=fb323353"></script>
+<script src="botones-mapas.js?v=32dc64bb"></script>
 <script src="filas-botones.js?v=1f332105"></script>
 <script src="radares-ui.js?v=b325455a"></script>
 <script src="reyno-datos.js?v=c7e986f0"></script>

@@ -178,6 +178,16 @@ todo = uni
 fuera = [e for e in todo if prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat")))]
 for e in fuera: print("  🚫", prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat"))), "·", e.get("t"))
 todo = [e for e in todo if e not in fuera]
+# 3 dic. 2026 (Pedro): lo que los administradores han movido desde la app (agenda/ajustes.json) manda
+try:
+    AJ = json.load(open("agenda/ajustes.json")).get("ev", {})
+except Exception:
+    AJ = {}
+for e in todo:
+    a = AJ.get(e.get("id"))
+    if a:
+        if a.get("cat"): e["cat"] = a["cat"]
+        if "pq" in a: e["pq"] = a["pq"]
 todo.sort(key=lambda e: (e["f"], e.get("h") or "99", e["t"]))
 os.makedirs("agenda", exist_ok=True)
 json.dump({"eventos": todo, "act": time.strftime("%Y-%m-%d %H:%M")}, open(PATH, "w"), ensure_ascii=False, indent=1)
