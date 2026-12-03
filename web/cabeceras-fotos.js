@@ -56,7 +56,8 @@ const CF={
  reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,''],
  // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero y Vivienda
  vias3:['foto-cab2-vias3.webp','N-135 con niebla y lluvia',S,PR,''],
- setas:['foto-cab2-setas.webp','boletus entre el musgo',P,PR,''],
+ setas:['foto-cab2-setas.webp','boletus entre el musgo','Alejandro P.',CE,''],   // 3 dic. 2026: la foto es de Alejandro P.
+ comarcas:['foto-cab2-comarcas.webp','valle del Pirineo en otoño',S,PR,''],   // 3 dic. 2026: pestaña «Comarcas y valles» de Localidades
  vivienda:['foto-cab2-vivienda.webp','grúas al atardecer',P,PR,'']
 };
 const st=document.createElement('style');st.textContent=`
@@ -82,15 +83,17 @@ window.cfRepinta=()=>{try{if(typeof BNTAB!=='undefined'){cab(BNTAB);cred(BNTAB);
 function firma(el,f){let e=el.querySelector(':scope>.cfFirma');if(!f){if(e)e.remove();return;}
   if(!e){e=document.createElement('em');e.className='cfFirma';el.appendChild(e);}e.textContent='© '+(f[2]?(FIRMA[f[2]]||f[2]):'Foto libre');}
 const CF_SUB={mascotas:'Los de cuatro patas también son de casa'};   // subtítulo propio (si no, el de la escena)
-function cab(t){const el=$('pvSec');if(!el)return;const f=CFX(t);firma(el,f);
+const CFK=t=>(t==='pueblos'&&document.querySelector('#pbTabs button.on[data-v="c"]'))?'comarcas':t;
+function cab(t){const el=$('pvSec');if(!el)return;const f=CFX(CFK(t));firma(el,f);
   if(CF_SUB[t]){const sm=el.querySelector('.pvsT small');if(sm)sm.textContent=CF_SUB[t];}
   if(f){el.classList.add('cfFoto');el.style.backgroundImage=`url("${f[0]}")`;try{if(PVSraf){cancelAnimationFrame(PVSraf);PVSraf=0;}}catch(e){}}   // sin animación debajo: ahorra batería
   else if(el.classList.contains('cfFoto')){el.classList.remove('cfFoto');el.style.backgroundImage='';}}
-function cred(t){const f=CFX(t);if(!f)return;const sec=document.querySelector('section.on')||$('t-'+t);if(!sec)return;
+function cred(t){const f=CFX(CFK(t));if(!f)return;const sec=document.querySelector('section.on')||$('t-'+t);if(!sec)return;
   let d=sec.querySelector(':scope>.cfCred');if(!d){d=document.createElement('div');d.className='cfCred';sec.appendChild(d);}
   const [,q,a,l,u]=f;d.innerHTML=a?`📷 Cabecera: ${q}, ${u?`<a href="${u}" target="_blank" rel="noopener">${a}</a>`:a} (${l}).`:`📷 Cabecera: ${q}.`;   // sin autor: solo qué es
   d.querySelectorAll('a').forEach(x=>x.onclick=e=>{if(window.amAbre){e.preventDefault();amAbre(x.href);}});}
 const _st=showTab;showTab=function(t){_st.apply(this,arguments);try{cab(t);cred(t);}catch(e){console.log('cabeceras',e);}};
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#pbTabs button'))setTimeout(()=>{try{cab('pueblos');cred('pueblos');}catch(x){}},0);});
 // al volver a la app, la animación puede haber vuelto a arrancar
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BNTAB!=='undefined'&&CFX(BNTAB))setTimeout(()=>cab(BNTAB),50);});
 })();
@@ -102,7 +105,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BN
    se enseña la de la cabecera. Para añadir una: guárdala en web/fotos-full/ y pon la sección en CF_FULL.
    ===================================================================== */
 (function(){
-const CF_FULL=new Set(['vias3','setas','vivienda','biodiversidad','monte','pedalea','noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
+const CF_FULL=new Set(['comarcas','vias3','setas','vivienda','biodiversidad','monte','pedalea','noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;

@@ -46,7 +46,7 @@ const M6_FAM={
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias','Titulares y noticias curiosas'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
  tiempo:['El tiempo','Ahora, radar, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
- biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['NA a Pie','Rutas a pie, en bici, en moto y de picnic'],
+ biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, en bici, en moto y de picnic'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos, cocina y museos'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
@@ -279,7 +279,7 @@ function riadas(){const s=$('t-prev');if(!s||$('m6Riadas'))return;s.insertAdjace
    · En 👤 Lo mío › «Accesos rápidos del menú» se pueden elegir a mano (localStorage «bnaAcc»). */
 const ACC_DEF=['tiempo','caudal','incid','gas','cultura','monte'];
 const ACC_N=6;   // 27 nov. 2026: 6 accesos (2 filas de 3); antes eran 4
-const ACC_CORTO={mtiempo:'Inicio',noticias:'Noticias',cerca:'Cerca',tiempo:'El tiempo',caudal:'Ríos',sismo:'Terremotos',biodiversidad:'Flora y fauna',monte:'NA a Pie',
+const ACC_CORTO={mtiempo:'Inicio',noticias:'Noticias',cerca:'Cerca',tiempo:'El tiempo',caudal:'Ríos',sismo:'Terremotos',biodiversidad:'Flora y fauna',monte:'Escapadas',
  incid:'Carreteras',gas:'Gasolina',bus:'Transporte',pueblos:'Localidades',comer:'Comer',super:'Compras',salud:'Salud',vivienda:'Vivienda',empleo:'Empleo',
  voluntariado:'Voluntariado',mascotas:'Peludos',cultura:'Agenda',juegos:'Juegos'};
 const ACC_TODAS=Object.keys(ACC_CORTO);

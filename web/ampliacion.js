@@ -38,9 +38,9 @@ dr.addEventListener('click',e=>{const g=e.target.closest('.dgroup');if(!g)return
 // renombrar
 setLabel('comunidad','📣 Alertas ciudadanas');title('comunidad','📣 Alertas ciudadanas');
 setLabel('fotos','🖼️ Fotos y reto del mes');title('fotos','🖼️ Fotos');
-setLabel('monte','🥾 NA a Pie: rutas, cuevas, baño…');title('monte','🥾 NA a Pie');
+setLabel('monte','🥾 Escapadas: rutas, cuevas, baño…');title('monte','🥾 Escapadas');   // 3 dic. 2026 (Pedro): vuelve a llamarse «Escapadas»
 setLabel('misdep','⭐ Mi calendario');title('misdep','⭐ Mi calendario');
-try{BNL.monte='NA a Pie';BNL.fotos='Fotos';}catch(e){}
+try{BNL.monte='Escapadas';BNL.fotos='Fotos';}catch(e){}
 // Recolección pasa a Vida silvestre
 (function(){const b=btn('natura'),vs=grupo('Vida silvestre');if(b&&vs&&vs.nextElementSibling)vs.nextElementSibling.appendChild(b);})();
 // Turismo se une a Localidades
