@@ -1,5 +1,5 @@
 {
- "version": 754,
+ "version": 755,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -274,7 +274,7 @@
   "naturaleza-catalogo.js": "d0b255c1220641a4c60ca0430c7ac66c43e87b12",
   "novedades.js": "892bb806ad62ef9dc4a34e645b6b637d74caeee6",
   "ocio-ui.js": "e4b1dcaac13440446e05286e010a9571f4a21960",
-  "ocio.js": "ed8bc6aea6e4ef5cc148fe56191f1bfbbb468dfd",
+  "ocio.js": "7901a8cc959561a0b2d0185477aa9573105b042f",
   "oficial.js": "882650e1e8b4034051139c8568cc6e5c35365bc1",
   "padel-ui.js": "d2dd507f21c4f4210f267617956dd04b2e507c21",
   "padel.js": "323b700256fba14f8a8e70f8ff5d305b96829ccd",
