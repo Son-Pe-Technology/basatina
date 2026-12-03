@@ -1,5 +1,5 @@
 {
- "version": 753,
+ "version": 754,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -240,7 +240,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "6432f20b22d10df7fd21755e35982d8c4bb14258",
+  "index.html": "dd1fc428717c4edbaa0b2d2238b57005ed026da9",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -295,7 +295,7 @@
   "retoques-28nov.js": "d3519d0c150c9e190c7c46a8543d2c4388b86e4c",
   "reyno-cinzel-400.woff2": "0be240fb634956022a5ec7f9cbe0c5ed25991cff",
   "reyno-cinzel-700.woff2": "e30aae05f7c2fe1671c2c65688424c7c68827ecb",
-  "reyno-datos.js": "576b6197dbf9a848eb1b9d56bc8c2d549d49537c",
+  "reyno-datos.js": "c7e986f039870342e72a18f94bdee3ffd6ed20f4",
   "reyno-fell-it.woff2": "a50b0f7926ac8484172554e2469f36297d224723",
   "reyno-fell.woff2": "967e40d3a745dee1c8a0604c597669386c098fe1",
   "reyno-garamond-600.woff2": "cedad1a1152bd819c76f3f6cf29fc8b8f4f36334",
