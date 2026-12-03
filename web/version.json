@@ -1,5 +1,5 @@
 {
- "version": 745,
+ "version": 746,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -311,7 +311,7 @@
   "rutas-ui.js": "2569c1733e467ab872e8fd5eda3b0d910f345583",
   "rutas.js": "8855cfd98a728a2bded611f14ef249f4bdb4b885",
   "servicios-ui.js": "e855a8e81b2c7a7bc117bb38c8d9310e619b7fe2",
-  "servicios.js": "3fceaf65b00adee7da7842140593c4dac4796b16",
+  "servicios.js": "07f156c9b39d13d9b6516654d6351f95855f42b4",
   "seta.svg": "35a4b97d267a6d106f67b400620c70cd79609803",
   "sismo.js": "d76c3b4cc92e463f8b94f8348f74b1f1efbd4391",
   "sonido-calor.mp3": "6c60fa789890dabeebee2e48aa73103e7e2ba938",
