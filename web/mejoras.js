@@ -457,9 +457,10 @@ const PQ_S=[
  ['💧','Nacedero del Urederra','Baquedano','El río nace con aguas turquesa. Paseo de unas 2 horas ida y vuelta. Hay cupo diario y en temporada hay que reservar.',42.7684,-2.1100,'Desde 6 años','https://www.urederra.com'],
  ['🌲','Selva de Irati','Orbaizeta / Ochagavía','El gran hayedo. Desde las Casas de Irati salen paseos cortos y fáciles por el bosque y junto al embalse. Precioso en otoño.',42.9878,-1.1050,'Todas','']];
 const PQ_KW=/infantil|niñ[oa]s|famili|txiki|haur|cuentacuentos|títeres|titeres|marioneta|payas|magia|clown|ludoteca|peques|kids/i;window.PQ_KW=PQ_KW;   // lo usa también el panel «Mover» de la Agenda (index.html)
-let PQV='sitios',PQQ='',PQC=false,PQN=40;
+let PQV='agenda',   // 3 dic. 2026 (Pedro): la Agenda, la primera
+   PQQ='',PQC=false,PQN=40;
 svSec('peques',`<div class="card"><b>🧸 Para los peques</b><div class="note">Planes para ir con niños por Navarra: sitios para visitar, parques infantiles, paseos fáciles y actividades infantiles de la agenda.</div>
-  <div class="seg" id="pqSeg" style="margin-top:8px"><button class="btn on" data-v="sitios">🎈 Sitios</button><button class="btn" data-v="juegos">🛝 Parques</button><button class="btn" data-v="rutas">🥾 Paseos</button><button class="btn" data-v="agenda">🎭 Agenda</button></div>
+  <div class="seg" id="pqSeg" style="margin-top:8px"><button class="btn on" data-v="agenda">🎭 Agenda</button><button class="btn" data-v="sitios">🎈 Sitios</button><button class="btn" data-v="juegos">🛝 Parques</button><button class="btn" data-v="rutas">🥾 Paseos</button></div>
   <div style="display:flex;gap:6px;margin-top:8px" id="pqFil"><input id="pqQ" class="town" type="search" placeholder="🔎 Pueblo o nombre" style="flex:1;min-width:0"><button class="btn" id="pqC">📍 Cerca de mí</button></div></div>
   <div class="card" id="pqList"><div class="note">Cargando…</div></div>
   <div class="note" style="margin:0 6px 10px">Horarios y precios cambian: consulta la web de cada sitio antes de ir. ¿Conoces un plan que falte? Mándanoslo por el buzón.</div>`);
