@@ -34,7 +34,7 @@ const M6_GRUPOS=[
 const M6_FAM={
  tiempo:[['tiempo','Ahora'],['radar','Radar'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
  caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión']],
- biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales']],
+ biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales'],['setas','Índice setero']],
  monte:[['monte','A pie'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic']],
  incid:[['incid','Incidencias'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
  gas:[['gas','Gasolineras'],['transp','Recarga eléctrica']],

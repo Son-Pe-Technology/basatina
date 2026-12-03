@@ -1,5 +1,5 @@
 {
- "version": 749,
+ "version": 750,
  "apk": 41,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -240,7 +240,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "f2f3b891447222aacffe9e3fc269896a91d3fcb1",
   "idiomas.js": "08be5e9b11e7c5a21a3ebfe50cadf2e08a33ffb0",
-  "index.html": "b77491fcedb3b9b3f662dc900333e1ee56b7786f",
+  "index.html": "c48b70bd3fa5e3e47097130a70731f834a975f0e",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "c93063e94523b37c8630c799c17d781a638e480d",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -267,7 +267,7 @@
   "menu-botones.js": "c080abbe3443d32abf593a39950a2eb89454d79b",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "476f0a9fad34b57f98cf4378e2c2c3e2a0b4ac18",
-  "menu6.js": "582d2bd9ffead4bed8de4957381d16ba440dff44",
+  "menu6.js": "959a121526571eb347f40563af7b92d60041a6f1",
   "mis-rutas.js": "b0181c6a6799f68754afb7f13c6f8f6ce0adf0ab",
   "monte-avisos.js": "d7015b708f30b81fd041a4604ffac3c22b561a59",
   "monte.js": "dbbaf7ee02f606c015065c828518c6e4b7d68026",
@@ -313,6 +313,7 @@
   "servicios-ui.js": "e855a8e81b2c7a7bc117bb38c8d9310e619b7fe2",
   "servicios.js": "07f156c9b39d13d9b6516654d6351f95855f42b4",
   "seta.svg": "35a4b97d267a6d106f67b400620c70cd79609803",
+  "setas.js": "297fd640771b8d32fc27b6133b7c4a1f9acc5944",
   "sismo.js": "d76c3b4cc92e463f8b94f8348f74b1f1efbd4391",
   "sonido-calor.mp3": "6c60fa789890dabeebee2e48aa73103e7e2ba938",
   "sonido-helada.mp3": "9a298061aa9f72434553e32ba9cba182c8a0701f",
