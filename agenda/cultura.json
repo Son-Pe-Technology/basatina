@@ -1,17 +1,17 @@
 {
  "eventos": [
   {
-   "id": "paexposicionromanzenlengoagedenavarraarchi20260619",
+   "id": "cnromanzenlengoagedenavarra20260619",
    "t": "Romanz. En lengoage de Navarra",
    "cat": "expo",
    "f": "2026-06-19",
    "ff": "2026-12-13",
    "h": "",
-   "lugar": "Archivo Real y General de Navarra",
+   "lugar": "Archivo Real y General de Navarra. Cripta protogótica",
    "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-romanz-en-lengoage-de-navarra-archivo-de-navarra",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-06-19/exposiciones/romanz-en-lengoage-de-navarra",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Cultura Navarra"
   },
   {
    "id": "paconfluencias2026miradashaciaotrasdiscipl20260924",
@@ -38,6 +38,19 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bash-pamplona-en-movimiento-casa-de-la-juventud-0",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona"
+  },
+  {
+   "id": "cnterritoriospastoreados120261031",
+   "t": "Territorios pastoreados",
+   "cat": "expo",
+   "f": "2026-10-31",
+   "ff": "2027-01-17",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Tudela",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-10-31/exposiciones/territorios-pastoreados-1",
+   "desc": "EXPOSICIÓN",
+   "src": "Cultura Navarra"
   },
   {
    "id": "paexposicionjesusirisarri20261103",
@@ -79,19 +92,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "paexposicioninakipardosymikelokinena20261106",
-   "t": "Iñaki Pardos y Mikel Okiñena",
-   "cat": "expo",
-   "f": "2026-11-06",
-   "ff": "2026-12-02",
-   "h": "",
-   "lugar": "Galería Ormolu",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-inaki-pardos-y-mikel-okinena",
-   "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "paiiicicloculturalrecordarte20261108",
    "t": "III Ciclo Cultural Record-Arte",
    "cat": "otros",
@@ -103,6 +103,19 @@
    "url": "https://www.pamplona.es/actualidad/eventos/iii-ciclo-cultural-record-arte",
    "desc": "",
    "src": "Ayuntamiento de Pamplona"
+  },
+  {
+   "id": "cnamaiamolinet20261109",
+   "t": "Amaia Molinet",
+   "cat": "expo",
+   "f": "2026-11-09",
+   "ff": "2026-12-06",
+   "h": "",
+   "lugar": "Vestíbulo Ayuntamiento",
+   "pueblo": "Mendavia",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-11-09/arte-contemporaneo/amaia-molinet",
+   "desc": "NUDO 3 Instalación",
+   "src": "Cultura Navarra"
   },
   {
    "id": "paexposicionkanthoriaetaautotuneaunviajepo20261111",
@@ -157,6 +170,19 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
+   "id": "cnexposiciondelxxxiiiconcursofotograficoan20261127",
+   "t": "Exposición del XXXIII Concurso fotográfico “Andrés Muñoz Garde",
+   "cat": "expo",
+   "f": "2026-11-27",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "Biblioteca de Navarra. Pasillo Planta 1",
+   "pueblo": "Pamplona",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/exposiciones/exposicion-del-xxxiii-concurso-fotografico-andres-munoz-garde",
+   "desc": "Exposición",
+   "src": "Cultura Navarra"
+  },
+  {
    "id": "paexposicionotonoarchimusicallosirunakociv20261128",
    "t": "Otoño Archimusical, los Iruña\"ko",
    "cat": "concierto",
@@ -193,32 +219,6 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-maite-redondo",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pacafeteandotallerritualesdefindeanocasade20261202",
-   "t": "Taller rituales de fin de año",
-   "cat": "otros",
-   "f": "2026-12-02",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Casa de la Juventud del Ayuntamiento de Pamplona",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/cafeteando-taller-rituales-de-fin-de-ano-casa-de-la-juventud",
-   "desc": "Cafeteando",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "pateatroverborreateatrogayarre20261202",
-   "t": "Verborrea",
-   "cat": "teatro",
-   "f": "2026-12-02",
-   "ff": "",
-   "h": "20:00",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/teatro-verborrea-teatro-gayarre",
-   "desc": "Teatro",
    "src": "Ayuntamiento de Pamplona"
   },
   {
@@ -287,6 +287,32 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
+   "id": "pamusicaljekyllyhydeteatrogayarre20261205",
+   "t": "Jekyll y Hyde",
+   "cat": "concierto",
+   "f": "2026-12-05",
+   "ff": "",
+   "h": "20:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/musical-jekyll-y-hyde-teatro-gayarre",
+   "desc": "Musical",
+   "src": "Ayuntamiento de Pamplona"
+  },
+  {
+   "id": "pamusicalannieteatrogayarre20261205",
+   "t": "Annie",
+   "cat": "concierto",
+   "f": "2026-12-05",
+   "ff": "2026-12-06",
+   "h": "",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/musical-annie-teatro-gayarre",
+   "desc": "Musical",
+   "src": "Ayuntamiento de Pamplona"
+  },
+  {
    "id": "paciclodecinecuentanellascuentantresanunci20261207",
    "t": "Tres Anuncios en las Afueras",
    "cat": "cine",
@@ -349,6 +375,19 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/conferencia-iguales-en-la-iglesia-por-una-antropologia-cristiana-que-supera-todo",
    "desc": "Conferencia",
+   "src": "Ayuntamiento de Pamplona"
+  },
+  {
+   "id": "paexposicionfiesta19262026ernesthemingwayb20261209",
+   "t": "Fiesta (1926-2026), Ernest Hemingway",
+   "cat": "expo",
+   "f": "2026-12-09",
+   "ff": "2026-12-29",
+   "h": "",
+   "lugar": "Biblioteca Pública de San Francisco",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-fiesta-1926-2026-ernest-hemingway-biblioteca-san-francisco",
+   "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona"
   },
   {
@@ -456,19 +495,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "panavidadconciertocorogospelalaikapelaabes20261212",
-   "t": "Navidad. Concierto Coro Gospel Alaikapela abesbatza",
-   "cat": "coro",
-   "f": "2026-12-12",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia Santo Domingo",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coro-gospel-alaikapela-abesbatza",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "panavidadconciertotrioarga20261213",
    "t": "Navidad. Concierto Trío Arga",
    "cat": "concierto",
@@ -505,19 +531,6 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/fan-26-festival-de-anime-de-navarra",
    "desc": "FAN 26",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "panavidadconciertocorovocesgraves20261214",
-   "t": "Navidad. Concierto Coro Voces Graves",
-   "cat": "coro",
-   "f": "2026-12-14",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia PP Carmelitas",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coro-voces-graves",
-   "desc": "",
    "src": "Ayuntamiento de Pamplona"
   },
   {
@@ -713,19 +726,6 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-el-entusiasmo-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "panavidadconciertocoralliguori20261218",
-   "t": "Navidad. Concierto Coral Liguori",
-   "cat": "coro",
-   "f": "2026-12-18",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia San Ignacio",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-liguori",
-   "desc": "",
    "src": "Ayuntamiento de Pamplona"
   },
   {
@@ -1297,19 +1297,6 @@
    "lugar": "",
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-orfeon-pamplones",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
-   "id": "panavidadconciertocoralsanfermin20261221",
-   "t": "Navidad. Concierto Coral San Fermín",
-   "cat": "coro",
-   "f": "2026-12-21",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia San Antonio (PP Capuchinos)",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-san-fermin",
    "desc": "",
    "src": "Ayuntamiento de Pamplona"
   },
@@ -2055,19 +2042,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "panavidadconciertovocesahotsakgaztelu20261227",
-   "t": "Navidad. Concierto Voces Ahotsak Gaztelu",
-   "cat": "concierto",
-   "f": "2026-12-27",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia PP Carmelitas",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-voces-ahotsak-gaztelu",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "pateatrolabelladurmienteelmusicaldetusrecu20261228",
    "t": "La Bella durmiente. El musical de tus recuerdos",
    "cat": "concierto",
@@ -2211,19 +2185,6 @@
    "src": "Ayuntamiento de Pamplona"
   },
   {
-   "id": "panavidadconciertocuartetonexos20261228",
-   "t": "Navidad. Concierto Cuarteto Nexos",
-   "cat": "concierto",
-   "f": "2026-12-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Iglesia La Milagrosa (PP Paúles)",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-cuarteto-nexos",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona"
-  },
-  {
    "id": "panavidadtallerdeartesanialossimbolosperdi20261228",
    "t": "Navidad. Taller de artesanía: Los símbolos perdidos",
    "cat": "otros",
@@ -2248,7 +2209,33 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-teatro-artilusio-la-maquina-de-greta",
    "desc": "",
    "src": "Ayuntamiento de Pamplona"
+  },
+  {
+   "id": "cnkatixagoldarazena20270104",
+   "t": "Katixa Goldarazena",
+   "cat": "expo",
+   "f": "2027-01-04",
+   "ff": "2027-01-29",
+   "h": "",
+   "lugar": "Biblioteca",
+   "pueblo": "Lakuntza",
+   "url": "https://www.culturanavarra.es/es/agenda/2027-01-04/arte-contemporaneo/katixa-goldarazena",
+   "desc": "NUDO 4 Instalación",
+   "src": "Cultura Navarra"
+  },
+  {
+   "id": "cnmaslowindustries20270107",
+   "t": "Maslow Industries",
+   "cat": "expo",
+   "f": "2027-01-07",
+   "ff": "2027-02-04",
+   "h": "",
+   "lugar": "Centro Cultural",
+   "pueblo": "Valle De Elorz Elortzibar",
+   "url": "https://www.culturanavarra.es/es/agenda/2027-01-07/arte-contemporaneo/maslow-industries",
+   "desc": "NUDO 5 Instalación",
+   "src": "Cultura Navarra"
   }
  ],
- "act": "2026-12-02 07:57"
+ "act": "2026-12-03 07:48"
 }
