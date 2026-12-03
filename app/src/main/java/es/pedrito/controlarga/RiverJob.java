@@ -640,7 +640,13 @@ public class RiverJob extends JobService {
         String[] ico = nieve ? new String[]{"", "🌨️", "🌨️", "❄️", "❄️"} : new String[]{"", "🌦️", "🌧️", "🌧️", "⛈️"};
         double d = R[1];
         String donde = d < 2 ? "en " + sitio : String.format(ES, "a %.0f km al %s de %s", d, rumbo[(int) R[2]], sitio);
-        String tit = ico[nivel] + " " + nom[nivel] + (antes > 0 ? " (va a más)" : "") + " " + donde;
+        // 3 dic. 2026 (Pedro): si el radar ve que se acerca, los minutos van en el título, que es lo que se ve sin abrir el aviso:
+        // «🌧️ Lluvia moderada en unos 13 min en Zubiri (a 13 km al norte)»
+        double eta = (deRadar && R[4] > 3 && d >= 2) ? d / R[4] * 60 : -1;
+        String tit = (eta >= 1 && eta <= 120)
+                ? ico[nivel] + " " + nom[nivel] + (antes > 0 ? " (va a más)" : "")
+                  + String.format(ES, " en unos %.0f min en %s (a %.0f km al %s)", eta, sitio, d, rumbo[(int) R[2]])
+                : ico[nivel] + " " + nom[nivel] + (antes > 0 ? " (va a más)" : "") + " " + donde;
         String zona = r == 0 ? "solo " + sitio : r + " km alrededor de " + sitio;
         String txt;
         if (deRadar) {
