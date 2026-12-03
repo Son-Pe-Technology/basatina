@@ -325,3 +325,8 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Por **comarcas** (`SE_Z`, 11 puntos), nunca sitios concretos. Una sola consulta a Open‑Meteo para todas (lluvia, máx./mín. y humedad de 21 días atrás y 3 adelante), guardada 3 h en `localStorage` «bnSetas».
 - Cálculo orientativo 0–100 en `seCalc()`: lluvia de hace 5–20 días (40), lluvia últimos 5 días (15), temperatura media de la semana (30, mejor 9–17 °C), humedad (15), −8 por noche de helada (máx. −24), todo × peso del mes (`SE_MES`). Bajo < 30 · Medio 30–55 · Alto > 55. Cada comarca enseña el porqué y la tendencia de los próximos 3 días.
 - Lleva avisos de seguridad (112, Toxicología 91 562 04 20) y de permisos en los parques micológicos.
+
+### 📜 Historia de un Reyno: tomos narrados (3 dic. 2026)
+- Un tomo con `relato:true` (en `web/reyno-datos.js`) se lee **seguido**, sin desplegables: cada apartado de `secs` es un título + párrafos. Los apartados con `caja:true` salen como **recuadro** («Lo que dice la tierra…», «Las claves del Tomo…»). La Cronología y las Fuentes siguen en desplegables al final.
+- Los números de delante del título de un apartado («I.», «2.», «3)»…) se quitan solos (`sinNum` en `reyno.js`); los años (3–4 cifras) se respetan.
+- **Tomo 0** metido el 3 dic. 2026 desde el documento «Tomo 0 · El relato» de Pedro (sin «Antes de empezar» ni «Notas para vosotros», que eran notas internas). Cronología sacada solo de las fechas del propio relato.

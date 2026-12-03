@@ -72,6 +72,11 @@ css.textContent=`
 .rySec>summary{list-style:none;cursor:pointer;font-family:'RyCinzel',serif;font-weight:700;color:#7a1f1a;font-size:18px;padding:2px 0 8px}
 .rySec>summary::-webkit-details-marker{display:none}
 .rySec>summary:after{content:' ❧';opacity:.6}
+.ryAp{margin:16px 0 0}.ryH3{font-family:'RyCinzel',serif;font-weight:700;color:#7a1f1a;font-size:19px;line-height:1.3;text-align:center;margin:0 0 8px}
+.ryH3:before,.ryH3:after{content:'~';opacity:.45;margin:0 8px;font-weight:400}
+.ryCaja{margin:14px 2px 4px;padding:10px 13px 4px;border:1px solid rgba(122,31,26,.35);border-left:4px solid #7a1f1a;border-radius:3px;background:rgba(122,31,26,.05)}
+.ryCajaT{font-family:'RyCinzel',serif;font-weight:700;color:#5a1712;font-size:15px;margin:0 0 6px}
+.ryCaja p{font-size:.95em}
 .ryCrono{border-left:2px solid rgba(122,31,26,.45);margin:4px 0 0 8px;padding-left:14px}
 .ryCrono div{position:relative;margin:0 0 10px}
 .ryCrono div:before{content:'';position:absolute;left:-20px;top:7px;width:10px;height:10px;border-radius:50%;background:#7a1f1a}
@@ -164,7 +169,9 @@ function tomo(t){const sx=(t.secs||[]);
    <div class="ryPres">Tomo ${E(t.n)}</div>
    <div class="ryTit" style="font-size:28px">${E(t.t)}</div>
    <div class="ryOrn">❦ ✠ ❦</div>
-   ${sx.map((s,i)=>`<details class="rySec"${i===0?' open':''}><summary>${E(sinNum(s.t))}</summary>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</details>`).join('')}
+   ${t.relato?sx.map((s,i)=>s.caja?`<aside class="ryCaja"><div class="ryCajaT">${E(s.t)}</div>${(s.p||[]).map(p=>`<p>${p}</p>`).join('')}</aside>`
+      :`<div class="ryAp"><div class="ryH3">${E(sinNum(s.t))}</div>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</div>`).join('')
+    :sx.map((s,i)=>`<details class="rySec"${i===0?' open':''}><summary>${E(sinNum(s.t))}</summary>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</details>`).join('')}
    ${(t.crono||[]).length?`<details class="rySec"><summary>Cronología</summary><div class="ryCrono">${t.crono.map(([a,b])=>`<div><b>${E(a)}</b>${E(b)}</div>`).join('')}</div></details>`:''}
    ${(t.fuentes||[]).length?`<details class="rySec"><summary>Fuentes</summary><ul class="ryLista">${t.fuentes.map(f=>`<li>${f}</li>`).join('')}</ul></details>`:''}
    ${firmaSello()}
