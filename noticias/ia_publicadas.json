@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "56fac0a9895b",
+   "pub": "2026-12-03T11:21Z",
+   "titulo": "Catorce conciertos corales en Navarra por el Día de Comunidad",
+   "texto": "La Federación de Coros de Navarra ha organizado hoy catorce actuaciones en distintas localidades de la Comunidad Foral coincidiendo con el Día de Navarra, la festividad de San Francisco Javier y el Día Internacional del Euskera. Los conciertos, desarrollados con apoyo de ayuntamientos y coros federados, se distribuyen por Burgui, Tafalla, Los Arcos, Cascante, Doneztebe, Cintruenigo y Pamplona. Las formaciones corales presentan repertorio musical en castellano, euskera y otros idiomas, con especial relevancia del Himno de Navarra. Según la Federación, el evento demuestra la fortaleza y capacidad colaborativa del movimiento coral navarro.",
+   "pueblo": "Navarra",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-federacion-de-coros-de-navarra-celebra-el-dia-de-navarra-con-14-conciertos-en-toda-la-comunidad-foral/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/noticias/navarra-celebra-dia-comunidad-14-conciertos-corales-mantener-tradicion-musical-20261202_3486744.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "0357a50dac4e",
    "pub": "2026-12-02T22:02Z",
    "titulo": "Daniel Innerarity recibe la Medalla de Oro de Navarra",
@@ -742,26 +761,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/el-proyecto-legunova-convierte-la-cascarilla-de-guisante-en-ingredientes-bioestimulantes-y-alimentos-de-valor-anadido/"
     }
    ]
-  },
-  {
-   "id": "b7552dd916cf",
-   "pub": "2026-11-30T13:16Z",
-   "titulo": "Herido un conductor en colisión entre dos camiones en la PA-30",
-   "texto": "Un conductor resultó herido esta mañana al chocar dos camiones articulados en la PA-30, a la altura de Tajonar, en el Valle de Aranguren, según la Policía Foral. El accidente ocurrió a las 09:34 en el kilómetro 0,600, en sentido Huarte, cuando uno de los vehículos alcanzó al otro por detrás. El herido fue trasladado a un hospital sin que se haya especificado aún la gravedad de sus lesiones. El suceso causó retenciones en la carretera y en la incorporación desde la A-15, donde agentes de la Policía Foral regulaban el tráfico e investigaban las causas.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/11/30/herido-conductor-colision-alcance-dos-camiones-pa-30-tajonar-provocando-retenciones-844281-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/un-camionero-herido-en-una-colision-por-alcance-entre-dos-camiones-en-la-pa-30-a-la-altura-de-tajonar/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-02T19:55Z"
+ "t": "2026-12-03T11:21Z"
 }
