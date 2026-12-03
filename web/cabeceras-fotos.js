@@ -19,7 +19,7 @@ const CF={
  dormir:['foto-cab2-dormir.webp','luna sobre los tejados',P,PR,''],
  cocina:['foto-cab2-cocina.webp','garbanzos con chorizo',A,CE,''],
  patrimonio:['foto-cab2-patrimonio.webp','Virgen de Orreaga/Roncesvalles, Real Colegiata de Roncesvalles',P,PR,''],
- biodiversidad:['foto-cab2-biodiversidad.webp','Nacedero del Urederra',S,PR,''],
+ biodiversidad:['foto-cab2-biodiversidad.webp','milano real en vuelo',P,PR,''],   // 3 dic. 2026 (Pedro)
  ident:['foto-cab2-ident.webp','araña cangrejo sobre flores amarillas',S,PR,''],
  // 25 nov. 2026: 10 cabeceras más, elegidas por Pedro
  noticias:['foto-cab2-noticias.webp','imprenta antigua (foto libre)','','',''],
@@ -33,8 +33,8 @@ const CF={
  prev:['foto-cab2-prev.webp','sol entre las nubes',S,PR,''],
  enp:['foto-cab2-enp.webp','río entre hayedos',S,PR,''],
  // 25 nov. 2026 (2.ª tanda): 7 cabeceras más, elegidas por Pedro (Plantas medicinales cambia la lavanda por la margarita)
- monte:['foto-cab2-monte.webp','camino entre hayas en otoño',S,PR,''],
- pedalea:['foto-cab2-pedalea.webp','bicis públicas en el Casco Viejo de Pamplona (foto libre)','','',''],
+ monte:['foto-cab2-monte.webp','caminando por una pista',S,PR,''],   // 3 dic. 2026 (Pedro)
+ pedalea:['foto-cab2-pedalea.webp','bici de montaña en una pista',S,PR,''],   // 3 dic. 2026 (Pedro)
  moto:['foto-cab2-moto.webp','moto por una carretera entre árboles (foto libre)','','',''],
  picnic:['foto-cab2-picnic.webp','merendero en el hayedo en otoño (foto libre)','','',''],
  juegos:['foto-cab2-juegos.webp','fuegos artificiales',S,PR,''],
@@ -48,12 +48,16 @@ const CF={
  cultura:['foto-cab2-cultura.webp','Plaza del Castillo de Pamplona al atardecer',S,PR,''],
  cines:['foto-cab2-cines.webp','sala de cine (foto libre)','','',''],
  deporte:['foto-cab2-deporte.webp','partido de pelota en el frontón Labrit (Pamplona)',P,PR,''],
- peques:['foto-cab2-peques.webp','gigante en San Fermín (foto libre)','','',''],
+ peques:['foto-cab2-peques.webp','parque infantil de noche',S,PR,''],   // 3 dic. 2026 (Pedro)
  // 28 nov. 2026 (Pedro): Localidades y Comarcas, foto de Txus
- mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta','',PR,''],
- pueblos:['foto-cab2-pueblos.webp','Pirineo nevado y nieblas en los valles','Txus',CE,''],
+ mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta',S,PR,''],   // 3 dic. 2026: la foto es de Sonia
+ pueblos:['foto-cab2-pueblos.webp','casas y tejados de un pueblo del Pirineo',P,PR,''],   // 3 dic. 2026 (Pedro): que se vean las casas
  // 28 nov. 2026: Historia de un Reyno
- reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,'']
+ reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,''],
+ // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero y Vivienda
+ vias3:['foto-cab2-vias3.webp','N-135 con niebla y lluvia',S,PR,''],
+ setas:['foto-cab2-setas.webp','boletus entre el musgo',P,PR,''],
+ vivienda:['foto-cab2-vivienda.webp','grúas al atardecer',P,PR,'']
 };
 const st=document.createElement('style');st.textContent=`
 body.bna #pvSec.cfFoto{background:#1d2b36 center/cover no-repeat}
@@ -62,8 +66,8 @@ body.bna #pvSec.cfFoto:before{content:"";position:absolute;inset:0;z-index:0;bac
 #pvSec.cfFoto .pvsT{z-index:1;left:14px;right:14px;bottom:9px;gap:0;display:block}
 #pvSec.cfFoto .pvsT b{font-size:16.5px!important;line-height:1.15}
 #pvSec.cfFoto .pvsT small{font-size:11.5px!important;margin-top:1px}
-#pvSec .cfFirma{position:absolute;right:48px;top:12px;z-index:2;font-size:12px;font-style:normal;font-weight:700;color:#fff;opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.75);pointer-events:none}
-.cfCred{font-size:11px;color:var(--mut);margin:0 8px 12px;line-height:1.45}.cfCred a{color:inherit}`;
+#pvSec .cfFirma{position:absolute;right:48px;top:13px;z-index:2;font-size:10px;font-style:normal;font-weight:700;color:#fff;opacity:.92;text-shadow:0 1px 3px rgba(0,0,0,.75);pointer-events:none}
+.cfCred{font-size:10px;color:var(--mut);margin:0 8px 12px;line-height:1.45}.cfCred a{color:inherit}`;
 document.head.appendChild(st);
 // 27 nov. 2026 (Pedro): los accesos directos del Inicio sin foto propia cogen la de la cabecera de su sección (inicio-fotos.js)
 window.cfFoto=t=>CF[t]?CF[t][0]:null;window.cfCred=t=>CF[t]||null;
@@ -98,7 +102,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BN
    se enseña la de la cabecera. Para añadir una: guárdala en web/fotos-full/ y pon la sección en CF_FULL.
    ===================================================================== */
 (function(){
-const CF_FULL=new Set(['noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
+const CF_FULL=new Set(['vias3','setas','vivienda','biodiversidad','monte','pedalea','noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;

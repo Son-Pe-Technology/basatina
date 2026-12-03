@@ -97,6 +97,7 @@ body.bna #drawer .dhead.m6Foto{background:linear-gradient(180deg,rgba(255,255,25
   min-height:130px;color:#1d2b22!important;align-items:flex-start;padding:18px 16px 46px!important;border-radius:0 0 22px 22px;box-shadow:0 4px 14px rgba(29,45,35,.12)}
 body.bna #drawer .dhead.m6Foto:after,body.bna #drawer .dhead.m6Foto:before,body.bna #drawer .dhead.m6Foto .pvDM{display:none!important}
 body.bna #drawer .dhead.m6Foto,body.bna #drawer .dhead.m6Foto *{text-shadow:none!important}
+body.bna #drawer .dhead.m6Foto{position:relative}body.bna #drawer .dhead.m6Foto .m6HCr{position:absolute;right:12px;bottom:8px;font-size:10px;font-weight:700;font-style:normal;color:#fff;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.75)!important;pointer-events:none}
 body.bna #drawer .dhead.m6Foto b{color:#1d2b22!important}body.bna #drawer .dhead.m6Foto .lema{color:#3b4a40!important;opacity:1}
 #bnaDGrid .dsub[data-m6s]>button small.m6S{display:block;font-size:12px;font-weight:400;color:#5b6660;margin-top:1px;line-height:1.25}
 #bnaDGrid .dsub[data-m6s]>button>span:not(.bt){display:block;text-align:left}
@@ -184,7 +185,9 @@ function coloca(){let nuevos=false;
     { const l=grid.querySelector('.m6Solo');l.onclick=e=>{e.stopPropagation();showTab('pueblos');try{menu(false);}catch(x){}};}
     // foto de arriba del menú
     { const h=dr.querySelector('.dhead');const m=new Date().getMonth()+1,est=m>=3&&m<=5?'primavera':m>=6&&m<=8?'verano':m>=9&&m<=11?'otono':'invierno';
-      if(h){h.classList.add('m6Foto');h.style.setProperty('--m6f',`url('foto-inicio-${est}.webp')`);} }
+      // 3 dic. 2026 (Pedro): foto fija de arriba del menú, la suya (foto-menu-desplegable), con su firma
+      if(h){h.classList.add('m6Foto');h.style.setProperty('--m6f',"url('foto-menu-desplegable.webp')");
+        if(!h.querySelector(':scope>.m6HCr'))h.insertAdjacentHTML('beforeend','<em class="m6HCr">© Pedrito</em>');} }
     grid.querySelectorAll('.dgroup.m6G:not(.m6Solo)').forEach(g=>g.onclick=()=>{const o=!g.classList.contains('open');dr.querySelectorAll('.dgroup').forEach(x=>x.classList.remove('open'));if(o)g.classList.add('open');});
   }
   // los botones al grupo que les toca
