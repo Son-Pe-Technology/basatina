@@ -11,12 +11,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.culturanavarra.es/es/agenda/2026-06-19/exposiciones/romanz-en-lengoage-de-navarra",
    "desc": "Exposición",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   },
   {
    "id": "paconfluencias2026miradashaciaotrasdiscipl20260924",
    "t": "CONFLUENCIAS 2026. MIRADAS HACIA OTRAS DISCIPLINAS",
-   "cat": "otros",
+   "cat": "expo",
    "f": "2026-09-24",
    "ff": "2026-12-10",
    "h": "",
@@ -24,7 +25,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/confluencias-2026-miradas-hacia-otras-disciplinas",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "patallerbashpamplonaenmovimientocasadelaju20261010",
@@ -37,7 +39,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bash-pamplona-en-movimiento-casa-de-la-juventud-0",
    "desc": "Taller",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "cnterritoriospastoreados120261031",
@@ -50,7 +53,8 @@
    "pueblo": "Tudela",
    "url": "https://www.culturanavarra.es/es/agenda/2026-10-31/exposiciones/territorios-pastoreados-1",
    "desc": "EXPOSICIÓN",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   },
   {
    "id": "paexposicionjesusirisarri20261103",
@@ -63,12 +67,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-jesus-irisarri",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paciclodesesionesmonograficasescueladefemi20261105",
    "t": "Escuela de Feminismos - Mapeando la machosfera: una mirada feminista al antifeminismo digital",
-   "cat": "otros",
+   "cat": "charla",
    "f": "2026-11-05",
    "ff": "2026-12-10",
    "h": "",
@@ -76,7 +81,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-sesiones-monograficas-escuela-de-feminismos-mapeando-la-machosfera-una",
    "desc": "Ciclo de sesiones monográficas",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pacicloculturalgoragorafest202620261106",
@@ -89,7 +95,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-cultural-gora-gora-fest-2026",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paiiicicloculturalrecordarte20261108",
@@ -102,7 +109,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/iii-ciclo-cultural-record-arte",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "cnamaiamolinet20261109",
@@ -115,12 +123,13 @@
    "pueblo": "Mendavia",
    "url": "https://www.culturanavarra.es/es/agenda/2026-11-09/arte-contemporaneo/amaia-molinet",
    "desc": "NUDO 3 Instalación",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   },
   {
    "id": "paexposicionkanthoriaetaautotuneaunviajepo20261111",
    "t": "Kanthoria eta auto-tunea: un viaje por la historia de la música en euskera",
-   "cat": "concierto",
+   "cat": "expo",
    "f": "2026-11-11",
    "ff": "2026-12-13",
    "h": "",
@@ -128,7 +137,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-kanthoria-eta-auto-tunea-un-viaje-por-la-historia-de-la-musica-en",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paexposicionempoderandopersonassanandoment20261116",
@@ -141,7 +151,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-empoderando-personas-sanando-mentes-civivox-milagrosa",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paexposicionluisascunce20261123",
@@ -154,7 +165,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-luis-ascunce",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paexposicionelbondehace100anosduela100urte20261124",
@@ -167,7 +179,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-el-bon-de-hace-100-anos-duela-100-urteko-nao-parlamento-de-navarra",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "cnexposiciondelxxxiiiconcursofotograficoan20261127",
@@ -180,12 +193,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/exposiciones/exposicion-del-xxxiii-concurso-fotografico-andres-munoz-garde",
    "desc": "Exposición",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   },
   {
    "id": "paexposicionotonoarchimusicallosirunakociv20261128",
    "t": "Otoño Archimusical, los Iruña\"ko",
-   "cat": "concierto",
+   "cat": "expo",
    "f": "2026-11-28",
    "ff": "2026-12-19",
    "h": "",
@@ -193,7 +207,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-otono-archimusical-los-irunako-civivox-condestable",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paexposicionjosejacasado020261201",
@@ -206,7 +221,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-joseja-casado-0",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paexposicionmaiteredondo20261201",
@@ -219,7 +235,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-maite-redondo",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "padiadenavarraconciertosfederaciondecorosd20261203",
@@ -232,7 +249,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-conciertos-federacion-de-coros-de-navarra",
    "desc": "Día de Navarra",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pafestivalderemonte0312202620261203",
@@ -245,7 +263,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-03122026",
    "desc": "Festival de Remonte",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "padiadenavarraconciertocarlosvivesnavarraa20261203",
@@ -258,7 +277,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-concierto-carlos-vives-navarra-arena",
    "desc": "Día de Navarra",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paciclodeconciertoseuskadikoorkestrabaluar20261204",
@@ -271,12 +291,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-conciertos-euskadiko-orkestra-baluarte-041226",
    "desc": "Ciclo de conciertos",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pametoperasamsonetdalila20261205",
    "t": "Samson et Dalila",
-   "cat": "otros",
+   "cat": "cine",
    "f": "2026-12-05",
    "ff": "",
    "h": "18:00",
@@ -284,12 +305,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/met-opera-samson-et-dalila",
    "desc": "Met Ópera",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pamusicaljekyllyhydeteatrogayarre20261205",
    "t": "Jekyll y Hyde",
-   "cat": "concierto",
+   "cat": "teatro",
    "f": "2026-12-05",
    "ff": "",
    "h": "20:30",
@@ -297,12 +319,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/musical-jekyll-y-hyde-teatro-gayarre",
    "desc": "Musical",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pamusicalannieteatrogayarre20261205",
    "t": "Annie",
-   "cat": "concierto",
+   "cat": "teatro",
    "f": "2026-12-05",
    "ff": "2026-12-06",
    "h": "",
@@ -310,7 +333,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/musical-annie-teatro-gayarre",
    "desc": "Musical",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "paciclodecinecuentanellascuentantresanunci20261207",
@@ -323,7 +347,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-cine-cuentan-ellas-cuentan-tres-anuncios-en-las-afueras-biblioteca",
    "desc": "Ciclo de cine Cuentan, ellas cuentan",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidad2026visitasescolareslaexposicionl20261207",
@@ -336,7 +361,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-visitas-escolares-la-exposicion-los-belenes-baluarte",
    "desc": "Navidad 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pateatroteresayjuanateatrogayarre20261208",
@@ -349,7 +375,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-teresa-y-juana-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paciclodecinerusoalestilojazzcivivoxcondes20261209",
@@ -362,7 +389,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-cine-ruso-al-estilo-jazz-civivox-condestable",
    "desc": "Ciclo de Cine Ruso",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paconferenciaigualesenlaiglesiaporunaantro20261209",
@@ -375,7 +403,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/conferencia-iguales-en-la-iglesia-por-una-antropologia-cristiana-que-supera-todo",
    "desc": "Conferencia",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paexposicionfiesta19262026ernesthemingwayb20261209",
@@ -388,7 +417,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/exposicion-fiesta-1926-2026-ernest-hemingway-biblioteca-san-francisco",
    "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pacuentacuentosbibliotecamilagrosa920261210",
@@ -401,12 +431,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/cuentacuentos-biblioteca-milagrosa-9",
    "desc": "Cuentacuentos",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "pacicloconfluenciasencuentrocriticacinemat20261210",
    "t": "Encuentro - Crítica cinematográfica: la subjetividad que crea comunidad",
-   "cat": "cine",
+   "cat": "charla",
    "f": "2026-12-10",
    "ff": "",
    "h": "19:00",
@@ -414,7 +445,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-confluencias-encuentro-critica-cinematografica-la-subjetividad-que-crea",
    "desc": "Ciclo Confluencias",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paclubdecinelahabitaciondealladobiblioteca20261211",
@@ -427,7 +459,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/club-de-cine-la-habitacion-de-al-lado-biblioteca-milagrosa",
    "desc": "Club de cine",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "patallertarjetatunelbibliotecadesanfrancis20261211",
@@ -440,12 +473,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/taller-tarjeta-tunel-biblioteca-de-san-francisco",
    "desc": "Taller",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "paciclodehumordateprisayosobrevivilaegbent20261211",
    "t": "Yo sobreviví a la EGB",
-   "cat": "otros",
+   "cat": "teatro",
    "f": "2026-12-11",
    "ff": "",
    "h": "21:00",
@@ -453,7 +487,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-humor-date-prisa-yo-sobrevivi-la-egb-ent",
    "desc": "Ciclo de humor Date pRisa",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pateatrofronterasteatrogayarre20261211",
@@ -466,7 +501,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-fronteras-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paciclocinetagcinevalorsentimentalcasadela20261212",
@@ -479,7 +515,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-cinetag-cine-valor-sentimental-casa-de-la-juventud",
    "desc": "Ciclo CineTag",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paconciertoelsenordelosanilloslasinfoniaba20261212",
@@ -492,7 +529,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-el-senor-de-los-anillos-la-sinfonia-baluarte",
    "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertotrioarga20261213",
@@ -505,7 +543,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-trio-arga",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "patalleresdecocinanavidenacasadelajuventud20261214",
@@ -518,7 +557,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/talleres-de-cocina-navidena-casa-de-la-juventud",
    "desc": "Talleres de cocina navideña",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "pafan26festivaldeanimedenavarra20261214",
@@ -531,7 +571,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/fan-26-festival-de-anime-de-navarra",
    "desc": "FAN 26",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paconferencia100anosdefiestadeernestheming20261215",
@@ -544,7 +585,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/conferencia-100-anos-de-fiesta-de-ernest-hemingway-biblioteca-de-san-francisco",
    "desc": "Conferencia",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "patallerhaikubibliotecayamaguchi220261215",
@@ -557,12 +599,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/taller-haiku-biblioteca-yamaguchi-2",
    "desc": "Taller",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paespectaculoeneuskeraitzalentektonikacivi20261215",
    "t": "Itzalen Tektonika",
-   "cat": "otros",
+   "cat": "teatro",
    "f": "2026-12-15",
    "ff": "",
    "h": "19:30",
@@ -570,7 +613,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/espectaculo-en-euskera-itzalen-tektonika-civivox-condestable",
    "desc": "Espectáculo en euskera",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertospolemgirls20261215",
@@ -583,7 +627,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-spolem-girls",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "patallercollagebibliotecadesanfrancisco20261216",
@@ -596,7 +641,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/taller-collage-biblioteca-de-san-francisco",
    "desc": "Taller",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "pateatro7urte7anosteatrogayarre20261216",
@@ -609,7 +655,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-7-urte-7-anos-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "panavidadconciertoduoillarguium20261216",
@@ -622,7 +669,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-duo-illarguium",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "patallerbizitxokoreparatubicidiciembremuse20261217",
@@ -635,7 +683,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bizitxoko-repara-tu-bici-diciembre-museo-de-educacion-ambiental",
    "desc": "Taller",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pafestivalderemonte1712202620261217",
@@ -648,7 +697,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-17122026",
    "desc": "Festival de Remonte",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paconferenciajavierarmentiabibliotecadeyam20261217",
@@ -661,7 +711,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/conferencia-javier-armentia-biblioteca-de-yamaguchi",
    "desc": "Conferencia",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paconciertoorquestasinfonicadenavarrabalua20261217",
@@ -674,7 +725,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-orquesta-sinfonica-de-navarra-baluarte-171226",
    "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadenlacallepasacallesdelgrupodetxis20261217",
@@ -687,7 +739,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-pasacalles-del-grupo-de-txistus-de-la-escuela-de-musica",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertocorodehombresgizonok20261217",
@@ -700,7 +753,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coro-de-hombres-gizonok",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paiiciclodemonologosfeministasfotoshormona20261218",
@@ -713,7 +767,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ii-ciclo-de-monologos-feministas-fotos-hormonas-y-lexatin-casa-de-las-mujeres",
    "desc": "II Ciclo de monólogos feministas",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pateatroelentusiasmoteatrogayarre20261218",
@@ -726,7 +781,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-el-entusiasmo-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadconciertorondallaarmonia20261218",
@@ -739,12 +795,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-rondalla-armonia",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondedonibanekogai20261219",
    "t": "Navidad en la calle. Actuación de Donibaneko Gaiteroak-Gaiteros de San Juan",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -752,12 +809,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-donibaneko-gaiteroak-gaiteros-de-san-juan",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdulza20261219",
    "t": "Navidad en la calle. Actuación de Gaiteros-Dulzaineros Haizeberri Dultzaineroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -765,12 +823,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-dulzaineros-haizeberri-dultzaineroak-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaztelumendim20261219",
    "t": "Navidad en la calle. Actuación de Gaztelumendi Mendillorriko erraldoi eta kilikien konpartsa",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -778,7 +837,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaztelumendi-mendillorriko-erraldoi-eta",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeirunataldeada20261219",
@@ -791,12 +851,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-iruna-taldea-danzas",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeirunataldeafa20261219",
    "t": "Navidad en la calle. Actuación de Iruña Taldea Fanfarrea",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -804,7 +865,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-iruna-taldea-fanfarrea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeoberenadantza20261219",
@@ -817,12 +879,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-oberena-dantza-taldea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeortzadareuska20261219",
    "t": "Navidad en la calle. Actuación de Ortzadar Euskal Folklore Elkartea",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -830,12 +893,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-ortzadar-euskal-folklore-elkartea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondesabornavarro20261219",
    "t": "Navidad en la calle. Actuación de Sabor Navarro",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -843,7 +907,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-sabor-navarro",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondevivalamusica20261219",
@@ -856,12 +921,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-viva-la-musica",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciond20261219",
    "t": "Navidad en la calle. Actuación de la Asociación Doinuzar Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -869,12 +935,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-doinuzar-gaiteroak",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciong20261219",
    "t": "Navidad en la calle. Actuación de la Asociación Gayarre Amigos de la Ópera (AGAO)",
-   "cat": "otros",
+   "cat": "teatro",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -882,7 +949,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-gayarre-amigos-de-la-opera-agao",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacomparsadeg20261219",
@@ -895,7 +963,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-comparsa-de-gigantes-de-rochapea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacoralliguor20261219",
@@ -908,12 +977,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-coral-liguori",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupodedanza20261219",
    "t": "Navidad en la calle. Actuación del Grupo de danzas y gaitas Santiago Apóstol",
-   "cat": "concierto",
+   "cat": "danza",
    "f": "2026-12-19",
    "ff": "",
    "h": "",
@@ -921,7 +991,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-de-danzas-y-gaitas-santiago-apostol",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertobluevibes20261219",
@@ -934,12 +1005,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-blue-vibes",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "paciclodeconciertoslapamplonesaunanavidadv20261220",
    "t": "La Pamplonesa - Una Navidad a voces",
-   "cat": "concierto",
+   "cat": "coro",
    "f": "2026-12-20",
    "ff": "",
    "h": "12:00",
@@ -947,7 +1019,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-de-conciertos-la-pamplonesa-una-navidad-voces-teatro-gayarre",
    "desc": "Ciclo de conciertos",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pafestivalderemonte2012202620261220",
@@ -960,12 +1033,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-20122026",
    "desc": "Festival de Remonte",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondedonibanekogai20261220",
    "t": "Navidad en la calle. Actuación de Donibaneko Gaiteroak-Gaiteros de San Juan",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -973,12 +1047,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-donibaneko-gaiteroak-gaiteros-de-san-juan-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdesan20261220",
    "t": "Navidad en la calle. Actuación de Gaiteros de Sandua",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -986,12 +1061,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-de-sandua",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeortzadareuska20261220",
    "t": "Navidad en la calle. Actuación de Ortzadar Euskal Folklore Elkartea",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -999,12 +1075,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-ortzadar-euskal-folklore-elkartea-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondesabornavarro020261220",
    "t": "Navidad en la calle. Actuación de Sabor Navarro",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1012,12 +1089,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-sabor-navarro-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondetrampolinoork20261220",
    "t": "Navidad en la calle. Actuación de Trampolino orkestra",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1025,12 +1103,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-trampolino-orkestra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciona20261220",
    "t": "Navidad en la calle. Actuación de la Asociación Arrotxan Kantuz",
-   "cat": "otros",
+   "cat": "coro",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1038,7 +1117,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-arrotxan-kantuz",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciong20261220",
@@ -1051,7 +1131,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-gigantes-txikis-plaza-iturri",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacomparsadeg20261220",
@@ -1064,7 +1145,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-comparsa-de-gigantes-y-cabezudos-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacoralpolifo20261220",
@@ -1077,12 +1159,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-coral-polifonica-san-francisco-de-asis",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelafanfarrezup20261220",
    "t": "Navidad en la calle. Actuación de la Fanfarre Zuperri",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1090,7 +1173,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-fanfarre-zuperri",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelcorodecamara20261220",
@@ -1103,12 +1187,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-coro-de-camara-aizaga-de-pamplona",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertoauladecantodelconservato20261220",
    "t": "Navidad. Concierto Aula de canto del Conservatorio Superior de Música de Navarra",
-   "cat": "concierto",
+   "cat": "coro",
    "f": "2026-12-20",
    "ff": "",
    "h": "",
@@ -1116,7 +1201,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-aula-de-canto-del-conservatorio-superior-de-musica-de-navarra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertocoralparroquiacorazondej20261220",
@@ -1129,12 +1215,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-parroquia-corazon-de-jesus",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondefolkkiss20261221",
    "t": "Navidad en la calle. Actuación de FolkKiss",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1142,12 +1229,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-folkkiss",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeiturramakoerr20261221",
    "t": "Navidad en la calle. Actuación de Iturramako Erraldoiak-Atariandia",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1155,7 +1243,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-iturramako-erraldoiak-atariandia",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeiturramakogai20261221",
@@ -1168,12 +1257,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-iturramako-gaitariak-aringune",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeoihartzunakga20261221",
    "t": "Navidad en la calle. Actuación de Oihartzunak Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1181,7 +1271,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-oihartzunak-gaiteroak",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaacademiadeg20261221",
@@ -1194,7 +1285,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-academia-de-gaita-de-pamplona-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261221",
@@ -1207,12 +1299,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-compania-de-danza-patricia",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261221",
    "t": "Navidad en la calle. Actuación de la Asociación Corrientes Navarras",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1220,7 +1313,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-corrientes-navarras",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionm20261221",
@@ -1233,7 +1327,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-musical-fanfarre-fanfarxar",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacoralpolifo20261221",
@@ -1246,7 +1341,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-coral-polifonica-san-francisco-de-asis-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaescueladejo20261221",
@@ -1259,12 +1355,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-escuela-de-jotas-manuel-turrillas-orgullo",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelapiauniondea20261221",
    "t": "Navidad en la calle. Actuación de la Pía Unión de Auroros de Santa María",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1272,7 +1369,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-pia-union-de-auroros-de-santa-maria",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelcorodecamara20261221",
@@ -1285,12 +1383,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-coro-de-camara-aizaga-de-pamplona-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelorfeonpamplo20261221",
    "t": "Navidad en la calle. Actuación del Orfeón Pamplonés",
-   "cat": "otros",
+   "cat": "coro",
    "f": "2026-12-21",
    "ff": "",
    "h": "",
@@ -1298,7 +1397,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-orfeon-pamplones",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidad2026conciertodenavidadbaluarte20261222",
@@ -1311,12 +1411,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-concierto-de-navidad-baluarte",
    "desc": "Navidad 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosescue20261222",
    "t": "Navidad en la calle. Actuación de Gaiteros Escuela de San Juan",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-22",
    "ff": "",
    "h": "",
@@ -1324,12 +1425,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-escuela-de-san-juan",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelauhaizefanfa20261222",
    "t": "Navidad en la calle. Actuación de Lauhaize Fanfarrea",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-22",
    "ff": "",
    "h": "",
@@ -1337,7 +1439,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-lauhaize-fanfarrea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261222",
@@ -1350,7 +1453,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-coral-media-luna",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionm20261222",
@@ -1363,7 +1467,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-musical-jus-la-rocha",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelcorosantamar20261222",
@@ -1376,12 +1481,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-coro-santa-maria-la-real-de-voces-graves",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupodedanza20261222",
    "t": "Navidad en la calle. Actuación del Grupo de danzas y gaitas Santiago Apóstol",
-   "cat": "concierto",
+   "cat": "danza",
    "f": "2026-12-22",
    "ff": "",
    "h": "",
@@ -1389,7 +1495,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-de-danzas-y-gaitas-santiago-apostol-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertocoraldecamaradenavarra20261222",
@@ -1402,7 +1509,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-de-camara-de-navarra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadteatrodetiteresbambiunavidaenelbo20261222",
@@ -1415,7 +1523,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-teatro-de-titeres-bambi-una-vida-en-el-bosque",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "paconciertosinfoniettabaluarte20261223",
@@ -1428,12 +1537,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-sinfonietta-baluarte",
    "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeafosfillosdeb20261223",
    "t": "Navidad en la calle. Actuación de A.F. Os Fillos de Breogán",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1441,12 +1551,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-af-os-fillos-de-breogan",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterostxiba20261223",
    "t": "Navidad en la calle. Actuación de Gaiteros Txibarnea",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1454,12 +1565,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-txibarnea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdelez20261223",
    "t": "Navidad en la calle. Actuación de Gaiteros de Lezkairu",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1467,12 +1579,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-de-lezkairu",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondehaizaldigaite20261223",
    "t": "Navidad en la calle. Actuación de Haizaldi Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1480,12 +1593,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-haizaldi-gaiteroak",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondetrampolinoork20261223",
    "t": "Navidad en la calle. Actuación de Trampolino orkestra",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1493,7 +1607,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-trampolino-orkestra-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
@@ -1506,12 +1621,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-compania-de-danza-patricia-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
    "t": "Navidad en la calle. Actuación de la Asociación Coro Gospel Alaikapela Abesbatza Elkartea",
-   "cat": "coro",
+   "cat": "danza",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1519,12 +1635,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-coro-gospel-alaikapela-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261223",
    "t": "Navidad en la calle. Actuación de la Asociación Corrientes Navarras",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-23",
    "ff": "",
    "h": "",
@@ -1532,7 +1649,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-corrientes-navarras-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacomparsadeg20261223",
@@ -1545,7 +1663,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-comparsa-de-gigantes-gartxot-de-azpilagana",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacoraloberen20261223",
@@ -1558,7 +1677,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-coral-oberena",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaescuelajota20261223",
@@ -1571,7 +1691,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-escuela-jotas-irabia-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertosinfoniettadepamplona20261223",
@@ -1584,7 +1705,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-sinfonietta-de-pamplona",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadescaperoomelcodiceperdido20261223",
@@ -1597,7 +1719,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-escape-room-el-codice-perdido",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "panavidadenlacalleactuaciondeazgaitariakir20261224",
@@ -1610,12 +1733,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-az-gaitariak-irunea-alde-zaharra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondefolkkiss020261224",
    "t": "Navidad en la calle. Actuación de FolkKiss",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-24",
    "ff": "",
    "h": "",
@@ -1623,12 +1747,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-folkkiss-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261224",
    "t": "Navidad en la calle. Actuación de la Asociación Capoeira Navarra",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-24",
    "ff": "",
    "h": "",
@@ -1636,12 +1761,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-capoeira-navarra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261224",
    "t": "Navidad en la calle. Actuación de la Asociación Cultural Txantreako Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-24",
    "ff": "",
    "h": "",
@@ -1649,7 +1775,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-cultural-txantreako-gaiteroak",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadtallerdeartesescenicaspamplonaena20261224",
@@ -1662,7 +1789,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-taller-de-artes-escenicas-pamplona-en-accion",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "pafestivalsantaspascuas2026conciertokiliki20261225",
@@ -1675,7 +1803,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santas-pascuas-2026-concierto-kiliki-ezezez",
    "desc": "Festival Santas Pascuas 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paconciertochuchinibanezconelultimotragono20261226",
@@ -1688,7 +1817,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-chuchin-ibanez-con-el-ultimo-trago-nos-vamos-teatro-gayarre",
    "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "paconciertoluzcasalbaluarte20261226",
@@ -1701,7 +1831,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-luz-casal-baluarte",
    "desc": "Concierto",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidad2026lanochedelbelenbaluarte20261226",
@@ -1714,12 +1845,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-la-noche-del-belen-baluarte",
    "desc": "Navidad 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeoskiatxistula20261226",
    "t": "Navidad en la calle. Actuación de Oskia Txistulari Taldea",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1727,7 +1859,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-oskia-txistulari-taldea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondesanduzelaikoe20261226",
@@ -1740,12 +1873,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-sanduzelaiko-erraldoien-konpartsa",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondesanduzelaikog20261226",
    "t": "Navidad en la calle. Actuación de Sanduzelaiko Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1753,12 +1887,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-sanduzelaiko-gaiteroak",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondetirikitraukif20261226",
    "t": "Navidad en la calle. Actuación de Tiriki Trauki Fanfarrea",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1766,7 +1901,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-tiriki-trauki-fanfarrea-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaacademiayes20261226",
@@ -1779,7 +1915,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-academia-y-escuela-de-jota-gracia-navarra",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261226",
@@ -1792,7 +1929,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-coral-media-luna-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelcorosanfermi20261226",
@@ -1805,7 +1943,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-coro-san-fermin-abesbatza",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupodedanza20261226",
@@ -1818,12 +1957,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-de-danzas-anoranzas",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupodegaite20261226",
    "t": "Navidad en la calle. Actuación del Grupo de gaiteros y dulzaineros Alborada",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1831,12 +1971,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-de-gaiteros-y-dulzaineros-alborada",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupofolclor20261226",
    "t": "Navidad en la calle. Actuación del Grupo folclórico Raíces y Brotes del Hogar Extremeño de Navarra",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1844,7 +1985,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-folclorico-raices-y-brotes-del-hogar",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadcinebikes20261226",
@@ -1857,7 +1999,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-cine-bikes",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadconciertoquorumconcertoconjoakint20261226",
@@ -1870,12 +2013,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-quorum-concerto-con-joakin-taboada",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadcuentacuentosdenavidad20261226",
    "t": "Navidad. Cuentacuentos de Navidad",
-   "cat": "teatro",
+   "cat": "charla",
    "f": "2026-12-26",
    "ff": "",
    "h": "",
@@ -1883,7 +2027,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-cuentacuentos-de-navidad",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
   },
   {
    "id": "panavidadtallerdevelassosteniblesluzdelarg20261226",
@@ -1896,7 +2041,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-taller-de-velas-sostenibles-luz-del-arga",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidad2026espectaculofamiliarmonpetitci20261227",
@@ -1909,7 +2055,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-espectaculo-familiar-mon-petit-cirque-teatro-gayarre",
    "desc": "Navidad 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pafestivalsantaspascuas2026conciertosaldel20261227",
@@ -1922,12 +2069,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santaspascuas-2026-concierto-sal-del-coche-akauzazte",
    "desc": "Festival SantasPascuas 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdonib20261227",
    "t": "Navidad en la calle. Actuación de Gaiteros Donibane",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -1935,12 +2083,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-donibane",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdesan20261227",
    "t": "Navidad en la calle. Actuación de Gaiteros de Sandua",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -1948,12 +2097,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-de-sandua-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdulza20261227",
    "t": "Navidad en la calle. Actuación de Gaiteros-Dulzaineros de Pamplona Ezpelur",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -1961,7 +2111,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-dulzaineros-de-pamplona-ezpelur-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciong20261227",
@@ -1974,12 +2125,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-gigantes-txikis-plaza-iturri-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciond20261227",
    "t": "Navidad en la calle. Actuación de la Asociación de cultura tradicional Zarrabete Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -1987,7 +2139,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-de-cultura-tradicional-zarrabete",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacomparsagig20261227",
@@ -2000,7 +2153,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-comparsa-gigantes-y-cabezudos-ilargi-enea",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelacomparsadeg20261227",
@@ -2013,12 +2167,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-comparsa-de-gigantes-y-cabezudos-buztintxuri",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupodegaite20261227",
    "t": "Navidad en la calle. Actuación del Grupo de gaiteros y dulzaineros Alborada",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -2026,12 +2181,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-de-gaiteros-y-dulzaineros-alborada-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelgrupofolclor20261227",
    "t": "Navidad en la calle. Actuación del Grupo folclórico Raíces y Brotes del Hogar Extremeño de Navarra",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-27",
    "ff": "",
    "h": "",
@@ -2039,12 +2195,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-del-grupo-folclorico-raices-y-brotes-del-hogar-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pateatrolabelladurmienteelmusicaldetusrecu20261228",
    "t": "La Bella durmiente. El musical de tus recuerdos",
-   "cat": "concierto",
+   "cat": "teatro",
    "f": "2026-12-28",
    "ff": "",
    "h": "18:00",
@@ -2052,7 +2209,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/teatro-la-bella-durmiente-el-musical-de-tus-recuerdos-teatro-gayarre",
    "desc": "Teatro",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "pafestivalsantaspascuas2026conciertoenaute20261228",
@@ -2065,12 +2223,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santas-pascuas-2026-concierto-enaut-elorrieta",
    "desc": "Festival Santas Pascuas 2026",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadenlacalleactuaciondeensembledechi20261228",
    "t": "Navidad en la calle. Actuación de Ensemble de Chirimias Miguel de Arrózpide",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2078,12 +2237,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-ensemble-de-chirimias-miguel-de-arrozpide",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiteroserren20261228",
    "t": "Navidad en la calle. Actuación de Gaiteros Erreniega",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2091,12 +2251,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-erreniega",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdulza20261228",
    "t": "Navidad en la calle. Actuación de Gaiteros-Dulzaineros de Pamplona Ezpelur",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2104,7 +2265,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-gaiteros-dulzaineros-de-pamplona-ezpelur",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeiruneaabesbat20261228",
@@ -2117,7 +2279,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-irunea-abesbatza",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeoberenadantza20261228",
@@ -2130,12 +2293,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-oberena-dantza-taldea-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeoihartzunakga20261228",
    "t": "Navidad en la calle. Actuación de Oihartzunak Gaiteroak",
-   "cat": "otros",
+   "cat": "concierto",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2143,12 +2307,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-oihartzunak-gaiteroak-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionc20261228",
    "t": "Navidad en la calle. Actuación de la Asociación Capoeira Navarra",
-   "cat": "otros",
+   "cat": "danza",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2156,7 +2321,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-capoeira-navarra-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociacionm20261228",
@@ -2169,12 +2335,13 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-musical-fanfarre-fanfarxar-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelapiauniondea20261228",
    "t": "Navidad en la calle. Actuación de la Pía Unión de Auroros de Santa María",
-   "cat": "otros",
+   "cat": "coro",
    "f": "2026-12-28",
    "ff": "",
    "h": "",
@@ -2182,7 +2349,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-pia-union-de-auroros-de-santa-maria-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadtallerdeartesanialossimbolosperdi20261228",
@@ -2195,7 +2363,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-taller-de-artesania-los-simbolos-perdidos",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadteatroartilusiolamaquinadegreta20261228",
@@ -2208,7 +2377,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-teatro-artilusio-la-maquina-de-greta",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "cnkatixagoldarazena20270104",
@@ -2221,7 +2391,8 @@
    "pueblo": "Lakuntza",
    "url": "https://www.culturanavarra.es/es/agenda/2027-01-04/arte-contemporaneo/katixa-goldarazena",
    "desc": "NUDO 4 Instalación",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   },
   {
    "id": "cnmaslowindustries20270107",
@@ -2234,8 +2405,9 @@
    "pueblo": "Valle De Elorz Elortzibar",
    "url": "https://www.culturanavarra.es/es/agenda/2027-01-07/arte-contemporaneo/maslow-industries",
    "desc": "NUDO 5 Instalación",
-   "src": "Cultura Navarra"
+   "src": "Cultura Navarra",
+   "pq": 0
   }
  ],
- "act": "2026-12-03 07:48"
+ "act": "2026-12-03 20:06"
 }
