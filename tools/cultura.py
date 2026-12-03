@@ -188,18 +188,22 @@ except Exception:
 # (concierto, teatro…) y si es para los peques. Cada evento se mira UNA sola vez y se guarda en agenda/ia_cats.json,
 # así que solo gasta con los eventos nuevos (céntimos al mes). Lo que los administradores mueven a mano (AJ) manda
 # sobre la IA. Los eventos metidos a mano desde la app no se tocan.
-IA_PATH = "agenda/ia_cats.json"
+IA_PATH = "agenda/ia_cats.json"   # 3 dic. 2026: vaciado y rehecho con las instrucciones estrictas
 CATS = ("concierto", "teatro", "charla", "expo", "coro", "cine", "danza", "otros")
 SIS_IA = """Clasificas eventos de la agenda cultural de Navarra para la app BasatiNA. Para cada evento decides:
 - "cat": el tipo, uno de estos: concierto (música en directo, recitales, orquestas, bandas, jotas), teatro (teatro,
   musicales, monólogos, circo, magia, títeres), charla (conferencias, presentaciones de libros, mesas redondas, clubes
   de lectura, visitas guiadas), expo (exposiciones), coro (coros y corales), cine (proyecciones, ciclos de cine,
   documentales), danza (danza, ballet, dantzas) u otros (todo lo demás: talleres, ferias, fiestas, actividades).
-- "pq": para quién es. 2 = pensado SOLO para niños y niñas o familias con peques (cuentacuentos, pintacaras,
-  hinchables, títeres infantiles, talleres infantiles, teatro infantil, ludotecas…). 1 = para todos los públicos y
-  también muy recomendable para ir con peques (p. ej. exposiciones de belenes, desfiles, cabalgatas, gigantes,
-  conciertos familiares). 0 = para adultos o público general sin interés especial para peques (y las visitas
-  escolares cerradas a colegios, que no son para el público).
+- "pq": si sale en la pestaña «Para los peques» de la app. SÉ MUY ESTRICTO: la gran mayoría de eventos son 0.
+  2 = dirigido a niños y niñas pequeños (hasta unos 12 años) o a familias con peques, y el texto lo deja claro:
+      cuentacuentos, pintacaras, hinchables, títeres o teatro infantil, talleres infantiles, ludotecas, cine infantil,
+      «para niños», «infantil», «familiar», edades como «de 3 a 8 años».
+  1 = para todo el público, pero es de lo que se suele ir a ver con peques: belenes, cabalgata, Olentzero, Reyes,
+      gigantes y cabezudos, comparsas, pasacalles y fiestas de calle navideñas.
+  0 = todo lo demás (conciertos, teatro, exposiciones, charlas, danza, cine… normales), lo de jóvenes o
+      adolescentes (Casa de la Juventud, Tarjeta Joven, Tarjeta Túnel…), las visitas escolares cerradas a colegios,
+      y cualquier evento en el que dudes. Que un evento no tenga nada de adultos NO lo hace infantil.
 Te paso una línea JSON por evento. Contesta SOLO con un objeto JSON {"<id>": {"cat": "...", "pq": 0|1|2}, ...}
 con TODOS los ids que te paso, sin texto alrededor."""
 try:
