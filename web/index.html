@@ -533,6 +533,7 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
     <button data-t="editor" id="dEditor" style="display:none">✏️ Editar contenidos de la app</button>
     <button id="dWebAdm" style="display:none">🌐 Editar la web basatina.es</button>
     <button data-t="descargas" id="dDesc" style="display:none">📊 Descargas de la app</button>
+    <button data-t="contador" id="dCont" style="display:none">📈 Contador de visitas</button>
     <button id="dTechInfo" style="display:none">ℹ️ Información técnica</button>
     <button id="dPin" style="display:none">🔑 Cambiar PIN</button>
     <button id="dLock" style="display:none">🔒 Salir del modo administrador</button>
@@ -2043,7 +2044,7 @@ window.addEventListener('resize',()=>{const on=document.querySelector('section.o
 // Ojo: esto oculta las herramientas a la vista, no es seguridad real (el código de la app es público).
 const pinHash=p=>{let h=5381;for(const c of 'arga:'+p)h=((h<<5)+h+c.charCodeAt(0))>>>0;return h.toString(36);};
 let TECH=false;try{TECH=sessionStorage.getItem('tech')==='1';}catch(e){}
-function techApply(){['dgApp','dMapa','dCiencia','dSaih','dAgenda','dArboles','dEditor','dWebAdm','dDesc','dTechInfo','dPin','dLock'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display=TECH&&(APP||id!=='dSaih')?'':'none';});
+function techApply(){['dgApp','dMapa','dCiencia','dSaih','dAgenda','dArboles','dEditor','dWebAdm','dDesc','dCont','dTechInfo','dPin','dLock'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display=TECH&&(APP||id!=='dSaih')?'':'none';});
   document.querySelectorAll('.tech').forEach(el=>el.style.display=TECH?'':'none');
   try{if(!TECH){const c=document.getElementById('pbCfg');if(c)c.style.display='none';}if(PBSEL)pbMine(PBSEL);}catch(e){}}
 let pinMode='enter',pinFirst='';
@@ -5204,7 +5205,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="menu-emojis.js?v=3535bfce"></script>
 <script src="padel-ui.js?v=d2dd507f"></script>
 <script src="oficial.js?v=882650e1"></script>
-<script src="legal.js?v=80c56ea5"></script>
+<script src="legal.js?v=30a0a2bb"></script>
 <script src="voluntariado.js?v=30e1b2f4"></script>
 <script src="relax.js?v=5da061a1"></script>
 <script src="empleo-desap.js?v=a7597bc2"></script>
@@ -5251,7 +5252,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="filas-botones.js?v=1f332105"></script>
 <script src="radares-ui.js?v=b325455a"></script>
 <script src="reyno-datos.js?v=c7e986f0"></script>
-<script src="reyno.js?v=d2093d98"></script>
+<script src="reyno.js?v=2143a7d7"></script>
 <script src="fotos-admin.js?v=5abdc9db"></script>
 <script src="rios-norte.js?v=0c42b87e"></script>
 <script src="gps.js?v=bfc921ff"></script>
@@ -5264,5 +5265,6 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="viento3d.js?v=f100c603"></script>
 <script src="setas.js?v=297fd640"></script>
 <script src="cielo-real.js?v=7bfe07c0"></script>
+<script src="contador.js?v=69236b89"></script>
 </body>
 </html>
