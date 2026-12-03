@@ -48,7 +48,7 @@ r['fallidos'] = [l.split()[0] for l in sh('systemctl --failed --plain --no-legen
 
 if shutil.which('docker'):
     r['docker'] = sh("docker ps --format '{{.Names}}'").split()
-if r['equipo'] == 'basatina-rutas':
+if os.environ.get('BASATINA_HP'):   # lo pone salud-servidores.sh al lanzarlo en el HP (su nombre de equipo es «servidor»)
     web = {}
     for k, u in [('rutas', 'http://127.0.0.1:8002/status'), ('mapa', 'http://127.0.0.1:8081/'),
                  ('buscar', 'http://127.0.0.1:2322/api?q=Pamplona&limit=1'), ('ign', 'http://127.0.0.1:8090/'),
