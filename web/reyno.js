@@ -77,6 +77,13 @@ css.textContent=`
 .ryCaja{margin:14px 2px 4px;padding:10px 13px 4px;border:1px solid rgba(122,31,26,.35);border-left:4px solid #7a1f1a;border-radius:3px;background:rgba(122,31,26,.05)}
 .ryCajaT{font-family:'RyCinzel',serif;font-weight:700;color:#5a1712;font-size:15px;margin:0 0 6px}
 .ryCaja p{font-size:.95em}
+.ryAudio{display:flex;align-items:center;gap:12px;margin:6px 0 4px;padding:10px 12px;border:1px solid rgba(122,31,26,.35);border-radius:6px;background:rgba(255,248,230,.55)}
+.ryPlay{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#7a1f1a;color:#fbe9c4;font-size:20px;cursor:pointer;box-shadow:0 2px 6px rgba(60,20,10,.3)}
+.ryAudM{flex:1;min-width:0}.ryAudT{font-family:'RyCinzel',serif;font-weight:700;color:#5a1712;font-size:14px}
+.ryAudM input[type=range]{width:100%;accent-color:#7a1f1a;margin:6px 0 2px}
+.ryAudB{display:flex;gap:6px}.ryAudB button{flex:1;border:1px solid rgba(122,31,26,.4);background:none;color:#5a1712;border-radius:4px;padding:5px 0;font:inherit;font-size:13px;cursor:pointer}
+.ryAudN{font-size:12px;color:#7a5a40;text-align:center;font-style:italic;margin-bottom:6px}
+.ryAp.ryLee{background:rgba(122,31,26,.07);border-radius:6px;box-shadow:0 0 0 6px rgba(122,31,26,.07)}
 .ryCrono{border-left:2px solid rgba(122,31,26,.45);margin:4px 0 0 8px;padding-left:14px}
 .ryCrono div{position:relative;margin:0 0 10px}
 .ryCrono div:before{content:'';position:absolute;left:-20px;top:7px;width:10px;height:10px;border-radius:50%;background:#7a1f1a}
@@ -169,8 +176,9 @@ function tomo(t){const sx=(t.secs||[]);
    <div class="ryPres">Tomo ${E(t.n)}</div>
    <div class="ryTit" style="font-size:28px">${E(t.t)}</div>
    <div class="ryOrn">❦ ✠ ❦</div>
+   <div id="ryAud"></div>
    ${t.relato?sx.map((s,i)=>s.caja?`<aside class="ryCaja"><div class="ryCajaT">${E(s.t)}</div>${(s.p||[]).map(p=>`<p>${p}</p>`).join('')}</aside>`
-      :`<div class="ryAp"><div class="ryH3">${E(sinNum(s.t))}</div>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</div>`).join('')
+      :`<div class="ryAp" data-i="${i}"><div class="ryH3">${E(sinNum(s.t))}</div>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</div>`).join('')
     :sx.map((s,i)=>`<details class="rySec"${i===0?' open':''}><summary>${E(sinNum(s.t))}</summary>${(s.p||[]).map((p,j)=>`<p${i===0&&j===0?' class="ryCap"':''}>${p}</p>`).join('')}</details>`).join('')}
    ${(t.crono||[]).length?`<details class="rySec"><summary>Cronología</summary><div class="ryCrono">${t.crono.map(([a,b])=>`<div><b>${E(a)}</b>${E(b)}</div>`).join('')}</div></details>`:''}
    ${(t.fuentes||[]).length?`<details class="rySec"><summary>Fuentes</summary><ul class="ryLista">${t.fuentes.map(f=>`<li>${f}</li>`).join('')}</ul></details>`:''}
@@ -181,7 +189,44 @@ function pinta(){const v=$('ryV');if(!v)return;const t=VISTA!=null&&R().tomos.fi
   v.querySelectorAll('.ryTomo').forEach(b=>b.onclick=()=>{const x=R().tomos.find(y=>y.n===b.dataset.n);
     if(x&&pub(x)){VISTA=x.n;try{localStorage.setItem('ryUlt',x.n);}catch(e){}pinta();window.scrollTo(0,0);}
     else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las 10:00');});
-  const vb=$('ryVolver');if(vb)vb.onclick=()=>{VISTA=null;pinta();window.scrollTo(0,0);};}
+  const vb=$('ryVolver');if(vb)vb.onclick=()=>{VISTA=null;audPara();pinta();window.scrollTo(0,0);};
+  if(t)audMonta(t);else audPara();}
+
+/* ---------- 🎧 escuchar el tomo (3 dic. 2026) ----------
+   Audio generado una vez por tools/reyno_voz.py (Google Chirp 3 HD) en https://basatina.es/audio/.
+   docs/audio/reyno.json → tomos[n] = {mp3, seg, pk:[segundo en que empieza cada apartado]}.
+   Si el tomo no tiene audio todavía, no sale nada. */
+const AUD_URL='https://basatina.es/audio/';
+let AUDL=null,AU=null;
+async function audLista(){if(AUDL)return AUDL;
+  try{const u=AUD_URL+'reyno.json?h='+Math.floor(Date.now()/36e5);
+    AUDL=typeof getJSON==='function'?await getJSON(u):await (await fetch(u)).json();}catch(e){AUDL=null;}
+  return AUDL||{tomos:{}};}
+const mmss=x=>{x=Math.max(0,Math.floor(x||0));const h=Math.floor(x/3600),m=Math.floor(x%3600/60),s=x%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0');};
+function audPara(){try{if(AU){AU.pause();AU=null;}}catch(e){}}
+async function audMonta(t){const box=$('ryAud');if(!box)return;const L=await audLista(),A=L&&L.tomos&&L.tomos[t.n];
+  if(!A||$('ryAud')!==box)return;
+  audPara();AU=new Audio(AUD_URL+A.mp3);AU.preload='none';
+  const pk=A.pk||[],vel=[1,1.15,1.3,0.9];let iv=0;
+  box.innerHTML=`<div class="ryAudio"><button class="ryPlay" id="ryPlay" aria-label="Escuchar">▶</button>
+    <div class="ryAudM"><div class="ryAudT" id="ryAudT">Escuchar el tomo · ${mmss(A.seg)}</div>
+     <input type="range" id="ryAudR" min="0" max="${A.seg||1}" value="0" step="1">
+     <div class="ryAudB"><button id="ryAtras">− 15 s</button><button id="ryVel">1×</button><button id="ryAdel">+ 15 s</button></div></div></div>
+    <div class="ryAudN">Voz generada por ordenador · toca el título de un apartado para ir a él</div>`;
+  const pl=$('ryPlay'),r=$('ryAudR'),tt=$('ryAudT');
+  const ir=x=>{x=Math.max(0,Math.min(A.seg||x,x));if(AU.readyState>=1)AU.currentTime=x;else{AU.addEventListener('loadedmetadata',()=>{AU.currentTime=x;},{once:true});AU.load();}};
+  const marca=()=>{const c=AU.currentTime;let k=-1;pk.forEach((x,i)=>{if(c>=x)k=i;});
+    document.querySelectorAll('#ryV .ryAp').forEach(a=>a.classList.toggle('ryLee',+a.dataset.i===k&&!AU.paused));};
+  pl.onclick=()=>{if(AU.paused){AU.play().catch(()=>toast&&toast('No se ha podido cargar el audio. ¿Tienes internet?'));}else AU.pause();};
+  AU.onplay=()=>{pl.textContent='❚❚';marca();};AU.onpause=()=>{pl.textContent='▶';marca();};
+  AU.ontimeupdate=()=>{r.value=AU.currentTime;tt.textContent=mmss(AU.currentTime)+' / '+mmss(A.seg);marca();};
+  AU.onended=()=>{pl.textContent='▶';marca();};
+  r.oninput=()=>ir(+r.value);
+  $('ryAtras').onclick=()=>ir(AU.currentTime-15);
+  $('ryAdel').onclick=()=>ir(AU.currentTime+15);
+  $('ryVel').onclick=e=>{iv=(iv+1)%vel.length;AU.playbackRate=vel[iv];e.target.textContent=String(vel[iv]).replace('.',',')+'×';};
+  document.querySelectorAll('#ryV .ryAp .ryH3').forEach(h=>{const i=+h.parentNode.dataset.i;if(pk[i]==null)return;
+    h.style.cursor='pointer';h.onclick=()=>{ir(pk[i]);AU.play().catch(()=>{});};});}
 
 /* ---------- tarjeta del Inicio ---------- */
 function home(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bnaNow');if(!now)return;
@@ -207,7 +252,7 @@ function menu6(){const g=$('bnaDGrid');if(!g||g.querySelector('[data-m6="Histori
   g.prepend(d);}
 const dg=$('bnaDGrid');if(dg)new MutationObserver(menu6).observe(dg,{childList:true});setTimeout(menu6,500);setTimeout(menu6,2500);
 
-const _st=showTab;showTab=function(t){const r=_st.apply(this,arguments);
+const _st=showTab;showTab=function(t){const r=_st.apply(this,arguments);if(t!=='reyno')audPara();
   if(t==='reyno'){pinta();const s=document.querySelector('#pvSec .pvsT small');if(s)s.textContent='Mil años de historia';}
   if(t==='mtiempo')setTimeout(home,300);return r;};
 setTimeout(home,1500);
