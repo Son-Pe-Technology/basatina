@@ -130,7 +130,8 @@ else{const _s=showTab;showTab=function(t){_s.apply(this,arguments);if(t==='notic
 
 /* ---------- 3 · Navarra hoy en el Inicio ---------- */
 let HOY=null,HOYt=0;
-async function hoy(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bnaNow');if(!now)return;
+const NAVARRA_HOY_ON=false;   // 4 dic. 2026: «Navarra hoy» quitado del Inicio (ponlo a true para volver)
+async function hoy(){if(!NAVARRA_HOY_ON)return;const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bnaNow');if(!now)return;
   if(!HOY||Date.now()-HOYt>30*60e3){HOYt=Date.now();try{const r=await fetch((typeof GH_RAW!=='undefined'?GH_RAW:'')+HOY_PATH+'?t='+Math.floor(Date.now()/600000),{cache:'no-store'});HOY=r.ok?await r.json():null;}catch(e){HOY=null;}}
   let c=$('iaHoy');const d=new Date(),hoyS=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   if(!HOY||HOY.f!==hoyS||!(HOY.lineas||[]).length){if(c)c.remove();return;}
