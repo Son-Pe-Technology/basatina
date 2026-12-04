@@ -106,6 +106,9 @@ def main():
         docs += [nom('limites', j['localId']), nom('limites_rf', j['localId'])]
         try: est_previo = pide(f'{FS}/estadisticas/{manana}', tok=adm).get('fields')
         except urllib.error.HTTPError: est_previo = None
+        # 4 dic. 2026: el contador nuevo es un documento por día (contador/AAAA-MM-DD): se guarda cómo estaba para dejarlo igual
+        try: ct_previo = pide(f'{FS}/contador/{manana}', tok=adm).get('fields')
+        except urllib.error.HTTPError: ct_previo = None
         A, B, C, N = U['A'], U['B'], U['C'], U['anon']
         X, Y, Z = 'pruebaX' + R, 'pruebaY' + R, 'pruebaZ' + R
         docs += [nom('avisos', i) for i in (X, Y, Z)] + [nom('avisos_priv', i) for i in (X, Y, Z)]
@@ -165,10 +168,25 @@ def main():
         prueba(36, 'Sin entrar, suma a un día de hace un mes', 'denegado', lambda: ct('2026-01-01~prueba' + R, [('v', 1)]))
         prueba(37, 'Sin entrar, lee el contador de secciones', 'denegado', lambda: pide(f"{FS}/contador/{CT}"))
         prueba(38, 'A (con cuenta) lee el contador de secciones', 'denegado', lambda: pide(f"{FS}/contador/{CT}", tok=A['tok']))
+
+        # --- 📊 contador en lotes (4 dic. 2026): un documento por día con mapas v.<sección> y d.<sección> ---
+        SK = 'prueba' + R.lower()
+        lote = lambda doc, campos: commit([{'transform': {'document': nom('contador', doc), 'fieldTransforms': [{'fieldPath': f, 'increment': I(n)} for f, n in campos]}}], None)
+        prueba(39, 'Sin entrar, manda un lote (5 visitas y 1 móvil)', 'permitido', lambda: lote(manana, [(f'v.`{SK}`', 5), (f'd.`{SK}`', 1)]))
+        prueba(40, 'Sin entrar, manda otro lote solo con visitas', 'permitido', lambda: lote(manana, [(f'v.`{SK}`', 3)]))
+        prueba(41, 'Sin entrar, mete un campo que no es del contador', 'denegado', lambda: lote(manana, [('quien', 1)]))
+        prueba(42, 'Sin entrar, borra las secciones ya contadas', 'denegado', lambda: commit([{'update': {'name': nom('contador', manana), 'fields': {'v': {'mapValue': {}}}}, 'updateMask': {'fieldPaths': ['v']}}], None))
+        prueba(43, 'Sin entrar, manda un lote a un día de hace un mes', 'denegado', lambda: lote('2026-01-01', [(f'v.`{SK}`', 1)]))
+        prueba(44, 'Sin entrar, lee el contador del día', 'denegado', lambda: pide(f"{FS}/contador/{manana}"))
     finally:
         # --- limpiar SIEMPRE ---
         try:
             for i in range(0, len(docs), 400): commit([{'delete': d} for d in docs[i:i + 400]], adm)
+            # contador del día: se deja como estaba (o se borra si no existía)
+            if ct_previo is None:
+                commit([{'delete': nom('contador', manana)}], adm)
+            else:
+                commit([{'update': {'name': nom('contador', manana), 'fields': ct_previo}}], adm)
             if est_previo is None:
                 commit([{'delete': nom('estadisticas', manana)}], adm)
             else:

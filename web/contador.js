@@ -12,7 +12,7 @@
    - Respeta «Preferencias de privacidad» → contador anónimo de uso (bnaNoUso), igual que cuenta.js.
    - Otras partes de la app pueden contar cosas sueltas con window.bnCuenta('clave'),
      p. ej. reyno.js cuenta cada tomo (reyno-t0) y si se ha leído hasta el final (reyno-fin-t0).
-   La seguridad está en firestore.rules (bloque «contador»): solo +1, solo hoy y solo los campos v y d.
+   La seguridad está en firestore.rules (bloque «contador»). Desde el 4 dic. 2026 se manda en lotes: ver «contar», abajo.
    Lo leen solo los administradores en Administrador → 📊 Contador de visitas.
    ===================================================================== */
 (function(){
@@ -26,19 +26,47 @@ const limpia=k=>String(k||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,4
 // pantallas que no se cuentan (las de administración)
 const NO_CUENTA=new Set(['superadm','contador','descargas','editor','ciencia','saih']);
 
-/* ---------- contar ---------- */
+/* ---------- contar ----------
+   4 dic. 2026 (ahorro de cupo): antes cada visita era 1 escritura en Firestore (plan gratis: 20.000 al día, que
+   comparten las alertas, las cuentas y los refranes: si se acaban, deja de funcionar TODO). Ahora el móvil va sumando
+   en local (ctPend) y lo manda todo junto en UNA sola escritura al documento del día contador/AAAA-MM-DD
+   (campos v.<sección> = visitas y d.<sección> = móviles), como mucho cada 3 horas, al salir de la app o al día
+   siguiente. Los números son los mismos, pero con unas 10 veces menos escrituras. Lo de hoy llega con algo de retraso.
+   Los documentos viejos (contador/AAAA-MM-DD~sección) se siguen leyendo en la pantalla. */
+const CADA=3*3600e3;          // mandar como mucho cada 3 horas
 let ULT={};   // clave → cuándo se contó por última vez en esta sesión
+const pend=()=>{const o=lsGet('ctPend',null);return o&&o.dia&&o.v?o:null;};
+const guardaP=o=>{try{o?localStorage.setItem('ctPend',JSON.stringify(o)):localStorage.removeItem('ctPend');}catch(e){}};
+let MANDANDO=false;
+function manda(forzar){const o=pend();if(!o||MANDANDO)return;
+  const ks=Object.keys(o.v);if(!ks.length){guardaP(null);return;}
+  // los de hace más de 2 días ya no los acepta la base de datos: se tiran
+  if(o.dia<haceDias(2)){guardaP(null);return;}
+  if(!forzar&&o.dia===diaDe(new Date())&&Date.now()-(o.t0||0)<CADA)return;
+  const q=k=>'`'+k+'`',f=[];
+  ks.forEach(k=>{f.push({fieldPath:'v.'+q(k),increment:{integerValue:String(o.v[k])}});if(o.d&&o.d[k])f.push({fieldPath:'d.'+q(k),increment:{integerValue:'1'}});});
+  MANDANDO=true;guardaP(null);   // se quita antes de mandar para no contar dos veces; si falla, se vuelve a poner
+  C.fsCommit([{transform:{document:C.nom('contador',o.dia),fieldTransforms:f}}])
+    .catch(e=>{console.log('contador',e);const a=pend();   // juntar con lo que se haya contado mientras tanto
+      if(a&&a.dia===o.dia){ks.forEach(k=>{a.v[k]=(a.v[k]||0)+o.v[k];if(o.d&&o.d[k])a.d[k]=1;});a.t0=o.t0;guardaP(a);}else if(!a)guardaP(o);})
+    .finally(()=>{MANDANDO=false;});}
 function cuenta(clave){
   if(typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true)return;   // 4 dic. 2026: en la web, solo si la persona ha dicho que sí
   try{if(typeof window.bnSuper==='function'&&window.bnSuper())return;}catch(e){}
   const k=limpia(clave);if(!k||NO_CUENTA.has(k))return;
   const ahora=Date.now();if(ULT[k]&&ahora-ULT[k]<120000)return;ULT[k]=ahora;
-  const dia=diaDe(new Date());let st=lsGet('ctDia',{});if(!st||st.dia!==dia||!Array.isArray(st.k))st={dia,k:[]};
-  const nuevo=!st.k.includes(k);
-  const f=[{fieldPath:'v',increment:{integerValue:'1'}}];if(nuevo)f.push({fieldPath:'d',increment:{integerValue:'1'}});
-  C.fsCommit([{transform:{document:C.nom('contador',dia+'~'+k),fieldTransforms:f}}])
-    .then(()=>{if(nuevo){const s2=lsGet('ctDia',{});const L=(s2&&s2.dia===dia&&Array.isArray(s2.k))?s2.k:[];if(!L.includes(k))L.push(k);try{localStorage.setItem('ctDia',JSON.stringify({dia,k:L}));}catch(e){}}})
-    .catch(e=>{delete ULT[k];console.log('contador',e);});}
+  const dia=diaDe(new Date());
+  let st=lsGet('ctDia',{});if(!st||st.dia!==dia||!Array.isArray(st.k))st={dia,k:[]};
+  const nuevo=!st.k.includes(k);if(nuevo){st.k.push(k);try{localStorage.setItem('ctDia',JSON.stringify(st));}catch(e){}}
+  let o=pend();if(o&&o.dia!==dia){manda(true);o=pend();if(o&&o.dia!==dia)o=null;}   // ha cambiado el día: lo de ayer, fuera
+  if(!o)o={dia,t0:ahora,v:{},d:{}};
+  if(!o.v[k]&&Object.keys(o.v).length>=150)return;   // tope de secciones por envío (lo pide la regla)
+  o.v[k]=(o.v[k]||0)+1;if(nuevo)o.d[k]=1;guardaP(o);
+  manda(false);}
+// al salir de la app (o cerrar la web) se manda lo pendiente; al abrir, lo que quedara de otro día o de hace más de 3 h
+document.addEventListener('visibilitychange',()=>{if(document.hidden)manda(true);});
+window.addEventListener('pagehide',()=>manda(true));
+setTimeout(()=>manda(false),6000);
 window.bnCuenta=cuenta;
 
 // todas las secciones: se envuelve showTab (este archivo va el último, así pilla todos los cambios de antes)
@@ -79,16 +107,22 @@ async function leer(desde,hasta){const t=await C.cmTok();
   const ref=id=>({referenceValue:C.nom('contador',id)});
   const j=await C.fs(':runQuery',{method:'POST',body:JSON.stringify({structuredQuery:{from:[{collectionId:'contador'}],
     where:{compositeFilter:{op:'AND',filters:[
-      {fieldFilter:{field:{fieldPath:'__name__'},op:'GREATER_THAN_OR_EQUAL',value:ref(desde+'~')}},
+      {fieldFilter:{field:{fieldPath:'__name__'},op:'GREATER_THAN_OR_EQUAL',value:ref(desde)}},
       {fieldFilter:{field:{fieldPath:'__name__'},op:'LESS_THAN',value:ref(hasta+'~~')}}]}},limit:8000}})},t.it);
-  return (j||[]).filter(x=>x.document).map(x=>C.decD(x.document));}
+  // 4 dic. 2026: los documentos nuevos son uno por día con mapas (v.<sección>, d.<sección>): se pasan al formato de antes
+  const num=m=>{const o={};Object.entries((m&&m.mapValue&&m.mapValue.fields)||{}).forEach(([k,x])=>o[k]=+(x.integerValue||x.doubleValue||0));return o;};
+  const out=[];(j||[]).filter(x=>x.document).forEach(x=>{const id=x.document.name.split('/').pop();
+    if(id.includes('~')){out.push(C.decD(x.document));return;}
+    const F=x.document.fields||{},V=num(F.v),D=num(F.d);
+    new Set([...Object.keys(V),...Object.keys(D)]).forEach(k=>out.push({id:id+'~'+k,v:V[k]||0,d:D[k]||0}));});
+  return out;}
 
 async function pantalla(){const el=$('ctBody');if(!el)return;
   if(!(typeof window.bnSuper==='function'&&window.bnSuper())){
     el.innerHTML=`<div class="card"><b>📈 Contador de visitas</b><div class="note" style="margin-top:6px">Solo lo pueden ver Pedro y Sonia: entra en «Mi cuenta» con vuestro correo de administración.</div></div>`;return;}
   const desde=PER==='ayer'?haceDias(1):haceDias(PER-1),hasta=PER==='ayer'?haceDias(1):haceDias(0);
   const cab=`<div class="card"><b>📈 Contador de visitas</b>
-    <div class="note" style="margin-top:4px;line-height:1.5">Qué secciones abre la gente. Es anónimo: se sabe cuántas veces y desde cuántos móviles, nunca quién. Vuestras visitas (Pedro y Sonia) no cuentan.</div>
+    <div class="note" style="margin-top:4px;line-height:1.5">Qué secciones abre la gente. Es anónimo: se sabe cuántas veces y desde cuántos móviles, nunca quién. Vuestras visitas (Pedro y Sonia) no cuentan. Para ahorrar cupo, cada móvil manda sus visitas juntas cada pocas horas: lo de hoy va llegando con algo de retraso.</div>
     <div class="ctPer">${[[1,'Hoy'],['ayer','Ayer'],[7,'7 días'],[30,'30 días']].map(([v,t])=>`<button data-per="${v}" class="${String(PER)===String(v)?'on':''}">${t}</button>`).join('')}</div></div>`;
   el.innerHTML=cab+`<div class="card"><div class="note">Cargando…</div></div>`;
   const engancha=()=>el.querySelectorAll('[data-per]').forEach(b=>b.onclick=()=>{const v=b.dataset.per;PER=v==='ayer'?'ayer':+v;TODO=false;pantalla();});
