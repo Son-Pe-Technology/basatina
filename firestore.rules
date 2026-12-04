@@ -214,11 +214,29 @@ service cloud.firestore {
     //   v = veces que se ha abierto ese día; d = móviles distintos ese día (el móvil solo recuerda
     //   en qué secciones ya ha contado hoy). Igual que «estadisticas»: sin identificadores, sin
     //   necesidad de entrar, solo +1 y solo en el día de hoy. Leer: solo administradores (regla de arriba).
+    // 4 dic. 2026 (ahorro de cupo): cada móvil manda sus visitas JUNTAS, en una sola escritura al documento del día
+    // contador/AAAA-MM-DD, con dos mapas: v.<sección> (visitas) y d.<sección> (móviles). Solo los mapas v y d,
+    // no se puede borrar ninguna sección ya contada, como mucho 150 secciones por envío y 400 por día.
+    // No se puede comprobar cada número uno a uno (las reglas no tienen bucles): es solo estadística.
+    function mapaDe(campo) { return resource == null ? {} : resource.data.get(campo, {}); }
+    function loteOk(campo) {
+      return (!(campo in request.resource.data) && mapaDe(campo).size() == 0)
+        || (request.resource.data[campo] is map
+        && request.resource.data[campo].size() <= 400
+        && request.resource.data[campo].keys().hasAll(mapaDe(campo).keys())
+        && request.resource.data[campo].diff(mapaDe(campo)).affectedKeys().size() <= 150);
+    }
     match /contador/{id} {
-      allow create, update: if id.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}~[a-z0-9_-]{1,40}')
+      // formato de antes (uno por sección y día, +1 cada vez): lo siguen usando las versiones viejas
+      allow create, update: if (id.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}~[a-z0-9_-]{1,40}')
         && fechaOk(id[0:10])
         && request.resource.data.keys().hasOnly(['v', 'd'])
-        && mas1('v') && mas1('d');
+        && mas1('v') && mas1('d'))
+      // formato nuevo (uno por día, en lotes)
+        || (id.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}')
+        && fechaOk(id)
+        && request.resource.data.keys().hasOnly(['v', 'd'])
+        && loteOk('v') && loteOk('d'));
     }
 
     // ---------- 🏆 clasificación de los juegos (21 nov. 2026) ----------
