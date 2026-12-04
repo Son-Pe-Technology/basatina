@@ -8,9 +8,10 @@ Wants=network-online.target
 ExecStart=/usr/bin/python3 /opt/basatina/llaves/llaves.py
 Restart=always
 RestartSec=5
-DynamicUser=yes
-# el fichero de claves lo puede leer el grupo basatina-llaves (ver LEEME.md)
-SupplementaryGroups=basatina-llaves
+# usuario fijo del sistema (sin sesión ni carpeta): solo él y root leen /etc/basatina/llaves.env (ver LEEME.md).
+# OJO: no usar DynamicUser=yes, que choca con el grupo basatina-llaves (fallo del 4 dic. 2026).
+User=basatina-llaves
+Group=basatina-llaves
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes
