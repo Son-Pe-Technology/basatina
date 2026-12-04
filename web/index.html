@@ -4872,7 +4872,7 @@ const BNL={mtiempo:'Inicio',cerca:'Cerca de mí',tiempo:'El tiempo',clima:'Clima
   dormir:'Dormir',comer:'Comer',patrimonio:'Museos',diario:'Mi diario',sitios:'Mis sitios',fotos:'Fotos',buzon:'Buzón',ajustes:'Ajustes',about:'Acerca de',creditos:'Créditos',semana:'La semana'};
 // 27 nov. 2026: tope de 8 accesos; si ya hay 8 y se añade otro, pregunta por cuál cambiarlo. Todo se guarda solo, sin botón «Guardar».
 const BN_ACC_MAX=8;
-const bnAcc=()=>(Array.isArray(CFG.accesos)?CFG.accesos.filter(k=>BNL[k]):BNQ0.slice()).slice(0,BN_ACC_MAX);
+const bnAcc=()=>[];   // 4 dic. 2026: sin accesos directos en el Inicio; solo quedan los del menú
 // todas las secciones que se pueden poner (las del menú que se ven, sin las de administrador)
 function bnAccAll(){const L=[];document.querySelectorAll('#drawer button[data-t]').forEach(b=>{const k=b.dataset.t;if(BNL[k]&&!L.includes(k)&&b.style.display!=='none'&&!b.closest('#bnaSRes'))L.push(k);});if(!L.includes('semana'))L.push('semana');return L;}
 function bnAccEditor(box,done){let A=bnAcc(),pend=null;
@@ -4913,11 +4913,7 @@ function bnHome(){const H=document.getElementById('bnaHome');if(!H||!isBna())ret
     + (now?`<div class="bnaH">Ahora en Navarra</div><div class="bnaNow">${now}</div>`:'');
   H.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showTab(b.dataset.go));
   const ed=document.getElementById('bnaAccEdit');if(ed)ed.onclick=bnAccModal;}
-// en Ajustes: tarjeta para elegir los accesos directos
-const _bnAJ=ajustesRender;ajustesRender=function(){_bnAJ();if(!isBna())return;const el=document.getElementById('ajBody');
-  el.insertAdjacentHTML('beforeend','<div class="card"><b>🏠 Accesos directos de la pantalla principal</b><div id="ajAcc"></div></div>');bnAccEditor(document.getElementById('ajAcc'));};
-
-/* ---------- 📖 MI DIARIO: salidas + calendario + bloc de notas (todo se guarda solo en este móvil) ---------- */
+// en Ajust// 4 dic. 2026: quitada la tarjeta de Ajustes para elegir accesos directos---- 📖 MI DIARIO: salidas + calendario + bloc de notas (todo se guarda solo en este móvil) ---------- */
 const cap1=t=>String(t||'').charAt(0).toUpperCase()+String(t||'').slice(1);
 let DIV='sal',DICM=null,DICS=null,DINOTA=null;
 function bnDiGo(v){DIV=v;showTab('diario');}
