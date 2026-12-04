@@ -28,7 +28,7 @@ body.bna #bnaDGrid>.mfF{text-shadow:0 1px 2px rgba(0,0,0,.95),0 2px 10px rgba(0,
 body.bna #bnaDGrid>.mfF,body.bna #bnaDGrid>.mfF *{font-size:15px}
 /* 4 dic. 2026 (Pedro): letras de las carpetas del menú más pequeñas, sobre todo la de «Historia de un Reyno» */
 html body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span{font-size:14px!important;line-height:1.2!important}
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-size:16px!important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-size:13px!important}
 /* sin iconos ni emojis en los cuadros con foto: solo la foto y el nombre */
 body.bna #bnaDGrid>.mfF .bt,body.bna #bnaDGrid>.mfF .icb,body.bna #bnaDGrid>.mfF svg,body.bna #bnaDGrid>.mfF span[style]{display:none!important}
 body.bna #bnaDGrid>.mfF span:before{content:none!important}
