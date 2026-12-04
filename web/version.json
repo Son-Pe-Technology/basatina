@@ -1,5 +1,5 @@
 {
- "version": 777,
+ "version": 778,
  "apk": 42,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -273,7 +273,7 @@
   "mejoras.js": "3fb7f9d259bcf6d5b5b40ae29da3cd931a65b179",
   "menu-botones.js": "c080abbe3443d32abf593a39950a2eb89454d79b",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
-  "menu-fotos.js": "476f0a9fad34b57f98cf4378e2c2c3e2a0b4ac18",
+  "menu-fotos.js": "029513f8522efc107a6cee27bd804cbc834b893d",
   "menu6.js": "5e6ede7c553701b04c358777f699b372dd5da15e",
   "mis-rutas.js": "b0181c6a6799f68754afb7f13c6f8f6ce0adf0ab",
   "monte-avisos.js": "d7015b708f30b81fd041a4604ffac3c22b561a59",
