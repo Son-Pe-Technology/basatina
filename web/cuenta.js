@@ -260,7 +260,11 @@ setTimeout(bienvenida,2500);
    estadisticas/AAAA-MM-DD y estadisticas/AAAA-MM: «activos», «app» o «web» y, la primera vez de todas, «nuevos».
    No se envía ningún identificador: el móvil solo recuerda en qué día y mes ya contó. Lo leen los administradores
    en Alertas ciudadanas → 🛡️ Moderar → 📊 Usuarios. */
-async function cuenta1(){try{if(localStorage.getItem('bnaNoUso')==='1')return;}catch(e){} // se puede desactivar en Información legal → Preferencias de privacidad (legal.js)
+/* 4 dic. 2026 (revisión legal, ley de cookies art. 22.2 LSSI): en la WEB no se cuenta nada hasta que la persona
+   dice que sí (cartel de legal.js → bnaSiUso). En la app sigue contando salvo que se desactive (bnaNoUso).
+   La usan cuenta.js, contador.js y legal.js. */
+window.bnaUsoOk=function(){try{if(localStorage.getItem('bnaNoUso')==='1')return false;if(typeof APP!=='undefined'&&APP)return true;return localStorage.getItem('bnaSiUso')==='1';}catch(e){return false;}};
+async function cuenta1(){if(!window.bnaUsoOk())return; // se puede desactivar en Información legal → Preferencias de privacidad (legal.js)
   const d=new Date(),p=n=>String(n).padStart(2,'0'),dia=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`,mes=dia.slice(0,7);
   const st=Object.assign({dia:'',mes:'',ya:0},lsGet('stUso',{})),tipo=(typeof APP!=='undefined'&&APP)?'app':'web',W=[];
   const inc=(doc,campos)=>({transform:{document:X.nom('estadisticas',doc),fieldTransforms:campos.map(f=>({fieldPath:f,increment:{integerValue:'1'}}))}});

@@ -28,7 +28,8 @@ const col=c=>CAT[c]||['#2e6b2a','#7cb342'];
 const haceT=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))return '';
   if(m<60)return 'hace '+Math.max(1,m)+' min';if(m<24*60)return 'hace '+Math.round(m/60)+' h';
   const dd=Math.round(m/1440);return dd<=1?'ayer':'hace '+dd+' días';};
-const meta=x=>[x.pueblo,haceT(x.pub)].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
+// 4 dic. 2026 (revisión legal): «con IA» en cada noticia, también en el Inicio (Reglamento europeo de IA, art. 50.4)
+const meta=x=>[x.pueblo,haceT(x.pub),x.auto?'🤖 con IA':'🤖 con IA, revisada'].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
 const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id):null;}catch(e){return null;}};
 
 /* lauburu (decoración de la palabra en euskera) */

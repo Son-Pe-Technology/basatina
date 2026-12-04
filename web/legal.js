@@ -11,16 +11,18 @@
    Se carga después de oficial.js (que pone el aviso de «app no oficial»).
    ===================================================================== */
 (function(){
-  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='19 de noviembre de 2026';
+  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='4 de diciembre de 2026';
   const a=(u,t)=>`<a href="#" class="bnaSrcA" data-url="${u}">${t||u.replace(/^https?:\/\//,'')} ↗</a>`;
   const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`;
-  const noUso=()=>{try{return localStorage.getItem('bnaNoUso')==='1';}catch(e){return false;}};
+  const noUso=()=>typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true;   // 4 dic. 2026: en la web, apagado hasta que se acepta
+  const usoPon=si=>{try{if(si){localStorage.removeItem('bnaNoUso');localStorage.setItem('bnaSiUso','1');}else{localStorage.setItem('bnaNoUso','1');localStorage.removeItem('bnaSiUso');}}catch(e){}};
 
   const LEG=[
   ['📜','Aviso legal',()=>`
 <p><b>Quién está detrás.</b> BasatiNA (app y web basatina.es) es un proyecto gratuito y sin ánimo de lucro de <b>Son&amp;Pe Technology Systems</b> (marca registrada). Titular: Pedro Iglesias Goñi · Navarra (España). Contacto: ${mail}.</p>
 <p><b>Proyecto independiente.</b> BasatiNA no representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público. Los datos públicos se muestran tal como los publican sus fuentes, pueden tener retrasos o errores y no sustituyen a los avisos oficiales. En una emergencia, llama al <b>112</b>.</p>
 <p><b>Propiedad intelectual.</b> El nombre, el logo y el diseño de BasatiNA y de Son&amp;Pe son de sus titulares. Los datos de terceros son de sus fuentes y se usan según sus licencias. Las fotos de la comunidad siguen siendo de quien las hizo.</p>
+<p><b>Noticias.</b> Las «Noticias de BasatiNA» se redactan con inteligencia artificial a partir de al menos dos medios, que se citan y enlazan; cada una indica si la ha revisado una persona. Para corregir o retirar una noticia: ${mail}.</p>
 <p><b>Ley aplicable:</b> la española.</p>
 <p>Texto completo: ${a(W+'aviso-legal.html')}</p>`],
 
@@ -29,7 +31,9 @@
 <ul>
 <li><b>Responsable:</b> Pedro Iglesias Goñi · ${mail}.</li>
 <li><b>Solo nos llega lo que tú envías:</b> tu cuenta (correo, apodo y Mi Espacio), tus alertas ciudadanas, las fotos, sugerencias y refranes que nos mandes.</li>
-<li><b>Ubicación, cámara y fotos:</b> solo cuando tú las usas, y no las guardamos.</li>
+<li><b>Ubicación, cámara y fotos:</b> solo cuando tú las usas, y no las guardamos. Para calcular una ruta, el GPS envía la salida y el destino a nuestro servidor en Navarra (o, si falla, a OpenRouteService, en Alemania); no guardamos las rutas.</li>
+<li><b>Reloj:</b> las pulsaciones y los pasos se quedan solo en el reloj.</li>
+<li><b>Noticias de BasatiNA:</b> se redactan con inteligencia artificial a partir de los medios, sin usar datos de nadie de la app; cada una dice si la ha revisado una persona.</li>
 <li><b>Dónde:</b> Google Firebase (base de datos en Madrid, UE). No vendemos ni cedemos tus datos.</li>
 <li><b>Tus derechos:</b> acceder, corregir, borrar u oponerte escribiendo a ${mail}. Puedes reclamar ante la AEPD (aepd.es).</li>
 <li><b>Edad:</b> para crear cuenta o enviar algo hay que tener 14 años o más.</li>
@@ -49,12 +53,12 @@
 </ul>`],
 
   ['🍪','Cookies',()=>`
-<p><b>BasatiNA no usa cookies de publicidad, de análisis ni de terceros para seguirte.</b> Por eso no te sale el típico cartel de aceptar cookies.</p>
+<p><b>BasatiNA no usa cookies de publicidad ni de terceros para seguirte.</b></p>
 <p>Lo único que se guarda en tu móvil o navegador es lo necesario para que la app funcione (almacenamiento local):</p>
 <ul>
 <li>Tus ajustes (idioma, tema, pueblo elegido…) y tus datos de Mi Espacio.</li>
 <li>La sesión de tu cuenta, si has entrado (la gestiona Google Firebase).</li>
-<li>Qué día se contó tu visita en el contador anónimo de uso y qué secciones ya se han contado hoy (sin ningún dato tuyo; lo puedes desactivar en «Preferencias de privacidad»).</li>
+<li>Qué día se contó tu visita en el contador anónimo de uso y qué secciones ya se han contado hoy (sin ningún dato tuyo). En la web solo se hace si aceptas el aviso que sale la primera vez; en la app lo puedes desactivar. Puedes cambiarlo cuando quieras en «Preferencias de privacidad».</li>
 </ul>
 <p>Se borra todo al borrar los datos de la app o al desinstalarla (en la web, al borrar los datos del sitio en el navegador).</p>`],
 
@@ -162,7 +166,7 @@
       if(abierto){panel.hidden=true;panel.innerHTML='';return;}
       b.classList.add('on');b.setAttribute('aria-expanded','true');
       const [ic,t,h]=LEG[i];panel.innerHTML=`<h5>${ic} ${t}</h5><div class="bnaLegTxt">${h()}</div>`;panel.hidden=false;
-      const u=panel.querySelector('.bnaLegUso');if(u)u.onchange=()=>{try{u.checked?localStorage.removeItem('bnaNoUso'):localStorage.setItem('bnaNoUso','1');}catch(e){}
+      const u=panel.querySelector('.bnaLegUso');if(u)u.onchange=()=>{usoPon(u.checked);
         if(typeof toast==='function')toast(u.checked?'Contador anónimo activado':'Contador anónimo desactivado');};
       const c=panel.querySelector('[data-a="copia"]');if(c)c.onclick=()=>{if(typeof muGuardar==='function')muGuardar();else showTab('ajustes');};
       const br=panel.querySelector('[data-a="borrar"]');if(br)br.onclick=()=>{(window.bnaAbrirFuente||(x=>window.open(x,'_blank')))(W+'borrar-cuenta.html');};
@@ -174,6 +178,19 @@
   function enAbout(){const s=document.getElementById('t-about');if(!s||s.querySelector('.bnaLeg'))return;s.appendChild(bloque());}
   // al volver a una pantalla, que la casilla del contador enseñe el estado real
   function refresca(){document.querySelectorAll('.bnaLegUso').forEach(x=>x.checked=!noUso());}
+  /* 🍪 4 dic. 2026 (revisión legal): en la WEB se pregunta una vez antes de contar la visita (ley de cookies, art. 22.2 LSSI).
+     En la app no sale (allí se desactiva en Preferencias de privacidad). «Sí» y «No» pesan lo mismo, como pide la AEPD. */
+  function cartelUso(){try{if(typeof APP!=='undefined'&&APP)return;if(localStorage.getItem('bnaSiUso')||localStorage.getItem('bnaNoUso'))return;}catch(e){return;}
+    if(document.getElementById('bnaUsoQ'))return;
+    // si está abierta otra ventana del primer arranque («proyecto independiente» o la bienvenida de la cuenta), esperar a que se cierre
+    if(['bnaOfiModal','cuBv'].some(id=>{const e=document.getElementById(id);return e&&e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';})){setTimeout(cartelUso,1500);return;}
+    const q=document.createElement('div');q.id='bnaUsoQ';q.setAttribute('role','dialog');
+    q.style.cssText='position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:9000;max-width:560px;margin:0 auto;background:#fffdf7;color:#22301f;border:1px solid #cfc6ae;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.25);padding:12px 14px;font-size:14px;line-height:1.4';
+    q.innerHTML='<b>🍪 ¿Contamos tu visita?</b><div style="margin:4px 0 10px">Para saber cuánta gente usa BasatiNA y qué secciones gustan, sumamos +1 a un contador <b>anónimo</b> (sin ningún dato tuyo). Solo lo hacemos si nos dejas. Puedes cambiarlo cuando quieras en Información legal → Preferencias de privacidad.</div>'+
+      '<div style="display:flex;gap:8px"><button class="btn" data-u="1" style="flex:1">Sí, contadla</button><button class="btn" data-u="0" style="flex:1">No, gracias</button></div>';
+    q.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{usoPon(b.dataset.u==='1');q.remove();refresca();});
+    document.body.appendChild(q);}
+  setTimeout(cartelUso,3000);
   const _st=showTab;showTab=function(t){_st(t);try{if(t==='mtiempo')enInicio();if(t==='about')enAbout();refresca();}catch(e){}};
   enInicio();setTimeout(enInicio,1600);setTimeout(enInicio,5100);enAbout();
 })();

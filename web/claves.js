@@ -24,9 +24,23 @@ function clLoad(forzar){if(CL&&!forzar)return Promise.resolve(CL);if(CL_P&&!forz
 // 24 nov. 2026: claves renovadas y config/*.json borrados de GitHub → ya solo se leen de Firestore
 async function clave(n){const d=await clLoad();return (d[n]||'').trim();}
 
+/* 🔑 4 dic. 2026 (revisión legal): LLAVERO DEL SERVIDOR DE CASA (raspberry/llaves/).
+   bnUrl(servicio, url) devuelve la dirección buena para pedir algo a AEMET, TomTom, Pl@ntNet o HeiGIT:
+   - si la clave sigue en claves/app → la url directa con la clave (como siempre);
+   - si ya NO está (se quitó al montar el llavero) → <rutas_casa>/llaves/<servicio>/<dominio>/<ruta>, y el
+     servidor de casa pone la clave. Así la clave no llega nunca al móvil.
+   En la url, «{K}» marca dónde va la clave (p. ej. '...?api_key={K}'). Si no hay ni clave ni servidor, devuelve ''. */
+const LLAVERO=['aemet','tomtom','plantnet','ors'];
+async function llavero(){return (await clave('rutas_casa')).replace(/\/+$/,'');}
+window.bnUrl=async function(n,u){const k=await clave(n);if(k)return u.split('{K}').join(encodeURIComponent(k));
+  if(!LLAVERO.includes(n))return '';const c=await llavero();if(!c)return '';
+  const x=new URL(u.split('{K}').join(''));['api_key','key','api-key'].forEach(p=>{if(x.searchParams.get(p)==='')x.searchParams.delete(p);});
+  return c+'/llaves/'+n+'/'+x.host+x.pathname+x.search;};
+window.bnLlavero=llavero;
+
 // keyGet y ttLoadKey (index.html) leen ahora de aquí
 try{keyGet=async function(n){if(KEYS[n])return KEYS[n];KEYS[n]=await clave(n);return KEYS[n];};}catch(e){}
-try{ttLoadKey=async function(){if(TTKEY)return TTKEY;TTKEY=await clave('tomtom');const b=document.getElementById('inTrafBar');if(b)b.style.display=TTKEY?'':'none';return TTKEY;};}catch(e){}
+try{ttLoadKey=async function(){if(TTKEY)return TTKEY;TTKEY=await clave('tomtom');if(!TTKEY){const c=await llavero();if(c)TTKEY='casa:'+c;}const b=document.getElementById('inTrafBar');if(b)b.style.display=TTKEY?'':'none';return TTKEY;};}catch(e){}
 
 // guardar: los botones de siempre llaman a ghPut('config/<servicio>.json', …): se desvía a Firestore
 async function clGuarda(n,v){const t=await C.cmTok();await C.fsPatch('claves','app',{[n]:v},t.it);await clLoad(true);KEYS[n]=v;}
@@ -38,7 +52,10 @@ try{const _gp=ghPut;ghPut=async function(path,b64,msg,sha){const m=/^config\/([a
 // para el Panel de administración (superadmin.js): estado de cada clave y guardar/borrar
 window.bnClaves={lista:CL_N,
   estado:async()=>{const d=await clLoad(true);return Object.fromEntries(CL_N.map(n=>[n,!!(d[n]||'').trim()]));},
-  guarda:async(n,v)=>{if(!CL_N.includes(n))throw new Error('clave desconocida');await clGuarda(n,(v||'').trim());
+  guarda:async(n,v)=>{if(!CL_N.includes(n))throw new Error('clave desconocida');
+    // 4 dic. 2026: si el llavero de casa ya tiene esta clave, no se vuelve a poner donde la puede leer cualquier móvil
+    if(LLAVERO.includes(n)&&(v||'').trim()){let ok='';try{const c=await llavero();if(c){const r=await fetch(c+'/llaves/salud');ok=r.ok?await r.text():'';}}catch(e){}
+      if(ok.split(/[ ,]/).includes(n))throw new Error('esta clave ya la pone el servidor de casa. Para cambiarla, edita /etc/basatina/llaves.env en el servidor (aquí quedaría a la vista de cualquier móvil).');}await clGuarda(n,(v||'').trim());
     // que la app use ya la nueva, sin reiniciar
     try{if(n==='tomtom'){TTKEY=null;TTT={};}}catch(e){}
     try{if(n==='rainbow'||n==='aemet'){RDF=[];RDT={};MTRT={};rdLoad();aeLoad();}}catch(e){}}};

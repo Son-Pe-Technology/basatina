@@ -29,7 +29,7 @@ const NO_CUENTA=new Set(['superadm','contador','descargas','editor','ciencia','s
 /* ---------- contar ---------- */
 let ULT={};   // clave → cuándo se contó por última vez en esta sesión
 function cuenta(clave){
-  try{if(localStorage.getItem('bnaNoUso')==='1')return;}catch(e){}
+  if(typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true)return;   // 4 dic. 2026: en la web, solo si la persona ha dicho que sí
   try{if(typeof window.bnSuper==='function'&&window.bnSuper())return;}catch(e){}
   const k=limpia(clave);if(!k||NO_CUENTA.has(k))return;
   const ahora=Date.now();if(ULT[k]&&ahora-ULT[k]<120000)return;ULT[k]=ahora;

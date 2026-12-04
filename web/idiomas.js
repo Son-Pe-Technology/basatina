@@ -7,6 +7,13 @@
    ===================================================================== */
 window.I18N = {
   eu: {
+    "¿Contamos tu visita?": "Zure bisita zenbatuko dugu?",
+    "Sí, contadla": "Bai, zenbatu",
+    "No, gracias": "Ez, eskerrik asko",
+    "Redactada con IA": "AAk idatzia",
+    "Redactada con ayuda de IA y revisada por el equipo": "AAren laguntzaz idatzia eta taldeak berrikusia",
+    "con IA": "AArekin",
+    "con IA, revisada": "AArekin, berrikusia",
     "La clave de Rainbow se guarda desde la app del móvil (el navegador no deja comprobarla).": "Rainbow-en gakoa mugikorreko aplikaziotik gordetzen da (nabigatzaileak ez du egiaztatzen uzten).",
     "zona alta": "goiko eremua",
     "zona media": "erdiko eremua",
@@ -237,6 +244,10 @@ window.I18N = {
     "heladas": "izozteak"
   },
   en: {
+    "Redactada con IA": "Written with AI",
+    "Redactada con ayuda de IA y revisada por el equipo": "Written with AI help and checked by the team",
+    "con IA": "with AI",
+    "con IA, revisada": "with AI, checked",
     "La clave de Rainbow se guarda desde la app del móvil (el navegador no deja comprobarla).": "The Rainbow key is saved from the phone app (the browser does not allow checking it).",
     "zona alta": "upper reach",
     "zona media": "middle reach",
@@ -1059,6 +1070,10 @@ window.I18N = {
     "Domingo": "Sunday"
   },
   fr: {
+    "Redactada con IA": "Rédigée avec l'IA",
+    "Redactada con ayuda de IA y revisada por el equipo": "Rédigée avec l'aide de l'IA et vérifiée par l'équipe",
+    "con IA": "avec l'IA",
+    "con IA, revisada": "avec l'IA, vérifiée",
     "La clave de Rainbow se guarda desde la app del móvil (el navegador no deja comprobarla).": "La clé Rainbow s'enregistre depuis l'application mobile (le navigateur ne permet pas de la vérifier).",
     "zona alta": "zone haute",
     "zona media": "zone moyenne",
