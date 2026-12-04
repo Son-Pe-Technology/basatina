@@ -1,5 +1,5 @@
-Noticias curiosas 2026-12-03T21:20 (turno 2026-12-03-n)
-Telecinco           30 leídos ·   2 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
+Noticias curiosas 2026-12-04T16:01 (turno 2026-12-04-t)
+Telecinco           30 leídos ·   1 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
 Telecinco           30 leídos ·   0 curiosas · https://www.telecinco.es/noticias/rss.xml
 Cuatro              30 leídos ·   0 curiosas · https://www.cuatro.com/noticias/rss.xml
 Antena 3            20 leídos ·   0 curiosas · https://www.antena3.com/noticias/rss/4043815.xml
@@ -9,11 +9,11 @@ El Español          30 leídos ·   0 curiosas · https://www.elespanol.com/rss
 COPE                50 leídos ·   0 curiosas · https://www.cope.es/rss/actualidad/sociedad.xml
 ABC                 25 leídos ·   0 curiosas · https://www.abc.es/rss/2.0/sociedad/
 La Vanguardia      100 leídos ·   0 curiosas · https://www.lavanguardia.com/rss/vida.xml
-HuffPost            72 leídos ·   0 curiosas · https://www.huffingtonpost.es/feeds/index.xml
-elDiario.es        111 leídos ·   0 curiosas · https://www.eldiario.es/rss/
+HuffPost            60 leídos ·   1 curiosas · https://www.huffingtonpost.es/feeds/index.xml
+elDiario.es        105 leídos ·   0 curiosas · https://www.eldiario.es/rss/
 Cadena SER         100 leídos ·   0 curiosas · https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
 El Correo          100 leídos ·   0 curiosas · https://www.elcorreo.com/rss/2.0/?section=
-Diario de Navarra  115 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
-Google Noticias    347 leídos ·  25 curiosas · 5 búsquedas (21 medios)
-Total: 29
-Noticia del turno: CatalunyaPress · El vídeo más surrealista: Belén Esteban se queda atrapada en las escaleras mecánicas de los Ídolo
+Diario de Navarra  112 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
+Google Noticias     36 leídos ·   3 curiosas · 5 búsquedas (2 medios)
+Total: 7
+Noticia del turno: Onda Cero · "Estaba hablando con mi mujer y no daba crédito": Cristian Granero de Anhelo revive el momento de la estrella Michelin

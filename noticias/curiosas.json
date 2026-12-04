@@ -1,14 +1,7 @@
 {
-"t": "2026-12-03T20:20Z",
-"turno": "2026-12-03-n",
+"t": "2026-12-04T15:01Z",
+"turno": "2026-12-04-t",
 "dest": [
-{
-"k": "2026-11-30-m",
-"t": "Venezuela bate el récord Guinness de la banda de marcha más grande del mundo",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU05LaWgwMmdDX1VPRzFHT2dYZzY1cWNFZFhmUE0zM19MZnRhSklBMk55dlpMMlN2X1dUOExsU3gzVzZSSU85eGdqNWdKLTA1b29Wa2VWTFFjVEhvLUlqaTBudXIzWHpOSXNJRkE3NU9jdXMwbDhEWndPd29weEk1TXBNSWNCNWkyMkdDTklrUS05UE1xcVU5U0xMMkFTaktiQUxQX3ZFUmVIdi1QRHNQb3NKN2h4WDVZTGFReGlTYS1LdlRV0gHKAUFVX3lxTE93WUJxa3ZTWFBSSGhpcnZYU1ZLcGFNbTVGZWQtclNnaGRXSFlNeWJYck1FSUtHODhRX0tKSVU0eGh5d0R2cG9LNmdHMGxyaG1OM2hJNk8zS044R1RxNEJFa0ZLUlFja3J6eVVmamtmbGdKdnF0TEdNT3BrWnd1bjB0RnBOOUw5bUdRWDh6TG9rSkxzMWFNM1VtWnNGWUUzbDMyQng5ODhjTFZ0TGNXLUl0bndVS1piU0FkaGNLa2kwaFlZNVBub0V1VUE?oc=5",
-"f": "La Vanguardia",
-"d": "2026-11-30T06:19Z"
-},
 {
 "k": "2026-11-30-t",
 "t": "Alicante despliega su Belén Gigante de récord Guinness para la inauguración de este viernes",
@@ -85,56 +78,35 @@
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQby14MnNqN21tdHVpcWgtbVhHRlZPX0lyR2tpZV9CZld2eFdPSm1BS3ZrRXB3VzlraXZwc3c3YTZXdTEtLVhheldWQXBnLXlWUmtwcUozekR0MlRjRm5MdTZ0NUtoeTN3blZlTTRqeVdaMmxMQ1V3TUJUb2UxMV9IQXV3QzNGTFd2eENvaFB4UXVjTlJOWU1WLVVPQVFFejI0R3d5TkFualBFejFUblJCcDBaVVU5NDlWQVVjdGZVN3BaMlZhWmh5YUxBVFZSbTRiV0g2UA?oc=5",
 "f": "CatalunyaPress",
 "d": "2026-12-03T19:00Z"
+},
+{
+"k": "2026-12-04-t",
+"t": "\"Estaba hablando con mi mujer y no daba crédito\": Cristian Granero de Anhelo revive el momento de la estrella Michelin",
+"u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORjQxaW1HaXJoSUJqODJjZzBYY292d0V6SjdsWF9HTnNHX0FHb1YyRE9jNDd6WWdHNGpmNGRZRkgyOUFBU1QzX0V6Z09SbmxCX3A5MnJyVkRjTFZFbzZ0TkNZbzlhdEtEUEtmdXhYeERYNmhXbExhbTk5Y2RKWW1uNGtYNWRodkZTUHFmNWgwUHZRQ0FySThLMDdGeW5KcE43SXd0Vi1xQXE3ckxYTGR2U2NEa05qYjJiVW4zanJ5T0psdkRGZ1FMNDlMYjVvQ0hFOTEtWUV2OTlTeDQ4QmY4c1ZBd1cxZHBSUUFHZndjVHQwSHBCelpuSU1mQzZpUXcydGJ5a21tZW9Femp6V3NBb3ZvaFVzV3MzcFltSXZLSXI0dE5mSURUYjM2YlhfLVhiNkdR?oc=5",
+"f": "Onda Cero",
+"d": "2026-12-04T13:28Z"
 }
 ],
 "items": [
 {
-"t": "Toni Calafell nuevo Récord Guinness del mundo jugando a pádel 53 horas sin parar",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1RlU0t2UXM5N29TeXVPVEN3X1V4cnNKSlFwZ3lZS0hYaFZ0MW5TbHlpQnVqUHFZdkhSRWhWcXZaZWVDdlI3VV83VVJvaUZFTC10ZXVWcThJSmhCa0U4VjUtYTJBczQxdFN2YXhOVFpXT1VTOERtUC0tOXdLVzBCUzItR1dMbWc1Z0l5ZS05bE1aODI0amt5anI3QmxzRklPVFgxbFVPaV9lWllVc29mWmtydGl4Nl9waWk2NzRWUndNb1k3R1RQN3FpQXlQaHpNeXZsM2RB0gHWAUFVX3lxTFBibUhHRXpITWV5aFhnRG8tUzE4cmpONHJicHRseUs1aUFHbnlqSHFjdmt5Ung0Y0wtaURxeTB1NE5iSzladGROcV9panhtQzhEQ19KZ2JFZ2hhdmk2LUtQYXVRZjM1RVBkQ2lWTVYyTkwwclN1MjlIRklUS0k0Njd3TmJMZTMxT1dQNVJmRThNVjlzVzVBc3d0d1BuTnJEWFRGNWpUYVJRWjRjUUlEcHRQQUtKQlBQSTdOSEVrSjZCV2NmSTJvNUFja2EzLXNTUTNxcUlMc0E?oc=5",
-"f": "Ultima Hora",
-"d": "2026-12-01T03:48Z",
-"p": 5
-},
-{
-"t": "Un granjero busca voluntarios para trabajar en su finca de olivar de la Alpujarra en Granada a cambio de alojamiento y comida",
-"u": "https://www.telecinco.es/noticias/andalucia/20261203/granjero-voluntarios-trabajar-olivar-alpujarra-granada-alojamiento-comida_18_020858523.html",
-"f": "Telecinco",
-"d": "2026-12-03T04:30Z",
-"p": 4
-},
-{
-"t": "La divertida anécdota de la reina Letizia en Tudela al intentar firmar un autógrafo: “Esto no pinta nada. No hay tutía”",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWRwY2FsMU5iRlZfcXNvblBjNUZtYVRNaHRxb1VEb1Vqd3U1b3pRY3dMUHI2TGhBX0xhVzVBNzFTOEkxajl0dVBhczhoQkxIUlNqTzFLQVVxd1dXSFdEYlIxcW5rVWRJeTktTk9fMUlmVlEtTHVGZGdrZDlnVmpKd3IyVF8wc2dhaVprQjNWZmliWWtyQk9VZDBHNTFGOXZGakhUMzNTWjdFN2FpRmdjX0dONlhkSjZ3a1Z5VnBnQ1A?oc=5",
-"f": "Diez Minutos ES",
-"d": "2026-12-02T15:18Z",
-"p": 4
-},
-{
-"t": "El vídeo más surrealista: Belén Esteban se queda atrapada en las escaleras mecánicas de los Ídolo",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQby14MnNqN21tdHVpcWgtbVhHRlZPX0lyR2tpZV9CZld2eFdPSm1BS3ZrRXB3VzlraXZwc3c3YTZXdTEtLVhheldWQXBnLXlWUmtwcUozekR0MlRjRm5MdTZ0NUtoeTN3blZlTTRqeVdaMmxMQ1V3TUJUb2UxMV9IQXV3QzNGTFd2eENvaFB4UXVjTlJOWU1WLVVPQVFFejI0R3d5TkFualBFejFUblJCcDBaVVU5NDlWQVVjdGZVN3BaMlZhWmh5YUxBVFZSbTRiV0g2UA?oc=5",
-"f": "CatalunyaPress",
-"d": "2026-12-03T19:00Z",
+"t": "\"Estaba hablando con mi mujer y no daba crédito\": Cristian Granero de Anhelo revive el momento de la estrella Michelin",
+"u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORjQxaW1HaXJoSUJqODJjZzBYY292d0V6SjdsWF9HTnNHX0FHb1YyRE9jNDd6WWdHNGpmNGRZRkgyOUFBU1QzX0V6Z09SbmxCX3A5MnJyVkRjTFZFbzZ0TkNZbzlhdEtEUEtmdXhYeERYNmhXbExhbTk5Y2RKWW1uNGtYNWRodkZTUHFmNWgwUHZRQ0FySThLMDdGeW5KcE43SXd0Vi1xQXE3ckxYTGR2U2NEa05qYjJiVW4zanJ5T0psdkRGZ1FMNDlMYjVvQ0hFOTEtWUV2OTlTeDQ4QmY4c1ZBd1cxZHBSUUFHZndjVHQwSHBCelpuSU1mQzZpUXcydGJ5a21tZW9Femp6V3NBb3ZvaFVzV3MzcFltSXZLSXI0dE5mSURUYjM2YlhfLVhiNkdR?oc=5",
+"f": "Onda Cero",
+"d": "2026-12-04T13:28Z",
 "p": 3
 },
 {
-"t": "El curioso mercadillo de maleteros regresa al área de Vigo con música, obradoiros y espíritu de Navidad",
-"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMV9Qd3h0MzItSUR6OWgzN0V2ZDJXVXRPYTktSmFDZk9BODh3OUhpei1pcWxFdEd0aUlVWFd0dFcwS3AxRjJGdHJNMDZxZzhKM1hWTTNFWFV4U1duYTBpeXp6anYzRWdIaGg5Q2NtUGh3eE1ZaFRNQURUQjRTWDRqY05zWmtsRkU3a2FuWG9PVFpxMG9rWk0xZUY0bGl1cTlYTUZkcmR3SlZTc0xpTWFBNU45WFN0QTc5LWRnNFF0N3FPMUV2UUQzcGt1NktzakM4dlhKQW5R0gHbAUFVX3lxTE8xSEVOYmp5RGZ1MGtpdHdVQ0lLS01QNF9HSWxLcjNEbXBiQUFrSmRBQ0dPQTcyR1c5YldyeHhJUXNveXEzcHhnTGsxRnlENGZaVlJqYTluMmJMMnhjeGtITFQ0QzBHNEppSno5QWRmMHRISEJkbVVwbXlTUlBkTklDeVQtOHRHYzN3Q1ZOQ0lXZ3E4Mk5hRjUyYU15VnNiYUJkZ3lkQ3ZwbWs2Qjg0Zm41MFlvUEVWRlpjemxyMGZrODMtdVBVVkwxNFZsd1luem1lcVUwemo2ZU9jTQ?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-12-03T18:31Z",
+"t": "Lavándose los dientes, con rulos y vestida del Barça: el peculiar mensaje de Rosalía para agradecer a sus fans",
+"u": "https://www.20minutos.es/gente/lavandose-los-dientes-con-rulos-vestida-barca-peculiar-mensaje-rosalia-para-agradecer-apoyo-sus-fans-spotify_7069690_0.html",
+"f": "20minutos",
+"d": "2026-12-04T10:29Z",
 "p": 3
 },
 {
-"t": "Punta Umbría invita a U2 a conocer sus playas por una curiosa conexión con el Carnaval de la Luz",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON0tmZ1VlSkZoWW1sYUtKOW5obUdMZEU2ODZOVl9CUHNfODh5T1diekl0WHhWUURjQ2ppb3RkWkVzcm5lWjF4YmJfTzNkUzJJc1A3RDJqLXBmSHpvWWM0aExFTXZTMHVnVUFOYUlDTmpHelJrU2o1RHlpa1NHY0xNWTlVaVV0U2lrVm9RblRZR09ucDVkQUc1UDdwVG9EY1VPYWpKa0JCZ3F2dGRnekxQNEU0WHFFUWlhYmo3c0owYnJwdjY0RkNoQWw5c1c4QzJGZ2EyNjNJOGFybHPSAeABQVVfeXFMTlJMaXR2ZjkwVWRDSWhHSVhTdHdLbTNtdWduNGNwaFItXzRXU0NuRFVPYjVmWG5VVXdiWV9UbmpYZEVlWEtKNFpoaU1PTWtTenJrR1BmRkJTa1BGNExyWmlCczlQYWxZSHJEbmZlQUtteDAzN09zLXNINmFrUEhoR3NFNlJxUVBSY0ZGNGxNdXFMLW5feGotRG9tYklDZFJvTUVFUTZQSGJzaHY5WUJIaktzblpGSXpJaGVVSFRGbU1SbkkxWmU5M3g0MzJyZXU3UlhZVWU2OEY3M3lHdVpjZ3k?oc=5",
-"f": "Andalucía Información",
-"d": "2026-12-03T16:53Z",
-"p": 3
-},
-{
-"t": "La surrealista subasta de una leyenda de los dardos: un dedo amputado y conservado en vodka 27 años",
-"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlVaNG1pTjJJdlZqSHBvNEFJVzdEUWlhTG9XV3d6cmRpV0Rld2lOeDdKQ25XYmFnS1N2dnpOTThvUUVuT2JLYzFsMThHc0JhNDZucVpWd2JHanM5WldaZVEwX2pYZFVaV0N1S000VkZuS2x2bllUQ3lDZWZkT0lEX3pyNU1ZQVp4U2tBcG1Ec2w2T1c4WG9uVWRiUndqempvMnA0VzRJRDhNdU1UTjBBcUhrRS1IRWxwVnJqOVFrMlIyd2oyQWR0Y29sWE1Vb1RzTXU0dzNNWVFKSjdUUjlJekZMOWg2M2NW0gHoAUFVX3lxTE5FV2x4V24yT0JGelJxOExIWGwtaC1wbWhqc0ZmSDV2Y0JGSE9TTTVrQUxnOVU4aExaOUNMdEtQV09YaURyNWhuSEQyd2MtekVaN2VrVHNHMU1ZellDZnNyOXdBcFZHd3FBa01ZdVhxWUJDYW9GS21rWVFiX005cFlqRC13U0lGMndjeW1YR21henJsUkV2VWFoVTladGJFc3pKaDEwNmhxa2QxVXlqLXZXSFZsTTQzY0xVeVB5c0E2eGkxSG9SMXNHQVl1OXFxM0xsX1hpQV9kV29wV3hXZjJwM2g5TGJLRHM?oc=5",
-"f": "Antena 3 Noticias",
-"d": "2026-12-03T16:31Z",
+"t": "No, este mensaje que se ha viralizado en redes no es de Karla Sofía Gascón",
+"u": "https://www.huffingtonpost.es/virales/karla-sofia-gascon-reacciona-polemica-llamar-zumbados-psicologos-he-puesto-llorar-toda-espana-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-03T20:42Z",
 "p": 3
 },
 {
@@ -152,80 +124,10 @@
 "p": 3
 },
 {
-"t": "Un caballo llamado 'Mister Mmmmm' se hace viral después de que el comentarista se viera obligado a repetir el nombre",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdzBjM3Yta0E3dldQVURaQUpxRUtQX2ZTRE94cjJNckZ0U05ZcS11OHFZTU1CWGtVNEVONVNob0E1WmVBNlg2N1kzUm13OHpVcTU3WDJFMkw3ZmxfZ2pOczZpWUFKdDBnM01WY0ZObVdBU2NRX0QydVhHZmZCbmFrbDhNV1gydElfaU5YYWhMZWNpLWtySktJQjJvMkNyZTlPZTI3VnNpS0lEZW51UzhBQzFoSjdOamlDdlctUXVMdDhqMHJ4SWJKQ0hkVlZEckVoZ0o0MS1WYzN5YUFnOEJnbmV1eW0?oc=5",
-"f": "20 Minutos",
-"d": "2026-12-03T16:10Z",
-"p": 3
-},
-{
-"t": "¿Es una interrogación, un gancho o una ola? Así es el curioso altavoz de Ikea con acabado cromado que estará disponible en 2027",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTRQczd4SlEtcVRRZm82TEVDcEY2STlJQ2ltaEJHbHQ1azZDTTVVLUx2SmpsR0hOWkw1bXRPcUpzUWhTdlpqX2dyZjhGMko5UTZvMjJ5NmVQcklRRHhacXRuM0JtR2VYNnFmSENNYWV1SDJHQUtUdllfekxHRWpzMnFUQkFoMV9mNDI2TGNTTDJLMURCeWZfUE1yNVRWUXBGQlNTOUd1anlpUldwdE9RcE9zRjczTVY1MXlhc2R1c0taZ03SAcgBQVVfeXFMT0wyZEdoWHp6cEVody1IOVozX0ZVRU9SWUtqLVphWlM1NmRKNXhObDRVemJST0dGNF9VV2lDczEzd3lFTUlQVE1VU2NpczFieHR6akNZb1ppcDJjTHB1ZFRnM3hBT194OG80ZUNNRFBqM2lBM2ljVVRwZ3d4NVYyOXdxT1h3Ujh6dWh0YjhPS0ltdFdnMDRTdWdSRnluMGFFdGRkZF9QTVlGUHRjQ0VBYXZtbkhXWVRsaGhCOVFoRDdVZDVkV0RxY1I?oc=5",
-"f": "Xataka",
-"d": "2026-12-03T11:30Z",
-"p": 3
-},
-{
-"t": "La surrealista subasta de Bobby George, leyenda de los dardos: vende uno de sus dedos del pie conservado en vodka",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRmt3a2ZPRENmOW5qckpxa1VKd2ZzOGp3dGNpWTZzQXBsQ2xyZWVGRTJacHFsLW5pVlRKOXdFemZDbGtneU5OQmVlLWhjejdnUVZLUEM0MkQzN0xabWFFODFSd1RWR0hVYjdCcFU1X2I3NEJlNkhXWm02QlpaZjBYLUMxb3pmSElScXlFbGtGVkNjeHM5YVVFZW85c09oN0JIZTRhS09NMlp5aG5MQmNzWDN0ZzVVSFRNSG43SXJJY0JaOVVENnJRcmZZQXVPVE9mMzJZa0dVQXU?oc=5",
-"f": "20 Minutos",
-"d": "2026-12-03T10:08Z",
-"p": 3
-},
-{
-"t": "El curioso belén submarino que se puede visitar estas Navidades en las profundidades de la ría de Vigo",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQem9pcDZ2MU53SlgtSXBnaU01YV9leUZoM2tfS2NpclBsRnFWMWlnNFYwVTZob3EzYUVfY1FaVVJIUUJkbGx1WXpqRFNXai0wQnd6ZEdvYXdoQlFoTUlQWW4yS3RlMlJiTkxOVUdjQTFGOEtxcl9pVV9LYzA4aUVJZWg0dFlhRDZhd2x3c1daSFNqRjB3c2dKTHNZMF93aXd3aHdTYkdIakt0eWw0UElRSHhn?oc=5",
-"f": "20 Minutos",
-"d": "2026-12-03T09:32Z",
-"p": 3
-},
-{
-"t": "Programa de la Navidad 2026 más divertida y luminosa en Almanza",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlB6WU4wVHF3R2xJTHREeUJfOF9fSEtqZENIZnM0OHRPVzFTR3Bqbi1DSkkwTUstR1JrNHY5TktSNWtPcnV6eHpvd2ZkbFBWcEJiZms4T0Fkck5NYkQzTko4am9oTnZpWGR4S1dKcDhrQW0zWlZ2UUxWeGh3RHVBSC1COXdsY0Z4RFZFVnpPZXB6c3VBakNPX21DRUVQWjZWMHNPNGdLeDd1ZGZXUzRncTd3?oc=5",
-"f": "Diario de Valderrueda",
-"d": "2026-12-03T09:23Z",
-"p": 3
-},
-{
-"t": "Este es el mejor truco para que las croquetas no se rompan en la sartén cuando las estás friendo",
-"u": "https://www.20minutos.es/gastronomia/recetas/truco-croquetas-no-se-rompan-sarten_7063819_0.html",
-"f": "20minutos",
-"d": "2026-12-03T04:00Z",
-"p": 3
-},
-{
-"t": "Normalizar lo insólito",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEpwQ1NVZzVycnVoTTlXM19aN0dKTzN1dUtWN3FzSHh0TGFTUkZ5V0lXcGZOSjFBdTJ1ajFqY1NXazB3b1JmSTBaYVc4MzZCZjRqVGNQUXVTcDlJNzV2QkNHUGhQTmMzZjBnZFNuVmYxZUt6NkgyLTB0RUJWTmozS09UTWlzS19vM2d1Q1VB?oc=5",
-"f": "Ultima Hora",
-"d": "2026-12-03T03:48Z",
-"p": 3
-},
-{
-"t": "La Carrera Papá Noel, la forma más divertida y deportiva de arrancar la Navidad. ¡Últimas plazas!",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTUVsanZrUGdtb3QwMkU0XzNoWnp1WmRzOENPdDV4NzRnU0tsR09wZWo1OXRMWUlrNDVvTFVhTzdRTzRNMWZQWnd1RURiN01KZ1lCUG9Vb3lQamVWQlUxZVBvVUd4WXJ0NmFsSTRZSkZ2SlNrb1ZPZ3dfa09OMllvdGFaem03d0RVMXNEY1ltTXBURmUyTk1GWFBkXzNvTmRQdFVJcnRad0V6SC1rUGVObDlQVEJ4S3Q4VjhPMHpZMG1BUFEw0gHKAUFVX3lxTE16NklhSndMT1dadmJMN2ZuZzRiVW84azhvUkRVQzExWThLSTAwN005LXhoYkg4eGlMa2VYaU1IaHYydGozQVBFR21hLWcyUW4wR1ZjYjJfUzBBSlZsQnhGMVgxcDczVG0ySkhhODk4SjdEZEJucG4tYzM1N1pmeDZKOVUtRDZpaElkTmVKNUxDeVVtYVh0SXRVU1NXWncySWUxcFhtVkdQWUJXc0FZQ1dzdXdDQTZUbjctUVNKREN0Tnc2a0FtUUNZNHc?oc=5",
-"f": "Sportlife Ibérica S.L",
-"d": "2026-12-02T23:10Z",
-"p": 3
-},
-{
-"t": "Qué es un 'cavum', el curioso agujero entre las nubes formado sobre el aeropuerto de Málaga",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWlZVmhxUzVZNk1RN0JYdzYtaHMyb0lWSnpqS2MxVlNtR21jQzd4Qk81Ukt5SWVYYS03b2hSTF9HcDFkaFNfOWljMFlBc2FIaF9jSURjT29WVmRBVmRyNzF0YWlkSDBGcUl4RG4tVjQwdlU0SHpBcWc0SFZJSVU5VUVQb1hvOGJOUmE0Z1E2S1lUUXU4NDBNb2FGUGJZdmlQbVU4N2FXRUdHNkliSjU1VE5fSUlnOTYw?oc=5",
-"f": "101TV",
-"d": "2026-12-02T23:06Z",
-"p": 3
-},
-{
-"t": "Las canciones, artistas y pódcasts que dominan Spotify Wrapped 2026: del insólito récord de Bad Bunny en España al doblete histórico de Quevedo",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2VCRDQyQmdQaF9XRFJvbjhYb09WRVdUMXd2dXA3UFROeHJMUjhOVzF0VHFnV0lLUXFFY0xXaF9GNnBoVUtmZXo5b3d2emdVZFNFN05aQjJlWlRnai1XN012ZDhYeU9CVkJVNlR2Ym5ac0VSMmV3TkRtWDZKZDU2NnpHR0tJMEFvRTRRaUpyMDRtODJGODNMSlRvSFA3NnlHRlZVVV9iQUJtbUpnektmNm9NQjlVTG5ONlhscVdpZ0xCUGt2MW1Bc3VR?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-02T18:30Z",
-"p": 3
-},
-{
-"t": "¿Por qué se dice \"salud\" cuando alguien estornuda? El origen de esta expresión tan utilizada en el día a día",
-"u": "https://www.telecinco.es/noticias/curioso/20261201/por-que-se-dice-salud-estornudar-origen-expresion_18_020611577.html",
+"t": "Un granjero busca voluntarios para trabajar en su finca de olivar de la Alpujarra en Granada a cambio de alojamiento y comida",
+"u": "https://www.telecinco.es/noticias/andalucia/20261203/granjero-voluntarios-trabajar-olivar-alpujarra-granada-alojamiento-comida_18_020858523.html",
 "f": "Telecinco",
-"d": "2026-12-01T05:15Z",
+"d": "2026-12-03T04:30Z",
 "p": 3
 },
 {
@@ -233,62 +135,6 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUkRVcmxReEp5amloY1paR0VGMHRrOGVWdG52bjZ0VlJacHFZTG1tdjVydnNhWFBEWmFvUXlyYno5a1pYNlRJRVpEbUZlYTZCakJ0S0pTeXVwYlFmdFdlaTBXX1E4eEM1SzVzZzd0dWhnejd3NGMzeVJaekIzam9PWjMwRnJ3c2I3MEpzMTRHSFMwcW9uRmVLMHJzM1JnVVh2Z2VXd3FLenZrdTZjV0VMQdIBtgFBVV95cUxPRGZxVUZhQ0RCbVU0UEJNMDdTcXFST1MtMVVoV3VFU0hSenhLR05IRXN3OUZDZkNJU0RjLUlvNTBuak5oamctVmVDZlVzcXRla1Z4bm1lOG1kUG1jRV90OUpfRFM1R0VzOU9xQm4xX2FxYzYtNko0YmhUWW82ODlRRHp0R2JQcGFUek5jWGprNDFGaEpCMG5JWWlLZnlydXN6ZWhYc2plZUxFMS1rc0hmUmRET3dwQQ?oc=5",
 "f": "Noticias de Navarra",
 "d": "2026-12-02T20:13Z",
-"p": 2
-},
-{
-"t": "El chef de Voro, Álvaro Salazar, tras lograr la tercera estrella Michelin: «Esta etapa puede ser muy excitante y divertida»",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUtzcXlFdzlHczVmZVc0WXJQUURSX3RiUDBjODhadlJJblp2cWRMRWM4bGtXWjdzLUdTLURqTXpkT3dObnZUTlN2emJPbzY0SHF5MWlPRFRCWTIwdXI4N0R0SGtYbEo3NHB5ODNrTWpBdHpVM0hrVzFscTdtRFNPSjFnOXhlcFVzT1U4TldJS2pXbTZVRHduZjJXOGlBOFFGWnVxbjJHakl4d0ZzODY1cFlPVC1ud9IBuwFBVV95cUxONFk5ME5ZTXlHcVlTTVZIaHFVMThuaUtfeWp2WTFlWnNDckF1aXE5bV85NkRhSFpIQUduWlVtZ3RXUGcxa0gtcGJFWkE1LUNlNHNKTW1OUXhNUFdwVW0xM0VhcG1JalJfZHNGYUl5Ym84SUxHLXhGR3F3dE54bEtKSU9EbDlPSjA1dHdmWk80MW8xNm5Zak1FLThvekg4aGNzMi1KakFHMXItQ3VEM2RnTUp2c2lXcW1MWE1n?oc=5",
-"f": "Diario de Mallorca",
-"d": "2026-12-02T15:25Z",
-"p": 2
-},
-{
-"t": "La divertida confesión de Fernando Alonso: ¡no dejaría ganar ni a su hijo!",
-"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOHc1VVN0T2czamtINUhBZ2hrTUxZTDZCeTFhYUhmOWg3Z1JuOS11Rm15bjJnbzZSLVVlQ2FJN3k0aFNSczAtcGxUUmR1dXpDOXozUnQzSUZuSmw1MWw0WldzRFF2NXVqMklNTm5Od3RVVlVsSmRHQWxsdFNZM2EtTGNEdkNDYlh5WHR2TnRYU044QWRVSWpMc0tlYXZrd1ZtZzN2YkpTYUhVdHpzbDZ2eVRWLWhZVlZEUlZyNU1BZ0lYd3hjTmtpb09kQkFLemhCbnVjcGlBeUFFVUdNODVBVTVmY9IB4wFBVV95cUxOOHc1VVN0T2czamtINUhBZ2hrTUxZTDZCeTFhYUhmOWg3Z1JuOS11Rm15bjJnbzZSLVVlQ2FJN3k0aFNSczAtcGxUUmR1dXpDOXozUnQzSUZuSmw1MWw0WldzRFF2NXVqMklNTm5Od3RVVlVsSmRHQWxsdFNZM2EtTGNEdkNDYlh5WHR2TnRYU044QWRVSWpMc0tlYXZrd1ZtZzN2YkpTYUhVdHpzbDZ2eVRWLWhZVlZEUlZyNU1BZ0lYd3hjTmtpb09kQkFLemhCbnVjcGlBeUFFVUdNODVBVTVmYw?oc=5",
-"f": "LaSexta",
-"d": "2026-12-02T13:07Z",
-"p": 2
-},
-{
-"t": "El ladrón de tapas de cisternas de váter ataca de nuevo en tres bares de Córdoba: “Es algo totalmente surrealista”",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObE5MZG9fbkhqc3JENlRKWGk4bENqUlRjQzMzR2VQWi1OazFWdUtrSU51c19Vci1kRTYtVVN1VnV5Mm02ZUE0ZjNubmdzc3FkTXo4NjkyVnNpb2VGU1lDYTd4OHRDclZ4Q3VGVnp0WFU5UWh3OHQwaWU2cngzUTR2NHl3QmNwUWhfbm5NTU9KQ3RNLURWR3UyTmdsT3MySzgtVzRYbmVyUU43UzNyTHppSlh6cHVkSGdqR0pxUWo0Vmc1dnVTM3JmSkd3aUJ2QdIB0wFBVV95cUxPRjFKdm9BS2tTbEMzempiVTRwWFlJQkluZXVSUFVJRGxQcmxwX3A3NEFZMERrN1FIOFp6X1BOTkFja2FFb3oyRUo5MmRobk1tWkZlNkh1aUoxRXYxWUZWeUozaVUtLU9pLUdncll3Q3BBSDczM2g5dldCamRQYVl1QVpYYUY0dGYtSGctVVRMXzJ4NndvelpMN3lnby1EWE9vM3NkbWNFalA1R29GOE9UbkxOcFc3TlQ4THpoOXBoeVZpaHg5bjR2dlVWakVucXItWDJr?oc=5",
-"f": "Directo al Paladar",
-"d": "2026-12-02T12:00Z",
-"p": 2
-},
-{
-"t": "El insólito triángulo amoroso que marcó la vida de Warren Buffett: “Susie me ayudó a reconstruirme y Astrid me mantiene en pie”",
-"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZWpxdlZqNGhicGxHb2ZSY1M2a1RycHVwOFlCZFdGUnBRblJfdHVyWml6Skc4RHdialJuSVpHUHlvYm5yNllmbGYwZE9ZQUVzbzFyZlp0ZWR0YjhJVE5kY2s0VUNPUWxQRkE3ZWNoSUpGYWhQTGNINm5RZlQ1U2p3V0tfeDF6Nm1uNzJnc1FHNUNpeXV4ZWo5eHphRjNoWHJmUU44aENsbFpEeFo4NjY3RTVWeHBQR0Jxc3dwUXUxVmpOeGhJb1gxc19fa2g0Y0QzNmdHM1ZfSkhvdTZrTVh2QnRFZ0plVnFnbWd0czloaW9oZ2FPSVVkOUF30gH6AUFVX3lxTFBlanF2Vmo0aGJwbEdvZlJjUzZrVHJwdXA4WUJkV0ZScFFuUl90dXJaaXpKRzhEd2JqUm5JWkdQeW9ibnI2WWZsZjBkT1lBRXNvMXJmWnRlZHRiOElUTmRjazRVQ09RbFBGQTdlY2hJSkZhaFBMY0g2blFmVDVTandXS194MXo2bW43MmdzUUc1Q2l5dXhlajl4emFGM2hYcmZRTjhoQ2xsWkR4Wjg2NjdFNVZ4cFBHQnFzd3BRdTFWak54aElvWDFzX19raDRjRDM2Z0czVl9KSG91NmtNWHZCdEVnSmVWcWdtZ3RzOWhpb2hnYU9JVWQ5QXc?oc=5",
-"f": "La Vanguardia",
-"d": "2026-12-02T11:59Z",
-"p": 2
-},
-{
-"t": "Eugenia Martínez de Irujo se desmarca divertida de las palabras de su hermano Cayetano sobre su ruptura",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUktKdlRENDZhRzc3U1lQS2lZSnYzUzlMTl8wUDk2Rk9GbkpFalVFV08yMGY5WXB5U19jMHdTNnQydzhNYW0wMVpPLVgzRDVLSUFyTHJEQkZubmVXUHNFU1hFcElNTXA5S01SSFQ5SjVRNjBabzJFR2YtMXRZQ2ZJQnFfemRuVnE3Q0hiZUcyTTZoUGpSX2FIaWczUTdfeWJRS016ZS1iblpJdWwzT1k0b2NYaG1FeUNVb3I1QnpnTFZ4MmtBblBZb0VSR3hXcTMzNVV3SkJmWUk2Zjg?oc=5",
-"f": "Europa Press",
-"d": "2026-12-02T10:39Z",
-"p": 2
-},
-{
-"t": "La historia de los calendarios de Adviento: el curioso origen de la tradición que cada diciembre conquista los hogares",
-"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSHRrSDUtZmdJNWtCdVNJbTFEVHZYU2Z4RGZvVHJTTEpaVlBWLXk4OFpjN0tIRXZfZWxMaVM3RkFPN0VWU29GNFJzNEFzcnE5aHdJekxRTjBoaTZoX3BLLUN1UjBLeHlGU004SkFFNmZ0T25adkFPTnlsWVJYVG4wQzlWUGVoZllUWkN3b0IwelV3ekIwbzRaUTRFUWFpSklPMnBjenJhTElUSG80T0MxTHRlMF93d1VqRjRqYXlZdGZhNmI3dVN1Q2E0SXd0UmhCTVJkclE1V0JVZ29rRW5vS1RVQjl1dGlOWlVDd1RFOWV2OU5XT0M40gH8AUFVX3lxTE5rbkxTLTJpM3Z4RmN1ZGdzbzFsTmdLODdsWWhMaGR5NzZfc2U2aW5lN2hsNXlHNnM4V2w0SWtHNkVZVjV5TWtkeWhwS2tFMllCOFI4RTJDdkk3cVViWV9mbXZ6YUdjUmtSbEVHOXdTUzNoUHFVT2h6cy1YLTBPLWRPYThwWndNODZUOVlPT1p2QlVvU1k0dV9ITFAtSXFSY1pmdHZVUEMxU2hfUFd0SXhiQjN6LTBxbEJfck1NYTAwNGJQTUg5RTlVODBrLXZ6S1hFNVowLXM3WnFqcmdwZkFiU24zRThWZFFSN0hyVlR6YXZsZklfOHoxSE1wZg?oc=5",
-"f": "The Objective",
-"d": "2026-12-02T06:30Z",
-"p": 2
-},
-{
-"t": "Cuando la realidad se deforma: el insólito síndrome de Alicia en el País de las Maravillas",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcURzTG9kY2ZCS1ROVnJWSFMxdWxTLThnME9PcG9SRHNpa1QyWFVhdHRsdGtYdHdoZDVuUzVYVFZHaTEzelpSSTJ3QWVmaU5DRkRhWWwtTXZyeGdzZ3BsVDZRTWNySUlNNjdqaWl0bWtTWnpySUVBTmxxSmpkN1JySWpvTGZqTnpXQUhCaUliUURzY2dMQWZYNkVUN01iRDVDRy0wTXFPbGxEaHltM1gwdnh1Ql9ncXRuZzQ5NXMtdWlpWmtzSGpyQWNIMGpDU2VXT1V5Y1RIUkZDd9IB7gFBVV95cUxPY0d6QklkR0RuTlpOMUdTSVR4TjdLVDYzNWU5aGhiRXpPa2RsaWVMaWhRZUZud3BONWhmQzduX21RSnh4dHhzV1lnNDRvUHRIbDRZOW5OcmlKbjBtTmw1N0Zkd01MSzdkSUJEbk93d3NyenEzem1welhMNTFjcEFTRVZuVzd3ZUU1Zzg2Y1Y0WXNUTkRYbFJ2Q09DNFluQnlkVGE4ekw1b1J4eXF5QlFPNXBESnI0UVQwbjRSOUV6bS0zY0paSE5jb2pheGdGdXFoVlM2WHJYRWJsQzdxR0lXY296YmlTZW9QR0hLa1hR?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-02T04:30Z",
-"p": 2
-},
-{
-"t": "La librera más divertida del barrio de Fígares",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ05YQ1U2ZnJJRU9YVGg1ajVOTTRkd1FwT21RVFRCck1ZRzA4Ni1ib09EX0V2N3FHYi1XOEVYYVVvaXFKRUhfSG55MWVvY2hCdUNDQnAydFhtaGdYRjBBVm1xaFl3bWVTUlFvNmJKVUdoZ2IyUXhJeUNMQmkyQXB5cUxDTV9Eb0g3dHhMa9IBkgFBVV95cUxOUUNJamppb2JWbFF1TXV1eWFTam94Q3JaN05FNkZ0cUp5b3hHTEpOejRBNGlBTUZ1VDhyMndGcUxSRFJFYkJIeWlQdndoZ0JjSkVndlVFRGF5b2VzT0IyaFpvYXNqcEFPeEhzdVFZb1hFLXl4QUpxZlpDUE1tYmtGbk5GeHVrXzhIUWFVdy1WTU5nQQ?oc=5",
-"f": "Ideal",
-"d": "2026-12-01T22:40Z",
 "p": 2
 }
 ]
