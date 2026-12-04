@@ -260,7 +260,8 @@ const hoyHace=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);return !(m
 /* 24 nov. 2026 (Pedro): nuevo orden de «Ahora en Navarra»:
    1. titulares de hoy · 2. resumen del tiempo en una frase («Abrígate», «No te olvides el paraguas», «Jornada tranquila»…)
    3. cartelera de cine de hoy · 4. lo de hoy de la agenda (cultura, deporte, mercados, cielo…) · 5. ríos */
-function hoyLista(R){const L=[];HOY.nw.forEach(x=>L.push({k:'nw',x}));if(HOY.wx)L.push({k:'wx',x:HOY.wx});if(HOY.ci)L.push({k:'ci',x:HOY.ci});
+function hoyLista(R){const L=[];   // 4 dic. 2026: sin titulares aquí (ya están en la pantalla Noticias del menú)
+  if(HOY.wx)L.push({k:'wx',x:HOY.wx});if(HOY.ci)L.push({k:'ci',x:HOY.ci});
   ANT.L.filter(x=>x.d===0).forEach(x=>L.push({k:'ag',x}));(APP?R.map((x,n)=>({k:'rio',n})):[{k:'web'}]).forEach(x=>L.push(x));return L;}
 // 🌤️ el tiempo de hoy en una frase (Open-Meteo, el pueblo elegido; ayer para saber si cambia)
 async function hoyWx(){if(HOY.wxT&&Date.now()-HOY.wxT<60*60e3)return;HOY.wxT=Date.now();
