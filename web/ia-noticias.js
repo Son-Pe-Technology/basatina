@@ -65,9 +65,11 @@ function sitio(){const sec=$('t-noticias'),nc=$('nwC');if(!sec||!nc)return null;
   return true;}
 const adminOk=()=>typeof TECH!=='undefined'&&TECH&&typeof ghTok==='function'&&!!ghTok();
 async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
-  const P=(PD.items||[]).slice(0,12),pub=$('iaPub');
-  pub.style.display=P.length?'':'none';
-  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+P.map(x=>`<div class="iaN" data-id="${X(x.id)}"><div class="iaM">${X([x.pueblo,x.cat].filter(Boolean).join(' · '))}${x.pub?' · '+X(cuando(x.pub)):''}</div>
+  // 4 dic. 2026 (Pedro): pestañas por tipo arriba de Noticias (noticias-pestanas.js pone window.npCat y window.npEs)
+  const npC=window.npCat||'Todo',npOk=x=>npC==='Todo'||(window.npEs?npEs(x.cat,npC):x.cat===npC);
+  const P=(PD.items||[]).filter(npOk).slice(0,npC==='Todo'?12:40),pub=$('iaPub');
+  pub.style.display=(P.length||npC!=='Todo')?'':'none';
+  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>`<div class="iaN" data-id="${X(x.id)}"><div class="iaM">${X([x.pueblo,x.cat].filter(Boolean).join(' · '))}${x.pub?' · '+X(cuando(x.pub)):''}</div>
     <div class="iaT"><span>${X(x.titulo)}</span><i>▸</i></div><div class="iaX">${X(x.texto)}</div>
     <div class="iaS"><span class="iaIA">${x.auto?'🤖 Redactada con IA':'🤖 Redactada con ayuda de IA y revisada por el equipo'}</span> · Según ${(x.fuentes||[]).filter((f,i,a)=>a.findIndex(y=>y.f===f.f)===i).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}</a>`).join(', ')}</div>
     ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${x.auto?'Publicada sola por la IA':'Publicada a mano'}</span><button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`).join('')+
@@ -125,6 +127,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
         a==='pub'?'IA: noticia publicada':a==='des'?'IA: noticia descartada':'IA: noticia corregida');
       toast(a==='pub'?'✅ Publicada':a==='des'?'🗑️ Descartada':'💾 Guardado');pinta(true);}
     catch(e){b.disabled=false;toast('❌ '+e.message);}});}
+window.iaPinta=pinta;
 if(typeof hook==='function')hook('noticias',()=>pinta());
 else{const _s=showTab;showTab=function(t){_s.apply(this,arguments);if(t==='noticias')setTimeout(pinta,60);};}
 
