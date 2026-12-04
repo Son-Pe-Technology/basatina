@@ -608,3 +608,5 @@ window.NOVEDADES={anLoad,saCalc,naScan,RZ,rzDraw,rzRios};
   const L=document.getElementById('dLang');if(L&&!document.getElementById('dDl')){const b=document.createElement('button');b.id='dDl';b.textContent='📲 Descargar la app';b.onclick=abrir;L.parentNode.insertBefore(b,L);}
 })();
 
+/* 4 dic. 2026 (Pedro): fuera la pestaña (carrusel) de «Ahora en Navarra» en el Inicio */
+document.head.insertAdjacentHTML('beforeend','<style>#bnaHome #rzTk{display:none!important}</style>');
