@@ -294,13 +294,15 @@ function accLista(){const yo=lsJ('bnaAcc',null);
   if(!Array.isArray(yo))return auto.slice(0,ACC_N);
   const L=yo.filter(t=>ACC_CORTO[t]).slice(0,ACC_N);auto.forEach(t=>{if(L.length<ACC_N&&!L.includes(t))L.push(t);});return L;}
 function icoAcc(t,s,box){let h='';try{h=bnTile(t,s,box);}catch(e){}return h||`<span class="bt g" style="width:${box}px;height:${box}px"></span>`;}
-function pintaAcc(){const sr=$('bnaSRes')||$('bnaSearch');if(!sr)return;let r=$('m6Acc');
+function pintaAcc(){const old=$('m6Acc');if(old)old.remove();return;   // 4 dic. 2026: quitado «Lo que más usas» del menú (repetía los grupos de abajo)
+  /* código anterior, sin uso */ const sr=$('bnaSRes')||$('bnaSearch');if(!sr)return;let r=$('m6Acc');
   if(!r){sr.insertAdjacentHTML('afterend','<div id="m6Acc"><b class="m6AccT">Lo que más usas</b><div class="m6AccF"></div></div>');r=$('m6Acc');}
   r.querySelector('.m6AccT').textContent=TR(Array.isArray(lsJ('bnaAcc',null))?'Tus accesos':'Lo que más usas');
   const f=r.querySelector('.m6AccF'),L=accLista(),h=L.map(t=>`<button data-acc="${t}">${icoAcc(t,24,56)}<span>${X(TR(ACC_CORTO[t]))}</span></button>`).join('');
   if(f.dataset.h!==h){f.innerHTML=h;f.dataset.h=h;f.querySelectorAll('[data-acc]').forEach(b=>b.onclick=()=>{try{menu(false);}catch(e){}showTab(b.dataset.acc);});}}
 /* elegirlos en Lo mío */
-function pintaAccCfg(){const L=$('m6MioL');if(!L)return;let c=$('m6AccCfg');
+function pintaAccCfg(){const old=$('m6AccCfg');if(old)old.remove();return;   // 4 dic. 2026: quitado de «Lo mío»
+  /* código anterior, sin uso */ const L=$('m6MioL');if(!L)return;let c=$('m6AccCfg');
   if(!c){L.insertAdjacentHTML('afterbegin','<div class="m6MioG" id="m6AccCfg"><b>Accesos rápidos del menú</b><div class="m6AccN"></div><div class="m6AccM"><button data-m="auto">Los que más uso</button><button data-m="yo">Elegirlos yo</button></div><div class="m6AccC"></div></div>');c=$('m6AccCfg');
     c.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{lsP('bnaAcc',b.dataset.m==='yo'?accLista():null);if(b.dataset.m==='auto')try{localStorage.removeItem('bnaAcc');}catch(e){}pintaAccCfg();pintaAcc();});}
   const yo=lsJ('bnaAcc',null),esYo=Array.isArray(yo),act=accLista();
