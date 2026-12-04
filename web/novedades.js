@@ -608,5 +608,3 @@ window.NOVEDADES={anLoad,saCalc,naScan,RZ,rzDraw,rzRios};
   const L=document.getElementById('dLang');if(L&&!document.getElementById('dDl')){const b=document.createElement('button');b.id='dDl';b.textContent='📲 Descargar la app';b.onclick=abrir;L.parentNode.insertBefore(b,L);}
 })();
 
-/* 4 dic. 2026 (Pedro): fuera el bloque «Ahora en Navarra» del Inicio (título y carrusel de ríos, tiempo, cine y agenda) */
-document.head.insertAdjacentHTML('beforeend','<style>#bnaHome .bnaNow,#bnaHome .bnaH:has(+ .bnaNow){display:none!important}</style>');
