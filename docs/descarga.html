@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descargar BasatiNA · Navarra en tu bolsillo</title>
+<meta name="description" content="Descarga BasatiNA, la app gratuita de ríos, tiempo y naturaleza de Navarra.">
+<link rel="icon" href="img/icono-basatina.png">
+<!--
+  📲 PÁGINA DEL QR (4 dic. 2026)
+  Los códigos QR de carteles y redes apuntan aquí (basatina.es/descarga), nunca directamente a Google Play,
+  para que sigan valiendo siempre aunque cambie algo.
+  - Móvil Android + PLAY = true → va solo a Google Play.
+  - iPhone, ordenador o PLAY = false → enseña la página con los botones.
+  CUANDO LA APP ESTÉ PUBLICADA EN GOOGLE PLAY (producción, no solo prueba cerrada): poner PLAY = true.
+  No lleva contador ni nada que siga a nadie.
+-->
+<style>
+:root{--bg:#0d151d;--panel:#16212c;--line:#283848;--txt:#e9f1f7;--mut:#9fb0c0;--acc:#29c6f2;--na:#DD4826}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.5;padding:24px}
+.c{max-width:420px;width:100%;text-align:center}
+.c img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+h1{font-size:34px;margin:16px 0 0;letter-spacing:.2px}h1 span{color:var(--na)}
+.lema{color:var(--mut);margin:2px 0 22px;font-size:17px}
+.b{display:block;width:100%;padding:15px 18px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none;margin-top:12px}
+.play{background:#2e7d32;color:#fff}
+.web{background:var(--panel);color:var(--txt);border:1px solid var(--line)}
+.prox{background:var(--panel);color:var(--mut);border:1px dashed var(--line);font-weight:600}
+.n{color:var(--mut);font-size:14px;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="c">
+  <img src="img/icono-basatina.png" alt="Icono de BasatiNA">
+  <h1>Basati<span>NA</span></h1>
+  <div class="lema">Navarra en tu bolsillo</div>
+  <div id="botones"></div>
+  <p class="n" id="nota">Gratis y sin publicidad. Ríos, tiempo, radar, rutas, pueblos y naturaleza de Navarra.</p>
+</div>
+<script>
+// ⚠️ Cambiar a true el día que BasatiNA esté publicada para todo el mundo en Google Play
+const PLAY = false;
+const URL_PLAY = 'https://play.google.com/store/apps/details?id=es.sonpe.basatina';
+const ua = navigator.userAgent || '';
+const android = /Android/i.test(ua), iphone = /iPhone|iPad|iPod/i.test(ua);
+if (PLAY && android) location.replace(URL_PLAY);
+const b = document.getElementById('botones'), nota = document.getElementById('nota');
+b.innerHTML =
+  (PLAY ? `<a class="b play" href="${URL_PLAY}">Descargar en Google Play</a>`
+        : `<div class="b prox">Muy pronto en Google Play</div>`) +
+  `<a class="b web" href="https://basatina.es/">Abrir BasatiNA en la web</a>`;
+if (iphone) nota.textContent = 'De momento la app es para Android. En iPhone puedes usar BasatiNA desde la web, con el botón de arriba.';
+</script>
+</body>
+</html>
