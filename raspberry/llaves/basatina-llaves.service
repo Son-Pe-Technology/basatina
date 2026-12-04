@@ -1,0 +1,20 @@
+# 🔑 Llavero de BasatiNA: pone las claves de los servicios para que no lleguen nunca al móvil (ver llaves.py y LEEME.md)
+[Unit]
+Description=BasatiNA - llavero de claves
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/basatina/llaves/llaves.py
+Restart=always
+RestartSec=5
+DynamicUser=yes
+# el fichero de claves lo puede leer el grupo basatina-llaves (ver LEEME.md)
+SupplementaryGroups=basatina-llaves
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

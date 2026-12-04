@@ -257,9 +257,9 @@ async function buscaCasa(base,q){const la=POS?POS[0]:42.8,lo=POS?POS[1]:-1.65,u=
     return {n:limpia(p.name)||calle||p.city||'Sitio',pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[p.name&&calle?calle:'',limpia(p.city||p.county),limpia(p.state)].filter(Boolean).join(', ')};});}
 async function busca(q){if(q.length<3)return;const n=++qN,base=await casa();
   if(base){try{const E=await buscaCasa(base,q);if(n!==qN)return;if(E.length){cargaPueblos(()=>sugiere(q,E));return;}}catch(e){console.log('buscador casa',e&&e.message);}}
-  const key=await clave();if(!key||n!==qN)return;
+  const key=await clave(),px=!key&&window.bnUrl&&await window.bnLlavero();if((!key&&!px)||n!==qN)return;   // 4 dic. 2026: sin clave → llavero de casa
   const f=POS?`&focus.point.lat=${POS[0]}&focus.point.lon=${POS[1]}`:'&focus.point.lat=42.8&focus.point.lon=-1.65',
-    u=`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es${f}`;
+    u=(key?'':px+'/llaves/ors/'+PELIAS.replace(/^https:\/\//,''))+(key?`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}`:'/autocomplete?api_key=')+`&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es${f}`;
   try{const j=await pide(u,{},u);if(n!==qN)return;
     apunta('gpsBusca');
     const E=(j.features||[]).map(x=>({n:x.properties.name,pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[x.properties.locality||x.properties.county,x.properties.region].filter(Boolean).join(', ')}));
@@ -365,9 +365,10 @@ async function pideRuta(desde,hasta,nueva){const pf=MODOS[MODO][0];
   // 1.º la Raspberry de casa (gratis y sin límite); si no contesta o el sitio cae fuera de su mapa, HeiGIT
   const base=await casa();
   if(base){try{const r=await deCasa(base,desde,hasta);apunta('gpsCasa');CACHE[ck]={t:Date.now(),r};return r;}catch(e){console.log('rutas casa',e&&e.message);}}
-  const key=await clave();if(!key)throw new Error(base?'el servidor de rutas no contesta':'falta la clave de rutas');
-  const urlGet=`${ORS}/v2/directions/${pf}?api_key=${encodeURIComponent(key)}&start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`;
-  const j=await pide(`${ORS}/v2/directions/${pf}/geojson`,{method:'POST',headers:{Authorization:key,'Content-Type':'application/json',Accept:'application/geo+json'},
+  const key=await clave(),px=!key&&base&&window.bnUrl?base+'/llaves/ors/'+ORS.replace(/^https:\/\//,''):'';   // 4 dic. 2026: sin clave → llavero de casa
+  if(!key&&!px)throw new Error(base?'el servidor de rutas no contesta':'falta la clave de rutas');
+  const urlGet=key?`${ORS}/v2/directions/${pf}?api_key=${encodeURIComponent(key)}&start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`:`${px}/v2/directions/${pf}?start=${desde[1]},${desde[0]}&end=${hasta[1]},${hasta[0]}`;
+  const j=await pide(key?`${ORS}/v2/directions/${pf}/geojson`:`${px}/v2/directions/${pf}/geojson`,{method:'POST',headers:{Authorization:key,'Content-Type':'application/json',Accept:'application/geo+json'},
     body:JSON.stringify({coordinates:[[desde[1],desde[0]],[hasta[1],hasta[0]]],language:'es',instructions:true,units:'m',preference:'fastest',radiuses:[2000,2000]})},urlGet);
   const f=j.features&&j.features[0];if(!f)throw new Error('no hay ruta');
   const P=f.geometry.coordinates.map(c=>[c[1],c[0]]),C=[0];for(let i=1;i<P.length;i++)C.push(C[i-1]+dist(P[i-1],P[i]));

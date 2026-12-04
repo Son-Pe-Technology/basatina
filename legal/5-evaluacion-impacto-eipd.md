@@ -185,3 +185,20 @@ Antes de la fecha prevista (16/11/2027) si pasa cualquiera de estas cosas:
 | 1.1 | 16/11/2026 | Hecha la acción A1 (copias de seguridad semanales cifradas). |
 | 1.2 | 16/11/2026 | Hecha la acción A2 (reglas probadas contra la base real: 25/25). |
 | 1.3 | 16/11/2026 | Hecha la acción A4 (registro de moderación). |
+| 1.4 | 04/12/2026 | Revisión por los cambios del apartado 8 (ver «Anexo 4 dic. 2026»). Riesgo residual: sigue siendo bajo. |
+
+
+---
+
+## Anexo · Revisión del 4 de diciembre de 2026
+
+Desde la primera versión se han añadido cosas que el apartado 8 manda revisar:
+
+| Cambio | Riesgo | Medidas | Riesgo residual |
+|---|---|---|---|
+| **GPS y buscador** (28 nov.): salida, destino y texto buscado van al servidor propio (o a HeiGIT). | Medio: la ubicación puede revelar dónde vive o trabaja alguien. | No van con cuenta ni identificador; no se guardan; registros técnicos 7 días como máximo; servidor en España; HeiGIT (UE) solo de reserva; últimos destinos solo en el móvil. | Bajo |
+| **Reloj Wear OS** (25 nov.): pulsaciones (dato de salud). | Bajo: no salen del reloj. | Solo en el reloj, con permiso del sistema que se puede quitar; nunca se envían. | Bajo |
+| **Contador por secciones** (3 dic.). | Muy bajo. | Sin identificadores; desactivable; en la web solo con permiso. | Muy bajo |
+| **Llavero de claves** (4 dic.). | Mejora: las claves de servicios ya no llegan a los móviles. | No guarda registros. | — |
+
+Conclusión: el tratamiento sigue siendo necesario y proporcionado, y el riesgo residual sigue siendo **bajo**. No hace falta consulta previa a la AEPD.

@@ -26,7 +26,10 @@ function tema(t){const n=N(t);for(const [k,L] of TF.claves)if(L.some(w=>w&&n.inc
 window.tfFoto=function(titulo,url){if(!TF)return null;const k=tema(titulo);if(!k)return null;
   let F=TF.fotos&&TF.fotos[k];if(!F||!F.length)F=TF.libres&&TF.libres[k];if(!F||!F.length)return null;return F[hash(url||titulo)%F.length];};
 /* crédito de una foto libre («Foto: autor · licencia»); las propias no llevan */
-window.tfCred=function(f){const c=TF&&TF.creditos&&TF.creditos[f];return c&&c.a?{txt:'Foto: '+c.a+' · '+c.l+' · Wikimedia Commons',u:c.u}:null;};
+window.tfCred=function(f){const c=TF&&TF.creditos&&TF.creditos[f];if(!c||!c.a)return null;
+  // 4 dic. 2026: algunas fotos traen el autor como «No machine-readable author provided. Fulano assumed…» → «Fulano»
+  const m=/^No machine-readable author provided\.\s*(.+?)\s+assumed/i.exec(c.a),a=m?m[1]:c.a;
+  return {txt:'Foto: '+a+' · '+c.l+' · Wikimedia Commons',u:c.u};};
 /* en Créditos: la lista de fotos libres de los titulares, con autor, licencia y enlace */
 async function creditos(){const sec=document.getElementById('t-creditos');if(!sec)return;await carga();
   const C=Object.entries(TF.creditos||{}).filter(([f,c])=>c&&c.a&&/-c[0-9a-f]{10}\.webp$/.test(f));if(!C.length)return;
