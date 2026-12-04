@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "3fef5277d4a6",
+   "pub": "2026-12-04T10:36Z",
+   "titulo": "Carlos Vives llena el Navarra Arena en el Día de Navarra",
+   "texto": "El artista actuó anoche en Pamplona en su única fecha europea, con un concierto que formó parte de los actos del Día de Navarra. Según Diario de Navarra, cerca de 9.000 personas asistieron al espectáculo. Vives, ganador de dos Grammy y 18 Latin Grammy, presentó temas de su carrera junto a canciones de su último álbum de 2026, que incluye colaboraciones con Juan Luis Guerra y Niña Pastori. El evento contó con el apoyo del Gobierno de Navarra y Marca Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/03/gota-fria-carlos-vives-desata-baile-cerca-9-000-personas-navarra-arena-844705-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-grandioso-espectaculo-de-carlos-vives-en-el-dia-de-navarra/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "869b9d039ce5",
+   "pub": "2026-12-04T10:36Z",
+   "titulo": "Volcadura de camión en la NA-134 de Viana con un herido",
+   "texto": "Un camión se salió de la calzada y volcó el jueves por la mañana en la NA-134 a su paso por Viana. La persona herida fue trasladada al Hospital San Pedro de Logroño en ambulancia. En el suceso intervinieron bomberos del parque de Lodosa y la Guardia Civil, que levantó atestado según informaron.",
+   "pueblo": "Viana",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/un-herido-tras-el-vuelco-de-un-camion-en-la-na-134-en-viana/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-herido-camionero-54-anos-salirse-via-volcar-viana-20261203160709.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "95fec9238e5e",
    "pub": "2026-12-03T19:55Z",
    "titulo": "Un tractor arde en Caparroso sin causar heridos",
@@ -714,44 +752,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "b61f517b6e51",
-   "pub": "2026-12-01T08:27Z",
-   "titulo": "Pamplona inaugura un belén navideño ambientado en la antigua Pompelo",
-   "texto": "La Asociación de Belenistas de Pamplona ha instalado en el zaguán de la Casa Consistorial una representación del nacimiento de Jesús contextualizada en la histórica Pompelo. El acto inaugural tuvo lugar el lunes a cargo del alcalde. La escena incluye figuras detalladas y un panel informativo bilingüe (castellano y euskera) ampliable mediante código QR. La exposición se adelantó de su fecha habitual por las elecciones generales del domingo. Desde este martes está abierta al público de 8:00 a 20:00 horas de lunes a viernes, y de 10:00 a 20:00 los fines de semana.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/belen-muestra-dia-pompelo-844341-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-pamplona-inaugura-un-belen-inspirado-en-pompelo-en-el-zaguan-de-la-casa-consistorial/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "48f52443c98c",
-   "pub": "2026-12-01T06:52Z",
-   "titulo": "Pamplona inaugura la Navidad con conciertos y decoración luminosa",
-   "texto": "La capital navarra encendió hoy sus adornos festivos con el espectáculo Argiluna, que reunió a cientos de personas en la Plaza Consistorial. El evento, trasladado al 30 de noviembre por las elecciones del domingo anterior, contó con actuaciones musicales desde los balcones municipales y una inversión de 49.000 euros. La jornada comenzó con la banda Odol Gaztea Brass Band, seguida de la cantante Anne Etchegoyen junto a un coro infantil, y concluyó con una composición del chelista Ignacio García acompañado por músicos de la Ópera de Cámara de Navarra. A partir de las 18:35 horas se activó la iluminación en 87 vías y plazas del centro y barrios, con más de trescientos elementos decorativos que brillarán hasta el 6 de enero en horario nocturno.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-encendio-de-luces-e-inauguracion-del-belen-municipal/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/multimedia/videos/navarra/pamplona-comarca/2026/11/30/video-encendido-navideno-plaza-castillo.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-03T19:55Z"
+ "t": "2026-12-04T10:36Z"
 }
