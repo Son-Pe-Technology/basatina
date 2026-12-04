@@ -78,9 +78,7 @@
     const s=document.getElementById('t-mtiempo');if(!s)return;
     let d=s.querySelector(':scope>.bnaFdC');if(!d){d=document.createElement('div');d.className='bnaFdC';}
     const F=lista(G),ids=F.map(f=>f.id).join(',');
-    if(!F.length){d.classList.add('vacia');clearInterval(C.t);C={ids:'',n:0,i:0,t:null,tr:null};
-      d.innerHTML=`<div class="bnaFdIn"><div class="bnaFdVac"><span class="ic">📸</span><b>Tu foto, aquí</b><span>Manda una foto de Navarra desde la Cuadrilla BasatiNA y puede salir en el Inicio de todos.</span><button class="bnaFdBtn">Enviar una foto</button></div></div>`;
-      d.onclick=enviar;coloca(d);return;}
+    if(!F.length){d.remove();clearInterval(C.t);C={ids:'',n:0,i:0,t:null,tr:null};return;}   // 4 dic. 2026: sin fotos aprobadas no sale nada (fuera la invitación «Tu foto, aquí»)
     if(ids===C.ids&&d.isConnected){coloca(d);return;}   // nada nuevo: no lo reiniciamos
     d.classList.remove('vacia');
     d.innerHTML=`<div class="bnaFdIn"><div class="bnaFdTr">${F.map(f=>`<div class="bnaFdSl" data-id="${esc(f.id)}"><img src="${esc(mini(f.url))}" alt="${esc(f.lugar||'Foto de Navarra')}" loading="lazy" onerror="this.style.display='none'">
