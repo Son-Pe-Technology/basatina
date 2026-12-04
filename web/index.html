@@ -4866,7 +4866,7 @@ const _bnAI=applyIcons;applyIcons=function(p){document.querySelectorAll('#drawer
 const _bnSI=secIco;secIco=function(){_bnSI();const t=document.getElementById('secTitle');if(!isBna()||!t)return;const ic=t.querySelector('.icb');
   if(ic){const k=Object.keys(TITLES).find(x=>TITLES[x]&&TITLES[x].replace(EMO,'')===t.textContent);const tl=k?bnTile(k,13,20):'';if(tl){t.__busy=true;ic.outerHTML=tl;t.dataset.done=t.textContent;t.__busy=false;}}};
 // ---------- inicio: accesos directos (cada usuario elige los suyos) ----------
-const BNQ0=['tiempo','caudal','incid','cerca','monte','deporte','cultura','natura'];
+const BNQ0=[];   // 4 dic. 2026: sin accesos por defecto (ya están en el menú); cada uno puede añadir los suyos en Ajustes
 const BNL={mtiempo:'Inicio',cerca:'Cerca de mí',tiempo:'El tiempo',clima:'Clima',radar:'Radar',caudal:'Ríos',emb:'Embalses',prev:'Previsión ríos',libre:'Mapa de riadas',hist:'Históricos',natfau:'Fauna',natveg:'Vegetación',natarb:'Árboles',ident:'Identificar',
   incid:'Carreteras',gas:'Gasolineras',puertos:'Puertos',camaras:'Cámaras',pueblos:'Localidades',energia:'Energía',transp:'Transporte',sismo:'Actividad sísmica',monte:'Escapadas',cultura:'Agenda',deporte:'Deporte',natura:'Recolección',
   dormir:'Dormir',comer:'Comer',patrimonio:'Museos',diario:'Mi diario',sitios:'Mis sitios',fotos:'Fotos',buzon:'Buzón',ajustes:'Ajustes',about:'Acerca de',creditos:'Créditos',semana:'La semana'};
@@ -4908,11 +4908,11 @@ function bnHome(){const H=document.getElementById('bnaHome');if(!H||!isBna())ret
   const hoy=hoyYmd(),ev=lsGet('agendaMia',[]).filter(x=>x.f===hoy).sort((a,b)=>(a.h||'99').localeCompare(b.h||'99'));
   if(ev.length)now+=`<div onclick="bnDiGo('cal')">${bnTile('cultura',22,40)}<div><b>Hoy en tu calendario</b><small>${ev.slice(0,3).map(x=>(x.h?esc(x.h)+' ':'')+esc(x.t)).join(' · ')}</small></div><span class="bdg ok">${ev.length}</span></div>`;
   const A=bnAcc();
-  H.innerHTML=`<div class="bnaH" style="justify-content:space-between"><span>Accesos directos</span><button class="btn bnaEd" id="bnaAccEdit">Editar ›</button></div>
-    ${A.length?`<div class="bnaQ">${A.map(k=>`<button data-go="${k}">${bnTile(k,26,46)}<span>${BNL[k]}</span></button>`).join('')}</div>`:'<div class="note" style="margin:0 4px 12px">No tienes accesos directos. Pulsa «Editar» para elegirlos.</div>'}
-    ${now?`<div class="bnaH">Ahora en Navarra</div><div class="bnaNow">${now}</div>`:''}`;
+  H.innerHTML=(A.length?`<div class="bnaH" style="justify-content:space-between"><span>Accesos directos</span><button class="btn bnaEd" id="bnaAccEdit">Editar ›</button></div>
+    <div class="bnaQ">${A.map(k=>`<button data-go="${k}">${bnTile(k,26,46)}<span>${BNL[k]}</span></button>`).join('')}</div>`:'')
+    + (now?`<div class="bnaH">Ahora en Navarra</div><div class="bnaNow">${now}</div>`:'');
   H.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showTab(b.dataset.go));
-  document.getElementById('bnaAccEdit').onclick=bnAccModal;}
+  const ed=document.getElementById('bnaAccEdit');if(ed)ed.onclick=bnAccModal;}
 // en Ajustes: tarjeta para elegir los accesos directos
 const _bnAJ=ajustesRender;ajustesRender=function(){_bnAJ();if(!isBna())return;const el=document.getElementById('ajBody');
   el.insertAdjacentHTML('beforeend','<div class="card"><b>🏠 Accesos directos de la pantalla principal</b><div id="ajAcc"></div></div>');bnAccEditor(document.getElementById('ajAcc'));};
