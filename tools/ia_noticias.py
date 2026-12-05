@@ -202,10 +202,10 @@ suicidios, agresiones o delitos sexuales (sí las concentraciones contra ellas),
 Ordena por interés para la gente de Navarra. Máximo 10 grupos.
 Responde SOLO con JSON: [{"ids":[n,n,...],"tema":"resumen de 6-10 palabras","cat":"una de: Navarra|Pamplona|Navarros por el mundo|Deportes|Cultura|Economía|Sociedad|Medio ambiente|Salud|Educación|Sucesos|El tiempo"}]"""
 
-SIS_NOTICIA = """Eres periodista de BasatiNA, una app sin ánimo de lucro de Navarra. Escribe una noticia breve y PROPIA
-con los hechos que cuentan varios medios. Reglas obligatorias:
+SIS_NOTICIA = """Eres periodista de BasatiNA, una app sin ánimo de lucro de Navarra. Escribe una noticia PROPIA, completa
+y bien contada, con los hechos que cuentan varios medios. Reglas obligatorias:
 - Escribe con tus palabras y con tu propio orden. Prohibido copiar frases o trozos de frases de los medios: no
-  repitas más de 5 palabras seguidas de ningún texto. Resume: no hace falta contar todos los detalles.
+  repitas más de 5 palabras seguidas de ningún texto. Junta lo que aporta cada medio en un relato propio.
 - Solo hechos que digan las fuentes. Nada inventado ni supuesto. Si un dato solo lo da un medio, di «según X».
 - Compara los datos entre medios (lugar, pueblo, cifras, edades, horas, fechas, resultados). Si NO coinciden,
   no elijas uno: apúntalo en "dudas".
@@ -218,7 +218,12 @@ con los hechos que cuentan varios medios. Reglas obligatorias:
 - NUNCA: suicidios, agresiones o delitos sexuales (sí concentraciones contra ellas), los curas, la Iglesia como institución o las religiones (las romerías, procesiones y fiestas SÍ), ni
   menores salvo sus logros, ni NADA de toros: corridas, toreros, ferias taurinas, novilladas, rejones, vaquillas, capeas
   ni toros ensogados o de fuego (BasatiNA está totalmente en contra del maltrato animal; sí las protestas en contra). Si el tema es uno de esos, "apta": false.
-- 3 a 5 frases. Titular de máximo 90 caracteres, sin clickbait.
+- Extensión (5 dic. 2026, lo pidió Pedro: noticias más amplias y con más detalle): entre 4 y 7 párrafos cortos
+  (unas 250 a 450 palabras), separados por una línea en blanco (en el JSON, "\n\n"). Orden: 1) entradilla con lo
+  esencial (qué ha pasado, dónde y cuándo); 2) los detalles, cifras y datos concretos; 3) el contexto y los
+  antecedentes; 4) qué pasará después (fechas, próximos pasos), si las fuentes lo dicen. Si las fuentes dan pocos
+  datos, escribe menos párrafos: NUNCA rellenes, repitas ideas ni inventes para alargar.
+- Titular de máximo 90 caracteres, informativo y sin clickbait.
 Responde SOLO con JSON:
 {"titulo":"…","texto":"…","pueblo":"…","cat":"Navarra|Pamplona|Navarros por el mundo|Deportes|Cultura|Economía|Sociedad|Medio ambiente|Salud|Educación|Sucesos|El tiempo","datos":[{"dato":"…","coinciden":true}],"dudas":["…"],"personales":false,"apta":true}
 "apta": false si no hay hechos suficientes o el tema no encaja (política, opinión, publicidad)."""
@@ -238,7 +243,8 @@ Tu trabajo: dejarla lista para publicar SIN revisión humana, o decir que no se 
 - "publicable": false si hay muertos, suicidio, delitos sexuales, menores, armas, un caso de violencia machista, o si
   trata de toros (corridas, toreros, ferias taurinas, vaquillas…; BasatiNA está en contra del maltrato animal);
   si es política u opinión; o si te queda cualquier duda.
-- Estilo: neutro, 3 a 5 frases, titular de máximo 90 caracteres, «según X» si un dato solo lo da un medio.
+- Estilo: neutro, titular de máximo 90 caracteres, «según X» si un dato solo lo da un medio. Conserva la extensión y
+  los párrafos del borrador (separados por "\n\n"): no lo resumas, salvo para quitar datos dudosos.
 Responde SOLO con JSON:
 {"titulo":"…","texto":"…","quedan_dudas":["…"],"repetida":null,"publicable":true,"motivo":"si no es publicable, por qué, en pocas palabras"}"""
 
@@ -292,7 +298,7 @@ def auto_publicar(B, ahora):
                f"TEXTOS DE LOS MEDIOS:\n{fuentes_txt}\n\nOTROS MEDIOS (solo titular):\n{otros or '(ninguno)'}\n\n"
                f"YA PUBLICADAS (48 h):\n{pub}")
         try:
-            R = json_de(llamar(SIS_ARREGLO, msg, 900))
+            R = json_de(llamar(SIS_ARREGLO, msg, 2200))
         except IAError as e:
             avisar_error(e)
             if str(e) in ("sin_saldo", "clave_mala"): break
@@ -308,14 +314,14 @@ def auto_publicar(B, ahora):
             if cp: extra += "\n\nTU VERSIÓN COPIA ESTOS TROZOS LITERALES DE UN MEDIO. Reescríbela entera, con otras palabras y otro orden:\n- " + "\n- ".join(sorted(cp)[:10])
             if dp: extra += "\n\nTU VERSIÓN LLEVA DATOS PERSONALES QUE NO PUEDEN SALIR (" + ", ".join(dp) + "). Quítalos."
             try:
-                R2 = json_de(llamar(SIS_ARREGLO, msg + "\n\nTU ÚLTIMA VERSIÓN:\nTitular: " + t0 + "\nTexto: " + x0 + extra, 900))
+                R2 = json_de(llamar(SIS_ARREGLO, msg + "\n\nTU ÚLTIMA VERSIÓN:\nTitular: " + t0 + "\nTexto: " + x0 + extra, 2200))
                 if isinstance(R2, dict) and R2.get("titulo") and R2.get("texto"): R = R2
             except IAError as e:
                 avisar_error(e); break
         rep = R.get("repetida")
         if rep and any(str(x.get("id")) == str(rep) for x in recientes):
             it["estado"] = "descartada"; it["auto_motivo"] = f"repetida ({rep})"; print("  ♻️ repetida ·", it["titulo"]); continue
-        t, x = (R.get("titulo") or "").strip()[:120], (R.get("texto") or "").strip()[:1500]
+        t, x = (R.get("titulo") or "").strip()[:120], (R.get("texto") or "").strip()[:4500]
         quedan = [d for d in R.get("quedan_dudas", []) if d]
         motivo = ""
         if not R.get("publicable") or not t or not x: motivo = R.get("motivo") or "la IA no la ve publicable"
@@ -397,7 +403,7 @@ def main():
         otros = "\n".join(f"- {x['f']}: {x['t']}" for x in xs if x["f"] not in LEER)
         msg = f"Tema: {g.get('tema','')}\n\nTEXTOS DE LOS MEDIOS:\n{fuentes_txt}\n\nOTROS MEDIOS (solo titular):\n{otros or '(ninguno)'}"
         try:
-            R = json_de(llamar(SIS_NOTICIA, msg, 900))
+            R = json_de(llamar(SIS_NOTICIA, msg, 2200))
         except IAError as e:
             avisar_error(e)
             if str(e) in ("sin_saldo", "clave_mala"): break
@@ -411,7 +417,7 @@ def main():
         if iguales:
             try:
                 R2 = json_de(llamar(SIS_NOTICIA, msg + "\n\nTU VERSIÓN ANTERIOR COPIABA ESTOS TROZOS LITERALES DE LOS MEDIOS. "
-                                    "Reescribe la noticia entera con otras palabras y otro orden, sin repetir ninguno:\n- " + "\n- ".join(sorted(iguales)[:12]), 900))
+                                    "Reescribe la noticia entera con otras palabras y otro orden, sin repetir ninguno:\n- " + "\n- ".join(sorted(iguales)[:12]), 2200))
                 if R2.get("titulo") and R2.get("texto"): R = R2; du = [d for d in R.get("dudas", []) if d]
             except IAError as e:
                 avisar_error(e)
@@ -422,7 +428,7 @@ def main():
         if grave(R["titulo"] + " " + R["texto"]): du.append("Suceso grave: revisar siempre a mano.")
         k = hashlib.sha1("|".join(sorted(x["u"] for x in xs)).encode()).hexdigest()[:12]
         B["items"].insert(0, {"id": k, "creada": ahora.strftime("%Y-%m-%dT%H:%MZ"), "estado": "duda" if du else "borrador",
-                              "titulo": R["titulo"][:120], "texto": R["texto"][:1500], "pueblo": R.get("pueblo", ""), "cat": cat,
+                              "titulo": R["titulo"][:120], "texto": R["texto"][:4500], "pueblo": R.get("pueblo", ""), "cat": cat,
                               "fuentes": [{"f": x["f"], "u": x["u"], "t": x["t"]} for x in xs], "leidas": [x["f"] for x, _ in leidos],
                               "datos": R.get("datos", [])[:12], "dudas": du})
         nuevas += 1; dudas += bool(du)
