@@ -15,6 +15,8 @@ a lanzar: las que ya están en caché vuelven enseguida.
 import argparse, math, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+UA = 'Mozilla/5.0 (BasatiNA; precarga de mapas de Navarra; basatina.es)'
+ERR = []
 NAVARRA = dict(w=-2.52, e=-0.72, s=41.90, n=43.32)
 CAPAS = {
     'base': '/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBaseTodo&STYLE=default'
@@ -56,11 +58,16 @@ def main():
 
     def pide(t):
         z, x, y = t
+        # Con el «User-Agent» de Python por defecto el IGN rechaza las peticiones: se manda uno propio
+        req = urllib.request.Request(plantilla.format(z=z, x=x, y=y), headers={'User-Agent': UA})
         for intento in range(3):
             try:
-                with urllib.request.urlopen(plantilla.format(z=z, x=x, y=y), timeout=30) as r:
+                with urllib.request.urlopen(req, timeout=30) as r:
                     return len(r.read())
-            except Exception:
+            except Exception as e:
+                if not ERR:
+                    ERR.append(1)
+                    print(f'Primer fallo: {e}', flush=True)
                 time.sleep(2 * (intento + 1))
         return -1
 
