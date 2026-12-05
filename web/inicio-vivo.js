@@ -28,8 +28,9 @@ const col=c=>CAT[c]||['#2e6b2a','#7cb342'];
 const haceT=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))return '';
   if(m<60)return 'hace '+Math.max(1,m)+' min';if(m<24*60)return 'hace '+Math.round(m/60)+' h';
   const dd=Math.round(m/1440);return dd<=1?'ayer':'hace '+dd+' días';};
-// 4 dic. 2026 (revisión legal): «con IA» en cada noticia, también en el Inicio (Reglamento europeo de IA, art. 50.4)
-const meta=x=>[x.pueblo,haceT(x.pub),x.auto?'🤖 con IA':'🤖 con IA, revisada'].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
+// 4 dic. 2026 (revisión legal): aviso de IA (Reglamento europeo de IA, art. 50.4).
+// 5 dic. 2026 (Pedro): ya no va en cada noticia; una sola línea pequeña al final del bloque, a la vista (ver «inRed»), si alguna la ha publicado la IA sola
+const meta=x=>[x.pueblo,haceT(x.pub)].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
 const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id):null;}catch(e){return null;}};
 
 /* lauburu (decoración de la palabra en euskera) */
@@ -72,6 +73,7 @@ const st=document.createElement('style');st.textContent=`
 #inNw .inR b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:800;line-height:1.25;color:#1d1d1d;margin-top:1px}
 #inNw .inR small{display:block;font-size:12px;color:#5b6660;margin-top:2px}
 #inNw .inR{transition:box-shadow .5s,background .5s}
+#inNw .inRed{font-size:11px;color:#8a938d;font-style:italic;text-align:right;margin:6px 4px 0}
 #inNw .inR.inOn{background:#f3f8f4;box-shadow:0 0 0 2px var(--c1) inset}
 #inNw .inL:active,#inNw .inR:active{transform:scale(.985);transition:transform .12s}
 #t-noticias .iaN.inVer{animation:inVer 2.2s ease}
@@ -163,7 +165,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista();
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
       <span class="inMin"${g?` style="background-image:url('${X(g)}')"`:''}>${g?'':X((y.cat||'N')[0])}</span>
-      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`;
+      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+(L.some(y=>y.auto)?'<div class="inRed">Redacción: IA de BasatiNA, contrastada con varios medios</div>':'');
     el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
     el.querySelectorAll('.inR[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
   }
