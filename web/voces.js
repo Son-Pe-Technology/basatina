@@ -18,6 +18,8 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 const IDX='docs/voces/voces.json',DEF={h:[]};
 const AUD='https://basatina.es/voces/',RAW=(typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/')+'docs/voces/';
 const TEMAS=['Infancia y escuela','Trabajo y oficios','Campo, monte y animales','Fiestas, costumbres y creencias','Cocina y casa','El pueblo y los cambios','Las palabras','Otras'];
+const socio=()=>{try{return !!(window.CU&&CU.ok())||adm();}catch(e){return false;}};   // 6 dic. 2026: socios = cuenta con el correo confirmado
+const MUESTRA=60;   // segundos que se oyen sin ser socio
 const adm=()=>{try{return typeof TECH!=='undefined'&&TECH&&typeof ghTok==='function'&&!!ghTok();}catch(e){return false;}};
 const fecha=d=>{try{return new Date(d+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});}catch(e){return d||'';}};
 const mmss=s=>{s=Math.round(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
@@ -57,7 +59,7 @@ function pinta(){if(!D)return;temas();const el=$('vcL'),q=norm(Q);
   if(!L.length){el.innerHTML='<div class="card"><div class="note">No hay ninguna historia con ese filtro.</div></div>';return;}
   el.innerHTML=L.map(h=>{const ab=ABIERTA===h.id;
     return `<div class="card vcH${h.pub===false?' vcOcu':''}" data-id="${X(h.id)}">
-      <div><span class="vcK">${X(h.tema||'Historia')}</span>${h.seg?`<span class="note">${mmss(h.seg)}</span>`:''}${h.pub===false?' <span class="note">· oculta</span>':''}</div>
+      <div><span class="vcK">${X(h.tema||'Historia')}</span>${h.seg?`<span class="note">${mmss(h.seg)}</span>`:''}${!socio()&&h.seg>MUESTRA?' <span class="note">· ⭐ entera para socios</span>':''}${h.pub===false?' <span class="note">· oculta</span>':''}</div>
       <div class="vcT" style="margin-top:4px">${X(h.t)}</div>
       <div class="note" style="margin-top:2px">${X(h.quien||'')}${h.nac?` (${X(h.nac)})`:''}${h.pueblo?`, ${X(h.pueblo)}`:''}${h.epoca?` · ${X(h.epoca)}`:''}</div>
       ${ab?`<audio controls preload="metadata" src="${AUD+encodeURIComponent(h.a)}" data-raw="${RAW+encodeURIComponent(h.a)}"></audio>
@@ -69,7 +71,11 @@ function pinta(){if(!D)return;temas();const el=$('vcL'),q=norm(Q);
     el.querySelectorAll('audio').forEach(a=>a.pause());ABIERTA=ABIERTA===id?null:id;pinta();
     const a=el.querySelector(`.vcH[data-id="${CSS.escape(id)}"] audio`);
     // si la web aún no tiene el audio (se publica en 1-2 min), se pide directo al repositorio
-    if(a)a.onerror=()=>{if(!a.dataset.r){a.dataset.r=1;a.src=a.dataset.raw;}};});
+    if(a)a.onerror=()=>{if(!a.dataset.r){a.dataset.r=1;a.src=a.dataset.raw;}};
+    // sin cuenta de socio: el primer minuto, y una invitación
+    if(a&&!socio()){a.ontimeupdate=()=>{if(a.currentTime>=MUESTRA){a.pause();a.currentTime=MUESTRA;const c=a.closest('.vcH');
+        if(c&&!c.querySelector('.vcSoc')){a.insertAdjacentHTML('afterend','<div class="card vcSoc" style="margin:10px 0 0;border:2px solid #b8860b"><b>⭐ Sigue escuchando como socio de la Cuadrilla</b><div class="note" style="margin-top:4px">Sin cuenta se oye el primer minuto. Hazte socio gratis con tu correo y escucha todas las historias enteras.</div><div class="row"><button class="btn pri" data-soc="1">Hazme socio</button></div></div>');
+          c.querySelector('[data-soc]').onclick=e=>{e.stopPropagation();try{CU.ir('alta');}catch(x){}};}}};}});
   el.querySelectorAll('[data-ocu]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const id=b.dataset.ocu,m=el.querySelector(`[data-am="${CSS.escape(id)}"]`);
     b.disabled=true;m.textContent='Guardando…';try{await jsEdit(IDX,DEF,G=>{const h=(G.h||[]).find(x=>x.id===id);if(h)h.pub=h.pub===false;},'Voces: publicar/ocultar');await carga(true);pinta();}catch(x){b.disabled=false;m.textContent='❌ '+x.message;}});
   el.querySelectorAll('[data-del]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const id=b.dataset.del,m=el.querySelector(`[data-am="${CSS.escape(id)}"]`),h=D.h.find(x=>x.id===id);

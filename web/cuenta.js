@@ -246,7 +246,7 @@ function bienvenida(){if(ses()||lsGet('cuBienv',0)||$('cuBv'))return;
   lsSet('cuBienv',1);const o=document.createElement('div');o.id='cuBv';o.className='nvMu';
   o.innerHTML=`<div><div style="text-align:center"><img src="logo.png" alt="" style="width:72px;height:auto;object-fit:contain"><h2 style="margin:6px 0 2px">Bienvenido a Basati<span style="color:#DD4826">NA</span></h2><div class="note">Navarra en tu bolsillo</div></div>
     <div class="note" style="margin-top:12px;line-height:1.5">Crea tu cuenta gratis y podrás:</div>
-    <ul class="note" style="margin:4px 0 0;padding-left:20px;line-height:1.5"><li>👥 Entrar en la <b>Cuadrilla BasatiNA</b>: alertas ciudadanas, fotos, refranes y buzón.</li><li>☁️ Tener <b>Mi Espacio</b> (sitios, diario, calendarios…) en todos tus móviles.</li></ul>
+    <ul class="note" style="margin:4px 0 0;padding-left:20px;line-height:1.5"><li>👥 Entrar en la <b>Cuadrilla BasatiNA</b>: alertas ciudadanas, fotos, refranes y buzón.</li><li>📜 Leer cada tomo de la <b>Historia de un Reyno</b> un día antes que nadie.</li><li>🎙️ Escuchar enteras las <b>historias de nuestros mayores</b>.</li><li>☁️ Tener <b>Mi Espacio</b> (sitios, diario, calendarios…) en todos tus móviles.</li></ul>
     <div class="note" style="margin-top:8px">Los ríos, el tiempo y todo lo demás funcionan igual sin cuenta.</div>
     <button class="btn pri" id="cuBvA" style="width:100%;margin-top:14px">Crear cuenta</button>
     <button class="btn" id="cuBvE" style="width:100%;margin-top:8px">Ya tengo cuenta: entrar</button>
@@ -254,6 +254,22 @@ function bienvenida(){if(ses()||lsGet('cuBienv',0)||$('cuBv'))return;
   document.body.appendChild(o);const fin=v=>{o.remove();if(v)CU.ir(v);};
   $('cuBvA').onclick=()=>fin('alta');$('cuBvE').onclick=()=>fin('entrar');$('cuBvN').onclick=()=>fin(null);o.onclick=e=>{if(e.target===o)fin(null);};}
 setTimeout(bienvenida,2500);
+
+/* ---------- ⭐ invitación a hacerse socio (6 dic. 2026, Pedro: «algo más cerrado» sin obligar a nadie) ----------
+   Quien no tiene cuenta ve, a partir del 4.º día distinto que abre la app, una tarjeta en el Inicio (no una ventana que tape)
+   con lo que gana siendo socio. «Ahora no» la esconde 3 semanas; con cuenta no vuelve a salir. Nada deja de funcionar sin cuenta. */
+function invitaSocio(){if(ses())return;const hoy=new Date().toISOString().slice(0,10);let d=lsGet('cuDias',[]);if(!Array.isArray(d))d=[];
+  if(!d.includes(hoy)){d.push(hoy);d=d.slice(-10);lsSet('cuDias',d);}
+  if(d.length<4||Date.now()<(+lsGet('cuInvNo',0)||0)+21*864e5)return;
+  const H=$('bnaHome'),now=H&&H.querySelector('.bnaNow');if(!now||$('cuInv'))return;
+  const c=document.createElement('div');c.id='cuInv';c.className='card';c.style.cssText='border:2px solid #b8860b;margin:10px 0';
+  c.innerHTML=`<b style="font-size:16px">⭐ Hazte socio de la Cuadrilla BasatiNA</b>
+    <div class="note" style="margin-top:4px">Es gratis: solo necesitas una cuenta con tu correo.</div>
+    <ul class="note" style="margin:6px 0 0;padding-left:20px;line-height:1.5"><li>📜 Lee cada tomo de la Historia de un Reyno un día antes que nadie.</li><li>🎙️ Escucha enteras las historias de nuestros mayores.</li><li>👥 Manda alertas, fotos y refranes de tu pueblo.</li><li>☁️ Tus sitios, diario y calendarios en todos tus móviles.</li></ul>
+    <div class="row" style="margin-top:8px;gap:6px"><button class="btn pri" id="cuInvA">Hacerme socio</button><button class="btn" id="cuInvN">Ahora no</button></div>`;
+  now.parentElement.insertBefore(c,now);
+  $('cuInvA').onclick=()=>{c.remove();CU.ir('alta');};$('cuInvN').onclick=()=>{lsSet('cuInvNo',Date.now());c.remove();};}
+setTimeout(()=>{try{invitaSocio();}catch(e){}},6000);
 
 /* ---------- 📊 contador anónimo de uso ----------
    Cada móvil (o navegador) suma +1 la primera vez que abre BasatiNA cada día y cada mes, en
