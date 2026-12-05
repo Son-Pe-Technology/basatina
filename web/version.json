@@ -1,5 +1,5 @@
 {
- "version": 797,
+ "version": 799,
  "apk": 42,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -20,6 +20,7 @@
   "bna-lato-900.woff2": "898d9808304dc157f5dcb18ca169ec6e2b96b3d7",
   "bna-montserrat.woff2": "a5ec54920b589ebe2af3bc3bb7754a476db68abf",
   "botones-mapas.js": "32dc64bbb144d8a1ecaa0aec25e2ec3888ffa28b",
+  "btt-plus.js": "08c79368ca32e53bf3a88298750299bb965bf9e9",
   "c12.jpg": "ac3fa4c4bc823c0b64c7c69990cf891eb00e6319",
   "c14.jpg": "00f5a26af1b6c701d5ffd8b64b9832f8c3b3fe03",
   "cabeceras-fotos.js": "43e51f0d350844716ac3768e72be63dc134c6c8f",
@@ -247,7 +248,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "106932d952cd3cd6492f64feed99db2737ded376",
   "idiomas.js": "aa46959de02c1de05e49477b8532a51d520bf16f",
-  "index.html": "2330d4a6d03621458ee2c5cc1f531f60df61885d",
+  "index.html": "b4992e8689fb539b20f738de2be52b50a93bbd9f",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -282,7 +283,7 @@
   "naturaleza-catalogo.js": "d0b255c1220641a4c60ca0430c7ac66c43e87b12",
   "noticias-pestanas.js": "3c3a0d28b44b037a7661bd5efb5356c1d894711a",
   "novedades.js": "3ba504a58269b142d7a44a682995748174266737",
-  "ocio-ui.js": "e4b1dcaac13440446e05286e010a9571f4a21960",
+  "ocio-ui.js": "d13d84d7c9140fd577491c4504476dd3c052df3a",
   "ocio.js": "62f4ce146c2da4227b931056c27c32376adc393f",
   "oficial.js": "882650e1e8b4034051139c8568cc6e5c35365bc1",
   "padel-ui.js": "d2dd507f21c4f4210f267617956dd04b2e507c21",
