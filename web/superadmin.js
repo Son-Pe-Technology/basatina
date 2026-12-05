@@ -181,7 +181,7 @@ const SA_K=[['aemet','🌦️ AEMET','Radar, rayos y aludes. También va en GitH
 async function claves(){const el=$('sadKeys');if(!el||!window.bnClaves)return;let E={};
   try{E=await window.bnClaves.estado();}catch(e){el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note">❌ No se pudieron leer (${X(e.message)}).</div>`;return;}
   el.innerHTML=`<b>🔐 Claves de servicios</b><div class="note" style="margin-top:4px;line-height:1.5">Todas juntas. Se guardan en vuestra base de datos (no en GitHub). Pega la nueva y dale a Guardar: la app la usa al momento en todos los móviles.</div>`+
-    SA_K.map(([k,n,d,u])=>`<div class="sadFila" style="display:block"><div style="display:flex;align-items:center;gap:8px"><b style="flex:1">${n}</b><span class="note">${E[k]?'✅ guardada':'❌ falta'}</span></div>
+    SA_K.map(([k,n,d,u])=>`<div class="sadFila" style="display:block"><div style="display:flex;align-items:center;gap:8px"><b style="flex:1">${n}</b><span class="note">${E[k]==='casa'?'🏠 en el servidor de casa':E[k]?'✅ guardada':'❌ falta'}</span></div>
       <div class="note">${X(d)} <a href="#" data-ku="${X(u)}">Conseguir clave ↗</a></div>
       <div class="row" style="margin-top:6px;gap:6px"><input class="town" type="password" data-kv="${k}" placeholder="Pega aquí la clave nueva" autocomplete="off" style="flex:1;min-width:0">
       <button class="btn" data-kver="${k}" aria-label="Ver">👁️</button><button class="btn pri" data-kg="${k}">Guardar</button></div><div class="note" data-km="${k}"></div></div>`).join('');

@@ -1,5 +1,5 @@
 {
- "version": 806,
+ "version": 807,
  "apk": 43,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -29,7 +29,7 @@
   "cielo-real.js": "7bfe07c0f735411dd22a736148d9e9108e152e8e",
   "cierre.js": "88ceb10fe0332f0ccfa5aaa66a7304efc2b16935",
   "clasif.js": "0004711610da36b9809e2b438a73ba17f489b07b",
-  "claves.js": "9a38564226439aafcc4507d719261dc08b35f656",
+  "claves.js": "223e9a46db484f203b7b57a0717422fe3429a090",
   "comunidad.js": "81665073553781413553dc898619750970bdf5fa",
   "contador.js": "08ff1f4efd3312e42cb8ed741a3bfe50e5d5091d",
   "cristal.js": "73831e8eb89a2ada63f143408f9915f32cfdca5a",
@@ -248,7 +248,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "106932d952cd3cd6492f64feed99db2737ded376",
   "idiomas.js": "aa46959de02c1de05e49477b8532a51d520bf16f",
-  "index.html": "9e653883474a22f369209eb442f85f1f4c4cf341",
+  "index.html": "b50fdfcddb87b902b3db479bfc6ad6580512ea1e",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -337,7 +337,7 @@
   "sonpe2_ico.jpg": "9da2bcf822019ade2b5114a48b020d4586486325",
   "sonpe3.jpg": "0f31794604b30913105ca6205697811fa64826f7",
   "sonpe3_ico.jpg": "566285e1373e631847647a7a33c61e12b27b7ea4",
-  "superadmin.js": "748a0c00f9a7ac9ded0971bb823dffcbe71bd172",
+  "superadmin.js": "34a9857f1f265df99405c21aab9d1c0f40782879",
   "temas.js": "eb44bdad3e49851efbb143a26b74354402229d4e",
   "territorio.js": "fbb4202f86cc78ace2bc43ceeb1db8f98031fea7",
   "tiempo-ahora.js": "b3520c554649c2005efb9cde73127bc38a4edf60",
