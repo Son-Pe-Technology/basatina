@@ -12,7 +12,12 @@
 const $=id=>document.getElementById(id);
 const E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const R=()=>window.REYNO||{tomos:[],pres:{}};
-const pub=t=>t.secs&&t.secs.length&&Date.now()>=Date.parse(t.f);
+/* 6 dic. 2026 (Pedro): los socios de la Cuadrilla (cuenta con el correo confirmado) y los administradores leen cada tomo 24 h antes */
+const socio=()=>{try{return !!(window.CU&&CU.ok())||(typeof TECH!=='undefined'&&TECH);}catch(e){return false;}};
+const ADEL=24*36e5;
+const pubTodos=t=>t.secs&&t.secs.length&&Date.now()>=Date.parse(t.f);
+const pub=t=>t.secs&&t.secs.length&&Date.now()>=Date.parse(t.f)-(socio()?ADEL:0);
+const soloSocios=t=>t.secs&&t.secs.length&&!pubTodos(t)&&Date.now()>=Date.parse(t.f)-ADEL;   // en sus 24 h de estreno para socios
 const fecha=f=>new Date(f).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
 /* 3 dic. 2026: la hora sale de la fecha de cada tomo (antes estaba escrita «10:00» a mano) */
 const hora=f=>new Date(f).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'});
@@ -157,7 +162,7 @@ function portada(){const D=R(),P=D.pres||{},nx=prox();
   <div class="ryPapel">
    <div class="ryH">El camino que vamos a recorrer</div>
    ${D.tomos.map(t=>{const p=pub(t);return `<button class="ryTomo${p?'':' prox'}" data-n="${E(t.n)}"><span class="rySello">${E(t.n)}</span>
-     <span class="ryTT">${E(t.t)}<span class="ryEs">${p?'Leer el tomo ›':'Próximamente · '+E(fecha(t.f))}</span></span></button>`;}).join('')}
+     <span class="ryTT">${E(t.t)}<span class="ryEs">${p?(soloSocios(t)?'⭐ Estreno para socios · Leer el tomo ›':'Leer el tomo ›'):soloSocios(t)?'⭐ Ya disponible para socios de la Cuadrilla · Hazte socio ›':'Próximamente · '+E(fecha(t.f))}</span></span></button>`;}).join('')}
   </div>
   <div class="ryPapel">
    <div class="ryH">Por qué contamos esta historia</div>
@@ -190,7 +195,8 @@ function pinta(){const v=$('ryV');if(!v)return;const t=VISTA!=null&&R().tomos.fi
   v.innerHTML=t?tomo(t):portada();
   v.querySelectorAll('.ryTomo').forEach(b=>b.onclick=()=>{const x=R().tomos.find(y=>y.n===b.dataset.n);
     if(x&&pub(x)){VISTA=x.n;try{localStorage.setItem('ryUlt',x.n);}catch(e){}pinta();window.scrollTo(0,0);}
-    else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las '+hora(x.f));});
+    else if(x&&soloSocios(x)){toast('⭐ Los socios de la Cuadrilla lo leen ya. Hazte socio gratis: solo necesitas una cuenta con tu correo.');try{CU.ir('alta');}catch(e){}}
+    else if(x)toast('📜 El Tomo '+x.n+' se publica el '+fecha(x.f)+' a las '+hora(x.f)+'. Los socios de la Cuadrilla lo leen un día antes.');});
   const vb=$('ryVolver');if(vb)vb.onclick=()=>{VISTA=null;audPara();pinta();window.scrollTo(0,0);};
   if(t){audMonta(t);ctTomo(t);}else audPara();}
 /* 📊 contador anónimo (3 dic. 2026, web/contador.js): cada tomo abierto y si se ha leído hasta el final (cuando se ve el sello) */
