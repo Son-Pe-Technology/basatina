@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "78e738156c4b",
+   "pub": "2026-12-05T02:51Z",
+   "titulo": "Osasuna se mide al Rayo Majadahonda en dieciseisavos de Copa del Rey",
+   "texto": "El CA Osasuna jugará contra el Rayo Majadahonda, equipo de Primera Federación, en los dieciseisavos de final de la Copa del Rey. El sorteo se celebró el viernes 4 de diciembre en la Ciudad del Fútbol de Las Rozas. Como el Rayo milita en una categoría inferior, el encuentro se disputará en su campo. En esta ronda participan 32 equipos de diferentes divisiones, incluidos los cuatro semifinalistas de la Supercopa de España que se incorporan ahora a la competición.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-se-medira-al-rayo-majadahonda-de-primera-federacion-en-los-dieciseisavos-de-la-copa-del-rey/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-presume-osasuna-practico-enchufado-pasar-ronda-copa-20261204_3488350.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "0965e5dbd9d5",
+   "pub": "2026-12-05T02:51Z",
+   "titulo": "Pamplona duplica las citas de matrimonios civiles express por alta demanda",
+   "texto": "El Ayuntamiento de Pamplona amplía el servicio de bodas civiles rápidas, aumentando de ocho a dieciséis las citas mensuales que se celebran los primeros viernes en la Casa Consistorial. La medida incluye una ampliación del horario, que pasará de 11:30 a 13:30 a las 10 a 14 horas. Desde mayo se han celebrado 63 matrimonios mediante este procedimiento, agotándose todas las plazas salvo en el primer mes. Las solicitudes requieren una antelación mínima de 45 días y ya hay reservas confirmadas para los seis primeros meses de 2027.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-duplicara-numero-bodas-civiles-rapidas-celebran-casa-consistorial-debido-demanda-20261204144546.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-duplicara-debido-la-demanda-existente-el-numero-de-bodas"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "27837784b738",
+   "pub": "2026-12-05T02:51Z",
+   "titulo": "Pamplona derriba dos edificios en Jarauta para construir siete viviendas protegidas",
+   "texto": "El Ayuntamiento de Pamplona ha iniciado los trámites para demoler los inmuebles situados en la calle Jarauta 84 y 86, en el Casco Antiguo, y levantar en su lugar un nuevo edificio con siete viviendas protegidas y un local comercial en planta baja. El proyecto, integrado en el Plan de Vivienda del Casco Antiguo 2025-2035, tiene un presupuesto de 221.607 euros y un plazo de ejecución de cinco meses. Los dos edificios se encuentran en mal estado de conservación, especialmente el situado en Jarauta 86, que está en ruina. Las nuevas viviendas se destinarán prioritariamente a personas realojadas por el plan de vivienda y el resto se adjudicará a través del censo de solicitantes de viviendas protegidas de Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-inicia-tramites-derribo-edificios-calle-jarauta-84-86-20261204111253.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-inicia-los-tramites-para-el-derribo-de-los-edificios-de-la-0"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "a15a6d08408f",
    "pub": "2026-12-04T20:41Z",
    "titulo": "Osasuna cierra 2025-26 con su mayor beneficio en ocho años",
@@ -696,72 +753,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "2a29e424bb37",
-   "pub": "2026-12-01T14:05Z",
-   "titulo": "Los ocho aparcamientos subterráneos de Pamplona suben precios un 4,8% a partir de enero",
-   "texto": "El Ayuntamiento de Pamplona ha aprobado nuevas tarifas para sus ocho aparcamientos públicos subterráneos, que se aplicarán desde el 1 de enero de 2027. El aumento del 4,8% se basa en la evolución del IPC de los doce meses previos, entre octubre de 2025 y octubre de 2026. Afecta a los aparcamientos de Plaza del Castillo, Audiencia, Carlos III, Rincón de la Aduana, Blanca de Navarra, Zona Hospitalaria, Plaza de Toros y Estación de Autobuses. Las empresas gestoras solicitaron esta actualización de acuerdo con lo previsto en los pliegos reguladores.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/ocho-aparcamientos-subterraneos-pamplona-incrementan-4-8-tarifas-2027-844404-16.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ocho-aparcamientos-subterraneos-pamplona-aumentan-48-tarifas-canones-2027-20261201125855.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/los-ocho-aparcamientos-subterraneos-actualizan-sus-tarifas-y-canones-para-2027-con-un-incremento-del-48-segun-el-ipc/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/los-ocho-aparcamientos-subterraneos-actualizan-sus-tarifas-y-canones-para-2027"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "8deb2a71114c",
-   "pub": "2026-12-01T14:05Z",
-   "titulo": "Navarra activa plan de protección sanitaria contra el frío hasta marzo",
-   "texto": "El Instituto de Salud Pública y Laboral de Navarra ha puesto en marcha un programa de prevención de riesgos por bajas temperaturas que se mantendrá activo hasta el 31 de marzo. El dispositivo busca reducir problemas de salud derivados del frío, desde hipotermia hasta agravamiento de enfermedades crónicas, caídas e intoxicaciones por monóxido de carbono. Navarra cuenta con cuatro zonas de alerta con temperaturas umbral diferenciadas: -4,0 °C en la Vertiente Cantábrica, -4,4 °C en el Pirineo, -3,1 °C en el Centro y -1,4 °C en la Ribera del Ebro. Durante el invierno anterior se registraron 7 casos de hipotermia y 178 reacciones dermatológicas, principalmente sabañones. El organismo recomienda proteger a personas sin hogar, mayores, trabajadores al aire libre y quienes padecen enfermedades crónicas, además de ventilar bien espacios con braseros o chimeneas.",
-   "pueblo": "Navarra",
-   "cat": "Salud",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/salud-activa-el-plan-de-actuaciones-preventivas-por-bajas-temperaturas-que-estara-operativo-hasta-el-31-de-marzo/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-salud-activa-plan-actuaciones-preventivas-bajas-temperaturas-estara-operativo-31-marzo-20261201115834.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "6d2b737a8c1f",
-   "pub": "2026-12-01T14:05Z",
-   "titulo": "La Casa de la Juventud organiza tres talleres de cocina navideña del 14 al 16 de diciembre",
-   "texto": "La Casa de la Juventud de Pamplona programará tres jornadas de talleres culinarios navideños los días 14, 15 y 16 de diciembre, de 19 a 20.30 horas. Cada sesión abordará una parte diferente del menú: entrantes el lunes, platos principales el martes y postres el miércoles. Las recetas serán saludables, sencillas y económicas, impartidas por Pablo García González. Las inscripciones, gratuitas pero obligatorias, están abiertas desde hoy para jóvenes de 14 a 30 años en la propia Casa de la Juventud. Esta actividad inaugura una programación navideña que se extenderá hasta el 4 de enero con cine, esgrima y un torneo de videojuegos, todas sin coste.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-casa-de-la-juventud-ensenara-a-cocinar-un-menu-navideno-saludable-y-economico-en-tres-talleres-gratuitos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/tres-talleres-de-cocina-navidena-en-la-casa-de-la-juventud-descubriran-del-14"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-04T20:41Z"
+ "t": "2026-12-05T02:51Z"
 }
