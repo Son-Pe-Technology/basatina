@@ -25,7 +25,7 @@ body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span{${CRISTAL};right:auto!important;flex:no
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span::after{content:'›';font-size:16px;line-height:1}
 /* 5 dic. 2026 (Pedro): rótulos de la portada más pequeños. OJO: va aquí porque menu-fotos.js ya no se carga.
    «Historia de un Reyno» va en mayúsculas romanas (Cinzel), que abultan más: un punto menos. */
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-size:11px!important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia"]>span{font-size:11px!important}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft:active>span{background:rgba(255,255,255,.38)!important}
 /* Inicio: foto de la Cuadrilla */
 .bnaFdBad,.bnaFdBtn{${CRISTAL}}

@@ -22,6 +22,8 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 
 /* ---------- los 6 grupos: [clave, foto del grupo, apartados (data-t)] ---------- */
 const M6_GRUPOS=[
+ /* 5 dic. 2026 (Pedro): «Historia» se despliega como las demás, con Historia de un Reyno e Historia de nuestros mayores */
+ ['Historia','foto-patrimonio-roncesvalles.webp',['reyno','voces']],
  ['Hoy','foto-inicio-acc-cerca.webp',['mtiempo','noticias','cerca']],
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
@@ -44,7 +46,7 @@ const M6_FAM={
  cultura:[['cultura','Cultura'],['cines','Cine'],['deporte','Deporte'],['peques','Peques']],
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
-const M6_SUB={mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias','Titulares y noticias curiosas'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
+const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],voces:['Historia de nuestros mayores','Historias contadas por nuestros mayores'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias','Titulares y noticias curiosas'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
  tiempo:['El tiempo','Ahora, radar, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, en bici, en moto y de picnic'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
@@ -181,7 +183,7 @@ function coloca(){let nuevos=false;
     grid.insertAdjacentHTML('afterbegin',M6_GRUPOS.map(([k,f])=>grupoHTML(k,f)).join(''));
     // Localidades suelta en el menú (24 nov. 2026, Pedro): va directa, sin desplegable
     grid.querySelector('.dsub[data-m6s="Hoy"]').insertAdjacentHTML('afterend','<div class="dgroup m6G m6Solo" data-m6="Localidades"><span data-k="Localidades">Localidades</span><i>▸</i></div>');
-    ['Hoy','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
+    ['Historia','Hoy','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
     iconos();
     { const l=grid.querySelector('.m6Solo');l.onclick=e=>{e.stopPropagation();showTab('pueblos');try{menu(false);}catch(x){}};}
     // foto de arriba del menú
