@@ -48,7 +48,7 @@ const CF={
  cultura:['foto-cab2-cultura.webp','Plaza del Castillo de Pamplona al atardecer',S,PR,''],
  cines:['foto-cab2-cines.webp','sala de cine (foto libre)','','',''],
  deporte:['foto-cab2-deporte.webp','partido de pelota en el frontón Labrit (Pamplona)',P,PR,''],
- peques:['foto-cab2-peques.webp','rayuela pintada en el suelo',P,PR,''],   // 5 dic. 2026 (Pedro; antes, parque infantil de noche)
+ peques:['foto-cab2-peques.webp','rayuela pintada en el suelo',S,PR,''],   // 5 dic. 2026 (foto de Sonia; antes, parque infantil de noche)
  // 28 nov. 2026 (Pedro): Localidades y Comarcas, foto de Txus
  mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta',S,PR,''],   // 3 dic. 2026: la foto es de Sonia
  pueblos:['foto-cab2-pueblos.webp','casas y tejados de un pueblo del Pirineo',P,PR,''],   // 3 dic. 2026 (Pedro): que se vean las casas
