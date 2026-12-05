@@ -198,7 +198,8 @@ SALVO los de «Navarros por el mundo», que pueden ser de un solo medio.
 «Navarros por el mundo»: logros y noticias bonitas de gente de Navarra que vive o triunfa fuera de Navarra o en el
 extranjero (deporte, ciencia, cocina, arte, empresa…). Son de las que más interesan: ponlas las primeras.
 Descarta SIEMPRE: política (partidos, elecciones, parlamento, gobierno como debate político), opinión, columnas,
-entrevistas, programas de radio, publicidad de empresas, esquelas, noticias que no sean de Navarra ni de gente de Navarra,
+entrevistas, programas de radio, publicidad de empresas, esquelas, noticias que no sean de Navarra ni de gente de Navarra
+(también conciertos, giras y actos que se celebran FUERA de Navarra, salvo que el protagonista sea de Navarra),
 suicidios, agresiones o delitos sexuales (sí las concentraciones contra ellas), los curas, la Iglesia como institución y las religiones (las romerías, procesiones y fiestas SÍ), y menores
 (salvo sus logros: deporte, estudios, premios).
 Ordena por interés para la gente de Navarra. Máximo 10 grupos.
@@ -217,6 +218,11 @@ y bien contada, con los hechos que cuentan varios medios. Reglas obligatorias:
 - Sucesos: solo lo esencial y sin detalles morbosos; «presunto» para quien no está juzgado; di quién lo informa
   («según la Policía Foral»).
 - Sin política ni opiniones. Tono neutro, claro, para todo el mundo.
+- Salud de personas concretas (5 dic. 2026, lo pidió Pedro): NUNCA enfermedades, diagnósticos ni lesiones de personas
+  con nombre, aunque sean famosas; basta con «por motivos de salud» o «por prescripción médica». Las lesiones
+  deportivas que comunica el propio club sí se pueden contar.
+- Solo hechos que pasan en Navarra o que afectan a Navarra, o logros de gente de Navarra fuera. Un concierto o un acto
+  fuera de Navarra con protagonistas que no son de Navarra no es para BasatiNA: "apta": false.
 - NUNCA: suicidios, agresiones o delitos sexuales (sí concentraciones contra ellas), los curas, la Iglesia como institución o las religiones (las romerías, procesiones y fiestas SÍ), ni
   menores salvo sus logros, ni NADA de toros: corridas, toreros, ferias taurinas, novilladas, rejones, vaquillas, capeas
   ni toros ensogados o de fuego (BasatiNA está totalmente en contra del maltrato animal; sí las protestas en contra). Si el tema es uno de esos, "apta": false.
