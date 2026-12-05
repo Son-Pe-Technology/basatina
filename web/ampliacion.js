@@ -165,10 +165,39 @@ async function amHoras(){const el=$('amHL');if(!el||typeof TW==='undefined'||!TW
    Antes cada movimiento pedía al IGN una imagen nueva del mapa entero (tarda 1-3 s). Ahora se usan las teselas
    ya hechas del servicio WMTS del IGN: se piden en paralelo, el móvil las guarda y al volver a la misma zona salen al momento.
    Mientras llega una tesela se pinta ampliada la del nivel anterior. Si el WMTS fallara, se vuelve al sistema de antes. */
-const TILE=(z,x,y)=>`https://www.ign.es/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBaseTodo&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/jpeg`;
+// Desde dic. 2026: si hay servidor de casa («rutas_casa»), las teselas del IGN se piden a través de él (/ign, un nginx con caché
+// en el disco grande): la segunda vez que alguien ve una zona sale de casa al momento y no del IGN. Además el móvil guarda
+// cada tesela que ve (IndexedDB «bnaTes», hasta ~8000, unos 120 MB) y al volver a esa zona la pinta sin tocar la red, incluso sin cobertura.
+// Si el servidor de casa no contesta, todo sigue como antes: directo al IGN.
+const TQ=(z,x,y)=>`/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBaseTodo&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX=${z}&TILEROW=${y}&TILECOL=${x}&FORMAT=image/jpeg`;
+const TIGN='https://www.ign.es';let TB=TIGN,TCASA=false;
+const TILE=(z,x,y)=>TB+TQ(z,x,y);
 const TC=new Map();let TFAIL=0;
-function tImg(z,x,y,cb,T){const u=(T||TILE)(z,x,y);let im=TC.get(u);if(!im){im=new Image();im.onload=()=>{TFAIL=0;cb&&cb();};im.onerror=()=>{TFAIL++;const n=(im.n||0)+1;setTimeout(()=>{if(TC.get(u)===im)TC.delete(u);cb&&cb();},1500*n);};im.src=u;TC.set(u,im);if(TC.size>900)TC.delete(TC.keys().next().value);}return im;}
-function tilesDraw(x,P,b,redraw,T){T=T||TILE;const dpr=Math.min(2,window.devicePixelRatio||1),z=Math.max(6,Math.min(18,Math.round(Math.log2(360*b.W*dpr*.75/(256*(b.e-b.w)))))),n=2**z;
+// --- caché permanente en el móvil ---
+const TDB=(()=>{let p=null;return()=>p||(p=new Promise(ok=>{try{const r=indexedDB.open('bnaTes',1);r.onupgradeneeded=()=>{const s=r.result.createObjectStore('t');s.createIndex('f','f');};
+  r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null);}catch(e){ok(null);}}));})();
+const tGet=k=>TDB().then(db=>db&&new Promise(ok=>{try{const q=db.transaction('t').objectStore('t').get(k);q.onsuccess=()=>ok(q.result||null);q.onerror=()=>ok(null);}catch(e){ok(null);}}));
+let TPUT=0;
+const tPut=(k,b)=>TDB().then(db=>{if(!db)return;try{db.transaction('t','readwrite').objectStore('t').put({b,f:Date.now()},k);}catch(e){}
+  if(++TPUT%200===0)tPoda(db);});
+function tPoda(db){try{const st=db.transaction('t','readwrite').objectStore('t'),c=st.count();c.onsuccess=()=>{let sob=c.result-8000;if(sob<=0)return;
+  st.index('f').openCursor().onsuccess=e=>{const k=e.target.result;if(!k||sob--<=0)return;k.delete();k.continue();};};}catch(e){}}
+// --- ¿está el servidor de casa? (una tesela de prueba, máx. 5 s) ---
+(async()=>{try{const c=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';if(!c)return;
+  const ac=new AbortController(),t=setTimeout(()=>ac.abort(),5000),r=await fetch(c+'/ign'+TQ(10,507,379),{signal:ac.signal});clearTimeout(t);
+  if(r.ok&&/image/.test(r.headers.get('content-type')||'')){TB=c+'/ign';TCASA=true;window.TES_CASA=TB;}}catch(e){}})();
+function tImg(z,x,y,cb,T){const ign=!T||T===TILE,u=(T||TILE)(z,x,y);let im=TC.get(u);if(im)return im;
+  im=new Image();TC.set(u,im);if(TC.size>900){const k=TC.keys().next().value,o=TC.get(k);TC.delete(k);if(o&&o.ob)URL.revokeObjectURL(o.src);}
+  im.onload=()=>{TFAIL=0;cb&&cb();};
+  im.onerror=()=>{if(ign&&im.src.indexOf(TIGN)!==0&&!im.dir){im.dir=1;im.src=TIGN+TQ(z,x,y);return;}   // falla casa → directo al IGN
+    TFAIL++;setTimeout(()=>{if(TC.get(u)===im)TC.delete(u);cb&&cb();},1500);};
+  if(!ign){im.src=u;return im;}
+  const k=z+'/'+x+'/'+y,pon=b=>{im.ob=1;im.src=URL.createObjectURL(b);};
+  tGet(k).then(o=>{if(o&&o.b)return pon(o.b);
+    if(!TCASA){im.src=u;return;}       // sin servidor de casa el IGN no deja guardar (CORS): se pide normal
+    fetch(u).then(r=>{if(!r.ok||!/image/.test(r.headers.get('content-type')||''))throw 0;return r.blob();}).then(b=>{pon(b);tPut(k,b);}).catch(()=>{im.dir=1;im.src=TIGN+TQ(z,x,y);});});
+  return im;}
+function tilesDraw(x,P,b,redraw,T){T=T||TILE;const dpr=Math.min(2,window.devicePixelRatio||1),z=Math.max(6,Math.min(18,Math.round(Math.log2(360*b.W*dpr*.9/(256*(b.e-b.w)))))),n=2**z;
   const tx=lo=>Math.floor((lo+180)/360*n),ty=la=>{const r=la*Math.PI/180;return Math.floor((1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n);};
   const lon=(X,m)=>X/m*360-180,lat=(Y,m)=>{const k=Math.PI-2*Math.PI*Y/m;return 180/Math.PI*Math.atan(.5*(Math.exp(k)-Math.exp(-k)));};
   const x0=tx(b.w),x1=tx(b.e),y0=ty(b.n),y1=ty(b.s);if((x1-x0+1)*(y1-y0+1)>70)return false;
@@ -182,7 +211,7 @@ if(typeof NavMap==='function'){const _NM=NavMap;NavMap=function(id,draw,tap){con
   let pend=0;const redraw=()=>{if(pend)return;pend=requestAnimationFrame(()=>{pend=0;M.draw();});};
   M.base=()=>{if(M.wms||TFAIL>6)return base0();clearTimeout(M.t);M.t=setTimeout(()=>M.ovLoad(),250);M.draw();};
   M.draw=()=>{if(cv.clientWidth<10)return;const x=fitCanvas(cv),b=M.box(),P=(la,lo)=>[b.W*(lo-b.w)/(b.e-b.w),b.H*(b.n-la)/(b.n-b.s)];
-    x.fillStyle='#dfe6ec';x.fillRect(0,0,b.W,b.H);let ok=false;
+    x.fillStyle='#dfe6ec';x.fillRect(0,0,b.W,b.H);x.imageSmoothingQuality='high';let ok=false;
     if(!M.wms&&TFAIL<=6){x.globalAlpha=.9;if(M.tileFilter)x.filter=M.tileFilter;ok=tilesDraw(x,P,b,redraw,M.tile);x.filter='none';x.globalAlpha=1;if(ok&&M.overTiles)try{M.overTiles(x,P,b,redraw);}catch(e){}}
     if(!ok&&M.img&&M.ib){const [x0,y0]=P(M.ib.n,M.ib.w),[x1,y1]=P(M.ib.s,M.ib.e);x.globalAlpha=.85;x.drawImage(M.img,x0,y0,x1-x0,y1-y0);x.globalAlpha=1;}
     if(M.ov&&M.ovImg&&M.ovB){const [x0,y0]=P(M.ovB.n,M.ovB.w),[x1,y1]=P(M.ovB.s,M.ovB.e);x.globalAlpha=.8;x.drawImage(M.ovImg,x0,y0,x1-x0,y1-y0);x.globalAlpha=1;}
