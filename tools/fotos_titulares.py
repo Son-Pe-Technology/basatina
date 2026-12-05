@@ -70,9 +70,10 @@ def recorta(src, dst):
 
 def main(base):
     out_dir = os.path.join(os.path.dirname(__file__), "..", "web")   # suelto en web/: la actualización de la app solo baja archivos sueltos
-    fotos = {}
     try: viejo = json.load(open(os.path.join(out_dir, "titulares-fotos.json"), encoding="utf-8"))
     except Exception: viejo = {}
+    # 5 dic. 2026: se SUMAN a las que ya había (antes, los temas que no venían en la carpeta perdían sus fotos)
+    fotos = {k: list(v) for k, v in viejo.get("fotos", {}).items()}
     cred = viejo.get("creditos", {})
     for tema in sorted(os.listdir(base)):
         d = os.path.join(base, tema)
@@ -87,7 +88,8 @@ def main(base):
             vistos.add(h)
             nombre = f"tit-{tema}-{h}.webp"
             recorta(p, os.path.join(out_dir, nombre)); L.append(nombre)
-        if L: fotos[tema] = L; print(tema, len(L))
+        if L:
+            fotos[tema] = sorted(set(fotos.get(tema, [])) | set(L)); print(tema, len(fotos[tema]))
     # las fotos libres (tools/fotos_titulares_libres.py) se conservan: la app solo las usa en temas sin fotos propias
     json.dump({"temas": {k: v for k, v in TEMAS.items()}, "fotos": fotos, "libres": viejo.get("libres", {}), "creditos": cred,
                "_info": "Lo genera tools/fotos_titulares.py. Fotos propias por tema para los titulares."},
