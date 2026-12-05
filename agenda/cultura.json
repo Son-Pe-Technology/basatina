@@ -239,48 +239,6 @@
    "pq": 0
   },
   {
-   "id": "padiadenavarraconciertosfederaciondecorosd20261203",
-   "t": "Conciertos",
-   "cat": "concierto",
-   "f": "2026-12-03",
-   "ff": "",
-   "h": "10:30",
-   "lugar": "Casa Misericordia",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-conciertos-federacion-de-coros-de-navarra",
-   "desc": "Día de Navarra",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "pafestivalderemonte0312202620261203",
-   "t": "03/12/2026",
-   "cat": "otros",
-   "f": "2026-12-03",
-   "ff": "",
-   "h": "19:00",
-   "lugar": "Frontón Labrit",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/festival-de-remonte-03122026",
-   "desc": "Festival de Remonte",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "padiadenavarraconciertocarlosvivesnavarraa20261203",
-   "t": "Concierto - Carlos Vives",
-   "cat": "concierto",
-   "f": "2026-12-03",
-   "ff": "",
-   "h": "20:30",
-   "lugar": "Navarra Arena",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/dia-de-navarra-concierto-carlos-vives-navarra-arena",
-   "desc": "Día de Navarra",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
    "id": "paciclodeconciertoseuskadikoorkestrabaluar20261204",
    "t": "Euskadiko Orkestra - Baluarte",
    "cat": "concierto",
@@ -407,6 +365,20 @@
    "pq": 0
   },
   {
+   "id": "cnbazenbehinipuinakliburutegian20261209",
+   "t": "Bazen behinipuinak liburutegian",
+   "cat": "teatro",
+   "f": "2026-12-09",
+   "ff": "",
+   "h": "",
+   "lugar": "Biblioteca de Navarra. Sala infantil",
+   "pueblo": "Pamplona",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-12-09/cuentacuentos/bazen-behinipuinak-liburutegian",
+   "desc": "Cuentacuentos y taller",
+   "src": "Cultura Navarra",
+   "pq": 2
+  },
+  {
    "id": "paexposicionfiesta19262026ernesthemingwayb20261209",
    "t": "Fiesta (1926-2026), Ernest Hemingway",
    "cat": "expo",
@@ -446,6 +418,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/ciclo-confluencias-encuentro-critica-cinematografica-la-subjetividad-que-crea",
    "desc": "Ciclo Confluencias",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "cnsesgosdegeneroenelartealgunascifrasyalgu20261210",
+   "t": "Sesgos de género en el arte: algunas cifras y algunas historias",
+   "cat": "charla",
+   "f": "2026-12-10",
+   "ff": "",
+   "h": "",
+   "lugar": "Biblioteca de Navarra. Sala Planta 1",
+   "pueblo": "Pamplona",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-12-10/charlas-y-conferencias/sesgos-de-genero-en-el-arte-algunas-cifras-y-algunas-historias",
+   "desc": "Charla",
+   "src": "Cultura Navarra",
    "pq": 0
   },
   {
@@ -530,6 +516,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-el-senor-de-los-anillos-la-sinfonia-baluarte",
    "desc": "Concierto",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "cnalgoenmedio320261212",
+   "t": "Algo en medio",
+   "cat": "otros",
+   "f": "2026-12-12",
+   "ff": "",
+   "h": "",
+   "lugar": "Biblioteca de Navarra. Sala polivalente",
+   "pueblo": "Pamplona",
+   "url": "https://www.culturanavarra.es/es/agenda/2026-12-12/taller/algo-en-medio-3",
+   "desc": "",
+   "src": "Cultura Navarra",
    "pq": 0
   },
   {
@@ -2423,5 +2423,5 @@
    "pq": 0
   }
  ],
- "act": "2026-12-04 06:29"
+ "act": "2026-12-05 14:38"
 }
