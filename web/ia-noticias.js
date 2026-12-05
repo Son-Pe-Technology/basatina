@@ -95,7 +95,7 @@ const IA_CAT={'Deportes':['#0d47a1','#42a5f5'],'Economía':['#1b5e20','#66bb6a']
  'Salud':['#006064','#26c6da'],'Educación':['#e65100','#ffa726'],'Medio ambiente':['#33691e','#9ccc65'],'Navarra':['#b71c1c','#ef5350'],
  'Pamplona':['#b71c1c','#ef5350'],'Sucesos':['#37474f','#78909c'],'El tiempo':['#01579b','#4fc3f7'],'Navarros por el mundo':['#bf360c','#ff8a65']};
 const iaCol=c=>IA_CAT[c]||['#2e6b2a','#7cb342'];
-const iaFoto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id):null;}catch(e){return null;}};
+const iaFoto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id,x.cat):null;}catch(e){return null;}};
 // el texto viene en párrafos separados por una línea en blanco (las antiguas, en un solo bloque)
 const iaParr=t=>String(t||'').split(/\n\s*\n|\n/).map(p=>p.trim()).filter(Boolean);
 let IA_PUB=[];

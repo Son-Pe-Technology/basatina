@@ -31,7 +31,7 @@ const haceT=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))r
 // 4 dic. 2026 (revisión legal): aviso de IA (Reglamento europeo de IA, art. 50.4).
 // 5 dic. 2026 (Pedro): ya no va en cada noticia; una sola línea pequeña al final del bloque, a la vista (ver «inRed»), si alguna la ha publicado la IA sola
 const meta=x=>[x.pueblo,haceT(x.pub)].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
-const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id):null;}catch(e){return null;}};
+const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id,x.cat):null;}catch(e){return null;}};
 
 /* lauburu (decoración de la palabra en euskera) */
 const LAU=(()=>{const arm='<path d="M0 0A5 5 0 0 1 10 0A5 5 0 0 0 20 0A10 10 0 0 0 0 0Z"/>';
