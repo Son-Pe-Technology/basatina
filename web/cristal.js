@@ -21,11 +21,11 @@
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span .bt{display:none!important}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>i{display:none!important}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span{${CRISTAL};right:auto!important;flex:none!important;width:fit-content!important;max-width:calc(100% - 28px)!important;
-  border-radius:99px!important;padding:6px 13px!important;font-size:13px!important;line-height:1.2!important;font-weight:800!important;display:inline-flex!important;align-items:center!important;gap:8px!important}
-body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span::after{content:'›';font-size:17px;line-height:1}
+  border-radius:99px!important;padding:5px 12px!important;font-size:12px!important;line-height:1.2!important;font-weight:800!important;display:inline-flex!important;align-items:center!important;gap:8px!important}
+body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span::after{content:'›';font-size:16px;line-height:1}
 /* 5 dic. 2026 (Pedro): rótulos de la portada más pequeños. OJO: va aquí porque menu-fotos.js ya no se carga.
    «Historia de un Reyno» va en mayúsculas romanas (Cinzel), que abultan más: un punto menos. */
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-size:12px!important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-size:11px!important}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft:active>span{background:rgba(255,255,255,.38)!important}
 /* Inicio: foto de la Cuadrilla */
 .bnaFdBad,.bnaFdBtn{${CRISTAL}}
