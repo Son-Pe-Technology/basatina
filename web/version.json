@@ -1,5 +1,5 @@
 {
- "version": 783,
+ "version": 784,
  "apk": 42,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -337,7 +337,7 @@
   "territorio.js": "fbb4202f86cc78ace2bc43ceeb1db8f98031fea7",
   "tiempo-ahora.js": "b3520c554649c2005efb9cde73127bc38a4edf60",
   "tiempo-detalle.js": "79f284af7d585f5586c14f65e37fa05835e1f4c5",
-  "tiendas.js": "b94d22f0dbd2cff8aa3b817c646e45ac4dfd5bb5",
+  "tiendas.js": "6991128944c881ed83c2cd6a1cfdc59ea93ff221",
   "tit-ambulancia-hospital-c08a7760ffc.webp": "c6090b2bd385ca9de10de9cef81b04bcae3ae255",
   "tit-ambulancia-hospital-cf18ca2992d.webp": "eeb9f255c67aa6146cc4c95e92c5c7aad3c31e8d",
   "tit-balonmano-baloncesto-c7be76ab89d.webp": "04e502d6f394ad18e837e2ccfdf28fd64539c81c",
