@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "f57c31f3e151",
+   "pub": "2026-12-05T23:57Z",
+   "titulo": "Incendio en Pamplona afecta a varios vecinos por inhalación de humo",
+   "texto": "Un fuego en una vivienda de Pamplona movilizó ayer a los servicios de emergencia. El suceso se registró a las 17:13 horas en la planta segunda de un edificio, según informa Pamplona Actual.\n\nLos Bomberos de Cordovilla, la Policía Municipal y una ambulancia de soporte vital básico acudieron al lugar. El incendio generó abundante humo que se propagó por el descansillo y las escaleras, afectando a varias plantas del inmueble.\n\nPersonal sanitario atendió en el domicilio a varios vecinos que presentaban inhalación leve de humo. Ninguno de ellos precisó ser trasladado a un hospital. Los efectivos trabajaron para controlar la situación y evitar que el fuego se extendiera a otras viviendas.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-azpilagana/varias-personas-atendidas-por-inhalacion-de-humo-tras-un-incendio-en-azpilagana/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/atendidas-personas-inhalacion-humo-incendio-vivienda-pamplona-844901-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "ad24ca324dca",
+   "pub": "2026-12-05T23:57Z",
+   "titulo": "Destrozados adornos navideños en el Paseo Anelier de Pamplona",
+   "texto": "Una figura decorativa dorada con forma de regalo fue vandalizada en la madrugada entre el jueves y el viernes en el Paseo Anelier de la Rotxapea, en Pamplona. Los equipos de limpieza retiraron los restos el sábado por la mañana, cuando ya no quedaba nada del elemento.\n\nMikel Armendariz, concejal de Comercio y Turismo del Ayuntamiento de Pamplona, condenó el acto en un mensaje publicado el sábado. «Me indigna y genera rabia» lo sucedido, señaló el edil de Geroa Bai, quien enfatizó que esa decoración representa «esfuerzo e ilusión» de quienes buscan potenciar la actividad comercial y animar la vida en la zona. Armendariz fue rotundo: «No vamos a normalizar estos comportamientos».\n\nEl concejal amplió su postura con un mensaje en euskera en el que expresó la firme condena municipal al vandalismo e hizo un llamamiento a que cuidar el barrio sea responsabilidad de todos.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/destrozo-decoracion-navidena-pamplona-844877-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/destrozan-un-arco-de-decoracion-navidena-en-el-paseo-anelier-de-la-rochapea/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "f0ebc6668f6c",
    "pub": "2026-12-05T16:06Z",
    "titulo": "Policía Foral intensifica vigilancia en carreteras por el puente festivo",
@@ -714,44 +752,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "27d079f19290",
-   "pub": "2026-12-01T21:28Z",
-   "titulo": "Ocho jóvenes pamploneses conocen las instituciones europeas en Bruselas",
-   "texto": "Un grupo de estudiantes de Pamplona participa esta semana en el programa 'Destino Europa: de Pamplona a Bruselas', una iniciativa municipal que ya cumple su sexta edición. Los ocho viajeros, seleccionados entre una veintena de candidatos por sus mejores proyectos, llegaron el lunes a la capital belga y permanecerán allí hasta el viernes. Durante su estancia están visitando la Oficina Permanente de Navarra ante la UE, el Consejo de la Unión Europea y el Comité Europeo de las Regiones, donde presentan sus trabajos. En los próximos días completarán la experiencia con visitas al Parlamento Europeo, el Parlamentarium y la Casa de la Historia Europea, además de reunirse con residentes navarros en Bruselas. El programa, financiado por Erasmus+ de la Comisión Europea, premia a jóvenes de entre 14 y 17 años que participaron en formaciones previas en la Casa de la Juventud durante septiembre y octubre.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/ocho-jovenes-de-pamplona-viajan-a-bruselas-para-conocer-las-instituciones-europeas-con-el-programa-destino-europa/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/ocho-jovenes-visitan-esta-semana-en-bruselas-las-instituciones-europeas-gracias"
-    }
-   ]
-  },
-  {
-   "id": "93af587871bd",
-   "pub": "2026-12-01T19:57Z",
-   "titulo": "Un camión queda atrapado bajo un puente ferroviario en Arazuri y causa retenciones",
-   "texto": "Este martes por la tarde, un vehículo pesado no logró atravesar el puente ferroviario de Arazuri por exceder el límite de altura, bloqueando la NA-30 e impactando directamente en la A-15. La incidencia se localizó en el punto kilométrico 0,9, generando congestión grave en ambas vías, con afectaciones especiales hacia el polígono industrial de Landaben. Patrullas de la Policía Foral, con refuerzo de la Guardia Civil, iniciaron la retirada del camión en marcha atrás hacia Barañáin y mantienen regulación de tráfico en la zona. Se recomienda a los conductores emplear vías alternas hasta la normalización.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/camion-atascado-vias-tren-causa-retenciones-15-na-30-arazuri-844447-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/un-camion-bloqueado-bajo-el-puente-del-tren-en-volkswagen-provoca-graves-retenciones-en-la-na-30-y-la-a-15/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-05T12:11Z"
+ "t": "2026-12-05T23:57Z"
 }
