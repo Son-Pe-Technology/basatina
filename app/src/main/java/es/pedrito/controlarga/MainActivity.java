@@ -483,6 +483,32 @@ public class MainActivity extends Activity {
             RiverWidget.updateAll(MainActivity.this);
         }
 
+        /** 6 dic. 2026: copia de los ajustes de la web fuera del WebView. Si el WebView pierde su memoria
+         *  (localStorage) al actualizar, la web los recupera de aquí y los avisos no se apagan solos. */
+        @JavascriptInterface
+        public String getPref(String k) { return getSharedPreferences("web_copia", MODE_PRIVATE).getString(k, ""); }
+        @JavascriptInterface
+        public void setPref(String k, String v) {
+            if (k == null || k.length() > 40 || (v != null && v.length() > 200000)) return;
+            getSharedPreferences("web_copia", MODE_PRIVATE).edit().putString(k, v == null ? "" : v).apply();
+        }
+        /** ¿Deja Android a BasatiNA mandar notificaciones? (en Android 13+ hace falta el permiso) */
+        @JavascriptInterface
+        public boolean notifOk() {
+            if (android.os.Build.VERSION.SDK_INT >= 33
+                    && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED) return false;
+            android.app.NotificationManager nm = (android.app.NotificationManager) getSystemService(NOTIFICATION_SERVICE);
+            return nm == null || android.os.Build.VERSION.SDK_INT < 24 || nm.areNotificationsEnabled();
+        }
+        /** Abre los ajustes de notificaciones de BasatiNA en Android */
+        @JavascriptInterface
+        public void ajustesNotif() {
+            runOnUiThread(() -> { try {
+                Intent i = new Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, getPackageName());
+                startActivity(i);
+            } catch (Exception e) { try { startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:" + getPackageName()))); } catch (Exception ignored) {} } });
+        }
+
         /** 📲 Avisos push: guarda qué temas quiere el usuario ({"desaparecidos":true,"avisos":false}) y se apunta en Firebase */
         @JavascriptInterface
         public void setPush(final String json) {

@@ -2123,7 +2123,19 @@ setTimeout(()=>showTab('mtiempo'),30);
    ===================================================================== */
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 // ---------- ajustes ----------
-let CFG=Object.assign({tema:'bna',letra:100,avisos:false,qAma:150,qRoj:300,subida:30},LS.get('cfg',{}));
+// 6 dic. 2026: copia de seguridad de los ajustes en la parte nativa (AndroidNet.getPref/setPref, app 6.3).
+// Si al actualizar se ha perdido la memoria del WebView, se recupera de la copia antes de leer nada.
+const BN_COPIA=['cfg','townExtra','bnaAitona','bnaSiUso','bnaFondoRuta','rdFondo2','bnaGpsSat','npCat'];
+(function(){try{const N=window.AndroidNet;if(!N||typeof N.getPref!=='function')return;
+  BN_COPIA.forEach(k=>{if(localStorage.getItem(k)==null){const v=N.getPref(k);if(v)localStorage.setItem(k,v);}});
+  const copia=()=>{try{BN_COPIA.forEach(k=>{const v=localStorage.getItem(k);if(v!=null)N.setPref(k,v);});}catch(e){}};
+  const _s=LS.set;LS.set=function(k,v){_s.call(LS,k,v);if(BN_COPIA.includes(k))try{N.setPref(k,JSON.stringify(v));}catch(e){}};
+  setTimeout(copia,5000);document.addEventListener('visibilitychange',()=>{if(document.hidden)copia();});}catch(e){}})();
+let CFG=Object.assign({tema:'bna',letra:100,avisos:true,qAma:150,qRoj:300,subida:30},LS.get('cfg',{}));
+// 6 dic. 2026: los avisos importantes vienen encendidos (una sola vez para todos; luego cada uno los apaga si quiere):
+// crecidas del río, lluvia cerca, avisos de BasatiNA y personas desaparecidas. El de terremotos ya venía encendido.
+if(!CFG.notif1){CFG.avisos=true;CFG.lluvia=Object.assign({},CFG.lluvia||{},{on:true});
+  CFG.push=Object.assign({},CFG.push||{},{avisos:true,desaparecidos:true});CFG.notif1=1;LS.set('cfg',CFG);}
 if(!CFG.tema2){CFG.tema2=1;CFG.tema='alegre';LS.set('cfg',CFG);}
 if(!CFG.tema3){CFG.tema3=1;CFG.tema='bna';LS.set('cfg',CFG);}   // nuevo diseño BasatiNA por defecto (se puede volver al anterior en Ajustes)
 function cfgApply(){document.body.classList.toggle('letraG',+CFG.letra>=130);document.body.classList.toggle('alegre',CFG.tema==='alegre');document.body.classList.toggle('bna',CFG.tema==='bna');const dark=CFG.tema==='oscuro'||(CFG.tema==='auto'&&!(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches));
@@ -5297,6 +5309,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="setas.js?v=297fd640"></script>
 <script src="cielo-real.js?v=7bfe07c0"></script>
 <script src="modo-aitona.js?v=73156193"></script>
+<script src="notif-aviso.js?v=a5ecd0ff"></script>
 <script src="contador.js?v=08ff1f4e"></script>
 </body>
 </html>
