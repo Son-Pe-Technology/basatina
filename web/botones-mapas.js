@@ -150,7 +150,7 @@ function repasa(){
 let tm=0;['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio'].forEach(k=>{const sb=$(k);if(sb)new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(repasa,40);}).observe(sb,{childList:true,subtree:true});});
 
 /* ---------- 4 · fotos del menú: autor en la esquina; Moverse va cambiando entre sus dos fotos ---------- */
-const MOV=[['foto-menu-mov.webp','Miren I.G.'],['foto-menu-mov2.webp','Archivo']];
+const MOV=[['foto-moverse-tren.webp','Pedrito']];   // 5 dic. 2026: la vía del tren de Pedro (antes alternaban foto-menu-mov.webp de Miren y foto-menu-mov2.webp)
 const mv=MOV[Math.floor(Math.random()*MOV.length)];
 // url() no admite var(): se pone la regla con la foto que toca
 const cssMv=document.createElement('style');cssMv.textContent=`html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Moverse"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('${mv[0]}') !important}`;document.head.appendChild(cssMv);
