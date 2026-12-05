@@ -75,18 +75,6 @@
 "cat": "expo",
 "pq": 0
 },
-"padiadenavarraconciertosfederaciondecorosd20261203": {
-"cat": "concierto",
-"pq": 0
-},
-"pafestivalderemonte0312202620261203": {
-"cat": "otros",
-"pq": 0
-},
-"padiadenavarraconciertocarlosvivesnavarraa20261203": {
-"cat": "concierto",
-"pq": 0
-},
 "paciclodeconciertoseuskadikoorkestrabaluar20261204": {
 "cat": "concierto",
 "pq": 0
@@ -669,6 +657,18 @@
 },
 "cngretaalfaro20270118": {
 "cat": "expo",
+"pq": 0
+},
+"cnbazenbehinipuinakliburutegian20261209": {
+"cat": "teatro",
+"pq": 2
+},
+"cnsesgosdegeneroenelartealgunascifrasyalgu20261210": {
+"cat": "charla",
+"pq": 0
+},
+"cnalgoenmedio320261212": {
+"cat": "otros",
 "pq": 0
 }
 }
