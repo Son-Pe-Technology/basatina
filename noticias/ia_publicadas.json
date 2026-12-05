@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "afcc10163e1f",
+   "pub": "2026-12-05T08:20Z",
+   "titulo": "Muxunav, empresa navarra de tecnología, opera en más de 26 países",
+   "texto": "Muxunav, fundada en 2013 en Noáin por Antonio Torres, desarrolla soluciones tecnológicas para máquinas vending y sistemas de cobro en espacios sin personal, como lavanderías y aparcamientos. La compañía ha expandido su presencia a más de veintiséis países, principalmente europeos. Recientemente, Torres ha impulsado una alianza con Multiverse Computing para crear agentes de voz inteligentes destinados a sus sistemas de pago.",
+   "pueblo": "Noáin",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/del-piano-y-el-kung-fu-a-conquistar-mas-de-26-paises-con-tecnologia-navarra/"
+    }
+   ]
+  },
+  {
    "id": "05263c644455",
    "pub": "2026-12-05T08:20Z",
    "titulo": "Ciclista atropellado en la PA-30 en Huarte trasladado al HUN",
@@ -725,29 +739,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/nuevo-procedimiento-adjudicacion-56-viviendas-protegidas-compra-alquiler-844417-15.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "33ab291955ac",
-   "pub": "2026-12-01T16:56Z",
-   "titulo": "Un incendio obliga a desalojar a una veintena de personas en Etxabakoitz",
-   "texto": "Se registró este martes alrededor del mediodía en la antigua ikastola Jaso del barrio pamplonés de Etxabakoitz. Como medida preventiva, fueron desalojadas aproximadamente veinte personas que ocupaban el inmueble y sus alrededores. Varias dotaciones de Bomberos trabajan en la extinción del fuego, mientras que la Policía Municipal y la Policía Foral controlan la seguridad, han acordonado la zona y gestionan el tráfico. Las autoridades piden a los vecinos que no se acerquen para no dificultar el trabajo de los servicios de emergencia.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/desalojadas-20-personas-nuevo-incendio-mediodia-antigua-ikastola-jaso-echavacoiz-844411-16.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-evacuada-veintena-personas-incendio-antigua-ikastola-ocupada-etxabakoitz-20261201134419.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/un-incendio-obliga-a-evacuar-al-menos-a-veinte-personas-en-el-inmueble-ocupado-de-la-antigua-ikastola-jaso-en-etxabakoitz/"
     }
    ],
    "auto": true
