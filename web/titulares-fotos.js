@@ -18,12 +18,20 @@ async function carga(){if(TF)return TF;
   const lee=u=>new Promise((ok,ko)=>{try{const x=new XMLHttpRequest();x.open('GET',u+(location.protocol==='file:'?'':'?t='+Date.now()),true);
     x.onload=()=>{try{if(x.status&&x.status!==200)return ko(new Error(x.status));ok(JSON.parse(x.responseText));}catch(e){ko(e);}};x.onerror=()=>ko(new Error('xhr'));x.send();}catch(e){ko(e);}});
   try{TF=await lee('titulares-fotos.json');}catch(e){try{TF=await fetch('titulares-fotos.json',{cache:'no-cache'}).then(r=>r.json());}catch(e2){TF={temas:{},fotos:{}};}}
-  TF.claves=Object.entries(TF.temas||{}).map(([k,L])=>[k,L.map(w=>{const n=N(w);return w.startsWith(' ')||w.endsWith(' ')?n:n.trim();})]);
+  // 5 dic. 2026: las palabras con espacios alrededor (« arde », « liga », « bar ») nunca encajaban: N() dejaba dos espacios
+  TF.claves=Object.entries(TF.temas||{}).map(([k,L])=>[k,L.map(w=>{const n=N(w).trim();return w.startsWith(' ')||w.endsWith(' ')?' '+n+' ':n;})]);
   return TF;}
 const hash=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h;};
-function tema(t){const n=N(t);for(const [k,L] of TF.claves)if(L.some(w=>w&&n.includes(w)))return k;return null;}
+/* 5 dic. 2026: (1) las palabras se buscan al PRINCIPIO de palabra: «Muxunav» ya no es «unav» (Universidad de Navarra);
+   (2) si la noticia es un suceso (cat), primero se miran los temas de sucesos: un ciclista atropellado es carretera,
+   no carrera ciclista; unas «plantas» de cannabis son policía, no una planta industrial. */
+const SUCESOS=['bomberos-incendio','rescate-monte','carretera','policia','ambulancia-hospital'];
+const encaja=(n,L)=>L.some(w=>w&&(w.startsWith(' ')?n.includes(w):n.includes(' '+w)));
+function tema(t,cat){const n=N(t);
+  if(cat==='Sucesos')for(const k of SUCESOS){const c=TF.claves.find(x=>x[0]===k);if(c&&encaja(n,c[1]))return k;}   // en el orden de SUCESOS
+  for(const [k,L] of TF.claves)if(encaja(n,L))return k;return null;}
 /* 26 nov. 2026: si el tema aún no tiene fotos propias, se usa una LIBRE de Wikimedia Commons (tools/fotos_titulares_libres.py) */
-window.tfFoto=function(titulo,url){if(!TF)return null;const k=tema(titulo);if(!k)return null;
+window.tfFoto=function(titulo,url,cat){if(!TF)return null;const k=tema(titulo,cat);if(!k)return null;
   let F=TF.fotos&&TF.fotos[k];if(!F||!F.length)F=TF.libres&&TF.libres[k];if(!F||!F.length)return null;return F[hash(url||titulo)%F.length];};
 /* crédito de una foto libre («Foto: autor · licencia»); las propias no llevan */
 window.tfCred=function(f){const c=TF&&TF.creditos&&TF.creditos[f];if(!c||!c.a)return null;
