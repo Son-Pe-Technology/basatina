@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "05263c644455",
+   "pub": "2026-12-05T08:20Z",
+   "titulo": "Ciclista atropellado en la PA-30 en Huarte trasladado al HUN",
+   "texto": "Un ciclista ha sido atropellado este viernes en la PA-30 a la altura de Huarte, en torno a las 15:16 horas. Según la Policía Foral, sufrió policontusiones y fue trasladado al Hospital Universitario de Navarra con pronóstico reservado. En el lugar intervinieron una ambulancia de soporte vital básico y agentes de la Policía Foral.",
+   "pueblo": "Huarte",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-huarte/un-ciclista-de-68-anos-evacuado-al-hun-tras-sufrir-un-atropello-en-la-pa-30-a-su-paso-por-huarte/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-herido-ciclista-68-anos-atropellado-huarte-20261204184315.html"
+    }
+   ]
+  },
+  {
    "id": "56c4cae80756",
    "pub": "2026-12-05T08:19Z",
    "titulo": "Desmantelado un taller clandestino de drogas en Tudela con 159 plantas",
@@ -730,25 +748,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/un-incendio-obliga-a-evacuar-al-menos-a-veinte-personas-en-el-inmueble-ocupado-de-la-antigua-ikastola-jaso-en-etxabakoitz/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "c0095a842cab",
-   "pub": "2026-12-01T16:56Z",
-   "titulo": "Pamplona convoca una plaza de médico especialista en Medicina del Trabajo",
-   "texto": "El Ayuntamiento de Pamplona ha aprobado una oposición para cubrir una plaza de médico especialista en Medicina del Trabajo de nivel A. Los aspirantes deben ser ciudadanos de la Unión Europea y poseer el título de especialista en esta materia. Las solicitudes se presentarán en la Sede Electrónica municipal en un plazo de veinte días desde la publicación en el Boletín Oficial de Navarra, con una tasa de 26 euros. La prueba selectiva, prevista a partir de febrero de 2027, incluye un examen psicotécnico y la resolución de casos clínicos prácticos, ambos puntuados sobre 50 puntos con una puntuación mínima de 25 para no quedar eliminado.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-convoca-una-plaza-de-medico-especialista-en-medicina-del-trabajo-con-oposicion-desde-febrero/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-convoca-una-plaza-de-medicoa-especialista-de"
     }
    ],
    "auto": true
