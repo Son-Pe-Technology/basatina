@@ -1,4 +1,4 @@
-Supermercados: 256 · Mercados: 11 · Parques infantiles: 738
+Supermercados: 256 · Mercados: 11 · Parques infantiles: 744
 
 Marcas más repetidas:
     41  Eroski
