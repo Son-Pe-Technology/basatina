@@ -71,6 +71,8 @@ const st=document.createElement('style');st.textContent=`
 #inNw .inR .inK{font-size:11.5px;font-weight:900;color:var(--c1)}
 #inNw .inR b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:800;line-height:1.25;color:#1d1d1d;margin-top:1px}
 #inNw .inR small{display:block;font-size:12px;color:#5b6660;margin-top:2px}
+#inNw .inR{transition:box-shadow .5s,background .5s}
+#inNw .inR.inOn{background:#f3f8f4;box-shadow:0 0 0 2px var(--c1) inset}
 #inNw .inL:active,#inNw .inR:active{transform:scale(.985);transition:transform .12s}
 #t-noticias .iaN.inVer{animation:inVer 2.2s ease}
 @keyframes inPul{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.6);opacity:0}}
@@ -140,20 +142,33 @@ function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if
   const rz=$('rzTk'),hy=$('iaHoy'),tras=rz&&rz.parentNode===now?rz:hy&&hy.parentNode===now?hy:null;
   if(tras){if(tras.nextElementSibling!==el)tras.after(el);}else if(now.firstElementChild!==el)now.prepend(el);
   return el;}
-function pinta(){const el=sitio();if(!el)return;const L=lista();
-  if(!L.length){el.style.display='none';return;}el.style.display='';
-  LI=LI%L.length;const x=L[LI],c=col(x.cat),f=foto(x),otras=L.filter((y,i)=>i!==LI);
-  el.innerHTML=`<div class="inH"><span class="inPulso"></span><b><span>Últimas noticias</span></b><small><span>de BasatiNA</span></small><button class="inTodas"><span>Ver todas</span> ›</button></div>
-   <article class="inL" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
+/* 5 dic. 2026 (Pedro): al pasar de noticia parpadeaba también la lista de abajo, porque se volvía a pintar entera.
+   Ahora la lista (las noticias 2 a 8) se pinta una sola vez y se queda quieta; al rotar solo cambia la grande de arriba,
+   y en la lista se resalta la que está saliendo en grande. La lista solo se vuelve a pintar si llegan noticias nuevas. */
+function grande(x,n){const c=col(x.cat),f=foto(x);
+  return `<article class="inL" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="inF${f?'':' sin'}"><i${f?` style="background-image:url('${X(f)}')"`:''}></i>
      <div class="inTx"><span class="inChip"><span>${X(x.cat||'Navarra')}</span></span><div class="inT">${X(x.titulo)}</div><div class="inM">${meta(x)}</div></div></div>
-    <div class="inX"><span>${X(x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${L.length>1?'<div class="inBar"><i></i></div>':''}</article>
-   <div class="inLs">${otras.map((y,i)=>{const k=col(y.cat),g=foto(y);
+    <div class="inX"><span>${X(x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${n>1?'<div class="inBar"><i></i></div>':''}</article>`;}
+function pinta(){const el=sitio();if(!el)return;const L=lista();
+  if(!L.length){el.style.display='none';return;}el.style.display='';
+  LI=LI%L.length;const x=L[LI],sig=L.map(y=>y.id).join('|');
+  if(el.dataset.sig===sig&&el.querySelector('.inLs')&&el.querySelector('.inL')){
+    // solo la grande: la lista no se toca
+    el.querySelector('.inL').outerHTML=grande(x,L.length);
+  }else{
+    el.dataset.sig=sig;
+    el.innerHTML=`<div class="inH"><span class="inPulso"></span><b><span>Últimas noticias</span></b><small><span>de BasatiNA</span></small><button class="inTodas"><span>Ver todas</span> ›</button></div>
+   ${grande(x,L.length)}
+   <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
       <span class="inMin"${g?` style="background-image:url('${X(g)}')"`:''}>${g?'':X((y.cat||'N')[0])}</span>
       <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`;
-  el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
-  el.querySelectorAll('[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
+    el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
+    el.querySelectorAll('.inR[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
+  }
+  const g=el.querySelector('.inL');if(g)g.onclick=()=>abre(g.dataset.id);
+  el.querySelectorAll('.inR').forEach(n=>n.classList.toggle('inOn',n.dataset.id===x.id));
   clearTimeout(TM);if(L.length>1)TM=setTimeout(()=>{if(enInicio()){LI=(LI+1)%L.length;pinta();}else TM=setTimeout(pinta,4000);},10000);}
 const enInicio=()=>!document.hidden&&(typeof BNTAB==='undefined'||BNTAB==='mtiempo');
 /* al tocar: abre Noticias y despliega esa noticia */

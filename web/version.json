@@ -1,5 +1,5 @@
 {
- "version": 789,
+ "version": 790,
  "apk": 42,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -247,11 +247,11 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "88c9b6780880d859237b35b106fb7baa692c4c7e",
   "idiomas.js": "aa46959de02c1de05e49477b8532a51d520bf16f",
-  "index.html": "53a55c86ba1ce1f41052b75ca72c54e8a312b6b1",
+  "index.html": "fa6588325c27da2bd5c5779e1c4b699ada75ae10",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
-  "inicio-vivo.js": "982c87d2c3d6e697fb3d0b4982742b9f97767218",
+  "inicio-vivo.js": "5ef8e5aa87d94a45e19e8ed90e933b1a3a82461d",
   "jspdf.min.js": "d93ad20f62817f83e2f98822b1701a3024b55f3b",
   "juego-fijo.js": "5cd1df00d4ff6c20b12c406a27ff0fe3c00a04f9",
   "juegos-peques.js": "a45041ea448b86f9e6f20a0cddf373766b0887ee",
