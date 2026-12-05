@@ -39,7 +39,7 @@ const st=document.createElement('style');st.textContent=`
 #iaPub .iaX{font-size:14.5px;line-height:1.45;margin-top:6px;color:#2a302c;display:none;white-space:pre-line}
 #iaPub .iaS{display:none}
 #iaPub .iaN.abierta .iaX,#iaPub .iaN.abierta .iaS{display:block}
-#iaPub .iaS{font-size:12.5px;color:#5b6660;margin-top:6px}#iaPub .iaIA{font-weight:700}#iaPub .iaS a{color:#3d7031;font-weight:700;cursor:pointer}
+#iaPub .iaS{font-size:12.5px;color:#5b6660;margin-top:6px}#iaPub .iaRed{font-size:11px;color:#8a938d;margin-top:4px;font-style:italic}#iaPub .iaIA{font-weight:700}#iaPub .iaS a{color:#3d7031;font-weight:700;cursor:pointer}
 #iaPub .iaPie{font-size:11.5px;color:#7b857f;margin-top:8px}
 #iaAdm .iaB{border:1px solid #e3e8e1;border-radius:14px;padding:10px;margin-top:10px;background:#fff}
 #iaAdm .iaB.duda{border-color:#f0b429;background:#fffaf0}
@@ -58,8 +58,11 @@ const st=document.createElement('style');st.textContent=`
 document.head.appendChild(st);
 
 /* ---------- 1 y 2 · en Noticias ---------- */
-/* 4 dic. 2026 (revisión legal): cada noticia dice si es «Redactada con IA» (publicada sola, x.auto) o «con ayuda de IA y
-   revisada por el equipo». Lo pide el art. 50.4 del Reglamento europeo de IA para textos de interés público. No quitarlo. */
+/* 4 dic. 2026 (revisión legal): cada noticia dice quién la ha redactado. Lo pide el art. 50.4 del Reglamento europeo de IA
+   para textos de interés público publicados sin revisión humana. No quitarlo.
+   5 dic. 2026 (Pedro): más discreto, en pequeño al final de la noticia, a la vista al abrirla (no escondido tras otro toque):
+   publicada sola por la IA (x.auto) → «Redacción: IA de BasatiNA, contrastada con varios medios»;
+   revisada por el equipo → «Redacción: equipo de BasatiNA» (con revisión humana y responsabilidad editorial no hace falta decir IA). */
 function sitio(){const sec=$('t-noticias'),nc=$('nwC');if(!sec||!nc)return null;const ref=nc.closest('.card')||sec.querySelector('.card');
   if(!$('iaPub')){ref.insertAdjacentHTML('beforebegin','<div class="card" id="iaPub" style="display:none"></div><div class="card tech" id="iaAdm"><b>🤖 Borradores de la IA</b><div class="note">Cargando…</div></div>');}
   return true;}
@@ -71,7 +74,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
   pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>`<div class="iaN" data-id="${X(x.id)}"><div class="iaM">${X([x.pueblo,x.cat].filter(Boolean).join(' · '))}${x.pub?' · '+X(cuando(x.pub)):''}</div>
     <div class="iaT"><span>${X(x.titulo)}</span><i>▸</i></div><div class="iaX">${X(x.texto)}</div>
-    <div class="iaS"><span class="iaIA">${x.auto?'🤖 Redactada con IA':'🤖 Redactada con ayuda de IA y revisada por el equipo'}</span> · Según ${(x.fuentes||[]).filter((f,i,a)=>a.findIndex(y=>y.f===f.f)===i).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}</a>`).join(', ')}</div>
+    <div class="iaS">Según ${(x.fuentes||[]).filter((f,i,a)=>a.findIndex(y=>y.f===f.f)===i).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}</a>`).join(', ')}<div class="iaRed">Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div></div>
     ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${x.auto?'Publicada sola por la IA':'Publicada a mano'}</span><button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`).join('')+
     `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios. Cada una indica si la ha revisado una persona del equipo antes de publicarse. Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
   pub.querySelectorAll('.iaT,.iaX').forEach(e=>e.onclick=()=>e.closest('.iaN').classList.toggle('abierta'));
