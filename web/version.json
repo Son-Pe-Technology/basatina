@@ -1,5 +1,5 @@
 {
- "version": 812,
+ "version": 813,
  "apk": 43,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -22,7 +22,7 @@
   "btt-plus.js": "8f2d7031369d384c643833ba6342fcabae83276d",
   "c12.jpg": "ac3fa4c4bc823c0b64c7c69990cf891eb00e6319",
   "c14.jpg": "00f5a26af1b6c701d5ffd8b64b9832f8c3b3fe03",
-  "cabeceras-fotos.js": "43e51f0d350844716ac3768e72be63dc134c6c8f",
+  "cabeceras-fotos.js": "2e1a9087bb52fff52e02baddf9a8251469d14112",
   "caza.js": "b3e1118f68338647c8ef2068f9a92c5c2545774f",
   "chinchon.js": "b45c8fb64fd79aa3e3993f1dc4e6ade151490161",
   "cielo-real.js": "7bfe07c0f735411dd22a736148d9e9108e152e8e",
@@ -109,7 +109,7 @@
   "foto-cab2-noticias.webp": "63caa1135d9209579db59f5e5232a15079f05b26",
   "foto-cab2-patrimonio.webp": "b9b534251c13f9b81f4040d018da5c5b4efe569f",
   "foto-cab2-pedalea.webp": "b08a68dc93795f3a7f8d4e75a0f74e4abb636902",
-  "foto-cab2-peques.webp": "0c2b2668ec591963f002658db7e37a27491d5050",
+  "foto-cab2-peques.webp": "a17d9f1d2d86cfb363d1d9b93da4933d76e94275",
   "foto-cab2-picnic.webp": "ff79a41b1730c0357f032d7aa33029715277ff1e",
   "foto-cab2-prev.webp": "775dca4ca4d5402bf3137648b568a0663f27164e",
   "foto-cab2-pueblos.webp": "457b5976a2502c2edd56b133075ea511e8b5da89",
@@ -247,7 +247,7 @@
   "horas-mapa.js": "6a2e11918a4dc48eaddba3730b031539d24b9731",
   "ia-noticias.js": "106932d952cd3cd6492f64feed99db2737ded376",
   "idiomas.js": "aa46959de02c1de05e49477b8532a51d520bf16f",
-  "index.html": "0f9f03b1f6bb96f1f0c7bb1883271316ae53d7ca",
+  "index.html": "64e736aadb05f411bbafb14d4242b6ffe811db13",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
