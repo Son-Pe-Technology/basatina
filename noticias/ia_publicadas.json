@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "f0ebc6668f6c",
+   "pub": "2026-12-05T16:06Z",
+   "titulo": "Policía Foral intensifica vigilancia en carreteras por el puente festivo",
+   "texto": "La Policía Foral ha puesto en marcha este fin de semana un operativo reforzado en todas las carreteras navarras para controlar los desplazamientos que genera el puente festivo. Según el cuerpo de seguridad, el dispositivo incluirá patrullas extra tanto en la salida como en el regreso de los viajeros, con especial atención a las principales infraestructuras viarias y a las carreteras que conducen a pueblos con eventos o celebraciones.\n\nEl Área de Tráfico y Seguridad Vial vigilará la AP-15, A-12, A-21, A-15 y N-121-A, además de las vías de menor categoría. Los agentes utilizarán radares —tanto móviles como fijos— para detectar infracciones de velocidad en cualquier momento, y realizarán controles de consumo de alcohol y drogas de manera aleatoria en toda la zona.\n\nLa Policía Foral aprovecha la ocasión para repasar las medidas de seguridad básicas. Recomienda revisar el estado de neumáticos, frenos, iluminación y niveles de fluidos antes de viajar, así como consultar el tráfico y la meteorología para elegir la mejor hora de salida. También insiste en mantener distancia suficiente entre vehículos, cumplir los límites permitidos y abrochar el cinturón en todo momento, especialmente en el caso de menores con sistemas de retención homologados.\n\nSobre el consumo de alcohol, el cuerpo recalca que la única cifra segura tras el volante es cero. Además, pide evitar distracciones con el teléfono móvil y hacer pausas de descanso cada dos horas o cada 200 kilómetros. La Policía Foral solicita la colaboración de todos los usuarios de la vía para que el puente transcurra sin incidentes.",
+   "pueblo": "Navarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-intensifica-los-controles-de-velocidad-alcohol-y-drogas-en-las-carreteras-navarras-durante-el-puente-de-la-constitucion-y-la-inmaculada/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-foral-activa-dispositivo-especial-vigilancia-carretera-puente-festivo-20261205091558.html"
+    }
+   ]
+  },
+  {
    "id": "207fb71890a5",
    "pub": "2026-12-05T12:11Z",
    "titulo": "Detenido en Cendea de Galar tras huir en coche y esconderse",
@@ -733,20 +751,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "974ffd7e7c17",
-   "pub": "2026-12-01T17:52Z",
-   "titulo": "Youssef Khoui gana el premio Navarra de Colores 2026 por su labor en convivencia",
-   "texto": "El Departamento de Vivienda, Juventud y Políticas Migratorias del Gobierno de Navarra ha reconocido a Youssef Khoui Nakhil con el galardón Navarra de Colores 2026, que se entregará el 18 de diciembre en el Palacio de Navarra coincidiendo con el Día Internacional de las Personas Migrantes. Khoui Nakhil llegó a Berriozar hace 38 años desde Marruecos y ha dedicado décadas a trabajar con menores y jóvenes a través del deporte, además de acompañar a recién llegados en su integración. Es cofundador de la ONG SOS Racismo desde finales de los noventa. El jurado también ha otorgado sendos accésits a María Fernanda Barrantes y Aiwei Huang Huang, una mención especial al Consorcio África Imprescindible Navarra y tres reconocimientos adicionales a asociaciones y personas por su contribución a la convivencia intercultural.",
-   "pueblo": "Berriozar",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/youssef-khoui-nakhil-premio-navarra-de-colores-2026-al-final-cabemos-todos-podemos-convivir-todos/"
-    }
-   ]
   }
  ],
  "t": "2026-12-05T12:11Z"
