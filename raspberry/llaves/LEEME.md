@@ -13,7 +13,7 @@ piden no repartirla. Con el llavero, **el servidor de casa pone la clave** y el 
 ## Instalarlo en el mini PC HP (una sola vez)
 Paso a paso en el mensaje de Claude del 4 dic. 2026. Resumen:
 1. Copiar `llaves.py` a `/opt/basatina/llaves/`.
-2. Crear el grupo `basatina-llaves` y el fichero `/etc/basatina/llaves.env` (permisos 640, root:basatina-llaves).
+2. Crear el grupo y el usuario `basatina-llaves` (`sudo groupadd --system basatina-llaves` y `sudo useradd --system --no-create-home --shell /usr/sbin/nologin -g basatina-llaves basatina-llaves`) y el fichero `/etc/basatina/llaves.env` (permisos 640, root:basatina-llaves).
 3. Instalar `basatina-llaves.service` en `/etc/systemd/system/` y arrancarlo.
 4. Publicarlo en Funnel con `--set-path /llaves`.
 5. Comprobar `<rutas_casa>/llaves/salud` → `ok aemet,tomtom,plantnet,ors`.
