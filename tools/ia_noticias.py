@@ -48,7 +48,9 @@ MAX_AUTO = int(os.environ.get("IA_MAX_AUTO", "6"))          # pasadas de arreglo
 # incendios, rescates…) se pueden publicar solos SI van anónimos: sin nombres de particulares, sin edades, sin
 # nacionalidad u origen, sin calle exacta ni matrículas. Lo GRAVE va SIEMPRE a revisión a mano.
 # GRAVES: muertes, suicidios, delitos sexuales, menores, armas y violencia machista/de género (cuando es un caso).
-GRAVES = re.compile(r"\b(fallec|muere|muri|muert|cadaver|suicid|homicid|asesin|violaci|violad|sexual|abus|pederast|"
+# 5 dic. 2026: «abus» saltaba con «procedimientos que eviten abusos» (Medalla de Oro de Innerarity). Ahora solo
+# cuentan los abusos contra alguien (sexuales, a menores, «abusó de una…»), no el sustantivo en general.
+GRAVES = re.compile(r"\b(fallec|muere|muri|muert|cadaver|suicid|homicid|asesin|violaci|violad|sexual|abuso[s]? (sexual|de menor)|abuso[s]? a menor|abuso[s]? infantil|abuso[s]? contra|abuso[s]? de un|abuso[s]? de una|abuso[s]? a un|abuso[s]? a una|abuso[s]? a su|abuso de su|abusaba|abuso o |pederast|"
                     r"apunal|acuchill|arma blanca|arma de fuego|dispar|secuestr|maltrat)", re.I)
 # menores: solo cuenta si además es un suceso («la Virgen con el Niño» no es un suceso)
 # (se mira con mayúsculas y tildes: «Niño» con mayúscula es el Niño Jesús de una talla, no un niño)
