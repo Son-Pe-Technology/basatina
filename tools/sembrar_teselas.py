@@ -7,6 +7,7 @@ en su caché del disco grande y, cuando un móvil la pida, sale de casa al momen
 Uso:
     python3 sembrar_teselas.py                 # niveles 6 a 16 (unas 150.000 teselas, ~3 GB, una noche)
     python3 sembrar_teselas.py --hasta 15      # menos detalle, mucho más rápido (~40.000)
+    python3 sembrar_teselas.py --capa topo     # el topográfico 1:25.000 de las rutas
     python3 sembrar_teselas.py --capa pnoa     # la foto aérea en vez del mapa
 
 Va despacio a propósito (4 a la vez, con pausas) para no cargar al IGN. Se puede cortar con Ctrl+C y volver
@@ -20,6 +21,8 @@ ERR = []
 NAVARRA = dict(w=-2.52, e=-0.72, s=41.90, n=43.32)
 CAPAS = {
     'base': '/wmts/ign-base?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=IGNBaseTodo&STYLE=default'
+            '&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/jpeg',
+    'topo': '/wmts/mapa-raster?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=MTN&STYLE=default'
             '&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/jpeg',
     'pnoa': '/wmts/pnoa-ma?service=WMTS&request=GetTile&version=1.0.0&format=image/jpeg&layer=OI.OrthoimageCoverage'
             '&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}',
