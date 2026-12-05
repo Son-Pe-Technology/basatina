@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "207fb71890a5",
+   "pub": "2026-12-05T12:11Z",
+   "titulo": "Detenido en Cendea de Galar tras huir en coche y esconderse",
+   "texto": "La Policía Foral ha detenido este sábado a un presunto fugitivo sobre el que recaía una orden judicial de ingreso penitenciario. El operativo se desarrolló en la Cendea de Galar, donde efectivos localizaron al buscado oculto en una vivienda tras una secuencia de huida y regreso al inmueble inicial.\n\nSegún informa la Policía Foral, todo comenzó con un dispositivo de vigilancia coordinado por agentes encubiertos y patrullas uniformadas de la Comisaría de Pamplona. Cuando el individuo abandonó la casa, temiendo estar siendo observado, se marchó a bordo de un vehículo. Los agentes le hicieron señales para detener la marcha, que fueron ignoradas. Minutos después regresó al domicilio y se atrincheró en su interior.\n\nAnte esa situación, se desplegó un operativo de mayor envergadura. Efectivos especializados del Grupo de Intervenciones Especiales, negociadores y del Grupo Operativo de Intervención acordonaron el perímetro. Con permiso del propietario, accedieron a la vivienda y hallaron al prófugo escondido, donde fue aprehendido sin incidentes.\n\nEl detenido acumula 26 antecedentes policiales y judiciales. La Policía Foral señala que incluyen infracciones viales, delitos contra personas, problemas en el ámbito doméstico, robos, delitos relacionados con drogas y desorden público, además de atentado y resistencia a la autoridad. Destaca su historial de fugas reiteradas en las que puso en peligro a terceros y comportamientos violentos contra agentes. Se sospechaba que portaba armas. Fue puesto a disposición de la autoridad judicial con atestado policial.",
+   "pueblo": "Cendea de Galar",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/detenida-persona-alta-peligrosidad-multiples-antecedentes-localidad-comarca-pamplona-844854-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-detenido-cendea-galar-hombre-multiples-antecedentes-requisitoria-ingreso-prision-20261205120717.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/detenido-en-la-cendea-de-galar-un-hombre-de-37-anos-con-orden-de-ingreso-en-prision-tras-huir-en-coche-y-ocultarse-en-una-vivienda/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "98d747f0fddd",
+   "pub": "2026-12-05T12:11Z",
+   "titulo": "Osasuna afronta una semana decisiva con Copa y Liga en apenas tres días",
+   "texto": "Osasuna se prepara para una semana de máxima exigencia. El equipo navarro, dirigido por Jagoba Arrasate, debe jugar dos encuentros en apenas tres días: la segunda ronda de la Copa del Rey contra el Amorebieta el próximo jueves 3 de diciembre, y la decimoquinta jornada de LaLiga frente al Elche el domingo 6 de diciembre a las 14:00 en El Sadar. Dos citas con objetivos y características muy distintas que medirán la capacidad del conjunto para mantener su rendimiento.\n\nEl último partido del equipo fue hace una semana, cuando empató 1-1 en Mestalla frente al Valencia. Rubén García puso por delante a los rojillos, aunque Hugo Duro logró el empate. Osasuna creía haber marcado un segundo tanto con Osambela en el tramo final, pero el VAR anuló el gol por una infracción previa. Arrasate valoró como justo el resultado y subrayó lo positivo de sumar puntos fuera del hogar.\n\nLa Copa del Rey llevará a Osasuna al campo municipal de Urritxe para enfrentarse al Amorebieta, un equipo de categoría inferior que afronta la eliminatoria sin la presión habitual de los conjuntos de Primera División. Esta competición de partido único obligará a Arrasate a encontrar un equilibrio delicado: mantener la estructura del equipo pero permitir rotaciones que descansen a los futbolistas más utilizados. Cualquier cambio deberá preservar la intensidad colectiva.\n\nTras resolver la Copa, Osasuna recibirá al Elche en un partido de liga crucial para seguir consolidando su posición. El regreso a El Sadar será una oportunidad para aprovechar el empuje de su afición. El equipo navarro llega a esta cita tras vencer al Málaga hace dos semanas gracias a un tanto de Ante Budimir. Para avanzar en la clasificación, el equipo deberá reforzar su defensa, mejorar el juego en transiciones y ser más preciso en las áreas.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/05/buen-horario-real-sociedad-osasuna-medio-vacaciones-navidenas-844847-32.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-afronta-una-semana-clave-entre-la-copa-y-laliga-para-encontrar-la-regularidad/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "9e2d6c49ee26",
    "pub": "2026-12-05T09:00Z",
    "titulo": "Osasuna gestiona su tienda en El Sadar con productos propios",
@@ -705,44 +747,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/youssef-khoui-nakhil-premio-navarra-de-colores-2026-al-final-cabemos-todos-podemos-convivir-todos/"
     }
    ]
-  },
-  {
-   "id": "39b019780b5b",
-   "pub": "2026-12-01T17:52Z",
-   "titulo": "El Supremo condena a un rapero por amenazas a la Policía Municipal",
-   "texto": "La Sala Penal del Tribunal Supremo ha impuesto una sanción económica de 4.500 euros a un rapero tras difundir en YouTube una canción con contenido amenazante dirigido contra agentes de la Policía Municipal de Pamplona. La letra, publicada en junio de 2020, incluía expresiones violentas repetidas y referencias a localizar a destinatarios e instrumentos de agresión. El alto tribunal ha anulado los dos años y un mes de prisión que decretó el Juzgado de lo Penal número 3 de Pamplona, pero mantiene la prohibición de usar YouTube durante tres años. Los magistrados consideran que la libertad de expresión no protege amenazas dirigidas contra un cuerpo policial específico ni las dirigidas a familiares de sus integrantes.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-supremo-cambia-pena-prision-multa-4500-euros-rapero-amenazas-policia-municipal-pamplona-20261201133621.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-supremo-cambia-la-carcel-por-una-multa-de-4500-euros-a-un-rapero-por-amenazar-a-la-policia-municipal-de-pamplona/"
-    }
-   ]
-  },
-  {
-   "id": "530256042a65",
-   "pub": "2026-12-01T16:56Z",
-   "titulo": "Navarra amplía a 11 millones las subvenciones para coches eléctricos",
-   "texto": "El Gobierno foral ha presentado un nuevo programa de incentivos para la compra de vehículos eléctricos e instalación de puntos de recarga con presupuesto más que duplicado. Las ayudas, vigentes retroactivamente desde el 1 de noviembre, buscan beneficiar a unos 2.000 navarros. El programa incluye agilización administrativa con plazo medio de 35 días para el abono. Los incentivos alcanzan hasta 5.000 euros para turismos eléctricos europeos y hasta 5.500 para furgonetas, con cantidades menores para vehículos ensamblados fuera de la UE. El plazo de solicitud se abre hasta octubre de 2027 para vehículos y agosto de 2027 para infraestructuras.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/unos-2-000-navarros-se-beneficiaran-de-las-nuevas-ayudas-al-vehiculo-electrico/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/01/navarra-duplica-creces-ayudas-vehiculo-electrico-aplica-1-noviembre-844376-84.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-05T09:00Z"
+ "t": "2026-12-05T12:11Z"
 }
