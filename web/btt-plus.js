@@ -76,6 +76,7 @@ window.btPlus=function(r,M){const host=$('peF');if(!host)return;
   $('btD').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.dia=+b.dataset.d;$('btD').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));tiempo();});
   const H=$('btH');H.value=S.hora;$('btHv').textContent=S.hora+':00';H.oninput=()=>{S.hora=+H.value;$('btHv').textContent=S.hora+':00';tiempo(true);};
   if(tieneTraza)mapaExtra();
+  if(M&&window.bnFondoChips)bnFondoChips(M,'peMap');   // fondo topográfico con relieve (mapas-rutas.js)
   (async()=>{if(tieneTraza){const L=linea(r.r),T=acum(L).pop(),N=Math.max(40,Math.min(200,Math.round(T/0.25)));S.P=remuestrea(L,N);
       try{S.ele=await altitudes(r.id+':'+r.n,S.P);perfil();}catch(e){S.ele=null;$('btPerI').textContent='No se ha podido calcular el perfil ahora.';}
       porCamino();}
