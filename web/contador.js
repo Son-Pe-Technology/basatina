@@ -80,6 +80,8 @@ function nombre(k){
   let m=k.match(/^reyno-(fin-|oir-)?t([a-z0-9]+)$/);
   if(m){const n=m[2].toUpperCase();return m[1]==='fin-'?`Tomo ${n} · leído hasta el final`:m[1]==='oir-'?`Tomo ${n} · escuchado`:`Tomo ${n}`;}
   if(k==='mtiempo')return 'Inicio';
+  // 5 dic. 2026: portada de basatina.es (docs/contador-web.js)
+  if(k==='web-portada')return 'Web basatina.es · visitas';if(k==='web-nuevas')return 'Web basatina.es · visitas nuevas';
   try{if(TITLES[k])return sinEmo(TITLES[k]);}catch(e){}
   const b=document.querySelector(`#drawer [data-t="${k}"]`);if(b&&b.textContent.trim())return sinEmo(b.textContent);
   return k;}
