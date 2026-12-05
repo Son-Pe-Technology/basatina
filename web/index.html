@@ -2307,7 +2307,7 @@ const RGRP={
   ega:{name:'Ega',col:'#3ba7ff',data:true,main:/^(r[ií]o\s+)?ega(\s+ibaia)?$/i,trib:/urederra|uyarra/i},
   aragon:{name:'Aragón',col:'#3ba7ff',data:true,main:/^(r[ií]o\s+)?arag[oó]n$/i,trib:/\besca\b|zidacos|cidacos/i},
   ebro:{name:'Ebro',col:'#3ba7ff',data:true,main:/^(r[ií]o\s+)?ebro$/i,trib:/queiles|alhama|odr[oó]n|linares/i},
-  bidasoa:{name:'Bidasoa',col:'#93a4b5',main:/bidasoa|baztan/i,trib:/^$/}
+  bidasoa:{name:'Bidasoa',col:'#3ba7ff',azul:true,main:/bidasoa|baztan/i,trib:/^$/}   // 6 dic. 2026: azul como los demás (lo pidió Pedro); sus datos van en su propia pantalla (rios-norte.js)
 };
 let RGEO=null,RSEL=null,rgeoLoading=false;
 let rgeoFail=0,rgeoErr='';
@@ -2333,11 +2333,11 @@ function mtRivers(x,W,H,P,box,leg){rivGeoLoad();RLINES=[];
   leg.style.display='';leg.innerHTML=RSEL?'<span style="color:#3ccf7a">●</span> normal · <span style="color:#ffd84d">●</span> amarillo · <span style="color:#ff9f1a">●</span> naranja · <span style="color:#ff3b30">●</span> rojo':'Toca un río';
   if(RGEO)for(const k in RGEO){const G=RGRP[k],sel=RSEL===k,dim=RSEL&&!sel;
     for(const w of RGEO[k]){x.beginPath();w.p.forEach((q,i)=>{const [px,py]=P(q[0],q[1]);i?x.lineTo(px,py):x.moveTo(px,py);});
-      x.strokeStyle=G.data?G.col:'#6b7d8f';x.globalAlpha=dim?.25:G.data?1:.6;x.lineWidth=(w.m?3.2:1.6)*(sel?1.5:1);x.lineCap='round';x.lineJoin='round';x.stroke();x.globalAlpha=1;
-      if(G.data)RLINES.push([k,w.p.map(q=>P(q[0],q[1]))]);}
+      x.strokeStyle=(G.data||G.azul)?G.col:'#6b7d8f';x.globalAlpha=dim?.25:(G.data||G.azul)?1:.6;x.lineWidth=(w.m?3.2:1.6)*(sel?1.5:1);x.lineCap='round';x.lineJoin='round';x.stroke();x.globalAlpha=1;
+      if(G.data||G.azul)RLINES.push([k,w.p.map(q=>P(q[0],q[1]))]);}
     // nombre del río en el punto medio de su tramo principal más largo
     const mw=RGEO[k].filter(w=>w.m).sort((a,b)=>b.p.length-a.p.length)[0];if(mw&&!dim){const q=mw.p[Math.floor(mw.p.length/2)],[px,py]=P(q[0],q[1]);
-      x.font='bold 12px system-ui';x.textAlign='center';x.fillStyle='#000';x.fillText(G.name,px+1,py-7);x.fillStyle=G.data?'#fff':'#c9d4de';x.fillText(G.name,px,py-8);x.textAlign='left';}}
+      x.font='bold 12px system-ui';x.textAlign='center';x.fillStyle='#000';x.fillText(G.name,px+1,py-7);x.fillStyle=(G.data||G.azul)?'#fff':'#c9d4de';x.fillText(G.name,px,py-8);x.textAlign='left';}}
   else{x.fillStyle='#93a4b5';x.font='12px system-ui';x.fillText(rgeoLoading?'Descargando el dibujo de los ríos…':'',10,70);}
   if(!RSEL||!CAU)return;
   // en el mapa solo las estaciones principales del río (el resto sigue en «Caudal de los ríos»)
@@ -2350,6 +2350,8 @@ let RLINES=[];
 function rivTap(px,py){let best=null,bd=18;
   for(const [k,pts] of RLINES)for(let i=1;i<pts.length;i++){const [ax,ay]=pts[i-1],[bx,by]=pts[i],dx=bx-ax,dy=by-ay,L=dx*dx+dy*dy||1;
     const t=Math.max(0,Math.min(1,((px-ax)*dx+(py-ay)*dy)/L)),d=Math.hypot(px-ax-t*dx,py-ay-t*dy);if(d<bd){bd=d;best=k;}}
+  // el Bidasoa no está en el SAIH Ebro: al tocarlo se abre su pantalla en Ríos
+  if(best==='bidasoa'&&typeof showTab==='function'){showTab('caudal');setTimeout(()=>{try{rivShow('bidasoa');}catch(e){}},150);return;}
   RSEL=best;if(best&&RGRP[best].data&&best!=='arga'&&RIVDEF[best]&&!(RIVST[best]&&RIVST[best].length))rivFetch(best);mtInfo();mtDraw();}
 
 
