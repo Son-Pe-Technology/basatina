@@ -109,7 +109,8 @@ function peFicha(r){$('peL').innerHTML='';$('peF').innerHTML=`<div class="card">
     if(st){const [px,py]=P(st[0],st[1]);x.beginPath();x.arc(px,py,7,0,7);x.fillStyle='#2e7d32';x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke();}},()=>{});
   setTimeout(()=>{if(r.r){const b=bboxOf(r.r);PEM.fit(b.s,b.n,b.w,b.e);}else if(st)PEM.fit(st[0]-.08,st[0]+.08,st[1]-.11,st[1]+.11);},30);
   if($('peU'))$('peU').onclick=()=>abre(r.url);if($('peG'))$('peG').onclick=()=>abre(r.gpx);if($('peG2'))$('peG2').onclick=()=>gpx(r.n,r.r.flat());
-  if($('peC'))$('peC').onclick=()=>abre(`https://www.google.com/maps/dir/?api=1&destination=${st[0]},${st[1]}`);}
+  if($('peC'))$('peC').onclick=()=>abre(`https://www.google.com/maps/dir/?api=1&destination=${st[0]},${st[1]}`);
+  try{if(window.btPlus)btPlus(r,PEM);}catch(e){}}
 (function(){const seg=(id,set)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.v);$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));PESEL=null;peRender();});
   seg('peT',v=>PET=v);seg('peD',v=>PED=v);$('peQ').oninput=()=>{PESEL=null;peRender();};})();
 svHook('pedalea',()=>svLoad('bici.js','BICI',()=>svLoad('monte.js','MONTE_GEO',peRender)));
