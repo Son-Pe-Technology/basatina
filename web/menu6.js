@@ -25,7 +25,7 @@ const M6_GRUPOS=[
  ['Hoy','foto-inicio-acc-cerca.webp',['mtiempo','noticias','cerca']],
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
- ['Moverse','foto-incid-burguete.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) */
+ ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro */
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
