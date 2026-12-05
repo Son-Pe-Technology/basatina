@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "56c4cae80756",
+   "pub": "2026-12-05T08:19Z",
+   "titulo": "Desmantelado un taller clandestino de drogas en Tudela con 159 plantas",
+   "texto": "La Policía Foral ha detenido a una persona en Tudela tras descubrir un punto de cultivo y distribución de estupefacientes en una bajera. El hallazgo comenzó cuando agentes investigaban denuncias de vecinos sobre un taller mecánico ilegal. En dos espacios preparados encontraron plantas de cannabis —70 en floración y 89 en desarrollo— junto con sistemas de climatización y ventilación. Durante el registro, los efectivos incautaron sustancias diversas, tres vehículos con compartimentos secretos en el salpicadero, bombonas de butano modificadas, 400 euros en efectivo y material de envasado. El juez ha ordenado la prisión provisional del detenido.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-en-tudela-por-cultivar-159-plantas-de-marihuana-en-un-taller-clandestino-y-almacenar-drogas/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-desmantelado-tudela-taller-clandestino-albergaba-estupefacientes-plantacion-marihuana-20261204103431.html"
+    }
+   ]
+  },
+  {
    "id": "78e738156c4b",
    "pub": "2026-12-05T02:51Z",
    "titulo": "Osasuna se mide al Rayo Majadahonda en dieciseisavos de Copa del Rey",
@@ -731,25 +749,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-convoca-una-plaza-de-medicoa-especialista-de"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e83f11047e0f",
-   "pub": "2026-12-01T14:05Z",
-   "titulo": "Ariel Rot traerá su gira de 50 años al Teatro Gayarre el 14 de mayo",
-   "texto": "El músico argentino afincado en España llegará a Pamplona el 14 de mayo de 2027 dentro de su gira «Vals de los recuerdos. 50 aniversario», que recorre diez ciudades españolas entre abril y mayo. Será la novena de las citas del tour, que comenzará el 2 de abril en València y terminará el 29 de mayo en Barcelona. Rot, figura clave del rock en español tras su paso por Tequila y Los Rodríguez además de su carrera en solitario, celebrará su trayectoria con un repertorio que abarca distintas etapas de su carrera. Las entradas se comercializarán desde el 3 de diciembre a las 12.00 horas a través de www.valsdelosrecuerdos.com.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/01/ariel-rot-incluye-pamplona-gira-celebracion-50-anos-carrera-musical-844395-104.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/ariel-rot-actuara-en-el-teatro-gayarre-de-pamplona-el-14-de-mayo-con-su-gira-vals-de-los-recuerdos/"
     }
    ],
    "auto": true
