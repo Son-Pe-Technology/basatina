@@ -96,8 +96,8 @@ css.textContent=`
 #ryHome .ryBtn{display:block;margin:10px auto 0;font-family:'RyCinzel',serif;font-weight:700;background:#7a1f1a;color:#fbe9c4;border:0;border-radius:4px;padding:8px 18px;font-size:14px}
 #ryHome .ryNuevo{position:absolute;right:14px;top:12px;font-family:'RyCinzel',serif;font-weight:700;font-size:12px;color:#fbe9c4;background:#7a1f1a;border-radius:3px;padding:2px 7px;transform:rotate(4deg)}
 /* menú */
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]{background-image:linear-gradient(180deg,rgba(40,20,5,.05) 40%,rgba(40,20,5,.65) 100%),url('foto-patrimonio-roncesvalles.webp') !important}
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia de un Reyno"]>span{font-family:'RyCinzel',serif!important;letter-spacing:.03em}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia"]{background-image:linear-gradient(180deg,rgba(40,20,5,.05) 40%,rgba(40,20,5,.65) 100%),url('foto-patrimonio-roncesvalles.webp') !important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Historia"]>span{font-family:'RyCinzel',serif!important;letter-spacing:.03em}
 /* la pantalla: fondo de pergamino oscuro alrededor */
 body.bna #t-reyno{padding-top:2px}`;
 document.head.appendChild(css);
@@ -252,7 +252,8 @@ function home(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bn
 setInterval(()=>{try{if($('t-mtiempo')&&$('t-mtiempo').classList.contains('on'))home();}catch(e){}},2000);
 
 /* ---------- menú: el primer grupo, directo ---------- */
-function menu6(){const g=$('bnaDGrid');if(!g||g.querySelector('[data-m6="Historia de un Reyno"]'))return;
+function menu6(){return;   // 5 dic. 2026: ya no hay grupo suelto; «Historia» es un grupo normal de menu6.js (Reyno + nuestros mayores)
+  const g=$('bnaDGrid');if(!g)return;
   if(!g.querySelector('.dgroup.m6G'))return;   // el menú aún no está montado
   const d=document.createElement('div');d.className='dgroup m6G m6Solo m6Ft';d.dataset.m6='Historia de un Reyno';
   d.innerHTML='<span data-k="Historia de un Reyno">Historia de un Reyno</span><i>▸</i>';
