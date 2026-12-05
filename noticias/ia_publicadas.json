@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "9e2d6c49ee26",
+   "pub": "2026-12-05T09:00Z",
+   "titulo": "Osasuna gestiona su tienda en El Sadar con productos propios",
+   "texto": "El club rojillo ha asumido la gestión de la tienda ubicada en el estadio y de su comercio electrónico tras un acuerdo con Macron, que continuará siendo su proveedor técnico hasta 2030. La tienda física abre hoy sus puertas de forma oficial entre las 10 y las 20 horas, después de que Osasuna completase en los últimos días el inventario y los trámites necesarios para asumir la explotación.\n\nLa reapertura presenta una oferta renovada de artículos de marca propia diseñados por la entidad. En los expositores habrá prendas de algodón con diversos diseños, además de polos y sudaderas dirigidas a distintos segmentos. El catálogo incluye también accesorios como altavoces, mochilas, termos, llaveros, blocs de notas y tazas, con la promesa de que nuevos productos lleguen en las próximas semanas.\n\nLa tienda online requiere algunos días más para funcionar. Cuando esté operativa, socios y titulares del carnet Soy Rojillo accederán a un descuento del 10% siempre que se identifiquen correctamente. Para ello es obligatorio que la cuenta de Osasuna esté vinculada al Área del Socio; quien no lo tenga hecho puede comprobarlo y realizarlo en login.osasuna.es, apartado «Cuentas vinculadas».",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-asumira-desde-manana-la-gestion-de-la-tienda-oficial-y-de-la-tienda-online/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/04/venta-jugadores-sostiene-cuentas-osasuna-844804-32.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "afcc10163e1f",
    "pub": "2026-12-05T08:20Z",
    "titulo": "Muxunav, empresa navarra de tecnología, opera en más de 26 países",
@@ -723,26 +742,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "975274400294",
-   "pub": "2026-12-01T16:56Z",
-   "titulo": "Navarra abre solicitudes para 56 viviendas protegidas en tres municipios",
-   "texto": "El Gobierno de Navarra ha puesto en marcha este martes un proceso para distribuir 56 viviendas protegidas: 24 destinadas a compra en Lezkairu (Pamplona) y 32 para alquiler en Lumbier y Sangüesa. Las solicitudes se aceptarán hasta el 10 de diciembre por vía telemática. Las viviendas de compra tienen entre uno y tres dormitorios, con una reservada para personas con discapacidad superior al 65%. Las 32 de alquiler, promovidas por Nasuvinsa, incluyen modalidades joven y asequible. Los sorteos públicos, que sumarán 15 en total, se celebrarán el 18 de diciembre a las 11.30 horas y se podrán seguir en directo en YouTube.",
-   "pueblo": "Pamplona, Lumbier, Sangüesa",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-de-navarra-abre-un-nuevo-procedimiento-para-la-adjudicacion-de-56-viviendas-protegidas-para-compra-y/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/01/nuevo-procedimiento-adjudicacion-56-viviendas-protegidas-compra-alquiler-844417-15.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-05T02:51Z"
+ "t": "2026-12-05T09:00Z"
 }
