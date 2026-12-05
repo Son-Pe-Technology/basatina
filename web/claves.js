@@ -51,7 +51,10 @@ try{const _gp=ghPut;ghPut=async function(path,b64,msg,sha){const m=/^config\/([a
 
 // para el Panel de administración (superadmin.js): estado de cada clave y guardar/borrar
 window.bnClaves={lista:CL_N,
-  estado:async()=>{const d=await clLoad(true);return Object.fromEntries(CL_N.map(n=>[n,!!(d[n]||'').trim()]));},
+  // 6 dic. 2026: las claves que pone el llavero de casa salen como 'casa' (antes salían «falta» aunque funcionaban)
+  estado:async()=>{const d=await clLoad(true);let casa=[];try{const c=await llavero();if(c){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),6000);
+      const r=await fetch(c+'/llaves/salud',{signal:ac.signal});clearTimeout(t);if(r.ok)casa=(await r.text()).split(/[ ,]/);}}catch(e){}
+    return Object.fromEntries(CL_N.map(n=>[n,(d[n]||'').trim()?true:(LLAVERO.includes(n)&&casa.includes(n))?'casa':false]));},
   guarda:async(n,v)=>{if(!CL_N.includes(n))throw new Error('clave desconocida');
     // 4 dic. 2026: si el llavero de casa ya tiene esta clave, no se vuelve a poner donde la puede leer cualquier móvil
     if(LLAVERO.includes(n)&&(v||'').trim()){let ok='';try{const c=await llavero();if(c){const r=await fetch(c+'/llaves/salud');ok=r.ok?await r.text():'';}}catch(e){}
