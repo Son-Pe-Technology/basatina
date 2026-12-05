@@ -1,7 +1,7 @@
 /* =====================================================================
    🎙️ HISTORIA DE NUESTROS MAYORES (antes «Voces de Navarra»; 6 dic. 2026, lo pidieron Pedro y Sonia)
    Historias contadas por nuestros mayores, grabadas por Pedro y Sonia siguiendo la «Guía de la entrevista».
-   · Pantalla «voces», pestaña de la carpeta «La Historia» del menú (junto a Historia de un Reyno): lista de historias con
+   · Pantalla «voces», pestaña de la carpeta «Historia» del menú (junto a Historia de un Reyno): lista de historias con
      filtro por tema y buscador (título, pueblo, quién la cuenta), y al tocar una, su reproductor, resumen y
      palabras del pueblo. Funciona también en el modo Aitona eta Amonak (letra grande).
    · Subir una historia (solo administradores, con la llave de GitHub): en esta misma pantalla, tarjeta
@@ -134,11 +134,11 @@ svHook('voces',async()=>{formAdm();await carga(adm());pinta();});
 // al salir de la pantalla, que se calle
 const _st=showTab;showTab=function(t){if(t!=='voces')sec.querySelectorAll('audio').forEach(a=>a.pause());return _st.apply(this,arguments);};
 
-// 5 dic. 2026 (Pedro): la carpeta del menú «Historia de un Reyno» se llama ahora «La Historia» y dentro hay dos pestañas:
+// 5 dic. 2026 (Pedro): la carpeta del menú «Historia de un Reyno» se llama ahora «Historia» y dentro hay dos pestañas:
 // «Historia de un Reyno» (pantalla reyno) e «Historia de nuestros mayores» (esta). La clave interna del menú sigue siendo
 // data-m6="Historia de un Reyno" (de ella cuelgan su foto, su letra y su crédito); solo cambia el nombre que se ve.
 function menu6(){const g=$('bnaDGrid');if(!g)return;const v=g.querySelector('[data-m6="Voces de Navarra"]');if(v)v.remove();
-  const sp=g.querySelector('[data-m6="Historia de un Reyno"]>span');if(sp&&sp.textContent!=='La Historia'){sp.textContent='La Historia';sp.dataset.k='La Historia';}}
+  const sp=g.querySelector('[data-m6="Historia de un Reyno"]>span');if(sp&&sp.textContent!=='Historia'){sp.textContent='Historia';sp.dataset.k='Historia';}}
 const dg=$('bnaDGrid');if(dg)new MutationObserver(menu6).observe(dg,{childList:true,subtree:true,characterData:true});setTimeout(menu6,700);setTimeout(menu6,2800);
 const stH=document.createElement('style');stH.textContent=`.hsTabs{display:flex;gap:6px;margin:2px 0 10px}.hsTabs .btn{flex:1;border-radius:99px;font-size:13.5px;padding:8px 6px}.hsTabs .btn.on{background:#5a3a1a;color:#fff;border-color:#5a3a1a}`;
 document.head.appendChild(stH);
