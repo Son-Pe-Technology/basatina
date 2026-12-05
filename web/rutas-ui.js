@@ -238,7 +238,7 @@ function ruFicha(r) {
   fi.innerHTML = `<button class="btn ruVol" id="ruVolver">${ruI('arrow-left', 16)} ${ruT('Volver a las rutas')}</button>
    <div class="ruMapBox"><canvas id="ruMapa" height="320"></canvas>
     <div class="ruMapBtn"><button class="btn mtb" id="ruIn">＋</button><button class="btn mtb" id="ruOut">－</button><button class="btn mtb" id="ruAll">⤢</button></div>
-    <div class="ruBase">${[['topo', 'Topo'], ['mapa', 'Mapa'], ['sat', 'Satélite']].map(([k, t]) => `<button class="btn${RU.base === k ? ' on' : ''}" data-b="${k}">${ruT(t)}</button>`).join('')}</div></div>
+    ${window.bnFondoChips ? '' : `<div class="ruBase">${[['topo', 'Topo'], ['mapa', 'Mapa'], ['sat', 'Satélite']].map(([k, t]) => `<button class="btn${RU.base === k ? ' on' : ''}" data-b="${k}">${ruT(t)}</button>`).join('')}</div>`}</div>
    <div class="ruHead"><p class="ruZona">${ref}${ruE(ruT(r.zona))} · ${ruE(r.muni || r.pueblo)}</p>
     <h2 class="ruTit">${ruE(r.n)}</h2>
     <div class="ruTags"><span class="ruTag dif" style="background:${difCol}">${ruT(r.dif)}</span>
@@ -327,7 +327,9 @@ function ruMapa(r) {
     L.forEach((p, i) => {const [a, c] = M.P(p[0], p[1]), d = Math.hypot(a - px, c - py); if (d < bd) {bd = d; best = i;}});
     if (best >= 0) ruCursor(r, RU.cum[best] / RU.cum[RU.cum.length - 1]);
   });
-  M.wms = RU_WMS[RU.base]; RU.map = M;
+  // 5 dic. 2026: fondos por teselas con relieve (mapas-rutas.js); si no está, el WMS de antes
+  if (window.bnFondoChips) bnFondoChips(M, 'ruMapa'); else M.wms = RU_WMS[RU.base];
+  RU.map = M;
   const la = r.lin.map(p => p[0]), lo = r.lin.map(p => p[1]);
   M.fit(Math.min(...la), Math.max(...la), Math.min(...lo), Math.max(...lo));
   const $ = id => document.getElementById(id);
