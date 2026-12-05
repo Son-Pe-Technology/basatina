@@ -174,11 +174,9 @@ function pinta(){const el=sitio();if(!el)return;const L=lista();
   clearTimeout(TM);if(L.length>1)TM=setTimeout(()=>{if(enInicio()){LI=(LI+1)%L.length;pinta();}else TM=setTimeout(pinta,4000);},10000);}
 const enInicio=()=>!document.hidden&&(typeof BNTAB==='undefined'||BNTAB==='mtiempo');
 /* al tocar: abre Noticias y despliega esa noticia */
-function abre(id){showTab('noticias');let n=0;
-  const busca=()=>{const e=document.querySelector(`#iaPub .iaN[data-id="${CSS.escape(id)}"]`);
-    if(e){e.classList.add('abierta','inVer');e.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>e.classList.remove('inVer'),2400);}
-    else if(n++<25)setTimeout(busca,150);};
-  setTimeout(busca,120);}
+function abre(id){showTab('noticias');
+  // 5 dic. 2026: abre la noticia en el lector a pantalla completa (ia-noticias.js)
+  setTimeout(()=>{if(window.iaLeer)iaLeer(id);},150);}
 async function arranca(){await carga();pinta();}
 /* si el Inicio se vuelve a pintar, el bloque vuelve a su sitio */
 const H=$('bnaHome');if(H)new MutationObserver(()=>{const el=$('inNw'),now=H.querySelector('.bnaNow');

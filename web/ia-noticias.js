@@ -29,17 +29,40 @@ const X=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','
 const abre=u=>{if(window.amAbre)amAbre(u);else if(typeof APP!=='undefined'&&APP&&window.AndroidNet&&AndroidNet.openUrl)AndroidNet.openUrl(u);else window.open(u,'_blank');};
 const cuando=d=>{try{return typeof hace==='function'?hace(d):new Date(d).toLocaleString('es-ES');}catch(e){return '';}};
 const st=document.createElement('style');st.textContent=`
-#iaPub .iaN{padding:12px 0;border-top:1px solid #eef2ec}#iaPub .iaN:first-of-type{border-top:none}
-#iaPub .iaM{font-size:12.5px;color:#5b6660;margin-bottom:3px}
-#iaPub .iaT{font-weight:900;font-size:16.5px;line-height:1.25;color:#1d1d1d;cursor:pointer;display:flex;gap:8px;align-items:flex-start;-webkit-tap-highlight-color:transparent}
-#iaPub .iaT>span{flex:1}
-#iaPub .iaT>i{font-style:normal;color:#3d7031;font-size:15px;flex:none;margin-top:1px;transition:transform .2s}
-#iaPub .iaN.abierta .iaT>i{transform:rotate(90deg)}
-/* 28 nov. 2026 (Pedro): solo se ve el titular; al tocarlo se despliega la noticia entera */
-#iaPub .iaX{font-size:14.5px;line-height:1.45;margin-top:6px;color:#2a302c;display:none;white-space:pre-line}
-#iaPub .iaS{display:none}
-#iaPub .iaN.abierta .iaX,#iaPub .iaN.abierta .iaS{display:block}
-#iaPub .iaS{font-size:12.5px;color:#5b6660;margin-top:6px}#iaPub .iaRed{font-size:11px;color:#8a938d;margin-top:4px;font-style:italic}#iaPub .iaIA{font-weight:700}#iaPub .iaS a{color:#3d7031;font-weight:700;cursor:pointer}
+/* 5 dic. 2026 (Pedro: «más elegantes»): tarjetas con foto, tema de color y entradilla; al tocar se abre el lector (#iaLec) */
+#iaPub>b{display:block;font-size:18px;font-weight:900;margin-bottom:4px}
+#iaPub .iaN{padding:10px 0;border-top:1px solid #eef2ec}#iaPub .iaN:first-of-type{border-top:none}
+#iaPub .iaCard{display:flex;gap:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#iaPub .iaCard:active{opacity:.75}
+#iaPub .iaTh{flex:none;width:92px;height:92px;border-radius:14px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat;
+ display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:30px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+#iaPub .iaCt{flex:1;min-width:0}
+#iaPub .iaK{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--c1)}
+#iaPub .iaT{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:17px;line-height:1.22;color:#1a1f1c;margin:2px 0 4px;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#iaPub .iaEx{font-size:13.5px;line-height:1.4;color:#4a544e;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#iaPub .iaM{font-size:12px;color:#7b857f;margin-top:4px}
+/* lector a pantalla completa */
+#iaLec{position:fixed;inset:0;z-index:9000;background:#fbfaf7;overflow-y:auto;-webkit-overflow-scrolling:touch;animation:iaSube .25s ease-out}
+@keyframes iaSube{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+#iaLec .lcBar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(251,250,247,.94);
+ backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.06)}
+#iaLec .lcBar button{border:none;background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px;box-shadow:0 1px 4px rgba(0,0,0,.15);cursor:pointer}
+#iaLec .lcBar span{font-weight:800;font-size:14px;color:#5b6660}
+#iaLec .lcFoto{position:relative;height:230px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat}
+#iaLec .lcFoto small{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+#iaLec .lcIn{max-width:680px;margin:0 auto;padding:18px 20px 40px}
+#iaLec .lcK{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#fff;
+ background:linear-gradient(90deg,var(--c1),var(--c2));padding:4px 10px;border-radius:999px}
+#iaLec h1{font-family:Georgia,'Times New Roman',serif;font-size:26px;line-height:1.18;font-weight:700;color:#141816;margin:12px 0 8px}
+#iaLec .lcM{font-size:13px;color:#7b857f;padding-bottom:14px;border-bottom:1px solid #e7e4dc;margin-bottom:16px}
+#iaLec .lcTx p{font-family:Georgia,'Times New Roman',serif;font-size:17.5px;line-height:1.62;color:#262b28;margin:0 0 14px}
+#iaLec .lcTx.lcVar p:first-child{font-size:19px;line-height:1.5;color:#141816;font-weight:600}
+#iaLec .lcF{margin-top:22px;padding:12px 14px;background:#fff;border-radius:14px;border:1px solid #ece9e1;font-size:13.5px;color:#4a544e}
+#iaLec .lcF b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7b857f;margin-bottom:4px}
+#iaLec .lcF a{color:#3d7031;font-weight:800;cursor:pointer;margin-right:10px;display:inline-block}
+#iaLec .lcRed{font-size:11.5px;color:#8a938d;font-style:italic;margin-top:12px}
+#iaLec .lcPie{font-size:11.5px;color:#9aa29d;margin-top:18px}
 #iaPub .iaPie{font-size:11.5px;color:#7b857f;margin-top:8px}
 #iaAdm .iaB{border:1px solid #e3e8e1;border-radius:14px;padding:10px;margin-top:10px;background:#fff}
 #iaAdm .iaB.duda{border-color:#f0b429;background:#fffaf0}
@@ -67,17 +90,52 @@ function sitio(){const sec=$('t-noticias'),nc=$('nwC');if(!sec||!nc)return null;
   if(!$('iaPub')){ref.insertAdjacentHTML('beforebegin','<div class="card" id="iaPub" style="display:none"></div><div class="card tech" id="iaAdm"><b>🤖 Borradores de la IA</b><div class="note">Cargando…</div></div>');}
   return true;}
 const adminOk=()=>typeof TECH!=='undefined'&&TECH&&typeof ghTok==='function'&&!!ghTok();
+/* colores por tema (los mismos que en el Inicio) y foto del tema (temas-fotos: window.tfFoto) */
+const IA_CAT={'Deportes':['#0d47a1','#42a5f5'],'Economía':['#1b5e20','#66bb6a'],'Sociedad':['#ad1457','#f06292'],'Cultura':['#5b1f8a','#ab47bc'],
+ 'Salud':['#006064','#26c6da'],'Educación':['#e65100','#ffa726'],'Medio ambiente':['#33691e','#9ccc65'],'Navarra':['#b71c1c','#ef5350'],
+ 'Pamplona':['#b71c1c','#ef5350'],'Sucesos':['#37474f','#78909c'],'El tiempo':['#01579b','#4fc3f7'],'Navarros por el mundo':['#bf360c','#ff8a65']};
+const iaCol=c=>IA_CAT[c]||['#2e6b2a','#7cb342'];
+const iaFoto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id):null;}catch(e){return null;}};
+// el texto viene en párrafos separados por una línea en blanco (las antiguas, en un solo bloque)
+const iaParr=t=>String(t||'').split(/\n\s*\n|\n/).map(p=>p.trim()).filter(Boolean);
+let IA_PUB=[];
+// «hace 20 min», «hace 3 h», «ayer», «hace 4 días» (como en el Inicio)
+const iaHace=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))return '';
+  if(m<60)return 'hace '+Math.max(1,m)+' min';if(m<24*60)return 'hace '+Math.round(m/60)+' h';
+  const dd=Math.round(m/1440);return dd<=1?'ayer':'hace '+dd+' días';};
+function iaCierra(){const L=$('iaLec');if(L)L.remove();document.body.style.overflow='';}
+function iaLeer(id){const x=IA_PUB.find(y=>y.id===id);if(!x)return;iaCierra();
+  const c=iaCol(x.cat),f=iaFoto(x),k=f&&window.tfCred?tfCred(f):null;
+  const fu=(x.fuentes||[]).filter((g,i,a)=>a.findIndex(y=>y.f===g.f)===i);
+  const L=document.createElement('div');L.id='iaLec';L.style.cssText=`--c1:${c[0]};--c2:${c[1]}`;
+  L.innerHTML=`<div class="lcBar"><button aria-label="Volver">‹</button><span>Noticias de BasatiNA</span></div>
+   <div class="lcFoto"${f?` style="background-image:url('${X(f)}')"`:''}>${k?`<small>${X(k.txt)}</small>`:''}</div>
+   <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
+    <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
+    <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>`<p>${X(p)}</p>`).join('')}</div>
+    ${fu.length?`<div class="lcF"><b>Según</b>${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)} ›</a>`).join('')}</div>`:''}
+    <div class="lcRed">Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div>
+    <div class="lcPie">La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
+  document.body.appendChild(L);document.body.style.overflow='hidden';
+  L.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
+  try{history.pushState({t:'noticias',lector:1},'');}catch(e){}
+  L.querySelector('.lcBar button').onclick=()=>{if(history.state&&history.state.lector)history.back();else iaCierra();};
+  if(window.bnCuenta)try{bnCuenta('noticia-leida');}catch(e){}}
+window.iaLeer=async id=>{if(!IA_PUB.length){try{IA_PUB=(await jsLoad(PUB_PATH,PUB_DEF)).items||[];}catch(e){}}iaLeer(id);};
+// botón «atrás» del móvil: cierra el lector
+window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
 async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
   // 4 dic. 2026 (Pedro): pestañas por tipo arriba de Noticias (noticias-pestanas.js pone window.npCat y window.npEs)
   const npC=window.npCat||'Todo',npOk=x=>npC==='Todo'||(window.npEs?npEs(x.cat,npC):x.cat===npC);
   const P=(PD.items||[]).filter(npOk).slice(0,npC==='Todo'?12:40),pub=$('iaPub');
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
-  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>`<div class="iaN" data-id="${X(x.id)}"><div class="iaM">${X([x.pueblo,x.cat].filter(Boolean).join(' · '))}${x.pub?' · '+X(cuando(x.pub)):''}</div>
-    <div class="iaT"><span>${X(x.titulo)}</span><i>▸</i></div><div class="iaX">${X(x.texto)}</div>
-    <div class="iaS">Según ${(x.fuentes||[]).filter((f,i,a)=>a.findIndex(y=>y.f===f.f)===i).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}</a>`).join(', ')}<div class="iaRed">Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div></div>
-    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${x.auto?'Publicada sola por la IA':'Publicada a mano'}</span><button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`).join('')+
+  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);return `<div class="iaN" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
+    <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
+     <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
+      <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
+    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${x.auto?'Publicada sola por la IA':'Publicada a mano'}</span><button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`;}).join('')+
     `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios. Cada una indica si la ha revisado una persona del equipo antes de publicarse. Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
-  pub.querySelectorAll('.iaT,.iaX').forEach(e=>e.onclick=()=>e.closest('.iaN').classList.toggle('abierta'));
+  IA_PUB=PD.items||[];pub.querySelectorAll('[data-leer]').forEach(e=>e.onclick=()=>iaLeer(e.dataset.leer));
   // ↩️ Retirar (solo Administrador): la quita de lo público y la marca como «retirada» en los borradores
   pub.querySelectorAll('button[data-ret]').forEach(b=>b.onclick=async()=>{const id=b.dataset.ret;
     if(!confirm('¿Retirar esta noticia? Dejará de verse en la app.'))return;b.disabled=true;
