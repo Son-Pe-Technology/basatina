@@ -94,6 +94,8 @@ async function nwRender(){const D=await nwLoad();const L=(D.items||[]);
   $('nwT').textContent=D.t?'Actualizado '+hace(D.t)+'. Titulares y enlaces de cada medio; la noticia completa está en su web.':'';}
 $('nwF').onchange=e=>{NWF=e.target.value;nwRender();};
 hook('noticias',()=>nwRender());
+// 4 dic. 2026: las pestañas de arriba de Noticias (noticias-pestanas.js) eligen el tipo para los titulares
+window.nwSetCat=c=>{NWC=c||'Todo';nwRender();};
 
 /* =====================================================================
    3. 🗣️ PALABRA DEL DÍA EN EUSKERA  [palabra, significado, ejemplo o pista]
