@@ -25,7 +25,7 @@ const M6_GRUPOS=[
  ['Hoy','foto-inicio-acc-cerca.webp',['mtiempo','noticias','cerca']],
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
- ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro */
+ ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
@@ -82,7 +82,7 @@ body.bna #bnaDGrid>.dgroup.m6G[data-m6="Hoy"]{background-image:linear-gradient(1
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Localidades"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-loc.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Tiempo y ríos"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-rios.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Naturaleza y salidas"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-nat.webp') !important}
-body.bna #bnaDGrid>.dgroup.m6G[data-m6="Moverse"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-mov.webp') !important}
+body.bna #bnaDGrid>.dgroup.m6G[data-m6="Moverse"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-moverse-tren.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Vivir en Navarra"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-vivir.webp') !important}
 /* «BasatiNA» lleva el «NA» en otro trozo: sin hueco entre «Basati» y «NA» (el icono lleva su propio margen) */
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]>span{gap:0 !important}
