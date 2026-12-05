@@ -133,7 +133,8 @@ function lauburu(){const b=document.querySelector('#pdCard.viv .vvBand');if(b&&!
 let D=null,Dt=0,LI=0,TM=null;
 async function carga(){if(D&&Date.now()-Dt<10*60e3)return D;Dt=Date.now();
   try{D=await jsLoad('noticias/ia_publicadas.json',{items:[]},true);}catch(e){Dt=0;}return D||{items:[]};}
-const lista=()=>((D||{}).items||[]).filter(x=>x&&x.titulo&&x.cat!=='Sucesos').slice(0,4);
+// 5 dic. 2026 (Pedro): más noticias en el Inicio: 8 (la grande que va rotando y 7 debajo); antes eran 4
+const lista=()=>((D||{}).items||[]).filter(x=>x&&x.titulo&&x.cat!=='Sucesos').slice(0,8);
 function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if(!now)return null;
   let el=$('inNw');if(!el){el=document.createElement('section');el.id='inNw';}
   const rz=$('rzTk'),hy=$('iaHoy'),tras=rz&&rz.parentNode===now?rz:hy&&hy.parentNode===now?hy:null;
