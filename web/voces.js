@@ -1,7 +1,7 @@
 /* =====================================================================
-   🎙️ VOCES DE NAVARRA (6 dic. 2026, lo pidieron Pedro y Sonia)
+   🎙️ HISTORIA DE NUESTROS MAYORES (antes «Voces de Navarra»; 6 dic. 2026, lo pidieron Pedro y Sonia)
    Historias contadas por nuestros mayores, grabadas por Pedro y Sonia siguiendo la «Guía de la entrevista».
-   · Pantalla «voces» (grupo propio del menú, justo debajo de Historia de un Reyno): lista de historias con
+   · Pantalla «voces», pestaña de la carpeta «La Historia» del menú (junto a Historia de un Reyno): lista de historias con
      filtro por tema y buscador (título, pueblo, quién la cuenta), y al tocar una, su reproductor, resumen y
      palabras del pueblo. Funciona también en el modo Aitona eta Amonak (letra grande).
    · Subir una historia (solo administradores, con la llave de GitHub): en esta misma pantalla, tarjeta
@@ -23,13 +23,13 @@ const fecha=d=>{try{return new Date(d+'T12:00').toLocaleDateString('es-ES',{day:
 const mmss=s=>{s=Math.round(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
 let D=null,TEMA='',Q='',ABIERTA=null;
 
-const sec=svSec('voces',`<div class="card vcCab"><b style="font-size:18px">🎙️ Voces de Navarra</b>
+const sec=svSec('voces',`<div class="card vcCab"><b style="font-size:18px">🎙️ Historia de nuestros mayores</b>
   <div class="note" style="margin-top:4px;line-height:1.5">Historias contadas por nuestros mayores: cómo eran la escuela, el trabajo, las fiestas y la vida en los pueblos de Navarra. Grabadas por BasatiNA con su permiso.</div></div>
   <div id="vcAdm"></div>
   <div class="seg vcTemas" id="vcTemas"></div>
   <input class="town" id="vcQ" type="search" placeholder="🔎 Buscar por título, pueblo o persona" style="width:100%;box-sizing:border-box;margin:6px 0 8px">
   <div id="vcL"><div class="card"><div class="note">Cargando…</div></div></div>`);
-try{Object.assign(TITLES,{voces:'🎙️ Voces de Navarra'});}catch(e){}
+try{Object.assign(TITLES,{voces:'Historia de nuestros mayores'});}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-voces .vcTemas{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding:4px 2px 6px;scrollbar-width:none}#t-voces .vcTemas::-webkit-scrollbar{display:none}
 #t-voces .vcTemas .btn{flex:none;white-space:nowrap;border-radius:99px}#t-voces .vcTemas .btn.on{background:#3d7031;color:#fff;border-color:#3d7031}
@@ -134,18 +134,23 @@ svHook('voces',async()=>{formAdm();await carga(adm());pinta();});
 // al salir de la pantalla, que se calle
 const _st=showTab;showTab=function(t){if(t!=='voces')sec.querySelectorAll('audio').forEach(a=>a.pause());return _st.apply(this,arguments);};
 
-// menú: grupo propio, justo debajo de «Historia de un Reyno»
-function menu6(){const g=$('bnaDGrid');if(!g||g.querySelector('[data-m6="Voces de Navarra"]'))return;if(!g.querySelector('.dgroup.m6G'))return;
-  const d=document.createElement('div');d.className='dgroup m6G m6Solo';d.dataset.m6='Voces de Navarra';
-  d.innerHTML='<span data-k="Voces de Navarra">🎙️ Voces de Navarra</span><i>▸</i>';
-  d.onclick=e=>{e.stopPropagation();showTab('voces');try{menu(false);}catch(x){}};
-  const ry=g.querySelector('[data-m6="Historia de un Reyno"]');if(ry)ry.after(d);else g.prepend(d);}
-const dg=$('bnaDGrid');if(dg)new MutationObserver(menu6).observe(dg,{childList:true});setTimeout(menu6,700);setTimeout(menu6,2800);
+// 5 dic. 2026 (Pedro): la carpeta del menú «Historia de un Reyno» se llama ahora «La Historia» y dentro hay dos pestañas:
+// «Historia de un Reyno» (pantalla reyno) e «Historia de nuestros mayores» (esta). La clave interna del menú sigue siendo
+// data-m6="Historia de un Reyno" (de ella cuelgan su foto, su letra y su crédito); solo cambia el nombre que se ve.
+function menu6(){const g=$('bnaDGrid');if(!g)return;const v=g.querySelector('[data-m6="Voces de Navarra"]');if(v)v.remove();
+  const sp=g.querySelector('[data-m6="Historia de un Reyno"]>span');if(sp&&sp.textContent!=='La Historia'){sp.textContent='La Historia';sp.dataset.k='La Historia';}}
+const dg=$('bnaDGrid');if(dg)new MutationObserver(menu6).observe(dg,{childList:true,subtree:true,characterData:true});setTimeout(menu6,700);setTimeout(menu6,2800);
+const stH=document.createElement('style');stH.textContent=`.hsTabs{display:flex;gap:6px;margin:2px 0 10px}.hsTabs .btn{flex:1;border-radius:99px;font-size:13.5px;padding:8px 6px}.hsTabs .btn.on{background:#5a3a1a;color:#fff;border-color:#5a3a1a}`;
+document.head.appendChild(stH);
+function pestanas(id){const s=$('t-'+id);if(!s||s.querySelector(':scope>.hsTabs'))return;const d=document.createElement('div');d.className='seg hsTabs';
+  d.innerHTML=[['reyno','📜 Historia de un Reyno'],['voces','🎙️ Historia de nuestros mayores']].map(([k,t])=>`<button class="btn${k===id?' on':''}" data-h="${k}">${t}</button>`).join('');
+  d.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.h!==id)showTab(b.dataset.h);});s.prepend(d);}
+pestanas('voces');pestanas('reyno');setTimeout(()=>pestanas('reyno'),1500);
 
 // ⭐ Panel de administración: acceso directo a subir una historia
 function enPanel(){const b=$('sadBody');if(!b||!adm()||$('vcPanel')||!b.children.length)return;
   const c=document.createElement('div');c.className='card';c.id='vcPanel';
-  c.innerHTML='<b>🎙️ Voces de Navarra</b><div class="note" style="margin-top:4px">Sube las historias grabadas a nuestros mayores, ocúltalas o bórralas.</div><div class="row"><button class="btn pri">Subir o gestionar historias</button></div>';
+  c.innerHTML='<b>🎙️ Historia de nuestros mayores</b><div class="note" style="margin-top:4px">Sube las historias grabadas a nuestros mayores, ocúltalas o bórralas.</div><div class="row"><button class="btn pri">Subir o gestionar historias</button></div>';
   c.querySelector('button').onclick=()=>{showTab('voces');setTimeout(()=>{const f=$('vcForm');if(f)f.scrollIntoView({behavior:'smooth'});},400);};
   const k=$('sadKeys');if(k)k.before(c);else b.appendChild(c);}
 const sb=$('sadBody');if(sb)new MutationObserver(enPanel).observe(sb,{childList:true});

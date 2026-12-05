@@ -2217,7 +2217,7 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
 /* 23 nov. 2026 · menú en 6 grupos (menu6.js) */
 (function(){const T={
  "Hoy":["Gaur","Today","Aujourd’hui"],"Tiempo y ríos":["Eguraldia eta ibaiak","Weather and rivers","Météo et rivières"],
- "Naturaleza y salidas":["Natura eta irteerak","Nature and outings","Nature et sorties"],"Moverse":["Mugitu","Getting around","Se déplacer"],
+ "Naturaleza y salidas":["Natura eta irteerak","Nature and outings","Nature et sorties"],"Moverse":["Mugitu","Getting around","Se déplacer"],"La Historia":["Historia","History","L'Histoire"],"Historia de nuestros mayores":["Gure nagusien historia","Our elders' stories","Histoires de nos aînés"],
  "Vivir en Navarra":["Nafarroan bizi","Living in Navarre","Vivre en Navarre"],"Ocio":["Aisia","Leisure","Loisirs"],
  "Inicio":["Hasiera","Home","Accueil"],"Lo de hoy en Navarra":["Gaurkoa Nafarroan","Today in Navarre","Aujourd’hui en Navarre"],
  "Qué hay cerca":["Zer dago gertu","What’s nearby","À proximité"],"Lo que tienes alrededor":["Inguruan duzuna","What’s around you","Ce qui t’entoure"],
