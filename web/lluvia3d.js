@@ -133,7 +133,7 @@ async function abrir(centro,nombre){if(V)return;
       sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19,attribution:'Ortofoto PNOA © IGN'},
       dem:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium',attribution:'Relieve: Terrain Tiles (AWS)'},
       demh:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium'}},
-     layers:[{id:'fondo',type:'background',paint:{'background-color':'#1b2a1f'}},{id:'sat',type:'raster',source:'sat'},
+     layers:[{id:'fondo',type:'background',paint:{'background-color':'#b9c4cc'}},{id:'sat',type:'raster',source:'sat'},
        {id:'sombra',type:'hillshade',source:'demh',paint:{'hillshade-exaggeration':.3,'hillshade-shadow-color':'#0b1a10'}}],
      terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#cfd8df','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
@@ -218,7 +218,7 @@ async function abrir(centro,nombre){if(V)return;
       nubes+=C;vis++;}
     // cielo más gris cuanto más cubierto
     const cub=vis?nubes/vis:0,ci=cub>75?2:cub>45?1:0;
-    if(ci!==V.cielo){V.cielo=ci;try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
+    if(ci!==V.cielo){V.cielo=ci;try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
     // 2) las gotas (y copos), de lejos a cerca
     x.lineCap='round';
     const cae=(o,s)=>{const gx=s.x+s.ex[0]*o.jx*g.dlo+s.ny[0]*o.jy*g.dla,gy=s.y+s.ex[1]*o.jx*g.dlo+s.ny[1]*o.jy*g.dla;return [gx,gy,gy-BASE*s.v];};
