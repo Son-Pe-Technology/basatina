@@ -13,7 +13,8 @@
    - Barra de tiempo en cuartos de hora (se mezcla una hora con la siguiente para que la lluvia se mueva suave) y ▶️.
    - Entrada: botón en El tiempo, debajo del del viento en 3D.
    Ojo: es la PREVISIÓN del modelo, no el radar, y las nubes son un dibujo orientativo (el modelo no da su forma).
-   - El lienzo va FUERA del contenedor del mapa (hermano, encima): con el lienzo dentro, en el S25 Ultra el mapa salía negro.
+   - El lienzo NO va en la página: lo pinta una capa «custom» del mapa (capaLienzo). Cualquier lienzo encima del mapa,
+     aunque fuese transparente, dejaba el mapa en negro en el S25 Ultra de Pedro.
    - Botón «Nubes y lluvia» para ver solo el mapa.
    Todo va con nombres «ll3…» para no chocar con viento3d.js (vt3…) ni ampliacion.js (v3…).
    ===================================================================== */
@@ -30,7 +31,6 @@ const css=document.createElement('style');css.textContent=`
 #ll3Box .l3Cab b{flex:1;font-size:16px;color:#1d1d1d}
 #ll3Zona{flex:1;position:relative;overflow:hidden}
 #ll3Map{position:absolute;inset:0}
-#ll3Cv{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 #ll3Pie{position:absolute;left:8px;right:8px;bottom:max(10px,env(safe-area-inset-bottom));z-index:5;background:rgba(255,255,255,.95);border-radius:16px;padding:10px 12px;box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:13px;color:#1d1d1d}
 #ll3Pie .l3Av{font-weight:800;font-size:14px;margin-bottom:6px}
 #ll3Pie .l3F{display:flex;align-items:center;gap:8px}
@@ -91,7 +91,7 @@ async function abrir(centro,nombre){if(V)return;
   if(!webgl()){toast('Este móvil no puede mostrar mapas en 3D');return;}
   const box=document.createElement('div');box.id='ll3Box';
   box.innerHTML=`<div class="l3Cab"><b>Lluvia en 3D</b><button class="btn pri" type="button">✕ Cerrar</button></div>
-   <div id="ll3Zona"><div id="ll3Map"></div><canvas id="ll3Cv"></canvas><div id="ll3Est"></div>
+   <div id="ll3Zona"><div id="ll3Map"></div><div id="ll3Est"></div>
     <div id="ll3Pie"><div class="l3Av" id="ll3Av">Mirando el cielo…</div>
      <div class="l3F"><button class="l3Play" type="button" id="ll3Play" aria-label="Reproducir">▶</button><input type="range" id="ll3R" min="0" max="${PASOS}" value="0" step="1" aria-label="Hora"><span class="l3H" id="ll3H">Ahora</span></div>
      <div class="l3Ley"><span style="background:#e2e6ea">Nubes</span><span style="background:#969ea8">Débil</span><span style="background:#5c6470;color:#fff">Moderada</span><span style="background:#3476de;color:#fff">Fuerte</span><span style="background:#46a0ff">Muy fuerte</span></div>
@@ -124,8 +124,11 @@ async function abrir(centro,nombre){if(V)return;
      terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#cfd8df','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
   try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
-  const cont=$('ll3Map'),cv=$('ll3Cv');
-  const tam=()=>{const d=Math.min(1.5,window.devicePixelRatio||1);cv.width=Math.round(cont.clientWidth*d);cv.height=Math.round(cont.clientHeight*d);V.dpr=d;};
+  // 6 dic. 2026: el lienzo YA NO va en la página encima del mapa: en el S25 Ultra un lienzo encima, aunque fuese
+  // transparente, dejaba el mapa en NEGRO. Ahora se dibuja en un lienzo suelto y una capa del propio mapa (capa
+  // «custom» de MapLibre, ver capaLienzo) lo pinta a pantalla completa en cada fotograma, encima de la foto y el relieve.
+  const cont=$('ll3Map'),cv=document.createElement('canvas');V.ver=true;
+  const tam=()=>{const d=Math.min(1.25,window.devicePixelRatio||1);cv.width=Math.round(cont.clientWidth*d);cv.height=Math.round(cont.clientHeight*d);V.dpr=d;};
   tam();window.addEventListener('resize',tam);
 
   // la caja que se ve (igual que en el viento en 3D: con el mapa inclinado se alarga hacia donde mira la cámara)
@@ -146,7 +149,7 @@ async function abrir(centro,nombre){if(V)return;
     est('Cargando la lluvia…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
     if(!g){est(V.g?'':'No se pudo cargar la previsión ahora');return;}est('');V.g=g;$('ll3Mod').textContent='Modelo: '+g.modelo+'.';semilla();rotulo();}
   let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,900);});
-  map.on('load',()=>{est('');actualiza();});setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);
+  map.on('load',()=>{est('');try{map.addLayer(capaLienzo(cv));}catch(e){console.log('lluvia3d capa',e);}actualiza();});setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);
   map.once('idle',()=>{if(V)map.easeTo({...BAJA,duration:3500});});
   // errores del mapa que no son de una tesela suelta: se enseñan arriba unos segundos (para saber qué pasa si sale en negro)
   map.on('error',e=>{const m=e&&e.error&&e.error.message;console.log('lluvia3d',m);if(m&&!e.tile&&!e.sourceId){est('Mapa: '+String(m).slice(0,90));setTimeout(()=>{if(V)est('');},8000);}});
@@ -174,7 +177,7 @@ async function abrir(centro,nombre){if(V)return;
     $('ll3Av').textContent=av;}
   $('ll3R').oninput=e=>{V.t=+e.target.value;V.play=false;$('ll3Play').textContent='▶';rotulo();};
   $('ll3Play').onclick=()=>{V.play=!V.play;$('ll3Play').textContent=V.play?'❚❚':'▶';$('ll3Play').setAttribute('aria-label',V.play?'Pausar':'Reproducir');if(V.play&&V.t>=PASOS)V.t=0;};
-  $('ll3Ver').onclick=e=>{const on=cv.style.display==='none';cv.style.display=on?'':'none';e.target.classList.toggle('on',on);};
+  $('ll3Ver').onclick=e=>{V.ver=!V.ver;e.target.classList.toggle('on',V.ver);};
   const marca=id=>['ll3Baja','ll3Alta','ll3Nav'].forEach(x=>$(x).classList.toggle('on',x===id));
   $('ll3Baja').onclick=()=>{marca('ll3Baja');map.flyTo({...BAJA,duration:1800});};
   $('ll3Alta').onclick=()=>{marca('ll3Alta');map.flyTo({center:yo,zoom:10.2,pitch:50,bearing:0,duration:1800});};
@@ -185,7 +188,8 @@ async function abrir(centro,nombre){if(V)return;
     const dt=Math.min(.05,V.last?(ts-V.last)/1000:0);V.last=ts;
     if(V.play){V.acc+=dt;if(V.acc>.45){V.acc=0;V.t=V.t>=PASOS?0:V.t+1;$('ll3R').value=V.t;rotulo();}}
     const x=cv.getContext('2d'),W=cv.width,H=cv.height,d=V.dpr||1;x.clearRect(0,0,W,H);
-    const g=V.g;if(!g)return;const hf=V.t/4,pit=map.getPitch()*Math.PI/180,sp=Math.sin(pit);
+    try{map.triggerRepaint();}catch(e){}   // que el mapa vuelva a pintar la capa con el lienzo nuevo
+    const g=V.g;if(!g||!V.ver)return;const hf=V.t/4,pit=map.getPitch()*Math.PI/180,sp=Math.sin(pit);
     // 1) cada punto de la rejilla en la pantalla
     const n=g.cols*g.filas,S=new Array(n);let nubes=0,vis=0;
     for(let k=0;k<n;k++){const i=k%g.cols,j=(k/g.cols)|0,lo=g.b.w+i*g.dlo,la=g.b.s+j*g.dla;
@@ -230,6 +234,26 @@ async function abrir(centro,nombre){if(V)return;
   V.raf=requestAnimationFrame(paso);
 }
 window.lluvia3d=abrir;
+
+/* capa del mapa que pinta el lienzo de nubes y lluvia a pantalla completa (un rectángulo con el lienzo como textura) */
+function capaLienzo(cv){let pr,bu,tx,aP,uT;
+  return {id:'ll3lienzo',type:'custom',renderingMode:'2d',
+    onAdd(m,gl){const sh=(t,src)=>{const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return o;};
+      pr=gl.createProgram();
+      gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 uv;void main(){uv=vec2((p.x+1.0)*0.5,(1.0-p.y)*0.5);gl_Position=vec4(p,0.0,1.0);}'));
+      gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;uniform sampler2D t;varying vec2 uv;void main(){gl_FragColor=texture2D(t,uv);}'));
+      gl.linkProgram(pr);aP=gl.getAttribLocation(pr,'p');uT=gl.getUniformLocation(pr,'t');
+      bu=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bu);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+      tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);},
+    render(gl){if(!cv.width||!cv.height)return;
+      gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,bu);gl.enableVertexAttribArray(aP);gl.vertexAttribPointer(aP,2,gl.FLOAT,false,0,0);
+      gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tx);
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,cv);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
+      gl.uniform1i(uT,0);gl.disable(gl.DEPTH_TEST);gl.disable(gl.STENCIL_TEST);gl.disable(gl.CULL_FACE);
+      gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.TRIANGLES,0,6);}};}
 
 /* ---------- por dónde se entra: El tiempo, debajo del botón del viento en 3D ---------- */
 function botonTiempo(){const a=$('tdAhora');if(!a||a.querySelector('.l3T'))return;const b=document.createElement('button');b.className='btn pri l3T';b.type='button';
