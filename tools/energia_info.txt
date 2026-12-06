@@ -36,9 +36,6 @@
 - GEOM_AREA: 84 · [('486133.25', 1), ('17251.13', 1), ('31293.64', 1), ('4538.1', 1), ('9943.27', 1), ('142889.27', 1), ('392991.02', 1), ('38129.83', 1)]
 - GEOM_PERI: 84 · [('4233.54', 1), ('661.12', 1), ('859.45', 1), ('326.75', 1), ('587.83', 1), ('1893.77', 1), ('3123.37', 1), ('1047.39', 1)]
 - BEGINLIFE: 1 · [('29/10/2026', 84)]
-overpass https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
-overpass https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
-overpass https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)
 
 ## OSM centrales: Counter({'hydro': 100, 'solar': 75, 'wind': 53, 'biomass': 3, 'gas': 3, 'biogas': 2, '?': 2})
  * {'src': 'hydro', 'n': 'Electra Cárcar', 'mw': '', 'op': '', 'pt': [42.4615, -2.338], 'w': ''}
