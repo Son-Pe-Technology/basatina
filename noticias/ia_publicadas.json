@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "d4a6edcce7e8",
+   "pub": "2026-12-06T07:54Z",
+   "titulo": "Paula Agorreta logra el bronce en la Supercopa cadete de judo en Pamplona",
+   "texto": "La judoka Paula Agorreta se ha llevado una medalla de bronce en la XVI Supercopa de España de Navarra - XXIX Torneo Internacional de Navidad, que ha tenido lugar hoy en el Navarra Arena de Pamplona en la categoría cadete de -48 kg. La competición contó con alrededor de quinientos deportistas procedentes de distintas comunidades autónomas, Andorra y Portugal, que se distribuyeron en seis tatamis desde las 9.00 horas de la mañana.\n\nAgorreta se impuso por ippon a su rival en la lucha por el podio, asegurando así su presencia en el tercero. La jornada de combates se prolongó hasta cerca de las 17.00 horas, momento en el que se procedió a la entrega de medallas y diplomas a los ganadores.\n\nDesde la perspectiva autonómica, Madrid dominó la clasificación general con quince medallas, seguida de Asturias con nueve y Portugal con cuatro. Navarra finalizó en la decimotercera posición en el ranking de comunidades. Más allá del bronce de Agorreta, la delegación navarra completó su participación con tres quintos puestos y dos séptimos en las diferentes categorías de peso disputadas a lo largo de la jornada.\n\nEl evento reunió el mejor nivel del judo infantil en Pamplona, mostrando la calidad técnica de los jóvenes deportistas participantes ante los asistentes al pabellón.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/la-categoria-cadete-brilla-en-el-navarra-arena-con-la-xvi-supercopa-de-espana-de-navarra-y-el-bronce-de-paula-agorreta/"
+    }
+   ]
+  },
+  {
    "id": "f57c31f3e151",
    "pub": "2026-12-05T23:57Z",
    "titulo": "Incendio en Pamplona afecta a varios vecinos por inhalación de humo",
@@ -730,25 +744,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/rescatan-a-dos-personas-que-se-habian-perdido-en-la-higa-de-monreal/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "40fa8d843f9e",
-   "pub": "2026-12-01T22:42Z",
-   "titulo": "Un operario resulta herido al caer desde 10 metros en una obra de Berrioplano",
-   "texto": "Un trabajador sufrió una caída desde aproximadamente 10 metros de altura en una construcción de Oteiza, en Berrioplano, el martes alrededor de las 17:51 horas. Los sanitarios lo atendieron en el lugar y lo trasladaron al Hospital Universitario de Navarra con un traumatismo en una pierna, presentando un estado catalogado como reservado. La Guardia Civil se encargó de las diligencias para esclarecer las circunstancias del accidente y verificar el cumplimiento de las medidas de seguridad en la obra.",
-   "pueblo": "Berrioplano",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berrioplano/herido-un-trabajador-de-23-anos-tras-caer-desde-unos-10-metros-de-altura-en-una-obra-de-oteiza-berrioplano/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/herido-trabajador-23-anos-caer-10-metros-altura-obra-oteiza-844449-16.html"
     }
    ],
    "auto": true
