@@ -1,6 +1,90 @@
 {
-"t": "2026-12-06T01:17Z",
+"t": "2026-12-06T08:59Z",
 "items": [
+{
+"t": "Cañería rota en Urgencias del HUN provoca cascada de agua en los pasillos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/una-rotura-de-caneria-en-urgencias-del-hun-inunda-pasillos-con-agua-cayendo-a-cascada-desde-el-techo/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T08:45Z",
+"c": "Navarra"
+},
+{
+"t": "Vecinos de la Milagrosa denuncian tensión constante por peleas cerca de una panadería",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-milagrosa-arrosadia/vecinos-de-la-milagrosa-estamos-hartos-de-las-peleas-y-altercados-junto-a-una-panaderia/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T08:34Z",
+"c": "Navarra"
+},
+{
+"t": "El 'caso Urimare', 10 años tras el USB del horror: \"Me han tocado cosas duras, pero nada tan duro como esto\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/06/caso-urimare-10-anos-usb-horror-me-han-tocado-cosas-duras-duro-esto-844784-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Lakuntza se vuelca con una joven que sufrió un aneurisma cerebral",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/06/lakuntza-vuelca-joven-sufrio-aneurisma-cerebral-844865-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "El tiempo"
+},
+{
+"t": "Plaza del Castillo, lugar de acampada",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/plaza-castillo-lugar-acampada-844891-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Martina, la ‘Maricarmen’ de la calle Arrieta de Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/martina-maricarmen-calle-arrieta-pamplona-844893-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "De las mujeres de 96 años a las chicas de 16: la vida en rosa de Blanca Bacaicoa en Mendavia",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/06/mujeres-96-anos-chicas-16-vida-rosa-blanca-bacaicoa-mendavia-844876-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Cristina Guelbenzu (Balneario Elgorriaga): \"Lo más difícil de una buena idea no es llevarla a cabo, es que te dejen hacerla\"",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/06/cristina-guelbenzu-balneario-elgorriaga-dificil-te-dejen-hacerlo-siempre-sere-cristina-balneario-843567-84.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "SEN refuerza su compromiso con el deporte navarro con el apoyo a La Cizur-Gares",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/sen-refuerza-compromiso-deporte-navarro-apoyo-cizur-gares-844531-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Roberto Iriguibel (carnicero): \"En Navarra somos tradicionales, cordero y solomillo son los reyes en Navidad\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/roberto-iriguibel-carnicero-navarra-tradicionales-cordero-solomillo-son-reyes-navidad-844580-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Javier López (pescatero): \"La merluza lleva un mes cara y el calamar es lo que más se congela\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/javier-lopez-pescatero-merluza-lleva-mes-cara-calamar-congela-844562-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Vidas al calor de las castañas",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/vidas-calor-castanas-844912-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T04:00Z",
+"c": "El tiempo"
+},
 {
 "t": "05 DIC 2026 | TRAMO FINAL DE TIEMPO DE JUEGO",
 "u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/05-dic-2026-tramo-final-juego-20261206_3489065.html",
@@ -16,20 +100,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Peña II se reivindica en el Labrit",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/05/leccion-pena-ii-labrit-844904-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T19:21Z",
-"c": "Navarra"
-},
-{
-"t": "Solicitan colaboración ciudadana para encontrar a Lua, una perra desaparecida en Irumugarrieta",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/05/solicitan-colaboracion-ciudadana-encontrar-lua-perra-desaparecida-irumugarrieta-844902-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T19:13Z",
-"c": "Navarra"
-},
-{
 "t": "Incendio en Azpilagaña deja a varias personas afectadas por inhalación de humo",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-azpilagana/varias-personas-atendidas-por-inhalacion-de-humo-tras-un-incendio-en-azpilagana/",
 "f": "Pamplona Actual",
@@ -42,13 +112,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-05T18:55Z",
 "c": "Navarra"
-},
-{
-"t": "Atendidas varias personas por inhalación de humo en el incendio en una vivienda de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/atendidas-personas-inhalacion-humo-incendio-vivienda-pamplona-844901-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T18:51Z",
-"c": "Sucesos"
 },
 {
 "t": "Paula Agorreta conquista bronce en la Supercopa de España cadete en el Navarra Arena",
@@ -107,13 +170,6 @@
 "c": "Navarra"
 },
 {
-"t": "Moi Gómez se cae de la convocatoria ante el Elche",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/05/moi-gomez-cae-convocatoria-elche-844863-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T12:20Z",
-"c": "Navarra"
-},
-{
 "t": "Vandalismo arruina arco navideño en el Paseo Anelier de la Rochapea",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/destrozan-un-arco-de-decoracion-navidena-en-el-paseo-anelier-de-la-rochapea/",
 "f": "Pamplona Actual",
@@ -163,20 +219,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Buen horario para el Real Sociedad-Osasuna en medio de las vacaciones navideñas",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/05/buen-horario-real-sociedad-osasuna-medio-vacaciones-navidenas-844847-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T10:43Z",
-"c": "Deportes"
-},
-{
-"t": "Aplausos y lágrimas en la despedida de uno de los rostros históricos de 'El tiempo'",
-"u": "https://www.diariodenavarra.es/noticias/magazine/television/2026/12/05/aplausos-lagrimas-despedida-rostros-historicos-844842-107.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T10:35Z",
-"c": "El tiempo"
-},
-{
 "t": "El auge del coche eléctrico y las ayudas: las ventas crecen un 114% y hunden al diésel",
 "u": "https://www.cope.es/emisoras/navarra/noticias/auge-coche-electrico-ayudas-ventas-crecen-114-hunden-diesel-20261205_3488349.html",
 "f": "COPE",
@@ -205,13 +247,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Cruz Roja Navarra suma más de 5.600 voluntarios con un 63% de mujeres",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/cruz-roja-navarra-cuenta-con-mas-de-5600-personas-voluntarias-el-63-mujeres/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T09:14Z",
-"c": "Navarra"
-},
-{
 "t": "Pamplona se prepara para la Vigilia de la Inmaculada, un \"momento de pausa\" para encontrar el rumbo",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/noticias/pamplona-prepara-vigilia-inmaculada-momento-pausa-encontrar-rumbo-20261205_3488356.html",
 "f": "COPE",
@@ -219,39 +254,11 @@
 "c": "Navarra"
 },
 {
-"t": "La Policía Foral refuerza controles de velocidad y sustancias en carreteras navarras por el puente festivo",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-intensifica-los-controles-de-velocidad-alcohol-y-drogas-en-las-carreteras-navarras-durante-el-puente-de-la-constitucion-y-la-inmaculada/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T08:21Z",
-"c": "Sucesos"
-},
-{
 "t": "Policía Foral activa un dispositivo especial de vigilancia en la carretera durante el puente festivo",
 "u": "https://www.europapress.es/navarra/noticia-policia-foral-activa-dispositivo-especial-vigilancia-carretera-puente-festivo-20261205091558.html",
 "f": "Europa Press",
 "d": "2026-12-05T08:15Z",
 "c": "Sucesos"
-},
-{
-"t": "El futuro de Volkswagen se fabrica en Navarra y VW Sagamóvil lo acerca a tu casa",
-"u": "https://www.diariodenavarra.es/noticias/vivir/motor/2026/12/05/futuro-volkswagen-fabrica-navarra-vw-sagamovil-acerca-casa-843963-113.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra, en el podio del Corredor Azul de Longevidad extrema: ¿qué nos hace vivir tanto?",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/05/navarra-podio-corredor-azul-longevidad-extrema-vivir-tanto-844800-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Skoda se hace navarro: el Epiq estrena una nueva historia de la mano de Irumóvil",
-"u": "https://www.diariodenavarra.es/noticias/vivir/motor/2026/12/05/skoda-navarro-epiq-estrena-nueva-historia-mano-irumovil-843965-113.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "04 DIC 2026 | EL PARTIDAZO DE COPE",
@@ -392,41 +399,6 @@
 "f": "Europa Press",
 "d": "2026-12-04T09:34Z",
 "c": "Navarra"
-},
-{
-"t": "El Ayuntamiento duplicará, debido a la demanda existente, el número de bodas civiles rápidas que se celebran los primeros viernes de cada mes en la Casa Consistorial",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-duplicara-debido-la-demanda-existente-el-numero-de-bodas",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-04T08:57Z",
-"c": "Navarra"
-},
-{
-"t": "Del piano y el kung-fu a conquistar más de 26 países con tecnología navarra",
-"u": "https://navarracapital.es/del-piano-y-el-kung-fu-a-conquistar-mas-de-26-paises-con-tecnologia-navarra/",
-"f": "Navarra Capital",
-"d": "2026-12-04T08:47Z",
-"c": "Navarra"
-},
-{
-"t": "El Ayuntamiento inicia los trámites para el derribo de los edificios de la calle Jarauta 84-86 y la construcción en ese lugar de un nuevo inmueble con siete viviendas protegidas",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-inicia-los-tramites-para-el-derribo-de-los-edificios-de-la-0",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-04T08:47Z",
-"c": "Economía"
-},
-{
-"t": "Pamplona renueva su asistente virtual, basado en inteligencia artificial, para facilitar la búsqueda y el acceso bilingüe a la información municipal actualizada",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-renueva-su-asistente-virtual-basado-en-inteligencia-artificial-para",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-04T08:45Z",
-"c": "Navarra"
-},
-{
-"t": "ACAN: La colaboración es el motor de nuestra industria",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/04/acan-colaboracion-motor-nuestra-industria-843717-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-04T04:00Z",
-"c": "Economía"
 }
 ]
 }
