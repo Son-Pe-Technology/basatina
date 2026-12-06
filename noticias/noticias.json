@@ -1,6 +1,111 @@
 {
-"t": "2026-12-06T08:59Z",
+"t": "2026-12-06T12:57Z",
 "items": [
+{
+"t": "Osasuna - Elche, en directo: A dar el gran salto",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/osasuna-elche-directo-dar-gran-salto-844952-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T12:42Z",
+"c": "Deportes"
+},
+{
+"t": "Andoni Acebedo y Ainara Urrutia estrenan el podio de la Cizur-Gares",
+"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/06/andoni-acebedo-ainara-urrutia-estrenan-podio-cizur-gares-844950-51.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T12:32Z",
+"c": "Navarra"
+},
+{
+"t": "Osasuna y Elche se enfrentan en El Sadar en un duelo emocionante",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/en-directo-sigue-el-osasuna-elche-en-el-sadar/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T12:17Z",
+"c": "Deportes"
+},
+{
+"t": "Incendio en chimenea afecta el tejado de una casa en Artariain",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/un-fuego-en-la-chimenea-dana-el-tejado-de-una-vivienda-de-artariain/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T12:11Z",
+"c": "Sucesos"
+},
+{
+"t": "Un incendio causa importantes daños en una vivienda de Artariain",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/06/incendio-causa-importantes-danos-vivienda-artariain-844949-24.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T12:10Z",
+"c": "Sucesos"
+},
+{
+"t": "Un incendio de chimenea calcina el tejado de una vivienda en Artariáin",
+"u": "https://www.europapress.es/navarra/noticia-incendio-chimenea-calcina-tejado-vivienda-artariain-20261206130448.html",
+"f": "Europa Press",
+"d": "2026-12-06T12:04Z",
+"c": "Sucesos"
+},
+{
+"t": "Paco González y su nueva etapa como comentarista de Tiempo de Juego: \"Voy a ser una mezcla de Poli, Guasch, Petón y Valdano\"",
+"u": "https://www.cope.es/programas/tiempo-de-juego/noticias/paco-gonzalez-nueva-etapa-comentarista-juego-mezcla-poli-guasch-peton-valdano-20261206_3489111.html",
+"f": "COPE",
+"d": "2026-12-06T11:56Z",
+"c": "El tiempo"
+},
+{
+"t": "Alineación confirmada de Osasuna para medirse al Elche: cambios en la defensa y el centro del campo",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/alineacion-confirmada-osasuna-medirse-elche-cambios-defensa-centro-campo-844947-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T11:52Z",
+"c": "Deportes"
+},
+{
+"t": "Una cascada de agua desde el techo de Urgencias del HUN",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/cascada-agua-techo-urgencias-chn-844945-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-06T11:41Z",
+"c": "Navarra"
+},
+{
+"t": "El Defensor del Pueblo sugiere cambios en la señalización de la acera-bici de la Media Luna",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ensanches/el-defensor-del-pueblo-recomienda-revisar-la-senalizacion-de-la-acera-bici-en-la-media-luna/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T11:39Z",
+"c": "Navarra"
+},
+{
+"t": "Dos ciclistas rescatados tras extraviarse en el monte Burdindogi durante la noche",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-sangesa-y-pirineos/rescatados-dos-ciclistas-que-se-habian-perdido-de-noche-en-el-monte-burdindogi/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T11:26Z",
+"c": "Deportes"
+},
+{
+"t": "Policía Foral, Ertzaintza y Andorra se entrenan en tiro de precisión en Berrozi",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/agentes-de-la-policia-foral-la-ertzaintza-y-andorra-se-forman-juntos-como-tiradores-de-precision-en-berrozi/",
+"f": "Pamplona Actual",
+"d": "2026-12-06T11:17Z",
+"c": "Sucesos"
+},
+{
+"t": "Policía Foral, Ertzaintza y Policía de Andorra participan en un curso avanzado de Tiradores de Precisión",
+"u": "https://www.europapress.es/navarra/noticia-policia-foral-ertzaintza-policia-andorra-participan-curso-avanzado-tiradores-precision-20261206113509.html",
+"f": "Europa Press",
+"d": "2026-12-06T10:35Z",
+"c": "Sucesos"
+},
+{
+"t": "La sorpresa de Juanma Castaño con el cerebro que diseñó la retirada de Marc Márquez: \"Es alucinante\"",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/noticias/sorpresa-juanma-castano-cerebro-diseno-retirada-marc-marquez-alucinante-20261206_3488111.html",
+"f": "COPE",
+"d": "2026-12-06T10:28Z",
+"c": "Navarra"
+},
+{
+"t": "Comprar coche en Navidad: las ayudas priman al vehículo europeo y los concesionarios lanzan ofertas para cumplir objetivos",
+"u": "https://www.cope.es/emisoras/navarra/noticias/comprar-coche-navidad-ayudas-priman-vehiculo-europeo-concesionarios-lanzan-ofertas-cumplir-objetivos-20261206_3488354.html",
+"f": "COPE",
+"d": "2026-12-06T09:45Z",
+"c": "Navarra"
+},
 {
 "t": "Cañería rota en Urgencias del HUN provoca cascada de agua en los pasillos",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/una-rotura-de-caneria-en-urgencias-del-hun-inunda-pasillos-con-agua-cayendo-a-cascada-desde-el-techo/",
@@ -23,13 +128,6 @@
 "c": "Navarra"
 },
 {
-"t": "Lakuntza se vuelca con una joven que sufrió un aneurisma cerebral",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/06/lakuntza-vuelca-joven-sufrio-aneurisma-cerebral-844865-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-06T04:00Z",
-"c": "El tiempo"
-},
-{
 "t": "Plaza del Castillo, lugar de acampada",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/plaza-castillo-lugar-acampada-844891-16.html",
 "f": "Diario de Navarra",
@@ -39,13 +137,6 @@
 {
 "t": "Martina, la ‘Maricarmen’ de la calle Arrieta de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/martina-maricarmen-calle-arrieta-pamplona-844893-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-06T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "De las mujeres de 96 años a las chicas de 16: la vida en rosa de Blanca Bacaicoa en Mendavia",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/06/mujeres-96-anos-chicas-16-vida-rosa-blanca-bacaicoa-mendavia-844876-19.html",
 "f": "Diario de Navarra",
 "d": "2026-12-06T04:00Z",
 "c": "Navarra"
@@ -65,18 +156,11 @@
 "c": "Navarra"
 },
 {
-"t": "Roberto Iriguibel (carnicero): \"En Navarra somos tradicionales, cordero y solomillo son los reyes en Navidad\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/roberto-iriguibel-carnicero-navarra-tradicionales-cordero-solomillo-son-reyes-navidad-844580-15.html",
+"t": "Lakuntza se vuelca con una joven que sufrió un aneurisma cerebral",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/06/lakuntza-vuelca-joven-sufrio-aneurisma-cerebral-844865-25.html",
 "f": "Diario de Navarra",
 "d": "2026-12-06T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Javier López (pescatero): \"La merluza lleva un mes cara y el calamar es lo que más se congela\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/06/javier-lopez-pescatero-merluza-lleva-mes-cara-calamar-congela-844562-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-06T04:00Z",
-"c": "Navarra"
+"c": "El tiempo"
 },
 {
 "t": "Vidas al calor de las castañas",
@@ -121,13 +205,6 @@
 "c": "Deportes"
 },
 {
-"t": "Pamplona destina 1,7 millones de euros en 2026 a iniciativas de cooperación al desarrollo",
-"u": "https://www.europapress.es/navarra/noticia-pamplona-destina-17-millones-euros-2026-iniciativas-cooperacion-desarrollo-20261205171550.html",
-"f": "Europa Press",
-"d": "2026-12-05T16:15Z",
-"c": "Economía"
-},
-{
 "t": "Destrozo en la decoración navideña de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/destrozo-decoracion-navidena-pamplona-844877-16.html",
 "f": "Diario de Navarra",
@@ -147,13 +224,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-05T14:02Z",
 "c": "Deportes"
-},
-{
-"t": "El inesperado origen del nombre de un desaparecido comercio del centro de Pamplona cuyo local vuelve a estar en uso",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/inesperado-origen-nombre-desaparecido-comercio-centro-pamplona-cuyo-local-vuelve-844873-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T13:47Z",
-"c": "Economía"
 },
 {
 "t": "Osasuna convoca a 22 jugadores contra Elche sin Bretones, Aitor, Rockson y Moi Gómez",
@@ -177,13 +247,6 @@
 "c": "Navarra"
 },
 {
-"t": "Jon Guajardo impulsa áreas clínicas y trabajo en red para optimizar recursos en Navarra",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/el-gerente-de-osasunbidea-jonguajardo-defiende-las-areas-clinicas-y-el-trabajo-en-red-para-compartir-recursos-en-toda-navarra/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T12:02Z",
-"c": "Navarra"
-},
-{
 "t": "Óscar de Frutos, jugador del Real Ávila, avisa al Real Madrid: \"Si no traen a los mejores, lo van a pasar muy mal\"",
 "u": "https://www.cope.es/programas/el-partidazo-de-cope/audios/oscar-frutos-jugador-real-avila-avisa-real-madrid-no-traen-mejores-pasar-mal-20261205_3488925.html",
 "f": "COPE",
@@ -198,24 +261,10 @@
 "c": "Deportes"
 },
 {
-"t": "Detenida una persona de alta peligrosidad y múltiples antecedentes en una localidad de la comarca de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/detenida-persona-alta-peligrosidad-multiples-antecedentes-localidad-comarca-pamplona-844854-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-05T11:09Z",
-"c": "Sucesos"
-},
-{
 "t": "Detenido en la Cendea de Galar un hombre con múltiples antecedentes y una requisitoria de ingreso en prisión",
 "u": "https://www.europapress.es/navarra/noticia-detenido-cendea-galar-hombre-multiples-antecedentes-requisitoria-ingreso-prision-20261205120717.html",
 "f": "Europa Press",
 "d": "2026-12-05T11:07Z",
-"c": "Sucesos"
-},
-{
-"t": "Hombre de 37 años evade captura en coche y se oculta en la Cendea de Galar antes de ser detenido",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/detenido-en-la-cendea-de-galar-un-hombre-de-37-anos-con-orden-de-ingreso-en-prision-tras-huir-en-coche-y-ocultarse-en-una-vivienda/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T11:05Z",
 "c": "Sucesos"
 },
 {
@@ -224,27 +273,6 @@
 "f": "COPE",
 "d": "2026-12-05T09:45Z",
 "c": "Navarra"
-},
-{
-"t": "Contigo Tudela denuncia que el presupuesto récord de 2027 reduce un 73 % la cooperación al desarrollo",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/contigo-tudela-critica-que-el-presupuesto-record-de-2027-recorte-un-73-la-cooperacion-al-desarrollo/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T09:42Z",
-"c": "Navarra"
-},
-{
-"t": "Osasuna busca estabilidad en una semana crucial entre la Copa y LaLiga",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-afronta-una-semana-clave-entre-la-copa-y-laliga-para-encontrar-la-regularidad/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T09:42Z",
-"c": "Deportes"
-},
-{
-"t": "Policía Nacional salva a mujer atragantada en centro comercial de Tudela",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/agentes-de-policia-nacional-auxilian-en-tudela-a-una-mujer-atragantada-en-un-centro-comercial/",
-"f": "Pamplona Actual",
-"d": "2026-12-05T09:27Z",
-"c": "Sucesos"
 },
 {
 "t": "Pamplona se prepara para la Vigilia de la Inmaculada, un \"momento de pausa\" para encontrar el rumbo",
@@ -350,55 +378,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-04T14:03Z",
 "c": "Economía"
-},
-{
-"t": "Tudela presenta un presupuesto récord de 57,5 millones para 2027 con los impuestos congelados",
-"u": "https://www.cope.es/emisoras/navarra/noticias/tudela-presenta-presupuesto-record-57-5-millones-2027-impuestos-congelados-20261204_3488486.html",
-"f": "COPE",
-"d": "2026-12-04T12:36Z",
-"c": "Economía"
-},
-{
-"t": "Tudela contará en 2027 con un nuevo presupuesto \"récord\" de 57,5 millones de euros, un 5,62% más que en 2026",
-"u": "https://www.europapress.es/navarra/noticia-tudela-contara-2027-nuevo-presupuesto-record-575-millones-euros-562-mas-2026-20261204132030.html",
-"f": "Europa Press",
-"d": "2026-12-04T12:20Z",
-"c": "Economía"
-},
-{
-"t": "La financiación de Elkargi en Navarra crece un 12,8 % y supera los 58 millones en 2026",
-"u": "https://navarracapital.es/la-financiacion-de-elkargi-en-navarra-crece-un-128-y-supera-los-58-millones-en-2026/",
-"f": "Navarra Capital",
-"d": "2026-12-04T11:52Z",
-"c": "Economía"
-},
-{
-"t": "El Ayuntamiento imparte formación en sostenibilidad y activación ciudadana dirigida a profesionales y personal técnico municipal de cultura",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-imparte-formacion-en-sostenibilidad-y-activacion-ciudadana",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-04T11:17Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra registra un noviembre muy cálido y con pocas lluvias que deja los embalses al 30% de su capacidad",
-"u": "https://www.cope.es/emisoras/navarra/noticias/navarra-registra-noviembre-calido-pocas-lluvias-deja-embalses-30-capacidad-20261204_3488362.html",
-"f": "COPE",
-"d": "2026-12-04T11:02Z",
-"c": "El tiempo"
-},
-{
-"t": "Arrasate presume de un Osasuna \"práctico y enchufado\" para pasar de ronda en Copa",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-presume-osasuna-practico-enchufado-pasar-ronda-copa-20261204_3488350.html",
-"f": "COPE",
-"d": "2026-12-04T10:54Z",
-"c": "Deportes"
-},
-{
-"t": "Desmantelado en Tudela un taller clandestino que albergaba estupefacientes y una plantación de marihuana",
-"u": "https://www.europapress.es/navarra/noticia-desmantelado-tudela-taller-clandestino-albergaba-estupefacientes-plantacion-marihuana-20261204103431.html",
-"f": "Europa Press",
-"d": "2026-12-04T09:34Z",
-"c": "Navarra"
 }
 ]
 }
