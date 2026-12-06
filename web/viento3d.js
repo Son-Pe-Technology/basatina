@@ -113,7 +113,7 @@ async function abrir(centro){if(V)return;
       sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19,attribution:'Ortofoto PNOA © IGN'},
       dem:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium',attribution:'Relieve: Terrain Tiles (AWS)'},
       demh:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium'}},
-     layers:[{id:'fondo',type:'background',paint:{'background-color':'#1b2a1f'}},{id:'sat',type:'raster',source:'sat'},
+     layers:[{id:'fondo',type:'background',paint:{'background-color':'#c9d9e6'}},{id:'sat',type:'raster',source:'sat'},
        {id:'sombra',type:'hillshade',source:'demh',paint:{'hillshade-exaggeration':.35,'hillshade-shadow-color':'#0b1a10'}}],
      terrain:{source:'dem',exaggeration:1.4},sky:{'sky-color':'#7fb3e8','horizon-color':'#d8e8f5','fog-color':'#c9d9e6','sky-horizon-blend':.6,'horizon-fog-blend':.6,'fog-ground-blend':.2}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
