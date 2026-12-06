@@ -1,5 +1,5 @@
 {
- "version": 825,
+ "version": 826,
  "apk": 43,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -286,7 +286,7 @@
   "notif-aviso.js": "a5ecd0ffa33e66e48d63be4a80573a5266762c2e",
   "novedades.js": "3ba504a58269b142d7a44a682995748174266737",
   "ocio-ui.js": "d13d84d7c9140fd577491c4504476dd3c052df3a",
-  "ocio.js": "6430d1123db3ed30b712d74f554a6620fd7bf6d1",
+  "ocio.js": "9436fd775d21246e38b6214547c70f745ccf6396",
   "oficial.js": "882650e1e8b4034051139c8568cc6e5c35365bc1",
   "padel-ui.js": "d2dd507f21c4f4210f267617956dd04b2e507c21",
   "padel.js": "323b700256fba14f8a8e70f8ff5d305b96829ccd",
