@@ -46,7 +46,7 @@ const color=v=>{let c=ESC[0][1];for(const [k,col] of ESC)if(v>=k)c=col;return c;
 
 /* ---------- carga del programa del mapa (el mismo del GPS) ---------- */
 function carga(src,cssF){return new Promise((ok,ko)=>{const e=document.createElement(cssF?'link':'script');if(cssF){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
-const webgl=()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false;}};
+const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
 
 /* ---------- la rejilla de viento ---------- */
 const CACHE={};
@@ -121,14 +121,18 @@ async function abrir(centro){if(V)return;
     w=Math.max(w,c.lng-1.2);e=Math.min(e,c.lng+1.2);s=Math.max(s,c.lat-.9);n=Math.min(n,c.lat+.9);
     const r=Math.max(.005,Math.pow(10,Math.floor(Math.log10(Math.max(e-w,n-s))))/10);
     const R=x=>Math.round(x/r)*r;return {w:R(w),e:R(e),s:R(s),n:R(n)};};
-  async function actualiza(){const n=++V.pide;const b=caja();if(!isFinite(b.w)||b.e-b.w<.005)return;
+  // 6 dic. 2026: Open‑Meteo cuenta CADA punto como una consulta (gratis: 600 por minuto) y al mover el mapa varias veces
+  // salía «No se pudo cargar el viento». Si lo que se ve ya está dentro de la rejilla que tenemos (y no te has acercado
+  // mucho), no se vuelve a pedir; y como mucho 10×12 puntos.
+  const dentro=(b,g)=>{if(!g)return false;const dx=(g.b.e-g.b.w)/(g.cols-1)*.5,dy=(g.b.n-g.b.s)/(g.filas-1)*.5;return b.w>=g.b.w-dx&&b.e<=g.b.e+dx&&b.s>=g.b.s-dy&&b.n<=g.b.n+dy;};
+  async function actualiza(){const b=caja();if(!isFinite(b.w)||b.e-b.w<.005)return;if(dentro(b,V.g)&&(b.e-b.w)>(V.g.b.e-V.g.b.w)*.35)return;const n=++V.pide;
     const ancho=(b.e-b.w)*Math.cos(b.s*Math.PI/180)*111,alto=(b.n-b.s)*111;
     // nunca más fino que 1,5 km (lo que da AROME) y como mucho 12×14 puntos
-    const cols=Math.max(4,Math.min(12,Math.round(ancho/1.5))),filas=Math.max(4,Math.min(14,Math.round(alto/1.5)));
+    const cols=Math.max(4,Math.min(10,Math.round(ancho/1.5))),filas=Math.max(4,Math.min(12,Math.round(alto/1.5)));
     est('Cargando el viento…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
-    if(!g){est('No se pudo cargar el viento ahora');return;}est('');V.g=g;
+    if(!g){est(V.g?'':'No se pudo cargar el viento ahora');return;}est('');V.g=g;
     $('vt3Mod').textContent='Modelo: '+g.modelo+'.';lienzo(g);hora();semilla();}
-  let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,500);});
+  let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,900);});
   map.on('load',()=>{est('');actualiza();});
   // si la foto o el relieve tardan (mala cobertura), el viento no los espera
   map.on('style.load',()=>est(''));setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);

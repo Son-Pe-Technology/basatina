@@ -44,7 +44,8 @@ const css=document.createElement('style');css.textContent=`
 document.head.appendChild(css);
 
 function carga(src,cssF){return new Promise((ok,ko)=>{const e=document.createElement(cssF?'link':'script');if(cssF){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
-const webgl=()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false;}};
+// comprueba si hay 3D y SUELTA el contexto de prueba (los móviles solo dejan tener unos pocos a la vez)
+const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
 const mezcla=(a,b,f)=>a+(b-a)*f;
 
 /* ---------- la rejilla: lluvia, nubes, temperatura y viento ---------- */
@@ -104,8 +105,11 @@ async function abrir(centro,nombre){if(V)return;
   const tw=(typeof TOWNS!=='undefined'&&TOWNS[TOWN])?TOWNS[TOWN]:null;
   const yo=centro||(tw?[tw[2],tw[1]]:[-1.6432,42.8169]);V.yo=yo;V.nom=nombre||(tw?String(tw[0]).split(/[\/(]/)[0].trim():'Pamplona');
   // cámara baja y casi horizontal, un poco al sur del pueblo para que el pueblo quede delante, mirando al norte
-  const BAJA={center:[yo[0],yo[1]+.012],zoom:12.6,pitch:78,bearing:-15};
-  const map=V.map=new maplibregl.Map({container:'ll3Map',...BAJA,maxPitch:85,attributionControl:{compact:true},
+  // 6 dic. 2026: en el móvil salía NEGRO arrancando tan bajo (78°, zoom 12,6): demasiadas teselas hasta el horizonte
+  // para la memoria gráfica. Ahora arranca como el viento en 3D y, cuando el mapa ya está pintado, baja despacio.
+  const BAJA={center:[yo[0],yo[1]+.01],zoom:12,pitch:72,bearing:-15};
+  const map=V.map=new maplibregl.Map({container:'ll3Map',center:yo,zoom:10.6,pitch:55,bearing:-15,maxPitch:75,
+    pixelRatio:Math.min(2,window.devicePixelRatio||1),maxTileCacheSize:120,fadeDuration:0,attributionControl:{compact:true},
     style:{version:8,sources:{
       sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19,attribution:'Ortofoto PNOA © IGN'},
       dem:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium',attribution:'Relieve: Terrain Tiles (AWS)'},
@@ -116,7 +120,7 @@ async function abrir(centro,nombre){if(V)return;
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
   try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
   const cont=$('ll3Map'),cv=$('ll3Cv');
-  const tam=()=>{const d=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(cont.clientWidth*d);cv.height=Math.round(cont.clientHeight*d);V.dpr=d;};
+  const tam=()=>{const d=Math.min(1.5,window.devicePixelRatio||1);cv.width=Math.round(cont.clientWidth*d);cv.height=Math.round(cont.clientHeight*d);V.dpr=d;};
   tam();window.addEventListener('resize',tam);
 
   // la caja que se ve (igual que en el viento en 3D: con el mapa inclinado se alarga hacia donde mira la cámara)
@@ -128,17 +132,24 @@ async function abrir(centro,nombre){if(V)return;
     if(fx>0)e+=ex*fx/kc;else w+=ex*fx/kc;if(fy>0)n+=ex*fy;else s+=ex*fy;
     w=Math.max(w,c.lng-1.2);e=Math.min(e,c.lng+1.2);s=Math.max(s,c.lat-.9);n=Math.min(n,c.lat+.9);
     const r=Math.max(.005,Math.pow(10,Math.floor(Math.log10(Math.max(e-w,n-s))))/10);const R=x=>Math.round(x/r)*r;return {w:R(w),e:R(e),s:R(s),n:R(n)};};
-  async function actualiza(){const n=++V.pide;const b=caja();if(!isFinite(b.w)||b.e-b.w<.005)return;
+  // Open‑Meteo cuenta CADA punto como una consulta (gratis: 600 por minuto): si lo que se ve ya está dentro de la rejilla
+  // que tenemos, no se vuelve a pedir; y como mucho 9×11 puntos.
+  const dentro=(b,g)=>g&&b.w>=g.b.w-g.dlo*.5&&b.e<=g.b.e+g.dlo*.5&&b.s>=g.b.s-g.dla*.5&&b.n<=g.b.n+g.dla*.5;
+  async function actualiza(){const b=caja();if(!isFinite(b.w)||b.e-b.w<.005)return;if(dentro(b,V.g))return;const n=++V.pide;
     const ancho=(b.e-b.w)*Math.cos(b.s*Math.PI/180)*111,alto=(b.n-b.s)*111;
-    const cols=Math.max(5,Math.min(13,Math.round(ancho/1.5))),filas=Math.max(5,Math.min(15,Math.round(alto/1.5)));
+    const cols=Math.max(5,Math.min(9,Math.round(ancho/2))),filas=Math.max(5,Math.min(11,Math.round(alto/2)));
     est('Cargando la lluvia…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
-    if(!g){est('No se pudo cargar la previsión ahora');return;}est('');V.g=g;$('ll3Mod').textContent='Modelo: '+g.modelo+'.';semilla();rotulo();}
-  let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,500);});
+    if(!g){est(V.g?'':'No se pudo cargar la previsión ahora');return;}est('');V.g=g;$('ll3Mod').textContent='Modelo: '+g.modelo+'.';semilla();rotulo();}
+  let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,900);});
   map.on('load',()=>{est('');actualiza();});setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);
-  map.on('error',e=>{console.log('lluvia3d',e&&e.error&&e.error.message);});
+  map.once('idle',()=>{if(V)map.easeTo({...BAJA,duration:3500});});
+  // errores del mapa que no son de una tesela suelta: se enseñan arriba unos segundos (para saber qué pasa si sale en negro)
+  map.on('error',e=>{const m=e&&e.error&&e.error.message;console.log('lluvia3d',m);if(m&&!e.tile&&!e.sourceId){est('Mapa: '+String(m).slice(0,90));setTimeout(()=>{if(V)est('');},8000);}});
+  // si el móvil se queda sin memoria gráfica, que lo diga en vez de quedarse en negro
+  map.on('webglcontextlost',()=>est('El móvil se ha quedado sin memoria para el 3D. Cierra y vuelve a abrir.'));
 
   // gotas: cada una tiene su punto de la rejilla, su sitio dentro de la casilla y en qué parte de la caída va
-  function semilla(){const g=V.g,n=g.cols*g.filas,porC=Math.max(10,Math.min(26,Math.round(2600/n)));V.R=[];
+  function semilla(){const g=V.g,n=g.cols*g.filas,porC=Math.max(14,Math.min(30,Math.round(2400/n)));V.R=[];
     for(let k=0;k<n;k++)for(let i=0;i<porC;i++)V.R.push({k,jx:Math.random()-.5,jy:Math.random()-.5,ph:Math.random(),sp:.55+Math.random()*.5,u:Math.random()});
     // manchas de nube fijas por casilla (3 por casilla, un poco movidas para que no se vea la rejilla)
     V.N=[];for(let k=0;k<n;k++)for(let i=0;i<3;i++)V.N.push({k,jx:(Math.random()-.5)*1.1,jy:(Math.random()-.5)*1.1,s:.8+Math.random()*.6,u:Math.random()});
