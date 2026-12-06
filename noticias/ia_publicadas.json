@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "1eafa56e4186",
+   "pub": "2026-12-06T15:32Z",
+   "titulo": "Osasuna vence al Elche con goles de Aimar y Budimir",
+   "texto": "Osasuna logró los tres puntos ante el Elche en El Sadar este domingo en la jornada 15 de LaLiga, mejorando su posición en la clasificación. El encuentro comenzó a las 14:00 horas con Jagoba Arrasate en el banquillo local y Martín Anselmi dirigiendo al equipo visitante.\n\nEl primer gol llegó de Aimar Oroz en una jugada que el árbitro revisó en el VAR tras anular inicialmente el tanto por posible fuera de juego. Tras confirmar la legalidad de la anotación, Osasuna se adelantó en el marcador. Posteriormente, Ante Budimir amplió la ventaja desde el punto de penalti tras detectarse una mano en el área del Elche. Budimir alcanzó los 100 tantos con la camiseta rojilla, hito celebrado en El Sadar, y suma ya 16 goles en LaLiga esta temporada.\n\nEl Elche fue un rival competitivo durante todo el encuentro, manteniendo la posesión del balón, especialmente en la primera parte, donde llegó a dominar el 59% de la posesión frente al 41% del equipo navarro. Los ilicitanos realizaron varias llegadas peligrosas a la portería de Herrera y demostraron ser especialistas en sumar puntos fuera de casa, aunque no consiguieron trasladar su intensidad a goles.\n\nArrasate realizó ajustes tácticos durante el partido, incluyendo cambios en el centro del campo con la entrada de Iker Muñoz y posteriores sustituciones en ataque. El encuentro fue arbitrado por Mateo Busquets, con asistencia del VAR coordinado por Valentín Pizarro. Las condiciones meteorológicas en Pamplona fueron de nubes sin lluvia, con una temperatura de alrededor de 10 grados y una humedad relativa del 68%.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/osasuna-elche-directo-dar-gran-salto-844952-32.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/en-directo-sigue-el-osasuna-elche-en-el-sadar/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/alineacion-confirmada-osasuna-medirse-elche-cambios-defensa-centro-campo-844947-32.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "eee458e90b47",
+   "pub": "2026-12-06T15:32Z",
+   "titulo": "Una rotura de tubería inunda Urgencias del HUN esta madrugada",
+   "texto": "Una conducción de agua se rompió en el edificio de Urgencias del Hospital Universitario de Navarra poco antes de las dos de la madrugada de hoy domingo. El fallo provocó que el agua cayera en cascada desde el techo, empapando varios pasillos del área y sorprendiendo al personal sanitario que se encontraba trabajando en ese momento.\n\nLos operarios de mantenimiento del HUN acudieron rápidamente junto con bomberos para reparar la fuga. Una vez realizadas las comprobaciones necesarias en la instalación, las estancias de triaje del área de Urgencias reanudaron su funcionamiento normal sin más incidencias.\n\nNo se ha reportado afectación a la asistencia de pacientes tras los trabajos de reparación.",
+   "pueblo": "Pamplona",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/cascada-agua-techo-urgencias-chn-844945-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/una-rotura-de-caneria-en-urgencias-del-hun-inunda-pasillos-con-agua-cayendo-a-cascada-desde-el-techo/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "d4a6edcce7e8",
    "pub": "2026-12-06T07:55Z",
    "titulo": "Paula Agorreta logra el bronce en la Supercopa cadete de judo en Pamplona",
@@ -705,49 +747,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "a7d7ac11db19",
-   "pub": "2026-12-02T11:14Z",
-   "titulo": "El Choko de Remigio logra su primera estrella Michelin en Tudela",
-   "texto": "El restaurante tudelano El Choko de Remigio ha recibido su primera estrella Michelin, anunciado el martes en la ceremonia de Huesca. Los hermanos Luis y Juan Salcedo dirigen este espacio que apuesta por cocina basada en verduras de huerta navarra según sus ciclos naturales. La Guía Michelin ha destacado cómo el restaurante reinterpreta las hortalizas con técnica moderna, valorando productos como los tomates locales. El establecimiento acumula además un Sol Repsol y figura entre los ocho mejores gastronómicos de Navarra según la Guía Macarfi. Luis Salcedo fue elegido mejor chef de 2026 por InGastro y Diario de Navarra.",
-   "pueblo": "Tudela",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/el-choko-de-remigio-en-tudela-logra-su-primera-estrella-michelin-por-su-cocina-de-huerta/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/02/el-choko-de-remigio-consigue-su-primera-estrella-michelin-y-situa-a-tudela-en-el-mapa-de-la-alta-cocina-ser-tudela/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/01/choko-remigio-entra-olimpo-gastronomia-844461-109.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "76176e56db7f",
-   "pub": "2026-12-01T22:42Z",
-   "titulo": "Rescatados dos senderistas perdidos en la Higa de Monreal",
-   "texto": "El Grupo de Rescate Técnico de bomberos localizó este martes a dos excursionistas extraviados en la Higa de Monreal. Según el gobierno foral, se recibió el aviso a las 18:40 horas. Los senderistas fueron hallados en buen estado de salud, por lo que no requirieron atención médica ni traslado. Los equipos de rescate los acompañaron hasta su vehículo.",
-   "pueblo": "Higa de Monreal",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/01/rescatados-dos-senderistas-higa-monreal-844466-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/rescatan-a-dos-personas-que-se-habian-perdido-en-la-higa-de-monreal/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-05T23:57Z"
+ "t": "2026-12-06T15:32Z"
 }
