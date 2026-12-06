@@ -13,6 +13,8 @@
    - Barra de tiempo en cuartos de hora (se mezcla una hora con la siguiente para que la lluvia se mueva suave) y ▶️.
    - Entrada: botón en El tiempo, debajo del del viento en 3D.
    Ojo: es la PREVISIÓN del modelo, no el radar, y las nubes son un dibujo orientativo (el modelo no da su forma).
+   - El lienzo va FUERA del contenedor del mapa (hermano, encima): con el lienzo dentro, en el S25 Ultra el mapa salía negro.
+   - Botón «Nubes y lluvia» para ver solo el mapa.
    Todo va con nombres «ll3…» para no chocar con viento3d.js (vt3…) ni ampliacion.js (v3…).
    ===================================================================== */
 (function(){
@@ -26,7 +28,8 @@ const css=document.createElement('style');css.textContent=`
 #ll3Box{position:fixed;inset:0;z-index:99991;background:#0b1118;display:flex;flex-direction:column}
 #ll3Box .l3Cab{display:flex;align-items:center;gap:8px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);z-index:3}
 #ll3Box .l3Cab b{flex:1;font-size:16px;color:#1d1d1d}
-#ll3Map{flex:1;position:relative}
+#ll3Zona{flex:1;position:relative;overflow:hidden}
+#ll3Map{position:absolute;inset:0}
 #ll3Cv{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 #ll3Pie{position:absolute;left:8px;right:8px;bottom:max(10px,env(safe-area-inset-bottom));z-index:5;background:rgba(255,255,255,.95);border-radius:16px;padding:10px 12px;box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:13px;color:#1d1d1d}
 #ll3Pie .l3Av{font-weight:800;font-size:14px;margin-bottom:6px}
@@ -88,12 +91,12 @@ async function abrir(centro,nombre){if(V)return;
   if(!webgl()){toast('Este móvil no puede mostrar mapas en 3D');return;}
   const box=document.createElement('div');box.id='ll3Box';
   box.innerHTML=`<div class="l3Cab"><b>Lluvia en 3D</b><button class="btn pri" type="button">✕ Cerrar</button></div>
-   <div id="ll3Map"><canvas id="ll3Cv"></canvas><div id="ll3Est"></div>
+   <div id="ll3Zona"><div id="ll3Map"></div><canvas id="ll3Cv"></canvas><div id="ll3Est"></div>
     <div id="ll3Pie"><div class="l3Av" id="ll3Av">Mirando el cielo…</div>
      <div class="l3F"><button class="l3Play" type="button" id="ll3Play" aria-label="Reproducir">▶</button><input type="range" id="ll3R" min="0" max="${PASOS}" value="0" step="1" aria-label="Hora"><span class="l3H" id="ll3H">Ahora</span></div>
      <div class="l3Ley"><span style="background:#e2e6ea">Nubes</span><span style="background:#969ea8">Débil</span><span style="background:#5c6470;color:#fff">Moderada</span><span style="background:#3476de;color:#fff">Fuerte</span><span style="background:#46a0ff">Muy fuerte</span></div>
      <div class="note" style="margin-top:4px"><span>Previsión, no radar: las nubes son un dibujo orientativo.</span> <span id="ll3Mod"></span> <span>⚠️ ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES</span></div>
-     <div class="l3Bt"><button class="btn on" type="button" id="ll3Baja">Vista baja</button><button class="btn" type="button" id="ll3Alta">Desde arriba</button><button class="btn" type="button" id="ll3Nav">Toda Navarra</button></div></div></div>`;
+     <div class="l3Bt"><button class="btn on" type="button" id="ll3Baja">Vista baja</button><button class="btn" type="button" id="ll3Alta">Desde arriba</button><button class="btn" type="button" id="ll3Nav">Toda Navarra</button><button class="btn on" type="button" id="ll3Ver">Nubes y lluvia</button></div></div></div>`;
   document.body.appendChild(box);document.documentElement.style.overflow='hidden';
   const est=t=>{const e=$('ll3Est');e.textContent=t||'';e.style.display=t?'block':'none';};
   V={box,map:null,g:null,t:0,play:false,raf:0,R:[],pide:0,last:0,acc:0,cielo:-1};
@@ -109,7 +112,9 @@ async function abrir(centro,nombre){if(V)return;
   // para la memoria gráfica. Ahora arranca como el viento en 3D y, cuando el mapa ya está pintado, baja despacio.
   const BAJA={center:[yo[0],yo[1]+.01],zoom:12,pitch:72,bearing:-15};
   const map=V.map=new maplibregl.Map({container:'ll3Map',center:yo,zoom:10.6,pitch:55,bearing:-15,maxPitch:75,
-    pixelRatio:Math.min(2,window.devicePixelRatio||1),maxTileCacheSize:120,fadeDuration:0,attributionControl:{compact:true},
+    pixelRatio:Math.min(2,window.devicePixelRatio||1),fadeDuration:0,attributionControl:{compact:true},
+    // 6 dic. 2026: en el S25 Ultra el mapa no se veía (negro) aunque las nubes sí: se guarda el dibujo del mapa entre fotogramas
+    canvasContextAttributes:{preserveDrawingBuffer:true,antialias:false},
     style:{version:8,sources:{
       sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19,attribution:'Ortofoto PNOA © IGN'},
       dem:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium',attribution:'Relieve: Terrain Tiles (AWS)'},
@@ -169,6 +174,7 @@ async function abrir(centro,nombre){if(V)return;
     $('ll3Av').textContent=av;}
   $('ll3R').oninput=e=>{V.t=+e.target.value;V.play=false;$('ll3Play').textContent='▶';rotulo();};
   $('ll3Play').onclick=()=>{V.play=!V.play;$('ll3Play').textContent=V.play?'❚❚':'▶';$('ll3Play').setAttribute('aria-label',V.play?'Pausar':'Reproducir');if(V.play&&V.t>=PASOS)V.t=0;};
+  $('ll3Ver').onclick=e=>{const on=cv.style.display==='none';cv.style.display=on?'':'none';e.target.classList.toggle('on',on);};
   const marca=id=>['ll3Baja','ll3Alta','ll3Nav'].forEach(x=>$(x).classList.toggle('on',x===id));
   $('ll3Baja').onclick=()=>{marca('ll3Baja');map.flyTo({...BAJA,duration:1800});};
   $('ll3Alta').onclick=()=>{marca('ll3Alta');map.flyTo({center:yo,zoom:10.2,pitch:50,bearing:0,duration:1800});};
