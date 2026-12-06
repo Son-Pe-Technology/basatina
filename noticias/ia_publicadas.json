@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "0fd966f01519",
+   "pub": "2026-12-06T16:57Z",
+   "titulo": "Policía Foral, Ertzaintza y Andorra completan curso de tiradores de precisión",
+   "texto": "Agentes de los grupos especiales de la Policía Foral de Navarra, la Ertzaintza y la policía andorrana han finalizado recientemente un programa de formación avanzada en tiro de precisión. El entrenamiento, organizado por la Academia Vasca de Policía y Emergencias, se ha llevado a cabo en las instalaciones que la Ertzaintza tiene en Berrozi, según informó el domingo la Policía Foral.\n\nEl curso ha profundizado en aspectos técnicos como el manejo de armas de largo alcance, sistemas ópticos de última generación y cálculos balísticos complejos. Los participantes también han estudiado cómo las condiciones climáticas afectan a la trayectoria de los disparos. En la práctica, han realizado ejercicios simulados en diferentes escenarios —tanto urbanos como rurales— para prepararse ante situaciones de alto riesgo.\n\nLa iniciativa ha perseguido dos objetivos principales: mejorar la destreza operativa de los especialistas en armas de largo alcance y fortalecer la coordinación entre las tres instituciones. Según la Policía Foral, la formación conjunta ha permitido unificar procedimientos y consolidar canales de cooperación que resultan esenciales cuando estos cuerpos deben actuar coordinadamente en operaciones críticas.\n\nEl Grupo de Intervenciones Especiales foral rige su trabajo bajo el lema «Amat Victoria Curam» —la victoria favorece a quienes se preparan—, una filosofía que se sostiene en la disciplina, la precisión técnica y la búsqueda permanente de la excelencia. La Policía Foral subraya que estos ciclos de actualización constante y la colaboración interinstitucional son fundamentales para garantizar respuestas efectivas y seguras cuando el riesgo es elevado.",
+   "pueblo": "Berrozi",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/agentes-de-la-policia-foral-la-ertzaintza-y-andorra-se-forman-juntos-como-tiradores-de-precision-en-berrozi/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-foral-ertzaintza-policia-andorra-participan-curso-avanzado-tiradores-precision-20261206113509.html"
+    }
+   ]
+  },
+  {
    "id": "1eafa56e4186",
    "pub": "2026-12-06T15:32Z",
    "titulo": "Osasuna vence al Elche con goles de Aimar y Budimir",
@@ -725,25 +743,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-refuerza-la-senaletica-de-zona-inundable-en-los"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5978231b76c9",
-   "pub": "2026-12-02T14:08Z",
-   "titulo": "Iruña Ekintzaile cierra su edición 2026 con 170 participantes y apoyo a comercios",
-   "texto": "El programa Iruña Ekintzaile - Pamplona Emprende ha concluido este martes su edición anual con la participación de más de 170 personas. Organizado por el Ayuntamiento de Pamplona y CEIN, ha brindado asesoramiento personalizado a 46 negocios activos de la ciudad e impartido 12 sesiones formativas gratuitas sobre gestión económica, marketing digital y relevo generacional. El encuentro de clausura en el hotel Tres Reyes incluyó una ponencia de Sonia Romero sobre el valor del comercio local para la economía de proximidad. El programa también dedicó especial atención al relevo generacional con un taller dirigido tanto a propietarios que plantean transmitir su negocio como a personas interesadas en asumir actividades comerciales existentes.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/mas-de-170-personas-participan-en-iruna-ekintzaile-el-programa-de-pamplona-para-reforzar-el-comercio-local/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/mas-de-170-personas-participan-este-ano-en-el-programa-iruna-ekintzaile"
     }
    ],
    "auto": true
