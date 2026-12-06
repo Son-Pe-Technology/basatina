@@ -51,17 +51,31 @@ function carga(src,cssF){return new Promise((ok,ko)=>{const e=document.createEle
 const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
 const mezcla=(a,b,f)=>a+(b-a)*f;
 
+/* ---------- freno con Open‑Meteo (6 dic. 2026) ----------
+   Open‑Meteo es gratis pero cuenta CADA punto de la rejilla como una consulta (600/min, 5.000/hora, 10.000/día por conexión).
+   Con las pruebas de la lluvia y el viento en 3D se gastó el cupo y se quedó sin datos TODA la app (El tiempo incluido).
+   Ahora: si Open‑Meteo dice «basta» (429) o falla, las pantallas 3D paran 20 min (compartido entre las dos, en localStorage),
+   y si una petición falla NO se prueba otro modelo (antes se repetía hasta 3 veces). */
+const FRENO='bn3dFreno';
+const frenado=()=>{try{return Date.now()<+(localStorage.getItem(FRENO)||0);}catch(e){return false;}};
+const frena=m=>{try{localStorage.setItem(FRENO,String(Date.now()+(m||20)*60e3));}catch(e){}};
+async function pedir(u){if(frenado())return null;
+  try{let code=0,j=null;
+    if(typeof APP!=='undefined'&&APP&&typeof netGet==='function'){const r=await netGet(u);code=r&&r.code;if(code===200)j=JSON.parse(r.body);}
+    else{const r=await fetch(u);code=r.status;if(r.ok)j=await r.json();}
+    if(code===429)frena(20);else if(!j)frena(3);
+    return j;}catch(e){frena(3);return null;}}
 /* ---------- la rejilla: lluvia, nubes, temperatura y viento ---------- */
 const CACHE={};
 async function rejilla(b,cols,filas){const key=[b.w,b.e,b.s,b.n].map(x=>x.toFixed(2)).join(',')+'|'+cols+'x'+filas;
   const c=CACHE[key];if(c&&Date.now()-c.t<10*60e3)return c.g;
   const la=[],lo=[];for(let j=0;j<filas;j++)for(let i=0;i<cols;i++){la.push((b.s+(b.n-b.s)*j/(filas-1)).toFixed(4));lo.push((b.w+(b.e-b.w)*i/(cols-1)).toFixed(4));}
   const base=`${OMU}?latitude=${la.join(',')}&longitude=${lo.join(',')}&hourly=precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m&forecast_hours=${HORAS}&timezone=Europe%2FMadrid`;
-  const pide=async m=>{try{const r=await getJSON(base+(m?'&models='+m:''),0);return Array.isArray(r)?r:(r&&r.hourly?[r]:null);}catch(e){return null;}};
+  const pide=async m=>{const r=await pedir(base+(m?'&models='+m:''));if(!r)return 'ERR';return Array.isArray(r)?r:(r&&r.hourly?[r]:null);};
   const vacio=x=>!x||x.filter(p=>p&&p.hourly&&p.hourly.precipitation&&p.hourly.precipitation[0]!=null&&p.hourly.cloud_cover&&p.hourly.cloud_cover[0]!=null).length<x.length*.8;
-  let A=await pide('meteofrance_arome_france_hd'),modelo='AROME 1,5 km';
-  if(vacio(A)){A=await pide('meteofrance_arome_france');modelo='AROME 2,5 km';}
-  if(vacio(A)){A=await pide(null);modelo='Open‑Meteo';}
+  // AROME HD no trae las nubes: se va directo a AROME 2,5 km (antes se pedía HD y luego este: el doble de consultas)
+  let A=await pide('meteofrance_arome_france'),modelo='AROME 2,5 km';if(A==='ERR')return null;
+  if(vacio(A)){A=await pide(null);modelo='Open‑Meteo';if(A==='ERR')return null;}
   if(!A||!A[0]||!A[0].hourly)return null;
   const n=cols*filas,times=A[0].hourly.time||[];
   const H=times.map((t,h)=>{const P=new Float32Array(n),C=new Float32Array(n),T=new Float32Array(n).fill(10),U=new Float32Array(n),V=new Float32Array(n);
@@ -146,6 +160,7 @@ async function abrir(centro,nombre){if(V)return;
   async function actualiza(){const b=caja();if(!isFinite(b.w)||b.e-b.w<.005)return;if(dentro(b,V.g))return;const n=++V.pide;
     const ancho=(b.e-b.w)*Math.cos(b.s*Math.PI/180)*111,alto=(b.n-b.s)*111;
     const cols=Math.max(5,Math.min(9,Math.round(ancho/2))),filas=Math.max(5,Math.min(11,Math.round(alto/2)));
+    if(frenado()){est('Open‑Meteo pide esperar un poco: vuelve a probar en unos minutos');return;}
     est('Cargando la lluvia…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
     if(!g){est(V.g?'':'No se pudo cargar la previsión ahora');return;}est('');V.g=g;$('ll3Mod').textContent='Modelo: '+g.modelo+'.';semilla();rotulo();}
   let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,900);});

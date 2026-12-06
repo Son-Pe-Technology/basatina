@@ -48,6 +48,20 @@ const color=v=>{let c=ESC[0][1];for(const [k,col] of ESC)if(v>=k)c=col;return c;
 function carga(src,cssF){return new Promise((ok,ko)=>{const e=document.createElement(cssF?'link':'script');if(cssF){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
 const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
 
+/* ---------- freno con Open‑Meteo (6 dic. 2026) ----------
+   Open‑Meteo es gratis pero cuenta CADA punto de la rejilla como una consulta (600/min, 5.000/hora, 10.000/día por conexión).
+   Con las pruebas de la lluvia y el viento en 3D se gastó el cupo y se quedó sin datos TODA la app (El tiempo incluido).
+   Ahora: si Open‑Meteo dice «basta» (429) o falla, las pantallas 3D paran 20 min (compartido entre las dos, en localStorage),
+   y si una petición falla NO se prueba otro modelo (antes se repetía hasta 3 veces). */
+const FRENO='bn3dFreno';
+const frenado=()=>{try{return Date.now()<+(localStorage.getItem(FRENO)||0);}catch(e){return false;}};
+const frena=m=>{try{localStorage.setItem(FRENO,String(Date.now()+(m||20)*60e3));}catch(e){}};
+async function pedir(u){if(frenado())return null;
+  try{let code=0,j=null;
+    if(typeof APP!=='undefined'&&APP&&typeof netGet==='function'){const r=await netGet(u);code=r&&r.code;if(code===200)j=JSON.parse(r.body);}
+    else{const r=await fetch(u);code=r.status;if(r.ok)j=await r.json();}
+    if(code===429)frena(20);else if(!j)frena(3);
+    return j;}catch(e){frena(3);return null;}}
 /* ---------- la rejilla de viento ---------- */
 const CACHE={};
 // pide a Open‑Meteo el viento de una rejilla cols×filas dentro de la caja b; primero AROME 1,5 km, si falta, best match
@@ -55,11 +69,12 @@ async function rejilla(b,cols,filas){const key=[b.w,b.e,b.s,b.n].map(x=>x.toFixe
   const c=CACHE[key];if(c&&Date.now()-c.t<10*60e3)return c.g;
   const la=[],lo=[];for(let j=0;j<filas;j++)for(let i=0;i<cols;i++){la.push((b.s+(b.n-b.s)*j/(filas-1)).toFixed(4));lo.push((b.w+(b.e-b.w)*i/(cols-1)).toFixed(4));}
   const base=`${OMU}?latitude=${la.join(',')}&longitude=${lo.join(',')}&hourly=wind_speed_10m,wind_direction_10m&forecast_hours=${HORAS}&timezone=Europe%2FMadrid`;
-  const pide=async m=>{const r=await getJSON(base+(m?'&models='+m:''),0);return Array.isArray(r)?r:(r&&r.hourly?[r]:null);};
+  const pide=async m=>{const r=await pedir(base+(m?'&models='+m:''));if(!r)return 'ERR';return Array.isArray(r)?r:(r&&r.hourly?[r]:null);};
   let A=await pide('meteofrance_arome_france_hd'),modelo='AROME 1,5 km';
   const vacio=x=>!x||x.filter(p=>p&&p.hourly&&p.hourly.wind_speed_10m&&p.hourly.wind_speed_10m[0]!=null).length<x.length*.8;
-  if(vacio(A)){A=await pide('meteofrance_arome_france');modelo='AROME 2,5 km';}
-  if(vacio(A)){A=await pide(null);modelo='Open‑Meteo';}
+  if(A==='ERR')return null;
+  if(vacio(A)){A=await pide('meteofrance_arome_france');modelo='AROME 2,5 km';if(A==='ERR')return null;}
+  if(vacio(A)){A=await pide(null);modelo='Open‑Meteo';if(A==='ERR')return null;}
   if(!A)return null;
   const times=(A[0].hourly.time||[]);
   // por cada hora: u y v (m/s, hacia donde va el aire) y la velocidad en km/h
@@ -129,6 +144,7 @@ async function abrir(centro){if(V)return;
     const ancho=(b.e-b.w)*Math.cos(b.s*Math.PI/180)*111,alto=(b.n-b.s)*111;
     // nunca más fino que 1,5 km (lo que da AROME) y como mucho 12×14 puntos
     const cols=Math.max(4,Math.min(10,Math.round(ancho/1.5))),filas=Math.max(4,Math.min(12,Math.round(alto/1.5)));
+    if(frenado()){est(V.g?'':'Open‑Meteo pide esperar un poco: vuelve a probar en unos minutos');return;}
     est('Cargando el viento…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
     if(!g){est(V.g?'':'No se pudo cargar el viento ahora');return;}est('');V.g=g;
     $('vt3Mod').textContent='Modelo: '+g.modelo+'.';lienzo(g);hora();semilla();}
