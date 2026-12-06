@@ -350,3 +350,10 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 
 ### ☁️ Cielo real (3 dic. 2026)
 - `web/cielo-real.js` (se carga el último): corrige el cielo de «ahora» (`current.weather_code`) de cualquier respuesta de Open‑Meteo con la observación METAR del aeropuerto más cercano (Pamplona LEPP, Vitoria LEVT, Logroño LELO, San Sebastián LESO) si está a menos de 35 km y tiene menos de 90 min. Envuelve `netGet` (app) y `getJSON1` (web). Solo cambia el cielo y la niebla; si el modelo dice lluvia y el aeropuerto no, se respeta el modelo. Motivo: los modelos no ven bien las nubes bajas ni la niebla («poco nuboso» con el cielo cubierto de estratos).
+
+### 🌧️ Lluvia en 3D (6 dic. 2026, idea de Pedro: «ver cómo se acerca la lluvia» desde la Plaza del Castillo, con vista baja)
+- `web/lluvia3d.js` (se carga el último, después de `cielo-real.js`). Botón «Ver la lluvia en 3D sobre tu pueblo» en El tiempo (debajo del del viento en 3D). `window.lluvia3d([lon,lat], nombre)`.
+- Mismo mapa que el Viento en 3D (PNOA + relieve AWS, exageración 1,4). Cámara BAJA: zoom 12,6, inclinación 78°, un poco al sur del pueblo mirando al norte. Botones «Vista baja», «Desde arriba», «Toda Navarra».
+- Datos: rejilla Open‑Meteo (AROME HD → AROME → best match) con lluvia, nubes, temperatura y viento, 13 horas, caché 10 min. Barra en cuartos de hora (mezcla horas) y ▶.
+- Dibujo: lienzo a pantalla completa ENCIMA del mapa (no pegado al suelo): por cada punto de la rejilla `map.project` da el sitio en pantalla y los píxeles por metro; nubes a 1.300 m (manchas prehechas `SPR`, gris → azul según mm/h), gotas desde la nube al suelo, copos si < 1 °C, y lluvia delante de la cámara si llueve en tu pueblo. Cielo más gris cuanto más cubierto (`setSky`).
+- Es PREVISIÓN, no radar; las nubes son orientativas (lo dice la pantalla). Nombres `ll3…`.
