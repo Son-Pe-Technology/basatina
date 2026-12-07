@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "ca4d65fce2e7",
+   "pub": "2026-12-07T19:47Z",
+   "titulo": "Universidad de Navarra abre un Grado en Matemáticas orientado a IA y datos",
+   "texto": "La Universidad de Navarra ofrecerá desde el curso 2027-28 una titulación en Matemáticas dirigida a formar especialistas en ciencia de datos e inteligencia artificial. El nuevo grado, impartido por la Facultad de Ciencias, responde a una carencia importante: Navarra era prácticamente la única comunidad autónoma sin este tipo de estudios formales.\n\nSegún Alberto Pérez Mediavilla, decano de la Facultad de Ciencias, el programa busca «formar matemáticos capaces de comprender, explicar y mejorar los modelos de datos e inteligencia artificial, un perfil que empresas e instituciones no encuentran con facilidad». La oferta combina una base sólida en matemáticas con aplicaciones prácticas en computación, dirigida a sectores como salud, economía, empresa, administración pública y finanzas.\n\nEl plan curricular se estructura en cinco áreas temáticas: Análisis, Álgebra y Geometría; Probabilidad y Estadística; Modelización; Computación y Ciencia de Datos; y Humanidades y Ética. En el último año de carrera, los estudiantes podrán elegir entre tres especializaciones: una orientada a aplicaciones sanitarias, otra a empresa y una tercera en Economics. La formación aprovechará infraestructuras como la Clínica Universidad de Navarra, el Cima, el CIFA, el CIN y el BIOMA, permitiendo a los alumnos trabajar con casos reales y desarrollar proyectos con empresas e instituciones.\n\nLa docencia correrá a cargo de profesores del Departamento de Física y Matemática Aplicada, investigadores del Instituto de Ciencia de los Datos e Inteligencia Artificial (DATAI) y docentes de la Facultad de Económicas y Empresariales según la especialidad elegida. El programa incluye oportunidades de intercambio internacional con universidades como Groningen, Gante, Viena, Ginebra, La Sapienza y Nottingham.\n\nLa Universidad ofrecerá opciones de becas y ayudas económicas, incluyendo la Beca Ciencia y Talento específica para estudiantes navarros.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/la-universidad-impartira-un-nuevo-grado-en-matematicas-a-partir-del-curso-2027-28/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-universidad-navarra-impartira-nuevo-grado-matematicas-partir-curso-2027-28-20261207132112.html"
+    }
+   ]
+  },
+  {
    "id": "ade7f9481979",
    "pub": "2026-12-07T19:46Z",
    "titulo": "Pamplona abre su pista de patinaje navideña en Plaza del Castillo",
@@ -731,25 +749,6 @@
     {
      "f": "COPE",
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/futbol-ela-doneztebe-reune-canteras-elite-sortea-camiseta-nico-williams-20261202_3486851.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "db65ef79783e",
-   "pub": "2026-12-02T19:55Z",
-   "titulo": "Pamplona forma a docentes y familias para renaturalizar patios escolares",
-   "texto": "El Ayuntamiento de Pamplona desarrolla un programa de formación durante este curso para transformar los patios de los colegios Vázquez de Mella y Ermitagaña en refugios climáticos. Las sesiones, de dos horas cada una, incluyen cuatro jornadas para el profesorado —con participación de familias en las dos primeras— y una quinta abierta a familias y vecinos del barrio, prevista para otoño de 2027. Los temas abarcan desde pedagogía verde hasta observación de cambios educativos, con intervención de Alfredo Hoyuelos Planillo, director del organismo de Escuelas Infantiles. Previamente, docentes y familias visitan patios ya renaturalizados para conocer su viabilidad técnica y económica.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-forma-a-docentes-y-familias-de-dos-colegios-para-convertir-sus-patios-en-refugios-climaticos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/seis-jornadas-formativas-permiten-conocer-los-beneficios-y-las-implicaciones"
     }
    ],
    "auto": true
