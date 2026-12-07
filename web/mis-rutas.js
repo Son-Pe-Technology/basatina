@@ -168,25 +168,27 @@ function guarda(s){const S=ls.get('bnaSalidas',[]);s.id=s.id||Date.now();s.f=s.f
 async function despierto(on){try{if(on&&navigator.wakeLock)GR.wl=await navigator.wakeLock.request('screen');else if(!on&&GR.wl){GR.wl.release();GR.wl=null;}}catch(e){}}
 /* ⏺️ APK 6.4 (7 dic. 2026): si la app lo trae, graba Android (Grabacion.java), que sigue con la pantalla apagada.
    La pantalla solo va leyendo los puntos nuevos (GR.L.nb = cuántos ha leído ya) cada 2 segundos y al volver a la app. */
-const NATG=()=>{try{return typeof APP!=='undefined'&&APP&&window.AndroidNet&&typeof window.AndroidNet.grabaInicia==='function';}catch(e){return false;}};
-function leeNat(){try{const A=JSON.parse(window.AndroidNet.grabaPuntos(GR.L.nb||0)||'[]');if(!A.length)return;GR.L.nb=(GR.L.nb||0)+A.length;
+// OJO: en la APK 6.4 las funciones de grabar quedaron en el puente «AndroidVoz» (no en «AndroidNet»): se busca en los dos
+const GB=()=>{try{if(typeof APP==='undefined'||!APP)return null;for(const o of [window.AndroidNet,window.AndroidVoz])if(o&&typeof o.grabaInicia==='function')return o;}catch(e){}return null;};
+const NATG=()=>!!GB();
+function leeNat(){try{const A=JSON.parse(GB().grabaPuntos(GR.L.nb||0)||'[]');if(!A.length)return;GR.L.nb=(GR.L.nb||0)+A.length;
   const P=GR.L.pts;A.forEach(q=>{const u=P[P.length-1];if(!u||dist(u,q)>=6)P.push([+(+q[0]).toFixed(6),+(+q[1]).toFixed(6),+q[2]]);});
   ls.set('bnaSalidaActiva',GR.L);vivo();}catch(e){}}
 function nativo(){GR.nat=true;clearInterval(GR.poll);GR.poll=setInterval(leeNat,2000);leeNat();}
 // si la app se cerró mientras Android seguía grabando, al volver a abrirla se retoma sola
-try{if(NATG()&&window.AndroidNet.grabando()&&GR.L){GR.on=true;nativo();setTimeout(()=>{clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);},0);}}catch(e){}
+try{if(NATG()&&GB().grabando()&&GR.L){GR.on=true;nativo();setTimeout(()=>{clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);},0);}}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&GR.nat)leeNat();});
 function empieza(){if(!navigator.geolocation&&!NATG())return alert(T('Este móvil no deja usar la ubicación'));
   GR.L=GR.L&&GR.L.pts&&GR.L.pts.length?GR.L:{t0:Date.now(),pts:[]};GR.on=true;
   // 7 dic. 2026: sin permiso de notificaciones Android graba igual, pero esconde el aviso fijo «Grabando tu salida»
   if(NATG()){try{if(window.AndroidNet.notifOk&&!window.AndroidNet.notifOk()&&confirm(T('Para que veas el aviso de que BasatiNA está grabando, permite las notificaciones. ¿Abro el ajuste? (la grabación empieza igual)'))&&window.AndroidNet.ajustesNotif)window.AndroidNet.ajustesNotif();}catch(e){}}
-  if(NATG()){try{window.AndroidNet.grabaBorra();GR.L.nb=0;if(window.AndroidNet.grabaInicia()){nativo();clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();return;}}catch(e){}}
+  if(NATG()){try{GB().grabaBorra();GR.L.nb=0;if(GB().grabaInicia()){nativo();clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();return;}}catch(e){}}
   GR.nat=false;despierto(true);   // sin la app 6.4 (o sin permiso todavía): graba la pantalla, como antes
   GR.id=navigator.geolocation.watchPosition(p=>{const c=p.coords;if(c.accuracy>35)return;const q=[c.latitude,c.longitude],P=GR.L.pts,u=P[P.length-1];
       if(!u||dist(u,q)>=6){P.push([+q[0].toFixed(6),+q[1].toFixed(6),Date.now()]);if(P.length%5===0)ls.set('bnaSalidaActiva',GR.L);vivo();}},
     e=>{const v=$('mrVivo');if(v)v.innerHTML=`<div class="note">📍 ${X(e.message)}</div>`;},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
   clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();}
-async function termina(){if(GR.nat){leeNat();clearInterval(GR.poll);try{window.AndroidNet.grabaPara();window.AndroidNet.grabaBorra();}catch(e){}GR.nat=false;if(GR.L)GR.L.nb=0;}
+async function termina(){if(GR.nat){leeNat();clearInterval(GR.poll);try{GB().grabaPara();GB().grabaBorra();}catch(e){}GR.nat=false;if(GR.L)GR.L.nb=0;}
   if(GR.id!=null)navigator.geolocation.clearWatch(GR.id);GR.id=null;GR.on=false;clearInterval(GR.tick);despierto(false);
   const P=(GR.L&&GR.L.pts)||[];if(P.length<3){GR.L=null;ls.set('bnaSalidaActiva',null);salidas();return alert(T('La salida es demasiado corta para guardarla.'));}
   const n=prompt(T('Nombre de la salida'),T('Salida')+' '+new Date(GR.L.t0).toLocaleDateString('es-ES'));
