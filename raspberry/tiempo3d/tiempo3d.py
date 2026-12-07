@@ -9,7 +9,8 @@ gastó el cupo. Ahora lo pide el HP para todos, cada 3 horas (lo que tarda el mo
   · una rejilla de 26 × 21 puntos sobre Navarra y alrededores (cada 0,075°, unos 6–8 km), 546 puntos
   · las próximas 16 horas: lluvia (mm), nubes (%), temperatura (°C), viento (km/h y de dónde viene) y código
     del tiempo (45/48 = niebla), del modelo AROME 2,5 km de Météo‑France (si falla, el «best match» de Open‑Meteo)
-  → 546 consultas cada 3 horas = unas 4.400 al día, desde la conexión de casa (no gasta el cupo de los móviles)
+  → 546 consultas cada 3 horas = unas 4.400 al día, desde la conexión de casa, de 100 en 100 con 90 s entre medias
+    (OJO: la conexión de casa la comparten los móviles de casa: no pedir más deprisa)
 
 Deja /datos/radar/publico/tiempo3d.json, que el servidor publica en «rutas_casa»/radar/tiempo3d.json (el mismo
 nginx con permiso CORS que lluvia_caida.json). Los móviles lo leen con web/tiempo-casa.js y, si el archivo no
@@ -28,6 +29,10 @@ FILAS = int(round((B["n"] - B["s"]) / PASO)) + 1    # 21
 HORAS = 16
 VARS = "precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m,weather_code"
 LOTE = 100   # puntos por petición (para que la dirección no sea demasiado larga)
+# 7 dic. 2026: el HP sale a internet con la MISMA dirección que los móviles de casa, y Open‑Meteo cuenta las consultas
+# por dirección (600 por minuto, 5.000 por hora). Pedir los 546 puntos de golpe bloqueó un rato el tiempo en el móvil
+# de Pedro. Ahora: 100 puntos y 90 segundos de espera → unos 8 minutos en total y nunca más de 100 por minuto.
+ESPERA = 90
 
 
 def apunta(t):
@@ -67,7 +72,8 @@ def main():
         try:
             for k in range(0, len(la), LOTE):
                 A += pide(la[k:k + LOTE], lo[k:k + LOTE], modelo)
-                time.sleep(1)
+                if k + LOTE < len(la):
+                    time.sleep(ESPERA)
         except Exception as e:
             apunta("error pidiendo %s: %s" % (nombre, type(e).__name__))
             return
