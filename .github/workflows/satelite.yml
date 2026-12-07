@@ -1,0 +1,49 @@
+# 🛰️ Navarra desde el Sentinel-2 (Copernicus) — tools/satelite.py, una vez al día.
+# Solo pide imágenes si hay una pasada nueva del satélite. Publica en la rama «satelite»
+# (un solo commit que se sustituye cada vez, para no llenar el repositorio de imágenes).
+# Los móviles lo leen con web/satelite.js. Necesita los secretos CDSE_CLIENT_ID y CDSE_CLIENT_SECRET.
+name: Satélite Sentinel-2 (Copernicus)
+on:
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Pedir las imágenes aunque no haya pasada nueva (1 = sí)'
+        required: false
+        default: '0'
+permissions:
+  contents: write
+concurrency: satelite
+jobs:
+  satelite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Bajar la rama «satelite» (lo publicado la vez anterior)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: satelite
+          path: prev
+      - name: Pedir las imágenes a Copernicus si hay pasada nueva
+        env:
+          CDSE_CLIENT_ID: ${{ secrets.CDSE_CLIENT_ID }}
+          CDSE_CLIENT_SECRET: ${{ secrets.CDSE_CLIENT_SECRET }}
+          FORZAR: ${{ github.event.inputs.forzar }}
+        run: |
+          pip install --quiet requests pillow
+          python3 tools/satelite.py
+      - name: Publicar en la rama «satelite»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b satelite
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Sentinel-2: $(cat ../cambio)"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" satelite
