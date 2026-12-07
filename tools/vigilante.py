@@ -18,7 +18,8 @@ Va fuera de casa a propósito: si se va la luz o internet en casa, el propio ser
 <rutas_casa>/salud/salud.json (raspberry/salud/) y avisa si: un disco pasa del 90 %, la memoria del 92 %,
 el procesador de 90 °C o el disco NVMe de 75 °C, falla algún servicio, falta un programa de Docker,
 algo no contesta dentro del HP, el radar lleva más de 30 minutos sin pasar o la ficha tiene más de
-20 minutos (el Dell se ha caído). Lo avisado se guarda en admin/vigilante → «salud».
+20 minutos (el Dell se ha caído). Y (7 dic. 2026) si el disco de 5 TB tiene sectores dañados, falla su
+prueba semanal o pasa de 50 °C (lo lee smartd en el HP). Lo avisado se guarda en admin/vigilante → «salud».
 
 Necesita el secreto FIREBASE_SA. Con PUSH_PRUEBA=1 manda el aviso al tema «admin-prueba».
 """
@@ -89,6 +90,15 @@ def problemas_salud(base):
             for k, cod in (d.get('web') or {}).items():
                 if not (0 < cod < 500):
                     P[f'hp-web-{k}'] = f'HP: {WEB_HP.get(k, k)} no contesta dentro del servidor'
+            ds = d.get('disco_salud')   # 7 dic. 2026: disco de 5 TB (smartd)
+            if ds:
+                malos = ds.get('reasignados', 0) + ds.get('pendientes', 0) + ds.get('ilegibles', 0)
+                if malos > 0:
+                    P['hp-disco5tb-sectores'] = f'HP: el disco de 5 TB tiene {malos} sectores dañados. Conviene comprar otro y pasar los datos'
+                if ds.get('pruebas_fallidas', 0) > 0:
+                    P['hp-disco5tb-prueba'] = 'HP: el disco de 5 TB ha fallado su prueba semanal'
+                if ds.get('temperatura', 0) >= 50:
+                    P['hp-disco5tb-temp'] = f"HP: el disco de 5 TB está a {ds['temperatura']} °C"
             if 'radar_t' in d and (d.get('radar_resultado') not in ('success', '') or ahora - d['radar_t'] > 30 * 60):
                 P['hp-radar'] = 'HP: el radar lleva más de 30 minutos sin pasar o ha fallado'
     return P

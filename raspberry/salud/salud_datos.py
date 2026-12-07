@@ -52,7 +52,7 @@ if os.environ.get('BASATINA_HP'):   # lo pone salud-servidores.sh al lanzarlo en
     web = {}
     for k, u in [('rutas', 'http://127.0.0.1:8002/status'), ('mapa', 'http://127.0.0.1:8081/'),
                  ('buscar', 'http://127.0.0.1:2322/api?q=Pamplona&limit=1'), ('ign', 'http://127.0.0.1:8090/'),
-                 ('radar', 'http://127.0.0.1:8091/')]:
+                 ('radar', 'http://127.0.0.1:8091/lluvia_caida.json')]:
         try:
             with urllib.request.urlopen(u, timeout=15) as f:
                 web[k] = f.status
@@ -61,9 +61,33 @@ if os.environ.get('BASATINA_HP'):   # lo pone salud-servidores.sh al lanzarlo en
         except Exception:
             web[k] = 0
     r['web'] = web
-    rs = sh('systemctl show radar.service -p Result -p ExecMainExitTimestamp')
+    # 6 dic. 2026: InactiveEnterTimestamp (hora en que el radar quedó parado) en vez de ExecMainExitTimestamp,
+    # que systemd borra al empezar la vuelta siguiente y dejaba la ficha sin hora
+    rs = sh('systemctl show radar.service -p Result -p InactiveEnterTimestamp')
     d = dict(l.split('=', 1) for l in rs.splitlines() if '=' in l)
     r['radar_resultado'] = d.get('Result', '')
-    fin = d.get('ExecMainExitTimestamp', '')
+    fin = d.get('InactiveEnterTimestamp', '')
     r['radar_t'] = int(sh(f'date -d "{fin}" +%s') or 0) if fin else 0
+    # 7 dic. 2026: salud del disco grande de 5 TB (WD My Passport por USB). La vigila smartd (smartmontools,
+    # /etc/smartd.conf con «-d sat») y guarda cada 30 min lo que lee en /var/lib/smartmontools/smartd.*.state,
+    # que se puede leer sin ser root. Se sacan los «chivatos» que suben cuando un disco empieza a fallar.
+    for f in glob.glob('/var/lib/smartmontools/smartd.*.state'):
+        try:
+            kv = dict(l.split(' = ', 1) for l in open(f).read().splitlines() if ' = ' in l)
+        except Exception:
+            continue
+        at = {}
+        for k, v in kv.items():
+            if k.startswith('ata-smart-attribute.') and k.endswith('.id'):
+                i = k[len('ata-smart-attribute.'):-3]
+                try:
+                    at[int(v)] = int(kv.get(f'ata-smart-attribute.{i}.raw', '0'))
+                except ValueError:
+                    pass
+        if not at:
+            continue
+        r['disco_salud'] = {'reasignados': at.get(5, 0), 'pendientes': at.get(197, 0), 'ilegibles': at.get(198, 0),
+                            'temperatura': at.get(194, 0) & 0xFF, 'horas': at.get(9, 0),
+                            'pruebas_fallidas': int(kv.get('self-test-errors', '0') or 0), 't': int(os.path.getmtime(f))}
+        break
 print(json.dumps(r, ensure_ascii=False))
