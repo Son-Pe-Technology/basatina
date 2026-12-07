@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "c14c03645b2f",
+   "pub": "2026-12-07T15:30Z",
+   "titulo": "Samuel Nacar presenta en Pamplona su reportaje sobre prisiones sirias",
+   "texto": "El fotoperiodista Samuel Nacar mostrará este jueves en Pamplona el trabajo que le ha valido ganar la 29.ª edición del Premio Internacional de Fotografía Humanitaria Luis Valtueña. La presentación tendrá lugar en Civivox Iturrama dentro de una jornada organizada por Médicos del Mundo Navarra titulada «Contranarrativas desde la fotografía», que coincide con la conmemoración del Día Internacional de los Derechos Humanos.\n\nNacar ha obtenido el premio por «Las sombras ya tienen nombre», una investigación que aborda la represión carcelaria en Siria bajo el régimen de Bashar al-Ásad. La serie combina relatos de nueve personas que lograron escapar de las prisiones con análisis de expertos, datos de organismos sirios y fotografías tomadas en instalaciones penitenciarias tras la caída del régimen. El proyecto examina tanto el impacto físico como psicológico que sufrieron los reclusos.\n\nNacar es fotógrafo documental y realizador de cine que inició su carrera profesional en 2015 desde la isla griega de Lesbos, donde documentó la llegada de refugiados. Durante más de diez años ha enfocado su trabajo en las migraciones, los conflictos de orden social y el vaciamiento demográfico, con énfasis en la cuenca mediterránea. Ha trabajado de manera independiente con medios como Ruido Photo y Revista 5W.\n\nLa exposición que se inaugurará el jueves reúne el reportaje ganador y tres trabajos finalistas de la edición, en la que participaron 680 fotógrafos de 84 países que presentaron 6.130 imágenes. Entre los finalistas destacan «Muerte eterna» del fotógrafo palestino Jehad Alshrafi sobre la hambruna en Gaza, «Si las mujeres afganas desvelaran sus historias» de Valentina Sinis acerca de la resistencia de mujeres afganas, y «Nadie llegó a tiempo» de Santi Palacios sobre las inundaciones de octubre de 2024 en la Comunidad Valenciana.\n\nEl premio se convoca desde 1997 en memoria de cuatro cooperantes de Médicos del Mundo asesinados en Ruanda y Bosnia-Herzegovina. Entre ellos figura Mercedes Navarro, pedagoga y experta en sanidad pública que trabajaba para el Gobierno de Navarra y murió en 1995 en Mostar.\n\nEl acto del jueves comenzará a las 17:30 con una visita guiada a la muestra. La jornada oficial arrancará a las 18:00 y la ponencia de Nacar está prevista para las 18:15. El cierre será alrededor de las 19:45. La entrada es de balde. La exposición permanecerá abierta hasta el 11 de enero de 2027.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/samuel-nacar-ganador-del-premio-luis-valtuena-presenta-en-pamplona-su-trabajo-sobre-las-carceles-de-siria/"
+    }
+   ]
+  },
+  {
    "id": "d1ccfdf00111",
    "pub": "2026-12-07T00:04Z",
    "titulo": "Una ciclista herida grave tras ser atropellada en Pamplona",
@@ -723,29 +737,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-unesco-reconoce-a-la-jota-como-patrimonio-cultural-inmaterial/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "fbf0f0a72895",
-   "pub": "2026-12-02T14:08Z",
-   "titulo": "Diez ganaderías confirmadas para la Feria del Toro de Pamplona 2027",
-   "texto": "La Casa de Misericordia ha anunciado las ganaderías que participarán en los Sanfermines de julio de 2027. Regresan Santiago Domecq Bohórquez (octava vez) y Núñez del Cuvillo (decimocuarta participación), junto a Jandilla, ganadora del premio a mejor ganadería en 2026, y La Palmosilla, que presentará dos toros premiados ese año. Completan el cartel José Escolar, Miura, Cebada Gago y Victoriano del Río en corridas a pie; El Capea-Carmen Lorenzo en rejones, y la navarra Pincha en novillada.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-san-fermin/santiago-domecq-y-nunez-del-cuvillo-regresan-a-la-feria-del-toro-de-pamplona-en-los-sanfermines-2027/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/02/domeqc-bohorquez-y-nunez-del-cuvillo-novedades-en-la-feria-del-toro-de-pamplona-de-2027-radio-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/02/son-ganaderias-confirmadas-feria-toro-san-fermin-2027-844549-16.html"
     }
    ],
    "auto": true
