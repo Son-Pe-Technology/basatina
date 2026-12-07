@@ -138,8 +138,10 @@ async function abrir(centro,nombre,gps){if(V)return;
   // cámara baja y casi horizontal, un poco al sur del pueblo para que el pueblo quede delante, mirando al norte
   // 6 dic. 2026: en el móvil salía NEGRO arrancando tan bajo (78°, zoom 12,6): demasiadas teselas hasta el horizonte
   // para la memoria gráfica. Ahora arranca como el viento en 3D y, cuando el mapa ya está pintado, baja despacio.
-  const BAJA={center:[yo[0],yo[1]+.01],zoom:12,pitch:72,bearing:-15};
-  const map=V.map=new maplibregl.Map({container:'ll3Map',center:yo,zoom:10.6,pitch:55,bearing:-15,maxPitch:75,
+  // 7 dic. 2026 (Pedro): más baja y más tumbada, para ver las borrascas encima de ti y cómo entran por los valles.
+  // Se llega a ella volando despacio cuando el mapa ya está pintado (si arranca así de baja, el móvil se queda en negro).
+  const BAJA={center:[yo[0],yo[1]+.02],zoom:12.8,pitch:79,bearing:-15};
+  const map=V.map=new maplibregl.Map({container:'ll3Map',center:yo,zoom:10.6,pitch:55,bearing:-15,maxPitch:80,
     pixelRatio:Math.min(2,window.devicePixelRatio||1),fadeDuration:0,attributionControl:{compact:true},
     // 6 dic. 2026: en el S25 Ultra el mapa no se veía (negro) aunque las nubes sí: se guarda el dibujo del mapa entre fotogramas
     canvasContextAttributes:{preserveDrawingBuffer:true,antialias:false},
@@ -217,7 +219,8 @@ async function abrir(centro,nombre,gps){if(V)return;
     const pinta=()=>{let hay=false;try{hay=!!localStorage.getItem('bnTarjeta3d');}catch(e){}
       f.innerHTML=`<button class="btn" type="button" id="ll3FotoSi">📸 Probar en el Inicio</button>${hay?'<button class="btn" type="button" id="ll3FotoNo">Quitar del Inicio</button>':''}`;
       $('ll3FotoSi').onclick=foto;if(hay)$('ll3FotoNo').onclick=()=>{try{localStorage.removeItem('bnTarjeta3d');}catch(e){}if(window.tarjeta3d)window.tarjeta3d();pinta();toast('La tarjeta del Inicio vuelve a ser la de siempre');};};
-    const foto=()=>{const antes=V.ver;V.ver=false;try{map.triggerRepaint();}catch(e){}
+    const foto=()=>{marca('ll3Baja');toast('📸 Bajando la cámara para la foto…');map.easeTo({...BAJA,duration:1500});map.once('moveend',()=>map.once('idle',saca));};
+    const saca=()=>{if(!V)return;const antes=V.ver;V.ver=false;try{map.triggerRepaint();}catch(e){}
       map.once('render',()=>requestAnimationFrame(()=>{try{const src=map.getCanvas(),w=Math.min(1000,src.width),h=Math.round(src.height*w/src.width),c=document.createElement('canvas');
           c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);const img=c.toDataURL('image/jpeg',.82);
           localStorage.setItem('bnTarjeta3d',JSON.stringify({img,t:Date.now(),nom:V.nom}));
