@@ -30,7 +30,7 @@ const css=document.createElement('style');css.textContent=`
 #ll3Box .l3Cab{display:flex;align-items:center;gap:8px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);z-index:3}
 #ll3Box .l3Cab b{flex:1;font-size:16px;color:#1d1d1d}
 #ll3Zona{flex:1;position:relative;overflow:hidden}
-#ll3Map{position:absolute;inset:0}
+#ll3Map{position:absolute;inset:0;background:#b9c4cc}
 #ll3Pie{position:absolute;left:8px;right:8px;bottom:max(10px,env(safe-area-inset-bottom));z-index:5;background:rgba(255,255,255,.95);border-radius:16px;padding:10px 12px;box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:13px;color:#1d1d1d}
 #ll3Pie .l3Av{font-weight:800;font-size:14px;margin-bottom:6px}
 #ll3Pie .l3F{display:flex;align-items:center;gap:8px}
@@ -218,7 +218,7 @@ async function abrir(centro,nombre){if(V)return;
       nubes+=C;vis++;}
     // cielo más gris cuanto más cubierto
     const cub=vis?nubes/vis:0,ci=cub>75?2:cub>45?1:0;
-    if(ci!==V.cielo){V.cielo=ci;try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
+    if(ci!==V.cielo){V.cielo=ci;cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
     // 2) las gotas (y copos), de lejos a cerca
     x.lineCap='round';
     const cae=(o,s)=>{const gx=s.x+s.ex[0]*o.jx*g.dlo+s.ny[0]*o.jy*g.dla,gy=s.y+s.ex[1]*o.jx*g.dlo+s.ny[1]*o.jy*g.dla;return [gx,gy,gy-BASE*s.v];};
