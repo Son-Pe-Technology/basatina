@@ -2,7 +2,7 @@
    ✨ INICIO CON VIDA (26 nov. 2026, lo pidió Pedro) — se carga después de ia-noticias.js
    1. «Últimas noticias de BasatiNA» en el Inicio, justo debajo del carrusel de titulares
       (que sigue arriba del todo). Sale SIEMPRE: las últimas que escribió la IA y se publicaron
-      (noticias/ia_publicadas.json), SOLO de las últimas 24 h; si no llegan a 8, se completa con titulares
+      (noticias/ia_publicadas.json), SOLO de las últimas 24 h, con como mucho 2 Sucesos; si no llegan a 8, se completa con titulares
       de los medios de las últimas 24 h (cambio del 7 dic. 2026, Sonia). Sin Sucesos, como en los titulares.
       - Una noticia grande con foto vuestra del tema (la misma de los titulares: tfFoto de
         titulares-fotos.js) que se acerca despacio; si el tema no tiene foto, fondo de color
@@ -24,7 +24,7 @@ const S='body.bna #t-mtiempo';
 /* colores por tema (el primero, fuerte; el segundo, claro) */
 const CAT={'Deportes':['#0d47a1','#42a5f5'],'Economía':['#1b5e20','#66bb6a'],'Sociedad':['#ad1457','#f06292'],'Cultura':['#5b1f8a','#ab47bc'],
  'Salud':['#006064','#26c6da'],'Educación':['#e65100','#ffa726'],'Medio ambiente':['#33691e','#9ccc65'],'Laboral':['#4e342e','#a1887f'],
- 'Administración':['#37474f','#78909c'],'Navarra':['#b71c1c','#ef5350'],'El tiempo':['#01579b','#4fc3f7']};
+ 'Administración':['#37474f','#78909c'],'Navarra':['#b71c1c','#ef5350'],'El tiempo':['#01579b','#4fc3f7'],'Sucesos':['#424242','#9e9e9e']};
 const col=c=>CAT[c]||['#2e6b2a','#7cb342'];
 const haceT=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))return '';
   if(m<60)return 'hace '+Math.max(1,m)+' min';if(m<24*60)return 'hace '+Math.round(m/60)+' h';
@@ -150,17 +150,28 @@ const igual=(a,b)=>{let n=0;a.forEach(w=>{if(b.has(w))n++;});return n/Math.max(1
 // titulares que son sucesos aunque el medio no los marque como tal (en el Inicio no van Sucesos)
 const SUC=/\b(detenid|detenci|arrest|herid|atropell|muer|muri|fallec|cad[aá]ver|incendi|accidente|agres|robo|robad|amenaz|atrapad|rescat|apu[ñn]al|tiroteo|disparo|polic[ií]a|guardia civil|juzgad|condena)/i;
 const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
+/* 7 dic. 2026 (Sonia y Pedro): que se vean también los Sucesos, para que si pasa algo importante no parezca que la app
+   no está al día, pero con variedad: como mucho 2 Sucesos de 8 (nunca el primero) y como mucho 3 del mismo tema.
+   Solo Sucesos escritos por BasatiNA (anónimos y sin morbo: lo vigila tools/ia_noticias.py); los titulares de Sucesos
+   de los medios NO, porque su redacción no la controlamos. */
+const MAX_SUC=2,MAX_CAT=3;
 function lista(){
-  const L=((D||{}).items||[]).filter(x=>x&&x.titulo&&x.cat!=='Sucesos'&&fresca(x.pub)).slice(0,N_MAX);
-  if(L.length>=N_MAX)return L;
+  const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub));
+  const L=[],n={},cabe=c=>(n[c]||0)<(c==='Sucesos'?MAX_SUC:MAX_CAT),mete=x=>{L.push(x);n[x.cat]=(n[x.cat]||0)+1;};
+  ia.forEach(x=>{if(L.length<N_MAX&&cabe(x.cat))mete(x);});
   const usadas=new Set(),vistas=L.map(x=>pal(x.titulo));
   L.forEach(x=>(x.fuentes||[]).forEach(f=>f&&f.u&&usadas.add(f.u)));
   for(const y of ((M||{}).items||[])){if(L.length>=N_MAX)break;
     if(!y||!y.t||!y.u||y.c==='Sucesos'||SUC.test(y.t)||!fresca(y.d)||usadas.has(y.u))continue;
+    const c=y.c||'Navarra';if(!cabe(c))continue;
     const w=pal(y.t);if(vistas.some(v=>igual(v,w)))continue;
     vistas.push(w);usadas.add(y.u);
-    L.push({id:'m:'+y.u,titulo:y.t,cat:y.c||'Navarra',pub:y.d,fuente:y.f,url:y.u,med:true});}
-  return L;}
+    mete({id:'m:'+y.u,titulo:y.t,cat:c,pub:y.d,fuente:y.f,url:y.u,med:true});}
+  // los Sucesos, separados y nunca el primero (la grande al abrir): en el 3.º y el 6.º puesto
+  const S=L.filter(x=>x.cat==='Sucesos'),R=L.filter(x=>x.cat!=='Sucesos');
+  if(!R.length)return L;
+  S.forEach((x,i)=>R.splice(Math.min(R.length,2+i*3),0,x));
+  return R;}
 function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if(!now)return null;
   let el=$('inNw');if(!el){el=document.createElement('section');el.id='inNw';}
   const rz=$('rzTk'),hy=$('iaHoy'),tras=rz&&rz.parentNode===now?rz:hy&&hy.parentNode===now?hy:null;

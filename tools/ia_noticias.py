@@ -65,6 +65,12 @@ SUCESOS = re.compile(r"\b(accident|atropell|herid|detenid|detenci|arrest|agresi|
 # edad de una PERSONA («un hombre de 45 años», «el conductor, de 30 años», «(45)»); «programa de 10 años» no cuenta
 PERSONA = r"(hombre|mujer|joven|chic[oa]|vecin[oa]|conductor[a]?|motorista|ciclista|senderista|montaner[oa]|varon|ancian[oa]|persona|" \
           r"detenid[oa]|herid[oa]|victima|individuo|sujeto|pasajer[oa]|peaton|trabajador[a]?|operari[oa]|menor|nin[oa]|bebe|acusad[oa]|investigad[oa])"
+# 7 dic. 2026 (Sonia y Pedro): los sucesos, nunca con morbo ni sensacionalismo. Si un suceso lleva alguna de estas
+# palabras (texto sin tildes, en minúsculas), no se publica solo: va a revisión a mano.
+MORBO = re.compile(r"\b(brutal|terribl|horribl|horror|escalofri|espeluzn|estremeced|dantesc|macabr|sangrient|ensangrent|"
+                   r"salvaj|pesadilla|infierno|impactant|tragedi|tragic|desgarrad|truculent|carnicer|masacre|"
+                   r"charco de sangre|baño de sangre|bano de sangre|en estado de shock|aterrad|panico)", re.I)
+
 EDAD = re.compile(r"\b" + PERSONA + r"\b[^.]{0,25}?\bde\s+\d{1,3}\s+anos\b|\(\d{1,2}\)|\bde\s+\d{1,3}\s+anos\s+de\s+edad|"
                   r"treintaner|veinteaner|cuarenton|sexagenari|septuagenari|octogenari|nonagenari|quinceaner", re.I)
 ORIGEN = re.compile(r"\b(de nacionalidad|de origen|marroqu|argelin|rumano|rumana|colombian|ecuatorian|senegal|nigerian|"
@@ -216,7 +222,10 @@ y bien contada, con los hechos que cuentan varios medios. Reglas obligatorias:
   («un hombre», «una mujer», «un joven» basta), NUNCA nacionalidad u origen, ni calle o portal exactos, ni matrículas.
   Personas públicas (deportistas, cargos, artistas) sí, con su nombre.
 - Sucesos: solo lo esencial y sin detalles morbosos; «presunto» para quien no está juzgado; di quién lo informa
-  («según la Policía Foral»).
+  («según la Policía Foral»). Nada de sensacionalismo ni en el titular ni en el texto: sin adjetivos llamativos
+  («brutal», «terrible», «escalofriante», «tragedia»…), sin describir heridas, sangre ni el estado de las víctimas,
+  sin detalles que no aporten nada. Que nadie pueda reconocer a los protagonistas: ni nombres, ni oficio o cargo
+  que los identifique, ni parentescos, ni detalles de su vida o de su casa.
 - Sin política ni opiniones. Tono neutro, claro, para todo el mundo.
 - Salud de personas concretas (5 dic. 2026, lo pidió Pedro): NUNCA enfermedades, diagnósticos ni lesiones de personas
   con nombre, aunque sean famosas; basta con «por motivos de salud» o «por prescripción médica». Las lesiones
@@ -247,7 +256,9 @@ Tu trabajo: dejarla lista para publicar SIN revisión humana, o decir que no se 
 - Si cuenta el MISMO hecho que una de las ya publicadas, pon su id en "repetida".
 - Sucesos (accidentes, heridos, detenciones, robos, incendios, rescates, juicios…): SÍ se pueden publicar, pero
   ANÓNIMOS: quita nombres y apellidos de particulares, edades, nacionalidad u origen, calle o portal exactos y
-  matrículas. Solo lo esencial, sin morbo, «presunto» si no hay sentencia, y quién lo informa («según la Policía Foral»).
+  matrículas, y cualquier detalle que permita reconocerlos (oficio, parentesco, vida privada). Solo lo esencial,
+  sin morbo ni sensacionalismo (ni en el titular: nada de «brutal», «terrible», «tragedia», sangre o heridas
+  descritas), «presunto» si no hay sentencia, y quién lo informa («según la Policía Foral»).
 - "publicable": false si hay muertos, suicidio, delitos sexuales, menores, armas, un caso de violencia machista, o si
   trata de toros (corridas, toreros, ferias taurinas, vaquillas…; BasatiNA está en contra del maltrato animal);
   si es política u opinión; o si te queda cualquier duda.
@@ -339,6 +350,8 @@ def auto_publicar(B, ahora):
             it["estado"] = "descartada"; it["auto_motivo"] = prohibida(t + " " + x); print("  🚫", it["auto_motivo"], "·", t); continue
         elif grave(t + " " + x): motivo = "suceso grave: siempre a mano"
         elif personales(t + " " + x): motivo = "lleva " + ", ".join(personales(t + " " + x))
+        elif SUCESOS.search(nrm(t + " " + x)) and MORBO.search(nrm(t + " " + x)):
+            motivo = "suceso con palabras sensacionalistas: a mano"
         if motivo:
             it["auto_motivo"] = motivo
             if quedan: it["dudas"] = list(dict.fromkeys(it.get("dudas", []) + quedan))[:10]
