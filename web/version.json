@@ -1,5 +1,5 @@
 {
- "version": 838,
+ "version": 839,
  "apk": 43,
  "files": {
   "abiertos.js": "fc6ca3e7943d6ee10180b601b47dd09567f983d2",
@@ -303,7 +303,7 @@
   "radar-central.js": "b9edd89bcd2289670ef3b1b0d0231e84a5a25699",
   "radar-viva.js": "a98485eeea6553baac6e2be77263faa5bcc61838",
   "radares-ui.js": "b325455a5080325c98052f96e962eb7dc85a3fe9",
-  "radares.js": "0022638fb74f06ffe42501b8f90c1254d8155ae3",
+  "radares.js": "625e75d1e3b6bc1b476b2e7190452710bc405039",
   "relax.js": "5da061a10b6e516428eeb8e968478e323614b20a",
   "retoques-28nov.js": "d3519d0c150c9e190c7c46a8543d2c4388b86e4c",
   "reyno-cinzel-400.woff2": "0be240fb634956022a5ec7f9cbe0c5ed25991cff",
