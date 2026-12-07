@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2ccc8c3ac137",
+   "pub": "2026-12-07T15:31Z",
+   "titulo": "Un navarro crea Viciam, firma de zapatillas para cross training tras 15 años en Adidas",
+   "texto": "Víctor Chamarro ha puesto en marcha Viciam, una empresa navarra de calzado deportivo especializado en entrenamiento funcional, después de dejar su puesto en la multinacional alemana Adidas. El proyecto arrancará con la comercialización de sus primeros modelos en 2027 y ya ha generado interés entre posibles financiadores.\n\nChamarro pasó una década y media en Adidas trabajando en distintos puestos de gestión comercial. Comenzó como responsable de grandes cuentas de Reebok en la Península Ibérica —colaboraba con cadenas como El Corte Inglés o Sprinter—, y posteriormente fue ascendido a Alemania para coordinar relaciones comerciales a nivel europeo. Durante su etapa también participó en áreas de desarrollo empresarial, estrategia y cadena de suministro. Su carrera en la compañía le permitió trabajar con figuras como Leo Messi y Jürgen Klopp, además de selecciones nacionales e equipos de élite.\n\nTras varios años viviendo en el extranjero con su familia, Chamarro decidió regresar a España cuando Adidas ofreció un plan de bajas voluntarias. Su esposa había encontrado una oportunidad profesional en Pamplona, lo que facilitó la mudanza. Durante su tiempo en la industria, Chamarro había participado en el lanzamiento de las Reebok Nano, consideradas las primeras zapatillas creadas específicamente para cross training. Este conocimiento le llevó a identificar una oportunidad de mercado: tras la salida de Reebok del grupo Adidas, el segmento perdió competidores, mientras Nike concentraba su oferta en un único modelo. Chamarro detectó una demanda no cubierta: zapatillas que combinasen estabilidad para levantamiento de pesas con flexibilidad para movimientos dinámicos como carreras cortas o saltos.\n\nViciam, seleccionada por la aceleradora Digitech de CEIN, funciona desde Hirugarrena desde septiembre. Chamarro trabaja acompañado de un diseñador y desarrollador de producto. Los prototipos estarán listos en seis u ocho semanas, seguidos de pruebas con usuarios para ajustes finales. La venta anticipada comenzará entre febrero y marzo de 2027, con entregas posteriores ese mismo año.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/de-la-central-de-adidas-en-alemania-a-fundar-una-firma-de-zapatillas-de-cross-training-en-navarra/"
+    }
+   ]
+  },
+  {
    "id": "c14c03645b2f",
    "pub": "2026-12-07T15:30Z",
    "titulo": "Samuel Nacar presenta en Pamplona su reportaje sobre prisiones sirias",
@@ -718,25 +732,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/reina-letizia-encuentra-tudela-presidir-homenaje-rafael-azcona-844530-22.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "09ddcb333251",
-   "pub": "2026-12-02T14:08Z",
-   "titulo": "La UNESCO reconoce la jota como Patrimonio Cultural Inmaterial",
-   "texto": "La jota ha sido incluida en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad, según la UNESCO. El Gobierno de Navarra celebrará este reconocimiento con un acto en el Palacio de Navarra. La decisión coincide con la constitución reciente de la Mesa de la Jota para impulsar su protección y difusión. Esta manifestación cultural del siglo XVIII se caracteriza por un ritmo ternario, coplas de ocho sílabas e instrumentos como guitarra, castañuelas y dulzainas, interpretada por hombres y mujeres de todas las edades.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/jota-navarra-celebra-declaracion-patrimonio-humanidad-unesco-declaracion-no-punto-final-impulso-proteger-evolucionar-mejorar-jota-20261202_3486693.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-unesco-reconoce-a-la-jota-como-patrimonio-cultural-inmaterial/"
     }
    ],
    "auto": true
