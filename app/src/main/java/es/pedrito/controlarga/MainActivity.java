@@ -131,7 +131,33 @@ public class MainActivity extends Activity {
                 return true;
             }
             // la página pide la ubicación: si Android ya dio permiso, se contesta que sí; si no, se pregunta al usuario
+                        // 7 dic. 2026: los avisos de la pantalla (alert, confirm, prompt) salían con el título «La página "file:///" dice:».
+            // Ahora salen como ventanas de BasatiNA, con su nombre de título.
             @Override
+            public boolean onJsAlert(WebView v, String url, String msg, android.webkit.JsResult r) {
+                new android.app.AlertDialog.Builder(MainActivity.this).setTitle("BasatiNA").setMessage(msg)
+                    .setPositiveButton("Aceptar", (d, w) -> r.confirm()).setOnCancelListener(d -> r.confirm()).show();
+                return true;
+            }
+            @Override
+            public boolean onJsConfirm(WebView v, String url, String msg, android.webkit.JsResult r) {
+                new android.app.AlertDialog.Builder(MainActivity.this).setTitle("BasatiNA").setMessage(msg)
+                    .setPositiveButton("Aceptar", (d, w) -> r.confirm()).setNegativeButton("Cancelar", (d, w) -> r.cancel())
+                    .setOnCancelListener(d -> r.cancel()).show();
+                return true;
+            }
+            @Override
+            public boolean onJsPrompt(WebView v, String url, String msg, String def, android.webkit.JsPromptResult r) {
+                final android.widget.EditText e = new android.widget.EditText(MainActivity.this);
+                e.setText(def == null ? "" : def); e.setSingleLine(true);
+                android.widget.FrameLayout f = new android.widget.FrameLayout(MainActivity.this);
+                int pad = (int) (20 * getResources().getDisplayMetrics().density); f.setPadding(pad, 0, pad, 0); f.addView(e);
+                new android.app.AlertDialog.Builder(MainActivity.this).setTitle("BasatiNA").setMessage(msg).setView(f)
+                    .setPositiveButton("Aceptar", (d, w) -> r.confirm(e.getText().toString())).setNegativeButton("Cancelar", (d, w) -> r.cancel())
+                    .setOnCancelListener(d -> r.cancel()).show();
+                return true;
+            }
+@Override
             public void onGeolocationPermissionsShowPrompt(String origin, android.webkit.GeolocationPermissions.Callback cb) {
                 if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED
                         || checkSelfPermission(android.Manifest.permission.ACCESS_COARSE_LOCATION) == android.content.pm.PackageManager.PERMISSION_GRANTED) {
