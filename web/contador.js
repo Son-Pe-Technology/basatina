@@ -133,7 +133,7 @@ async function pantalla(){const el=$('ctBody');if(!el)return;
     el.innerHTML=cab+`<div class="card"><div class="note">❌ No se ha podido leer (${X(e.message)}). ¿Están publicadas las reglas nuevas de Firestore?</div></div>`;engancha();return;}
   // sumar por sección
   const S={};L.forEach(x=>{const k=x.id.split('~')[1]||'';if(!k)return;const o=S[k]||(S[k]={k,v:0,d:0});o.v+=x.v||0;o.d+=x.d||0;});
-  const todas=Object.values(S),ry=todas.filter(o=>/^reyno-/.test(o.k)),secs=todas.filter(o=>!/^reyno-/.test(o.k)).sort((a,b)=>b.v-a.v||b.d-a.d);
+  const todas=Object.values(S),ry=todas.filter(o=>/^reyno-/.test(o.k)),secs=todas.filter(o=>!/^reyno-/.test(o.k)&&!/^web-/.test(o.k)).sort((a,b)=>b.v-a.v||b.d-a.d);
   const tot=secs.reduce((s,o)=>s+o.v,0),max=Math.max(1,...secs.map(o=>o.v)),varios=PER!==1&&PER!=='ayer';
   const fila=o=>`<div class="ctFila"><div class="ctN"><b>${X(nombre(o.k))}</b><span>${o.v}</span></div>
     <div class="ctBar"><i style="width:${Math.max(2,Math.round(o.v/max*100))}%"></i></div>
@@ -144,8 +144,11 @@ async function pantalla(){const el=$('ctBody');if(!el)return;
     if(m[1]==='fin-')t.f+=o.d;else if(m[1]==='oir-')t.o+=o.d;else{t.a+=o.v;t.ad+=o.d;}});
   const rySec=S.reyno||{v:0,d:0},TL=Object.values(tomos).sort((a,b)=>a.n.localeCompare(b.n,'es',{numeric:true}));
   el.innerHTML=cab+`
-   <div class="card"><div class="kpi" style="flex-wrap:wrap"><div><span class="note">Visitas a secciones</span><b>${tot}</b></div><div><span class="note">Secciones abiertas</span><b>${secs.length}</b></div></div>
+   <div class="card"><div class="kpi" style="flex-wrap:wrap"><div><span class="note">Visitas a secciones (app)</span><b>${tot}</b></div><div><span class="note">Secciones abiertas</span><b>${secs.length}</b></div></div>
      ${varios?'<div class="note" style="margin-top:6px">En varios días, «móviles» suma los de cada día: un móvil que entra 3 días cuenta 3.</div>':''}</div>
+   <div class="card"><b>🌐 Web basatina.es</b>
+     <div class="kpi" style="flex-wrap:wrap;margin-top:6px"><div><span class="note">Visitas</span><b>${(S['web-portada']||{v:0}).v}</b></div><div><span class="note">Visitas nuevas</span><b>${(S['web-nuevas']||{v:0}).v}</b></div></div>
+     <div class="note" style="margin-top:6px">Cada vez que alguien abre la portada de basatina.es. «Nuevas» = la primera vez que entra un navegador, y solo si ha aceptado el aviso de privacidad (los que dicen que no, no cuentan como nuevas). No incluye a la gente que usa la app.</div></div>
    <div class="card"><b>📜 Historia de un Reyno</b>
      <div class="note" style="margin-top:4px">Portada de la sección: <b>${rySec.v}</b> visitas · <b>${rySec.d}</b> móviles</div>
      ${TL.length?TL.map(t=>`<div class="ctFila"><div class="ctN"><b>Tomo ${X(t.n.toUpperCase())}</b><span>${t.a}</span></div>
