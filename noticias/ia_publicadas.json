@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "d1ccfdf00111",
+   "pub": "2026-12-07T00:04Z",
+   "titulo": "Una ciclista herida grave tras ser atropellada en Pamplona",
+   "texto": "Una mujer sufrió un atropello el domingo a mediodía mientras pedaleaba por la avenida de Navarra en Pamplona. El aviso llegó al Centro de Gestión de Emergencias de SOS Navarra 112 a las 13:41 horas.\n\nLos equipos de emergencia se desplazaron al lugar con una ambulancia medicalizada. La afectada fue trasladada al Hospital Universitario de Navarra. Según informó el 112, presenta múltiples lesiones de gravedad.\n\nLa Policía Municipal de Pamplona se hizo cargo de la investigación para aclarar cómo ocurrió el suceso.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/una-ciclista-de-57-anos-herida-grave-tras-ser-atropellada-por-un-coche-en-la-avenida-de-navarra-de-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/herida-grave-ciclista-57-sufrir-atropello-pamplona-844969-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "52347a13c9de",
    "pub": "2026-12-06T16:57Z",
    "titulo": "Un incendio en chimenea daña el tejado de una casa en Artariain",
@@ -730,26 +749,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "6a1d11287f36",
-   "pub": "2026-12-02T14:08Z",
-   "titulo": "IRUHBI Pilota disputa mañana la semifinal de remonte en el frontón Labrit",
-   "texto": "El campeonato de remonte del proyecto IRUHBI Pilota alcanza su fase decisiva este jueves, 3 de diciembre, con la primera semifinal en el frontón Labrit a las 11:30 horas. Los enfrentamientos serán entre Ezkurra III-Mitxeo contra Zelaieta-Ion en horario matinal, que coincide con el Día de Navarra. La segunda semifinal se jugará el 10 de diciembre entre Uterga-Leatxe y Oses-Otano. Diecisiete remontistas de alto nivel han participado en las fases previas. El campeonato cierra con el partido por el tercer puesto el 17 de diciembre y la final el 20 de diciembre por la mañana.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-campeonato-de-remonte-organizado-en-el-marco-del-proyecto-iruhbi-entra-este-jueves-en-su-recta-final-con-la/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-campeonato-de-remonte-organizado-en-el-marco-del-proyecto-iruhbi-entra-este"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-06T15:32Z"
+ "t": "2026-12-07T00:04Z"
 }
