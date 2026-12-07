@@ -135,3 +135,10 @@ try{const T={"Aviso de lluvia":["Euri abisua","Rain alert","Alerte pluie"],"Avis
   "Suena a lluvia; si va a llover fuerte, a lluvia con truenos.":["Euri soinua du; euri handia bada, trumoiekin.","Sounds like rain; with thunder if it will rain hard.","Son de pluie ; avec du tonnerre s’il va pleuvoir fort."]};
   Object.entries(T).forEach(([k,[eu,en,fr]])=>{I18N.eu[k]=eu;I18N.en[k]=en;I18N.fr[k]=fr;});}catch(e){}
 })();
+
+// 📡 APK 6.4 (7 dic. 2026): el aviso de lluvia de Android mira también el radar de Kapildui en el servidor de casa.
+// Le pasamos la dirección del servidor (la misma «rutas_casa» de siempre); en APK anteriores no hace nada.
+setTimeout(async()=>{try{if(typeof APP==='undefined'||!APP||!window.AndroidNet||!window.AndroidNet.setPref||typeof keyGet!=='function')return;
+  const b=String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,'');
+  if(b&&window.AndroidNet.getPref('rutas_casa')!==b)window.AndroidNet.setPref('rutas_casa',b);}catch(e){}},4000);
+

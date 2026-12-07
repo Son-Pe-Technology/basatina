@@ -8,8 +8,9 @@
      Se guarda en el propio móvil (localStorage «bnaSalidas»), con su GPX.
    Sin servidor de casa: el dibujo va en línea recta entre los puntos y sin alturas, y la grabación se guarda
    tal cual (sin ajustar a caminos). Sin conexión se puede grabar igual: se ajusta al volver a tener cobertura.
-   OJO: mientras se graba, la pantalla tiene que estar encendida con BasatiNA abierta (el móvil no deja que
-   una página siga usando el GPS en segundo plano). Se pide al móvil que no apague la pantalla.
+   Desde la APK 6.4 (código 44) graba Android (Grabacion.java) y se puede apagar la pantalla. Con APK anteriores,
+   o si aún no hay permiso de ubicación, graba la pantalla: tiene que estar encendida con BasatiNA abierta
+   (se pide al móvil que no la apague).
    Tiempo estimado (a pie): 1 h cada 4 km más 1 h cada 400 m de subida; en bici: 1 h cada 15 km más 1 h cada 500 m.
    ===================================================================== */
 (function(){
@@ -165,13 +166,26 @@ const GR={on:false,id:null,L:ls.get('bnaSalidaActiva',null),wl:null,t0:0,tick:0}
 function guarda(s){const S=ls.get('bnaSalidas',[]);s.id=s.id||Date.now();s.f=s.f||Date.now();S.unshift(s);
   if(!ls.set('bnaSalidas',S.slice(0,60))){alert(T('No queda sitio en el móvil para más salidas: borra alguna.'));return false;}return true;}
 async function despierto(on){try{if(on&&navigator.wakeLock)GR.wl=await navigator.wakeLock.request('screen');else if(!on&&GR.wl){GR.wl.release();GR.wl=null;}}catch(e){}}
-function empieza(){if(!navigator.geolocation)return alert(T('Este móvil no deja usar la ubicación'));
-  GR.L=GR.L&&GR.L.pts&&GR.L.pts.length?GR.L:{t0:Date.now(),pts:[]};GR.on=true;despierto(true);
+/* ⏺️ APK 6.4 (7 dic. 2026): si la app lo trae, graba Android (Grabacion.java), que sigue con la pantalla apagada.
+   La pantalla solo va leyendo los puntos nuevos (GR.L.nb = cuántos ha leído ya) cada 2 segundos y al volver a la app. */
+const NATG=()=>{try{return typeof APP!=='undefined'&&APP&&window.AndroidNet&&typeof window.AndroidNet.grabaInicia==='function';}catch(e){return false;}};
+function leeNat(){try{const A=JSON.parse(window.AndroidNet.grabaPuntos(GR.L.nb||0)||'[]');if(!A.length)return;GR.L.nb=(GR.L.nb||0)+A.length;
+  const P=GR.L.pts;A.forEach(q=>{const u=P[P.length-1];if(!u||dist(u,q)>=6)P.push([+(+q[0]).toFixed(6),+(+q[1]).toFixed(6),+q[2]]);});
+  ls.set('bnaSalidaActiva',GR.L);vivo();}catch(e){}}
+function nativo(){GR.nat=true;clearInterval(GR.poll);GR.poll=setInterval(leeNat,2000);leeNat();}
+// si la app se cerró mientras Android seguía grabando, al volver a abrirla se retoma sola
+try{if(NATG()&&window.AndroidNet.grabando()&&GR.L){GR.on=true;nativo();setTimeout(()=>{clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);},0);}}catch(e){}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&GR.nat)leeNat();});
+function empieza(){if(!navigator.geolocation&&!NATG())return alert(T('Este móvil no deja usar la ubicación'));
+  GR.L=GR.L&&GR.L.pts&&GR.L.pts.length?GR.L:{t0:Date.now(),pts:[]};GR.on=true;
+  if(NATG()){try{window.AndroidNet.grabaBorra();GR.L.nb=0;if(window.AndroidNet.grabaInicia()){nativo();clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();return;}}catch(e){}}
+  GR.nat=false;despierto(true);   // sin la app 6.4 (o sin permiso todavía): graba la pantalla, como antes
   GR.id=navigator.geolocation.watchPosition(p=>{const c=p.coords;if(c.accuracy>35)return;const q=[c.latitude,c.longitude],P=GR.L.pts,u=P[P.length-1];
       if(!u||dist(u,q)>=6){P.push([+q[0].toFixed(6),+q[1].toFixed(6),Date.now()]);if(P.length%5===0)ls.set('bnaSalidaActiva',GR.L);vivo();}},
     e=>{const v=$('mrVivo');if(v)v.innerHTML=`<div class="note">📍 ${X(e.message)}</div>`;},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
   clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();}
-async function termina(){if(GR.id!=null)navigator.geolocation.clearWatch(GR.id);GR.id=null;GR.on=false;clearInterval(GR.tick);despierto(false);
+async function termina(){if(GR.nat){leeNat();clearInterval(GR.poll);try{window.AndroidNet.grabaPara();window.AndroidNet.grabaBorra();}catch(e){}GR.nat=false;if(GR.L)GR.L.nb=0;}
+  if(GR.id!=null)navigator.geolocation.clearWatch(GR.id);GR.id=null;GR.on=false;clearInterval(GR.tick);despierto(false);
   const P=(GR.L&&GR.L.pts)||[];if(P.length<3){GR.L=null;ls.set('bnaSalidaActiva',null);salidas();return alert(T('La salida es demasiado corta para guardarla.'));}
   const n=prompt(T('Nombre de la salida'),T('Salida')+' '+new Date(GR.L.t0).toLocaleDateString('es-ES'));
   const s={n:(n||'').trim()||T('Salida'),tipo:'grabada',modo:'pie',crudo:P.map(p=>[p[0],p[1]]),lin:r6(aligera(P.map(p=>[p[0],p[1]]))),km:largo(P),dur:Math.round((P[P.length-1][2]-P[0][2])/1000),f:GR.L.t0,ajustada:false};
@@ -191,7 +205,7 @@ function vivo(){const v=$('mrVivo');if(!v||!GR.L)return;const P=GR.L.pts,km=larg
   if(MAP){MAP.draw();}}
 function salidas(){const S=ls.get('bnaSalidas',[]),grab=GR.on||(GR.L&&GR.L.pts&&GR.L.pts.length);
   abre(`<div class="card"><b>⏺️ ${T('Grabar una salida')}</b>
-    <div class="note" style="margin:4px 0">${T('Graba con el GPS el recorrido que haces. Al terminar se ajusta a los caminos y se le ponen las alturas. Mientras grabas, deja la pantalla encendida con BasatiNA abierta.')}</div>
+    <div class="note" style="margin:4px 0">${NATG()?T('Graba con el GPS el recorrido que haces. Al terminar se ajusta a los caminos y se le ponen las alturas. Puedes apagar la pantalla y guardar el móvil: sigue grabando.'):T('Graba con el GPS el recorrido que haces. Al terminar se ajusta a los caminos y se le ponen las alturas. Mientras grabas, deja la pantalla encendida con BasatiNA abierta.')}</div>
     ${grab?`<div id="mrVivo"></div><canvas id="mrMapa" class="amMap" style="height:260px"></canvas>`:''}
     <button class="btn" id="mrGr" style="width:100%;margin-top:6px;${GR.on?'background:#d32f2f;border-color:#d32f2f;color:#fff':'background:#2e7d32;border-color:#2e7d32;color:#fff'}">${GR.on?'⏹️ '+T('Terminar y guardar'):grab?'▶️ '+T('Seguir grabando'):'⏺️ '+T('Empezar a grabar')}</button></div>
   <div class="card"><b>📒 ${T('Mis salidas')}</b>${S.length?S.map(s=>`<div class="mrS" data-id="${s.id}" style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);cursor:pointer">
