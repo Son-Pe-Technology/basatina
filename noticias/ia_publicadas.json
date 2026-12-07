@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "8a77d99bbff4",
+   "pub": "2026-12-07T19:44Z",
+   "titulo": "Pamplona replanta 75 arces en el parque de las Pioneras para recuperar su pradera",
+   "texto": "El Consistorio de Pamplona ha puesto en marcha trabajos para recuperar la vegetación del parque de las Pioneras, en el barrio de Lezkairu. La actuación se concentra en la extensa zona de pradera al este del espacio verde, entre las vías Valle de Egüés, Monjardín y Fuente de la Teja, donde serán replantados 75 arces que no llegaron a prosperar tras su instalación inicial.\n\nSegún el Ayuntamiento, los árboles fueron colocados entre 2024 y 2025 por la constructora responsable de la obra del parque, pero no arraigaron debido a deficiencias tanto en la forma de plantar como en el cuidado posterior. Ahora, la empresa Eulen se encarga de esta reposición de ejemplares fallidos, mejorando también los puntos de plantación con excavación y sustancias orgánicas procedentes del Vivero Municipal de Miluce. El presupuesto para esta intervención es de 37.852,99 euros.\n\nLa reforestación incluirá tres variedades de arce: Acer campestre, Acer freemanii 'Autumn Blaze' y Acer pseudoplatanus. Simultáneamente, la administración local también corrige otros problemas detectados en la garantía de obra, como defectos en pavimentos y caminos peatonales. Esa intervención, adjudicada a Lacunza Hermanos por 122.422,61 euros, busca restablecer las condiciones de seguridad y funcionalidad previstas originalmente.\n\nAdemás, el Ayuntamiento está mejorando la red de riego del parque e instalando nuevos sistemas en zonas donde no llegó a implantarse. Tras el cierre del año, durante diciembre y enero proseguirán las tareas de plantación de más arbolado y arbustos, así como la siembra de nuevas praderas. En la calle Valle de Egüés también se reforzarán las medianas y rotondas para convertir toda la vía en una zona más arbolada con mayor cobertura vegetal.",
+   "pueblo": "Pamplona",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-lezkairu-santa-maria-la-real/el-parque-de-las-pioneras-recupera-el-arbolado-de-su-pradera-con-la-plantacion-de-75-arces/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-parque-de-las-pioneras-recuperara-el-arbolado-de-su-pradera-este-con-la"
+    }
+   ]
+  },
+  {
    "id": "dc70ee625bdd",
    "pub": "2026-12-07T19:02Z",
    "titulo": "Pamplona ordena retirar lonas con mensajes discriminatorios hacia personas mayores",
@@ -729,24 +747,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/tres-personas-heridas-colision-dos-vehiculos-tudela-844563-22.html"
-    }
-   ]
-  },
-  {
-   "id": "171cfddf351f",
-   "pub": "2026-12-02T17:59Z",
-   "titulo": "Choque entre tren y camión en Zaragoza: muere conductora tudelana",
-   "texto": "Una mujer de Tudela ha fallecido este miércoles al colisionar su vehículo industrial con un convoy en el cruce ferroviario de El Burgo de Ebro (Zaragoza). El suceso ocurrió sobre las 10:10 horas en un paso a nivel sin barreras. El maquinista resultó herido y recibió atención médica. El tren, que pertenecía a la línea Zaragoza-Reus, viajaba vacío, por lo que no hubo más víctimas. Adif cortó la circulación ferroviaria entre las estaciones de La Cartuja y El Espartal. Las causas del accidente aún se desconocen.",
-   "pueblo": "El Burgo de Ebro (Zaragoza)",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/muere-una-vecina-de-tudela-de-49-anos-al-chocar-un-tren-contra-un-camion-en-un-paso-a-nivel-de-el-burgo-de-ebro-zaragoza/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/02/muere-camionera-vecina-tudela-arrollada-tren-paso-nivel-zaragoza-844517-122.html"
     }
    ]
   }
