@@ -164,7 +164,7 @@ async function abrir(centro,nombre){if(V)return;
     est('Cargando la lluvia…');const g=await rejilla(b,cols,filas);if(!V||n!==V.pide)return;
     if(!g){est(V.g?'':'No se pudo cargar la previsión ahora');return;}est('');V.g=g;$('ll3Mod').textContent='Modelo: '+g.modelo+'.';semilla();rotulo();}
   let tmo=0;map.on('moveend',()=>{clearTimeout(tmo);tmo=setTimeout(actualiza,900);});
-  map.on('load',()=>{est('');try{map.addLayer(capaLienzo(cv));}catch(e){console.log('lluvia3d capa',e);}actualiza();});setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);
+  map.on('load',()=>{est('');try{map.addLayer(capaRelleno('ll3relleno',()=>V&&V.colorFondo));}catch(e){console.log('lluvia3d relleno',e);}try{map.addLayer(capaLienzo(cv));}catch(e){console.log('lluvia3d capa',e);}actualiza();});setTimeout(()=>{if(V&&!V.g){est('');actualiza();}},3000);
   map.once('idle',()=>{if(V)map.easeTo({...BAJA,duration:3500});});
   // errores del mapa que no son de una tesela suelta: se enseñan arriba unos segundos (para saber qué pasa si sale en negro)
   map.on('error',e=>{const m=e&&e.error&&e.error.message;console.log('lluvia3d',m);if(m&&!e.tile&&!e.sourceId){est('Mapa: '+String(m).slice(0,90));setTimeout(()=>{if(V)est('');},8000);}});
@@ -218,7 +218,7 @@ async function abrir(centro,nombre){if(V)return;
       nubes+=C;vis++;}
     // cielo más gris cuanto más cubierto
     const cub=vis?nubes/vis:0,ci=cub>75?2:cub>45?1:0;
-    if(ci!==V.cielo){V.cielo=ci;cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
+    if(ci!==V.cielo){V.cielo=ci;V.colorFondo=['#c9d7e2','#aeb8c0','#7f8a92'][ci];cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
     // 2) las gotas (y copos), de lejos a cerca
     x.lineCap='round';
     const cae=(o,s)=>{const gx=s.x+s.ex[0]*o.jx*g.dlo+s.ny[0]*o.jy*g.dla,gy=s.y+s.ex[1]*o.jx*g.dlo+s.ny[1]*o.jy*g.dla;return [gx,gy,gy-BASE*s.v];};
@@ -269,6 +269,23 @@ function capaLienzo(cv){let pr,bu,tx,aP,uT;
       gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,cv);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);
       gl.uniform1i(uT,0);gl.disable(gl.DEPTH_TEST);gl.disable(gl.STENCIL_TEST);gl.disable(gl.CULL_FACE);
       gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.drawArrays(gl.TRIANGLES,0,6);}};}
+
+/* 7 dic. 2026: la «línea negra» del horizonte. Entre el cielo y el final del relieve queda una rendija donde el mapa
+   no pinta nada (transparente). En el móvil de Pedro lo transparente sale NEGRO, aunque detrás haya color.
+   Esta capa rellena SOLO lo que ha quedado sin pintar con el color de la niebla: con la mezcla ONE_MINUS_DST_ALPHA,
+   donde el mapa ya pintó (opaco) no cambia nada, y donde no pintó pone el color. */
+function capaRelleno(id,color){let pr,bu,aP,uC;
+  return {id,type:'custom',renderingMode:'2d',
+    onAdd(m,gl){const sh=(t,src)=>{const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return o;};
+      pr=gl.createProgram();
+      gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.0,1.0);}'));
+      gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;uniform vec4 c;void main(){gl_FragColor=c;}'));
+      gl.linkProgram(pr);aP=gl.getAttribLocation(pr,'p');uC=gl.getUniformLocation(pr,'c');
+      bu=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bu);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);},
+    render(gl){const h=String(color()||'#b9c4cc').replace('#','');const r=parseInt(h.slice(0,2),16)/255,g=parseInt(h.slice(2,4),16)/255,b=parseInt(h.slice(4,6),16)/255;
+      gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,bu);gl.enableVertexAttribArray(aP);gl.vertexAttribPointer(aP,2,gl.FLOAT,false,0,0);
+      gl.uniform4f(uC,r,g,b,1);gl.disable(gl.DEPTH_TEST);gl.disable(gl.STENCIL_TEST);gl.disable(gl.CULL_FACE);
+      gl.enable(gl.BLEND);gl.blendFunc(gl.ONE_MINUS_DST_ALPHA,gl.ONE);gl.drawArrays(gl.TRIANGLES,0,6);}};}
 
 /* ---------- por dónde se entra: El tiempo, debajo del botón del viento en 3D ---------- */
 function botonTiempo(){const a=$('tdAhora');if(!a||a.querySelector('.l3T'))return;const b=document.createElement('button');b.className='btn pri l3T';b.type='button';
