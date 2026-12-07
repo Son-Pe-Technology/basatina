@@ -8,30 +8,13 @@ jobs:
     steps:
       - run: |
           mkdir out; cd out
-          T=$(date -u -d '-30 min' +%Y-%m-%dT%H:%M:00Z | sed -E 's/:([0-9])[0-9]:00Z/:\10:00Z/')
           D=$(date -u -d '-1 day' +%Y-%m-%d)
-          echo "T=$T D=$D"
           B="41.6,-3.0,43.7,-0.3"
-          for L in rgb_geocolour rgb_fog rgb_cloudtype ir105_hrfi rgb_truecolour; do
-            curl -s -D h_$L.txt -o eu_$L.img "https://view.eumetsat.int/geoserver/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtg_fd:$L&STYLES=&CRS=EPSG:4326&BBOX=$B&WIDTH=600&HEIGHT=470&FORMAT=image/jpeg&TIME=$T"
-            echo "$L: $(grep -i -E '^HTTP|content-type|access-control' h_$L.txt | tr '\r\n' '  ') size=$(stat -c%s eu_$L.img)"; file eu_$L.img
+          for i in 1 2 3; do curl -s -o f.img -w "fog %{http_code} %{size_download}\n" "https://view.eumetsat.int/geoserver/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtg_fd:rgb_fog&STYLES=&CRS=EPSG:4326&BBOX=$B&WIDTH=600&HEIGHT=470&FORMAT=image/jpeg"; sleep 3; done
+          curl -s -o c.xml -w "caps capa %{http_code} %{size_download} %{time_total}s\n" "https://view.eumetsat.int/geoserver/mtg_fd/ir105_hrfi/ows?service=WMS&version=1.3.0&request=GetCapabilities"; grep -o '<Dimension[^>]*>' c.xml | head -2
+          curl -s -D x.txt -o /dev/null "https://view.eumetsat.int/geoserver/mtg_fd/ir105_hrfi/ows?service=WMS&version=1.3.0&request=GetCapabilities"; grep -i access-control x.txt
+          for L in VIIRS_NOAA20_CorrectedReflectance_BandsM3-I3-M11 VIIRS_NOAA21_CorrectedReflectance_BandsM3-I3-M11 VIIRS_NOAA21_Thermal_Anomalies_375m_All VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1 MODIS_Aqua_CorrectedReflectance_TrueColor; do
+            curl -s -o g.img -w "$L %{http_code} %{content_type} %{size_download}\n" "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=$L&STYLES=&CRS=EPSG:4326&BBOX=41.85,-2.6,43.5,-0.65&WIDTH=700&HEIGHT=820&FORMAT=image/jpeg&TIME=$D"
           done
-          curl -s -D h_bd.txt -o eu_bordes.png "https://view.eumetsat.int/geoserver/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=backgrounds:ne_boundary_lines_land,backgrounds:ne_10m_coastline&STYLES=&CRS=EPSG:4326&BBOX=$B&WIDTH=600&HEIGHT=470&FORMAT=image/png&TRANSPARENT=TRUE"; file eu_bordes.png; cat h_bd.txt | head -5
-          # sin TIME (lo último)
-          curl -s -o eu_last.jpg "https://view.eumetsat.int/geoserver/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtg_fd:rgb_geocolour&STYLES=&CRS=EPSG:4326&BBOX=$B&WIDTH=600&HEIGHT=470&FORMAT=image/jpeg"; file eu_last.jpg
-          # capas con fecha: ¿cuál es la última?
-          curl -s "https://view.eumetsat.int/geoserver/mtg_fd/rgb_geocolour/ows?service=WMS&version=1.3.0&request=GetCapabilities" | grep -o '<Dimension[^>]*>[^<]*' | head -3 | cut -c1-300
-          for L in MODIS_Terra_CorrectedReflectance_TrueColor VIIRS_NOAA20_CorrectedReflectance_TrueColor MODIS_Terra_CorrectedReflectance_Bands367 VIIRS_NOAA20_Thermal_Anomalies_375m_All VIIRS_SNPP_CorrectedReflectance_TrueColor VIIRS_NOAA21_CorrectedReflectance_TrueColor; do
-            curl -s -D hg_$L.txt -o g_$L.img "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=$L&STYLES=&CRS=EPSG:4326&BBOX=41.85,-2.6,43.5,-0.65&WIDTH=700&HEIGHT=820&FORMAT=image/png&TRANSPARENT=TRUE&TIME=$D"
-            echo "$L: $(grep -i -E '^HTTP|content-type|access-control' hg_$L.txt | tr '\r\n' '  ') size=$(stat -c%s g_$L.img)"; file g_$L.img
-          done
-          curl -s -D he.txt "https://epic.gsfc.nasa.gov/api/natural" -o epic.json; grep -i -E '^HTTP|access-control|content-type' he.txt; head -c 700 epic.json; echo
-          curl -s -D he2.txt "https://api.nasa.gov/EPIC/api/natural?api_key=DEMO_KEY" -o epic2.json; grep -i -E '^HTTP|access-control' he2.txt; head -c 200 epic2.json; echo
-          IMG=$(python3 -c "import json;d=json.load(open('epic.json'));print(d[0]['image'],d[0]['date'])"); echo $IMG
-          set -- $IMG; DD=$(echo $2 | cut -d' ' -f1 | tr - /)
-          curl -s -D hi.txt -o epic.jpg "https://epic.gsfc.nasa.gov/archive/natural/$DD/jpg/$1.jpg"; grep -i -E '^HTTP|access-control|content-length' hi.txt; file epic.jpg
-          curl -s -o /dev/null -w "cdse token endpoint: %{http_code}\n" https://identity.dataspace.copernicus.eu/auth/realms/CDSE/protocol/openid-connect/token
-      - uses: actions/upload-artifact@v4
-        with:
-          name: prueba
-          path: out/*.img
+          curl -s -o g.img -w "jpeg noaa20 %{http_code} %{content_type} %{size_download}\n" "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&CRS=EPSG:4326&BBOX=41.85,-2.6,43.5,-0.65&WIDTH=700&HEIGHT=820&FORMAT=image/jpeg&TIME=$(date -u +%Y-%m-%d)"
+          curl -s "https://epic.gsfc.nasa.gov/api/natural" | python3 -c "import json,sys;d=json.load(sys.stdin);print(len(d),[(x['date'],round(x['centroid_coordinates']['lon'])) for x in d])"
