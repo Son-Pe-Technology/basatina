@@ -1,0 +1,10 @@
+# Lanza a su hora los robots de GitHub (lo llama despertador.timer cada 5 minutos)
+[Unit]
+Description=BasatiNA: despertador de los robots de GitHub
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/radar/despertador.py
