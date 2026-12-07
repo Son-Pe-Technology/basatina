@@ -178,6 +178,8 @@ try{if(NATG()&&window.AndroidNet.grabando()&&GR.L){GR.on=true;nativo();setTimeou
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&GR.nat)leeNat();});
 function empieza(){if(!navigator.geolocation&&!NATG())return alert(T('Este móvil no deja usar la ubicación'));
   GR.L=GR.L&&GR.L.pts&&GR.L.pts.length?GR.L:{t0:Date.now(),pts:[]};GR.on=true;
+  // 7 dic. 2026: sin permiso de notificaciones Android graba igual, pero esconde el aviso fijo «Grabando tu salida»
+  if(NATG()){try{if(window.AndroidNet.notifOk&&!window.AndroidNet.notifOk()&&confirm(T('Para que veas el aviso de que BasatiNA está grabando, permite las notificaciones. ¿Abro el ajuste? (la grabación empieza igual)'))&&window.AndroidNet.ajustesNotif)window.AndroidNet.ajustesNotif();}catch(e){}}
   if(NATG()){try{window.AndroidNet.grabaBorra();GR.L.nb=0;if(window.AndroidNet.grabaInicia()){nativo();clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();return;}}catch(e){}}
   GR.nat=false;despierto(true);   // sin la app 6.4 (o sin permiso todavía): graba la pantalla, como antes
   GR.id=navigator.geolocation.watchPosition(p=>{const c=p.coords;if(c.accuracy>35)return;const q=[c.latitude,c.longitude],P=GR.L.pts,u=P[P.length-1];
