@@ -1,5 +1,5 @@
 {
- "version": 841,
+ "version": 842,
  "apk": 43,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -340,7 +340,7 @@
   "sonpe3_ico.jpg": "566285e1373e631847647a7a33c61e12b27b7ea4",
   "superadmin.js": "34a9857f1f265df99405c21aab9d1c0f40782879",
   "temas.js": "eb44bdad3e49851efbb143a26b74354402229d4e",
-  "territorio.js": "fbb4202f86cc78ace2bc43ceeb1db8f98031fea7",
+  "territorio.js": "eb4e1d87fd3d8483ea77b65e4a42f6fc612b64c6",
   "tiempo-ahora.js": "b3520c554649c2005efb9cde73127bc38a4edf60",
   "tiempo-detalle.js": "79f284af7d585f5586c14f65e37fa05835e1f4c5",
   "tiempo-mapa.js": "f9c39c9ee437f42e87e4dc99aa84bd77ef3445f6",
