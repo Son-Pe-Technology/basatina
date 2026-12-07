@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "e09212d0013e",
+   "pub": "2026-12-07T19:49Z",
+   "titulo": "Detenido en Tudela por amenazar con cuchillo tras una disputa vecinal",
+   "texto": "La Policía Local de Tudela arrestó el domingo pasado a un presunto agresor que esgrimía un arma blanca en el casco viejo. El incidente tuvo lugar poco antes de las 00:00 horas cuando los agentes recibieron una llamada de alerta desde esa zona.\n\nSegún el relato de quien contactó con la policía, había cuestionado el comportamiento de un individuo que vivía de forma irregular en un edificio. La conversación escaló cuando el presunto atacante sacó un cuchillo y lo amenazó. La víctima logró escapar del lugar antes de que llegaran los uniformados.\n\nLos agentes comenzaron una búsqueda inmediata en los alrededores y localizaron al sospechoso todavía portando el arma. Lo redujeron, lo inmovilizaron y lo pusieron bajo custodia. Posteriormente fue trasladado a las dependencias policiales a la espera de comparecer ante la autoridad judicial por un delito presunto de amenazas graves con arma blanca.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-en-tudela-por-amenazar-de-muerte-con-un-cuchillo-a-un-vecino-del-casco-viejo-tras-una-discusion/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/detenido-okupa-tudela-amenazar-muerte-cuchillo-vecino-20261207_3489371.html"
+    }
+   ]
+  },
+  {
    "id": "ca4d65fce2e7",
    "pub": "2026-12-07T19:47Z",
    "titulo": "Universidad de Navarra abre un Grado en Matemáticas orientado a IA y datos",
@@ -730,25 +748,6 @@
     {
      "f": "COPE",
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/navarra-da-luz-verde-nuevo-centro-fp-tudela-inversion-9-6-millones-euros-20261202_3486465.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "ae01631f7fbe",
-   "pub": "2026-12-02T19:55Z",
-   "titulo": "Doneztebe acoge el VII Torneo de Fútbol benéfico contra la ELA",
-   "texto": "El próximo martes 8 de diciembre, Doneztebe organiza un torneo infantil de fútbol a beneficio de la asociación ANELA, que atiende a personas con esclerosis lateral amiotrófica. Participarán las canteras de Osasuna, Real Sociedad, CD Doneztebe y CD Baztan, con partidos desde las 10:00 horas en el campo Iñaki Indart. La jornada incluye un stand informativo y un sorteo de premios donados por comercios locales. Los fondos recaudados financiarán servicios de fisioterapia, logopedia, trabajo social y préstamo de ayudas técnicas para los afectados y sus familias.",
-   "pueblo": "Doneztebe",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/el-vii-torneo-futbol-por-la-ela-reunira-en-doneztebe-a-las-canteras-de-osasuna-y-la-real-sociedad/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/futbol-ela-doneztebe-reune-canteras-elite-sortea-camiseta-nico-williams-20261202_3486851.html"
     }
    ],
    "auto": true
