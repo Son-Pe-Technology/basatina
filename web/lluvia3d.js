@@ -114,7 +114,7 @@ async function abrir(centro,nombre,gps){if(V)return;
      <div class="l3F"><button class="l3Play" type="button" id="ll3Play" aria-label="Reproducir">▶</button><input type="range" id="ll3R" min="0" max="${PASOS}" value="0" step="1" aria-label="Hora"><span class="l3H" id="ll3H">Ahora</span></div>
      <div class="l3Ley"><span style="background:#e2e6ea">Nubes</span><span style="background:#969ea8">Débil</span><span style="background:#5c6470;color:#fff">Moderada</span><span style="background:#3476de;color:#fff">Fuerte</span><span style="background:#46a0ff">Muy fuerte</span><span style="background:#f4f6f8;color:#556">Niebla</span></div>
      <div class="note" style="margin-top:4px"><span>Previsión, no radar: las nubes y la niebla son un dibujo orientativo.</span> <span id="ll3Mod"></span> <span>⚠️ ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES</span></div>
-     <div class="l3Bt"><button class="btn on" type="button" id="ll3Baja">Vista baja</button><button class="btn" type="button" id="ll3Alta">Desde arriba</button><button class="btn" type="button" id="ll3Nav">Toda Navarra</button><button class="btn on" type="button" id="ll3Ver">Nubes y lluvia</button></div></div></div>`;
+     <div class="l3Bt"><button class="btn on" type="button" id="ll3Baja">Vista baja</button><button class="btn" type="button" id="ll3Alta">Desde arriba</button><button class="btn" type="button" id="ll3Nav">Toda Navarra</button><button class="btn on" type="button" id="ll3Ver">Nubes y lluvia</button><span id="ll3Foto"></span></div></div></div>`;
   document.body.appendChild(box);document.documentElement.style.overflow='hidden';
   const est=t=>{const e=$('ll3Est');e.textContent=t||'';e.style.display=t?'block':'none';};
   V={box,map:null,g:null,t:0,play:false,raf:0,R:[],pide:0,last:0,acc:0,cielo:-1};
@@ -211,6 +211,20 @@ async function abrir(centro,nombre,gps){if(V)return;
   $('ll3R').oninput=e=>{V.t=+e.target.value;V.play=false;$('ll3Play').textContent='▶';rotulo();};
   $('ll3Play').onclick=()=>{V.play=!V.play;$('ll3Play').textContent=V.play?'❚❚':'▶';$('ll3Play').setAttribute('aria-label',V.play?'Pausar':'Reproducir');if(V.play&&V.t>=PASOS)V.t=0;};
   $('ll3Ver').onclick=e=>{V.ver=!V.ver;e.target.classList.toggle('on',V.ver);};
+  /* 📸 7 dic. 2026 (PRUEBA, solo administradores): sacar una foto de esta vista para el fondo de la tarjeta del tiempo
+     del Inicio (tarjeta-3d.js). Se saca sin nubes ni lluvia (las anima la tarjeta) y se guarda solo en este móvil. */
+  try{if(typeof window.bnSuper==='function'&&window.bnSuper()){const f=$('ll3Foto');
+    const pinta=()=>{let hay=false;try{hay=!!localStorage.getItem('bnTarjeta3d');}catch(e){}
+      f.innerHTML=`<button class="btn" type="button" id="ll3FotoSi">📸 Probar en el Inicio</button>${hay?'<button class="btn" type="button" id="ll3FotoNo">Quitar del Inicio</button>':''}`;
+      $('ll3FotoSi').onclick=foto;if(hay)$('ll3FotoNo').onclick=()=>{try{localStorage.removeItem('bnTarjeta3d');}catch(e){}if(window.tarjeta3d)window.tarjeta3d();pinta();toast('La tarjeta del Inicio vuelve a ser la de siempre');};};
+    const foto=()=>{const antes=V.ver;V.ver=false;try{map.triggerRepaint();}catch(e){}
+      map.once('render',()=>requestAnimationFrame(()=>{try{const src=map.getCanvas(),w=Math.min(1000,src.width),h=Math.round(src.height*w/src.width),c=document.createElement('canvas');
+          c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);const img=c.toDataURL('image/jpeg',.82);
+          localStorage.setItem('bnTarjeta3d',JSON.stringify({img,t:Date.now(),nom:V.nom}));
+          if(window.tarjeta3d)window.tarjeta3d();pinta();toast('📸 Hecho: cierra y mira la tarjeta del tiempo del Inicio');}
+        catch(e){toast('No se pudo guardar la foto en este móvil');}
+        V.ver=antes;}));};
+    pinta();}}catch(e){}
   const marca=id=>['ll3Baja','ll3Alta','ll3Nav'].forEach(x=>$(x).classList.toggle('on',x===id));
   $('ll3Baja').onclick=()=>{marca('ll3Baja');map.flyTo({...BAJA,duration:1800});};
   $('ll3Alta').onclick=()=>{marca('ll3Alta');map.flyTo({center:yo,zoom:10.2,pitch:50,bearing:0,duration:1800});};
