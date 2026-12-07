@@ -11,7 +11,7 @@
    ===================================================================== */
 (function(){
 const $=id=>document.getElementById(id);
-const PU_T=[['desaparecidos','🔎 Personas desaparecidas en Navarra','En cuanto sale una alerta de «se busca» en los medios navarros.'],
+const PU_T=[['desaparecidos','🔎 Desaparecidos en Navarra','En cuanto sale una alerta de «se busca» (personas o animales) en los medios navarros.'],
             ['avisos','📢 Avisos importantes de BasatiNA','Muy pocos: novedades grandes de la app o algo que debas saber.']];
 const nat=()=>typeof APP!=='undefined'&&APP&&window.AndroidNet&&typeof window.AndroidNet.setPush==='function';
 const P=()=>Object.assign({desaparecidos:false,avisos:false,admin:false},CFG.push||{});

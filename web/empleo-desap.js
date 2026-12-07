@@ -102,13 +102,13 @@ hook('empleo',emRender);
 const CNDES='https://cndes-web.ses.mir.es';
 let DS=null;
 async function dsLoad(force){if(DS&&!force)return DS;try{DS=await jsLoad('noticias/desaparecidos.json',{items:[]},force);}catch(e){DS={items:[]};}return DS||{items:[]};}
-svs('desaparecidos',`<div class="card"><b>🔎 Personas desaparecidas en Navarra</b><div class="note">Si ves a alguien de estas alertas, <b>no actúes por tu cuenta: llama al 112</b> y di dónde y cuándo lo has visto. Compartir la alerta oficial también ayuda.</div>
+svs('desaparecidos',`<div class="card"><b>🔎 Desaparecidos en Navarra</b><div class="note">Si ves a alguien de estas alertas, <b>no actúes por tu cuenta: llama al 112</b> y di dónde y cuándo lo has visto. Compartir la alerta oficial también ayuda.</div>
  <div class="dsTel"><a href="tel:112" style="background:#c62828">112<small>Emergencias · SOS Navarra</small></a><a href="tel:116000" style="background:#6a1b9a">116 000<small>Menores desaparecidos</small></a></div></div>
 <div class="card"><b>🚨 Alertas oficiales</b><div class="note">Las fichas con foto las publica la policía. Aquí tienes dónde verlas:</div>
  <div class="emQb"><button class="btn pri" id="dsCN">🏛️ Centro Nacional de Desaparecidos</button><button class="btn" id="dsSOS">SOS Desaparecidos</button></div></div>
 <div class="card"><b>📰 En las noticias (últimos 15 días)</b><div class="note">Titulares de medios navarros sobre desapariciones y personas localizadas. Toca uno para leerlo en el medio.</div><div id="dsL" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
 <div class="card"><b>🧭 Si desaparece alguien cercano</b><div class="note" style="line-height:1.55">• <b>No esperes 24 horas</b>: es un mito. Si es menor, mayor o tiene problemas de salud, llama ya al 112.<br>• Denuncia en la Policía Foral, Policía Nacional, Guardia Civil o Policía Municipal, con una foto reciente, su ropa, su móvil y los sitios a los que suele ir.<br>• Busca en casa, en casa de familiares y amigos, en parques y en los lugares donde vivió antes.<br>• Antes de difundir nada en redes, habla con la policía. Comparte solo alertas oficiales y quítalas cuando aparezca.</div></div>`);
-nuevo('desaparecidos','Servicios','🔎 Personas desaparecidas','pueblo','i-lupa','r');
+nuevo('desaparecidos','Servicios','🔎 Desaparecidos','pueblo','i-lupa','r');
 
 async function dsRender(force){const el=$('dsL');const D=await dsLoad(force);const L=(D.items||[]);
   el.innerHTML=L.length?L.map((x,i)=>`<div class="dsIt" data-i="${i}"><b><span class="dsE ${x.e==='ok'?'ok':'busca'}">${x.e==='ok'?'📍 Localizada':'🔎 Se busca'}</span>${E(x.t)}</b><div class="m">${E(x.f)} · ${hace(x.d)}</div></div>`).join('')
