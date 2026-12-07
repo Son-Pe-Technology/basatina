@@ -71,7 +71,7 @@ mtDraw=function(){const bar=$('mhBar');
       wind_speed_10m:h.wind_speed_10m[i],wind_direction_10m:h.wind_direction_10m[i],wind_gusts_10m:h.wind_gusts_10m[i]},daily:{}}));
   const sMT=MT,sL=MTL,sD=MTD,sW=window.wxIcon;
   MT=falso;MTL='tiempo';MTD=0;
-  if(typeof sW==='function')wxIcon=(c,h)=>sW(c,hora);
+  if(typeof sW==='function')wxIcon=(c,h,t)=>sW(c,hora,t);
   try{_draw.apply(this,arguments);}finally{MT=sMT;MTL=sL;MTD=sD;if(typeof sW==='function')wxIcon=sW;}
   const leg=$('mtLeg');if(leg){leg.style.display='';
     const llueve=falso.filter(m=>(m.current.precipitation||0)>=0.1).length;
