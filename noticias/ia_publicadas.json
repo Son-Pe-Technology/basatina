@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "5376bc88de5d",
+   "pub": "2026-12-07T15:54Z",
+   "titulo": "La bola negra logra siete nominaciones en los Globos de Oro 2027",
+   "texto": "El largometraje dirigido por Los Javis ha recibido siete candidaturas en los Globos de Oro, anunciadas este lunes por los actores Cara Delevingne y Mike Colter. La película competirá en las principales categorías de la ceremonia, incluida la de mejor drama, un logro poco habitual para una producción de estas características.\n\nLas nominaciones incluyen mejor película dramática, dirección, guion, película de habla no inglesa, banda sonora y canción original. Los directores Javier Calvo y Javier Ambrossi optan a las estatuillas de dirección y guion, este último compartido con Alberto Conejero. Guitarricadelafuente ha recibido dos candidaturas: como actor de reparto por el papel de Sebastián y como compositor de la canción 'La nieve', junto a Raül Refree y Lucas Durán. Refree también completa la nominación a mejor banda sonora.\n\nEn la categoría de mejor drama, la película se enfrentará a 'La odisea' de Christopher Nolan, además de 'Fjord', 'De repente', 'Un amor posible' y 'Club Kid'. En habla no inglesa, sus rivales serán 'Fatherland', 'Minotaur', 'All of a Sudden' y otras producciones internacionales.\n\nLos especialistas ven en estas siete nominaciones un paso importante de cara a los próximos Premios Óscar, ya que los Globos de Oro funcionan habitualmente como antesala de la gran ceremonia cinematográfica estadounidense. La gala de entrega tendrá lugar en enero en Los Ángeles.",
+   "pueblo": "Pamplona",
+   "cat": "Navarros por el mundo",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-bola-negra-hace-historia-en-los-globos-de-oro-con-siete-nominaciones/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "2b88d48fa596",
+   "pub": "2026-12-07T15:54Z",
+   "titulo": "Cien músicos y cantantes llevan la habanera al escenario de Tudela",
+   "texto": "El Teatro Gaztambide de Tudela acogerá este sábado, 12 de diciembre, a las 20:00 horas, un espectáculo dedicado a la habanera en Navarra. Alrededor de cien integrantes de cuatro coros —Fernando Remacha, Caparroso, Andosilla y el Grupo Municipal de Danzas de Tudela— actuarán durante 75 minutos, acompañados por instrumentistas.\n\nEl programa incluirá tanto piezas tradicionales del género como obras de compositores navarros. El espectáculo mostrará cómo la habanera se convirtió en parte de la identidad musical de la Comunidad foral. Las melodías evocará historias de viajes, despedidas, puertos y celebraciones locales, ritmos que han acompañado a varias generaciones.\n\nLas actuaciones irán acompañadas de presentaciones y material audiovisual que situará cada pieza en su contexto histórico y mostrará cómo este género musical evolucionó en Navarra desde sus orígenes hasta hoy.\n\nLas entradas se venden en la web tudelacultura.com, en las oficinas del Servicio de Atención Ciudadana del Ayuntamiento y en la taquilla del teatro una hora antes del comienzo.",
+   "pueblo": "Tudela",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/el-teatro-gaztambide-acoge-este-sabado-el-canto-de-la-habanera-en-navarra-un-espectaculo-que-reune-sobre-el-escenario-a-cerca-de-un-centenar-de-voces-y-musicos/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-rinde-ritmo-nostalgico-habanera-centenar-voces-sobre-escenario-20261207_3489482.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "40e1abfdce7a",
+   "pub": "2026-12-07T15:54Z",
+   "titulo": "Cierre de un carril en la Cuesta de Beloso desde el miércoles por mantenimiento",
+   "texto": "El Ayuntamiento de Pamplona cortará al tráfico uno de los dos carriles de salida de la Cuesta de Beloso a partir del miércoles 9 de diciembre. Las obras de reparación y limpieza se prolongarán entre cinco y siete días, dependiendo de las condiciones meteorológicas. Seguirá disponible el segundo carril de salida y los dos de acceso a la ciudad.\n\nLos trabajos se centrarán en la cuneta adyacente al talud, en un tramo de aproximadamente 700 metros. Los equipos retirarán la vegetación acumulada, sellarán posibles grietas y aplicarán un revestimiento impermeabilizante. Aunque según el Ayuntamiento las fisuras detectadas no son graves, esta vía forma parte del calendario anual de conservación.\n\nEl sellado y la impermeabilización son operaciones que dependen de la ausencia de lluvia y de los tiempos de secado de los materiales, por lo que el calendario final quedará condicionado por la meteorología.\n\nEstos trabajos se enmarcan en el contrato de mantenimiento de pavimentos y espacios públicos que el Ayuntamiento adjudicó en mayo a Construcciones y Excavaciones Erri Berri SL por 2,7 millones de euros anuales durante tres años. De esta cantidad, 1,52 millones se destinan al mantenimiento de pavimentos, elementos de contención, escaleras, cunetas, taludes, solares y limpieza de vías, así como a acciones del plan de vialidad invernal. Se reservan otros 900.000 euros para reformas, ampliaciones y mejoras. El contrato también contempla 250.000 euros para personal especializado que apoye a las brigadas de mantenimiento y 30.000 euros adicionales para la limpieza y desbroce programado de cunetas, que se ejecutarán varias veces al año, con dos períodos fijados en junio y noviembre.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-realizaran-miercoles-trabajos-mantenimiento-cuesta-beloso-limpiar-reparar-talud-20261207153750.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/dos-carriles-cuesta-beloso-cerrado-partir-miercoles-845054-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-erripagana-beloso-bidezar/la-cuesta-de-beloso-sera-objeto-de-actuaciones-de-mantenimiento-a-partir-de-este-miercoles-para-limpiar-y-reparar-la/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-cuesta-de-beloso-sera-objeto-de-actuaciones-de-mantenimiento-partir-de-este"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "2ccc8c3ac137",
    "pub": "2026-12-07T15:31Z",
    "titulo": "Un navarro crea Viciam, firma de zapatillas para cross training tras 15 años en Adidas",
@@ -675,67 +736,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/pablo-alboran-regresa-al-navarra-arena-el-22-de-mayo-de-2027-con-su-gira-tour-sinfonico/"
     }
    ]
-  },
-  {
-   "id": "8d24305781b1",
-   "pub": "2026-12-02T17:58Z",
-   "titulo": "Osasuna viaja a Amorebieta con 20 jugadores en Copa del Rey",
-   "texto": "El Osasuna se desplaza este jueves a Urritxe para enfrentar al Amorebieta en la segunda ronda de la Copa del Rey. El partido, a partir de las 21:00 horas, contará con una convocatoria de 20 futbolistas. No podrán jugar Aitor Fernández, Abel Bretones y Rockson por lesiones. El técnico ha seleccionado dos porteros, cuatro defensas, nueve centrocampistas y cinco delanteros para el encuentro.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/02/rafa-fernandez-debutara-osasuna-844545-32.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cita-a-20-jugadores-para-visitar-al-amorebieta-en-la-segunda-eliminatoria-de-la-copa-del-rey/"
-    }
-   ]
-  },
-  {
-   "id": "c736465d3965",
-   "pub": "2026-12-02T16:42Z",
-   "titulo": "El paro sube en Navarra por sexto mes consecutivo hasta 31.111 desempleados",
-   "texto": "Navarra cerró noviembre con 31.111 personas sin empleo, diecinueve más que en octubre, según el Gobierno de Navarra. A nivel anual, el incremento es de 1.899 desempleados, un 6,5 % más que hace un año. El Ejecutivo foral atribuye parte del aumento a un proceso de regularización extraordinaria que en noviembre sumó 504 nuevas inscripciones en el desempleo. En contraste, se formalizaron 26.708 contratos, la mejor cifra para un noviembre desde 2021 y un 20,8 % superior al mismo mes de 2025. El desempleo de larga duración descendió por décimo mes consecutivo en términos anuales.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/el-paro-sube-por-sexto-mes-consecutivo-en-navarra/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-paro-sube-navarra-19-personas-noviembre-total-desempleados-situa-31111-20261202090518.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "661720ae42d9",
-   "pub": "2026-12-02T14:08Z",
-   "titulo": "La Reina Letizia homenajea al guionista Rafael Azcona en Tudela",
-   "texto": "La Reina Letizia participó ayer en Tudela en un acto dedicado al guionista Rafael Azcona, enmarcado en el ciclo 'Nuestros Clásicos' del Festival de Cine Ópera Prima. Durante el evento se proyectó 'El verdugo', film dirigido por Luis García Berlanga basado en un guion de Azcona, ante alumnado de centros educativos tudelanos. María Hervás moderó la ceremonia, en la que Juan Echanove recibió una placa conmemorativa en reconocimiento a su trayectoria junto al guionista. Completaron el acto el actor Jorge Sanz, la consejera de Cultura Rebeca Esnaola, el alcalde Alejandro Toquero y otras autoridades. Es la sexta ocasión en que la Reina asiste a esta iniciativa, que comenzó en 2021 para acercar clásicos del cine español a nuevas generaciones.",
-   "pueblo": "Tudela",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-reina-letizia-rinde-homenaje-en-tudela-a-rafael-azcona-con-la-proyeccion-de-el-verdugo/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-reina-letizia-participa-300-estudiantes-homenaje-guionista-rafael-azcona-tudela-20261202134717.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/reina-letizia-encuentra-tudela-presidir-homenaje-rafael-azcona-844530-22.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-07T00:04Z"
+ "t": "2026-12-07T15:54Z"
 }
