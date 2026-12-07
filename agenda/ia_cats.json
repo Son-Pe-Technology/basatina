@@ -1,28 +1,4 @@
 {
-"cnromanzenlengoagedenavarra20260619": {
-"cat": "expo",
-"pq": 0
-},
-"cnterritoriospastoreados120261031": {
-"cat": "expo",
-"pq": 0
-},
-"cnamaiamolinet20261109": {
-"cat": "expo",
-"pq": 0
-},
-"cnexposiciondelxxxiiiconcursofotograficoan20261127": {
-"cat": "expo",
-"pq": 0
-},
-"cnkatixagoldarazena20270104": {
-"cat": "expo",
-"pq": 0
-},
-"cnmaslowindustries20270107": {
-"cat": "expo",
-"pq": 0
-},
 "paconfluencias2026miradashaciaotrasdiscipl20260924": {
 "cat": "expo",
 "pq": 0
@@ -75,18 +51,6 @@
 "cat": "expo",
 "pq": 0
 },
-"pametoperasamsonetdalila20261205": {
-"cat": "cine",
-"pq": 0
-},
-"pamusicaljekyllyhydeteatrogayarre20261205": {
-"cat": "teatro",
-"pq": 0
-},
-"pamusicalannieteatrogayarre20261205": {
-"cat": "teatro",
-"pq": 2
-},
 "paciclodecinecuentanellascuentantresanunci20261207": {
 "cat": "cine",
 "pq": 0
@@ -101,10 +65,6 @@
 },
 "paconferenciaigualesenlaiglesiaporunaantro20261209": {
 "cat": "charla",
-"pq": 0
-},
-"paexposicionfiesta19262026ernesthemingwayb20261209": {
-"cat": "expo",
 "pq": 0
 },
 "pacuentacuentosbibliotecamilagrosa920261210": {
@@ -334,10 +294,6 @@
 "panavidadconciertocoralparroquiacorazondej20261220": {
 "cat": "coro",
 "pq": 0
-},
-"panavidadenlacalleactuaciondefolkkiss20261221": {
-"cat": "concierto",
-"pq": 1
 },
 "panavidadenlacalleactuaciondeiturramakoerr20261221": {
 "cat": "otros",
@@ -579,10 +535,6 @@
 "cat": "otros",
 "pq": 1
 },
-"panavidadenlacalleactuaciondelaasociaciond20261227": {
-"cat": "concierto",
-"pq": 1
-},
 "panavidadenlacalleactuaciondelacomparsagig20261227": {
 "cat": "otros",
 "pq": 1
@@ -606,10 +558,6 @@
 "pafestivalsantaspascuas2026conciertoenaute20261228": {
 "cat": "concierto",
 "pq": 0
-},
-"panavidadenlacalleactuaciondeensembledechi20261228": {
-"cat": "concierto",
-"pq": 1
 },
 "panavidadenlacalleactuaciondegaiteroserren20261228": {
 "cat": "concierto",
@@ -651,20 +599,56 @@
 "cat": "teatro",
 "pq": 2
 },
-"cngretaalfaro20270118": {
-"cat": "expo",
-"pq": 0
-},
-"cnbazenbehinipuinakliburutegian20261209": {
-"cat": "teatro",
+"pacuentacuentoseneuskerabazenbehinipuinakl20261209": {
+"cat": "charla",
 "pq": 2
 },
-"cnsesgosdegeneroenelartealgunascifrasyalgu20261210": {
+"paconferenciasesgosdegeneroenelartealgunas20261210": {
 "cat": "charla",
 "pq": 0
 },
-"cnalgoenmedio320261212": {
+"pamesaredondarochapeaunbarrioencontinuomov20261210": {
+"cat": "charla",
+"pq": 0
+},
+"paconciertotokorocivican20261210": {
+"cat": "concierto",
+"pq": 0
+},
+"patallerdeescriturayartealgoenmediobibliot20261212": {
 "cat": "otros",
+"pq": 0
+},
+"paexposicionromanzenlengoagedenavarraarchi20260619": {
+"cat": "expo",
+"pq": 0
+},
+"papresentaciondelibroalrescatedebarojabibl20261216": {
+"cat": "charla",
+"pq": 0
+},
+"patertuliadecineenfrancesbibliotecasanjorg20261217": {
+"cat": "charla",
+"pq": 0
+},
+"paclubdelecturaeneuskeradublindarrabibliot20261217": {
+"cat": "charla",
+"pq": 0
+},
+"patalleresregalosbuynothingcasadelajuventu20261217": {
+"cat": "otros",
+"pq": 0
+},
+"patallerdescubrelaesgrimacasadelajuventud20261222": {
+"cat": "otros",
+"pq": 0
+},
+"panavidadenlacalleactuaciondetxistularismu20261223": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidad2026teatroeluniversodebrubujadisl20261226": {
+"cat": "teatro",
 "pq": 0
 }
 }

@@ -1,17 +1,17 @@
 {
  "eventos": [
   {
-   "id": "cnromanzenlengoagedenavarra20260619",
+   "id": "paexposicionromanzenlengoagedenavarraarchi20260619",
    "t": "Romanz. En lengoage de Navarra",
    "cat": "expo",
    "f": "2026-06-19",
    "ff": "2026-12-13",
    "h": "",
-   "lugar": "Archivo Real y General de Navarra. Cripta protogótica",
+   "lugar": "Archivo Real y General de Navarra",
    "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-06-19/exposiciones/romanz-en-lengoage-de-navarra",
+   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-romanz-en-lengoage-de-navarra-archivo-de-navarra",
    "desc": "Exposición",
-   "src": "Cultura Navarra",
+   "src": "Ayuntamiento de Pamplona",
    "pq": 0
   },
   {
@@ -40,20 +40,6 @@
    "url": "https://www.pamplona.es/actualidad/eventos/taller-bash-pamplona-en-movimiento-casa-de-la-juventud-0",
    "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "cnterritoriospastoreados120261031",
-   "t": "Territorios pastoreados",
-   "cat": "expo",
-   "f": "2026-10-31",
-   "ff": "2027-01-17",
-   "h": "",
-   "lugar": "",
-   "pueblo": "Tudela",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-10-31/exposiciones/territorios-pastoreados-1",
-   "desc": "EXPOSICIÓN",
-   "src": "Cultura Navarra",
    "pq": 0
   },
   {
@@ -113,20 +99,6 @@
    "pq": 0
   },
   {
-   "id": "cnamaiamolinet20261109",
-   "t": "Amaia Molinet",
-   "cat": "expo",
-   "f": "2026-11-09",
-   "ff": "2026-12-06",
-   "h": "",
-   "lugar": "Vestíbulo Ayuntamiento",
-   "pueblo": "Mendavia",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-11-09/arte-contemporaneo/amaia-molinet",
-   "desc": "NUDO 3 Instalación",
-   "src": "Cultura Navarra",
-   "pq": 0
-  },
-  {
    "id": "paexposicionkanthoriaetaautotuneaunviajepo20261111",
    "t": "Kanthoria eta auto-tunea: un viaje por la historia de la música en euskera",
    "cat": "expo",
@@ -183,20 +155,6 @@
    "pq": 0
   },
   {
-   "id": "cnexposiciondelxxxiiiconcursofotograficoan20261127",
-   "t": "Exposición del XXXIII Concurso fotográfico “Andrés Muñoz Garde",
-   "cat": "expo",
-   "f": "2026-11-27",
-   "ff": "2027-01-05",
-   "h": "",
-   "lugar": "Biblioteca de Navarra. Pasillo Planta 1",
-   "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-11-27/exposiciones/exposicion-del-xxxiii-concurso-fotografico-andres-munoz-garde",
-   "desc": "Exposición",
-   "src": "Cultura Navarra",
-   "pq": 0
-  },
-  {
    "id": "paexposicionotonoarchimusicallosirunakociv20261128",
    "t": "Otoño Archimusical, los Iruña\"ko",
    "cat": "expo",
@@ -237,48 +195,6 @@
    "desc": "Exposición",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
-  },
-  {
-   "id": "pametoperasamsonetdalila20261205",
-   "t": "Samson et Dalila",
-   "cat": "cine",
-   "f": "2026-12-05",
-   "ff": "",
-   "h": "18:00",
-   "lugar": "Cine Golem Baiona",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/met-opera-samson-et-dalila",
-   "desc": "Met Ópera",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "pamusicaljekyllyhydeteatrogayarre20261205",
-   "t": "Jekyll y Hyde",
-   "cat": "teatro",
-   "f": "2026-12-05",
-   "ff": "",
-   "h": "20:30",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/musical-jekyll-y-hyde-teatro-gayarre",
-   "desc": "Musical",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "pamusicalannieteatrogayarre20261205",
-   "t": "Annie",
-   "cat": "teatro",
-   "f": "2026-12-05",
-   "ff": "2026-12-06",
-   "h": "",
-   "lugar": "Teatro Gayarre",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/musical-annie-teatro-gayarre",
-   "desc": "Musical",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 2
   },
   {
    "id": "paciclodecinecuentanellascuentantresanunci20261207",
@@ -323,6 +239,20 @@
    "pq": 0
   },
   {
+   "id": "pacuentacuentoseneuskerabazenbehinipuinakl20261209",
+   "t": "Bazen behin...ipuinak liburutegian",
+   "cat": "charla",
+   "f": "2026-12-09",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Biblioteca de Navarra",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/cuentacuentos-en-euskera-bazen-behinipuinak-liburutegian-biblioteca-de-navarra",
+   "desc": "Cuentacuentos en euskera",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 2
+  },
+  {
    "id": "paciclodecinerusoalestilojazzcivivoxcondes20261209",
    "t": "Al estilo jazz",
    "cat": "cine",
@@ -351,34 +281,6 @@
    "pq": 0
   },
   {
-   "id": "cnbazenbehinipuinakliburutegian20261209",
-   "t": "Bazen behinipuinak liburutegian",
-   "cat": "teatro",
-   "f": "2026-12-09",
-   "ff": "",
-   "h": "",
-   "lugar": "Biblioteca de Navarra. Sala infantil",
-   "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-12-09/cuentacuentos/bazen-behinipuinak-liburutegian",
-   "desc": "Cuentacuentos y taller",
-   "src": "Cultura Navarra",
-   "pq": 2
-  },
-  {
-   "id": "paexposicionfiesta19262026ernesthemingwayb20261209",
-   "t": "Fiesta (1926-2026), Ernest Hemingway",
-   "cat": "expo",
-   "f": "2026-12-09",
-   "ff": "2026-12-29",
-   "h": "",
-   "lugar": "Biblioteca Pública de San Francisco",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/exposicion-fiesta-1926-2026-ernest-hemingway-biblioteca-san-francisco",
-   "desc": "Exposición",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
    "id": "pacuentacuentosbibliotecamilagrosa920261210",
    "t": "Biblioteca Milagrosa",
    "cat": "teatro",
@@ -391,6 +293,20 @@
    "desc": "Cuentacuentos",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "pamesaredondarochapeaunbarrioencontinuomov20261210",
+   "t": "Rochapea, un barrio en continuo movimiento",
+   "cat": "charla",
+   "f": "2026-12-10",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Biblioteca Pública de San Pedro",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/mesa-redonda-rochapea-un-barrio-en-continuo-movimiento-biblioteca-san-pedro",
+   "desc": "Mesa redonda",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "pacicloconfluenciasencuentrocriticacinemat20261210",
@@ -407,17 +323,31 @@
    "pq": 0
   },
   {
-   "id": "cnsesgosdegeneroenelartealgunascifrasyalgu20261210",
-   "t": "Sesgos de género en el arte: algunas cifras y algunas historias",
+   "id": "paconferenciasesgosdegeneroenelartealgunas20261210",
+   "t": "Sesgos de género en el arte: algunas cifras... y algunas historias",
    "cat": "charla",
    "f": "2026-12-10",
    "ff": "",
-   "h": "",
-   "lugar": "Biblioteca de Navarra. Sala Planta 1",
+   "h": "19:00",
+   "lugar": "Biblioteca de Navarra",
    "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-12-10/charlas-y-conferencias/sesgos-de-genero-en-el-arte-algunas-cifras-y-algunas-historias",
-   "desc": "Charla",
-   "src": "Cultura Navarra",
+   "url": "https://www.pamplona.es/actualidad/eventos/conferencia-sesgos-de-genero-en-el-arte-algunas-cifras-y-algunas-historias",
+   "desc": "Conferencia",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "paconciertotokorocivican20261210",
+   "t": "Tokoro",
+   "cat": "concierto",
+   "f": "2026-12-10",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Centro Cultural y de Ocio de Fundación Caja Navarra - Civican",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/concierto-tokoro-civican",
+   "desc": "Concierto",
+   "src": "Ayuntamiento de Pamplona",
    "pq": 0
   },
   {
@@ -477,6 +407,20 @@
    "pq": 0
   },
   {
+   "id": "patallerdeescriturayartealgoenmediobibliot20261212",
+   "t": "De escritura y arte: Algo en medio",
+   "cat": "otros",
+   "f": "2026-12-12",
+   "ff": "",
+   "h": "11:30",
+   "lugar": "Biblioteca de Navarra",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/taller-de-escritura-y-arte-algo-en-medio-biblioteca-de-navarra-0",
+   "desc": "Taller",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "paciclocinetagcinevalorsentimentalcasadela20261212",
    "t": "Cine - Valor sentimental",
    "cat": "cine",
@@ -502,20 +446,6 @@
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-el-senor-de-los-anillos-la-sinfonia-baluarte",
    "desc": "Concierto",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "cnalgoenmedio320261212",
-   "t": "Algo en medio",
-   "cat": "otros",
-   "f": "2026-12-12",
-   "ff": "",
-   "h": "",
-   "lugar": "Biblioteca de Navarra. Sala polivalente",
-   "pueblo": "Pamplona",
-   "url": "https://www.culturanavarra.es/es/agenda/2026-12-12/taller/algo-en-medio-3",
-   "desc": "",
-   "src": "Cultura Navarra",
    "pq": 0
   },
   {
@@ -631,6 +561,20 @@
    "pq": 0
   },
   {
+   "id": "papresentaciondelibroalrescatedebarojabibl20261216",
+   "t": "Al rescate de Baroja",
+   "cat": "charla",
+   "f": "2026-12-16",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Biblioteca Pública de San Pedro",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/presentacion-de-libro-al-rescate-de-baroja-biblioteca-san-pedro",
+   "desc": "Presentación de libro",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "pateatro7urte7anosteatrogayarre20261216",
    "t": "7 urte (7 años)",
    "cat": "teatro",
@@ -687,6 +631,34 @@
    "pq": 0
   },
   {
+   "id": "patertuliadecineenfrancesbibliotecasanjorg20261217",
+   "t": "Biblioteca San Jorge",
+   "cat": "charla",
+   "f": "2026-12-17",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Biblioteca Pública de San Jorge",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/tertulia-de-cine-en-frances-biblioteca-san-jorge",
+   "desc": "Tertulia de cine en francés",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "paclubdelecturaeneuskeradublindarrabibliot20261217",
+   "t": "Dublindarra",
+   "cat": "charla",
+   "f": "2026-12-17",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Biblioteca Pública de San Jorge",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/club-de-lectura-en-euskera-dublindarra-biblioteca-san-jorge",
+   "desc": "Club de lectura en euskera",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "paconferenciajavierarmentiabibliotecadeyam20261217",
    "t": "Javier Armentia",
    "cat": "charla",
@@ -739,6 +711,20 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coro-de-hombres-gizonok",
    "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "patalleresregalosbuynothingcasadelajuventu20261217",
+   "t": "Regalos Buy-Nothing",
+   "cat": "otros",
+   "f": "2026-12-17",
+   "ff": "2026-12-23",
+   "h": "",
+   "lugar": "Casa de la Juventud del Ayuntamiento de Pamplona",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/talleres-regalos-buy-nothing-casa-de-la-juventud",
+   "desc": "Talleres",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
   },
@@ -1205,20 +1191,6 @@
    "pq": 0
   },
   {
-   "id": "panavidadenlacalleactuaciondefolkkiss20261221",
-   "t": "Navidad en la calle. Actuación de FolkKiss",
-   "cat": "concierto",
-   "f": "2026-12-21",
-   "ff": "",
-   "h": "",
-   "lugar": "",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-folkkiss",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 1
-  },
-  {
    "id": "panavidadenlacalleactuaciondeiturramakoerr20261221",
    "t": "Navidad en la calle. Actuación de Iturramako Erraldoiak-Atariandia",
    "cat": "otros",
@@ -1397,6 +1369,20 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-concierto-de-navidad-baluarte",
    "desc": "Navidad 2026",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "patallerdescubrelaesgrimacasadelajuventud20261222",
+   "t": "Descubre la Esgrima",
+   "cat": "otros",
+   "f": "2026-12-22",
+   "ff": "2026-12-23",
+   "h": "",
+   "lugar": "Casa de la Juventud del Ayuntamiento de Pamplona",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/taller-descubre-la-esgrima-casa-de-la-juventud",
+   "desc": "Taller",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
   },
@@ -1676,6 +1662,20 @@
    "lugar": "",
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-escuela-jotas-irabia-0",
+   "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
+  },
+  {
+   "id": "panavidadenlacalleactuaciondetxistularismu20261223",
+   "t": "Navidad en la calle. Actuación de txistularis municipales",
+   "cat": "concierto",
+   "f": "2026-12-23",
+   "ff": "",
+   "h": "",
+   "lugar": "Plaza Consistorial",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-txistularis-municipales",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 1
@@ -2031,6 +2031,20 @@
    "pq": 2
   },
   {
+   "id": "panavidad2026teatroeluniversodebrubujadisl20261226",
+   "t": "Teatro",
+   "cat": "teatro",
+   "f": "2026-12-26",
+   "ff": "2026-12-28",
+   "h": "",
+   "lugar": "Galería de Arte La Fábrica de Gomas",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-teatro-el-universo-de-brubuja-dislexica",
+   "desc": "Navidad 2026",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026espectaculofamiliarmonpetitci20261227",
    "t": "Espectáculo familiar - Mon petit cirque",
    "cat": "teatro",
@@ -2110,20 +2124,6 @@
    "lugar": "",
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-gigantes-txikis-plaza-iturri-0",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 1
-  },
-  {
-   "id": "panavidadenlacalleactuaciondelaasociaciond20261227",
-   "t": "Navidad en la calle. Actuación de la Asociación de cultura tradicional Zarrabete Gaiteroak",
-   "cat": "concierto",
-   "f": "2026-12-27",
-   "ff": "",
-   "h": "",
-   "lugar": "",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-de-cultura-tradicional-zarrabete",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 1
@@ -2211,20 +2211,6 @@
    "desc": "Festival Santas Pascuas 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
-  },
-  {
-   "id": "panavidadenlacalleactuaciondeensembledechi20261228",
-   "t": "Navidad en la calle. Actuación de Ensemble de Chirimias Miguel de Arrózpide",
-   "cat": "concierto",
-   "f": "2026-12-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Plaza Consistorial",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-ensemble-de-chirimias-miguel-de-arrozpide",
-   "desc": "",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiteroserren20261228",
@@ -2365,49 +2351,7 @@
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
-  },
-  {
-   "id": "cnkatixagoldarazena20270104",
-   "t": "Katixa Goldarazena",
-   "cat": "expo",
-   "f": "2027-01-04",
-   "ff": "2027-01-29",
-   "h": "",
-   "lugar": "Biblioteca",
-   "pueblo": "Lakuntza",
-   "url": "https://www.culturanavarra.es/es/agenda/2027-01-04/arte-contemporaneo/katixa-goldarazena",
-   "desc": "NUDO 4 Instalación",
-   "src": "Cultura Navarra",
-   "pq": 0
-  },
-  {
-   "id": "cnmaslowindustries20270107",
-   "t": "Maslow Industries",
-   "cat": "expo",
-   "f": "2027-01-07",
-   "ff": "2027-02-04",
-   "h": "",
-   "lugar": "Centro Cultural",
-   "pueblo": "Valle De Elorz Elortzibar",
-   "url": "https://www.culturanavarra.es/es/agenda/2027-01-07/arte-contemporaneo/maslow-industries",
-   "desc": "NUDO 5 Instalación",
-   "src": "Cultura Navarra",
-   "pq": 0
-  },
-  {
-   "id": "cngretaalfaro20270118",
-   "t": "Greta Alfaro",
-   "cat": "expo",
-   "f": "2027-01-18",
-   "ff": "2027-02-07",
-   "h": "",
-   "lugar": "Centro de Creación Cultural Casa Duplá",
-   "pueblo": "Cascante",
-   "url": "https://www.culturanavarra.es/es/agenda/2027-01-18/arte-contemporaneo/greta-alfaro",
-   "desc": "NUDO 6 Instalación",
-   "src": "Cultura Navarra",
-   "pq": 0
   }
  ],
- "act": "2026-12-06 14:38"
+ "act": "2026-12-07 17:37"
 }
