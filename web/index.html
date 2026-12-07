@@ -435,6 +435,7 @@ body.bna .dpd{background:linear-gradient(160deg,#f7faf6,#e9f0ea)}
 *{-webkit-tap-highlight-color:transparent}
 body.bna #bnaSearch input,body.bna #pinBox input{border:none!important;box-shadow:none!important;background:transparent!important}
 body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important}
+.wxNb{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 36a10 10 0 0 1 1.5-19.9A14 14 0 0 1 46 18.5a8.75 8.75 0 0 1 0 17.5z' fill='%23eef2f6' stroke='%239aa8b6' stroke-width='2.5' stroke-linejoin='round'/%3E%3Cg stroke='%238a9bb0' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M10 44h34'/%3E%3Cpath d='M18 51h38'/%3E%3Cpath d='M12 58h28'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
 </style>
 </head>
 <body>
@@ -1638,15 +1639,17 @@ if(APP){
   setTimeout(appForecast,500);}
 
 /* ---------- reloj, fecha y tiempo actual en Pamplona ---------- */
-function wxIcon(code,hour){const night=hour<8||hour>=19;if(code==null)return'';
-  if(code===0)return night?'🌙':'☀️';if(code<=2)return night?'☁️':'🌤️';if(code===3)return'☁️';if(code===45||code===48)return'🌫️';
+// 7 dic. 2026: el emoji de niebla 🌫️ en Samsung sale como un cuadrado con fondo (feo). Ahora es un dibujo propio (.wxNb).
+// En los mapas dibujados en lienzo no se puede poner un dibujo: ahí se pide con txt=1 y sale ☁️.
+function wxIcon(code,hour,txt){const night=hour<8||hour>=19;if(code==null)return'';
+  if(code===0)return night?'🌙':'☀️';if(code<=2)return night?'☁️':'🌤️';if(code===3)return'☁️';if(code===45||code===48)return txt?'☁️':'<span class="wxNb" role="img" aria-label="Niebla"></span>';
   if(code>=95)return'⛈️';if(code>=85)return'🌨️';if(code>=80)return'🌦️';if(code>=71)return'❄️';if(code>=61)return'🌧️';if(code>=51)return'🌦️';return'🌡️';}
 let WX=null;
 function wxRender(){const d=new Date();document.getElementById('wxClock').textContent=d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});
   document.getElementById('wxDate').textContent=d.toLocaleDateString(LOC,{weekday:'short',day:'numeric',month:'short'});
   let t=null,c=null;if(WX){t=WX.t;c=WX.c;}else if(FC&&FC.temp&&FC.t0){const i=Math.max(0,Math.min(FC.temp.length-1,Math.floor((d-new Date(FC.t0))/3600e3)));t=FC.temp[i];
       c=(FC.code&&FC.code[i]!=null)?FC.code[i]:((FC.snow&&FC.snow[i]>0.05)?73:(FC.rain&&FC.rain[i]>0.1)?61:null);if(c==null&&FC.code==null)c=d.getHours()>=8&&d.getHours()<19?1:0;}
-  document.getElementById('wxIco').textContent=wxIcon(c,d.getHours());document.getElementById('wxT').textContent=t!=null?Math.round(t)+'°':'';}
+  document.getElementById('wxIco').innerHTML=wxIcon(c,d.getHours());document.getElementById('wxT').textContent=t!=null?Math.round(t)+'°':'';}
 async function wxFetch(){if(!APP)return;const r=await netGet('https://api.open-meteo.com/v1/forecast?latitude=42.82&longitude=-1.64&current=temperature_2m,weather_code&timezone=Europe%2FMadrid');
   try{const j=JSON.parse(r.body);WX={t:j.current.temperature_2m,c:j.current.weather_code};}catch(e){}wxRender();}
 setInterval(wxRender,15000);setTimeout(wxRender,50);if(APP){setTimeout(wxFetch,800);setInterval(wxFetch,15*60e3);}
@@ -1948,8 +1951,8 @@ function mtDraw(){const cv=document.getElementById('mtc');if(cv.clientWidth<10)r
   else leg.style.display='none';
   drawPetilla(x,P,false);
   TOWNS.forEach((t,i)=>{let [px,py]=P(t[1],t[2]);if(/^Los Bastanes/.test(t[0])){x.strokeStyle='#ce93d8';x.lineWidth=1;x.beginPath();x.moveTo(px,py);x.lineTo(px-14,py+24);x.stroke();px-=14;py+=24;}const m=MT&&MT[i];let ico='',txt='…',col='rgba(11,17,24,.9)';
-    if(m){if(MTL==='tiempo'){if(MTD===0){ico=wxIcon(m.current.weather_code,hh);txt=Math.round(m.current.temperature_2m)+'°';}
-        else{ico=wxIcon(m.daily.weather_code[MTD],12);txt=Math.round(m.daily.temperature_2m_max[MTD])+'°/'+Math.round(m.daily.temperature_2m_min[MTD])+'°';}}
+    if(m){if(MTL==='tiempo'){if(MTD===0){ico=wxIcon(m.current.weather_code,hh,1);txt=Math.round(m.current.temperature_2m)+'°';}
+        else{ico=wxIcon(m.daily.weather_code[MTD],12,1);txt=Math.round(m.daily.temperature_2m_max[MTD])+'°/'+Math.round(m.daily.temperature_2m_min[MTD])+'°';}}
       else if(MTL==='viento'){const now=MTD===0,v=Math.round(now?m.current.wind_speed_10m:m.daily.wind_speed_10m_max[MTD]),g=Math.round(now?m.current.wind_gusts_10m:m.daily.wind_gusts_10m_max[MTD]);
         ico=' ';txt=v+' ('+g+')';col=windCol(v);m._dir=now?m.current.wind_direction_10m:m.daily.wind_direction_10m_dominant[MTD];}
       else{const r=m.daily.precipitation_sum[MTD]||0;ico=r>=0.1?'💧':'';txt=fmtN(r,r>=10?0:1);col=rainCol(r);}}
@@ -5153,7 +5156,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="aitaball.js?v=52213ae8"></script>
 <script src="vivienda.js?v=ce3e6e70"></script>
 <script src="juego-fijo.js?v=5cd1df00"></script>
-<script src="horas-mapa.js?v=6a2e1191"></script>
+<script src="horas-mapa.js?v=a94cbfd5"></script>
 <script src="mejoras-sonia.js?v=34afecb5"></script>
 <script src="filtros-chips.js?v=72015706"></script>
 <script src="tiempo-ahora.js?v=b3520c55"></script>
@@ -5196,7 +5199,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="mis-rutas.js?v=28861578"></script>
 <script src="vista3d.js?v=6218ec5d"></script>
 <script src="tiempo-detalle.js?v=79f284af"></script>
-<script src="tiempo-mapa.js?v=96d0eea1"></script>
+<script src="tiempo-mapa.js?v=f9c39c9e"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>
 <script src="dia-navarra.js?v=8db8d8e6"></script>
 <script src="viento3d.js?v=62f0c0d7"></script>
