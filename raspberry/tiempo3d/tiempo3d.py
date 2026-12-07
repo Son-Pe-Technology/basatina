@@ -6,10 +6,10 @@ Antes, cada móvil que abría «El tiempo en 3D» o «Viento en 3D» pedía a Op
 y Open‑Meteo cuenta CADA punto como una consulta (gratis: 10.000 al día por conexión). Con pocos usuarios ya se
 gastó el cupo. Ahora lo pide el HP para todos, cada 3 horas (lo que tarda el modelo AROME en sacar previsión nueva):
 
-  · una rejilla de 26 × 21 puntos sobre Navarra y alrededores (cada 0,075°, unos 6–8 km), 546 puntos
+  · una rejilla de 20 × 16 puntos sobre Navarra y alrededores (cada 0,1°, unos 8–11 km), 320 puntos
   · las próximas 16 horas: lluvia (mm), nubes (%), temperatura (°C), viento (km/h y de dónde viene) y código
     del tiempo (45/48 = niebla), del modelo AROME 2,5 km de Météo‑France (si falla, el «best match» de Open‑Meteo)
-  → 546 consultas cada 3 horas = unas 4.400 al día, desde la conexión de casa, de 100 en 100 con 90 s entre medias
+  → 320 consultas cada 3 horas = unas 2.600 al día, desde la conexión de casa, de 100 en 100 con 90 s entre medias
     (OJO: la conexión de casa la comparten los móviles de casa: no pedir más deprisa)
 
 Deja /datos/radar/publico/tiempo3d.json, que el servidor publica en «rutas_casa»/radar/tiempo3d.json (el mismo
@@ -22,10 +22,10 @@ import json, os, time, urllib.parse, urllib.request
 
 SALIDA = "/datos/radar/publico/tiempo3d.json"
 REGISTRO = "/datos/radar/registro.log"
-B = {"w": -2.55, "e": -0.675, "s": 41.85, "n": 43.35}
-PASO = 0.075
-COLS = int(round((B["e"] - B["w"]) / PASO)) + 1     # 26
-FILAS = int(round((B["n"] - B["s"]) / PASO)) + 1    # 21
+B = {"w": -2.55, "e": -0.65, "s": 41.85, "n": 43.35}
+PASO = 0.1   # 7 dic. 2026: de 0,075 a 0,1° (546 → 320 puntos) para dejar cupo al «almacén» de Open‑Meteo del HP
+COLS = int(round((B["e"] - B["w"]) / PASO)) + 1     # 20
+FILAS = int(round((B["n"] - B["s"]) / PASO)) + 1    # 16
 HORAS = 16
 VARS = "precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m,weather_code"
 LOTE = 100   # puntos por petición (para que la dirección no sea demasiado larga)

@@ -6,17 +6,19 @@
    datos (mtFetch, hrLoad de horas-mapa.js, seInit), la respuesta sale del archivo del servidor y NO gasta consultas.
    Si la lista lleva además el pueblo propio que ha añadido la persona (TOWNS[29]), solo ese se pide a Open‑Meteo.
    Si no hay servidor, el archivo es viejo o la lista no coincide, se pide a Open‑Meteo como siempre.
+   Además (7 dic. 2026, tarde): el resto de listas de 3 puntos o más se piden al «almacén» del HP («rutas_casa»/radar/om/…,
+   raspberry/ign/om.conf), que guarda cada respuesta un rato y la reparte a todos. Si falla, a Open‑Meteo directo.
    ===================================================================== */
 (function(){
 if(typeof getJSON!=='function')return;
-let J=null,JT=0,PIDE=null;
+let J=null,JT=0,PIDE=null,BASE=null;
+async function base(){if(BASE!=null)return BASE;try{BASE=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){BASE='';}return BASE;}
 async function archivo(){
   if(J&&Date.now()-JT<5*60e3)return J;
   if(PIDE)return PIDE;
-  PIDE=(async()=>{let base='';
-    try{base=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){}
-    if(!base)return null;
-    try{const r=await fetch(base+'/radar/pueblos.json?t='+Math.floor(Date.now()/300000));if(r.ok){const j=await r.json();if(j&&j.pts&&j.por){J=j;JT=Date.now();}}}catch(e){}
+  PIDE=(async()=>{const b=await base();
+    if(!b)return null;
+    try{const r=await fetch(b+'/radar/pueblos.json?t='+Math.floor(Date.now()/300000));if(r.ok){const j=await r.json();if(j&&j.pts&&j.por){J=j;JT=Date.now();}}}catch(e){}
     return J;})();
   try{return await PIDE;}finally{PIDE=null;}}
 // cuánto puede tener cada respuesta (en segundos): lo que tarda en renovarse por 2, más un margen
@@ -38,6 +40,13 @@ getJSON=async function(u){
             const q2=new URLSearchParams(q);q2.set('latitude',la.slice(n).join(','));q2.set('longitude',lo.slice(n).join(','));
             const x=await _gj.call(this,'https://api.open-meteo.com/v1/forecast?'+q2.toString());
             if(x){return r.concat(Array.isArray(x)?x:[x]);}}}}}
+    // ☁️ 2) el «almacén» del HP (raspberry/ign/om.conf): las demás listas fijas de varios puntos (puertos, carreteras,
+    // parques eólicos, comarcas, ríos…) son IGUALES para todos los móviles: el HP las guarda y las reparte.
+    // Solo listas de 3 puntos o más (lo de un punto suele ser de cada persona y lo pide su propio móvil).
+    if(typeof u==='string'){const m=u.match(/^https:\/\/(api|flood-api)\.open-meteo\.com\/v1\/(forecast|flood)\?(.*)$/);
+      if(m){const q=new URLSearchParams(m[3]),n=(q.get('latitude')||'').split(',').length,b=await base();
+        if(b&&n>=3){const ruta=m[2]==='flood'?'flood':(q.has('current')?'ahora':'forecast');
+          const x=await _gj.call(this,b+'/radar/om/'+ruta+'?'+m[3],0);if(x&&!x.error)return x;}}}
   }catch(e){}
   return _gj.apply(this,arguments);};
 })();
