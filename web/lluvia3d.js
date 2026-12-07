@@ -135,7 +135,7 @@ async function abrir(centro,nombre){if(V)return;
       demh:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium'}},
      layers:[{id:'fondo',type:'background',paint:{'background-color':'#b9c4cc'}},{id:'sat',type:'raster',source:'sat'},
        {id:'sombra',type:'hillshade',source:'demh',paint:{'hillshade-exaggeration':.3,'hillshade-shadow-color':'#0b1a10'}}],
-     terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#cfd8df','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
+     terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#b9c4cc','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
   try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
   // 6 dic. 2026: el lienzo YA NO va en la página encima del mapa: en el S25 Ultra un lienzo encima, aunque fuese
@@ -218,7 +218,7 @@ async function abrir(centro,nombre){if(V)return;
       nubes+=C;vis++;}
     // cielo más gris cuanto más cubierto
     const cub=vis?nubes/vis:0,ci=cub>75?2:cub>45?1:0;
-    if(ci!==V.cielo){V.cielo=ci;V.colorFondo=['#c9d7e2','#aeb8c0','#7f8a92'][ci];cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#dbe7f0','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#c3ccd3','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#8d989f','fog-color':'#7f8a92'}][ci]);}catch(e){}}
+    if(ci!==V.cielo){V.cielo=ci;V.colorFondo=['#c9d7e2','#aeb8c0','#7f8a92'][ci];cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#c9d7e2','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#aeb8c0','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#7f8a92','fog-color':'#7f8a92'}][ci]);}catch(e){}}
     // 2) las gotas (y copos), de lejos a cerca
     x.lineCap='round';
     const cae=(o,s)=>{const gx=s.x+s.ex[0]*o.jx*g.dlo+s.ny[0]*o.jy*g.dla,gy=s.y+s.ex[1]*o.jx*g.dlo+s.ny[1]*o.jy*g.dla;return [gx,gy,gy-BASE*s.v];};
