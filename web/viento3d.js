@@ -26,7 +26,7 @@ const css=document.createElement('style');css.textContent=`
 #vt3Box{position:fixed;inset:0;z-index:99991;background:#0b1118;display:flex;flex-direction:column}
 #vt3Box .v3Cab{display:flex;align-items:center;gap:8px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);z-index:3}
 #vt3Box .v3Cab b{flex:1;font-size:16px;color:#1d1d1d}
-#vt3Map{flex:1;position:relative}
+#vt3Map{flex:1;position:relative;background:#c9d9e6}
 #vt3Pie{position:absolute;left:8px;right:8px;bottom:max(10px,env(safe-area-inset-bottom));z-index:5;background:rgba(255,255,255,.94);border-radius:16px;padding:10px 12px;box-shadow:0 4px 16px rgba(0,0,0,.3);font-size:13px;color:#1d1d1d}
 #vt3Pie .v3F{display:flex;align-items:center;gap:8px}
 #vt3Pie input[type=range]{flex:1;accent-color:#3d7031;height:28px}
