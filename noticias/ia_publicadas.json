@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "dc70ee625bdd",
+   "pub": "2026-12-07T19:02Z",
+   "titulo": "Pamplona ordena retirar lonas con mensajes discriminatorios hacia personas mayores",
+   "texto": "El Ayuntamiento de Pamplona ha requerido a la constructora VDR que quite o cubra de inmediato las lonas colocadas en el vallado de las obras junto a la Casa de Misericordia, que contienen frases consideradas discriminatorias hacia las personas mayores. La actuación municipal responde a una recomendación del Defensor del Pueblo, que tras recibir una consulta del Consistorio en octubre advirtió del carácter ofensivo de algunos de los textos estampados en esas láminas.\n\nAunque el Ayuntamiento asume que la empresa no pretendía menospreciar a ningún grupo, coincide con el Defensor en que las expresiones vierten mensajes discriminatorios. Un informe técnico municipal incorpora también la recomendación del Defensor y se ampara en la Ordenanza de Conductas Cívicas y Protección de Espacios Públicos para exigir la eliminación de esos elementos gráficos.\n\nLas lonas fueron instaladas en junio de este año. Incluían unas aberturas que funcionaban como \"ventanas\" y llevaban frases jocosas referidas a la edad, la memoria y la supuesta participación de las personas mayores en las tareas de la obra. Cuando el Ayuntamiento recibió en octubre el escrito del Defensor pidiendo información sobre los contenidos, remitió la consulta al área de Igualdad, responsable de políticas para ese colectivo, que confirmó el tono ofensivo de varios mensajes.\n\nEl requerimiento municipal busca cumplir con lo solicitado por el Defensor del Pueblo: impedir que mensajes discriminatorios u ofensivos se coloquen o propaguen en espacios públicos, o proceder a su retirada si ya están presentes.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/ayuntamiento-insta-retirar-u-ocultar-elementos-graficos-discriminatorios-personas-mayores-vallado-obras-casa-misericordia-845039-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-exige-retirar-u-ocultar-las-dos-lonas-ofensivas-haciamayores-en-las-obras-junto-a-la-casa-de-misericordia/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-insta-retirar-elementos-graficos-discriminatorios-personas-mayores-vallado-20261207121254.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-insta-retirar-u-ocultar-los-elementos-graficos-discriminatorios"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "5376bc88de5d",
    "pub": "2026-12-07T15:54Z",
    "titulo": "La bola negra logra siete nominaciones en los Globos de Oro 2027",
@@ -722,21 +749,7 @@
      "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/02/muere-camionera-vecina-tudela-arrollada-tren-paso-nivel-zaragoza-844517-122.html"
     }
    ]
-  },
-  {
-   "id": "f93280da88de",
-   "pub": "2026-12-02T17:58Z",
-   "titulo": "Pablo Alborán trae su 'Tour Sinfónico' al Navarra Arena en mayo de 2027",
-   "texto": "El cantante actúa en Pamplona el sábado 22 de mayo de 2027 con su nuevo proyecto \"Sinfønico\", que presenta sus canciones más conocidas con arreglos orquestales. Es la primera vez que Alborán explora un formato sinfónico en directo. El artista ha lanzado recientemente su propio sello discográfico, Sirona Music. Las entradas se venderán en preventa exclusiva para clientes de Santander Music a partir del 9 de diciembre, y en venta general desde el 11 de diciembre, ambas a las 13:00.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/pablo-alboran-regresa-al-navarra-arena-el-22-de-mayo-de-2027-con-su-gira-tour-sinfonico/"
-    }
-   ]
   }
  ],
- "t": "2026-12-07T15:54Z"
+ "t": "2026-12-07T19:02Z"
 }
