@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""
+🌦️ EL TIEMPO EN 3D DESDE EL SERVIDOR DE CASA (7 dic. 2026, Pedro: «adelante»)
+
+Antes, cada móvil que abría «El tiempo en 3D» o «Viento en 3D» pedía a Open‑Meteo una rejilla de hasta 9×11 puntos,
+y Open‑Meteo cuenta CADA punto como una consulta (gratis: 10.000 al día por conexión). Con pocos usuarios ya se
+gastó el cupo. Ahora lo pide el HP para todos, cada 3 horas (lo que tarda el modelo AROME en sacar previsión nueva):
+
+  · una rejilla de 26 × 21 puntos sobre Navarra y alrededores (cada 0,075°, unos 6–8 km), 546 puntos
+  · las próximas 16 horas: lluvia (mm), nubes (%), temperatura (°C), viento (km/h y de dónde viene) y código
+    del tiempo (45/48 = niebla), del modelo AROME 2,5 km de Météo‑France (si falla, el «best match» de Open‑Meteo)
+  → 546 consultas cada 3 horas = unas 4.400 al día, desde la conexión de casa (no gasta el cupo de los móviles)
+
+Deja /datos/radar/publico/tiempo3d.json, que el servidor publica en «rutas_casa»/radar/tiempo3d.json (el mismo
+nginx con permiso CORS que lluvia_caida.json). Los móviles lo leen con web/tiempo-casa.js y, si el archivo no
+está, es viejo o la zona queda fuera, vuelven a pedirlo a Open‑Meteo como antes. Si una vuelta falla, se deja
+el archivo anterior tal cual (los móviles miran la hora «gen» y no usan uno de más de 4 horas).
+Solo usa Python de serie. Lo lanza tiempo3d.timer.
+"""
+import json, os, time, urllib.parse, urllib.request
+
+SALIDA = "/datos/radar/publico/tiempo3d.json"
+REGISTRO = "/datos/radar/registro.log"
+B = {"w": -2.55, "e": -0.675, "s": 41.85, "n": 43.35}
+PASO = 0.075
+COLS = int(round((B["e"] - B["w"]) / PASO)) + 1     # 26
+FILAS = int(round((B["n"] - B["s"]) / PASO)) + 1    # 21
+HORAS = 16
+VARS = "precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m,weather_code"
+LOTE = 100   # puntos por petición (para que la dirección no sea demasiado larga)
+
+
+def apunta(t):
+    try:
+        with open(REGISTRO, "a") as f:
+            f.write(time.strftime("%Y-%m-%d %H:%M") + " tiempo3d: " + t + "\n")
+    except Exception:
+        pass
+
+
+def pide(la, lo, modelo):
+    q = {"latitude": ",".join("%.4f" % x for x in la), "longitude": ",".join("%.4f" % x for x in lo),
+         "hourly": VARS, "forecast_hours": HORAS, "timezone": "Europe/Madrid"}
+    if modelo:
+        q["models"] = modelo
+    u = "https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode(q, safe=",")
+    r = urllib.request.Request(u, headers={"User-Agent": "BasatiNA-servidor-casa"})
+    with urllib.request.urlopen(r, timeout=60) as f:
+        j = json.loads(f.read().decode("utf-8"))
+    return j if isinstance(j, list) else [j]
+
+
+def completo(A):
+    ok = [p for p in A if p.get("hourly", {}).get("precipitation") and p["hourly"].get("cloud_cover")
+          and p["hourly"]["precipitation"][0] is not None and p["hourly"]["cloud_cover"][0] is not None]
+    return len(ok) >= len(A) * 0.8
+
+
+def main():
+    la, lo = [], []
+    for j in range(FILAS):
+        for i in range(COLS):
+            la.append(B["s"] + j * PASO)
+            lo.append(B["w"] + i * PASO)
+    for modelo, nombre in (("meteofrance_arome_france", "AROME 2,5 km"), (None, "Open‑Meteo")):
+        A = []
+        try:
+            for k in range(0, len(la), LOTE):
+                A += pide(la[k:k + LOTE], lo[k:k + LOTE], modelo)
+                time.sleep(1)
+        except Exception as e:
+            apunta("error pidiendo %s: %s" % (nombre, type(e).__name__))
+            return
+        if len(A) == len(la) and completo(A):
+            break
+        apunta("%s viene incompleto, se prueba otro modelo" % nombre)
+    else:
+        apunta("sin datos completos: se deja el archivo anterior")
+        return
+    t = A[0]["hourly"]["time"]
+
+    def campo(nom, dec):
+        out = []
+        for h in range(len(t)):
+            fila = []
+            for p in A:
+                v = (p["hourly"].get(nom) or [None] * len(t))[h]
+                fila.append(None if v is None else (round(v, dec) if dec else int(round(v))))
+            out.append(fila)
+        return out
+
+    J = {"gen": int(time.time()), "modelo": nombre, "b": B, "cols": COLS, "filas": FILAS, "t": t,
+         "P": campo("precipitation", 1), "C": campo("cloud_cover", 0), "T": campo("temperature_2m", 1),
+         "S": campo("wind_speed_10m", 0), "D": campo("wind_direction_10m", 0), "W": campo("weather_code", 0)}
+    os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
+    tmp = SALIDA + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(J, f, ensure_ascii=False, separators=(",", ":"))
+    os.replace(tmp, SALIDA)
+    apunta("%d puntos × %d horas (%s), %d KB" % (len(A), len(t), nombre, os.path.getsize(SALIDA) // 1024))
+
+
+if __name__ == "__main__":
+    main()

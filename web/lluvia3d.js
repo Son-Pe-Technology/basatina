@@ -72,6 +72,8 @@ async function pedir(u){if(frenado())return null;
 const CACHE={};
 async function rejilla(b,cols,filas){const key=[b.w,b.e,b.s,b.n].map(x=>x.toFixed(2)).join(',')+'|'+cols+'x'+filas;
   const c=CACHE[key];if(c&&Date.now()-c.t<10*60e3)return c.g;
+  // 7 dic. 2026: primero, lo que deja el servidor de casa cada 3 horas (tiempo-casa.js): no gasta el cupo de Open‑Meteo
+  try{if(window.tiempoCasa){const s=await window.tiempoCasa(b,cols,filas,HORAS);if(s){const g={b,cols,filas,H:s.H,times:s.times,modelo:s.modelo,dlo:(b.e-b.w)/(cols-1),dla:(b.n-b.s)/(filas-1)};CACHE[key]={g,t:Date.now()};return g;}}}catch(e){}
   const la=[],lo=[];for(let j=0;j<filas;j++)for(let i=0;i<cols;i++){la.push((b.s+(b.n-b.s)*j/(filas-1)).toFixed(4));lo.push((b.w+(b.e-b.w)*i/(cols-1)).toFixed(4));}
   const base=`${OMU}?latitude=${la.join(',')}&longitude=${lo.join(',')}&hourly=precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m,weather_code&forecast_hours=${HORAS}&timezone=Europe%2FMadrid`;
   const pide=async m=>{const r=await pedir(base+(m?'&models='+m:''));if(!r)return 'ERR';return Array.isArray(r)?r:(r&&r.hourly?[r]:null);};
