@@ -1,14 +1,7 @@
 {
-"t": "2026-12-06T15:48Z",
-"turno": "2026-12-06-t",
+"t": "2026-12-07T00:22Z",
+"turno": "2026-12-06-n",
 "dest": [
-{
-"k": "2026-12-01-n",
-"t": "La curiosa tradición navideña de Pilar Rubio: por qué coloca dos árboles de Navidad en su casa",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDNZdlVJVmFLNUdMTnA0Yl9ZN0ZRbExYOVJCZ3VjOXhwNWVGTGNzMTkwZHE0Zy1MVXlLZ0J1YVBPRk02bVR3Ull2X0JMSkFHQ0Jvak5RS0ZqcFBHbzdkOXRubkxvYUdmS3BrTFBtc1VoZktlOU5icnpCRG82NDZvTDN4NGxJSEtMX1dYWGVWUzE2NFk4SktLdUotTEhDZFVYUmxNclhXbGlYMXBGQktrRlRPM1lJalAwSDJiaWdVN1ZXN2lQ?oc=5",
-"f": "Vanitatis",
-"d": "2026-12-01T11:11Z"
-},
 {
 "k": "2026-12-02-m",
 "t": "Quejas por los QR, los audios de Whatsapp o los centros comerciales infinitos: así es la divertida 'influencer' viral Simona Hapciuc",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUW1nUUJrLVVFbUpJeEM5WjJOUENXVHh5TV9oNFVXaEktVkUxWnJINVY0NU14LVpZS2FLcU05RnRKaHRqWFFpcUl5bC1WbTJwN2RtdHctZ1lCTTdlVHVyQUtocktYZ1J0dW9RTjZ5WUZJWlcxeDRKb0VHYUJBN0lzamtiZDJJRVNOS0lHVmhBUnIxallaYTlfNnpyc0RZVHJzb05sWm5lUzY4UEZqSXhJZl9zNEdMVm9YRktWdUVtVQ?oc=5",
 "f": "wamiz.es",
 "d": "2026-12-06T12:05Z"
+},
+{
+"k": "2026-12-06-n",
+"t": "Una oda al fútbol ofensivo en el Metropolitano: todos los récords que se rompieron en el Atlético de Madrid 5-6 Betis",
+"u": "https://cadenaser.com/nacional/2026/12/06/una-oda-al-futbol-ofensivo-en-el-metropolitano-todos-los-records-que-se-rompieron-en-el-atletico-de-madrid-5-6-betis-cadena-ser/",
+"f": "Cadena SER",
+"d": "2026-12-06T22:46Z"
 }
 ],
 "items": [
@@ -110,11 +110,39 @@
 "p": 5
 },
 {
-"t": "¿Es el DNI «calvofóbico»? La divertida anécdota de un youtuber bilbaíno al renovar su carné",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMVpwT09yRUl3TzZreng4UTJENmpIVG0xaGdvNFVDZ0N2dU9lMmRwSk5xZy1pV20wU0JnSzNWUXZfRkpTZTVNTnF3VGF6ZlFHNlJqU2U0NmtnWGhPbzBTeUNsOGl2RFpHZmlOUTJBeWFGTTlxNVY2ejBoVm5ITFpYaXNrM3RpRkpvbFRMYkE2VVp5ODRVbW1ZUkpKZEtIZVBwZm1LVGhRUWoyM3NwR00yQlRDdkpzZVVC0gG-AUFVX3lxTE1vaUhTMFczODFoTmwwZ0VzMVpObzVLRnBPazZzLWZLSXNFQUJfZ1J3U0lRbXBnWWVCLVFfRURkdGNpa2I5WVVyNTdvQWlEU3hrUUdGdkpYVFJMQVJMNGJZNmJwQ1lpZ2dkNWd5cjI4Z0pmZjFWV3BOQzE2VkpONnVfUnJySVdYZGNWb2tHVkUtcVU1cmwzYmlsM3diMW1Ma1E5enlVaFdpc0pqNzR2OFJNbGZPcjBmcElLUFJqTUE?oc=5",
-"f": "El Correo",
-"d": "2026-12-04T23:11Z",
-"p": 4
+"t": "Una oda al fútbol ofensivo en el Metropolitano: todos los récords que se rompieron en el Atlético de Madrid 5-6 Betis",
+"u": "https://cadenaser.com/nacional/2026/12/06/una-oda-al-futbol-ofensivo-en-el-metropolitano-todos-los-records-que-se-rompieron-en-el-atletico-de-madrid-5-6-betis-cadena-ser/",
+"f": "Cadena SER",
+"d": "2026-12-06T22:46Z",
+"p": 3
+},
+{
+"t": "Un estadounidense hace varias observaciones tras viajar varias veces a España: \"Están pasando cosas curiosas\"",
+"u": "https://www.huffingtonpost.es/virales/un-estadounidense-observaciones-viajar-veces-espana-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-06T19:00Z",
+"p": 3
+},
+{
+"t": "Los momentos más inesperados de La Voz 2026: confesiones, despistes y situaciones para recordar",
+"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUEtkWkhLbU5xcjM5R0o4MEJFb29zWnpJT1h4b1RkallQdWxrVzVnbFc1RU1DMkhwdFZhT203ejNTbXdMVkpVUGFsUnBqaU9KM0JIRmdaVEFNajJnU0F0d21XcUpEel9mSGlnelVZSEpCX3RGRXo4dXhqWFJ5WmNaU3k5NkNFal8tbUJVOGFDQk9TaURzVkc5SFBHeTF4MWNGUi1hZ3EtcGxyd3h2QnFrbk9wQjUwZ0JMMWs1Y0VkYVFmd3ZGU3lLT0tZeXJkdzUxTU9SMkNyMlZwVHFnQnpR0gHfAUFVX3lxTE5QS2RaSEttTnFyMzlHSjgwQkVvb3NaeklPWHhvVGRqWVB1bGtXNWdsVzVFTUMySHB0VmFPbTd6M1Ntd0xWSlVQYWxScGppT0ozQkhGZ1pUQU1qMmdTQXR3bVdxSkR6X2ZIaWd6VVlISkJfdEZFejh1eGpYUnlaY1pTeTk2Q0VqXy1tQlU4YUNCT1NpRHNWRzlIUEd5MXgxY0ZSLWFncS1wbHJ3eHZCcWtuT3BCNTBnQkwxazVjRWRhUWZ3dkZTeUtPS1l5cmR3NTFNT1IyQ3IyVnBUcWdCelE?oc=5",
+"f": "Antena 3",
+"d": "2026-12-06T19:00Z",
+"p": 3
+},
+{
+"t": "La curiosa historia del techo del Mercado de los Encants de Barcelona",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3ZvT0VkOE8tLXZRNUFaNGp2dTdkdEFfcF9WZkw4a1ZVc1lJSDhGMWJiVUtIemp1c3o0aDgwV0M1U1pxSTNWZ2Z2Y1lKQlpGSnMxRDZ0TE5KTUJDWHI4OWdGV3NUM25VWWxJeWVpT0dHTFJDZjZXTXJzUXptdjMwaGlQeDhfS3QxWlAtbVl1NEY3X0U2MVExTVdyQ2pCc0JhU3NWQUFtZngzZjU0blNyendOUTRTdw?oc=5",
+"f": "El Món",
+"d": "2026-12-06T16:03Z",
+"p": 3
+},
+{
+"t": "Tesfaye Deriba y Agnes Ngetich triunfan en un Maratón de València 2026 marcado por la lluvia y sin récords",
+"u": "https://www.telecinco.es/noticias/valencia/20261206/maraton-valencia-tesfaye-deriba-ngetich-triunfo-2026-lluvia-record_18_020907412.html",
+"f": "Telecinco",
+"d": "2026-12-06T15:51Z",
+"p": 3
 },
 {
 "t": "Cien caganers rechazan la censura de Instagram en la \"caganerada\" de Ripoll: \"Surrealista\"",
@@ -152,46 +180,39 @@
 "p": 3
 },
 {
+"t": "Un robot resuelve el cubo Rubik en 0,081 segundos y pulveriza el récord mundial",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LbEJ0bGFweXZpeTFRZ3JKTWxPQ2tJRjN2WmU0UkVldHJCWll4LURKdmx6T0hwMWtJTWtGWUdab0NYaU84OUtNQ2dtZzQ1cXAzdVVLeHRNUnBfWmVMbWZiSkt2T0pPT0t6WDBoYl9DTQ?oc=5",
+"f": "Qué.es",
+"d": "2026-12-04T14:07Z",
+"p": 3
+},
+{
 "t": "Un popular restaurante de Vigo ya se puede saborear a sorbos, así es su curiosa nueva propuesta",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWjIyYXZGXzdoUEN0NkxBRE9NME1SZ2xSaXdxNjRKZGNxdTRqYkNNNmpzd1UwQ0JtTi1IRk9pTGRvZll0WVFiM1U5d1FVZXBBMzFTV0E2RGl5YmphemlFQTR5eERsMkpkSVE1WWZNQy1IUmFROTcwQzctRjRXbGx6Mjl2N3VnRDNlTE9GSUIwbzRROWNRbFJ2S3RmTFJNcmNtbnBDRzhyWW13U29GM0ttMjFaU2JWSC16U2oxUHZsbHRiQ1dYdWNLR9IBzgFBVV95cUxPUWlpbnhkcXRQenVPTVFWanBqaEI5aURpUFQxc1ZldmNMRnlqc1UzUU16Qi02WWg5Z0p3NnlEQThGRk1HLVV0YmhUWEJGTDRnZkpPQzc4cHNhc3g3bXVjZFdJRHhVUlI5d1FtdEI5Ny1TcUtJdjdlUDJTSlpRdkhLV282RUFXUWhCeVh6M3VwSDJVSXdKQ2l3S28wQ2h3RHJYbldTLVoxckgyRmpWTW1sdzk3d1hjMnNVUnNLR2lFbXdYM3pxbmN5TUZhWnlvUQ?oc=5",
 "f": "Metropolitano.gal",
 "d": "2026-12-05T20:00Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Numancia: una victoria surrealista, de prestigio y poderío",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGkyVDlJQXZxM01RTkZ6QTNCbk5sN1VyOUdVZHd4VlZnSk5CRFJncmNJd0lEM0RldnA2UThEQzk5VGpxbTVLbnNNSzZTcUE0OFlLNHNZWVlKaU9UWlJFc2o0eXlkRTMySFRKWHV1XzlCenlONkctRWhJWTFnRGlERzRrLUhpaDljUjd3dTk3UElTTkNPT2RoUm8wa0tOOTF5MmVlTk53ZFBqUjhr0gGyAUFVX3lxTE9UeEliTFAyeVpET09ic1Q2dWkxaUUwVVpSMm04QjZGVzlBbUwwVE4xZTJEUEtrZzcxZ1pVb19STmlNeVZrSWptRW1OaVp4Rm9HVWd0YUllOHZUY1JQcWQ3UnhQUXExb0Jnb3FaQ3BrRVhTbEVtYjI2WURJNExzNmhLWEtjdm1HeE1rMFhQTlF4VXd0cnlyS1Q1MlktMlF4QVU3M25mT2hHQnUyenVyT19ETEE?oc=5",
 "f": "desdeSoria",
 "d": "2026-12-05T19:57Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Selton se hace viral con un 'pase de cuchara' al estilo Laudrup",
 "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGcxS09lVGdwbzdvVlgwdnRkTHo5X2hsZWdXVGFtb0ZnREpWY3h4TnRWak5vUVdwVkZfalRhc0J4RzBfUW5zUzZKbjFwZVhObG5UUm9CWUV3MHVRZ2l2dU9UamtJNU5zbVk3RGRMeE1HUlFteG54TFJZenRjeWdFbEtEWFBoZzN3YzE5WWJhUXdPajVPN0c0V3ppcnfSAaIBQVVfeXFMUDhaeDhkano4dDhjTTNLMkxGWTVtRkQ0aEdpTDZBVGRENUFDNmlBUF9nUG50ZlNsaWlBODhWXzAzaU9waHhvZ0RyVGJtYjd4bHpuYzQ5MWJuMXlXMDZNWmFfQVE2c3pFeDl1UldPeUVWdmdCTnYtM3B2aU1mYzRTSWlyZE95QmJtSGlGQWlSbFhXZzR4MEQwdk9Dd0s5Szl2blBB?oc=5",
 "f": "Deia",
 "d": "2026-12-05T19:27Z",
-"p": 3
+"p": 2
 },
 {
 "t": "El curioso caso de Chupe: de la cantera del Sevilla FC a triunfar en el Málaga CF",
 "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2hKeVA4cnlfeU4wYW5VUW45NjR1d2hmYUFXc1FTaDhWX1FxRGRfS2l5dnVaMW9pcUI0MUJWRHl6aHJETXUtWjFxR2czTVF1b01OeEVHYUQyWldDQXdVZjhUUXVkazYxLVExTFNfMVN0anBuMFRqTzRfVFFRdTlMR0xDMmdnOWZNNDJxUFl0Y3Fid1JfY0Y4aVN6Vy1FSDcwZjZEY0JxR203N3fSAbABQVVfeXFMTlUtMWJVcE83X0V3QUxELUN2cVkxWTJlV3NBVGtUWWFHZGs3LTRvVE9VSUZ0OE1SOWdURjZlZkE5cEhlUERzcm5IM0xZd04zd3ZfYlU0aWRfemhmMlpKa3dJekdiYmJuQnhVMHFaVmR3TEpDNVU3UnF6NVpBV1FaTTNBN0txNHZUNTN1bDVyVGlGOEhOQy1mcHR6NHprdVVxZkNCQ1dJZldVdVpnam8zZkc?oc=5",
 "f": "La Opinión de Málaga",
 "d": "2026-12-05T18:06Z",
-"p": 3
-},
-{
-"t": "Spotify prepara algo inesperados: nuevos iconos personalizados con algo muy curioso",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnd6RVUxRWFZSG1USUNiN1JwQ1k1Q3pneWVTVkc2OXVBTWxPNWtQbEVJeEstQVhoWDJwRlNucmxfU1N5YktVMEJWSU8zX0ItWk90OVhIZDRLTnc3dFRRWnB0RWhrVjZhbG9VWU83WXA0T3ZWczlpdTRCbk5kbVRla2dWVENVZkpHVjN0TU9meXFwZEZES2JxQjlmU1o5SlZ2Z0FlS1lhbmdiSEk40gHAAUFVX3lxTFBJYXFOOGtjMGVndF9CRFFIM1d2YXdfT3Y0TzhUVFRmUWF6UUpPMFRtbkpneWlhVHRaMWN4bThXYjJ0TXJKNmRqS0gxQTN0bUxiQjl5OHN2RGxUN0NEdFotSUtBRURJcWpacEZmUEltR0t1WTFIZmFGYzM4UVZLN3dab3FTY2ZGNm9NSUllR3dKMGF4RXhBYUxvWURremhiTUpqRmV5QVZldDhuT3dTUG11VU1PQmhGeTFCX0YzZ2tBRA?oc=5",
-"f": "Cinco Días",
-"d": "2026-12-04T18:00Z",
-"p": 3
-},
-{
-"t": "Un robot resuelve el cubo Rubik en 0,081 segundos y pulveriza el récord mundial",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LbEJ0bGFweXZpeTFRZ3JKTWxPQ2tJRjN2WmU0UkVldHJCWll4LURKdmx6T0hwMWtJTWtGWUdab0NYaU84OUtNQ2dtZzQ1cXAzdVVLeHRNUnBfWmVMbWZiSkt2T0pPT0t6WDBoYl9DTQ?oc=5",
-"f": "Qué.es",
-"d": "2026-12-04T14:07Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Blanca Romero se hace viral y revienta la audiencia en \"De Viernes\": \"Os molesta que sea guapa ¡Brujas! Rabiad en el sofá de casa\"",
@@ -243,38 +264,10 @@
 "p": 2
 },
 {
-"t": "Un vídeo recoge la intervención médica más curiosa (y tensa) de 'The Good Doctor'",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUldiUnhsRkZ5WmFvSVE4cWxwaUFhNlZKZjhMQ3l4NFFPSVhWaHN2aFBOS1cxMVE1cUx5blMtdkFramtpMDNHaXotNlNOWDFWUzVoSlBOMmJMdG1oSVJCNm9EZ1AxUWxqRHllVGotYWhyYm9oczVyRW9KTWlubnZ1ZGJlWFZ0cFFmNTgwdDNCcUgxN1l5QkM4OHdjQjg5U3FqZmpIUVdMQ01fRjZPYUpXdU5tSmJvdC1LMDdFMQ?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-04T21:00Z",
-"p": 2
-},
-{
-"t": "Curioso escondite de unos traficantes en Mollet: 800 gramos de anfetaminas ocultos en un generador eléctrico",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMjkxTTVWaV9vNDY4dWZ6MXpzeTZaVXpyWVluM19VbXRzekVXdEt6UHJyaFZwbnhVVTU5TkVVZHVqaUVLTGtFSHpqd3Jxc0ZPbVhfQmtwelJRLTUxOXZKM3N5ZDBoaUplWVRScVA0OWJFSkZjNk5FbWlZaURiOXAzTnUwNWVFRjZmMVRNOEVoV1FZZW5KcmdUNi1VVnh3QUxrQ05KOVNWbFEyRTU3YW5sT1Zzd1Q1dllTY2c?oc=5",
-"f": "El Caso",
-"d": "2026-12-04T16:37Z",
-"p": 2
-},
-{
-"t": "De Carrer Major a Carrer Nou: la curiosa historia de los nombres de calles que se repiten en Baleares",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2dxbF9scFJkcjZiZE9mNGxRTncyaF9qUzJ4N1FzUzk4dUJBVG9RbzVfb0ZZbkVNWnhXQ3gzTGh3eERhMVhISDlSQ0h0WnB5TTdUdF9FazMxajRLWTZQd1VTNC0wOWcxdG10RnhNNlFyTklQSzZ0RGhxc05uOGhzQ1JvTDUwRHdCOTlHdV83TS14QjlxdkphQ2pLNFVvbFFvV21yTzIzSVRBc1IxWjJlcE1fMUtxcUJaZWI0M3UwM1RpbWJfam1MTVNubkZSdUtKYTRZa2h3X0lYYU1vU1RMcDRtQzM?oc=5",
-"f": "Crónica Balear",
-"d": "2026-12-04T16:31Z",
-"p": 2
-},
-{
 "t": "\"Estaba hablando con mi mujer y no daba crédito\": Cristian Granero de Anhelo revive el momento de la estrella Michelin",
 "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxORjQxaW1HaXJoSUJqODJjZzBYY292d0V6SjdsWF9HTnNHX0FHb1YyRE9jNDd6WWdHNGpmNGRZRkgyOUFBU1QzX0V6Z09SbmxCX3A5MnJyVkRjTFZFbzZ0TkNZbzlhdEtEUEtmdXhYeERYNmhXbExhbTk5Y2RKWW1uNGtYNWRodkZTUHFmNWgwUHZRQ0FySThLMDdGeW5KcE43SXd0Vi1xQXE3ckxYTGR2U2NEa05qYjJiVW4zanJ5T0psdkRGZ1FMNDlMYjVvQ0hFOTEtWUV2OTlTeDQ4QmY4c1ZBd1cxZHBSUUFHZndjVHQwSHBCelpuSU1mQzZpUXcydGJ5a21tZW9Femp6V3NBb3ZvaFVzV3MzcFltSXZLSXI0dE5mSURUYjM2YlhfLVhiNkdR?oc=5",
 "f": "Onda Cero",
 "d": "2026-12-04T13:28Z",
-"p": 2
-},
-{
-"t": "El aplaudido mensaje de un creador de contenido a favor del euskera que ya es viral: “Llegaremos más lejos que nunca”",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG9YQm1hd21zTERMcGhieEIxS204LUNncUZGWmRLcXMzM0o1UUMwTDVNNGl0X056QzNLQ0pSek1BSUFVZWtqTkxteFlRdGJfbncxeWFKeXVlTW02NHU5Yk90dFlyT3lZb3pwSFhGQlpoN28tazJhd3dsT0VOejZLSXhleWcwMTdiQnFlTGRlSTdqR3ctSGlxT2lubG9LUHNVajBKYmR2Q3VPZ1JkcjZhRGVHRE40NTM4X2wzMnFzWdIBxAFBVV95cUxNRmV1akl5Zmk3a0RKWVlnd1hGVXhyN0dHTWQ1UXAwd3ZOcERYSWZJNzVPcjFHd0FWakNEeTMtR0xzSWlPM1pqRW1DTDViLUhIS1U3N0tQX2hNSXlHLWdMaGlDR1pXM3plcEdKZGZGdzBIbW9NMXEzdU9QNXBlSHRMbjNoZmFqZk8zZE5IWXl6bWNic18zMXlMbjNCVDBXdTV3LTZSU0hPeklZVE9HaHJaOC1XMWRZeXBlcWNhRGJuR09haFJN?oc=5",
-"f": "Noticias de Navarra",
-"d": "2026-12-03T16:30Z",
 "p": 2
 }
 ]
