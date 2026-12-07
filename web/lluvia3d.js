@@ -43,6 +43,9 @@ const css=document.createElement('style');css.textContent=`
 #ll3Pie .l3Bt .btn{padding:6px 10px;font-size:13px}
 #ll3Est{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:6;background:rgba(11,17,24,.8);color:#fff;border-radius:14px;padding:6px 12px;font-size:13px;display:none;white-space:nowrap}
 .l3Pue{font:700 12px/1 system-ui;color:#fff;text-shadow:0 1px 3px #000,0 0 6px #000;pointer-events:none;white-space:nowrap}
+#ll3Box .l3Yo{display:flex;flex-direction:column;align-items:center;pointer-events:none;font:800 12px/1 system-ui;color:#fff;text-shadow:0 1px 3px #000}
+#ll3Box .l3Yo i{width:16px;height:16px;border-radius:8px;background:#1e88e5;border:3px solid #fff;box-shadow:0 0 0 6px rgba(30,136,229,.3),0 1px 4px rgba(0,0,0,.5);margin-bottom:4px;order:2}
+#ll3Box .l3Yo span{order:1;margin-bottom:4px;background:rgba(30,136,229,.9);padding:3px 7px;border-radius:9px;text-shadow:none}
 .l3Pue:before{content:'';display:inline-block;width:6px;height:6px;border-radius:3px;background:#fff;margin-right:4px;vertical-align:1px;box-shadow:0 0 3px #000}`;
 document.head.appendChild(css);
 
@@ -70,7 +73,7 @@ const CACHE={};
 async function rejilla(b,cols,filas){const key=[b.w,b.e,b.s,b.n].map(x=>x.toFixed(2)).join(',')+'|'+cols+'x'+filas;
   const c=CACHE[key];if(c&&Date.now()-c.t<10*60e3)return c.g;
   const la=[],lo=[];for(let j=0;j<filas;j++)for(let i=0;i<cols;i++){la.push((b.s+(b.n-b.s)*j/(filas-1)).toFixed(4));lo.push((b.w+(b.e-b.w)*i/(cols-1)).toFixed(4));}
-  const base=`${OMU}?latitude=${la.join(',')}&longitude=${lo.join(',')}&hourly=precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m&forecast_hours=${HORAS}&timezone=Europe%2FMadrid`;
+  const base=`${OMU}?latitude=${la.join(',')}&longitude=${lo.join(',')}&hourly=precipitation,cloud_cover,temperature_2m,wind_speed_10m,wind_direction_10m,weather_code&forecast_hours=${HORAS}&timezone=Europe%2FMadrid`;
   const pide=async m=>{const r=await pedir(base+(m?'&models='+m:''));if(!r)return 'ERR';return Array.isArray(r)?r:(r&&r.hourly?[r]:null);};
   const vacio=x=>!x||x.filter(p=>p&&p.hourly&&p.hourly.precipitation&&p.hourly.precipitation[0]!=null&&p.hourly.cloud_cover&&p.hourly.cloud_cover[0]!=null).length<x.length*.8;
   // AROME HD no trae las nubes: se va directo a AROME 2,5 km (antes se pedía HD y luego este: el doble de consultas)
@@ -78,12 +81,13 @@ async function rejilla(b,cols,filas){const key=[b.w,b.e,b.s,b.n].map(x=>x.toFixe
   if(vacio(A)){A=await pide(null);modelo='Open‑Meteo';if(A==='ERR')return null;}
   if(!A||!A[0]||!A[0].hourly)return null;
   const n=cols*filas,times=A[0].hourly.time||[];
-  const H=times.map((t,h)=>{const P=new Float32Array(n),C=new Float32Array(n),T=new Float32Array(n).fill(10),U=new Float32Array(n),V=new Float32Array(n);
+  const H=times.map((t,h)=>{const P=new Float32Array(n),C=new Float32Array(n),T=new Float32Array(n).fill(10),U=new Float32Array(n),V=new Float32Array(n),N=new Float32Array(n);
     A.forEach((p,k)=>{const q=p&&p.hourly;if(!q)return;P[k]=q.precipitation[h]||0;C[k]=q.cloud_cover[h]||0;
       if(q.temperature_2m&&q.temperature_2m[h]!=null)T[k]=q.temperature_2m[h];
+      if(q.weather_code&&(q.weather_code[h]===45||q.weather_code[h]===48))N[k]=1;   // 7 dic. 2026: niebla
       const s=q.wind_speed_10m&&q.wind_speed_10m[h],d=q.wind_direction_10m&&q.wind_direction_10m[h];
       if(s!=null&&d!=null){const ms=s/3.6,r=d*Math.PI/180;U[k]=-ms*Math.sin(r);V[k]=-ms*Math.cos(r);}});
-    return {P,C,T,U,V};});
+    return {P,C,T,U,V,N};});
   const g={b,cols,filas,H,times,modelo,dlo:(b.e-b.w)/(cols-1),dla:(b.n-b.s)/(filas-1)};CACHE[key]={g,t:Date.now()};return g;}
 // valor de un punto de la rejilla en una hora con decimales (mezcla la hora de antes y la de después)
 function val(g,campo,k,hf){const h0=Math.min(g.H.length-1,Math.floor(hf)),h1=Math.min(g.H.length-1,h0+1),f=hf-h0;
@@ -101,15 +105,15 @@ const tono=p=>p<0.3?0:p<1?1:p<3?2:p<7?3:4;   // mm/h → mancha
 
 /* ---------- la pantalla ---------- */
 let V=null;
-async function abrir(centro,nombre){if(V)return;
+async function abrir(centro,nombre,gps){if(V)return;
   if(!webgl()){toast('Este móvil no puede mostrar mapas en 3D');return;}
   const box=document.createElement('div');box.id='ll3Box';
-  box.innerHTML=`<div class="l3Cab"><b>Lluvia en 3D</b><button class="btn pri" type="button">✕ Cerrar</button></div>
+  box.innerHTML=`<div class="l3Cab"><b>El tiempo en 3D</b><button class="btn pri" type="button">✕ Cerrar</button></div>
    <div id="ll3Zona"><div id="ll3Map"></div><div id="ll3Est"></div>
     <div id="ll3Pie"><div class="l3Av" id="ll3Av">Mirando el cielo…</div>
      <div class="l3F"><button class="l3Play" type="button" id="ll3Play" aria-label="Reproducir">▶</button><input type="range" id="ll3R" min="0" max="${PASOS}" value="0" step="1" aria-label="Hora"><span class="l3H" id="ll3H">Ahora</span></div>
-     <div class="l3Ley"><span style="background:#e2e6ea">Nubes</span><span style="background:#969ea8">Débil</span><span style="background:#5c6470;color:#fff">Moderada</span><span style="background:#3476de;color:#fff">Fuerte</span><span style="background:#46a0ff">Muy fuerte</span></div>
-     <div class="note" style="margin-top:4px"><span>Previsión, no radar: las nubes son un dibujo orientativo.</span> <span id="ll3Mod"></span> <span>⚠️ ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES</span></div>
+     <div class="l3Ley"><span style="background:#e2e6ea">Nubes</span><span style="background:#969ea8">Débil</span><span style="background:#5c6470;color:#fff">Moderada</span><span style="background:#3476de;color:#fff">Fuerte</span><span style="background:#46a0ff">Muy fuerte</span><span style="background:#f4f6f8;color:#556">Niebla</span></div>
+     <div class="note" style="margin-top:4px"><span>Previsión, no radar: las nubes y la niebla son un dibujo orientativo.</span> <span id="ll3Mod"></span> <span>⚠️ ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES</span></div>
      <div class="l3Bt"><button class="btn on" type="button" id="ll3Baja">Vista baja</button><button class="btn" type="button" id="ll3Alta">Desde arriba</button><button class="btn" type="button" id="ll3Nav">Toda Navarra</button><button class="btn on" type="button" id="ll3Ver">Nubes y lluvia</button></div></div></div>`;
   document.body.appendChild(box);document.documentElement.style.overflow='hidden';
   const est=t=>{const e=$('ll3Est');e.textContent=t||'';e.style.display=t?'block':'none';};
@@ -120,7 +124,17 @@ async function abrir(centro,nombre){if(V)return;
   try{if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}}catch(e){}
   if(!V)return;if(!window.maplibregl){est('No se pudo cargar el mapa');return;}
   const tw=(typeof TOWNS!=='undefined'&&TOWNS[TOWN])?TOWNS[TOWN]:null;
-  const yo=centro||(tw?[tw[2],tw[1]]:[-1.6432,42.8169]);V.yo=yo;V.nom=nombre||(tw?String(tw[0]).split(/[\/(]/)[0].trim():'Pamplona');
+  // 7 dic. 2026 (Pedro): que se vea donde está cada móvil. Se pide la ubicación (5 s como mucho); si no hay permiso,
+  // no hay señal o el móvil está fuera de Navarra y alrededores, se usa el pueblo elegido en El tiempo, como antes.
+  let aqui=null;
+  if(gps&&navigator.geolocation){est('Buscando dónde estás…');
+    aqui=await new Promise(ok=>{const t=setTimeout(()=>ok(null),5000);
+      navigator.geolocation.getCurrentPosition(p=>{clearTimeout(t);ok([p.coords.longitude,p.coords.latitude]);},()=>{clearTimeout(t);ok(null);},{enableHighAccuracy:false,timeout:5000,maximumAge:10*60e3});});
+    if(aqui&&!(aqui[1]>41.8&&aqui[1]<43.4&&aqui[0]>-2.7&&aqui[0]<-0.6))aqui=null;
+    if(!V)return;}
+  const pueblo=(lo,la)=>{let b=null,bd=1e9;try{TOWNS.forEach(t=>{const d=Math.hypot((t[1]-la)*111,(t[2]-lo)*81);if(d<bd){bd=d;b=t;}});}catch(e){}return b?String(b[0]).split(/[\/(]/)[0].trim():'tu zona';};
+  const yo=aqui||centro||(tw?[tw[2],tw[1]]:[-1.6432,42.8169]);V.yo=yo;V.aqui=!!aqui;
+  V.nom=aqui?pueblo(aqui[0],aqui[1]):(nombre||(tw?String(tw[0]).split(/[\/(]/)[0].trim():'Pamplona'));
   // cámara baja y casi horizontal, un poco al sur del pueblo para que el pueblo quede delante, mirando al norte
   // 6 dic. 2026: en el móvil salía NEGRO arrancando tan bajo (78°, zoom 12,6): demasiadas teselas hasta el horizonte
   // para la memoria gráfica. Ahora arranca como el viento en 3D y, cuando el mapa ya está pintado, baja despacio.
@@ -137,6 +151,8 @@ async function abrir(centro,nombre){if(V)return;
        {id:'sombra',type:'hillshade',source:'demh',paint:{'hillshade-exaggeration':.3,'hillshade-shadow-color':'#0b1a10'}}],
      terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#b9c4cc','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
+  if(V.aqui)try{const el=document.createElement('div');el.className='l3Yo';el.innerHTML='<i></i><span>Estás aquí</span>';
+    new maplibregl.Marker({element:el,anchor:'bottom'}).setLngLat(yo).addTo(map);}catch(e){}
   try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
   // 6 dic. 2026: el lienzo YA NO va en la página encima del mapa: en el S25 Ultra un lienzo encima, aunque fuese
   // transparente, dejaba el mapa en NEGRO. Ahora se dibuja en un lienzo suelto y una capa del propio mapa (capa
@@ -186,9 +202,11 @@ async function abrir(centro,nombre){if(V)return;
     const k=cerca(g,V.yo[0],V.yo[1]);let av='';
     if(k<0)av='Tu pueblo queda fuera de la zona que se ve';
     else{const p=val(g,'P',k,hf),fr=val(g,'T',k,hf)<1;
-      if(p>=0.1)av=`En ${V.nom}: ${fr?'nieva':'llueve'} (${fmtN(p,1)} mm/h)`;
+      const nb=g.H[0].N&&val(g,'N',k,hf)>=0.5?' · con niebla':'';
+      if(p>=0.1)av=`En ${V.nom}: ${fr?'nieva':'llueve'} (${fmtN(p,1)} mm/h)${nb}`;
+      else if(nb)av=`En ${V.nom}: hay niebla`;
       else{let ini=-1;for(let h=Math.ceil(hf);h<g.H.length;h++)if(g.H[h].P[k]>=0.2){ini=h;break;}
-        av=ini<0?`En ${V.nom}: no se espera lluvia en las próximas horas`:`En ${V.nom}: lloverá hacia las ${hfmt(g.times[ini])}`;}}
+        if(!nb)av=ini<0?`En ${V.nom}: no se espera lluvia en las próximas horas`:`En ${V.nom}: lloverá hacia las ${hfmt(g.times[ini])}`;}}
     $('ll3Av').textContent=av;}
   $('ll3R').oninput=e=>{V.t=+e.target.value;V.play=false;$('ll3Play').textContent='▶';rotulo();};
   $('ll3Play').onclick=()=>{V.play=!V.play;$('ll3Play').textContent=V.play?'❚❚':'▶';$('ll3Play').setAttribute('aria-label',V.play?'Pausar':'Reproducir');if(V.play&&V.t>=PASOS)V.t=0;};
@@ -208,17 +226,18 @@ async function abrir(centro,nombre){if(V)return;
     // 1) cada punto de la rejilla en la pantalla
     const n=g.cols*g.filas,S=new Array(n);let nubes=0,vis=0;
     for(let k=0;k<n;k++){const i=k%g.cols,j=(k/g.cols)|0,lo=g.b.w+i*g.dlo,la=g.b.s+j*g.dla;
-      const P=val(g,'P',k,hf),C=val(g,'C',k,hf);if(C<20&&P<0.05)continue;
+      const P=val(g,'P',k,hf),C=val(g,'C',k,hf),Nb=g.H[0].N?val(g,'N',k,hf):0;if(C<20&&P<0.05&&Nb<0.2)continue;
       let p0,pe,pn;try{p0=map.project([lo,la]);pe=map.project([lo+g.dlo*.5,la]);pn=map.project([lo,la+g.dla*.5]);}catch(e){continue;}
       if(!isFinite(p0.x)||!isFinite(p0.y)||p0.y<-H/d||p0.y>H/d*1.6||p0.x<-W/d||p0.x>W/d*2)continue;
       const kc=Math.cos(la*Math.PI/180),mE=g.dlo*.5*111320*kc,mN=g.dla*.5*111320;
       const ex=[(pe.x-p0.x)/(g.dlo*.5),(pe.y-p0.y)/(g.dlo*.5)],ny=[(pn.x-p0.x)/(g.dla*.5),(pn.y-p0.y)/(g.dla*.5)];
       const ppm=Math.max(Math.hypot(pe.x-p0.x,pe.y-p0.y)/mE,Math.hypot(pn.x-p0.x,pn.y-p0.y)/mN);
-      S[k]={x:p0.x*d,y:p0.y*d,ex:[ex[0]*d,ex[1]*d],ny:[ny[0]*d,ny[1]*d],v:ppm*sp*EXAG*d,P,C,T:val(g,'T',k,hf),U:val(g,'U',k,hf),cel:Math.hypot(ex[0],ex[1])*g.dlo*d};
+      S[k]={x:p0.x*d,y:p0.y*d,ex:[ex[0]*d,ex[1]*d],ny:[ny[0]*d,ny[1]*d],v:ppm*sp*EXAG*d,P,C,T:val(g,'T',k,hf),U:val(g,'U',k,hf),N:g.H[0].N?val(g,'N',k,hf):0,cel:Math.hypot(ex[0],ex[1])*g.dlo*d};
       nubes+=C;vis++;}
     // cielo más gris cuanto más cubierto
-    const cub=vis?nubes/vis:0,ci=cub>75?2:cub>45?1:0;
-    if(ci!==V.cielo){V.cielo=ci;V.colorFondo=['#c9d7e2','#aeb8c0','#7f8a92'][ci];cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#c9d7e2','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#aeb8c0','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#7f8a92','fog-color':'#7f8a92'}][ci]);}catch(e){}}
+    const kY=cerca(g,V.yo[0],V.yo[1]),nbY=kY>=0&&g.H[0].N?val(g,'N',kY,hf):0;   // ¿niebla donde estás?
+    const cub=vis?nubes/vis:0,ci=nbY>=0.5?3:cub>75?2:cub>45?1:0;
+    if(ci!==V.cielo){V.cielo=ci;V.colorFondo=['#c9d7e2','#aeb8c0','#7f8a92','#dfe4e8'][ci];cont.style.background=['#c9d7e2','#aeb8c0','#7f8a92','#dfe4e8'][ci];try{map.setPaintProperty('fondo','background-color',['#c9d7e2','#aeb8c0','#7f8a92','#dfe4e8'][ci]);}catch(e){}try{map.setSky([{'sky-color':'#8fb6dd','horizon-color':'#c9d7e2','fog-color':'#c9d7e2'},{'sky-color':'#7f8f9e','horizon-color':'#aeb8c0','fog-color':'#aeb8c0'},{'sky-color':'#4d5965','horizon-color':'#7f8a92','fog-color':'#7f8a92'},{'sky-color':'#c3cbd2','horizon-color':'#dfe4e8','fog-color':'#dfe4e8','fog-ground-blend':.02,'horizon-fog-blend':.9}][ci]);}catch(e){}}
     // 2) las gotas (y copos), de lejos a cerca
     x.lineCap='round';
     const cae=(o,s)=>{const gx=s.x+s.ex[0]*o.jx*g.dlo+s.ny[0]*o.jy*g.dla,gy=s.y+s.ex[1]*o.jx*g.dlo+s.ny[1]*o.jy*g.dla;return [gx,gy,gy-BASE*s.v];};
@@ -237,7 +256,14 @@ async function abrir(centro,nombre){if(V)return;
       const rx=Math.max(8*d,s.cel*.9*o.s),ry=rx*(.32+.5*Math.cos(pit)),al=Math.min(.85,s.C/100*.55+Math.min(.35,s.P/8));
       if(rx>W*1.5)continue;x.globalAlpha=al;x.drawImage(SPR[tono(s.P)],gx-rx,ty-ry,rx*2,ry*2);
       if(s.P>=3){x.globalAlpha=al*.6;x.drawImage(SPR[2],gx-rx*.7,ty-ry*1.3,rx*1.4,ry*1.2);}}
+    // 3b) 7 dic. 2026: los bancos de niebla, pegados al suelo (planos, blancos y anchos), donde el modelo da niebla
+    for(const {o,s} of L){if(!(s.N>0.3))continue;const[gx,gy]=cae(o,s);
+      const rx=Math.max(14*d,s.cel*1.3*o.s),ry=rx*(.18+.3*Math.cos(pit));if(rx>W*2)continue;
+      x.globalAlpha=Math.min(.7,.45*s.N+.1);x.drawImage(SPR[0],gx-rx,gy-ry*1.2,rx*2,ry*2);}
     x.globalAlpha=1;
+    // 3c) si hay niebla donde estás: velo blanco, más espeso hacia el horizonte
+    if(nbY>0.2){const gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,`rgba(236,239,242,${.8*nbY})`);gr.addColorStop(.55,`rgba(236,239,242,${.55*nbY})`);gr.addColorStop(1,`rgba(236,239,242,${.25*nbY})`);
+      x.fillStyle=gr;x.fillRect(0,0,W,H);}
     // 4) si llueve en tu pueblo: lluvia delante de la cámara y un velo gris
     const k=cerca(g,V.yo[0],V.yo[1]);if(k>=0){const p=val(g,'P',k,hf);if(p>=0.1){const nieve=val(g,'T',k,hf)<1;
       x.fillStyle=`rgba(60,72,84,${Math.min(.25,p*.04)})`;x.fillRect(0,0,W,H);
@@ -289,8 +315,8 @@ function capaRelleno(id,color){let pr,bu,aP,uC;
 
 /* ---------- por dónde se entra: El tiempo, debajo del botón del viento en 3D ---------- */
 function botonTiempo(){const a=$('tdAhora');if(!a||a.querySelector('.l3T'))return;const b=document.createElement('button');b.className='btn pri l3T';b.type='button';
-  b.style.cssText='margin-top:8px;width:100%';b.textContent='Ver la lluvia en 3D sobre tu pueblo';
-  b.onclick=()=>{const t=TOWNS[TOWN];abrir(t?[t[2],t[1]]:null);};a.appendChild(b);}
+  b.style.cssText='margin-top:8px;width:100%';b.textContent='Ver el tiempo en 3D donde estás';
+  b.onclick=()=>{const t=TOWNS[TOWN];abrir(t?[t[2],t[1]]:null,null,true);};a.appendChild(b);}
 if(typeof tiempoRender==='function'){const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{botonTiempo();}catch(e){}return r;};}
 const _at=window.basatinaAtras;if(typeof _at==='function')window.basatinaAtras=function(){if(V){V.cerrar();return true;}return _at.apply(this,arguments);};
 const _st=showTab;showTab=function(){if(V)V.cerrar();return _st.apply(this,arguments);};
