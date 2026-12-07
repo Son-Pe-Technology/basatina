@@ -625,7 +625,22 @@ public class RiverJob extends JobService {
         java.util.Locale ES = java.util.Locale.forLanguageTag("es-ES");
         // 1) RADAR en directo (lluvia que ya está cayendo), 2) si no hay, PREVISIÓN de la próxima media hora
         double[] R = null; boolean deRadar = false;
-        if (l.optBoolean("radar", true)) try { R = radar(la0, lo0, Math.max(2, r)); deRadar = R != null; } catch (Exception ignored) {}
+        String fuente = "RainViewer";
+        if (l.optBoolean("radar", true)) {
+            try { R = radar(la0, lo0, Math.max(2, r)); deRadar = R != null; } catch (Exception ignored) {}
+            // 📡 APK 6.4 (7 dic. 2026): también el radar de Kapildui (Euskalmet), que ve con más detalle Navarra
+            // occidental y central. Se juntan los dos: la lluvia más fuerte y la más cercana de cualquiera de ellos.
+            double[] K = null;
+            try { K = kapildui(c, la0, lo0, Math.max(2, r)); } catch (Exception ignored) {}
+            if (K != null) {
+                if (R == null) { R = K; deRadar = true; fuente = "Euskalmet, Kapildui"; }
+                else {
+                    fuente = "RainViewer y Euskalmet";
+                    R[0] = Math.max(R[0], K[0]);
+                    if (K[1] < R[1]) { R[1] = K[1]; R[2] = K[2]; }
+                }
+            }
+        }
         if (R == null && l.optBoolean("prev", true)) R = prevision(la0, lo0, r, prob);
         long now = System.currentTimeMillis();
         int nivel = R == null ? 0 : R[0] < 2 ? 1 : R[0] < 10 ? 2 : R[0] < 30 ? 3 : 4;
@@ -652,7 +667,7 @@ public class RiverJob extends JobService {
         if (deRadar) {
             String mov = R[4] > 3 ? String.format(ES, " Se acerca a unos %.0f km/h%s.", R[4], d >= 2 ? String.format(ES, ": llegaría en unos %.0f minutos", d / R[4] * 60) : "")
                        : R[4] < -3 ? " Se está alejando." : "";
-            txt = String.format(ES, "Radar en directo (RainViewer): unos %.1f mm/h.%s Zona vigilada: %s.", R[0], mov, zona);
+            txt = String.format(ES, "Radar en directo (%s): unos %.1f mm/h.%s Zona vigilada: %s.", fuente, R[0], mov, zona);
         } else {
             txt = String.format(ES, "Previsión: probabilidad %.0f %% · unos %.1f mm/h · en la próxima media hora. Zona vigilada: %s.", R[3], R[0], zona);
         }
@@ -720,6 +735,34 @@ public class RiverJob extends JobService {
             if (b != null && min > 0) vel = (b[1] - a[1]) / min * 60;
         } catch (Exception ignored) {}
         return new double[]{a[0], a[1], a[2], 0, vel, a[3]};
+    }
+
+    /* 📡 Radar de Kapildui (Euskalmet) por pueblos, APK 6.4. Lo calcula el servidor de casa cada 10 minutos
+       (raspberry/radar/lluvia_caida.py) en <rutas_casa>/radar/lluvia_caida.json: «p» = [[nombre, lat, lon, mm/h ahora,
+       mm última hora, mm hoy], …]. La dirección del servidor la guarda la pantalla con AndroidNet.setPref("rutas_casa")
+       (lluvia-aviso.js). Solo vale si el dato tiene menos de 30 minutos; los pueblos que el radar no ve vienen sin dato.
+       Devuelve {mm/h máx., km al pueblo con lluvia más cercano, rumbo 0‑7, -, 0, 0} o null. */
+    static double[] kapildui(Context c, double la0, double lo0, double rKm) throws Exception {
+        String base = c.getSharedPreferences("web_copia", MODE_PRIVATE).getString("rutas_casa", "").trim().replaceAll("/+$", "");
+        if (!base.startsWith("https://")) return null;
+        JSONObject j = new JSONObject(get(base + "/radar/lluvia_caida.json"));
+        if (System.currentTimeMillis() / 1000 - j.optLong("gen", 0) > 30 * 60) return null;
+        org.json.JSONArray p = j.optJSONArray("p");
+        if (p == null) return null;
+        double max = 0, best = 1e9, bAng = 0;
+        for (int i = 0; i < p.length(); i++) {
+            org.json.JSONArray q = p.optJSONArray(i);
+            if (q == null || q.isNull(3)) continue;
+            double v = q.optDouble(3, 0);
+            if (v < 0.4) continue;                           // como en RainViewer: 0,4 mm/h o más es lluvia de verdad
+            double la = q.optDouble(1), lo = q.optDouble(2);
+            double dy = (la - la0) * 111.32, dx = (lo - lo0) * 111.32 * Math.cos(Math.toRadians(la0)), dk = Math.hypot(dx, dy);
+            if (dk > rKm) continue;
+            max = Math.max(max, v);
+            if (dk < best) { best = dk; bAng = (Math.toDegrees(Math.atan2(dx, dy)) + 360) % 360; }
+        }
+        if (max <= 0) return null;
+        return new double[]{max, best, Math.round(bAng / 45) % 8, 0, 0, 0};
     }
 
     /** Previsión de Open‑Meteo (17 puntos, próxima media hora): {mm/h, km, rumbo, probabilidad} o null */

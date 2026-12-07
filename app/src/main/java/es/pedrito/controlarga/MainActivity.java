@@ -686,6 +686,38 @@ public class MainActivity extends Activity {
                 else getWindow().clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
             });
         }
+        /* ⏺️ Grabar salidas con la pantalla apagada (APK 6.4 / código 44): ver Grabacion.java.
+           grabaInicia() → true si ha arrancado (false si falta el permiso de ubicación: entonces la pantalla graba como antes) */
+        @JavascriptInterface
+        public boolean grabaInicia() {
+            if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) != android.content.pm.PackageManager.PERMISSION_GRANTED) return false;
+            Intent i = new Intent(MainActivity.this, Grabacion.class);
+            try {
+                if (android.os.Build.VERSION.SDK_INT >= 26) startForegroundService(i); else startService(i);
+                return true;
+            } catch (Exception e) { return false; }
+        }
+        @JavascriptInterface
+        public void grabaPara() { stopService(new Intent(MainActivity.this, Grabacion.class)); }
+        @JavascriptInterface
+        public boolean grabando() { return Grabacion.activa; }
+        /** Los puntos grabados a partir del número «desde» (0 = todos), como [[lat,lon,ms],…] */
+        @JavascriptInterface
+        public String grabaPuntos(int desde) {
+            org.json.JSONArray a = new org.json.JSONArray();
+            try (java.io.BufferedReader r = new java.io.BufferedReader(new java.io.FileReader(Grabacion.archivo(MainActivity.this)))) {
+                String l; int n = 0;
+                while ((l = r.readLine()) != null) {
+                    if (l.trim().isEmpty()) continue;
+                    if (n++ < desde) continue;
+                    String[] q = l.split(",");
+                    a.put(new org.json.JSONArray().put(Double.parseDouble(q[0])).put(Double.parseDouble(q[1])).put(Long.parseLong(q[2].trim())));
+                }
+            } catch (Exception ignored) {}
+            return a.toString();
+        }
+        @JavascriptInterface
+        public void grabaBorra() { Grabacion.archivo(MainActivity.this).delete(); }
     }
 
     @Override
