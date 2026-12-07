@@ -1,6 +1,6 @@
 /* =====================================================================
    🤖 IA DE BASATINA EN LA APP (23 nov. 2026) — se carga el último
-   1. Noticias → «Noticias de BasatiNA»: las que escribió la IA y vosotros publicasteis (con «Según…» y enlaces).
+   1. Noticias → «Noticias de BasatiNA»: las que escribió la IA y vosotros publicasteis (con las fuentes en pequeño, enlazadas, junto a «Redacción»).
    2. Noticias → «Borradores de la IA» (solo Administrador): leer, corregir, Publicar o Descartar.
       Los borradores están en un repositorio PRIVADO (Son-Pe-Technology/basatina-borradores, ia_borradores.json):
       solo los ve quien tenga una llave con acceso a él. Al Publicar, la noticia se copia a
@@ -58,10 +58,9 @@ const st=document.createElement('style');st.textContent=`
 #iaLec .lcM{font-size:13px;color:#7b857f;padding-bottom:14px;border-bottom:1px solid #e7e4dc;margin-bottom:16px}
 #iaLec .lcTx p{font-family:Georgia,'Times New Roman',serif;font-size:17.5px;line-height:1.62;color:#262b28;margin:0 0 14px}
 #iaLec .lcTx.lcVar p:first-child{font-size:19px;line-height:1.5;color:#141816;font-weight:600}
-#iaLec .lcF{margin-top:22px;padding:12px 14px;background:#fff;border-radius:14px;border:1px solid #ece9e1;font-size:13.5px;color:#4a544e}
-#iaLec .lcF b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7b857f;margin-bottom:4px}
-#iaLec .lcF a{color:#3d7031;font-weight:800;cursor:pointer;margin-right:10px;display:inline-block}
-#iaLec .lcRed{font-size:11.5px;color:#8a938d;font-style:italic;margin-top:12px}
+#iaLec .lcRed{font-size:11.5px;color:#8a938d;font-style:italic;margin-top:22px;line-height:1.6}
+#iaLec .lcRed .lcFu{font-style:normal}
+#iaLec .lcRed a{color:#3d7031;font-weight:700;text-decoration:underline;cursor:pointer}
 #iaLec .lcPie{font-size:11.5px;color:#9aa29d;margin-top:18px}
 #iaPub .iaPie{font-size:11.5px;color:#7b857f;margin-top:8px}
 #iaAdm .iaB{border:1px solid #e3e8e1;border-radius:14px;padding:10px;margin-top:10px;background:#fff}
@@ -113,8 +112,7 @@ function iaLeer(id){const x=IA_PUB.find(y=>y.id===id);if(!x)return;iaCierra();
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
     <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>`<p>${X(p)}</p>`).join('')}</div>
-    ${fu.length?`<div class="lcF"><b>Según</b>${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)} ›</a>`).join('')}</div>`:''}
-    <div class="lcRed">Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div>
+    <div class="lcRed">${fu.length?`<span class="lcFu">Fuentes: ${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)}</a>`).join(' · ')}</span><br>`:''}Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div>
     <div class="lcPie">La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
   document.body.appendChild(L);document.body.style.overflow='hidden';
   L.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
