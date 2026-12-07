@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ade7f9481979",
+   "pub": "2026-12-07T19:46Z",
+   "titulo": "Pamplona abre su pista de patinaje navideña en Plaza del Castillo",
+   "texto": "La Plaza del Castillo acoge una vez más una pista de patinaje sobre hielo durante las fiestas navideñas, que funcionará hasta el 6 de enero. La instalación, pensada para todas las edades, puede albergar simultáneamente a 200 personas y se ha consolidado como uno de los atractivos invernales de referencia en la capital navarra.\n\nEl precio de entrada es de nueve euros por sesión de una hora. El consistorio ofrece rebajas que oscilan entre el 20 y el 100 % para diversos colectivos: familias monoparentales y numerosas, personas con discapacidad, estudiantes, jubilados mayores de 65 años, desempleados y participantes que accedan a través de acuerdos con asociaciones comerciales locales o entidades sociales.\n\nLas dimensiones totales de la pista alcanzan 390 metros cuadrados de superficie helada. Su ubicación en la plaza principal permite una mayor visibilidad y complementa otras iniciativas festivas como la Feria de Navidad, el Txikipamp y diversos eventos culturales programados. Multiocio Gestión gestiona la instalación con personal especializado que supervisa y asesora a los patinadores. Además, el Club de Hielo de Huarte realizará varias demostraciones para acercar el deporte a los visitantes.\n\nEl horario ordinario funciona de 11 a 15 y luego de 16 a 22 horas todos los días. En Nochebuena (24 de diciembre) y Nochevieja (31 de diciembre), el cierre es más temprano: cierra a las 19 horas tras la jornada matinal. Navidad y Año Nuevo cierran una hora más tarde en la mañana, de 12 a 15 horas.\n\nLa temporada anterior registró 22.134 visitantes, un 16 % más que en 2024. De ellos, 18.636 accedieron con entrada ordinaria, 2.626 con descuentos y 263 sin coste; además acudieron 609 escolares. Para este año los centros educativos han incluido la pista en su calendario de actividades, lo que presagia un aumento en la participación.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/vuelve-pista-hielo-plaza-castillo-pamplona-horarios-precios-descuentos-845052-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-plaza-castillo-acoge-enero-pista-patinaje-hielo-capacidad-200-personas-20261207123454.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-plaza-del-castillo-acoge-estas-navidades-una-pista-de-patinaje-sobre-hielo/"
+    }
+   ]
+  },
+  {
    "id": "8a77d99bbff4",
    "pub": "2026-12-07T19:44Z",
    "titulo": "Pamplona replanta 75 arces en el parque de las Pioneras para recuperar su pradera",
@@ -731,24 +753,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "93ccec0d4169",
-   "pub": "2026-12-02T17:59Z",
-   "titulo": "Tres heridos en un choque en la carretera NA-160 de Tudela",
-   "texto": "Un accidente de tráfico en la zona de Tudela ha dejado tres personas lesionadas este miércoles. La Policía Foral investiga lo sucedido en el kilómetro 8,3 de la vía que conecta Tudela y Fitero. El aviso llegó a SOS Navarra 112 poco después de las 14:14 horas, momento en el que se desplazaron bomberos, ambulancia y agentes al lugar. Los tres afectados fueron trasladados al Hospital Reina Sofía de Tudela con distintas lesiones internas y contusiones.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/tres-heridos-tras-chocar-dos-vehiculos-en-la-carretera-na-160-en-tudela/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/02/tres-personas-heridas-colision-dos-vehiculos-tudela-844563-22.html"
-    }
-   ]
   }
  ],
  "t": "2026-12-07T19:02Z"
