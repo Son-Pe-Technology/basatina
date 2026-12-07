@@ -2274,7 +2274,7 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
 
 // ✨ Inicio con vida (web/inicio-vivo.js, temas.js, novedades.js · 26 nov. 2026)
 (function(){const T={
- "Últimas noticias":["Azken albisteak","Latest news","Dernières nouvelles"],"de BasatiNA":["BasatiNAkoak","from BasatiNA","de BasatiNA"],"Ver todas":["Denak ikusi","See all","Tout voir"],
+ "Últimas noticias":["Azken albisteak","Latest news","Dernières nouvelles"],"de BasatiNA":["BasatiNAkoak","from BasatiNA","de BasatiNA"],"Ver todas":["Denak ikusi","See all","Tout voir"],"Titular de":["Titularra:","Headline from","Titre de"],
  "Titulares de ayer":["Atzoko izenburuak","Yesterday's headlines","Les titres d’hier"],"Toca para saber más":["Ukitu gehiago jakiteko","Tap to learn more","Touche pour en savoir plus"],
  "lo mandó la cuadrilla":["koadrilak bidalia","sent by the crew","envoyé par la bande"],
  "Deportes":["Kirolak","Sport","Sport"],"Economía":["Ekonomia","Economy","Économie"],"Sociedad":["Gizartea","Society","Société"],"Salud":["Osasuna","Health","Santé"],
