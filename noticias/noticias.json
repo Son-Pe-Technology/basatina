@@ -1,5 +1,5 @@
 {
-"t": "2026-12-08T11:50Z",
+"t": "2026-12-08T12:20Z",
 "items": [
 {
 "t": "Florentino Pérez, operado de una rotura de tendón de Aquiles",
@@ -27,6 +27,13 @@
 "u": "https://cadenaser.com/navarra/2026/12/08/afecciones-al-trafico-en-la-cuesta-de-beloso-en-pamplona-desde-este-miercoles-9-de-diciembre-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-08T11:30Z",
+"c": "Navarra"
+},
+{
+"t": "\"El Real Madrid está más cerca del Betis que del Barça\"",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/audios/real-madrid-cerca-betis-barca-20261208_3489698.html",
+"f": "COPE",
+"d": "2026-12-08T11:12Z",
 "c": "Navarra"
 },
 {
@@ -63,6 +70,13 @@
 "f": "Europa Press",
 "d": "2026-12-08T09:24Z",
 "c": "Economía"
+},
+{
+"t": "La Asociación de Belenistas ofrece visitas guiadas a su exposición en Baluarte",
+"u": "https://www.europapress.es/navarra/noticia-asociacion-belenistas-ofrece-visitas-guiadas-exposicion-baluarte-20261208100148.html",
+"f": "Europa Press",
+"d": "2026-12-08T09:01Z",
+"c": "Cultura"
 },
 {
 "t": "La ludoteca de Olaz abre plazo hasta el 10 de diciembre: conciliación familiar y juego navideño en el valle de Egüés",
@@ -303,13 +317,6 @@
 "c": "Navarra"
 },
 {
-"t": "Loftus-Cheek se reúne con el Racing de Santander y abre la puerta a un fichaje invernal",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/noticias/loftus-cheek-reune-racing-santander-abre-puerta-fichaje-invernal-20261208_3489693.html",
-"f": "COPE",
-"d": "2026-12-07T23:27Z",
-"c": "Navarra"
-},
-{
 "t": "Talleres Farraús, de Lodosa, exporta a 25 países y duplica facturación y plantilla en tres años",
 "u": "https://navarracapital.es/talleres-farraus-de-lodosa-exporta-a-25-paises-y-duplica-facturacion-y-plantilla-en-tres-anos/",
 "f": "Navarra Capital",
@@ -420,13 +427,6 @@
 "f": "Cadena SER",
 "d": "2026-12-07T14:59Z",
 "c": "Deportes"
-},
-{
-"t": "Se realizarán desde el miércoles trabajos de mantenimiento en la Cuesta de Beloso para limpiar y reparar el talud",
-"u": "https://www.europapress.es/navarra/noticia-realizaran-miercoles-trabajos-mantenimiento-cuesta-beloso-limpiar-reparar-talud-20261207153750.html",
-"f": "Europa Press",
-"d": "2026-12-07T14:37Z",
-"c": "Navarra"
 },
 {
 "t": "'La bola negra' suma siete nominaciones a los Globos de Oro, entre ellas mejor película de drama, extranjera y dirección",
@@ -583,13 +583,6 @@
 "c": "Navarra"
 },
 {
-"t": "La Plaza del Castillo acoge, hasta el 6 de enero, una pista de patinaje sobre hielo con capacidad para 200 personas",
-"u": "https://www.europapress.es/navarra/noticia-plaza-castillo-acoge-enero-pista-patinaje-hielo-capacidad-200-personas-20261207123454.html",
-"f": "Europa Press",
-"d": "2026-12-07T11:34Z",
-"c": "Navarra"
-},
-{
 "t": "La Cuesta de Beloso será objeto de actuaciones de mantenimiento a partir de este miércoles para limpiar y reparar la cuneta junto al talud",
 "u": "https://www.pamplona.es/actualidad/noticias/la-cuesta-de-beloso-sera-objeto-de-actuaciones-de-mantenimiento-partir-de-este",
 "f": "Ayuntamiento de Pamplona",
@@ -637,6 +630,13 @@
 "f": "COPE",
 "d": "2026-12-07T10:52Z",
 "c": "Sucesos"
+},
+{
+"t": "La Plaza del Castillo acoge, hasta el 6 de enero, una pista de patinaje sobre hielo con capacidad para doscientas personas",
+"u": "https://www.pamplona.es/actualidad/noticias/la-plaza-del-castillo-acoge-hasta-el-6-de-enero-una-pista-de-patinaje-sobre",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-07T10:48Z",
+"c": "Navarra"
 },
 {
 "t": "CIVICAN presenta TOKORO.av: electrónica experimental que une sonido e imagen en directo",
