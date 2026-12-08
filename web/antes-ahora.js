@@ -1,5 +1,5 @@
 /* =====================================================================
-   🛩️ NAVARRA ANTES Y AHORA (8 dic. 2026, lo pidió Pedro)
+   🛩️ AYER Y HOY (antes «Navarra antes y ahora»; 8 dic. 2026, lo pidió Pedro, que también le puso el nombre)
    Las fotos aéreas antiguas de toda Navarra (IDENA, Gobierno de Navarra) al lado de las de ahora:
    dos mapas, uno encima del otro, y una raya que se arrastra con el dedo para ver «antes» a un lado y «ahora» al otro.
    · Pantalla «antes», en la carpeta «Historia» del menú (menu6.js).
@@ -30,13 +30,13 @@ const ANTES0='ortofoto_10000_1957',AHORA0='ortofoto_5000_2025';
 const NAV=[[-2.6,41.85],[-0.65,43.35]];
 let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false;
 
-const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Navarra antes y ahora</b>
+const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Ayer y hoy</b>
   <div class="note" style="margin-top:4px;line-height:1.5">Las fotos aéreas antiguas de Navarra junto a las de hoy. Arrastra la raya del medio para ver cómo ha cambiado tu pueblo: casas, caminos, campos y montes.</div></div>
   <div class="card aaCtl">
    <input class="town" id="aaQ" type="search" autocomplete="off" placeholder="Buscar un pueblo" style="width:100%;box-sizing:border-box">
    <div class="aaSug" id="aaSug"></div>
    <div class="aaFila"><button class="btn" id="aaYo">Mi ubicación</button></div>
-   <div class="aaAnos"><label>Antes<select id="aaA"></select></label><label>Ahora<select id="aaB"></select></label></div>
+   <div class="aaAnos"><label>Ayer<select id="aaA"></select></label><label>Hoy<select id="aaB"></select></label></div>
   </div>
   <div class="aaMapa" id="aaBox"><div id="aaM1" class="aaM"></div><div id="aaM2" class="aaM"></div>
    <div class="aaRaya" id="aaRaya"><span></span></div>
@@ -44,7 +44,7 @@ const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Navar
    <div class="aaAviso" id="aaAviso" style="display:none"></div></div>
   <div class="note aaNota" id="aaNota"></div>
   <div class="note aaPie">Fotos aéreas: © Gobierno de Navarra · IDENA (CC BY 4.0). Las más antiguas son «pseudo‑ortofotos»: pueden estar un poco desplazadas.</div>`);
-try{Object.assign(TITLES,{antes:'Navarra antes y ahora'});}catch(e){}
+try{Object.assign(TITLES,{antes:'Ayer y hoy'});}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-antes .aaCtl .town{margin:0}
 #t-antes .aaSug{display:flex;flex-direction:column;gap:6px;margin-top:6px}#t-antes .aaSug:empty{display:none}
@@ -129,6 +129,8 @@ function busca(){const q=sinT($('aaQ').value).trim(),box=$('aaSug');if(q.length<
     :'<div class="note">No encuentro ningún pueblo con ese nombre.</div>';
   box.querySelectorAll('button').forEach(b=>b.onclick=()=>ve(R[+b.dataset.i]));return R;}
 $('aaQ').addEventListener('input',busca);
+// por si algún teclado del móvil no avisa con «input» (8 dic. 2026): también al soltar cada tecla y al cambiar
+$('aaQ').addEventListener('keyup',e=>{if(e.key!=='Enter')busca();});$('aaQ').addEventListener('change',busca);
 $('aaQ').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const R=busca();if(R.length)ve(R[0]);}});
 
 function abre(){if(typeof svLoad==='function')svLoad('pueblos.js','PUEBLOS',rellena);else rellena();setTimeout(arranca,60);}
