@@ -9,7 +9,7 @@ Ahora el HP hace esas mismas peticiones para todos y deja las respuestas TAL CUA
 /datos/radar/publico/pueblos.json («rutas_casa»/radar/pueblos.json). web/om-casa.js las reparte a los móviles.
 
 Las peticiones son EXACTAMENTE las de la app (si se cambian allí, hay que cambiarlas aquí, ver PETICIONES):
-  · ahora  (mtFetch, index.html): tiempo actual + 5 días            → cada 30 min, de 6:00 a 0:00
+  · ahora  (mtFetch, index.html): tiempo actual + 5 días            → cada hora, de 6:00 a 0:00 (8 dic. 2026; antes 30 min)
   · horas  (hrLoad, horas-mapa.js): hora a hora, 3 días              → cada hora
   · semana (seInit, index.html): 7 días atrás + 7 adelante           → cada 3 horas
 Gasto aproximado: unas 3.400 consultas al día (más los ~4.400 de tiempo3d.py), desde la conexión de casa.
@@ -28,7 +28,7 @@ PETICIONES = {
     "ahora": ({"current": "temperature_2m,weather_code,precipitation,wind_speed_10m,wind_direction_10m,wind_gusts_10m",
                "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,"
                         "wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant",
-               "forecast_days": "5", **TZ}, 30 * 60),
+               "forecast_days": "5", **TZ}, 60 * 60),   # 8 dic. 2026: cada hora (antes 30 min): se pasó el cupo diario de casa
     "horas": ({"hourly": "temperature_2m,weather_code,precipitation,wind_speed_10m,wind_direction_10m,wind_gusts_10m",
                "forecast_days": "3", **TZ}, 60 * 60),
     "semana": ({"daily": "precipitation_sum,temperature_2m_max,temperature_2m_min,snowfall_sum",
