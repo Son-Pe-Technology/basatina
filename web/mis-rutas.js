@@ -65,13 +65,20 @@ const r6=L=>L.map(([a,b])=>[+a.toFixed(6),+b.toFixed(6)]);
 
 /* ---------- pantalla propia (como la ficha de una ruta) ---------- */
 const lista=$('ruLista');if(!lista)return;
-lista.insertAdjacentHTML('afterbegin',`<div class="ruBtns" style="margin-bottom:8px"><button class="btn" id="mrDib">✏️ ${T('Dibuja tu ruta')}</button><button class="btn" id="mrSal">⏺️ ${T('Mis salidas')}</button></div>`);
+// 8 dic. 2026 (Pedro): «Dibuja tu ruta» ocupa todo el ancho; «Mis salidas» se va a Mi diario (pestaña Salidas)
+lista.insertAdjacentHTML('afterbegin',`<button class="btn" id="mrDib" style="width:100%;margin-bottom:8px;padding:12px;font-size:16px">✏️ ${T('Dibuja tu ruta')}</button>`);
 box.insertAdjacentHTML('beforeend','<div id="mrBox" style="display:none"></div>');
-const mr=$('mrBox');let MAP=null,SCROLL=0;
-function abre(html){try{MAP&&MAP.remove&&MAP.remove();}catch(e){}MAP=null;if(mr.style.display==='none')SCROLL=window.scrollY;lista.style.display='none';const f=$('ruFicha');if(f)f.style.display='none';mr.style.display='';mr.innerHTML=`<button class="btn" id="mrVolver" style="margin-bottom:8px">← ${T('Volver a las rutas')}</button>`+html;
+const mr=$('mrBox');let MAP=null,SCROLL=0,HOST='rutas';
+// la misma pantalla (grabar, mis salidas, su ficha) se enseña dentro de NA a Pie o dentro de Mi diario
+const DI=$('t-diario');
+document.head.insertAdjacentHTML('beforeend','<style>#t-diario.mrAbierto #diSeg,#t-diario.mrAbierto #diListV,#t-diario.mrAbierto #diCalV,#t-diario.mrAbierto #diNotV,#t-diario.mrAbierto #diRutV,#t-diario.mrAbierto #diFicha,#t-diario.mrAbierto #diMrCard{display:none!important}</style>');
+function anfitrion(h){HOST=h;if(h==='diario'&&DI){const seg=$('diSeg');if(mr.parentNode!==DI){if(seg)seg.after(mr);else DI.prepend(mr);}}else if(mr.parentNode!==box)box.appendChild(mr);}
+// los botones de Mi diario tienen un estilo muy fuerte (retoques-28nov.js): se esconden desde el propio elemento
+const segVe=v=>{const s=$('diSeg');if(s){if(v)s.style.removeProperty('display');else s.style.setProperty('display','none','important');}};
+function abre(html){if(HOST==='diario'&&DI){DI.classList.add('mrAbierto');segVe(false);}try{MAP&&MAP.remove&&MAP.remove();}catch(e){}MAP=null;if(mr.style.display==='none')SCROLL=window.scrollY;lista.style.display='none';const f=$('ruFicha');if(f)f.style.display='none';mr.style.display='';mr.innerHTML=`<button class="btn" id="mrVolver" style="margin-bottom:8px">← ${(HOST==='diario'?T('Volver'):T('Volver a las rutas'))}</button>`+html;
   $('mrVolver').onclick=cierra;window.scrollTo(0,0);}
 function cierra(){if(GR.on&&!confirm(T('Estás grabando una salida. ¿Salir de todos modos? (la grabación sigue guardada)')))return;
-  try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;lista.style.display='';setTimeout(()=>window.scrollTo(0,SCROLL),20);}
+  try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;lista.style.display='';if(DI)DI.classList.remove('mrAbierto');segVe(true);setTimeout(()=>window.scrollTo(0,SCROLL),20);}
 function mapa(id,dibuja,toca,ini){const M=NavMap(id,dibuja,toca||(()=>{}));if(window.bnFondoChips)setTimeout(()=>bnFondoChips(M,id),0);else if(typeof RU_WMS!=='undefined')M.wms=RU_WMS.topo;
   if(ini&&ini.length>1){let s=90,n=-90,w=180,e=-180;ini.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});setTimeout(()=>M.fit(s,n,w,e),30);}
   return M;}
@@ -234,8 +241,14 @@ async function ficha(id){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if
   $('mr3d').onclick=()=>window.vista3D&&window.vista3D({lin:s.lin,n:s.n,color:s.tipo==='dibujada'?'#ff3d00':'#2196f3'});
   $('mrBorS').onclick=()=>{if(!confirm(T('¿Borrar esta salida?')))return;ls.set('bnaSalidas',ls.get('bnaSalidas',[]).filter(x=>x.id!==id));salidas();};}
 
-$('mrDib').onclick=dibuja;
-$('mrSal').onclick=salidas;
-// si la app se cerró a mitad de una grabación, se avisa al entrar en NA a Pie
-if(GR.L&&GR.L.pts&&GR.L.pts.length){const b=$('mrSal');if(b)b.innerHTML='⏺️ '+T('Mis salidas')+' <b style="color:#d32f2f">●</b>';}
+$('mrDib').onclick=()=>{anfitrion('rutas');dibuja();};
+// ---------- en Mi diario: una tarjeta arriba de «Salidas» ----------
+function tarjetaDiario(){const v=$('diListV');if(!v||$('diMrCard'))return;const n=ls.get('bnaSalidas',[]).length,grab=GR.on||(GR.L&&GR.L.pts&&GR.L.pts.length);
+  v.insertAdjacentHTML('afterbegin',`<div class="card" id="diMrCard" style="display:flex;align-items:center;gap:10px;cursor:pointer"><span style="font-size:26px">⏺️</span><span style="flex:1"><b>${T('Mis salidas con el GPS')}</b><br><small class="note">${grab?'<b style="color:#d32f2f">● '+T('Grabando')+'</b> · ':''}${T('Graba tu recorrido o mira los que has guardado')}${n?' ('+n+')':''}</small></span><span style="color:#3d7031;font-size:20px">›</span></div>`);
+  $('diMrCard').onclick=()=>{anfitrion('diario');SCROLL=window.scrollY;salidas();};}
+tarjetaDiario();
+const _dsa=window.diSegApply;if(typeof _dsa==='function')window.diSegApply=function(){const r=_dsa.apply(this,arguments);try{const c=$('diMrCard');if(c){c.remove();}tarjetaDiario();}catch(e){}return r;};
+// al salir de Mi diario con la pantalla abierta, se cierra (si no está grabando)
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(HOST==='diario'&&t!=='diario'&&mr.style.display!=='none'&&!GR.on){try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;if(DI)DI.classList.remove('mrAbierto');segVe(true);}return _st.apply(this,arguments);};}
+window.bnMisSalidas=()=>{showTab('diario');setTimeout(()=>{anfitrion('diario');salidas();},150);};
 })();

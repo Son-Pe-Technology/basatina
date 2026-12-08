@@ -32,7 +32,16 @@ css.textContent=`
 .bnHm>.bnHmL>button.on{background:rgba(61,112,49,.10);color:#2e5a25}
 .bnHm>.bnHmL>button.on b{display:inline}
 .bnHm>.bnHmL>button+button{margin-top:2px}
-.bnHmOc{display:none!important}`;
+.bnHmOc{display:none!important}
+.bnHmSelB{display:none}
+.ruHm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 8px;margin:4px 0 6px}
+.ruHm .bnHm{margin:0;min-width:0}
+.ruHm .bnHm>.bnHmB{padding:6px 8px 6px 12px;gap:6px}
+.ruHm .bnHm .bnHmT b{font-size:14.5px}
+.ruHm .bnHm .bnHmT small{font-size:11px}
+.ruHm .bnHm .bnHmF{width:26px;height:26px}
+.ruHm .bnHm>.bnHmL{min-width:230px}
+.ruHm .bnHm:nth-child(2n)>.bnHmL{left:auto;right:0}`;
 document.head.appendChild(css);
 const X=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const txt=b=>(b.textContent||'').replace(/\p{Extended_Pictographic}️?‍?\s*/gu,'').trim();
@@ -80,6 +89,27 @@ function gas(){const fb=$('gsFuelBc');if(fb&&!fb.dataset.bnHm){const tl=fb.previ
   const f=em&&em.previousElementSibling&&em.previousElementSibling.classList.contains('bnHm')?em.previousElementSibling:null,s=$('gsFuel');
   if(f)f.style.display=s&&s.value==='rec'?'none':'';}
 
+/* ---------- un <select> como desplegable: por debajo, unos botones escondidos que cambian el select ---------- */
+function hmSel(sel,tit){if(!sel||sel.dataset.bnHmS)return null;sel.dataset.bnHmS='1';
+  const c=document.createElement('div');c.className='bnHmSelB';
+  const pinta=()=>{c.innerHTML=[...sel.options].map(o=>`<button type="button" class="${o.value===sel.value?'on':''}" data-v="${X(o.value)}">${X(o.textContent)}</button>`).join('');
+    c.querySelectorAll('button').forEach(b=>b.onclick=()=>{sel.value=b.dataset.v;sel.dispatchEvent(new Event('change',{bubbles:true}));pinta();});};
+  pinta();sel.addEventListener('change',()=>{if(!c.querySelector('button.on')||c.querySelector('button.on').dataset.v!==sel.value)pinta();});
+  sel.after(c);const f=hm(c,tit,[sel]);return f;}
+
+/* ---------- 🥾 Rutas a pie (8 dic. 2026, Pedro): Tipo, Dureza, Zona, Distancia, Orden y Circular en desplegables, de dos en dos ---------- */
+function rutas(){const g=$('ruG'),F=document.querySelector('#ruLista .ruFil');if(!g||!F||F.dataset.bnHm)return;F.dataset.bnHm='1';
+  const box=document.createElement('div');box.className='ruHm';F.before(box);
+  const pon=f=>{if(f)box.appendChild(f);};
+  pon(hm(g,'Tipo'));pon(hmSel($('ruD'),'Dureza'));pon(hmSel($('ruZ'),'Zona'));pon(hmSel($('ruK'),'Distancia'));pon(hmSel($('ruO'),'Ordenar'));
+  // «Solo circulares»: un botón que se enciende y se apaga
+  const c=$('ruC');if(c){const b=document.createElement('div');b.className='bnHm ruCirc';
+    b.innerHTML=`<button class="bnHmB" type="button"><span class="bnHmT"><small>${trT('Forma')}</small><b></b></span><span class="bnHmF" aria-hidden="true">⟳</span></button>`;
+    const p=()=>{b.querySelector('b').textContent=trT(c.checked?'Solo circulares':'Todas');b.classList.toggle('on',c.checked);};
+    b.querySelector('button').onclick=()=>{c.checked=!c.checked;c.dispatchEvent(new Event('change',{bubbles:true}));p();};p();box.appendChild(b);}
+  F.style.setProperty('display','none','important');}
+function trT(t){return typeof window.trT==='function'?window.trT(t):t;}
+
 /* ---------- las demás listas de botones largas (bcChips) ---------- */
 const NOM={coZBc:'Zona',coEBc:'Cocina',doZBc:'Zona',paTBc:'Tipo',paZBc:'Zona',gsFuelBc:'Combustible'};
 function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.bnHm||b.id==='biGBc'||b.id==='biZBc'||b.id==='gsFuelBc')return;
@@ -87,9 +117,9 @@ function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.
   const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;
   hm(b,NOM[b.id]||(tl?tl.textContent:'Filtro'),[tl]);});}
 
-function repasa(){try{flora();}catch(e){}try{gas();}catch(e){}try{otras();}catch(e){}}
+function repasa(){try{rutas();}catch(e){}try{flora();}catch(e){}try{gas();}catch(e){}try{otras();}catch(e){}}
 let tm=0;const pide=()=>{clearTimeout(tm);tm=setTimeout(repasa,60);};
-['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio','t-gas'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
+['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio','t-gas','t-monte'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);setTimeout(repasa,350);setTimeout(repasa,1200);return r;};}
 repasa();
 // el «atrás» del móvil primero cierra la lista abierta

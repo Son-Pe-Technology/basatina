@@ -73,7 +73,7 @@ setInterval(()=>filas.forEach(f=>{if(!f.fila.offsetParent)return;f.cs.forEach(pi
 
 /* ---------- dónde se usa ---------- */
 // 🥾 NA a Pie (rutas-ui.js): sin emojis en las categorías y filtros en chips
-(function(){const F=document.querySelector('#ruLista .ruFil');if(!F)return;
+(function(){const F=document.querySelector('#ruLista .ruFil');if(!F||true)return;   // 8 dic. 2026: ahora en desplegables (filtros-hamburguesa.js)
   document.querySelectorAll('#ruG button').forEach(b=>{b.textContent=limpio(b.textContent);});
   const q=$('ruQ');if(q)q.placeholder=limpio(q.placeholder);
   msChips(F,[{el:$('ruZ'),nombre:'Zona'},{el:$('ruD'),nombre:'Dificultad'},{el:$('ruK'),nombre:'Distancia'},{el:$('ruC'),nombre:'Circular',tipo:'check'}],
