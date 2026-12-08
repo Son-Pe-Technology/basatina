@@ -56,6 +56,11 @@ const st=document.createElement('style');st.textContent=`
 .stBtns button{border:1.5px solid #d6e2d1;background:#fff;color:#2f4a2a;border-radius:12px;padding:9px 8px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:42px}
 .stBtns button.on{background:#3d7031;border-color:#3d7031;color:#fff}
 .stBtns button:disabled{opacity:.5}
+/* 8 dic. 2026 (Pedro): los botones de opciones (Color real / Infrarrojo…, Navarra / Zona norte…) más pequeños y en una sola fila */
+html body .stBtns.stBtns{display:flex!important;flex-wrap:nowrap!important;gap:5px!important;margin:8px 0!important;padding:4px!important;border:0!important;background:rgba(61,112,49,.07)!important;border-radius:14px!important;box-shadow:none!important}
+html body .stBtns.stBtns>button{flex:1 1 0!important;min-width:0!important;min-height:34px!important;padding:6px 4px!important;font-size:13px!important;line-height:1.15!important;border-radius:10px!important;border:0!important;background:transparent!important;color:#2f4a2a!important;white-space:normal!important;max-width:none!important}
+html body .stBtns.stBtns>button.on{background:#3d7031!important;color:#fff!important;box-shadow:0 1px 4px rgba(29,45,35,.25)!important}
+html body .stBtns.stBtns>button:only-child{background:#fff!important;border:1.5px solid #d6e2d1!important}
 .stMapa{position:relative;border-radius:14px;overflow:hidden;background:#0d1621;margin-top:6px}
 .stMapa canvas{display:block;width:100%;touch-action:pan-y}
 .stMapa .stHora{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700;border-radius:8px;padding:4px 8px;pointer-events:none}
