@@ -1,0 +1,126 @@
+/* =====================================================================
+   🛩️ NAVARRA ANTES Y AHORA (8 dic. 2026, lo pidió Pedro)
+   Las fotos aéreas antiguas de toda Navarra (IDENA, Gobierno de Navarra) al lado de las de ahora:
+   dos mapas, uno encima del otro, y una raya que se arrastra con el dedo para ver «antes» a un lado y «ahora» al otro.
+   · Pantalla «antes», en la carpeta «Historia» del menú (menu6.js).
+   · Fotos: servicio de mapas (WMS) de IDENA, capas ortofoto_* (1927-1934 … 2025), pedidas en EPSG:3857 por trozos
+     de 256 puntos, que es lo que usa MapLibre. Lo comprobó tools/wms_info.py el 8 dic. 2026 (rama prueba-ortos-idena).
+   · Ojo: algunos vuelos antiguos (1982) no cubren toda Navarra: si sale gris, es que ese año no hay foto de esa zona.
+   Licencia de las fotos: © Gobierno de Navarra · IDENA (CC BY 4.0).
+   ===================================================================== */
+(function(){
+if(typeof svSec!=='function')return;
+const $=id=>document.getElementById(id);
+const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const WMS='https://idena.navarra.es/ogc/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg&LAYERS=';
+// [capa de IDENA, nombre corto, explicación]
+const ANOS=[
+ ['ortofoto_2500_1929','1927–1934','Los primeros vuelos sobre Navarra, en blanco y negro'],
+ ['ortofoto_10000_1945','1945–1946','Vuelo americano «serie A», en blanco y negro'],
+ ['ortofoto_10000_1957','1956–1957','El «vuelo americano», en blanco y negro'],
+ ['ortofoto_5000_1966','1966–1971','Blanco y negro'],
+ ['ortofoto_5000_1982_1984','1982–1984','Blanco y negro (no cubre toda Navarra)'],
+ ['ortofoto_5000_1992_1996','1992–1996','Blanco y negro'],
+ ['ortofoto_5000_98_00','1998–2000','Las primeras en color'],
+ ['ortofoto_5000_2008','2008','Color'],
+ ['ortofoto_5000_2014','2014','Color'],
+ ['ortofoto_5000_2025','2025','La más reciente'],
+];
+const ANTES0='ortofoto_10000_1957',AHORA0='ortofoto_5000_2025';
+const NAV=[[-2.6,41.85],[-0.65,43.35]];
+let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false;
+
+const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Navarra antes y ahora</b>
+  <div class="note" style="margin-top:4px;line-height:1.5">Las fotos aéreas antiguas de Navarra junto a las de hoy. Arrastra la raya del medio para ver cómo ha cambiado tu pueblo: casas, caminos, campos y montes.</div></div>
+  <div class="card aaCtl">
+   <input class="town" id="aaQ" list="aaL" placeholder="Buscar un pueblo" style="width:100%;box-sizing:border-box">
+   <datalist id="aaL"></datalist>
+   <div class="aaFila"><button class="btn" id="aaYo">Mi ubicación</button></div>
+   <div class="aaAnos"><label>Antes<select id="aaA"></select></label><label>Ahora<select id="aaB"></select></label></div>
+  </div>
+  <div class="aaMapa" id="aaBox"><div id="aaM1" class="aaM"></div><div id="aaM2" class="aaM"></div>
+   <div class="aaRaya" id="aaRaya"><span></span></div>
+   <div class="aaEt aaEtA" id="aaEtA"></div><div class="aaEt aaEtB" id="aaEtB"></div>
+   <div class="aaAviso" id="aaAviso" style="display:none"></div></div>
+  <div class="note aaNota" id="aaNota"></div>
+  <div class="note aaPie">Fotos aéreas: © Gobierno de Navarra · IDENA (CC BY 4.0). Las más antiguas son «pseudo‑ortofotos»: pueden estar un poco desplazadas.</div>`);
+try{Object.assign(TITLES,{antes:'Navarra antes y ahora'});}catch(e){}
+const st=document.createElement('style');st.textContent=`
+#t-antes .aaCtl .town{margin:0}
+#t-antes .aaFila{display:flex;gap:8px;margin-top:8px}#t-antes .aaFila .btn{flex:1}
+#t-antes .aaAnos{display:flex;gap:8px;margin-top:8px}
+#t-antes .aaAnos label{flex:1;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:800;color:#4a5a48;letter-spacing:.04em;text-transform:uppercase}
+#t-antes .aaAnos select{font-size:15px;padding:8px;border-radius:10px;border:1px solid #d5dfd0;background:#fff;text-transform:none;letter-spacing:0;font-weight:600;color:#1e2a1c}
+#t-antes .aaMapa{position:relative;height:62vh;min-height:340px;margin:0 6px 8px;border-radius:18px;overflow:hidden;background:#d9ddd6;touch-action:none}
+#t-antes .aaM{position:absolute;inset:0}
+#t-antes #aaM2{clip-path:inset(0 0 0 50%)}
+#t-antes .aaRaya{position:absolute;top:0;bottom:0;left:50%;width:44px;margin-left:-22px;z-index:5;cursor:ew-resize;touch-action:none}
+#t-antes .aaRaya:before{content:'';position:absolute;top:0;bottom:0;left:21px;width:3px;background:#fff;box-shadow:0 0 6px rgba(0,0,0,.45)}
+#t-antes .aaRaya span{position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+#t-antes .aaRaya span:before,#t-antes .aaRaya span:after{content:'';position:absolute;top:13px;border:7px solid transparent}
+#t-antes .aaRaya span:before{left:3px;border-right-color:#2e6b34}#t-antes .aaRaya span:after{right:3px;border-left-color:#2e6b34}
+#t-antes .aaEt{position:absolute;top:10px;z-index:4;padding:5px 10px;border-radius:99px;background:rgba(20,30,20,.72);color:#fff;font-size:13px;font-weight:800;pointer-events:none}
+#t-antes .aaEtA{left:10px}#t-antes .aaEtB{right:10px}
+#t-antes .aaAviso{position:absolute;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;background:#eef2ec;color:#3a4a38}
+#t-antes .aaNota{margin:0 10px 6px}#t-antes .aaPie{margin:0 10px 14px;font-size:12px}`;
+document.head.appendChild(st);
+
+function opciones(){const o=(sel)=>ANOS.map(([k,n])=>`<option value="${k}"${k===sel?' selected':''}>${X(n)}</option>`).join('');
+  $('aaA').innerHTML=o(ANT);$('aaB').innerHTML=o(AHO);}
+opciones();
+function etiquetas(){const n=k=>(ANOS.find(a=>a[0]===k)||['',k,''])[1],d=k=>(ANOS.find(a=>a[0]===k)||['','',''])[2];
+  $('aaEtA').textContent=n(ANT);$('aaEtB').textContent=n(AHO);
+  $('aaNota').textContent=`Izquierda: ${n(ANT)} (${d(ANT).toLowerCase()}). Derecha: ${n(AHO)}.`;}
+
+function carga(src,css){return new Promise((ok,ko)=>{const e=document.createElement(css?'link':'script');if(css){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
+const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
+const estilo=capa=>({version:8,sources:{f:{type:'raster',tiles:[WMS+capa],tileSize:256,minzoom:8,maxzoom:19,attribution:'© Gobierno de Navarra · IDENA'}},
+  layers:[{id:'fondo',type:'background',paint:{'background-color':'#d9ddd6'}},{id:'f',type:'raster',source:'f'}]});
+function cambia(m,capa){if(!m)return;const s=m.getSource('f');if(s&&s.setTiles)s.setTiles([WMS+capa]);else m.setStyle(estilo(capa));}
+
+async function arranca(){if(listo){A&&A.resize();B&&B.resize();return;}
+  const av=$('aaAviso');
+  if(!webgl()){av.style.display='';av.textContent='Este móvil no puede enseñar este mapa (le falta el 3D del navegador).';return;}
+  av.style.display='';av.textContent='Cargando las fotos…';
+  try{if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}}catch(e){}
+  if(!window.maplibregl){av.textContent='No se ha podido cargar el mapa. Prueba otra vez con cobertura.';return;}
+  listo=true;av.style.display='none';
+  const yo=(typeof MYPOS!=='undefined'&&MYPOS&&MYPOS.la)?MYPOS:null,c0=yo?[yo.lo,yo.la]:[-1.6432,42.8125],z0=yo?16:15;
+  const op=(id,capa)=>({container:id,style:estilo(capa),center:c0,zoom:z0,minZoom:9,maxZoom:18.5,maxBounds:[[-3.2,41.5],[0,43.7]],
+    attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,fadeDuration:0});
+  A=new maplibregl.Map(op('aaM1',ANT));B=new maplibregl.Map(op('aaM2',AHO));
+  [A,B].forEach(m=>{try{m.touchZoomRotate.disableRotation();}catch(e){}});
+  // los dos mapas se mueven juntos
+  let mueve=false;const sync=(de,a)=>()=>{if(mueve)return;mueve=true;a.jumpTo({center:de.getCenter(),zoom:de.getZoom()});mueve=false;};
+  A.on('move',sync(A,B));B.on('move',sync(B,A));
+  raya();etiquetas();
+  // si ya se sabe dónde está el móvil, a su sitio
+  if(!yo&&typeof myPos==='function')myPos().then(p=>{if(p&&p.la)A.jumpTo({center:[p.lo,p.la],zoom:16});}).catch(()=>{});}
+
+function pon(p){POS=Math.max(0,Math.min(100,p));$('aaRaya').style.left=POS+'%';$('aaM2').style.clipPath=`inset(0 0 0 ${POS}%)`;}
+function raya(){const r=$('aaRaya'),box=$('aaBox');let on=false;
+  const mv=e=>{if(!on)return;const b=box.getBoundingClientRect();pon((e.clientX-b.left)/b.width*100);e.preventDefault();};
+  r.addEventListener('pointerdown',e=>{on=true;r.setPointerCapture(e.pointerId);e.preventDefault();e.stopPropagation();});
+  r.addEventListener('pointermove',mv);
+  const fin=()=>{on=false;};r.addEventListener('pointerup',fin);r.addEventListener('pointercancel',fin);
+  pon(POS);}
+
+$('aaA').onchange=e=>{ANT=e.target.value;cambia(A,ANT);etiquetas();};
+$('aaB').onchange=e=>{AHO=e.target.value;cambia(B,AHO);etiquetas();};
+$('aaYo').onclick=()=>{const b=$('aaYo');b.disabled=true;b.textContent='Buscando…';
+  const vale=p=>{b.disabled=false;b.textContent='Mi ubicación';if(p&&A)A.flyTo({center:[p.lo,p.la],zoom:16.5,duration:900});};
+  if(typeof myPos==='function')myPos().then(vale).catch(()=>{vale(null);if(typeof toast==='function')toast('No se ha podido saber dónde estás');});
+  else navigator.geolocation.getCurrentPosition(p=>vale({la:p.coords.latitude,lo:p.coords.longitude}),()=>vale(null),{enableHighAccuracy:true,timeout:10000});};
+
+// buscador de pueblos (pueblos.js: nomenclátor de IDENA)
+function pueblos(){const P=window.PUEBLOS;if(!P||!P.pueblos)return [];return P.pueblos;}
+function rellena(){const L=pueblos();if(!L.length)return;$('aaL').innerHTML=L.map(p=>`<option value="${X(p.n)}">`).join('');}
+const sinT=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+$('aaQ').addEventListener('change',()=>{const q=sinT($('aaQ').value).trim();if(!q)return;const L=pueblos();
+  const p=L.find(x=>sinT(x.n)===q)||L.find(x=>sinT(x.n).startsWith(q))||L.find(x=>sinT(x.n).includes(q));
+  if(p&&A){A.flyTo({center:[p.pt[1],p.pt[0]],zoom:16,duration:900});$('aaQ').blur();}
+  else if(typeof toast==='function')toast('No encuentro ese pueblo');});
+
+function abre(){if(typeof svLoad==='function')svLoad('pueblos.js','PUEBLOS',rellena);else rellena();setTimeout(arranca,60);}
+if(window.svHook)svHook('antes',abre);
+})();
