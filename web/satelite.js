@@ -308,11 +308,13 @@ function epPinta(){
    <div class="stNota" id="stEpT">Foto del ${E(fechaL(f))}, a las ${E(hhmm(f))} (hora de aquí). Es la que mejor deja ver Europa y la península.</div>
    <div class="stBtns"><button id="stEpA">Ver girar la Tierra ese día</button></div>
    <div class="stNota" style="font-size:12px">Gasta unos ${Math.round(L.length*0.26*10)/10} MB de datos: son ${L.length} fotos grandes.</div>`;
-  $('stEpA').onclick=async()=>{const b=$('stEpA');if(EP.anim){clearInterval(EP.anim);EP.anim=0;b.textContent='Ver girar la Tierra ese día';b.classList.remove('on');return;}
+  $('stEpA').onclick=async()=>{const b=$('stEpA');if(EP.anim){clearInterval(EP.anim);EP.anim=0;b.textContent='Ver girar la Tierra ese día';b.classList.remove('on');
+      // 8 dic. 2026, Pedro: al parar, volver a la foto de Europa y la península (antes se quedaba en la última que había salido)
+      const I=$('stEpI');if(I)I.src=epUrl(best);const T=$('stEpT');if(T)T.textContent=`Foto del ${fechaL(f)}, a las ${hhmm(f)} (hora de aquí). Es la que mejor deja ver Europa y la península.`;return;}
     b.textContent='Cargando las fotos…';b.disabled=true;
     const ims=(await Promise.all(L.map(x=>cargaImg(epUrl(x)).then(im=>im&&{im,x})))).filter(Boolean);b.disabled=false;
     if(ims.length<2){b.textContent='No se han podido cargar';return;}
-    b.textContent='Parar';b.classList.add('on');let i=0;
+    b.textContent='Parar';b.classList.add('on');let i=Math.max(0,ims.findIndex(o=>o.x===best));   // empieza por la de la península
     EP.anim=setInterval(()=>{const I=$('stEpI');if(!I||!I.isConnected){clearInterval(EP.anim);EP.anim=0;return;}const o=ims[i%ims.length];I.src=o.im.src;
       $('stEpT').textContent=`${hhmm(epFecha(o.x))} (hora de aquí) · ${i%ims.length+1} de ${ims.length}`;i++;},700);};}
 
