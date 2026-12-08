@@ -70,7 +70,7 @@ function hm(src,tit,extra,fuera){if(!src||src.dataset.bnHm)return null;src.datas
     L.querySelectorAll('[data-k]').forEach(x=>x.onclick=e=>{e.stopPropagation();cerrar();const b=B[+x.dataset.k];if(b)b.click();setTimeout(pinta,0);});};
   pinta();new MutationObserver(()=>{oculta();sig='';pinta();}).observe(src,{childList:true,subtree:true,attributes:true,attributeFilter:['class','style']});
   f._pinta=pinta;return f;}
-window.bnHmFiltro=hm;
+window.bnHmFiltro=hm;window.bnHmSel=(s,t)=>hmSel(s,t);
 
 /* ---------- 🦋 Flora y fauna ---------- */
 function flora(){const sec=$('t-biodiversidad');if(!sec)return;
@@ -95,6 +95,7 @@ function hmSel(sel,tit){if(!sel||sel.dataset.bnHmS)return null;sel.dataset.bnHmS
   const pinta=()=>{c.innerHTML=[...sel.options].map(o=>`<button type="button" class="${o.value===sel.value?'on':''}" data-v="${X(o.value)}">${X(o.textContent)}</button>`).join('');
     c.querySelectorAll('button').forEach(b=>b.onclick=()=>{sel.value=b.dataset.v;sel.dispatchEvent(new Event('change',{bubbles:true}));pinta();});};
   pinta();sel.addEventListener('change',()=>{if(!c.querySelector('button.on')||c.querySelector('button.on').dataset.v!==sel.value)pinta();});
+  new MutationObserver(pinta).observe(sel,{childList:true});   // las opciones que llegan después (p. ej. las cadenas de supermercados)
   sel.after(c);const f=hm(c,tit,[sel]);return f;}
 
 /* ---------- 🥾 Rutas a pie (8 dic. 2026, Pedro): Tipo, Dureza, Zona, Distancia, Orden y Circular en desplegables, de dos en dos ---------- */
