@@ -1,5 +1,5 @@
 {
- "version": 894,
+ "version": 895,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -46,7 +46,7 @@
   "eu.js": "8e229a636cb951e1bd9586b969d6e0270e38e9a6",
   "filas-botones.js": "ef77c16c3d44fd2d137ae5d4ce27ab03fb422dd3",
   "filtros-chips.js": "7201570651658f6532fc247b9543d31b97bd9444",
-  "filtros-hamburguesa.js": "07a99c1a7ca75c79de78a77cc2786e4214c86e95",
+  "filtros-hamburguesa.js": "de764cf64929cc5896c229a41ff383b44944c70d",
   "filtros-qhacer.js": "650f8e4396f3e40d8fcdd1a27e51c2c1ca308030",
   "flood.png": "6d4fa0d5fbc339db9a3c4ffe14e433dc989066fc",
   "flood2.png": "712a7b22803bcae9b052cece1bdbe3c4ccae177e",
@@ -251,7 +251,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "fd0b99eecc9a9bc51c6640be1b8e3dcc19c4d28f",
   "idiomas.js": "b322386b25c3a2259761c2d63c74918a5805360d",
-  "index.html": "b0d15031f772be98a637955df79c9b0ed74d97a5",
+  "index.html": "e8037cc7401fcbadbc38d53da93dd9db05e01df5",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
