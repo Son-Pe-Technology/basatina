@@ -39,13 +39,14 @@ ANCHO_NAVARRA = 1200          # puntos de ancho de la imagen de Navarra (~130 m 
 DIAS_MOSAICO = 20             # días hacia atrás para buscar lo más limpio de nubes
 DIAS_EMBALSE = 15
 
+# 8 dic. 2026: Eugi, Alloz y Mairaga recolocados con las coordenadas de sus presas (inventario del MITECO)
 # Embalses: id, nombre, recuadro (sur, oeste, norte, este). Si un recuadro no cuadra, se cambia aquí.
 EMB = [
     ["itoiz", "Itoiz", [42.78, -1.42, 42.90, -1.28]],
     ["yesa", "Yesa", [42.58, -1.21, 42.67, -0.98]],
-    ["eugi", "Eugi", [42.955, -1.525, 43.00, -1.475]],
-    ["alloz", "Alloz", [42.69, -1.96, 42.74, -1.89]],
-    ["mairaga", "Mairaga", [42.61, -1.56, 42.645, -1.51]],
+    ["eugi", "Eugi", [42.96, -1.545, 43.00, -1.49]],
+    ["alloz", "Alloz", [42.695, -2.005, 42.765, -1.925]],
+    ["mairaga", "Mairaga", [42.625, -1.607, 42.652, -1.567]],
 ]
 
 OUT = "pub"
