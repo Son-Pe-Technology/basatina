@@ -55,7 +55,8 @@ getJSON=async function(u){
   // más cercano (a menos de unos 25 km) y su «ahora». Así no se queda la tarjeta sin grados.
   try{if(typeof u==='string'&&u.startsWith('https://api.open-meteo.com/v1/forecast?')){
       const q=new URLSearchParams(u.split('?')[1]),la=+(q.get('latitude')||'NaN'),lo=+(q.get('longitude')||'NaN');
-      if(isFinite(la)&&isFinite(lo)&&!String(q.get('latitude')).includes(',')){
+      // solo si pide «ahora» (y, como mucho, máximas y mínimas del día): las pantallas con horas o minutos necesitan más
+      if(isFinite(la)&&isFinite(lo)&&!String(q.get('latitude')).includes(',')&&q.has('current')&&!q.has('hourly')&&!q.has('minutely_15')&&!q.has('past_days')){
         const j=await archivo();const e=j&&Object.entries(j.por||{}).find(([k])=>k.includes('current='));
         if(e&&Array.isArray(e[1].r)&&Date.now()/1000-e[1].gen<6*3600){let bi=-1,bd=1e9;
           j.pts.forEach((p,i)=>{const d=(p[0]-la)**2+((p[1]-lo)*.73)**2;if(d<bd){bd=d;bi=i;}});
