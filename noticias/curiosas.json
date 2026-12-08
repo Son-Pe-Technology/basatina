@@ -1,14 +1,7 @@
 {
-"t": "2026-12-08T17:25Z",
-"turno": "2026-12-08-t",
+"t": "2026-12-08T18:44Z",
+"turno": "2026-12-08-n",
 "dest": [
-{
-"k": "2026-12-03-m",
-"t": "Se reunieron más de 13.000 músicos en Caracas para hacer historia y romper récord Guinness de la banda más grande (+fotos y video)",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2liQzZvRTBnVlZrNGlsOFJtQjRQWG1xcFVhTGxYdmQwSTNSeEdWOTlpMGVwZDQtQXhaOUZsRDA2dUNFSjd1bGpWRERMX1FqMFVNZ3NSeU1CVG9MRnhJQW5JSjlUbWVkb21ia21GaUlfdk5WRm4zemRyNWpGZUp3MzhPWGludUhuS1JzQ3loeG5GWWF2WXRwQUNTSzlDZzRZdG9RS2czOWJlUHhsbEljSm5yWjlxYjZTc1gxN0Rpa3UyS2FhVUJFV0Z3?oc=5",
-"f": "Alnavío",
-"d": "2026-11-30T12:52Z"
-},
 {
 "k": "2026-12-03-t",
 "t": "Un granjero busca voluntarios para trabajar en su finca de olivar de la Alpujarra en Granada a cambio de alojamiento y comida",
@@ -85,22 +78,36 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0lKUXZvRTdjNDN0UUFjb0xpS0V3R1hnNWNKNnRsd0VjWEFVYW15bkF6Q3k1NHQ0RDcyMVgxZndNV2trVjBLMHVaWU8wZWNIeGJURUlrRFR1MHd0dXZGT0ZrWXIwQTNVQW0yREZaZ1V0MUJ1bThzVXhWN2pUMkZjeWM4cnRKZGZkSFdvMElTNE1MMWc0bEhn?oc=5",
 "f": "Hogarmania",
 "d": "2026-12-08T17:06Z"
+},
+{
+"k": "2026-12-08-n",
+"t": "'El Sol de La Graciosa' brillará en la ONU",
+"u": "https://cadenaser.com/canarias/2026/12/08/el-sol-de-la-graciosa-brillara-en-la-onu-ser-lanzarote/",
+"f": "Cadena SER",
+"d": "2026-12-08T18:24Z"
 }
 ],
 "items": [
-{
-"t": "Salou se prepara para la Navidad con un Tió gigante que aspira a un récord Guinness",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcjlvdmk2NkZjM1FmdFM3OVJjQjh2ZGdYUndUa2ZXWVU3UmpmNkdHN0h1dzVJUGFjQWhnWXBjcE9MOXN2VWRlaUhEcHp6VW5WOTc1Y0dwbjh1aW9leEJsUVYtdFRoNUJ0MllsVW9RY01HaURIMXNWQVh3cjk4MWRGVjZfY01YRXZZMDEwSmxMc2NCU2hvX2k5UGx2bEh3aXBTRzVLWHFRQVBQSXRVZTJSakFieUpuTktDOXpqYnVCU2pJV0lMNkItQURiYlFoaFB0c19WbWpvS1VlZGd5M0R0TURtYWMyOER6ZFNSNtIB8gFBVV95cUxPY19pLVhTajV6b2p5V2Nkd0c4WU5lNXVtdWo1dzBCeEZEVW9pdnZab3U4M2gzSElZMTM3TzhXNlcxNlp6RUl2Y1p3bjEyUl8yNlMyM2FNalVScGZ3UUZSdlN1NGNyR3pPXzE0UTU5dk8yenpubFpabmprX1ZDUXEyUS02NGl3ejNabjJqVDhVRFpnUk5rVWhob3kxX3BTMHh1V2ttNXdHcVlDcTYwUl9qLWluel9VaF9qU2hBdTBFX2xFMmI5aFFHV1FtSDl4SS1hWkFjb3dKVUlEZWFWLXZDQUMyLVFvcHJkbkdlMFhlQWJTUQ?oc=5",
-"f": "COPE",
-"d": "2026-12-07T18:37Z",
-"p": 6
-},
 {
 "t": "Carmen Machi cuenta en 'La Revuelta' la surrealista anécdota que vivió con Robert De Niro en Madrid",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
 "f": "La Opinión de Zamora",
 "d": "2026-12-07T19:08Z",
 "p": 5
+},
+{
+"t": "Salou se prepara para la Navidad con un Tió gigante que aspira a un récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcjlvdmk2NkZjM1FmdFM3OVJjQjh2ZGdYUndUa2ZXWVU3UmpmNkdHN0h1dzVJUGFjQWhnWXBjcE9MOXN2VWRlaUhEcHp6VW5WOTc1Y0dwbjh1aW9leEJsUVYtdFRoNUJ0MllsVW9RY01HaURIMXNWQVh3cjk4MWRGVjZfY01YRXZZMDEwSmxMc2NCU2hvX2k5UGx2bEh3aXBTRzVLWHFRQVBQSXRVZTJSakFieUpuTktDOXpqYnVCU2pJV0lMNkItQURiYlFoaFB0c19WbWpvS1VlZGd5M0R0TURtYWMyOER6ZFNSNtIB8gFBVV95cUxPY19pLVhTajV6b2p5V2Nkd0c4WU5lNXVtdWo1dzBCeEZEVW9pdnZab3U4M2gzSElZMTM3TzhXNlcxNlp6RUl2Y1p3bjEyUl8yNlMyM2FNalVScGZ3UUZSdlN1NGNyR3pPXzE0UTU5dk8yenpubFpabmprX1ZDUXEyUS02NGl3ejNabjJqVDhVRFpnUk5rVWhob3kxX3BTMHh1V2ttNXdHcVlDcTYwUl9qLWluel9VaF9qU2hBdTBFX2xFMmI5aFFHV1FtSDl4SS1hWkFjb3dKVUlEZWFWLXZDQUMyLVFvcHJkbkdlMFhlQWJTUQ?oc=5",
+"f": "COPE",
+"d": "2026-12-07T18:37Z",
+"p": 5
+},
+{
+"t": "'El Sol de La Graciosa' brillará en la ONU",
+"u": "https://cadenaser.com/canarias/2026/12/08/el-sol-de-la-graciosa-brillara-en-la-onu-ser-lanzarote/",
+"f": "Cadena SER",
+"d": "2026-12-08T18:24Z",
+"p": 3
 },
 {
 "t": "La curiosa razón por la que los marineros vascos llevaban tanta sidra en sus barcos",
@@ -128,13 +135,6 @@
 "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNd0tqWUhMdFpOVnFlSmJFaXQxcWNnRGktME5iOHFNTTV4dW9uaWIxMDZqdXBxZUFtSkVsTWFpbWVuT2pXY2lFZk4xdnlaOXBrZjhzSnh5eWhkM2dva1JDSldtRk5GWXp1T092ODF5VGh6aElmcmNLcVpOMUdxYUczdDNGbXFoT2RpVm9lb2ZfSjBhaWtFZ0xwX2d1SDRVcy1fVk1uUThJRVVhdFFLTHFBbVhCZ29jMnJiREVxcGlQbW1WZzJQbk5FMXRXNWxwV0tKbExpZERJNkRPbTY4S2FXdFRSTFNvU29ScGY2VER1ZWtoanNjbDVCUEVTSTlIVkxJQnhMNDN6bFhBMHhUWWZjVWFRWdIBrwJBVV95cUxNdVVHNlVQUWs5UWJwVjBISUQzYl9yWkgtMEkzYkdfd25CTkJITkZaRHBhdnBoOUlIcHJsTnpDeEFGNzdseTBkSlN1QkpKLW55aWVfeTdUVXlMV1Y5Vnl2YW40TEpIeWpUbll5cDl5bVdfV19oNnRrLVRhdTBINURFbXYxZ1luUVBFQUczb0dJM1FDbUdzTUxUek83OElCUnRjcXJrSktGTl9zLVlTNkRHemJPWXhUM3BxQTZodjNZeHNDM1oySHVaR1A3YVRXdklENGVPMEY3bVRYWWNZSmFBZWZ6b05vb0FmcW9XVS1YTndtVkwtMHlnMnJwUThpTjE3aW9sTFhYNThUSVRmZlItMHFJSVBrSmV6Uktad1FMV3Qya0kzSXNfSU9xQ2FSNlU?oc=5",
 "f": "La Voz de Asturias",
 "d": "2026-12-08T13:09Z",
-"p": 3
-},
-{
-"t": "Miniserie surrealista casi perfecta: un aspirante a James Bond y una nominación al Globo de Oro",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREdiNEotV1kwUDMwdlJyTXg3cjkzczYtbi1idThSRHl4QXJ4R3VicXpFY3lVNm1GYmFwYWRSZy1TSm9sVEt5eG1MUDhKVXNqNGhzQy14VVVHUzdDalYtYVlVRkItRVFBc3podllRUl9QQTNXY3oyWGpvOXNkUFZvR2l2WG5EckstZk51Qm1ieGdBQldmMkZNR3NoeGluWS1GV2Y3NEo3VHpCSU10c3RKcHoySTdTeXBLNHRSZ2YtMUdUeHJXRm10N3N5OUljS045VkE?oc=5",
-"f": "Noticias de Almería y provincia",
-"d": "2026-12-08T12:03Z",
 "p": 3
 },
 {
