@@ -1,5 +1,5 @@
 {
- "version": 889,
+ "version": 890,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -247,11 +247,11 @@
   "fotos-propias.js": "90281991d0c783b0c16ddb9f3c5ad2a8559a577d",
   "fotos-secciones.js": "ff614690bd570115ec35487153c9eb41bf016602",
   "fotosjuego.js": "32f8d49639af316606643a773157ed3d2f0cb030",
-  "gps.js": "a1b7d5bfef68a4f44cc2f0fac1a1e10f5c8f5b52",
+  "gps.js": "33492f5756071048bb6e5eb6f65a84b4f1d53ca2",
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "fd0b99eecc9a9bc51c6640be1b8e3dcc19c4d28f",
   "idiomas.js": "b322386b25c3a2259761c2d63c74918a5805360d",
-  "index.html": "0498080a2f0d1d8c5901388887ae78e27107e8ec",
+  "index.html": "b3ec0c274cf0245300e89c5ac341b040541a2f26",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
@@ -329,6 +329,7 @@
   "rios-plus.js": "80278591f6fcb6b6fd60295cb8441d2081684d30",
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
+  "ruta-trabajo.js": "c74d8455564504e0af13e3c1000223f91bbfe409",
   "rutas-ui.js": "3a5b4f9ef421bee3a68eab8b245b3b889e878f88",
   "rutas.js": "8855cfd98a728a2bded611f14ef249f4bdb4b885",
   "satelite.js": "7bd919f3c39dcd33c45ca3a1e64b07dd7e712d14",
