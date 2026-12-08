@@ -30,7 +30,7 @@ const EPIC='https://epic.gsfc.nasa.gov/';
 const TZN='Europe/Madrid';
 
 /* vistas: [clave, nombre, sur, oeste, norte, este] */
-const VISTAS=[['nav','Navarra',41.75,-2.85,43.58,-0.40],['norte','Norte de España',40.9,-5.6,44.4,1.7],['pen','Península',35.6,-10.2,44.6,4.4]];
+const VISTAS=[['nav','Navarra',41.75,-2.85,43.58,-0.40],['norte','Zona norte',40.9,-5.6,44.4,1.7],['pen','Península',35.6,-10.2,44.6,4.4]];
 const CIU=[
  ['Pamplona',42.818,-1.644,'nav norte pen'],['Tudela',42.063,-1.606,'nav'],['Estella',42.671,-2.032,'nav'],['Tafalla',42.527,-1.674,'nav'],
  ['Sangüesa',42.575,-1.283,'nav'],['Elizondo',43.143,-1.516,'nav'],['Altsasu',42.897,-2.169,'nav'],
