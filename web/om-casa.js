@@ -48,5 +48,20 @@ getJSON=async function(u){
         if(b&&n>=3){const ruta=m[2]==='flood'?'flood':(q.has('current')?'ahora':'forecast');
           const x=await _gj.call(this,b+'/radar/om/'+ruta+'?'+m[3],0);if(x&&!x.error)return x;}}}
   }catch(e){}
-  return _gj.apply(this,arguments);};
+  const x=await _gj.apply(this,arguments);
+  if(x)return x;
+  // 🆘 3) Plan B (8 dic. 2026): si Open‑Meteo no contesta (por ejemplo, «límite diario superado» en la conexión de casa),
+  // el tiempo de UN punto (la tarjeta del Inicio, la cabecera…) se saca del archivo de los 29 pueblos del HP: el pueblo
+  // más cercano (a menos de unos 25 km) y su «ahora». Así no se queda la tarjeta sin grados.
+  try{if(typeof u==='string'&&u.startsWith('https://api.open-meteo.com/v1/forecast?')){
+      const q=new URLSearchParams(u.split('?')[1]),la=+(q.get('latitude')||'NaN'),lo=+(q.get('longitude')||'NaN');
+      if(isFinite(la)&&isFinite(lo)&&!String(q.get('latitude')).includes(',')){
+        const j=await archivo();const e=j&&Object.entries(j.por||{}).find(([k])=>k.includes('current='));
+        if(e&&Array.isArray(e[1].r)&&Date.now()/1000-e[1].gen<6*3600){let bi=-1,bd=1e9;
+          j.pts.forEach((p,i)=>{const d=(p[0]-la)**2+((p[1]-lo)*.73)**2;if(d<bd){bd=d;bi=i;}});
+          if(bi>=0&&bd<0.06){const r=e[1].r[bi],c=r.current||{},d=r.daily||{};
+            return {latitude:la,longitude:lo,plan_b:true,
+              current:Object.assign({apparent_temperature:c.temperature_2m,relative_humidity_2m:null,cloud_cover:null},c),
+              daily:{time:(d.time||[]).slice(0,1),temperature_2m_max:(d.temperature_2m_max||[]).slice(0,1),temperature_2m_min:(d.temperature_2m_min||[]).slice(0,1)}};}}}}}catch(e){}
+  return null;};
 })();
