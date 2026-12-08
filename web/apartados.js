@@ -123,7 +123,26 @@ function peludos(){const S=$('t-mascotas'),maT=$('maT');if(!S||!maT||S.dataset.a
   new MutationObserver(()=>{abierto=false;plegar();}).observe(maT,{subtree:true,attributes:true,attributeFilter:['class']});
   const mb=$('maBus');if(mb)mb.addEventListener('click',e=>{if(e.target.closest('button')){abierto=true;setTimeout(plegar,50);}});new MutationObserver(()=>{oc(maT,true);f._pinta();}).observe(maT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});}
 
-function repasa(){[compras,comprasTabs,vivienda,empleo,voluntariado,peludos].forEach(fn=>{try{fn();}catch(e){}});}
+/* ---------- 📸 Radares (9 dic. 2026, Pedro): en el desplegable ☰ de arriba (Incidencias · Radares · Cámaras…) ----------
+   No es otra pantalla: es la de incidencias, con el mismo mapa, enseñando la lista de radares (y los radares encendidos
+   en el mapa) en vez de las incidencias. showTab('radares') abre incidencias en modo radares. */
+let RAD=false;
+function radares(){const S=$('t-incid');if(!S||!S.classList.contains('on'))return;const rc=$('radCard');
+  const inc=[$('inSum'),$('vialCard'),$('inCats')&&$('inCats').previousElementSibling&&$('inCats').previousElementSibling.classList.contains('bnHm')?$('inCats').previousElementSibling:null,
+    [...S.querySelectorAll(':scope>.row')].find(r=>/atascos/i.test(r.textContent)),[...S.querySelectorAll(':scope>.card')].find(c=>/Lista/.test(titulo(c)||((c.querySelector('.cjCab b')||{}).textContent||'')))];
+  inc.forEach(e=>oc(e,RAD));oc(rc,!RAD);
+  if(RAD){const b=$('radOn');if(b&&/no$/.test(b.textContent.trim()))b.click();}
+  // el desplegable de arriba marca «Radares»
+  const m=S.querySelector(':scope>.m6Tabs');if(m){m.querySelectorAll('[data-x]').forEach(b=>b.classList.toggle('on',b.dataset.x===(RAD?'radares':'incid')));
+    const on=m.querySelector('[data-x].on'),t=m.querySelector('.m6HmT');if(on&&t)t.textContent=on.textContent.replace('✓','').trim();}}
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){
+  if(t==='radares'){RAD=true;const r=_st.call(this,'incid');[0,150,600,1500].forEach(ms=>setTimeout(radares,ms));return r;}
+  if(t==='incid'){RAD=false;[0,150,600].forEach(ms=>setTimeout(radares,ms));}
+  return _st.apply(this,arguments);};}
+// radCard se crea y se vuelve a pintar más tarde (radares-ui.js): se vuelve a mirar
+(function(){const S=$('t-incid');if(S)new MutationObserver(()=>{clearTimeout(radares.t);radares.t=setTimeout(radares,60);}).observe(S,{childList:true});})();
+
+function repasa(){[compras,comprasTabs,vivienda,empleo,voluntariado,peludos,radares].forEach(fn=>{try{fn();}catch(e){}});}
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){const r=_st.apply(this,arguments);[100,500,1500].forEach(ms=>setTimeout(repasa,ms));return r;};}
 repasa();setTimeout(repasa,1500);
 try{Object.assign(I18N.eu,{'Compras':'Erosketak','Vivienda':'Etxebizitza','Empleo':'Enplegua','Voluntariado':'Boluntariotza','Peludos':'Iletsuak','Cadena':'Katea'});
