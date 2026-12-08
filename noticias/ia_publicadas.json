@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "9334f19d19a0",
+   "pub": "2026-12-08T08:05Z",
+   "titulo": "Fuegos artificiales sorprenden a Pamplona en la madrugada del 8 de diciembre",
+   "texto": "Una sucesión de detonaciones ha despertado a residentes de Berriozar y localidades de la Comarca de Pamplona esta madrugada. Los estallidos, que comenzaron alrededor de las 7.30 horas, se prolongaron durante aproximadamente un cuarto de hora y procedían del monte Ezkaba, en zona militar.\n\nEl ruido fue escuchado en varios barrios pamploneses como San Jorge, Barañáin y Buztintxuri, según informaron vecinos sorprendidos. Los estallidos correspondieron a una actividad pirotécnica y no a ningún incidente de seguridad.\n\nLa iniciativa coincide con la celebración de la festividad de la Inmaculada, que este martes 8 de diciembre se conmemora como fiesta de la infantería militar. Esta conexión explica la realización de los actos pirotécnicos en el monte Ezkaba, dependencia del Ministerio de Defensa en Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berriozar/media-comarca-de-pamplona-se-despierta-alarmada-por-unas-detonaciones-en-el-monte-ezkaba/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/08/fuegos-artificiales-8-diciembre-parroquia-pamplona-845065-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e09212d0013e",
    "pub": "2026-12-07T19:49Z",
    "titulo": "Detenido en Tudela por amenazar con cuchillo tras una disputa vecinal",
@@ -732,26 +751,7 @@
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-avisa-futbol-90-amorebieta-confirma-estreno-castillo-copa-me-encanta-me-toca-fibra-20261202_3486698.html"
     }
    ]
-  },
-  {
-   "id": "15fb522326ad",
-   "pub": "2026-12-02T19:55Z",
-   "titulo": "Navarra autoriza un nuevo edificio de FP en Tudela por 9,6 millones",
-   "texto": "El Gobierno de Navarra ha aprobado este jueves la licitación de obras para levantar un centro de Formación Profesional en Tudela con un presupuesto de 9.662.343 euros. El inmueble, con 3.641 metros cuadrados, impartirá ciclos en tres áreas: administración, deporte y servicios a la comunidad. Esta inversión responde al incremento de demanda de FP en la Ribera en los últimos años, lo que ha motivado redistribuir la oferta formativa entre diversos centros educativos. El pago se ejecutará en dos tramos: 2.967.800 euros en 2027 y 6.694.543 euros en 2028.",
-   "pueblo": "Tudela",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/el-gobierno-foral-autoriza-licitar-por-96-millones-el-nuevo-centro-de-fp-de-tudela/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/navarra-da-luz-verde-nuevo-centro-fp-tudela-inversion-9-6-millones-euros-20261202_3486465.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-07T19:02Z"
+ "t": "2026-12-08T08:05Z"
 }
