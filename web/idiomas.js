@@ -2354,7 +2354,7 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
  "Navarra desde el Sentinel-2 · Copernicus":["Nafarroa Sentinel-2tik · Copernicus","Navarre from Sentinel-2 · Copernicus","La Navarre vue par Sentinel-2 · Copernicus"],
  "La Tierra hoy · NASA EPIC":["Lurra gaur · NASA EPIC","The Earth today · NASA EPIC","La Terre aujourd’hui · NASA EPIC"],
  "Color real":["Benetako kolorea","True colour","Couleurs réelles"],"Infrarrojo":["Infragorria","Infrared","Infrarouge"],"Niebla":["Lainoa","Fog","Brouillard"],
- "Tipo de nube":["Hodei mota","Cloud type","Type de nuage"],"Navarra":["Nafarroa","Navarre","Navarre"],"Norte de España":["Espainiako iparraldea","Northern Spain","Nord de l’Espagne"],
+ "Tipo de nube":["Hodei mota","Cloud type","Type de nuage"],"Navarra":["Nafarroa","Navarre","Navarre"],"Norte de España":["Espainiako iparraldea","Northern Spain","Nord de l’Espagne"],"Zona norte":["Iparraldea","Northern area","Zone nord"],
  "Península":["Penintsula","Iberian Peninsula","Péninsule"],"Ver las últimas 2 horas":["Ikusi azken 2 orduak","See the last 2 hours","Voir les 2 dernières heures"],"Parar":["Gelditu","Stop","Arrêter"],
  "Otro satélite":["Beste satelite bat","Other satellite","Autre satellite"],"Nieve":["Elurra","Snow","Neige"],"Incendios: no":["Suteak: ez","Fires: off","Incendies : non"],"Incendios: sí":["Suteak: bai","Fires: on","Incendies : oui"],
  "‹ Día antes":["‹ Aurreko eguna","‹ Day before","‹ Jour précédent"],"Día después ›":["Hurrengo eguna ›","Day after ›","Jour suivant ›"],
