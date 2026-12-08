@@ -70,6 +70,7 @@ public class RiverJob extends JobService {
             try { checkLluvia(this); } catch (Exception ignored) {}
             try { checkViento(this); } catch (Exception ignored) {}
             try { checkTiempo(this); } catch (Exception ignored) {}
+            try { NavarraWidget.refresca(this); } catch (Exception ignored) {}   // 8 dic. 2026: widget grande
             jobFinished(p, false);
         }).start();
         return true;   // el trabajo sigue en otro hilo
