@@ -1,6 +1,7 @@
 /* =====================================================================
    🚗 MI RUTA AL TRABAJO (8 dic. 2026, lo pidió Pedro) · Mi diario → «Ruta al trabajo»
-   1. Cada persona pone de dónde sale (casa) y a dónde va (trabajo), y si va en coche o en bici.
+   1. Cada persona pone de dónde sale (casa) y a dónde va (trabajo). Solo en coche (8 dic. 2026, Pedro: es para la
+      gente de los pueblos que va en coche; en bici cada uno va por donde quiere).
       La ruta la calcula el GPS de BasatiNA (gps.js: servidor de casa o HeiGIT).
    2. Se miran las incidencias del Gobierno de Navarra (cortes, obras, accidentes, nieve…) que
       caen a menos de 250 m de la ruta: «Comprobar ahora» y una lista con lo que hay.
@@ -45,7 +46,7 @@ const css=document.createElement('style');css.textContent=`
 #diRutV .rtSug button+button{border-top:1px solid #eef2ec}
 #diRutV .rtDias{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 #diRutV .rtDias button{width:40px;height:40px;border-radius:20px;padding:0;font-weight:800}
-#diRutV .rtDias button.on,#diRutV .rtModo button.on{background:#3d7031;border-color:#3d7031;color:#fff}
+#diRutV .rtDias button.on{background:#3d7031;border-color:#3d7031;color:#fff}
 #diRutV .rtHoras{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 #diRutV .rtHoras label{flex:1;min-width:130px;font-size:12.5px;font-weight:700;color:#5b6660}
 #diRutV .rtHoras input{display:block;width:100%;box-sizing:border-box;margin-top:3px;font-size:17px}
@@ -64,7 +65,6 @@ function pinta(){
     <div class="note">Pon de dónde sales y a dónde vas. BasatiNA mira si en tu camino hay cortes, obras, accidentes o nieve, y te avisa antes de salir.</div>
     <div class="rtCampo"><label for="rtCasa">🏠 Salgo de</label><div class="rtFila"><input class="town" id="rtCasa" placeholder="Pueblo, calle o sitio" autocomplete="off" value="${X(C.casa&&C.casa.n||'')}"><button class="btn" id="rtAqui" title="Donde estoy ahora">📍</button></div><div class="rtSug" id="rtCasaS"></div></div>
     <div class="rtCampo"><label for="rtTrab">🏢 Voy a</label><input class="town" id="rtTrab" placeholder="Pueblo, calle o empresa" autocomplete="off" value="${X(C.trabajo&&C.trabajo.n||'')}" style="width:100%"><div class="rtSug" id="rtTrabS"></div></div>
-    <div class="seg rtModo" style="margin-top:8px"><button class="btn${C.modo==='coche'?' on':''}" data-m="coche">🚗 Coche</button><button class="btn${C.modo==='bici'?' on':''}" data-m="bici">🚲 Bici</button></div>
     <div class="row"><button class="btn pri" id="rtCalc" style="flex:1">🧭 Calcular mi ruta</button></div>
     <div id="rtRuta"></div></div>
    <div class="card" id="rtAlarma" style="${C.pts?'':'display:none'}"><b>⏰ Alarma de incidencias</b>
@@ -85,7 +85,6 @@ function pinta(){
    ${C.pts?'<div class="row"><button class="btn" id="rtBorra">🗑️ Borrar mi ruta</button></div>':''}`;
   buscador('rtCasa','rtCasaS',p=>{C.casa=p;});buscador('rtTrab','rtTrabS',p=>{C.trabajo=p;});
   $('rtAqui').onclick=aqui;
-  V.querySelectorAll('.rtModo button').forEach(b=>b.onclick=()=>{C.modo=b.dataset.m;V.querySelectorAll('.rtModo button').forEach(x=>x.classList.toggle('on',x===b));});
   $('rtCalc').onclick=calcula;
   V.querySelectorAll('.rtDias button').forEach(b=>b.onclick=()=>{b.classList.toggle('on');});
   $('rtGuarda').onclick=guardaAlarma;$('rtComp').onclick=()=>comprueba(true);
@@ -112,13 +111,13 @@ async function calcula(){const el=$('rtRuta');
   if(!C.casa||!C.trabajo){el.innerHTML='<div class="note">Elige de la lista de dónde sales y a dónde vas.</div>';return;}
   if(typeof gpsRutaDe!=='function'){el.innerHTML='<div class="note">El GPS de la app no está listo. Vuelve a probar en un momento.</div>';return;}
   el.innerHTML='<div class="note">Calculando la ruta…</div>';
-  try{const r=await gpsRutaDe(C.casa.pt,C.trabajo.pt,C.modo);
+  try{C.modo='coche';const r=await gpsRutaDe(C.casa.pt,C.trabajo.pt,'coche');
     C.pts=simplifica(r.P);C.km=Math.round(r.km/100)/10;C.min=Math.round((r.seg||0)/60);
     C.vias=[...new Set((r.S||[]).map(s=>s.nom).filter(n=>n&&/^(NA|N|A|AP|PA)-?\d/i.test(n)))].slice(0,6);
     guarda(C);MAPA=null;pinta();comprueba(false);}
   catch(e){el.innerHTML=`<div class="note">No he podido calcular la ruta (${X(e&&e.message||'error')}). Prueba otra vez en un rato.</div>`;}}
 function resumenRuta(){const el=$('rtRuta');if(!el||!C.pts)return;
-  el.innerHTML=`<div class="rtRes"><b>${C.modo==='bici'?'🚲':'🚗'} ${X(C.casa&&C.casa.n)} → ${X(C.trabajo&&C.trabajo.n)}</b><br>${String(C.km).replace('.',',')} km · unos ${C.min} min${C.vias&&C.vias.length?' · por '+X(C.vias.join(', ')):''}</div>`;}
+  el.innerHTML=`<div class="rtRes"><b>🚗 ${X(C.casa&&C.casa.n)} → ${X(C.trabajo&&C.trabajo.n)}</b><br>${String(C.km).replace('.',',')} km · unos ${C.min} min${C.vias&&C.vias.length?' · por '+X(C.vias.join(', ')):''}</div>`;}
 function estadoAlarma(){const m=$('rtMsg');if(!m)return;
   if(!C.on){m.textContent='La alarma está apagada.';return;}
   const d=DIAS.filter(([k])=>C.dias.includes(k)).map(x=>x[1]).join(' ');
