@@ -13,5 +13,6 @@ public class Arranque extends BroadcastReceiver {
     public void onReceive(Context c, Intent i) {
         try { RiverJob.schedule(c); } catch (Exception ignored) {}
         try { PushService.aplicar(c); } catch (Exception ignored) {}
+        try { RutaTrabajo.programa(c); } catch (Exception ignored) {}   // 🚗 la alarma de la ruta al trabajo
     }
 }
