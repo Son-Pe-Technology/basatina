@@ -271,6 +271,15 @@ function recientes(){const rec=ls.get('bnaGpsRec',[]),el=$('gpsRec');
   el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>elige(rec[+b.dataset.r]));}
 $('gpsModo').querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.m===MODO);b.onclick=()=>{MODO=b.dataset.m;ls.set('bnaGpsModo',MODO);
   $('gpsModo').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(DEST)calcula();};});
+/* 8 dic. 2026: para «Mi ruta al trabajo» (ruta-trabajo.js), el buscador y el cálculo de rutas del GPS, sin abrir el GPS */
+window.gpsBuscar=async q=>{q=String(q||'').trim();if(q.length<2)return [];await new Promise(r=>cargaPueblos(r));
+  const k=norm(q),L=pueblos().filter(p=>p.k.includes(k)).sort((a,b)=>(b.k.startsWith(k)-a.k.startsWith(k))||a.n.length-b.n.length).slice(0,5);let E=[];
+  if(q.length>=3){const base=await casa();if(base){try{E=await buscaCasa(base,q);}catch(e){}}
+    if(!E.length){try{const key=await clave(),px=!key&&window.bnUrl&&await window.bnLlavero();if(key||px){
+      const u=(key?'':px+'/llaves/ors/'+PELIAS.replace(/^https:\/\//,''))+(key?`${PELIAS}/autocomplete?api_key=${encodeURIComponent(key)}`:'/autocomplete?api_key=')+`&text=${encodeURIComponent(q)}&boundary.country=ES&size=6&lang=es&focus.point.lat=42.8&focus.point.lon=-1.65`;
+      const j=await pide(u,{},u);E=(j.features||[]).map(x=>({n:x.properties.name,pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[x.properties.locality||x.properties.county,x.properties.region].filter(Boolean).join(', ')}));}}catch(e){}}}
+  return [...L,...E.filter(e=>!L.some(p=>dist(p.pt,e.pt)<300))].slice(0,8);};
+window.gpsRutaDe=async(desde,hasta,modo)=>{const m0=MODO;MODO=MODOS[modo]?modo:'coche';try{return await pideRuta(desde,hasta,true);}finally{MODO=m0;}};
 // desde otras pantallas: gpsIr(lat, lon, 'Nombre')
 window.gpsIr=(la,lo,n)=>{showTab('gps');setTimeout(()=>elige({n:n||'Destino',pt:[+la,+lo]}),80);};
 
