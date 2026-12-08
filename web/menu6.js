@@ -38,7 +38,7 @@ const M6_FAM={
  caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión']],
  biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales'],['setas','Índice setero']],
  monte:[['monte','A pie'],['camino','Camino de Santiago'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic']],
- incid:[['incid','Incidencias'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
+ incid:[['incid','Incidencias'],['radares','Radares'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
  gas:[['gas','Gasolineras'],['transp','Recarga eléctrica']],
  comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional'],['patrimonio','Museos']],
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
@@ -68,7 +68,8 @@ document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"]
 
 const FAM_DE={};Object.entries(M6_FAM).forEach(([k,L])=>L.forEach(([t])=>{if(!FAM_DE[t])FAM_DE[t]=k;}));
 /* 8 dic. 2026 (Pedro): Radar, Satélite y Navarra hora a hora van juntos en «Radar y satélite»; se cambia de uno a otro con el desplegable «Mapa» */
-FAM_DE.satelite='tiempo';FAM_DE.horahora='tiempo';const ALIAS={satelite:'radar',horahora:'radar'};
+FAM_DE.satelite='tiempo';FAM_DE.horahora='tiempo';FAM_DE.radares='incid';   // «Radares» es la misma pantalla de incidencias, en modo radares (apartados.js)
+const ALIAS={satelite:'radar',horahora:'radar'};
 window.M6_FAM_DE=FAM_DE;   // 8 dic. 2026: lo usa atras.js para saber qué pestañas van juntas
 const btn=t=>dr.querySelector(`button[data-t="${t}"]:not(.m6Tab)`);
 
