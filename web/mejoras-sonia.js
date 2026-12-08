@@ -109,7 +109,7 @@ esconde('mercados');
     x.classList.remove('card');x.classList.add('msSub');W.appendChild(x);});
   P(W,{clave:'msCur',alAbrir:()=>{if(window.cuRender)cuRender(true);}});
   const t=N.querySelector('.card>b');if(t)t.textContent='📰 Titulares de Navarra';})();
-renombra('noticias','Noticias','📰');esconde('curiosas');
+renombra('noticias','Noticias BasatiNA','📰');esconde('curiosas');
 
 /* ---------- 4. Localidades y Comarcas ---------- */
 renombra('pueblos','Localidades y Comarcas','🗺️');esconde('comarcas');

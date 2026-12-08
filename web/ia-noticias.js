@@ -125,21 +125,13 @@ window.iaLeer=async id=>{if(!IA_PUB.length){try{IA_PUB=(await jsLoad(PUB_PATH,PU
 // botón «atrás» del móvil: cierra el lector
 window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
 async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
-  // 4 dic. 2026 (Pedro): pestañas por tipo arriba de Noticias (noticias-pestanas.js pone window.npCat y window.npEs)
-  const npC=window.npCat||'Todo',npOk=x=>npC==='Todo'||(window.npEs?npEs(x.cat,npC):x.cat===npC);
-  // 8 dic. 2026 (Pedro): todas (antes 12 en «Todo»), la destacada arriba (la que cuentan más medios en las últimas 24 h)
-  // y el resto separadas por días: Hoy, Ayer, Lunes 7…
-  const P=(PD.items||[]).filter(npOk).slice(),pub=$('iaPub');
-  {const nf=x=>(x.fuentes||[]).length,ok=x=>x.cat!=='Sucesos'&&nf(x)>=3&&Date.now()-Date.parse(x.pub)<864e5,d=P.filter(ok).sort((a,b)=>nf(b)-nf(a))[0];
-   P.forEach(x=>delete x._dest);if(d){P.splice(P.indexOf(d),1);P.unshift(d);d._dest=true;}}
-  const diaDe=x=>{const t=new Date(x.pub);if(isNaN(t))return '';const h=new Date(),a=new Date(Date.now()-864e5);
-    if(t.toDateString()===h.toDateString())return 'Hoy';if(t.toDateString()===a.toDateString())return 'Ayer';
-    const s=t.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});return s[0].toUpperCase()+s.slice(1);};
-  let diaAnt=null;
+  // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
+  // nuevas arriba) y cada una desaparece a los 5 días.
+  const npC='Todo',CINCO=5*864e5;
+  const P=(PD.items||[]).filter(x=>{const t=Date.parse(x.pub);return !isNaN(t)&&Date.now()-t<CINCO;}).sort((a,b)=>String(b.pub).localeCompare(String(a.pub))),pub=$('iaPub');
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
-  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
-    const dd=x._dest?'Destacada':diaDe(x),cab=dd&&dd!==diaAnt?`<div class="iaDia">${X(dd)}</div>`:'';if(!x._dest)diaAnt=dd;else diaAnt='Destacada';
-    return cab+`<div class="iaN${x._dest?' iaDest':''}" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
+  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de los últimos 5 días.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
+    return `<div class="iaN" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
@@ -169,6 +161,33 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
         toast('✏️ Noticia corregida');pinta(true);}
       catch(x){e.target.disabled=false;m.textContent='❌ '+x.message;}};});
   // administrador
+  /* 8 dic. 2026 (Pedro): frases que se parecen a las de un medio, marcadas (la IA guarda en x.copias los trozos de
+     8 palabras iguales, el medio y su frase). Se ve tu frase y la del medio con lo igual en amarillo, y se vuelve a
+     comprobar mientras escribes: cuando ya no se parece, la frase sale en verde. */
+  const nrmW=w=>w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const toks=t=>{const r=[];const re=/[\p{L}\p{N}]+/gu;let m;while((m=re.exec(t)))r.push({i:m.index,f:m.index+m[0].length,w:nrmW(m[0])});return r;};
+  const marcaHTML=(t,gs)=>{const T=toks(t),on=new Array(T.length).fill(false);
+    for(const g of gs){const G=g.split(' ');for(let k=0;k+G.length<=T.length;k++){let ok=true;for(let j=0;j<G.length;j++)if(T[k+j].w!==G[j]){ok=false;break;}if(ok)for(let j=0;j<G.length;j++)on[k+j]=true;}}
+    let h='',p=0,k=0;while(k<T.length){if(!on[k]){k++;continue;}let e=k;while(e+1<T.length&&on[e+1])e++;
+      h+=X(t.slice(p,T[k].i))+'<mark>'+X(t.slice(T[k].i,T[e].f))+'</mark>';p=T[e].f;k=e+1;}
+    return {h:h+X(t.slice(p)),n:on.filter(Boolean).length};};
+  const frases=t=>(t.match(/[^.!?…]+[.!?…]*/g)||[]).map(z=>z.trim()).filter(Boolean);
+  function copiasHTML(x,titulo,texto){const C=x.copias||[];if(!C.length)return '';
+    const porFrase=new Map();C.forEach(c=>{const k=c.f+'|'+c.fm;if(!porFrase.has(k))porFrase.set(k,{c,gs:[]});porFrase.get(k).gs.push(c.g);});
+    const mias=frases(titulo+'. '+texto);let quedan=0;
+    const filas=[...porFrase.values()].map(({c,gs})=>{
+      const mia=mias.map(fz=>marcaHTML(fz,gs)).filter(r=>r.n>0);quedan+=mia.length;
+      return `<div class="iaCp${mia.length?'':' ok'}"><div class="iaCpL">${mia.length?'Tu frase':'✅ Ya no se parece'}</div>
+        ${mia.length?mia.map(r=>`<div class="iaCpT">${r.h}</div>`).join(''):''}
+        <div class="iaCpL">${X(c.f)}${c.tm?' · «'+X(c.tm)+'»':''}</div><div class="iaCpT med">${c.fm?marcaHTML(c.fm,gs).h:'—'}</div></div>`;}).join('');
+    return `<div class="iaCps"><b>${quedan?'🟡 Frases que se parecen a un medio':'✅ Ya no se parece a ningún medio'}</b>
+      <div class="note">En amarillo, las palabras iguales seguidas. Cámbialas con otras palabras u otro orden; esto se vuelve a comprobar mientras escribes.</div>${filas}</div>`;}
+  if(!document.getElementById('iaCpCss')){const st=document.createElement('style');st.id='iaCpCss';st.textContent=`
+    .iaCps{margin:8px 0;padding:10px;border-radius:12px;background:#fffdf3;border:1px solid #f3e3a1}
+    .iaCp{margin-top:8px;padding-top:8px;border-top:1px dashed #eadb9a}.iaCp.ok .iaCpL:first-child{color:#2e7d32}
+    .iaCpL{font-size:11.5px;font-weight:800;color:#8a6d00;text-transform:uppercase;letter-spacing:.03em;margin-top:4px}
+    .iaCpT{font-size:14px;line-height:1.45;color:#1d1d1d}.iaCpT.med{color:#5b4b1a;font-style:italic}
+    .iaCpT mark{background:#ffe066;color:inherit;border-radius:3px;padding:0 1px}`;document.head.appendChild(st);}
   const adm=$('iaAdm');if(!adm)return;
   if(!(typeof TECH!=='undefined'&&TECH)||!ghTok()){adm.innerHTML='<b>🤖 Borradores de la IA</b><div class="note">Hace falta la llave de GitHub en este móvil.</div>';return;}
   let D;try{D=await brLoad();}catch(e){adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">❌ ${X(e.message)}</div>`;return;}
@@ -178,10 +197,15 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
       <div class="iaM" style="font-size:12.5px;color:#5b6660">${x.auto_motivo?'✋ No publicada sola: '+X(x.auto_motivo)+' · ':''}${x.estado==='duda'?'⚠️ CON DUDAS · ':''}${X([x.cat,x.pueblo].filter(Boolean).join(' · '))} · ${X(cuando(x.creada))}</div>
       <input class="iaIt" value="${X(x.titulo)}" aria-label="Titular"><textarea class="iaIx" aria-label="Texto">${X(x.texto)}</textarea>
       ${(x.dudas||[]).length?`<ul class="iaD">${x.dudas.map(d=>`<li>${X(d)}</li>`).join('')}</ul>`:''}
+      <div class="iaCpBox">${copiasHTML(x,x.titulo||'',x.texto||'')}</div>
       ${(x.datos||[]).length?`<div class="iaF">Datos comparados: ${x.datos.map(d=>`${d.coinciden===false?'❌':'✅'} ${X(d.dato)}`).join(' · ')}</div>`:''}
       <div class="iaF">Fuentes (texto leído: ${X((x.leidas||[]).join(', ')||'—')}):<br>${(x.fuentes||[]).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}: ${X(f.t)}</a>`).join('<br>')}</div>
       <div class="iaBt"><button class="btn pri" data-a="pub">✅ Publicar</button><button class="btn" data-a="gua">💾 Guardar cambios</button><button class="btn" data-a="des">🗑️ Descartar</button></div></div>`).join('');
   adm.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
+  // al escribir, se vuelve a comprobar qué frases siguen pareciéndose
+  adm.querySelectorAll('.iaB').forEach(c=>{const it=Pd.find(y=>y.id===c.dataset.id);if(!it||!(it.copias||[]).length)return;let tm=null;
+    const re=()=>{const b=c.querySelector('.iaCpBox');if(b)b.innerHTML=copiasHTML(it,c.querySelector('.iaIt').value,c.querySelector('.iaIx').value);};
+    c.querySelectorAll('.iaIt,.iaIx').forEach(e=>e.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(re,350);}));});
   adm.querySelectorAll('.iaB button[data-a]').forEach(b=>b.onclick=async()=>{const c=b.closest('.iaB'),id=c.dataset.id,a=b.dataset.a;
     const t=c.querySelector('.iaIt').value.trim(),x=c.querySelector('.iaIx').value.trim();
     if(a==='des'&&!confirm('¿Descartar esta noticia?'))return;
@@ -191,7 +215,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
         // 1) se copia al archivo público (solo lo que se ve en la app)
         await jsEdit(PUB_PATH,PUB_DEF,d=>{d.items=(d.items||[]).filter(y=>y.id!==id);
           d.items.unshift({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))});
-          d.items=d.items.slice(0,40);},'IA: noticia publicada');}
+          d.items=d.items.slice(0,120);},'IA: noticia publicada');}
       // 2) se marca en los borradores (privado)
       await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)return;it.titulo=t;it.texto=x;
         if(a==='pub'){it.estado='publicada';it.pub=pubF;}if(a==='des')it.estado='descartada';},
