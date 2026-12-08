@@ -32,12 +32,12 @@ const st=document.createElement('style');st.textContent=`
 .taC.taQuita{display:none!important}
 .taG .taC.taAncho{grid-column:1/-1}
 .taC.taBt:after{transform:rotate(-45deg)!important;top:15px!important}
-#taPant{position:fixed;inset:0;z-index:9000;background:var(--bg,#f3f5f1);display:flex;flex-direction:column;animation:taEntra .18s ease-out}
+#taPant{position:fixed;left:0;right:0;bottom:0;top:var(--taTop,0px);z-index:43;background:var(--bg,#f3f5f1);display:flex;flex-direction:column;animation:taEntra .18s ease-out}
 @keyframes taEntra{from{transform:translateX(30px);opacity:.4}to{transform:none;opacity:1}}
-#taPant .taPC{flex:none;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:#fff;border-bottom:1px solid #e3e9e0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+#taPant .taPC{flex:none;display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fff;border-bottom:1px solid #e3e9e0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
 #taPant .taPC button{border:0;background:#eef4ec;color:#2e5a25;font:inherit;font-weight:800;font-size:15px;padding:9px 14px;border-radius:12px;cursor:pointer}
 #taPant .taPC b{font-size:18px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#taPant .taPB{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 12px calc(20px + env(safe-area-inset-bottom))}
+#taPant .taPB{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 12px calc(96px + env(safe-area-inset-bottom))}
 #taPant .taPB>*{display:block!important}
 #taPant .taPB>.card,#taPant .taPB .card{margin:0 0 10px!important}`;
 document.head.appendChild(st);
@@ -81,6 +81,8 @@ function abre(c){const k=clave(c),id=MAPA[k],det=$(id);if(!det)return;
   SCR=window.scrollY;
   const P=document.createElement('div');P.id='taPant';P.setAttribute('role','dialog');
   const tt=TIT[k]||k;P.innerHTML=`<div class="taPC"><button type="button" id="taPVol">← ${typeof trT==='function'?trT('Volver'):'Volver'}</button><b>${tt}</b></div><div class="taPB"></div>`;
+  // 8 dic. 2026 (Pedro): la cabecera con el logo de BasatiNA y la barra de abajo siguen viéndose; la pantalla va entre las dos
+  const hd=document.querySelector('header');P.style.setProperty('--taTop',Math.max(0,hd?Math.round(hd.getBoundingClientRect().bottom):0)+'px');
   document.body.appendChild(P);P.querySelector('.taPB').appendChild(det);
   det.classList.remove('taOff');
   if(det.classList.contains('msPl'))det.classList.add('abierto');   // los plegables (presión, polen), abiertos del todo

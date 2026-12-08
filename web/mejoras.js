@@ -350,6 +350,8 @@ function suRender(){const el=$('suList');$('suSeg').querySelectorAll('button').f
     const q=N(SUQ);let L=(SUV==='super'?T.super.map(a=>({n:a[0],m:a[1],la:a[2],lo:a[3],p:a[4],c:a[5],h:a[6],w:a[7],t:a[8]})):T.mercado.map(a=>({n:a[0],m:'',la:a[1],lo:a[2],p:a[3],c:a[4],h:a[5],w:a[6],t:''})))
       .filter(o=>(!SUM||SUV!=='super'||o.m===SUM)&&(!q||N(o.n+' '+o.m+' '+o.p+' '+o.c).includes(q)));
     if(SUC&&MYPOS){L.forEach(o=>o.k=km(MYPOS.la,MYPOS.lo,o.la,o.lo));L.sort((a,b)=>a.k-b.k);}
+    // 8 dic. 2026 (Pedro): los supermercados, por cadenas; sin elegir cadena (ni buscar ni «cerca de mí») no sale la lista entera
+    if(SUV==='super'&&!SUM&&!q&&!(SUC&&MYPOS)){el.innerHTML=`<div class="note" style="text-align:center;padding:10px 4px">🛒 Hay ${fmtN(T.super.length,0)} supermercados en Navarra.<br>Elige arriba una <b>cadena</b>, busca tu pueblo o toca <b>📍 Cerca de mí</b>.</div>`;return;}
     el.innerHTML=`<div class="note">${fmtN(L.length,0)} ${SUV==='super'?'supermercados':'mercados'}</div>`+L.slice(0,SUN).map(o=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${SUV==='super'?'🛒':'🏛️'} ${esc(o.n)}</b>${o.m&&N(o.m)!==N(o.n)?` <span class="note">· ${esc(o.m)}</span>`:''}
       <div class="s">📍 ${o.c?esc(o.c)+', ':''}${esc(o.p)}${o.k!=null?` · <b>${fmtN(o.k,o.k<10?1:0)} km</b>`:''}</div>${o.h?`<div class="s">🕒 ${suHorario(o.h)}</div>`:''}
       <div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMapsPt(o.la,o.lo))}">🧭 Cómo llegar</button>${o.w?`<button class="btn" data-url="${esc(abWeb(o.w))}">🌐 Web</button>`:''}${o.t?`<button class="btn" data-tel="${esc(o.t)}">📞 Llamar</button>`:''}</div></div></div>`).join('')+
