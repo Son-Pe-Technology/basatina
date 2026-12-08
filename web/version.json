@@ -1,5 +1,5 @@
 {
- "version": 888,
+ "version": 889,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -41,7 +41,7 @@
   "dia-navarra.js": "8db8d8e6d3e610d8a4670d332c3c7a8df8c4fb72",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "empleo-desap.js": "cd06483489d185b98897715578c8bfab4f9be6f3",
-  "energia.js": "192c4cb4d151fef90e6318eff8be5cd44821f208",
+  "energia.js": "9e93de986f747c271f8cd0a421742ebfe671d827",
   "especies.js": "14766c6ec2d2af25fa9fc68d06afc43f25e1bc8a",
   "eu.js": "8e229a636cb951e1bd9586b969d6e0270e38e9a6",
   "filas-botones.js": "ef77c16c3d44fd2d137ae5d4ce27ab03fb422dd3",
