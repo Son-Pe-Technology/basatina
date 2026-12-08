@@ -78,6 +78,22 @@ section.rwOnly>div.m6Tabs.m6Tabs.m6Tabs{display:flex!important}
 .m6Tabs::-webkit-scrollbar{display:none}
 .m6Tabs button{flex:none;border:1.5px solid #d6e2d1;background:#fff;color:#2f4a2a;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
 .m6Tabs button.on{background:#3d7031;border-color:#3d7031;color:#fff}
+/* 8 dic. 2026: pestañas en un desplegable con ☰ */
+html body .m6Tabs.m6Hm{display:block!important;position:relative;overflow:visible!important;padding:0 0 10px;margin:0 0 4px}
+html body .m6Tabs.m6Hm>.m6HmB{display:flex!important;align-items:center;gap:12px;width:100%;max-width:100%;border:1.5px solid #d6e2d1;background:#fff;color:#1e2a1c;border-radius:16px;padding:8px 14px 8px 8px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 1px 6px rgba(29,45,35,.06)}
+html body .m6Tabs.m6Hm .m6HmI{flex:none;width:40px;height:40px;border-radius:10px;background:#3d7031;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+html body .m6Tabs.m6Hm .m6HmI i{display:block;width:20px;height:3px;border-radius:2px;background:#fff}
+html body .m6Tabs.m6Hm .m6HmT{flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .m6Tabs.m6Hm .m6HmF{flex:none;color:#3d7031;font-size:14px;transition:transform .2s}
+html body .m6Tabs.m6Hm.abierto .m6HmF{transform:rotate(180deg)}
+html body .m6Tabs.m6Hm>.m6HmL{display:none!important;position:absolute;left:0;right:0;top:calc(100% - 6px);z-index:40;background:#fff;border:1.5px solid #d6e2d1;border-radius:16px;box-shadow:0 10px 28px rgba(29,45,35,.18);padding:6px;max-height:60vh;overflow-y:auto}
+html body .m6Tabs.m6Hm.abierto>.m6HmL{display:block!important}
+html body .m6Tabs.m6Hm>.m6HmL>button{display:flex!important;align-items:center;width:100%;border:0;border-radius:12px;background:transparent;color:#1e2a1c;padding:12px 12px;font:inherit;font-size:16px;font-weight:700;text-align:left;cursor:pointer}
+html body .m6Tabs.m6Hm>.m6HmL>button span{flex:1}
+html body .m6Tabs.m6Hm>.m6HmL>button b{display:none;color:#3d7031}
+html body .m6Tabs.m6Hm>.m6HmL>button.on{background:rgba(61,112,49,.10);color:#2e5a25}
+html body .m6Tabs.m6Hm>.m6HmL>button.on b{display:inline}
+html body .m6Tabs.m6Hm>.m6HmL>button+button{margin-top:2px}
 body.bna #bnaDGrid>.dgroup.m6G{grid-column:1/-1;min-height:58px}
 /* fotos de otros grupos (24 nov. 2026, fotos de Pedro): oscurecidas a la izquierda para que se lea el nombre */
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft{min-height:140px;border-color:transparent !important;background-size:cover !important;background-position:center !important;background-repeat:no-repeat !important}
@@ -228,16 +244,25 @@ function iconoMio(){const tb=document.querySelector('header .topbar');if(!tb||$(
   $('m6Mio').onclick=()=>{try{menu(false);}catch(e){}showTab('lomio');};}
 
 /* ---------- pestañas dentro de cada pantalla de una familia ---------- */
+document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('.m6Hm'))document.querySelectorAll('.m6Hm.abierto').forEach(x=>x.classList.remove('abierto'));});
+// el «atrás» del móvil, con la lista abierta, primero la cierra
+setTimeout(()=>{const _a=window.basatinaAtras;if(typeof _a!=='function')return;window.basatinaAtras=function(){const o=document.querySelector('.m6Hm.abierto');if(o){o.classList.remove('abierto');return true;}return _a.apply(this,arguments);};},0);
 function pestanas(t){const k=FAM_DE[t];if(!k)return;const L=M6_FAM[k],sec=$('t-'+t);if(!sec)return;
   let f=sec.querySelector(':scope>.m6Tabs');
-  if(!f){f=document.createElement('div');f.className='m6Tabs';f.setAttribute('role','tablist');
-    f.innerHTML=L.map(([x,n])=>`<button class="m6Tab" data-x="${x}" role="tab">${X(typeof window.trT==='function'?trT(n):n)}</button>`).join('');
-    f.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{if(b.dataset.x!==t)showTab(b.dataset.x);});}
+  /* 8 dic. 2026 (Pedro): en vez de una fila de botones (que ocupaba hasta tres filas), un botón ☰ con el nombre de la
+     pantalla en la que estás; al tocarlo se despliega la lista de las demás y al elegir una te lleva a ella. */
+  if(!f){f=document.createElement('div');f.className='m6Tabs m6Hm';
+    const nom=n=>X(typeof window.trT==='function'?trT(n):n);
+    f.innerHTML=`<button class="m6HmB" type="button" aria-expanded="false"><span class="m6HmI" aria-hidden="true"><i></i><i></i><i></i></span><span class="m6HmT"></span><span class="m6HmF" aria-hidden="true">▾</span></button>
+      <div class="m6HmL" role="menu">${L.map(([x,n])=>`<button class="m6Tab" type="button" data-x="${x}" role="menuitem"><span>${nom(n)}</span><b aria-hidden="true">✓</b></button>`).join('')}</div>`;
+    const bt=f.querySelector('.m6HmB');
+    bt.onclick=e=>{e.stopPropagation();const o=!f.classList.contains('abierto');document.querySelectorAll('.m6Hm.abierto').forEach(x=>x.classList.remove('abierto'));f.classList.toggle('abierto',o);bt.setAttribute('aria-expanded',o);};
+    f.querySelectorAll('[data-x]').forEach(b=>b.onclick=e=>{e.stopPropagation();f.classList.remove('abierto');bt.setAttribute('aria-expanded','false');if(!b.classList.contains('on'))showTab(b.dataset.x);});}
   // siempre la primera cosa de la pantalla (después de la cabecera con foto, si la hay)
   const cab=sec.querySelector(':scope>.fsFoto,:scope>.fsCab,:scope>#pvSec,:scope>.svHead');
   if(cab){if(cab.nextElementSibling!==f)cab.after(f);}else if(sec.firstElementChild!==f)sec.prepend(f);
   f.querySelectorAll('[data-x]').forEach(b=>b.classList.toggle('on',b.dataset.x===t));
-  const on=f.querySelector('.on');if(on&&on.scrollIntoView)try{on.scrollIntoView({block:'nearest',inline:'center'});}catch(e){}
+  {const on=f.querySelector('[data-x].on');f.querySelector('.m6HmT').textContent=on?on.textContent.replace('✓','').trim():'';f.classList.remove('abierto');}
   // en el menú se marca el apartado de la familia
   const cab0=btn(L[0][0]);if(cab0)cab0.classList.add('on');}
 
