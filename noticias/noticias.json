@@ -1,6 +1,34 @@
 {
-"t": "2026-12-08T20:20Z",
+"t": "2026-12-08T20:50Z",
 "items": [
+{
+"t": "Dos jóvenes heridos leves tras accidente en Aranguren y trasladados al HUN",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/dos-jovenes-de-18-y-19-anos-trasladados-al-hun-con-heridas-leves-tras-una-salida-de-via-en-aranguren/",
+"f": "Pamplona Actual",
+"d": "2026-12-08T20:48Z",
+"c": "Sucesos"
+},
+{
+"t": "El Osés Construcción va a más",
+"u": "https://www.diariodenavarra.es/noticias/deportes/baloncesto/2026/12/08/oses-construccion-845186-46.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T20:41Z",
+"c": "Navarra"
+},
+{
+"t": "Un herido de pronóstico reservado en una salida de vía en Cárcar y dos jóvenes heridos leves en un accidente en Aranguren",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/herido-pronostico-reservado-salida-carcar-dos-jovenes-heridos-leves-accidente-aranguren-845185-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T20:39Z",
+"c": "Sucesos"
+},
+{
+"t": "Jaka-Mariezkurrena y la frase de Boskov... punto es el punto",
+"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/08/jaka-mariezkurrena-frase-boskov-punto-punto-845182-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T20:13Z",
+"c": "Navarra"
+},
 {
 "t": "El Villarreal cumple con suspense ante el Sabah",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/08/villarreal-cumple-suspense-sabah-845181-31.html",
@@ -387,27 +415,6 @@
 "c": "Navarra"
 },
 {
-"t": "Budimir, objetivo número uno de Osasuna",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/08/budimir-objetivo-numero-osasuna-845097-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T04:00Z",
-"c": "Deportes"
-},
-{
-"t": "Movistar Team y Caja Rural-RGA, en su kilómetro cero para 2027",
-"u": "https://www.diariodenavarra.es/noticias/deportes/ciclismo/2026/12/08/movistar-team-caja-rural-rga-kilometro-cero-2027-845109-42.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Antxon Alonso se hizo un esquema societario con las tres patas de la presunta trama",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/antxon-alonso-hizo-esquema-societario-tres-patas-presunta-trama-845095-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Simula unos enlaces de ‘Booking’ para estafar en una reserva: el dinero para alojarse en Huesca acaba en Lituania",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/simula-enlaces-booking-estafar-reserva-dinero-alojarse-huesca-acaba-lituania-845107-15.html",
 "f": "Diario de Navarra",
@@ -457,22 +464,15 @@
 "c": "Navarra"
 },
 {
-"t": "'Mara Mara' llevará el circo contemporáneo a Ansoáin, Berriozar y Burlada estas Navidades",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/08/mara-mara-llevara-circo-contemporaneo-ansoain-berriozar-burlada-navidades-845112-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html",
+"t": "07 DIC 2026 | EL PARTIDAZO DE COPE",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html",
 "f": "COPE",
 "d": "2026-12-08T00:45Z",
 "c": "Navarra"
 },
 {
-"t": "07 DIC 2026 | EL PARTIDAZO DE COPE",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/07-dic-2026-partidazo-cope-20261208_3489700.html",
+"t": "3ª PARTE | 07 DIC 2026 | EL PARTIDAZO DE COPE",
+"u": "https://www.cope.es/programas/el-partidazo-de-cope/horas-completas/3a-parte-07-dic-2026-partidazo-cope-20261208_3489701.html",
 "f": "COPE",
 "d": "2026-12-08T00:45Z",
 "c": "Navarra"
@@ -660,13 +660,6 @@
 "c": "Navarra"
 },
 {
-"t": "Hombre recibe seis meses de cárcel por ataque a dos policías en San Juan",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-san-juan/condenado-a-seis-meses-de-prision-por-agredir-a-dos-policias-nacionales-en-san-juan/",
-"f": "Pamplona Actual",
-"d": "2026-12-07T12:18Z",
-"c": "Sucesos"
-},
-{
 "t": "La Plaza del Castillo de Pamplona acoge hasta el 6 de enero la pista de hielo",
 "u": "https://cadenaser.com/navarra/2026/12/07/la-plaza-del-castillo-acoge-hasta-el-6-de-enero-la-pista-de-hielo-radio-pamplona/",
 "f": "Cadena SER",
@@ -781,6 +774,13 @@
 {
 "t": "Cuando termina la noche en la Milagrosa, alcohol, peleas y una inseguridad que se cronifica: \"Si no me defiendo, nos matan\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/termina-noche-milagrosa-alcohol-peleas-inseguridad-cronifica-no-me-defiendo-matan-844978-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-07T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Subida del SMI a partir del 1 de enero en España: esta será la cuantía y su tributación",
+"u": "https://www.diariodenavarra.es/noticias/actualidad/nacional/2026/12/07/smi-situa-1-286-euros-mes-exentos-tributacion-2027-844763-28.html",
 "f": "Diario de Navarra",
 "d": "2026-12-07T04:00Z",
 "c": "Navarra"
