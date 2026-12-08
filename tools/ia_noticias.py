@@ -154,6 +154,22 @@ def copias(texto, fuentes):
     return malos
 
 
+def detalle_copias(texto, leidos):
+    """8 dic. 2026 (Pedro): para el modo Administrador, qué trozos copia y de qué medio, con la frase entera del medio,
+    para poder reescribirla. leidos = [(fuente {f,u,t}, texto del medio)]. Devuelve [{g, f, u, tm, fm}]:
+    g = el trozo (8 palabras, en minúsculas y sin tildes, como lo compara copias), f/u/tm = medio, enlace y titular,
+    fm = la frase del medio donde está."""
+    malos = copias(texto, [t for _, t in leidos])
+    out = []
+    for g in sorted(malos):
+        for x, t in leidos:
+            if g in tejas(t):
+                fr = next((ss for ss in re.split(r"(?<=[.!?…])\s+", t) if g in " ".join(re.findall(r"\w+", nrm(ss)))), "")
+                out.append({"g": g, "f": x.get("f", ""), "u": x.get("u", ""), "tm": (x.get("t") or "")[:160], "fm": fr.strip()[:400]})
+                break
+    return out[:60]
+
+
 def categoria(c):
     c0 = (c or "").strip()
     for k in CATS:
@@ -354,11 +370,14 @@ def auto_publicar(B, ahora):
             motivo = "suceso con palabras sensacionalistas: a mano"
         if motivo:
             it["auto_motivo"] = motivo
+            # 8 dic. 2026: qué frases copia el borrador que queda (para verlo marcado en el modo Administrador)
+            try: it["copias"] = detalle_copias(it.get("titulo", "") + " " + it.get("texto", ""), leidos)
+            except Exception: pass
             if quedan: it["dudas"] = list(dict.fromkeys(it.get("dudas", []) + quedan))[:10]
             print("  ✋", motivo, "·", it["titulo"]); continue
         if parecida({"titulo": t, "texto": x, "fuentes": it.get("fuentes", [])}, recientes):
             it["estado"] = "descartada"; it["auto_motivo"] = "repetida (en esta misma pasada)"; print("  ♻️ repetida ·", t); continue
-        it.update({"titulo": t, "texto": x, "estado": "publicada", "pub": ah, "auto": True, "dudas": []})
+        it.update({"titulo": t, "texto": x, "estado": "publicada", "pub": ah, "auto": True, "dudas": [], "copias": []})
         it.pop("auto_motivo", None)
         P["items"] = [y for y in P["items"] if y.get("id") != it["id"]]
         nueva = {"id": it["id"], "pub": ah, "titulo": t, "texto": x, "pueblo": it.get("pueblo", ""), "cat": categoria(it.get("cat")),
@@ -444,6 +463,7 @@ def main():
                 avisar_error(e)
             iguales = copias(R["texto"], textos)
         if iguales: du.append("Alguna frase se parece mucho a la de un medio: reescribir antes de publicar.")
+        cps = detalle_copias(R["titulo"] + " " + R["texto"], leidos) if iguales else []
         if R.get("personales"): du.append("Puede llevar datos personales: revisar.")
         cat = categoria(R.get("cat") or g.get("cat"))
         if grave(R["titulo"] + " " + R["texto"]): du.append("Suceso grave: revisar siempre a mano.")
@@ -451,7 +471,7 @@ def main():
         B["items"].insert(0, {"id": k, "creada": ahora.strftime("%Y-%m-%dT%H:%MZ"), "estado": "duda" if du else "borrador",
                               "titulo": R["titulo"][:120], "texto": R["texto"][:4500], "pueblo": R.get("pueblo", ""), "cat": cat,
                               "fuentes": [{"f": x["f"], "u": x["u"], "t": x["t"]} for x in xs], "leidas": [x["f"] for x, _ in leidos],
-                              "datos": R.get("datos", [])[:12], "dudas": du})
+                              "datos": R.get("datos", [])[:12], "dudas": du, "copias": cps})
         nuevas += 1; dudas += bool(du)
         print("  +", "DUDA" if du else "ok", R["titulo"])
     solas = auto_publicar(B, ahora)
