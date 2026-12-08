@@ -10,6 +10,11 @@
    Nadie más lo ve hasta que se decida ponerlo para todos (entonces la foto se sacaría sola, ver COMO_CONTINUAR).
    ===================================================================== */
 (function(){
+/* 8 dic. 2026 (Pedro): «que mantenga el dibujo, la imagen desde el radar queda fea» → prueba descartada.
+   Se borra la foto guardada en el móvil y no se hace nada más (la tarjeta queda con su dibujo de siempre). */
+try{localStorage.removeItem('bnTarjeta3d');}catch(e){}
+window.tarjeta3d=function(){};
+if(true)return;
 const css=document.createElement('style');
 css.textContent=`#pvBox .pv3dF{position:absolute;inset:0;z-index:3;pointer-events:none;background-position:center 62%;background-size:cover;
   -webkit-mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 22%,#000 46%);mask-image:linear-gradient(180deg,transparent 0%,rgba(0,0,0,.35) 22%,#000 46%);

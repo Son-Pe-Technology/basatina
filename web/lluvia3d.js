@@ -218,19 +218,7 @@ async function abrir(centro,nombre,gps){if(V)return;
   $('ll3Ver').onclick=e=>{V.ver=!V.ver;e.target.classList.toggle('on',V.ver);};
   /* 📸 7 dic. 2026 (PRUEBA, solo administradores): sacar una foto de esta vista para el fondo de la tarjeta del tiempo
      del Inicio (tarjeta-3d.js). Se saca sin nubes ni lluvia (las anima la tarjeta) y se guarda solo en este móvil. */
-  try{if(typeof window.bnSuper==='function'&&window.bnSuper()){const f=$('ll3Foto');
-    const pinta=()=>{let hay=false;try{hay=!!localStorage.getItem('bnTarjeta3d');}catch(e){}
-      f.innerHTML=`<button class="btn" type="button" id="ll3FotoSi">📸 Probar en el Inicio</button>${hay?'<button class="btn" type="button" id="ll3FotoNo">Quitar del Inicio</button>':''}`;
-      $('ll3FotoSi').onclick=foto;if(hay)$('ll3FotoNo').onclick=()=>{try{localStorage.removeItem('bnTarjeta3d');}catch(e){}if(window.tarjeta3d)window.tarjeta3d();pinta();toast('La tarjeta del Inicio vuelve a ser la de siempre');};};
-    const foto=()=>{marca('ll3Baja');toast('📸 Bajando la cámara para la foto…');map.easeTo({...BAJA,duration:1500});map.once('moveend',()=>map.once('idle',saca));};
-    const saca=()=>{if(!V)return;const antes=V.ver;V.ver=false;try{map.triggerRepaint();}catch(e){}
-      map.once('render',()=>requestAnimationFrame(()=>{try{const src=map.getCanvas(),w=Math.min(1000,src.width),h=Math.round(src.height*w/src.width),c=document.createElement('canvas');
-          c.width=w;c.height=h;c.getContext('2d').drawImage(src,0,0,w,h);const img=c.toDataURL('image/jpeg',.82);
-          localStorage.setItem('bnTarjeta3d',JSON.stringify({img,t:Date.now(),nom:V.nom}));
-          if(window.tarjeta3d)window.tarjeta3d();pinta();toast('📸 Hecho: cierra y mira la tarjeta del tiempo del Inicio');}
-        catch(e){toast('No se pudo guardar la foto en este móvil');}
-        V.ver=antes;}));};
-    pinta();}}catch(e){}
+  /* 8 dic. 2026: quitada la prueba «📸 Probar en el Inicio / Quitar del Inicio» (Pedro prefiere el dibujo en la tarjeta) */
   const marca=id=>['ll3Baja','ll3Alta','ll3Nav'].forEach(x=>$(x).classList.toggle('on',x===id));
   $('ll3Baja').onclick=()=>{marca('ll3Baja');map.flyTo({...BAJA,duration:1800});};
   $('ll3Alta').onclick=()=>{marca('ll3Alta');map.flyTo({center:yo,zoom:10.2,pitch:50,bearing:0,duration:1800});};
