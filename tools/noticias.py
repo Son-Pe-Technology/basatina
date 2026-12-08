@@ -182,7 +182,8 @@ for nombre, home, dom, palabra in MEDIOS:
                 print("   RSS falló:", f, e)
     if not L: origen = ""
     # si el canal ya es el de la sección de Navarra, no hace falta que el titular diga «Navarra»
-    pal = "" if "navarra" in origen.lower() else palabra
+    # 8 dic. 2026: el canal de Radio Pamplona (Cadena SER) también es todo de aquí
+    pal = "" if ("navarra" in origen.lower() or "radio-pamplona" in origen.lower()) else palabra
     n0 = len(L)
     sel = []
     if L: print("   ejemplo:", L[0]["d"], L[0]["u"][:90], flush=True)   # para revisar en el registro de Actions
