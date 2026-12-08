@@ -38,7 +38,7 @@ const X=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;
 const txt=b=>(b.textContent||'').replace(/\p{Extended_Pictographic}️?‍?\s*/gu,'').trim();
 
 /* src: la caja con los botones de siempre · tit: el nombre del filtro · tit0: el texto de la primera opción («Todas»…) */
-function hm(src,tit,extra){if(!src||src.dataset.bnHm)return null;src.dataset.bnHm='1';
+function hm(src,tit,extra,fuera){if(!src||src.dataset.bnHm)return null;src.dataset.bnHm='1';
   const f=document.createElement('div');f.className='bnHm m6Hm noFB';
   f.innerHTML=`<button class="bnHmB" type="button" aria-expanded="false"><span class="bnHmT"><small></small><b></b></span><span class="bnHmF" aria-hidden="true">▾</span></button><div class="bnHmL" role="menu"></div>`;
   src.before(f);
@@ -49,7 +49,7 @@ function hm(src,tit,extra){if(!src||src.dataset.bnHm)return null;src.dataset.bnH
   bt.onclick=e=>{e.stopPropagation();const o=!f.classList.contains('abierto');document.querySelectorAll('.m6Hm.abierto').forEach(x=>x.classList.remove('abierto'));f.classList.toggle('abierto',o);bt.setAttribute('aria-expanded',o);
     if(o){const on=L.querySelector('.on');if(on)L.scrollTop=on.offsetTop-L.clientHeight/2;}};
   let sig='';
-  const pinta=()=>{const B=[...src.querySelectorAll(':scope>button')].filter(b=>b.style.display!=='none');
+  const pinta=()=>{const B=[...src.querySelectorAll(':scope>button')].filter(b=>b.style.display!=='none'&&!(fuera&&fuera.includes(txt(b))&&!b.classList.contains('on')));
     const s=B.map(b=>txt(b)+(b.classList.contains('on')?'*':'')).join('|');if(s===sig)return;sig=s;
     const i=B.findIndex(b=>b.classList.contains('on'));
     // 8 dic. 2026 (Pedro): sin las tres rayas y diciendo qué hay dentro: «Grupo · Aves, Anfibios, Arbustos y 10 más»
@@ -67,11 +67,11 @@ window.bnHmFiltro=hm;
 function flora(){const sec=$('t-biodiversidad');if(!sec)return;
   const tp=$('biTp');if(tp&&!tp.dataset.bnHm)hm(tp,'Tipo');
   [['biGBc','Grupo'],['biZBc','Zona']].forEach(([id,t])=>{const b=$(id);if(!b||b.dataset.bnHm)return;
-    const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;hm(b,t,[tl]);});
+    const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;hm(b,t,[tl],id==='biGBc'?['Setas','Arbustos']:null);});   // 8 dic. 2026 (Pedro): Setas y Arbustos ya están en «Tipo»: no se repiten en «Grupo»
   // en «Flores» y «Temporada» no hay grupos ni zonas: se esconden también sus desplegables
-  const on=tp&&tp.querySelector('button.on'),sin=!!on&&/^(Flores|__temp)$/.test(on.dataset.v||'');
+  const on=tp&&tp.querySelector('button.on'),sin=!!on&&/^(Flores|__temp)$/.test(on.dataset.v||''),sinG=sin||(!!on&&/^(Setas|Arbustos)$/.test(on.dataset.v||''));
   ['biGBc','biZBc'].forEach(id=>{const b=$(id),f=b&&b.previousElementSibling&&b.previousElementSibling.classList.contains('bnHm')?b.previousElementSibling:null;
-    if(f)f.style.display=sin?'none':'';});}
+    if(f)f.style.display=(id==='biGBc'?sinG:sin)?'none':'';});}
 
 /* ---------- las demás listas de botones largas (bcChips) ---------- */
 const NOM={coZBc:'Zona',coEBc:'Cocina',doZBc:'Zona',paTBc:'Tipo',paZBc:'Zona',gsFuelBc:'Combustible'};
