@@ -1,29 +1,16 @@
-== https://www.ign.es/wms-inspire/mdt: fallo HTTP Error 404: Not Found
-== https://servicios.idee.es/wms-inspire/mdt
-   EL.SpotElevation  ·  Puntos acotados
-   EL.ContourLine  ·  Curvas de nivel
-   EL.ElevationGridCoverage  ·  Modelo Digital del Terreno
-   estilo: puntosacotados  ·  IGN: Estilo de puntos acotados
-   estilo: EL.SpotElevation.Default  ·  Estilo por defecto Inspire de Puntos Acotados
-   estilo: curvasnivel  ·  IGN: Estilo de curvas de nivel
-   estilo: EL.ContourLine.Default  ·  Estilo por defecto Inspire de Curvas de Nivel
-   estilo: Elevaciones  ·  IGN: Estilo de elevaciones del terreno
-   estilo: EL.ElevationGridCoverage.Default  ·  Estilo por defecto de coberturas grid
-== https://www.ign.es/wms-inspire/ign-base
-   IGNBaseTodo  ·  Callejero
-   IGNBaseTodo-nofondo  ·  Callejero recortado
-   IGNBaseTodo-gris  ·  Callejero gris
-   IGNBaseOrto  ·  Callejero para imagen
-   estilo: default  ·  IGNBase
-   estilo: default  ·  IGNBase
-   estilo: default  ·  IGNBase gris
-   estilo: default  ·  IGNBase orto
-== https://www.ign.es/wms-inspire/mapa-raster
-   mtn_rasterizado  ·  Mapas raster del IGN
-   fondo  ·  Fondo
-   estilo: default  ·  Estilo por defecto de visualización
-   estilo: default  ·  Estilo por defecto de visualización
-ign_mdt_sombra: fallo HTTP Error 404: Not Found
-idee_mdt: image/png 60462 bytes
-idee_relieve: text/xml;charset=UTF-8 427 bytes
-ign_base: image/png 361757 bytes
+252/185: 121819
+252/186: 125283
+252/187: 135858
+252/188: 145814
+253/185: 105563
+253/186: 107308
+253/187: 136879
+253/188: 147250
+254/185: 113142
+254/186: 124014
+254/187: 143938
+254/188: 151819
+255/185: 120653
+255/186: 127378
+255/187: 139000
+255/188: 158392
