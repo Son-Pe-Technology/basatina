@@ -1,19 +1,31 @@
-"""Lista las capas WMS de IDENA relacionadas con bosques/vegetación (para el mapa forestal de la app)."""
-import re, ssl, urllib.request
-CTX = ssl._create_unverified_context()   # solo para listar capas del Ministerio
-UA = {"User-Agent": "PedritoControlRioArga/2.0 (+https://github.com/Son-Pe-Technology/basatina)"}
+"""Prueba (8 dic. 2026): capas de relieve sombreado del IGN para el mapa del Inicio."""
+import re, urllib.request
+UA = {"User-Agent": "BasatiNA/5 (+https://github.com/Son-Pe-Technology/basatina)"}
 out = []
-for url in ["https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
-            "https://wms.mapama.gob.es/sig/Biodiversidad/MFE/wms.aspx?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0"]:
+CAPS = ["https://www.ign.es/wms-inspire/mdt?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+        "https://servicios.idee.es/wms-inspire/mdt?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+        "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0",
+        "https://www.ign.es/wms-inspire/mapa-raster?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0"]
+for u in CAPS:
     try:
-        x = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120, context=CTX).read().decode("utf-8", "replace")
-        out.append(f"## {url} ({len(x)} car.)")
-        for m in re.finditer(r"<Layer[^>]*>\s*<Name>([^<]+)</Name>\s*<Title>([^<]*)</Title>(.*?)</Layer>", x, re.S):
-            name, title, rest = m.group(1), m.group(2), m.group(3)
-            if re.search(r"cultivo|aprovech|mapa forestal|MFE|especie|haya|pino|frondos|conifer|arbolad|singular", name + " " + title, re.I):
-                q = "queryable" if 'queryable="1"' in m.group(0)[:200] else ""
-                out.append(f"- {name} :: {title} {q}")
+        x = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read().decode("utf-8", "replace")
+        out.append("== " + u.split("?")[0])
+        for m in re.finditer(r"<Layer[^>]*>\s*<Name>([^<]+)</Name>\s*<Title>([^<]*)</Title>", x):
+            out.append(f"   {m.group(1)}  ·  {m.group(2)}")
+        for m in re.finditer(r"<Style>\s*<Name>([^<]+)</Name>\s*<Title>([^<]*)</Title>", x):
+            out.append(f"   estilo: {m.group(1)}  ·  {m.group(2)}")
     except Exception as e:
-        out.append(f"fallo {url}: {e}")
+        out.append(f"== {u.split('?')[0]}: fallo {e}")
+B = "41.88,-2.55,43.47,-0.70"
+PRU = {"ign_mdt_sombra": "https://www.ign.es/wms-inspire/mdt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=EL.GridCoverage&STYLES=&CRS=EPSG:4326&BBOX=" + B + "&WIDTH=600&HEIGHT=640&FORMAT=image/png",
+       "idee_mdt": "https://servicios.idee.es/wms-inspire/mdt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=EL.GridCoverage&STYLES=&CRS=EPSG:4326&BBOX=" + B + "&WIDTH=600&HEIGHT=640&FORMAT=image/png",
+       "idee_relieve": "https://servicios.idee.es/wms-inspire/mdt?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=Relieve&STYLES=&CRS=EPSG:4326&BBOX=" + B + "&WIDTH=600&HEIGHT=640&FORMAT=image/png",
+       "ign_base": "https://www.ign.es/wms-inspire/ign-base?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=IGNBaseTodo&STYLES=&CRS=EPSG:4326&BBOX=" + B + "&WIDTH=600&HEIGHT=640&FORMAT=image/png"}
+for k, u in PRU.items():
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90); b = r.read()
+        open(f"tools/prueba_{k}.png", "wb").write(b); out.append(f"{k}: {r.headers.get('Content-Type')} {len(b)} bytes")
+    except Exception as e:
+        out.append(f"{k}: fallo {e}")
 open("tools/wms_info.txt", "w", encoding="utf-8").write("\n".join(out))
-print("\n".join(out))
+print("\n".join(out[:20]))
