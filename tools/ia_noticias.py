@@ -366,7 +366,7 @@ def auto_publicar(B, ahora):
         P["items"].insert(0, nueva); recientes.append(nueva); hechas += 1
         print("  ✅ publicada sola ·", t)
     if hechas:
-        P["items"] = P["items"][:40]; P["t"] = ah
+        P["items"] = P["items"][:120]; P["t"] = ah   # 8 dic. 2026: 120 (antes 40), unos 5 días
         json.dump(P, open(PUB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return hechas
 

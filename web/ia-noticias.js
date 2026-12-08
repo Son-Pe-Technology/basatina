@@ -32,6 +32,8 @@ const st=document.createElement('style');st.textContent=`
 /* 5 dic. 2026 (Pedro: «más elegantes»): tarjetas con foto, tema de color y entradilla; al tocar se abre el lector (#iaLec) */
 #iaPub>b{display:block;font-size:18px;font-weight:900;margin-bottom:4px}
 #iaPub .iaN{padding:10px 0;border-top:1px solid #eef2ec}#iaPub .iaN:first-of-type{border-top:none}
+#iaPub .iaDia{margin:14px 0 2px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#2e6b34}#iaPub .iaDia+.iaN{border-top:none}
+#iaPub .iaDest{background:#f3f8f0;border-radius:14px;padding:12px;border:1px solid #dbe8d3}#iaPub .iaDest .iaT{font-size:1.12em}
 #iaPub .iaCard{display:flex;gap:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 #iaPub .iaCard:active{opacity:.75}
 #iaPub .iaTh{flex:none;width:92px;height:92px;border-radius:14px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat;
@@ -125,9 +127,19 @@ window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
 async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
   // 4 dic. 2026 (Pedro): pestañas por tipo arriba de Noticias (noticias-pestanas.js pone window.npCat y window.npEs)
   const npC=window.npCat||'Todo',npOk=x=>npC==='Todo'||(window.npEs?npEs(x.cat,npC):x.cat===npC);
-  const P=(PD.items||[]).filter(npOk).slice(0,npC==='Todo'?12:40),pub=$('iaPub');
+  // 8 dic. 2026 (Pedro): todas (antes 12 en «Todo»), la destacada arriba (la que cuentan más medios en las últimas 24 h)
+  // y el resto separadas por días: Hoy, Ayer, Lunes 7…
+  const P=(PD.items||[]).filter(npOk).slice(),pub=$('iaPub');
+  {const nf=x=>(x.fuentes||[]).length,ok=x=>x.cat!=='Sucesos'&&nf(x)>=3&&Date.now()-Date.parse(x.pub)<864e5,d=P.filter(ok).sort((a,b)=>nf(b)-nf(a))[0];
+   P.forEach(x=>delete x._dest);if(d){P.splice(P.indexOf(d),1);P.unshift(d);d._dest=true;}}
+  const diaDe=x=>{const t=new Date(x.pub);if(isNaN(t))return '';const h=new Date(),a=new Date(Date.now()-864e5);
+    if(t.toDateString()===h.toDateString())return 'Hoy';if(t.toDateString()===a.toDateString())return 'Ayer';
+    const s=t.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});return s[0].toUpperCase()+s.slice(1);};
+  let diaAnt=null;
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
-  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);return `<div class="iaN" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
+  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de este tipo.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
+    const dd=x._dest?'Destacada':diaDe(x),cab=dd&&dd!==diaAnt?`<div class="iaDia">${X(dd)}</div>`:'';if(!x._dest)diaAnt=dd;else diaAnt='Destacada';
+    return cab+`<div class="iaN${x._dest?' iaDest':''}" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
