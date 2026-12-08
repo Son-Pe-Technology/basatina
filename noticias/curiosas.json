@@ -1,14 +1,7 @@
 {
-"t": "2026-12-08T11:25Z",
-"turno": "2026-12-08-m",
+"t": "2026-12-08T17:25Z",
+"turno": "2026-12-08-t",
 "dest": [
-{
-"k": "2026-12-02-n",
-"t": "Las canciones, artistas y pódcasts que dominan Spotify Wrapped 2026: del insólito récord de Bad Bunny en España al doblete histórico de Quevedo",
-"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2VCRDQyQmdQaF9XRFJvbjhYb09WRVdUMXd2dXA3UFROeHJMUjhOVzF0VHFnV0lLUXFFY0xXaF9GNnBoVUtmZXo5b3d2emdVZFNFN05aQjJlWlRnai1XN012ZDhYeU9CVkJVNlR2Ym5ac0VSMmV3TkRtWDZKZDU2NnpHR0tJMEFvRTRRaUpyMDRtODJGODNMSlRvSFA3NnlHRlZVVV9iQUJtbUpnektmNm9NQjlVTG5ONlhscVdpZ0xCUGt2MW1Bc3VR?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-02T18:30Z"
-},
 {
 "k": "2026-12-03-m",
 "t": "Se reunieron más de 13.000 músicos en Caracas para hacer historia y romper récord Guinness de la banda más grande (+fotos y video)",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
 "f": "La Opinión de Zamora",
 "d": "2026-12-07T19:08Z"
+},
+{
+"k": "2026-12-08-t",
+"t": "La curiosa razón por la que los marineros vascos llevaban tanta sidra en sus barcos",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0lKUXZvRTdjNDN0UUFjb0xpS0V3R1hnNWNKNnRsd0VjWEFVYW15bkF6Q3k1NHQ0RDcyMVgxZndNV2trVjBLMHVaWU8wZWNIeGJURUlrRFR1MHd0dXZGT0ZrWXIwQTNVQW0yREZaZ1V0MUJ1bThzVXhWN2pUMkZjeWM4cnRKZGZkSFdvMElTNE1MMWc0bEhn?oc=5",
+"f": "Hogarmania",
+"d": "2026-12-08T17:06Z"
 }
 ],
 "items": [
@@ -96,18 +96,53 @@
 "p": 6
 },
 {
-"t": "El truco insólito de una dueña de gatos para proteger su árbol de Navidad se volvió viral",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUW1nUUJrLVVFbUpJeEM5WjJOUENXVHh5TV9oNFVXaEktVkUxWnJINVY0NU14LVpZS2FLcU05RnRKaHRqWFFpcUl5bC1WbTJwN2RtdHctZ1lCTTdlVHVyQUtocktYZ1J0dW9RTjZ5WUZJWlcxeDRKb0VHYUJBN0lzamtiZDJJRVNOS0lHVmhBUnIxallaYTlfNnpyc0RZVHJzb05sWm5lUzY4UEZqSXhJZl9zNEdMVm9YRktWdUVtVQ?oc=5",
-"f": "wamiz.es",
-"d": "2026-12-06T12:05Z",
-"p": 6
-},
-{
 "t": "Carmen Machi cuenta en 'La Revuelta' la surrealista anécdota que vivió con Robert De Niro en Madrid",
 "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
 "f": "La Opinión de Zamora",
 "d": "2026-12-07T19:08Z",
 "p": 5
+},
+{
+"t": "La curiosa razón por la que los marineros vascos llevaban tanta sidra en sus barcos",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0lKUXZvRTdjNDN0UUFjb0xpS0V3R1hnNWNKNnRsd0VjWEFVYW15bkF6Q3k1NHQ0RDcyMVgxZndNV2trVjBLMHVaWU8wZWNIeGJURUlrRFR1MHd0dXZGT0ZrWXIwQTNVQW0yREZaZ1V0MUJ1bThzVXhWN2pUMkZjeWM4cnRKZGZkSFdvMElTNE1MMWc0bEhn?oc=5",
+"f": "Hogarmania",
+"d": "2026-12-08T17:06Z",
+"p": 3
+},
+{
+"t": "La divertida reacción de Penélope Cruz a su nominación a los Globos de Oro y su felicidad por el éxito de Javier Bardem y 'La bola negra'",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTWNhNnNaMzJyU1hNYll5amNLb0Q4VENRUUJnUjdmblhsUjZfTEljTlJpdGRpZFpROGp5QmV5c1A3NWh2NDYtNnZnQmQyQ2RCNF9aakFfVG5QQ3d0NjduU1h2NmZ5ajlsUTMyVF9ycmpFS0VLRkhYUDJPOTVhbkplNkNRWEFPNENsZExXUlI4NnBkM00yWG5na2hxUG5BOWhxS0NqT3pHNzNwdXVrVUdUQXB3T1VESTFfMkxoSjRUVHdGMW9SQkR0bVJTZXpxLTFOUTlLUXhxdnRBTjRL?oc=5",
+"f": "Vanitatis",
+"d": "2026-12-08T16:16Z",
+"p": 3
+},
+{
+"t": "Por qué el árbol de Navidad tiene forma de triángulo y otras curiosidades científicas que esconden estas fiestas",
+"u": "https://cadenaser.com/murcia/2026/12/08/por-que-el-arbol-de-navidad-tiene-forma-de-triangulo-y-otras-curiosidades-cientificas-que-esconden-estas-fiestas-radio-murcia/",
+"f": "Cadena SER",
+"d": "2026-12-08T16:04Z",
+"p": 3
+},
+{
+"t": "La posible sanción a Larcamón por su surrealista expulsión en el Sporting-Granada; el árbitro reconoce que no le faltó al respeto",
+"u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNd0tqWUhMdFpOVnFlSmJFaXQxcWNnRGktME5iOHFNTTV4dW9uaWIxMDZqdXBxZUFtSkVsTWFpbWVuT2pXY2lFZk4xdnlaOXBrZjhzSnh5eWhkM2dva1JDSldtRk5GWXp1T092ODF5VGh6aElmcmNLcVpOMUdxYUczdDNGbXFoT2RpVm9lb2ZfSjBhaWtFZ0xwX2d1SDRVcy1fVk1uUThJRVVhdFFLTHFBbVhCZ29jMnJiREVxcGlQbW1WZzJQbk5FMXRXNWxwV0tKbExpZERJNkRPbTY4S2FXdFRSTFNvU29ScGY2VER1ZWtoanNjbDVCUEVTSTlIVkxJQnhMNDN6bFhBMHhUWWZjVWFRWdIBrwJBVV95cUxNdVVHNlVQUWs5UWJwVjBISUQzYl9yWkgtMEkzYkdfd25CTkJITkZaRHBhdnBoOUlIcHJsTnpDeEFGNzdseTBkSlN1QkpKLW55aWVfeTdUVXlMV1Y5Vnl2YW40TEpIeWpUbll5cDl5bVdfV19oNnRrLVRhdTBINURFbXYxZ1luUVBFQUczb0dJM1FDbUdzTUxUek83OElCUnRjcXJrSktGTl9zLVlTNkRHemJPWXhUM3BxQTZodjNZeHNDM1oySHVaR1A3YVRXdklENGVPMEY3bVRYWWNZSmFBZWZ6b05vb0FmcW9XVS1YTndtVkwtMHlnMnJwUThpTjE3aW9sTFhYNThUSVRmZlItMHFJSVBrSmV6Uktad1FMV3Qya0kzSXNfSU9xQ2FSNlU?oc=5",
+"f": "La Voz de Asturias",
+"d": "2026-12-08T13:09Z",
+"p": 3
+},
+{
+"t": "Miniserie surrealista casi perfecta: un aspirante a James Bond y una nominación al Globo de Oro",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREdiNEotV1kwUDMwdlJyTXg3cjkzczYtbi1idThSRHl4QXJ4R3VicXpFY3lVNm1GYmFwYWRSZy1TSm9sVEt5eG1MUDhKVXNqNGhzQy14VVVHUzdDalYtYVlVRkItRVFBc3podllRUl9QQTNXY3oyWGpvOXNkUFZvR2l2WG5EckstZk51Qm1ieGdBQldmMkZNR3NoeGluWS1GV2Y3NEo3VHpCSU10c3RKcHoySTdTeXBLNHRSZ2YtMUdUeHJXRm10N3N5OUljS045VkE?oc=5",
+"f": "Noticias de Almería y provincia",
+"d": "2026-12-08T12:03Z",
+"p": 3
+},
+{
+"t": "La icónica chaqueta de 'Thriller' de Michael Jackson se vende por 13,3 millones de dólares y bate récords",
+"u": "https://www.20minutos.es/gente/iconica-chaqueta-thriller-michael-jackson-se-vende-por-13-3-millones-dolares-bate-records-historicos_7070770_0.html",
+"f": "20minutos",
+"d": "2026-12-08T11:40Z",
+"p": 3
 },
 {
 "t": "Michel Houellebecq, escritor: \"Es una idea curiosa reproducirse cuando ni siquiera te gusta la vida\"",
@@ -138,13 +173,6 @@
 "p": 3
 },
 {
-"t": "El discreto refugio de la reina Sofía en La Zarzuela: perros, burros y una postal de Navidad",
-"u": "https://www.elcorreo.com/sociedad/discreto-refugio-reina-sofia-zarzuela-perros-burros-20261208074221-nt.html",
-"f": "El Correo",
-"d": "2026-12-08T06:49Z",
-"p": 3
-},
-{
 "t": "¿Por qué comemos 12 uvas en Nochevieja? El curioso origen de una tradición que se repite cada año",
 "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWRzRGlPZ3FOVU5qSFJfZFhRYlpTbDBsbDJjUzE0aFR3U0NBMjBuSW9oUFlQb1owemRYRXJnSXhrVXBDQ3MyRk5NM3JzUnhyVnlPakV4SmVIMmZDTjdTZWlmM3BOd0c5VUpOOXhjQnFiYUg2NmRyeVdXM0RiemJ1RnNpcmtBVXZIRmhySGgyUmRRT3QySlZmTDEzYzI4RVFaazUzT0tUaGVTZDQwMGF1a1dEdFdQWEFDUjM0RE5oWHBoQVg4UVZkcHR4YkJRM2o2M3lLTTlYWFVWQdIB3wFBVV95cUxONW9IX04wTW9lVmllclNBZXFock5IZ1RmN2t0UlBfWklUOTVNcjVySDFKNV9NUzdwbWM3NUVvb0lmZHoxWE05VzZsNmszaVBUeHM2amxpUG5hSjA4RElhSjJGNkJJaXo4VDFhNC02TmFqZ1JfMnF4ejZ3b3BnY0UxbWtCVzBtVEMzMHVMYk9kQVZLSHJNTV9uRW4zcWF1SERNUEM1MzJqOWQyYVRiLTFMZExOc2lCcV9qVUdiejRIZldwVnpjNDZVY3Zlam1fYjZnM2ktWXZ5VHJyaUJ4VnE0?oc=5",
 "f": "The Objective",
@@ -159,39 +187,39 @@
 "p": 3
 },
 {
+"t": "\"Usamos solo el 10% del cerebro\": el origen real de uno de los mitos más repetidos sobre la mente humana",
+"u": "https://www.telecinco.es/noticias/curioso/20261207/usamos-10-por-ciento-cerebro-origen-mito_18_020637607.html",
+"f": "Telecinco",
+"d": "2026-12-07T05:15Z",
+"p": 3
+},
+{
 "t": "Banksy rinde un homenaje insólito a la mirada caída de Michael Caine",
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGxVX1lMSDZRWXF2M2sxUVkyZlZWWThkdE1Rd2pIU050eE94M1U5T1hHWG9UbU1zTmhnbWJvakg4WUtqNXp5RmRkYTNkd01qWXAzLWVGZ0FjdlluTGRBWVgySG1PQnozZG1UaTkyUkdWS0RSV3UtV0lBUE1KNzh5SWx0SnZfTDdoREVPRjJ6bDRCeDE1dTJxM28zbGhYb3g2WVBPaDZacm9waVU4bTEybDVyWW1GLVMx0gG-AUFVX3lxTE9LX255dXUwR3FUWDZncncwRlhaWWdIcmJxZDRDRmtHUzlubmhFRWNSYVVJYW9fbHBKbWg0TWg1TlNoa3hjX0ZKMWlibmVEYkhlV19nUEUxbzk4anc0ZVBndGdqUWFaenF6VWV3d0VXZ2RZMDRhbWJCOEtiazdaQVh2V05LbTNTcVl3NzByakpRX1liOXFzSW5abFg2N1RaczZsaE1LZFRDWW9rQzJMNmcwU3gyMUF6cTZfb1h0T3c?oc=5",
 "f": "La Vanguardia",
 "d": "2026-12-07T16:41Z",
-"p": 3
+"p": 2
 },
 {
 "t": "El tremendo error en un pedido online que desata las risas: entrega estimada para el año 2050",
 "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTlFwZFFKSVZyc0ZLRlBqUlhnSEhIZFNLVVhQQ21OSHhyLXQtZnZ2V1FmRjFpajZjQm8teTNyb0w2My1WTFFuVTh5WWpENnl6cG5mYkpUOTlGT3BGYWw4Zk5ESWo2OFNnNWJlVkVCSkpYUUhaT3lSZjBCOUstUkdNR0ZqMV9KaEVUTVZJclN2QTFVeUw5VGFiaHFFVkRPNDY2SzRzZmduQ19wRHNvdjNfOTE1THlURDZTN1QtMTluOXFGVWpfbUEtend5UFF0TG5OMzFKMdIB1AFBVV95cUxQTlFwZFFKSVZyc0ZLRlBqUlhnSEhIZFNLVVhQQ21OSHhyLXQtZnZ2V1FmRjFpajZjQm8teTNyb0w2My1WTFFuVTh5WWpENnl6cG5mYkpUOTlGT3BGYWw4Zk5ESWo2OFNnNWJlVkVCSkpYUUhaT3lSZjBCOUstUkdNR0ZqMV9KaEVUTVZJclN2QTFVeUw5VGFiaHFFVkRPNDY2SzRzZmduQ19wRHNvdjNfOTE1THlURDZTN1QtMTluOXFGVWpfbUEtend5UFF0TG5OMzFKMQ?oc=5",
 "f": "Noticias de Navarra",
 "d": "2026-12-07T16:00Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Volkswagen tiene una solución para que sus coches eléctricos no se queden sin dirección y es bastante curiosa",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVWk5Y0YtMFZ6V0pDb0VYVzNsWmE3U1NaSGxIT1FKYWViYzc0RGNjTXZFZk9WX1ZGeUNBcDNTWFlvVHdwNVVILWY5S0ZKRjNlNUczTnhjWUtnVU90NmdjeXJ0SF9FUzY4M1hIa2RXWFZ4YjdJVE91Q1J1RUdMdW5BbHJuSnBEUUc2OW1IclU1Zw?oc=5",
 "f": "Motor.es",
 "d": "2026-12-07T14:00Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Pymes Melilla llevará a los barrios de Melilla la cultura del emprendimiento de la forma más divertida - El",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX1NucjFPZzltR3NyMUVYYXNIQnpGU1hCQ3pqMXhDR3VJNHZlQXBVNUc5ZmFzT3k5NGtIWjAxX1E3dHBvSktvVnlYREN0RHl0c0wycS1RQnhxeWx6YzZKUGsybFBNUmNMVHJpdDBycWxRWGZUQkw1QlZTaVVhdUFRVGMxQkZ0X2Vva0NWX0p2Y19kUU1hTVdhdllUNi1lZ0l0WVVFNHkwTVY2QWJFTlQ2RjRNSk5ySUFKU0dPR25GcHNmQlZqeWgyUVBR0gHPAUFVX3lxTE5LY3p0ZVZONDVMU3JtM0hQWXo2RjBRdXNSUjVNQ2d6TXlucWUyZmRGZ214bmUyWUNqaGNRY0xPVi01V1VITzA3R1dwX1VCSzM0V1Nac1BlcmtNSE0zSVBmWGstN3VHQmNPYmdjYVJsVzdJX1F6dUpFNjlGcFcyZmFfMVNQNnkxWTlNWlJ0eVNxMk4wM0hiU2NYZWQ3eUZOcXRGcGk1dGk2Tm1LWHNFVmdCMzU4YTBrUUFiV1BSMk93OUtZUXJGaDBSWmYzUE0tWQ?oc=5",
 "f": "El Faro de Melilla",
 "d": "2026-12-07T13:06Z",
-"p": 3
-},
-{
-"t": "\"Usamos solo el 10% del cerebro\": el origen real de uno de los mitos más repetidos sobre la mente humana",
-"u": "https://www.telecinco.es/noticias/curioso/20261207/usamos-10-por-ciento-cerebro-origen-mito_18_020637607.html",
-"f": "Telecinco",
-"d": "2026-12-07T05:15Z",
-"p": 3
+"p": 2
 },
 {
 "t": "Cinco generaciones de panaderos y una jefa que sigue mandando: la divertida tradición de una panadería de La Algaba desde 1845",
@@ -219,20 +247,6 @@
 "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUEtkWkhLbU5xcjM5R0o4MEJFb29zWnpJT1h4b1RkallQdWxrVzVnbFc1RU1DMkhwdFZhT203ejNTbXdMVkpVUGFsUnBqaU9KM0JIRmdaVEFNajJnU0F0d21XcUpEel9mSGlnelVZSEpCX3RGRXo4dXhqWFJ5WmNaU3k5NkNFal8tbUJVOGFDQk9TaURzVkc5SFBHeTF4MWNGUi1hZ3EtcGxyd3h2QnFrbk9wQjUwZ0JMMWs1Y0VkYVFmd3ZGU3lLT0tZeXJkdzUxTU9SMkNyMlZwVHFnQnpR0gHfAUFVX3lxTE5QS2RaSEttTnFyMzlHSjgwQkVvb3NaeklPWHhvVGRqWVB1bGtXNWdsVzVFTUMySHB0VmFPbTd6M1Ntd0xWSlVQYWxScGppT0ozQkhGZ1pUQU1qMmdTQXR3bVdxSkR6X2ZIaWd6VVlISkJfdEZFejh1eGpYUnlaY1pTeTk2Q0VqXy1tQlU4YUNCT1NpRHNWRzlIUEd5MXgxY0ZSLWFncS1wbHJ3eHZCcWtuT3BCNTBnQkwxazVjRWRhUWZ3dkZTeUtPS1l5cmR3NTFNT1IyQ3IyVnBUcWdCelE?oc=5",
 "f": "Antena 3",
 "d": "2026-12-06T19:00Z",
-"p": 2
-},
-{
-"t": "La curiosa historia del techo del Mercado de los Encants de Barcelona",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3ZvT0VkOE8tLXZRNUFaNGp2dTdkdEFfcF9WZkw4a1ZVc1lJSDhGMWJiVUtIemp1c3o0aDgwV0M1U1pxSTNWZ2Z2Y1lKQlpGSnMxRDZ0TE5KTUJDWHI4OWdGV3NUM25VWWxJeWVpT0dHTFJDZjZXTXJzUXptdjMwaGlQeDhfS3QxWlAtbVl1NEY3X0U2MVExTVdyQ2pCc0JhU3NWQUFtZngzZjU0blNyendOUTRTdw?oc=5",
-"f": "El Món",
-"d": "2026-12-06T16:03Z",
-"p": 2
-},
-{
-"t": "Cien caganers rechazan la censura de Instagram en la \"caganerada\" de Ripoll: \"Surrealista\"",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZktWZ0NvRV8tXzd3U3VYWHR4LXlnMWY4Q0cxT3hZRGxiTG96RmxoQ295WHF2QWFIYXRrc25RUE9fa0txV2o3UGZyUC14YkNUaXVsWWpPR2hVNlRwUE1EdWpERnNZZWRqekJaeHprN0tUNjZWNWpPZ2RMMHBwZHBvY0dtcDA4WkxHa3BXdEw0bzVOUG5jVVZoTnBkLWM0c2dWMnJFZE1PdTRQZ2tsMGlQVFVKcThmNUpPTFFEU3BpQ3RJSHV1a0d1Mw?oc=5",
-"f": "El Nacional.cat",
-"d": "2026-12-06T15:37Z",
 "p": 2
 }
 ]
