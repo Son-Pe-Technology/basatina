@@ -22,7 +22,7 @@ Para quitar temas: una palabra más en NO (sin tildes, en minúsculas).
 Lo ejecuta GitHub Actions (.github/workflows/noticias.yml) cada 2 horas. Los datos van fuera de web/,
 así que no cambian la versión de la pantalla: la app los lee de GitHub al abrir «Titulares».
 """
-import json, re, html, time, datetime, email.utils, urllib.request, urllib.parse, unicodedata, os
+import os, json, re, html, time, datetime, email.utils, urllib.request, urllib.parse, unicodedata
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reglas_noticias import prohibida   # 24 nov. 2026: suicidios, delitos sexuales, Iglesia, menores (salvo logros)
@@ -73,6 +73,43 @@ FUERA = ("navarra.com", "okdiario.com", "elmundo.es")
 # secciones que no se publican, por la ruta de la dirección (política, opinión, esquelas y la propaganda del propio medio)
 # /podcast/ (20 nov. 2026): los programas de radio de COPE («Herrera en COPE en Navarra», «La Linterna»…) no son noticias
 PATH_NO = ("/politica/", "/opinion/", "/esquelas/", "/obituarios/", "/comunicacion/", "/elecciones", "/podcast/")
+
+
+# 9 dic. 2026 (Pedro: «hay noticias que no son de aquí, una del Barcelona»): las secciones generales de los medios
+# (deportes, nacional, economía, programas…) traen también lo de fuera. De esas, solo pasa lo que nombra Navarra,
+# Osasuna o un pueblo de Navarra (los nombres salen de web/pueblos.js). La pelota y las secciones de Navarra pasan siempre.
+GENERAL = re.compile(r"/(deportes|actualidad|nacional|internacional|mundo|espana|economia|negocios|vivir|gente|programas|tecnologia|television|sociedad)(/|-)|-nacional/")
+SIEMPRE = re.compile(r"/(osasuna|pelota|dn-running|navarra|pamplona[a-z-]*|tudela[a-z-]*|tafalla[a-z-]*|estella[a-z-]*|emisoras/navarra)/")
+LOCAL_FIJO = ["navarr", "nafarro", "pamplon", "iruna", "osasuna", "sadar", "ardoi", "anaitasuna", "osés construccion", "oses construccion",
+              "basket navarra", "xota", "sanfermin", "san fermin", "bardenas", "irati", "baztan", "roncal", "ribera navarra"]
+# nombres de pueblo que también son palabras corrientes o apellidos muy comunes: no cuentan solos
+PUEBLO_NO = {"cortes", "garde", "arce", "lana", "ochagavia", "urroz", "sada", "abaurrea", "oco", "mues", "gallues", "orbara", "lerga", "beire", "goni", "valle", "ribera"}
+def _pueblos():
+    try:
+        t = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "web", "pueblos.js"), encoding="utf-8").read()
+        N = set()
+        for n in re.findall(r'"n":"([^"]+)"', t):
+            for x in n.split("/"):
+                x = nrm(x.strip())
+                if len(x) >= 5 and x not in PUEBLO_NO: N.add(x)
+        return N
+    except Exception as e:
+        print("   (sin lista de pueblos:", e, ")")
+        return set()
+PUEBLOS_N = None
+# solo se mira en los medios que mezclan lo de aquí y lo de fuera (el Ayuntamiento, Navarra Capital… son todo de aquí)
+MIXTOS = {"Diario de Navarra": GENERAL, "COPE": GENERAL, "Cadena SER": GENERAL, "Pamplona Actual": re.compile(r"-nacional/")}
+def es_local(t, u, medio="Diario de Navarra"):
+    """¿Habla de Navarra? (para las secciones generales de los medios que mezclan)"""
+    global PUEBLOS_N
+    G = MIXTOS.get(medio)
+    if not G or SIEMPRE.search(u.lower()): return True
+    if not G.search(u.lower()): return True
+    # el título y la ruta de la dirección, SIN el dominio («diariodenavarra.es» diría siempre «navarra»)
+    x = " " + nrm(t) + " " + nrm(urllib.parse.unquote(urllib.parse.urlparse(u).path)).replace("-", " ").replace("/", " ") + " "
+    if any(w in x for w in LOCAL_FIJO): return True
+    if PUEBLOS_N is None: PUEBLOS_N = _pueblos()
+    return any(re.search(r"\b" + re.escape(p) + r"\b", x) for p in PUEBLOS_N)
 
 
 def fuera(u):
@@ -195,6 +232,7 @@ for nombre, home, dom, palabra in MEDIOS:
         if pal and pal not in nt and pal not in nrm(x["u"]): continue
         if any(w in nt for w in NO): continue
         if prohibida(x["t"]): continue
+        if not es_local(x["t"], x["u"], nombre): continue   # Barça, Villarreal, el SMI de España… (ver GENERAL)
         k = re.sub(r"\W+", "", nt)[:70]
         if k in vistos: continue
         vistos.add(k)
