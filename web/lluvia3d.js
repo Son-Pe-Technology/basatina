@@ -148,7 +148,7 @@ async function abrir(centro,nombre,gps){if(V)return;
     // 6 dic. 2026: en el S25 Ultra el mapa no se veía (negro) aunque las nubes sí: se guarda el dibujo del mapa entre fotogramas
     canvasContextAttributes:{preserveDrawingBuffer:true,antialias:false},
     style:{version:8,sources:{
-      sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:19,attribution:'Ortofoto PNOA © IGN'},
+      sat:{type:'raster',tiles:[PNOA],tileSize:256,maxzoom:13,/* 8 dic. 2026, Pedro: el IGN sirve de lejos el mosaico de satélite Sentinel-2 (verde) y de cerca las fotos de avión PNOA (otro color); con tope en el nivel 13 todo sale con el verde del Sentinel, sin el corte de tonalidad */attribution:'Ortofoto PNOA © IGN'},
       dem:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium',attribution:'Relieve: Terrain Tiles (AWS)'},
       demh:{type:'raster-dem',tiles:[DEM],tileSize:256,maxzoom:14,encoding:'terrarium'}},
      layers:[{id:'fondo',type:'background',paint:{'background-color':'#b9c4cc'}},{id:'sat',type:'raster',source:'sat'},
