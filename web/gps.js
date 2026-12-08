@@ -217,7 +217,7 @@ svSec('gps',`<div class="noFB">
  <button class="gpsBig" id="gpsGo" type="button" disabled>▶️ Empezar</button>
  <button class="gpsBig gris" id="gpsGm" type="button">Abrir en Google Maps</button>
 </div>
-<div class="card" id="gpsIsoC"><b>⏱️ ¿Hasta dónde llego?</b>
+<div class="card" id="gpsIsoC" style="display:none"><!-- 8 dic. 2026 (Pedro): quitado de la pantalla --><b>⏱️ ¿Hasta dónde llego?</b>
  <div class="note" style="margin:4px 0 6px">Desde donde estás y con el modo de arriba (coche, bici o a pie).</div>
  <div class="gpsSeg" id="gpsIsoB"><button type="button" data-t="15">15 min</button><button type="button" data-t="30">30 min</button><button type="button" data-t="60">1 hora</button></div>
  <div id="gpsIsoR"></div>

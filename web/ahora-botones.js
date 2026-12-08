@@ -9,6 +9,8 @@
      Hora a hora (cuadro nuevo)    → la tabla de las próximas 48 horas (#tdHoras, tiempo-detalle.js)
    Los apartados no se rehacen: se mueven debajo de su fila de cuadros y se esconden o se enseñan.
    Como cada archivo los vuelve a pintar por su id, siguen funcionando igual (cambio de pueblo, etc.).
+   8 dic. 2026 (noche, Pedro): «Próximas 3 horas» quitado (daba lo mismo que «Lluvia hoy») y cada cuadro abre
+   su apartado en una PANTALLA NUEVA (encima de todo, con «← Volver»), en vez de desplegarlo más abajo.
    ===================================================================== */
 (function(){
 const $=id=>document.getElementById(id);
@@ -26,7 +28,18 @@ const st=document.createElement('style');st.textContent=`
 .taC.taBt.on:after{transform:rotate(-135deg);top:17px}
 .taOff{display:none!important}
 .taDet>.card{margin:10px 0 0!important;box-shadow:none!important;border:1px solid rgba(61,112,49,.22)!important;background:#fbfdf9!important}
-.taDet:empty{display:none}`;
+.taDet:empty{display:none}
+.taC.taQuita{display:none!important}
+.taG .taC.taAncho{grid-column:1/-1}
+.taC.taBt:after{transform:rotate(-45deg)!important;top:15px!important}
+#taPant{position:fixed;inset:0;z-index:9000;background:var(--bg,#f3f5f1);display:flex;flex-direction:column;animation:taEntra .18s ease-out}
+@keyframes taEntra{from{transform:translateX(30px);opacity:.4}to{transform:none;opacity:1}}
+#taPant .taPC{flex:none;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:#fff;border-bottom:1px solid #e3e9e0;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+#taPant .taPC button{border:0;background:#eef4ec;color:#2e5a25;font:inherit;font-weight:800;font-size:15px;padding:9px 14px;border-radius:12px;cursor:pointer}
+#taPant .taPC b{font-size:18px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#taPant .taPB{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 12px calc(20px + env(safe-area-inset-bottom))}
+#taPant .taPB>*{display:block!important}
+#taPant .taPB>.card,#taPant .taPB .card{margin:0 0 10px!important}`;
 document.head.appendChild(st);
 
 // sitios donde se despliega: debajo de la 1.ª fila de cuadros (dentro de la tarjeta, tras #tNow) y debajo de la 2.ª (tras #tExtra)
@@ -61,15 +74,25 @@ function clave(c){if(c.dataset.taK)return c.dataset.taK;const t=titulo(c);
   const k=Object.keys(MAPA).find(x=>x===t||tr(x))||
   (c.dataset.ta==='presion'?'Presión':c.dataset.ta==='horas'?'Hora a hora':null);if(k)c.dataset.taK=k;return k;}
 
+const TIT={'Lluvia hoy':'🌧️ Lluvia','Viento':'💨 Viento','Polen':'🌼 Polen','Presión':'🧭 Presión atmosférica','Hora a hora':'🕐 Hora a hora'};
+let SCR=0;
 function abre(c){const k=clave(c),id=MAPA[k],det=$(id);if(!det)return;
-  if(ABIERTO&&ABIERTO.det===id&&ABIERTO.k===k){cierra();return;}
   cierra(true);
-  const [a,b]=huecos(),hueco=c.closest('#tNow')?a:b;hueco.appendChild(det);
+  SCR=window.scrollY;
+  const P=document.createElement('div');P.id='taPant';P.setAttribute('role','dialog');
+  const tt=TIT[k]||k;P.innerHTML=`<div class="taPC"><button type="button" id="taPVol">← ${typeof trT==='function'?trT('Volver'):'Volver'}</button><b>${tt}</b></div><div class="taPB"></div>`;
+  document.body.appendChild(P);P.querySelector('.taPB').appendChild(det);
   det.classList.remove('taOff');
   if(det.classList.contains('msPl'))det.classList.add('abierto');   // los plegables (presión, polen), abiertos del todo
+  $('taPVol').onclick=()=>cierra();
+  document.documentElement.style.overflow='hidden';
   ABIERTO={det:id,k};marca();
-  setTimeout(()=>{try{const r=det.getBoundingClientRect();if(r.top>window.innerHeight*.75||r.top<60)det.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}},60);}
-function cierra(sin){if(ABIERTO){const d=$(ABIERTO.det);if(d)d.classList.add('taOff');}ABIERTO=null;if(!sin)marca();}
+  // los mapas y gráficas que se dibujan según su tamaño, se vuelven a dibujar ya en la pantalla nueva
+  setTimeout(()=>window.dispatchEvent(new Event('resize')),80);}
+function cierra(sin){const P=$('taPant');
+  if(ABIERTO){const d=$(ABIERTO.det);if(d){d.classList.add('taOff');const [a,b]=huecos();(ABIERTO.det==='lpBox'?a:b).appendChild(d);}}
+  if(P)P.remove();document.documentElement.style.overflow='';
+  const ab=!!ABIERTO;ABIERTO=null;if(!sin)marca();if(ab&&!sin)setTimeout(()=>window.scrollTo(0,SCR),10);}
 function marca(){sec.querySelectorAll('.taC.taBt').forEach(c=>c.classList.toggle('on',!!ABIERTO&&MAPA[clave(c)]===ABIERTO.det&&clave(c)===ABIERTO.k));}
 
 // preparar: cuadros como botones y apartados escondidos (salvo el abierto)
@@ -78,11 +101,15 @@ function prepara(){if(ocupado)return;ocupado=true;
   try{cuadrosNuevos();const [,hb]=huecos();
     // la franja del sol y la luna, debajo de lo desplegado (si no, el apartado se abría por debajo de ella)
     const sl=$('tExtra').querySelector('.taSL');if(sl){const v=$('taSLfuera');if(v&&v!==sl)v.remove();sl.id='taSLfuera';hb.after(sl);}
-    sec.querySelectorAll('#tNow .taC,#tExtra .taC').forEach(c=>{const k=clave(c);if(!k||!MAPA[k])return;
+    sec.querySelectorAll('#tNow .taC,#tExtra .taC').forEach(c=>{const k=clave(c);
+      if(k==='Próximas 3 horas'){c.classList.add('taQuita');return;}
+      if(k==='Lluvia hoy')c.classList.add('taAncho');   // al quitar su pareja, «Lluvia hoy» ocupa la fila entera
+      if(!k||!MAPA[k])return;
       if(!c.classList.contains('taBt')){c.classList.add('taBt');c.setAttribute('role','button');c.tabIndex=0;
         c.addEventListener('click',()=>abre(c));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abre(c);}});}});
     DETS.forEach(id=>{const d=$(id);if(!d)return;
       if(ABIERTO&&ABIERTO.det===id){d.classList.remove('taOff');return;}
+      if(d.closest('#taPant'))return;
       d.classList.add('taOff');
       // que vivan en su hueco (debajo de su fila de cuadros), no sueltos por la pantalla
       const [a,b]=huecos(),h=(id==='lpBox')?a:b;if(d.parentNode!==h)h.appendChild(d);});
@@ -92,10 +119,11 @@ function prepara(){if(ocupado)return;ocupado=true;
 // cada vez que algo se repinta en la pantalla
 let tm=null;new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(prepara,60);}).observe(sec,{childList:true,subtree:true});
 prepara();
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){if(ABIERTO||$('taPant'))cierra(true);return _st.apply(this,arguments);};}
 
 // botón «atrás» del móvil: si hay un apartado desplegado, primero se pliega
 const _at=window.basatinaAtras;if(typeof _at==='function')window.basatinaAtras=function(){
-  if(ABIERTO&&sec.classList.contains('on')&&getComputedStyle(sec).display!=='none'){cierra();return true;}return _at.apply(this,arguments);};
+  if(ABIERTO||$('taPant')){cierra();return true;}return _at.apply(this,arguments);};
 
 try{Object.assign(I18N.eu,{'Presión':'Presioa','Hora a hora':'Orduz ordu','Próximas 48 h':'Hurrengo 48 orduak','subiendo':'igotzen','bajando':'jaisten','estable':'egonkor','en 12 h':'12 ordutan','lluvia, viento y temperatura de cada hora':'ordu bakoitzeko euria, haizea eta tenperatura','cargando…':'kargatzen…'});
   Object.assign(I18N.en,{'Presión':'Pressure','Hora a hora':'Hour by hour','Próximas 48 h':'Next 48 h','subiendo':'rising','bajando':'falling','estable':'steady','en 12 h':'in 12 h','lluvia, viento y temperatura de cada hora':'rain, wind and temperature every hour','cargando…':'loading…'});
