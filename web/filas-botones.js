@@ -20,7 +20,7 @@ body.bna details.fbFila>summary:after{content:'›';float:right;color:#6b7a70;fo
 body.bna details.fbFila[open]>summary:after{transform:rotate(90deg)}`;
 document.head.appendChild(css);
 const NO_SEC=/^t-(mtiempo|mapa|j[a-z]+)$/;          // Inicio, mapa del simulador y juegos: como están
-const NO_DENTRO='.pfGrid,.msFila,.bcChips,.gsChips,.seg,.mfW,.mfFijo,#mfBox,.iaBt,.kpi,.nvDias,#biList,#gsList,#coList,#doList,#paList,.noFB';
+const NO_DENTRO='.bnaPie,.pfGrid,.msFila,.bcChips,.gsChips,.seg,.mfW,.mfFijo,#mfBox,.iaBt,.kpi,.nvDias,#biList,#gsList,#coList,#doList,#paList,.noFB';
 const firma=e=>e.tagName+'|'+e.className.replace(/\bfbFila\b/,'').trim();
 function repasa(sec){if(!sec||NO_SEC.test(sec.id))return;
   const vistos=new Set();

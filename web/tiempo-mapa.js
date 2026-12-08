@@ -119,29 +119,34 @@ function pintaDest(){const el=$('tmDestL');if(!el||!J)return;const P=J.P,L=[],n=
   if(gust[0]>=40)L.push(['💨 Racha más fuerte',`${F(gust[0])} km/h en ${E(gust[1].n)}, ${cu(gust[2])}`]);
   el.innerHTML=L.map(([a,b])=>`<div class="st"><b>${a}</b><span>${b}</span></div>`).join('')||'<div class="note">Nada especial: tiempo tranquilo los próximos días.</div>';}
 
-/* ---------- montaje ---------- */
-let MONTADO=false;
+/* ---------- montaje ----------
+   8 dic. 2026 (Pedro): «¿Dónde hará mejor tiempo?» quitado; el mapa «Navarra hora a hora» se va a su propia pantalla
+   (horahora), que se abre desde «Radar y satélite» con el desplegable «Mapa». «Lo más destacado» sigue en El tiempo. */
+const HH=typeof svSec==='function'?svSec('horahora',''):null;
+try{TITLES.horahora='🗺️ Navarra hora a hora';if(typeof PVS_ESC!=='undefined'&&PVS_ESC.radar)PVS_ESC.horahora=PVS_ESC.radar;}catch(e){}
+let MONTADO=false,J0=null;
 async function monta(){if(MONTADO)return;MONTADO=true;
-  const div=document.createElement('div');div.innerHTML=`<div class="card" id="tmMejor"><b>📅 ¿Dónde hará mejor tiempo?</b><div class="note">Las comarcas de Navarra, de mejor a peor.</div><div class="tmD" id="tmD"></div><div id="tmMejorL" class="note">Cargando…</div></div>
-    <div class="card" id="tmCard"><b>🗺️ Navarra hora a hora</b><div class="note">Las próximas 72 horas en toda Navarra. Mueve y amplía el mapa; ▶ para verlo correr.</div>
+  const div=document.createElement('div');div.innerHTML=`<div class="card" id="tmDest"><b>📌 Lo más destacado de los próximos 3 días</b><div id="tmDestL" class="note">Cargando…</div></div>`;
+  sec.append(...div.children);
+  if(HH){HH.insertAdjacentHTML('beforeend',`<div class="card" id="tmCard"><b>🗺️ Navarra hora a hora</b><div class="note">Las próximas 72 horas en toda Navarra. Mueve y amplía el mapa; ▶ para verlo correr.</div>
       <div class="tmBar" id="tmBar">${Object.keys(CAPAS).map(k=>`<button class="btn${k===CAPA?' on':''}" data-c="${k}">${CAPAS[k][0]}</button>`).join('')}</div>
       <canvas id="tmc" class="amMap" style="height:380px"></canvas>
       <div class="tmT"><button class="btn" id="tmPlay" style="min-width:44px">▶</button><input type="range" id="tmH" min="0" max="71" value="0"><b id="tmHv"></b></div><div class="tmLeg" id="tmLeg"></div>
-      <div class="note" id="tmInfo" style="margin-top:4px"></div></div>
-    <div class="card" id="tmDest"><b>📌 Lo más destacado de los próximos 3 días</b><div id="tmDestL" class="note">Cargando…</div></div>`;
-  sec.append(...div.children);
-  const j=await datos();if(!j){['tmMejorL','tmDestL'].forEach(i=>$(i).textContent='La previsión de toda Navarra no está disponible ahora. Vuelve a probar en un rato.');$('tmCard').style.display='none';return;}
+      <div class="note" id="tmInfo" style="margin-top:4px">Cargando…</div></div>`);}
+  const j=await datos();if(!j){$('tmDestL').textContent='La previsión de toda Navarra no está disponible ahora. Vuelve a probar en un rato.';if($('tmInfo'))$('tmInfo').textContent='El mapa no está disponible ahora. Vuelve a probar en un rato.';return;}
+  J0=j;
   // la primera hora del mapa: la actual
-  H=Math.max(0,Math.min(j.horas-1,Math.floor((Date.now()-j.T0)/36e5)));$('tmH').max=j.horas-1;$('tmH').value=H;
-  const gen=new Date(j.gen*1000);$('tmInfo').textContent=`Previsión de Open‑Meteo (AROME, ICON, ECMWF) en ${j.P.length} puntos, actualizada a las ${String(gen.getHours()).padStart(2,'0')}:${String(gen.getMinutes()).padStart(2,'0')}.`;
-  MAPA=NavMap('tmc',dibuja,()=>{});setTimeout(()=>{MAPA.fit(41.9,43.33,-2.5,-0.75);pinta();},40);
-  $('tmBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{CAPA=b.dataset.c;$('tmBar').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pinta();});
-  $('tmH').oninput=()=>{H=+$('tmH').value;pinta();};$('tmPlay').onclick=jugar;
-  // días: hoy (si aún quedan horas de día), mañana y pasado
-  const opc=[0,1,2,3].filter(d=>resumenDia(d)).slice(0,3);DIA=opc[0];
-  $('tmD').innerHTML=opc.map(d=>{const x=new Date(+new Date(j.T0).setHours(0,0,0,0)+d*864e5);return `<button class="btn${d===DIA?' on':''}" data-d="${d}">${d===0?'Hoy':d===1?'Mañana':DS[x.getDay()][0].toUpperCase()+DS[x.getDay()].slice(1)}</button>`;}).join('');
-  $('tmD').querySelectorAll('button').forEach(b=>b.onclick=()=>{DIA=+b.dataset.d;$('tmD').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pintaMejor();});
-  pintaMejor();pintaDest();}
-if(typeof showTab==='function'){const _st=showTab;showTab=function(t){const r=_st.apply(this,arguments);if(t==='tiempo')setTimeout(()=>monta().catch(()=>{}),300);return r;};}
+  H=Math.max(0,Math.min(j.horas-1,Math.floor((Date.now()-j.T0)/36e5)));
+  if($('tmH')){$('tmH').max=j.horas-1;$('tmH').value=H;
+    const gen=new Date(j.gen*1000);$('tmInfo').textContent=`Previsión de Open‑Meteo (AROME, ICON, ECMWF) en ${j.P.length} puntos, actualizada a las ${String(gen.getHours()).padStart(2,'0')}:${String(gen.getMinutes()).padStart(2,'0')}.`;
+    $('tmBar').querySelectorAll('button').forEach(b=>b.onclick=()=>{CAPA=b.dataset.c;$('tmBar').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));pinta();});
+    $('tmH').oninput=()=>{H=+$('tmH').value;pinta();};$('tmPlay').onclick=jugar;}
+  pintaDest();mapa();}
+// el mapa se monta cuando su pantalla se ve (con la pantalla escondida el mapa saldría de ancho 0)
+function mapa(){if(!J0||!HH||!HH.classList.contains('on')||!$('tmc'))return;
+  if(!MAPA){MAPA=NavMap('tmc',dibuja,()=>{});setTimeout(()=>{MAPA.fit(41.9,43.33,-2.5,-0.75);pinta();},40);}
+  else setTimeout(()=>{MAPA.draw();if(MAPA.base)MAPA.base();pinta();},40);}
+if(typeof showTab==='function'){const _st=showTab;showTab=function(t){const r=_st.apply(this,arguments);
+  if(t==='tiempo'||t==='horahora')setTimeout(()=>monta().then(mapa).catch(()=>{}),300);return r;};}
 if(sec.classList.contains('on'))monta();
 })();

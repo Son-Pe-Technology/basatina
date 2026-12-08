@@ -34,7 +34,7 @@ const M6_GRUPOS=[
  ['Cuadrilla BasatiNA','foto-prev-valle.webp',['comunidad','fotos','buzon','refranes','enviar']]];
 /* familias: la primera es la que sale en el menú; las demás, como pestañas dentro */
 const M6_FAM={
- tiempo:[['tiempo','Ahora'],['radar','Radar'],['satelite','Satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
+ tiempo:[['tiempo','Ahora'],['radar','Radar y satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
  caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión']],
  biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales'],['setas','Índice setero']],
  monte:[['monte','A pie'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic']],
@@ -47,7 +47,7 @@ const M6_FAM={
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
- tiempo:['El tiempo','Ahora, radar, satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
+ tiempo:['El tiempo','Ahora, radar y satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, en bici, en moto y de picnic'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos, cocina y museos'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
@@ -67,6 +67,8 @@ const M6_JUEGOS=['jlugar','jsopa','jcruci','jsudoku','jparejas','jsoli','jaita',
 document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"],#drawer [data-t="jdonde"],#drawer [data-t="jchinchon"],#drawer [data-t="jnutria"],#bnaDGrid [data-t="jcadenas"],#bnaDGrid [data-t="jdonde"],#bnaDGrid [data-t="jchinchon"],#bnaDGrid [data-t="jnutria"]{display:none!important}</style>');
 
 const FAM_DE={};Object.entries(M6_FAM).forEach(([k,L])=>L.forEach(([t])=>{if(!FAM_DE[t])FAM_DE[t]=k;}));
+/* 8 dic. 2026 (Pedro): Radar, Satélite y Navarra hora a hora van juntos en «Radar y satélite»; se cambia de uno a otro con el desplegable «Mapa» */
+FAM_DE.satelite='tiempo';FAM_DE.horahora='tiempo';const ALIAS={satelite:'radar',horahora:'radar'};
 window.M6_FAM_DE=FAM_DE;   // 8 dic. 2026: lo usa atras.js para saber qué pestañas van juntas
 const btn=t=>dr.querySelector(`button[data-t="${t}"]:not(.m6Tab)`);
 
@@ -261,7 +263,7 @@ function pestanas(t){const k=FAM_DE[t];if(!k)return;const L=M6_FAM[k],sec=$('t-'
   // siempre la primera cosa de la pantalla (después de la cabecera con foto, si la hay)
   const cab=sec.querySelector(':scope>.fsFoto,:scope>.fsCab,:scope>#pvSec,:scope>.svHead');
   if(cab){if(cab.nextElementSibling!==f)cab.after(f);}else if(sec.firstElementChild!==f)sec.prepend(f);
-  f.querySelectorAll('[data-x]').forEach(b=>b.classList.toggle('on',b.dataset.x===t));
+  f.querySelectorAll('[data-x]').forEach(b=>b.classList.toggle('on',b.dataset.x===(ALIAS[t]||t)));
   {const on=f.querySelector('[data-x].on');f.querySelector('.m6HmT').textContent=on?on.textContent.replace('✓','').trim():'';f.classList.remove('abierto');}
   // en el menú se marca el apartado de la familia
   const cab0=btn(L[0][0]);if(cab0)cab0.classList.add('on');}

@@ -15,13 +15,13 @@ const $=id=>document.getElementById(id);
 const css=document.createElement('style');
 css.textContent=`
 .bnHm{position:relative;margin:6px 0 2px}
-.bnHm>.bnHmB{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid #d6e2d1;background:#fff;color:#1e2a1c;border-radius:14px;padding:6px 12px 6px 6px;font:inherit;cursor:pointer;text-align:left;box-shadow:0 1px 5px rgba(29,45,35,.05)}
+.bnHm>.bnHmB{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid #d6e2d1;background:#fff;color:#1e2a1c;border-radius:14px;padding:8px 12px 8px 14px;font:inherit;cursor:pointer;text-align:left;box-shadow:0 1px 5px rgba(29,45,35,.05)}
 .bnHm .bnHmI{flex:none;width:34px;height:34px;border-radius:9px;background:#3d7031;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px}
 .bnHm .bnHmI i{display:block;width:17px;height:2.5px;border-radius:2px;background:#fff}
 .bnHm .bnHmT{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
-.bnHm .bnHmT small{font-size:11.5px;font-weight:700;color:#6b7a70}
+.bnHm .bnHmT small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px;font-weight:700;color:#6b7a70}
 .bnHm .bnHmT b{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bnHm .bnHmF{flex:none;color:#3d7031;font-size:13px;transition:transform .2s}
+.bnHm .bnHmF{flex:none;width:30px;height:30px;border-radius:15px;background:#eef4ec;display:flex;align-items:center;justify-content:center;color:#3d7031;font-size:13px;transition:transform .2s}
 .bnHm.abierto .bnHmF{transform:rotate(180deg)}
 .bnHm.on>.bnHmB{border-color:#3d7031;background:#f1f6ef}
 .bnHm>.bnHmL{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:40;background:#fff;border:1.5px solid #d6e2d1;border-radius:14px;box-shadow:0 10px 28px rgba(29,45,35,.18);padding:6px;max-height:55vh;overflow-y:auto}
@@ -40,7 +40,7 @@ const txt=b=>(b.textContent||'').replace(/\p{Extended_Pictographic}️?‍?\s*/g
 /* src: la caja con los botones de siempre · tit: el nombre del filtro · tit0: el texto de la primera opción («Todas»…) */
 function hm(src,tit,extra){if(!src||src.dataset.bnHm)return null;src.dataset.bnHm='1';
   const f=document.createElement('div');f.className='bnHm m6Hm noFB';
-  f.innerHTML=`<button class="bnHmB" type="button" aria-expanded="false"><span class="bnHmI" aria-hidden="true"><i></i><i></i><i></i></span><span class="bnHmT"><small></small><b></b></span><span class="bnHmF" aria-hidden="true">▾</span></button><div class="bnHmL" role="menu"></div>`;
+  f.innerHTML=`<button class="bnHmB" type="button" aria-expanded="false"><span class="bnHmT"><small></small><b></b></span><span class="bnHmF" aria-hidden="true">▾</span></button><div class="bnHmL" role="menu"></div>`;
   src.before(f);
   // otras hojas de estilo ponen estos botones con «display:flex !important»: se esconden desde el propio elemento, que manda más
   const oculta=()=>[src,...(extra||[])].forEach(e=>{if(e&&e.style.getPropertyPriority('display')!=='important'){e.classList.add('bnHmOc');e.style.setProperty('display','none','important');}});oculta();
@@ -52,7 +52,9 @@ function hm(src,tit,extra){if(!src||src.dataset.bnHm)return null;src.dataset.bnH
   const pinta=()=>{const B=[...src.querySelectorAll(':scope>button')].filter(b=>b.style.display!=='none');
     const s=B.map(b=>txt(b)+(b.classList.contains('on')?'*':'')).join('|');if(s===sig)return;sig=s;
     const i=B.findIndex(b=>b.classList.contains('on'));
-    f.querySelector('.bnHmT small').textContent=typeof window.trT==='function'?trT(tit):tit;
+    // 8 dic. 2026 (Pedro): sin las tres rayas y diciendo qué hay dentro: «Grupo · Aves, Anfibios, Arbustos y 10 más»
+    const T=typeof window.trT==='function'?trT(tit):tit,O=B.slice(1).map(txt);
+    f.querySelector('.bnHmT small').textContent=O.length?`${T} · ${O.slice(0,3).join(', ')}${O.length>3?' y '+(O.length-3)+' más':''}`:T;
     f.querySelector('.bnHmT b').textContent=i>=0?txt(B[i]):(B[0]?txt(B[0]):'');
     f.classList.toggle('on',i>0);   // con un filtro puesto (no el «Todas»), el botón se marca en verde
     L.innerHTML=B.map((b,k)=>`<button type="button" role="menuitem" data-k="${k}" class="${k===i?'on':''}"><span>${X(txt(b))}</span><b aria-hidden="true">✓</b></button>`).join('');
