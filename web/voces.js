@@ -10,7 +10,7 @@
      {h:[{id,t,quien,nac,pueblo,epoca,tema,idioma,res,pal,fecha,a:'<archivo>',seg,pub:true|false,alta}]}
    · Ocultar / publicar y borrar cada historia desde la misma lista (administradores).
    8 dic. 2026 (Pedro): pasa a llamarse «HISTORIA DE NUESTRA GENTE», con dos pestañas: «Sabios» (nuestros mayores) y
-   «Aprendices» (entrevistas a gente de la calle que no son abuelos). Cada ficha lleva grupo:'sabios'|'aprendices'
+   «Aprendices» (voces a pie de calle: entrevistas a quien no es abuelo). Cada ficha lleva grupo:'sabios'|'aprendices'
    (las que no lo llevan son de «Sabios»). Al subir una historia se elige a cuál va.
    OJO: el trozo del consentimiento grabado NO se sube: se guarda aparte (lo explica la guía).
    ===================================================================== */
@@ -28,10 +28,10 @@ const fecha=d=>{try{return new Date(d+'T12:00').toLocaleDateString('es-ES',{day:
 const mmss=s=>{s=Math.round(s||0);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
 let D=null,TEMA='',Q='',ABIERTA=null,GRUPO='sabios';
 const grupoDe=h=>h.grupo==='aprendices'?'aprendices':'sabios';
-const GRUPOS=[['sabios','Sabios','Las historias de nuestros mayores'],['aprendices','Aprendices','Entrevistas a gente de la calle']];
+const GRUPOS=[['sabios','Sabios','Las historias de nuestros mayores'],['aprendices','Aprendices','Voces a pie de calle']];
 
 const sec=svSec('voces',`<div class="card vcCab"><b style="font-size:18px">🎙️ Historia de nuestra gente</b>
-  <div class="note" style="margin-top:4px;line-height:1.5">Historias contadas por la gente de Navarra: cómo eran la escuela, el trabajo, las fiestas y la vida en los pueblos. <b>Sabios</b>: nuestros mayores. <b>Aprendices</b>: gente de la calle. Grabadas por BasatiNA con su permiso.</div></div>
+  <div class="note" style="margin-top:4px;line-height:1.5">Historias contadas por la gente de Navarra: cómo eran la escuela, el trabajo, las fiestas y la vida en los pueblos. <b>Sabios</b>: nuestros mayores. <b>Aprendices</b>: voces a pie de calle. Grabadas por BasatiNA con su permiso.</div></div>
   <div class="seg vcGr" id="vcGr"></div>
   <div id="vcAdm"></div>
   <div class="seg vcTemas" id="vcTemas"></div>
@@ -106,7 +106,7 @@ function formAdm(){const el=$('vcAdm');if(!el)return;if(!adm()){el.innerHTML='';
   el.innerHTML=`<div class="card vcF" id="vcForm"><b>🎙️ Subir una historia</b> <span class="note">(solo administradores)</span>
    <div class="note" style="margin-top:4px">Sube solo el trozo montado de la historia, sin la parte del consentimiento. Mejor en M4A o MP3 (un WAV pesa diez veces más). Máximo 40 MB.</div>
    <label>Audio</label><input type="file" id="vcA" accept="audio/*,.m4a,.mp3,.wav,.ogg,.aac"><div class="note" id="vcAI"></div>
-   <label>¿Dónde va?</label><select class="town" id="vcG"><option value="sabios">Sabios (nuestros mayores)</option><option value="aprendices">Aprendices (gente de la calle)</option></select>
+   <label>¿Dónde va?</label><select class="town" id="vcG"><option value="sabios">Sabios (nuestros mayores)</option><option value="aprendices">Aprendices (voces a pie de calle)</option></select>
    <label>Título</label><input class="town" id="vcT" placeholder="La nevada del 56" maxlength="90">
    <label>Quién la cuenta (como quiera aparecer)</label><input class="town" id="vcQn" placeholder="María" maxlength="60">
    <div class="row" style="gap:8px"><div style="flex:1"><label>Pueblo</label><input class="town" id="vcP" list="vcPL" placeholder="Zubiri"><datalist id="vcPL">${pueblos.map(p=>`<option value="${X(p)}">`).join('')}</datalist></div>
