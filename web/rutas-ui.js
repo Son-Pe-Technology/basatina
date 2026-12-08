@@ -9,8 +9,11 @@
    ===================================================================== */
 const RU = {todas: [], q: '', g: '', z: '', d: '', k: '', c: false, o: 'nombre', pos: null, n: 25, sel: null, map: null, pt: null, cum: null, base: 'topo', scroll: 0};
 const RU_DIF = {'Fácil': '#2e9e4f', 'Moderada': '#d89b00', 'Difícil': '#ef6c00', 'Muy difícil': '#d32f2f'};
-const RU_GRP = [['', 'Todas', '🥾'], ['Senderos y paseos', 'Senderos y paseos', '🌿'], ['Grandes travesías', 'Grandes travesías', '🏔️'],
-  ['Camino de Santiago', 'Camino de Santiago', '🐚'], ['Vías verdes', 'Vías verdes', '🚲']];
+// 8 dic. 2026 (Pedro): el Camino de Santiago sale de aquí y tiene su propio apartado (camino-santiago.js)
+const RU_GRP = [['', 'Todos los tipos', '🥾'], ['Senderos y paseos', 'Senderos y paseos', '🌿'], ['Grandes travesías', 'Grandes travesías', '🏔️'],
+  ['Vías verdes', 'Vías verdes', '🚲']];
+// dureza (8 dic. 2026, Pedro): baja = fácil, media = moderada, alta = difícil y muy difícil
+const RU_DUR = {'Fácil': 'baja', 'Moderada': 'media', 'Difícil': 'alta', 'Muy difícil': 'alta'};
 const RU_ICO = {'Senderos y paseos': '🌿', 'Grandes travesías': '🏔️', 'Camino de Santiago': '🐚', 'Vías verdes': '🚲'};
 const RU_ZON = ['Pirineo', 'Baztan-Bidasoa', 'Plazaola-Sakana-Ultzama', 'Pamplona y Comarca', 'Tierra Estella', 'Zona Media', 'Sangüesa-Prepirineo', 'La Ribera'];
 // 26 nov. 2026 (rutas «profesionales»): puntos de interés del recorrido, tipo de camino y pendientes
@@ -133,7 +136,7 @@ document.head.insertAdjacentHTML('beforeend', `<style>
     <div class="ruChips" id="ruG">${RU_GRP.map(([v, t]) => `<button class="btn${v ? '' : ' on'}" data-g="${v}">${ruT(t)}</button>`).join('')}</div>
     <div class="ruFil">
       <select id="ruZ" class="town"><option value="">${ruT('Todas las zonas')}</option>${RU_ZON.map(z => `<option value="${z}">${ruT(z)}</option>`).join('')}</select>
-      <select id="ruD" class="town"><option value="">${ruT('Cualquier dificultad')}</option>${Object.keys(RU_DIF).map(d => `<option value="${d}">${ruT(d)}</option>`).join('')}</select>
+      <select id="ruD" class="town"><option value="">${ruT('Cualquier dureza')}</option>${[['baja', 'Baja'], ['media', 'Media'], ['alta', 'Alta']].map(([v, t]) => `<option value="${v}">${ruT(t)}</option>`).join('')}</select>
       <select id="ruK" class="town"><option value="">${ruT('Cualquier distancia')}</option>${[['0-5', 'Hasta 5 km'], ['5-10', 'De 5 a 10 km'], ['10-20', 'De 10 a 20 km'], ['20-999', 'Más de 20 km']].map(([v, t]) => `<option value="${v}">${ruT(t)}</option>`).join('')}</select>
       <select id="ruO" class="town">${[['nombre', '', 'Por nombre'], ['cerca', '', 'Más cerca de mí'], ['km', '', 'Más cortas primero'], ['kmd', '', 'Más largas primero'], ['up', '', 'Menos desnivel primero']].map(([v, i, t]) => `<option value="${v}">${i}${ruT(t)}</option>`).join('')}</select>
       <label><input type="checkbox" id="ruC"> ${ruT('Solo rutas circulares')}</label>
@@ -174,7 +177,7 @@ svHook('monte', ruInit);
 // ---------- lista de rutas ----------
 function ruFiltra() {
   const q = SV_N(RU.q).split(/\s+/).filter(Boolean);
-  let L = RU.todas.filter(r => (!RU.g || r.grupo === RU.g) && (!RU.z || r.zona === RU.z) && (!RU.d || r.dif === RU.d) && (!RU.c || r.circ)
+  let L = RU.todas.filter(r => (RU.q || r.grupo !== 'Camino de Santiago') && (!RU.g || r.grupo === RU.g) && (!RU.z || r.zona === RU.z) && (!RU.d || RU_DUR[r.dif] === RU.d) && (!RU.c || r.circ)
     && (!RU.k || (() => {const [a, b] = RU.k.split('-').map(Number); return r.km >= a && r.km < b;})()) && q.every(w => r._s.includes(w)));
   const by = {nombre: (a, b) => a.n.localeCompare(b.n, 'es'), km: (a, b) => a.km - b.km, kmd: (a, b) => b.km - a.km, up: (a, b) => a.up - b.up,
     cerca: (a, b) => a._d - b._d}[RU.o];
