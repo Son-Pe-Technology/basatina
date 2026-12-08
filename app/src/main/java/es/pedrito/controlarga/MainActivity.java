@@ -149,6 +149,7 @@ public class MainActivity extends Activity {
         web.loadUrl(startUrl());
         // comprobación del río en segundo plano (widget y avisos)
         RiverJob.schedule(this);
+        RutaTrabajo.programa(this);   // 🚗 alarma de la ruta al trabajo
     }
 
     /** true si el enlace no es una pantalla propia: se abre con otra app (y nunca dentro de BasatiNA) */
@@ -491,6 +492,15 @@ public class MainActivity extends Activity {
         public void setPref(String k, String v) {
             if (k == null || k.length() > 40 || (v != null && v.length() > 200000)) return;
             getSharedPreferences("web_copia", MODE_PRIVATE).edit().putString(k, v == null ? "" : v).apply();
+        }
+        /** 🚗 Mi ruta al trabajo (8 dic. 2026): la web ya ha guardado la ruta con setPref("rutaTrabajo"); aquí se pone la alarma
+         *  y, si hace falta, se pide el permiso de avisos. Que exista este método le dice a la web que esta versión ya avisa con la app cerrada. */
+        @JavascriptInterface
+        public void rutaProgramar() {
+            RutaTrabajo.programa(MainActivity.this);
+            if (RutaTrabajo.cfg(MainActivity.this) != null && android.os.Build.VERSION.SDK_INT >= 33
+                    && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
+                runOnUiThread(() -> requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 7));
         }
         /** ¿Deja Android a BasatiNA mandar notificaciones? (en Android 13+ hace falta el permiso) */
         @JavascriptInterface

@@ -70,6 +70,7 @@ public class RiverJob extends JobService {
             try { checkLluvia(this); } catch (Exception ignored) {}
             try { checkViento(this); } catch (Exception ignored) {}
             try { checkTiempo(this); } catch (Exception ignored) {}
+            try { RutaTrabajo.vigila(this); } catch (Exception ignored) {}   // 🚗 ruta al trabajo (8 dic. 2026)
             jobFinished(p, false);
         }).start();
         return true;   // el trabajo sigue en otro hilo

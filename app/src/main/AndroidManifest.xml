@@ -62,6 +62,8 @@
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
         </receiver>
+        <!-- 🚗 Mi ruta al trabajo: alarma antes de salir (RutaTrabajo.java) -->
+        <receiver android:name=".RutaTrabajo" android:exported="false" />
         <receiver android:name=".RiverWidget" android:label="Río Arga" android:exported="false">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" />
