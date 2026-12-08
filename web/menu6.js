@@ -159,7 +159,7 @@ function pintaJuegos(){const g=$('m6Jg');if(!g)return;
   g.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>showTab(b.dataset.j));}
 
 /* ---------- iconos (23 nov. 2026: Pedro quiere iconos en vez de fotos en el menú) ---------- */
-const M6_ICO={'g:Hoy':['i-inicio','g','house'],'g:Tiempo y ríos':['i-tiempo','b','cloud-sun'],'g:Naturaleza y salidas':['i-hoja','g','tree'],
+const M6_ICO={'g:Noticias':['i-news','b','book-open-text'],'g:Tiempo y ríos':['i-tiempo','b','cloud-sun'],'g:Naturaleza y salidas':['i-hoja','g','tree'],
  'g:Moverse':['i-carretera','r','car'],'g:Vivir en Navarra':['i-casa','g','buildings'],'g:Ocio':['i-agenda','r','calendar'],'g:Localidades':['i-pin','g','map-pin'],'g:Cuadrilla BasatiNA':['i-manos','b','users-three'],juegos:['i-juego','b','game-controller'],super:['i-cesta','r','basket'],lomio:['i-ajustes','b','user']};
 try{Object.entries(M6_ICO).forEach(([k,[n,f,ic]])=>{BNK[k]=n;BNF[k]=f;if(!ICK[k])ICK[k]=ic;if(!ICC[k])ICC[k]={g:'#2e7d32',b:'#1565c0',r:'#e53935'}[f];});}catch(e){}
 function iconos(){try{applyIcons((CFG.iconos||'pro')==='pro');}catch(e){}}
@@ -183,7 +183,7 @@ function coloca(){let nuevos=false;
     grid.appendChild(viejo);
     grid.insertAdjacentHTML('afterbegin',M6_GRUPOS.map(([k,f])=>grupoHTML(k,f)).join(''));
     // Localidades suelta en el menú (24 nov. 2026, Pedro): va directa, sin desplegable
-    grid.querySelector('.dsub[data-m6s="Hoy"]').insertAdjacentHTML('afterend','<div class="dgroup m6G m6Solo" data-m6="Localidades"><span data-k="Localidades">Localidades</span><i>▸</i></div>');
+    (grid.querySelector('.dsub[data-m6s="Noticias"]')||grid.querySelector('.dsub[data-m6s]')).insertAdjacentHTML('afterend','<div class="dgroup m6G m6Solo" data-m6="Localidades"><span data-k="Localidades">Localidades</span><i>▸</i></div>');
     ['Historia','Noticias','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
     iconos();
     { const l=grid.querySelector('.m6Solo');l.onclick=e=>{e.stopPropagation();showTab('pueblos');try{menu(false);}catch(x){}};}

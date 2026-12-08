@@ -3,7 +3,7 @@
    Antes: lista con icono en cuadrado de color + nombre + línea corta.
    Ahora: cada apartado es un botón blanco redondeado con el nombre en grande, la línea corta
    debajo y una flecha › a la derecha. Sin iconos.
-   Vale para los 7 grupos del menú (.dsub.mfLs): Hoy, Tiempo y ríos, Naturaleza y salidas,
+   Vale para los 7 grupos del menú (.dsub.mfLs): Noticias, Tiempo y ríos, Naturaleza y salidas,
    Moverse, Vivir en Navarra, Ocio y Cuadrilla BasatiNA.
    También arregla el hueco de «Cuadrilla Basati NA» en el botón de cristal del grupo.
    ===================================================================== */
