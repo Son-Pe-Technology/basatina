@@ -1,7 +1,7 @@
 # 🤖 IA de BasatiNA (23 nov. 2026): noticias propias (borradores) y «Navarra hoy».
 #   tools/ia_noticias.py → ia_borradores.json en el repositorio PRIVADO basatina-borradores (llave: secreto BORRADORES_TOKEN)
 #                          las seguras las publica sola en noticias/ia_publicadas.json (público); el resto, desde la app
-#   (cada 3 h de 7 a 22 h, hora de Madrid en invierno)
+#   (cada 2 h de 6 a 23 h, hora de Madrid en invierno; 8 dic. 2026, antes cada 3 h)
 #   tools/ia_hoy.py      → noticias/navarra_hoy.json   (a las 5:40 hora de Madrid, listo para el desayuno de las 6:30;
 #                          dos horarios en UTC para que valga en invierno y en verano: solo se hace una vez al día)
 # La clave va en el secreto ANTHROPIC_API_KEY. Si hay dudas, se acaba el saldo o falla la clave,
@@ -9,7 +9,7 @@
 name: "IA: noticias propias y Navarra hoy"
 on:
   schedule:
-    - cron: '5 6-21/3 * * *'    # noticias
+    - cron: '5 5-22/2 * * *'    # noticias (8 dic. 2026: cada 2 h de 6 a 23 h de Madrid, antes cada 3 h)
     - cron: '40 3 * * *'        # Navarra hoy (5:40 en verano)
     - cron: '40 4 * * *'        # Navarra hoy (5:40 en invierno)
   push:

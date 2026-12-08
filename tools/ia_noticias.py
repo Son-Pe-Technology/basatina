@@ -39,11 +39,11 @@ LEER = ["Navarra Capital", "Pamplona Actual", "Onda Vasca", "Orain", "Ayuntamien
 UA = "Mozilla/5.0 (BasatiNA/1.0; +https://basatina.es)"
 ARCH = os.environ.get("IA_ARCH", "priv/ia_borradores.json")   # en el repositorio privado (el workflow lo baja a priv/)
 VIEJO = "noticias/ia_borradores.json"                          # donde estaban antes (público): se pasan al privado y se borra
-MAX_NUEVAS = int(os.environ.get("IA_MAX_NUEVAS", "6"))   # noticias nuevas por pasada (controla el gasto)
+MAX_NUEVAS = int(os.environ.get("IA_MAX_NUEVAS", "10"))  # noticias nuevas por pasada (controla el gasto; 8 dic. 2026: 10, antes 6)
 DIAS = 7                                                    # los borradores se guardan una semana
 PUB = "noticias/ia_publicadas.json"                          # lo que ve todo el mundo
 AUTO = os.environ.get("IA_AUTO", "1") == "1"                # publicar solas las seguras
-MAX_AUTO = int(os.environ.get("IA_MAX_AUTO", "6"))          # pasadas de arreglo por vez (controla el gasto)
+MAX_AUTO = int(os.environ.get("IA_MAX_AUTO", "10"))         # pasadas de arreglo por vez (controla el gasto; 8 dic. 2026: 10, antes 6)
 # 24 nov. 2026 (lo pidió Pedro): más autónoma. Los sucesos «normales» (accidentes, heridos, detenciones, robos,
 # incendios, rescates…) se pueden publicar solos SI van anónimos: sin nombres de particulares, sin edades, sin
 # nacionalidad u origen, sin calle exacta ni matrículas. Lo GRAVE va SIEMPRE a revisión a mano.
