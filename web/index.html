@@ -1938,6 +1938,7 @@ function mtDraw(){const cv=document.getElementById('mtc');if(cv.clientWidth<10)r
   cv.dataset.h=H;const x=fitCanvas(cv);x.fillStyle='#0b1118';x.fillRect(0,0,W,H);
   if(mtImg&&mtImg.complete&&!mtImg.bad&&mtImg.naturalWidth){x.globalAlpha=.9;x.drawImage(mtImg,0,0,W,H);x.globalAlpha=1;}
   else{x.fillStyle='#93a4b5';x.font='12px system-ui';x.fillText(T(mtImg&&mtImg.bad?'Mapa base no disponible ahora':'Cargando mapa base…'),10,H-12);}
+  try{if(window.mtRelieve)mtRelieve(x,W,H);}catch(e){}   // 8 dic. 2026: relieve sombreado (relieve-inicio.js)
   const P=(la,lo)=>[W*(lo-NB.w)/(NB.e-NB.w),H*(NB.n-la)/(NB.n-NB.s)];mtHits=[];const hh=new Date().getHours();
   const box=(px,py,ico,txt,col,hit)=>{x.font='bold 12px system-ui';const tw=x.measureText(txt).width,bw=tw+(ico?22:8),bx=px-bw/2,by=py-11;
     x.fillStyle=col;x.globalAlpha=.9;x.beginPath();x.roundRect?x.roundRect(bx,by,bw,22,11):x.rect(bx,by,bw,22);x.fill();x.globalAlpha=1;
@@ -5203,6 +5204,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="vista3d.js?v=6218ec5d"></script>
 <script src="tiempo-detalle.js?v=79f284af"></script>
 <script src="tiempo-mapa.js?v=f9c39c9e"></script>
+<script src="relieve-inicio.js"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>
 <script src="dia-navarra.js?v=8db8d8e6"></script>
 <script src="tiempo-casa.js?v=cd58c668"></script>
