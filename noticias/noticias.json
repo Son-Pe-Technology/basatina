@@ -1,8 +1,22 @@
 {
-"t": "2026-12-08T16:50Z",
+"t": "2026-12-08T17:20Z",
 "items": [
 {
-"t": "Conmoción en el atletismo: asesinan a una prometedora atleta de 20 años y su marido, elprincipal sospechoso, aparece muerto",
+"t": "Suspendida la final del Villa de Cabanillas entre el Atlético y el Athletic por una urgencia médica",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/08/suspendida-final-villa-cabanillas-atletico-athletic-urgencia-medica-845154-31.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T17:10Z",
+"c": "Navarra"
+},
+{
+"t": "La Comparsa de Huarte reabre su local mágico para Navidad",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-huarte/el-local-magico-de-la-comparsa-de-huarte-vuelve-a-abrir-sus-puertas-por-navidad/",
+"f": "Pamplona Actual",
+"d": "2026-12-08T17:05Z",
+"c": "Navarra"
+},
+{
+"t": "Conmoción en el atletismo: asesinan a una prometedora atleta de 20 años y su marido aparece muerto",
 "u": "https://www.diariodenavarra.es/noticias/deportes/atletismo/2026/12/08/conmocion-atletismo-asesinan-prometedora-atleta-20-anos-marido-principal-sospechoso-aparece-muerto-845153-49.html",
 "f": "Diario de Navarra",
 "d": "2026-12-08T16:37Z",
@@ -282,13 +296,6 @@
 "c": "Navarra"
 },
 {
-"t": "Seguir celebrando la vida a los 95 años",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/08/seguir-celebrando-vida-95-anos-845088-24.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El calvario en rojo de Darío Gómez",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/08/calvario-rojo-dario-gomez-845103-47.html",
 "f": "Diario de Navarra",
@@ -338,8 +345,8 @@
 "c": "Navarra"
 },
 {
-"t": "III Falces Burguer hasta el día 12 de diciembre",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/08/iii-falces-burguer-dia-12-diciembre-845087-24.html",
+"t": "Seguir celebrando la vida a los 95 años",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/08/seguir-celebrando-vida-95-anos-845088-24.html",
 "f": "Diario de Navarra",
 "d": "2026-12-08T04:00Z",
 "c": "Navarra"
@@ -653,13 +660,6 @@
 "c": "Sucesos"
 },
 {
-"t": "El TSJ de Castilla y León aumenta indemnización a un ganadero salmantino por ataques de lobos",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/el-tsj-de-castilla-y-leon-eleva-a-74864-euros-la-indemnizacion-a-un-ganadero-salmantino-por-ataques-de-lobo/",
-"f": "Pamplona Actual",
-"d": "2026-12-07T10:52Z",
-"c": "Economía"
-},
-{
 "t": "Detenido un okupa en Tudela por amenazar de muerte con un cuchillo a un vecino",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/detenido-okupa-tudela-amenazar-muerte-cuchillo-vecino-20261207_3489371.html",
 "f": "COPE",
@@ -784,20 +784,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-06T23:15Z",
 "c": "Navarra"
-},
-{
-"t": "Un golazo messiánico de Aimar Oroz y otro de Budimir dan la victoria a Osasuna ante el Elche",
-"u": "https://cadenaser.com/navarra/2026/12/06/un-golazo-messianico-de-aimar-oroz-y-otro-de-budimir-dan-la-victoria-a-osasuna-ante-el-elche-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-06T17:09Z",
-"c": "Deportes"
-},
-{
-"t": "Budimir no zanja los rumores sobre su renovación en Osasuna: \"No sé si me quedo hasta enero, junio o más\"",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/budimir-no-zanja-rumores-sobre-renovacion-osasuna-no-me-quedo-enero-junio-20261206_3489150.html",
-"f": "COPE",
-"d": "2026-12-06T16:56Z",
-"c": "Deportes"
 }
 ]
 }
