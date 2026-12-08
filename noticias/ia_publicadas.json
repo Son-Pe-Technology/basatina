@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "8d722c90872c",
+   "pub": "2026-12-08T09:05Z",
+   "titulo": "Mara Mara: siete artistas crean un circo nuevo para las Navidades",
+   "texto": "El Circo de Invierno Mara Mara Neguko Zirkua llega a su séptima edición con un espectáculo que reúne a siete intérpretes de distintas disciplinas en un proceso de creación colectiva. Impulsado por El Punto Gunea y la compañía La Trapecionista, el proyecto busca fortalecer la presencia del circo como disciplina artística independiente en Navarra. Las funciones tendrán lugar el 30 de diciembre en Ansoáin (19:00 horas), el 2 de enero en Berriozar (18:00 horas) y el 3 de enero en Burlada (18:00 horas).\n\nEl trabajo creativo se desarrolla entre hoy y el 8 de diciembre en El Punto Gunea, bajo la dirección de Maitane Azpiroz. Se parte de números circenses elegidos mediante convocatoria abierta, y cada artista aporta sus técnicas y recursos personales. Durante los ensayos, la directora adapta la estructura inicial descubriendo las capacidades del grupo, lo que a veces implica abandonar ideas previas para explorar nuevas posibilidades. El objetivo es crear un espectáculo cohesionado, no una mera colección de actos.\n\nEntre los intérpretes figura Marta Rojo, clown navarra que hará de maestra de ceremonias. También participan María Vilar García (trapecio fijo y mini volante, formada en la escuela FLIC de Turín), Marine de Grandmaison (rueda Cyr), Alain Flores (escalera y platos, con trayectoria desde 2009 en circo y artes de calle), el Duo Acranela (Sebastián Serna y Reyes Lulu Zhu, con telas aéreas, acrobacia en pareja y danza) y Unai Gorri (artista aéreo formado en la Escuela de Circo de Lyon, que trabaja con cuerda lisa). Las técnicas abarcan acrobacia, manipulación de objetos, danza y clown.\n\nDurante la residencia, los artistas participan en un taller coordinado por Iraia Elias Muniain y Amancay Gaztañaga Sagarzazu que explora el cuerpo como instrumento de expresión mediante el juego y la experimentación. Esta formación permite a cada participante expandir sus recursos expresivos y facilita el diálogo entre disciplinas distintas.\n\nTras siete ediciones, Mara Mara se ha consolidado como espacio de encuentro entre profesionales y oportunidad para creación conjunta. Los organizadores subrayan que el circo sigue teniendo escasa visibilidad en el ámbito de las artes escénicas, particularmente en Navarra. La iniciativa pretende poner el circo en el centro de la creación artística como disciplina autónoma, combinando trabajo profesional con acceso público durante las fiestas navideñas para espectadores de todas las edades.",
+   "pueblo": "Ansoáin, Berriozar, Burlada",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/circo-creacion-colectiva-y-fiestas-navidenas-la-septima-edicion-de-mara-mara-reunira-a-siete-artistas-en-ansoain-berriozar-y-burlada/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/08/mara-mara-llevara-circo-contemporaneo-ansoain-berriozar-burlada-navidades-845112-104.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "9334f19d19a0",
    "pub": "2026-12-08T08:05Z",
    "titulo": "Fuegos artificiales sorprenden a Pamplona en la madrugada del 8 de diciembre",
@@ -733,25 +752,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/en-directo-entrega-de-la-medalla-de-oro-de-navarra-al-filosofo-daniel-innerarity/"
     }
    ]
-  },
-  {
-   "id": "57b61ff3aab5",
-   "pub": "2026-12-02T22:01Z",
-   "titulo": "Arrasate ve en la Copa del Rey un reto decisivo frente al Amorebieta",
-   "texto": "Osasuna afronta este jueves su primer encuentro en la Copa del Rey visitando a la SD Amorebieta en Urritxe a las 21:00. El entrenador Jagoba Arrasate ha insistido en la importancia que concede a esta competición, afirmando que supone un cambio significativo al enfrentarse a equipos de categorías superiores en estadios donde desaparecen las ventajas. Según COPE, Del Castillo realizará su debut en el torneo. Arrasate ha recalcado la necesidad de mantener la identidad del equipo y adaptarse a nuevas dinámicas de juego, reconociendo que la falta de consistencia ha sido un problema. Para el técnico, esta eliminatoria es una ocasión de progresar, aunque advierte que perder la concentración resultaría fatal.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/arrasate-la-copa-me-toca-la-fibra/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-avisa-futbol-90-amorebieta-confirma-estreno-castillo-copa-me-encanta-me-toca-fibra-20261202_3486698.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-08T08:05Z"
+ "t": "2026-12-08T09:05Z"
 }
