@@ -59,6 +59,9 @@ FEEDS = {
     "COPE": ["https://www.cope.es/rss/emisoras/navarra.xml"],
     "Ayuntamiento de Pamplona": ["https://www.pamplona.es/rss.xml", "https://www.pamplona.es/actualidad/noticias/rss.xml"],
     "Cadena SER": ["https://cadenaser.com/arc/outboundfeeds/rss/category/navarra/?outputType=xml",
+                   # 8 dic. 2026: el de la categoría no respondía y el general no trae nada de Navarra; se prueban también estos
+                   "https://cadenaser.com/arc/outboundfeeds/rss/section/navarra/?outputType=xml",
+                   "https://cadenaser.com/arc/outboundfeeds/rss/category/radio-pamplona/?outputType=xml",
                    "https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml"],
 }
 # medios que publican un canal RSS por sección: se juntan TODOS los de la lista (no solo el primero que responda)
@@ -196,7 +199,7 @@ for nombre, home, dom, palabra in MEDIOS:
         vistos.add(k)
         cat = next((c for c, rx in CAT if re.search(rx, nt)), "Navarra")
         sel.append({"t": x["t"][:200], "u": x["u"], "f": nombre, "d": x["d"].astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "c": cat})
-        if len(sel) >= 15: break
+        if len(sel) >= 50: break   # 8 dic. 2026 (Pedro: «el máximo de noticias del día»): antes 15 por medio
     for x in L:   # 🔎 desapariciones (ver DESAP_RX)
         if not x["d"] or (ahora - x["d"]).total_seconds() > DESAP_DIAS * 86400: continue
         if fuera(x["u"]) or any(p in x["u"].lower() for p in PATH_NO): continue
@@ -216,7 +219,7 @@ os.makedirs("noticias", exist_ok=True)
 if len(todo) < 5 and os.path.exists("noticias/noticias.json"):
     print("Muy pocos titulares: se deja el archivo anterior")
 else:
-    json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%MZ"), "items": todo[:150]}, open("noticias/noticias.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%MZ"), "items": todo[:300]}, open("noticias/noticias.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 open("noticias/noticias_info.txt", "w", encoding="utf-8").write("Titulares %s\n%s\nTotal: %d\n" % (ahora.isoformat()[:16], "\n".join(info), len(todo)))
 print("Total:", len(todo))
 

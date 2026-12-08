@@ -90,7 +90,7 @@ async function nwRender(){const D=await nwLoad();const L=(D.items||[]);
   $('nwC').querySelectorAll('button').forEach(b=>b.onclick=()=>{NWC=b.dataset.c;nwRender();});
   const F=[...new Set(L.map(x=>x.f))].sort(),sel=$('nwF');if(sel.options.length<=1)F.forEach(f=>sel.insertAdjacentHTML('beforeend',`<option>${E(f)}</option>`));
   const V=L.filter(x=>(NWC==='Todo'||x.c===NWC)&&(!NWF||x.f===NWF));
-  $('nwL').innerHTML=V.length?V.slice(0,80).map(nwRow).join(''):`<div class="note">${L.length?'No hay titulares de este tipo ahora mismo.':'Los titulares llegan en un rato (se preparan solos cada 2 horas).'}</div>`;nwBind($('nwL'));
+  $('nwL').innerHTML=V.length?V.slice(0,300).map(nwRow).join(''):`<div class="note">${L.length?'No hay titulares de este tipo ahora mismo.':'Los titulares llegan en un rato (se preparan solos cada 2 horas).'}</div>`;nwBind($('nwL'));
   $('nwT').textContent=D.t?'Actualizado '+hace(D.t)+'. Titulares y enlaces de cada medio; la noticia completa está en su web.':'';}
 $('nwF').onchange=e=>{NWF=e.target.value;nwRender();};
 hook('noticias',()=>nwRender());
