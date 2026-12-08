@@ -481,6 +481,7 @@ public class MainActivity extends Activity {
                     runOnUiThread(() -> requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 7));
             } catch (Exception ignored) {}
             RiverWidget.updateAll(MainActivity.this);
+            NavarraWidget.updateAll(MainActivity.this);   // 8 dic. 2026: widget grande
         }
 
         /** 6 dic. 2026: copia de los ajustes de la web fuera del WebView. Si el WebView pierde su memoria
