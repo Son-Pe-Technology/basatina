@@ -1,33 +1,29 @@
-## https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0 (3392585 car.)
-- BIODIV_Pol_PaisajesSing :: Paisajes singulares queryable
-- OCUPAC_Pol_MCA_VE2023 :: Mapa de Cultivos y Aprovechamientos 2023 queryable
-- OCUPAC_Pol_MCA_VE2021 :: Mapa de Cultivos y Aprovechamientos 2021 queryable
-- OCUPAC_Pol_MCA_VE2019 :: Mapa de Cultivos y Aprovechamientos 2019 queryable
-- OCUPAC_Pol_MCA_VE2012 :: Mapa de Cultivos y Aprovechamientos 2012 queryable
-- OCUPAC_Pol_MCA_VE2011 :: Mapa de Cultivos y Aprovechamientos 2011 queryable
-- OCUPAC_Pol_MCA_VE2010 :: Mapa de Cultivos y Aprovechamientos 2010 queryable
-- OCUPAC_Pol_MCA_VE2009 :: Mapa de Cultivos y Aprovechamientos 2009 queryable
-- OCUPAC_Pol_MCA_VE2008 :: Mapa de Cultivos y Aprovechamientos 2008 queryable
-- OCUPAC_Pol_MCA_VE2007 :: Mapa de Cultivos y Aprovechamientos 2007 queryable
-- OCUPAC_Pol_MCA_VE2000 :: Mapa de Cultivos y Aprovechamientos 2000 queryable
-- OCUPAC_Pol_MCACambio_F56T08 :: Mapa de cultivos y aprovechamientos. Cambios 1956-2008 queryable
-- OCUPAC_Pol_MCA_VE1956 :: Mapa de Cultivos y Aprovechamientos 1956 queryable
-- CARTO1_Txt_E27Construc :: Cartografía 1:1.000. Etiqueta de edificio singular queryable
-- CARTO1_Pol_E27Construc :: Cartografía 1:1.000. Recinto de edificio singular queryable
-- carto1000zonaArbolada :: Cartografía 1:1.000. Zona arbolada queryable
-- CARTO1_Txt_55ZonaArbol :: Cartografía 1:1.000. Etiqueta de zona arbolada queryable
-- PARFLU_Sym_ArbolSing :: Árboles singulares del Parque Fluvial queryable
-- DOTACI_Lin_PRNA203 :: PR-NA 203. Mata de Haya - Larreria - Zemeto queryable
-- DOTACI_Lin_SLNA81 :: SL-NA 81. Mata de Haya - Dronda queryable
-- aprovechamientos :: Aprovechamientos autorizados queryable
-- FOREST_Pol_CalEstPnigra :: Calidad de estación para pino laricio de Austria (Pinus nigra ssp. nigra) queryable
-- BIODIV_Pol_UTM100km :: Distribución de especies. Malla UTM 100 km queryable
-- BIODIV_Pol_UTM10km :: Distribución de especies. Malla UTM 10 km queryable
-- BIODIV_Pol_UTM5km :: Distribución de especies. Malla UTM 5 km queryable
-- BIODIV_Pol_UTM1km :: Distribución de especies. Malla UTM 1 km queryable
-- BIODIV_Pol_UTM100kmM :: Distribución de especies. Malla UTM 100 km (movido de ED50 a ETRS89) queryable
-- BIODIV_Pol_UTM10kmM :: Distribución de especies. Malla UTM 10 km (movido de ED50 a ETRS89) queryable
-- BIODIV_Pol_UTM5kmM :: Distribución de especies. Malla UTM 5 km (movido de ED50 a ETRS89) queryable
-- BIODIV_Pol_UTM1kmM :: Distribución de especies. Malla UTM 1 km (movido de ED50 a ETRS89) queryable
-- REDABA_Sym_ElementoSingular_Moncayo :: Elementos singulares (MAM) queryable
-## https://wms.mapama.gob.es/sig/Biodiversidad/MFE/wms.aspx?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0 (559 car.)
+== https://www.ign.es/wms-inspire/mdt: fallo HTTP Error 404: Not Found
+== https://servicios.idee.es/wms-inspire/mdt
+   EL.SpotElevation  ·  Puntos acotados
+   EL.ContourLine  ·  Curvas de nivel
+   EL.ElevationGridCoverage  ·  Modelo Digital del Terreno
+   estilo: puntosacotados  ·  IGN: Estilo de puntos acotados
+   estilo: EL.SpotElevation.Default  ·  Estilo por defecto Inspire de Puntos Acotados
+   estilo: curvasnivel  ·  IGN: Estilo de curvas de nivel
+   estilo: EL.ContourLine.Default  ·  Estilo por defecto Inspire de Curvas de Nivel
+   estilo: Elevaciones  ·  IGN: Estilo de elevaciones del terreno
+   estilo: EL.ElevationGridCoverage.Default  ·  Estilo por defecto de coberturas grid
+== https://www.ign.es/wms-inspire/ign-base
+   IGNBaseTodo  ·  Callejero
+   IGNBaseTodo-nofondo  ·  Callejero recortado
+   IGNBaseTodo-gris  ·  Callejero gris
+   IGNBaseOrto  ·  Callejero para imagen
+   estilo: default  ·  IGNBase
+   estilo: default  ·  IGNBase
+   estilo: default  ·  IGNBase gris
+   estilo: default  ·  IGNBase orto
+== https://www.ign.es/wms-inspire/mapa-raster
+   mtn_rasterizado  ·  Mapas raster del IGN
+   fondo  ·  Fondo
+   estilo: default  ·  Estilo por defecto de visualización
+   estilo: default  ·  Estilo por defecto de visualización
+ign_mdt_sombra: fallo HTTP Error 404: Not Found
+idee_mdt: image/png 60462 bytes
+idee_relieve: text/xml;charset=UTF-8 427 bytes
+ign_base: image/png 361757 bytes
