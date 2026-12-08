@@ -25,7 +25,7 @@ REGISTRO = "/datos/radar/registro.log"
 # (archivo del robot, cada cuántos minutos, minuto de desfase, horas de Madrid en que se lanza o None = siempre, entradas)
 ROBOTS = [
     ("noticias.yml",         30, 17, None, None),                  # titulares (y «Se busca»)
-    ("ia.yml",              180,  5, range(7, 23), {"tarea": "noticias"}),   # noticias propias de la IA, de 7 a 22 h
+    ("ia.yml",              120,  5, range(6, 24), {"tarea": "noticias"}),   # noticias propias de la IA, cada 2 h de 6 a 23 h (8 dic. 2026)
     ("ia.yml",             1440, 340, None, {"tarea": "hoy"}),     # «Navarra hoy», a las 5:40
     ("admin-avisos.yml",     10,  3, None, None),                  # avisos de lo pendiente a los administradores
     ("rios-norte.yml",       10,  3, None, None),                  # Bidasoa
