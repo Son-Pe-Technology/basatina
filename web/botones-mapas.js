@@ -53,7 +53,7 @@ body.bna #inList .st:active{background:#e5efe1}
 /* 28 nov. 2026 · Qué hay cerca: cada cosa en su botón, dentro del recuadro de su apartado */
 body.bna #t-cerca .card .st{background:#f7faf5;border:1.5px solid #d5dfd2!important;border-radius:14px;padding:10px 12px!important;margin-top:8px;cursor:pointer}
 /* 28 nov. 2026 · fotos nuevas de los grupos del menú, con su autor en una esquina */
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Hoy"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-hoy.webp') !important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Noticias"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-hoy.webp') !important}
 html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Tiempo y ríos"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-rios.webp') !important}
 html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-cuadrilla.webp') !important}
 html body.bna #bnaDGrid>.dgroup.m6G{position:relative}
@@ -154,7 +154,7 @@ const MOV=[['foto-moverse-tren.webp','Pedrito']];   // 5 dic. 2026: la vía del 
 const mv=MOV[Math.floor(Math.random()*MOV.length)];
 // url() no admite var(): se pone la regla con la foto que toca
 const cssMv=document.createElement('style');cssMv.textContent=`html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Moverse"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('${mv[0]}') !important}`;document.head.appendChild(cssMv);
-const CR={'Historia':'Pedrito','Hoy':'Sonia','Localidades':'Pedrito','Tiempo y ríos':'Pedrito','Naturaleza y salidas':'Sonia','Moverse':mv[1],'Vivir en Navarra':'Pedrito','Ocio':'Pedrito','Cuadrilla BasatiNA':'Foto libre'};   // las demás del menú son fotos de Pedro (24 nov.)
+const CR={'Historia':'Pedrito','Noticias':'Sonia','Localidades':'Pedrito','Tiempo y ríos':'Pedrito','Naturaleza y salidas':'Sonia','Moverse':mv[1],'Vivir en Navarra':'Pedrito','Ocio':'Pedrito','Cuadrilla BasatiNA':'Foto libre'};   // las demás del menú son fotos de Pedro (24 nov.)
 function creditos(){document.querySelectorAll('#bnaDGrid>.dgroup.m6G').forEach(g=>{const k=g.dataset.m6,
     fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[k],t=fp&&fp.f?(fp.a||'Foto libre'):CR[k];if(!t)return;   // la foto puesta desde el móvil manda
   let e=g.querySelector(':scope>.m6Cr');if(!e){e=document.createElement('em');e.className='m6Cr';g.appendChild(e);}

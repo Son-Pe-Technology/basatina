@@ -24,7 +24,7 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 const M6_GRUPOS=[
  /* 5 dic. 2026 (Pedro): «Historia» se despliega como las demás, con Historia de un Reyno e Historia de nuestros mayores */
  ['Historia','foto-patrimonio-roncesvalles.webp',['reyno','voces','antes']],   /* 8 dic. 2026: + Navarra antes y ahora (antes-ahora.js) */
- ['Hoy','foto-inicio-acc-cerca.webp',['noticias','titulares']],   /* 8 dic. 2026 (Pedro): fuera Inicio y Qué hay cerca (están abajo); + Titulares de otros medios (noticias-hoy.js) */
+ ['Noticias','foto-inicio-acc-cerca.webp',['noticias','titulares']],   /* 8 dic. 2026 (Pedro): la carpeta «Hoy» pasa a «Noticias»; fuera Inicio y Qué hay cerca (están abajo); + Titulares de otros medios (noticias-hoy.js) */
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
  ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
@@ -81,7 +81,7 @@ section.rwOnly>div.m6Tabs.m6Tabs.m6Tabs{display:flex!important}
 body.bna #bnaDGrid>.dgroup.m6G{grid-column:1/-1;min-height:58px}
 /* fotos de otros grupos (24 nov. 2026, fotos de Pedro): oscurecidas a la izquierda para que se lea el nombre */
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft{min-height:140px;border-color:transparent !important;background-size:cover !important;background-position:center !important;background-repeat:no-repeat !important}
-body.bna #bnaDGrid>.dgroup.m6G[data-m6="Hoy"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-hoy.webp') !important}
+body.bna #bnaDGrid>.dgroup.m6G[data-m6="Noticias"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-hoy.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Localidades"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-loc.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Tiempo y ríos"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-rios.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Naturaleza y salidas"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-nat.webp') !important}
@@ -184,7 +184,7 @@ function coloca(){let nuevos=false;
     grid.insertAdjacentHTML('afterbegin',M6_GRUPOS.map(([k,f])=>grupoHTML(k,f)).join(''));
     // Localidades suelta en el menú (24 nov. 2026, Pedro): va directa, sin desplegable
     grid.querySelector('.dsub[data-m6s="Hoy"]').insertAdjacentHTML('afterend','<div class="dgroup m6G m6Solo" data-m6="Localidades"><span data-k="Localidades">Localidades</span><i>▸</i></div>');
-    ['Historia','Hoy','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
+    ['Historia','Noticias','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
     iconos();
     { const l=grid.querySelector('.m6Solo');l.onclick=e=>{e.stopPropagation();showTab('pueblos');try{menu(false);}catch(x){}};}
     // foto de arriba del menú
