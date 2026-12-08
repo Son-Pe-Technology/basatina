@@ -39,14 +39,14 @@ ANCHO_NAVARRA = 1200          # puntos de ancho de la imagen de Navarra (~130 m 
 DIAS_MOSAICO = 20             # días hacia atrás para buscar lo más limpio de nubes
 DIAS_EMBALSE = 15
 
-# 8 dic. 2026: Eugi, Alloz y Mairaga recolocados con las coordenadas de sus presas (inventario del MITECO)
+# 8 dic. 2026: Eugi y Alloz recolocados con las coordenadas de sus presas (inventario del MITECO).
+# Mairaga quitado (Pedro): es muy pequeño y entre montes, y en invierno las sombras falseaban el dato.
 # Embalses: id, nombre, recuadro (sur, oeste, norte, este). Si un recuadro no cuadra, se cambia aquí.
 EMB = [
     ["itoiz", "Itoiz", [42.78, -1.42, 42.90, -1.28]],
     ["yesa", "Yesa", [42.58, -1.21, 42.67, -0.98]],
     ["eugi", "Eugi", [42.96, -1.545, 43.00, -1.49]],
-    ["alloz", "Alloz", [42.695, -2.005, 42.765, -1.925]],
-    ["mairaga", "Mairaga", [42.625, -1.607, 42.652, -1.567]],
+    ["alloz", "Alloz", [42.692, -1.986, 42.752, -1.916]],
 ]
 
 OUT = "pub"
@@ -178,7 +178,7 @@ def main():
 
     # embalses
     import math
-    hist = prev.get("emb_hist", {})
+    hist = {k: v for k, v in prev.get("emb_hist", {}).items() if k in {e[0] for e in EMB}}
     emb_out = []
     d_emb = (hoy - dt.timedelta(days=DIAS_EMBALSE)).isoformat()
     for eid, nombre, (s, w, n, e) in EMB:
