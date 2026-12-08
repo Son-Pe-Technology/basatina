@@ -33,8 +33,8 @@ let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false;
 const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Navarra antes y ahora</b>
   <div class="note" style="margin-top:4px;line-height:1.5">Las fotos aéreas antiguas de Navarra junto a las de hoy. Arrastra la raya del medio para ver cómo ha cambiado tu pueblo: casas, caminos, campos y montes.</div></div>
   <div class="card aaCtl">
-   <input class="town" id="aaQ" list="aaL" placeholder="Buscar un pueblo" style="width:100%;box-sizing:border-box">
-   <datalist id="aaL"></datalist>
+   <input class="town" id="aaQ" type="search" autocomplete="off" placeholder="Buscar un pueblo" style="width:100%;box-sizing:border-box">
+   <div class="aaSug" id="aaSug"></div>
    <div class="aaFila"><button class="btn" id="aaYo">Mi ubicación</button></div>
    <div class="aaAnos"><label>Antes<select id="aaA"></select></label><label>Ahora<select id="aaB"></select></label></div>
   </div>
@@ -47,6 +47,8 @@ const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Navar
 try{Object.assign(TITLES,{antes:'Navarra antes y ahora'});}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-antes .aaCtl .town{margin:0}
+#t-antes .aaSug{display:flex;flex-direction:column;gap:6px;margin-top:6px}#t-antes .aaSug:empty{display:none}
+#t-antes .aaSug .btn{text-align:left;justify-content:flex-start;width:100%}#t-antes .aaSug small{color:#7a8a78;margin-left:6px}
 #t-antes .aaFila{display:flex;gap:8px;margin-top:8px}#t-antes .aaFila .btn{flex:1}
 #t-antes .aaAnos{display:flex;gap:8px;margin-top:8px}
 #t-antes .aaAnos label{flex:1;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:800;color:#4a5a48;letter-spacing:.04em;text-transform:uppercase}
@@ -114,12 +116,20 @@ $('aaYo').onclick=()=>{const b=$('aaYo');b.disabled=true;b.textContent='Buscando
 
 // buscador de pueblos (pueblos.js: nomenclátor de IDENA)
 function pueblos(){const P=window.PUEBLOS;if(!P||!P.pueblos)return [];return P.pueblos;}
-function rellena(){const L=pueblos();if(!L.length)return;$('aaL').innerHTML=L.map(p=>`<option value="${X(p.n)}">`).join('');}
+/* 8 dic. 2026 (Pedro: «no funciona el buscador»): en el móvil, la lista desplegable del navegador (datalist) no avisa
+   al elegir un pueblo. Ahora salen botones propios debajo del buscador (los 6 primeros que coinciden) y al tocar uno, va allí. */
+function rellena(){busca();}
 const sinT=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-$('aaQ').addEventListener('change',()=>{const q=sinT($('aaQ').value).trim();if(!q)return;const L=pueblos();
-  const p=L.find(x=>sinT(x.n)===q)||L.find(x=>sinT(x.n).startsWith(q))||L.find(x=>sinT(x.n).includes(q));
-  if(p&&A){A.flyTo({center:[p.pt[1],p.pt[0]],zoom:16,duration:900});$('aaQ').blur();}
-  else if(typeof toast==='function')toast('No encuentro ese pueblo');});
+const MUN=i=>{try{const m=window.PUEBLOS.municipios[i];return m&&m.n?m.n:'';}catch(e){return '';}};
+function ve(p){if(!p)return;$('aaSug').innerHTML='';$('aaQ').value=p.n;$('aaQ').blur();
+  if(A)A.flyTo({center:[p.pt[1],p.pt[0]],zoom:16,duration:900});else setTimeout(()=>ve(p),400);}
+function busca(){const q=sinT($('aaQ').value).trim(),box=$('aaSug');if(q.length<2){box.innerHTML='';return [];}
+  const L=pueblos(),a=L.filter(x=>sinT(x.n).startsWith(q)),b=L.filter(x=>!sinT(x.n).startsWith(q)&&sinT(x.n).includes(q)),R=a.concat(b).slice(0,6);
+  box.innerHTML=R.length?R.map((p,i)=>{const m=MUN(p.m);return `<button class="btn" data-i="${i}">${X(p.n)}${m&&sinT(m)!==sinT(p.n)?`<small>${X(m)}</small>`:''}</button>`;}).join('')
+    :'<div class="note">No encuentro ningún pueblo con ese nombre.</div>';
+  box.querySelectorAll('button').forEach(b=>b.onclick=()=>ve(R[+b.dataset.i]));return R;}
+$('aaQ').addEventListener('input',busca);
+$('aaQ').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const R=busca();if(R.length)ve(R[0]);}});
 
 function abre(){if(typeof svLoad==='function')svLoad('pueblos.js','PUEBLOS',rellena);else rellena();setTimeout(arranca,60);}
 if(window.svHook)svHook('antes',abre);
