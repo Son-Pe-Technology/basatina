@@ -1,5 +1,5 @@
 {
- "version": 864,
+ "version": 865,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -13,7 +13,7 @@
   "astrocampo.js": "5d8c8c42af21d1b01bacf72eef64944a8e337817",
   "atras.js": "cc33948e217dfcbe3f64e640562a20befbcebf85",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
-  "bici.js": "26d1257c8152b6bafc4f01b0e5f02ae6294d7228",
+  "bici.js": "4e066607e67ce512d15e3ae010c2bea5da149477",
   "bna-lato-400.woff2": "fcd4136085f2a03481d9958cc6793a5ed98e714c",
   "bna-lato-700.woff2": "2ac78601179c3a63ba3f3f3081556b12ddcaf655",
   "bna-lato-900.woff2": "898d9808304dc157f5dcb18ca169ec6e2b96b3d7",
