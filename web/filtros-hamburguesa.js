@@ -1,0 +1,89 @@
+/* =====================================================================
+   ☰ FILTROS EN DESPLEGABLE (8 dic. 2026, Pedro) · se carga el último
+   En Flora y fauna los filtros ocupaban media pantalla: Tipo (7 botones), Grupo (13) y Zona (8).
+   Ahora cada filtro es un solo botón con las tres rayas, su nombre y lo que está elegido
+   («Grupo · Aves ▾»). Al tocarlo se despliega la lista; al elegir, se cierra.
+
+   CÓMO FUNCIONA (para no romper nada): los botones de siempre NO se borran, solo se esconden.
+   Al elegir en la lista se «pulsa» el botón escondido, así todo el código que ya había
+   (Temporada, Flores, Arbustos, ficha…) sigue funcionando igual.
+   También se aplica a las demás listas de botones largas (más de 6 opciones) de bcChips:
+   zona y cocina de Comer y Dormir, zona de Museos…
+   ===================================================================== */
+(function(){
+const $=id=>document.getElementById(id);
+const css=document.createElement('style');
+css.textContent=`
+.bnHm{position:relative;margin:6px 0 2px}
+.bnHm>.bnHmB{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid #d6e2d1;background:#fff;color:#1e2a1c;border-radius:14px;padding:6px 12px 6px 6px;font:inherit;cursor:pointer;text-align:left;box-shadow:0 1px 5px rgba(29,45,35,.05)}
+.bnHm .bnHmI{flex:none;width:34px;height:34px;border-radius:9px;background:#3d7031;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px}
+.bnHm .bnHmI i{display:block;width:17px;height:2.5px;border-radius:2px;background:#fff}
+.bnHm .bnHmT{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.bnHm .bnHmT small{font-size:11.5px;font-weight:700;color:#6b7a70}
+.bnHm .bnHmT b{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bnHm .bnHmF{flex:none;color:#3d7031;font-size:13px;transition:transform .2s}
+.bnHm.abierto .bnHmF{transform:rotate(180deg)}
+.bnHm.on>.bnHmB{border-color:#3d7031;background:#f1f6ef}
+.bnHm>.bnHmL{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:40;background:#fff;border:1.5px solid #d6e2d1;border-radius:14px;box-shadow:0 10px 28px rgba(29,45,35,.18);padding:6px;max-height:55vh;overflow-y:auto}
+.bnHm.abierto>.bnHmL{display:block}
+.bnHm>.bnHmL>button{display:flex;align-items:center;width:100%;border:0;border-radius:10px;background:transparent;color:#1e2a1c;padding:11px 12px;font:inherit;font-size:15.5px;font-weight:700;text-align:left;cursor:pointer}
+.bnHm>.bnHmL>button span{flex:1}
+.bnHm>.bnHmL>button b{display:none;color:#3d7031}
+.bnHm>.bnHmL>button.on{background:rgba(61,112,49,.10);color:#2e5a25}
+.bnHm>.bnHmL>button.on b{display:inline}
+.bnHm>.bnHmL>button+button{margin-top:2px}
+.bnHmOc{display:none!important}`;
+document.head.appendChild(css);
+const X=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const txt=b=>(b.textContent||'').replace(/\p{Extended_Pictographic}️?‍?\s*/gu,'').trim();
+
+/* src: la caja con los botones de siempre · tit: el nombre del filtro · tit0: el texto de la primera opción («Todas»…) */
+function hm(src,tit,extra){if(!src||src.dataset.bnHm)return null;src.dataset.bnHm='1';
+  const f=document.createElement('div');f.className='bnHm m6Hm noFB';
+  f.innerHTML=`<button class="bnHmB" type="button" aria-expanded="false"><span class="bnHmI" aria-hidden="true"><i></i><i></i><i></i></span><span class="bnHmT"><small></small><b></b></span><span class="bnHmF" aria-hidden="true">▾</span></button><div class="bnHmL" role="menu"></div>`;
+  src.before(f);
+  // otras hojas de estilo ponen estos botones con «display:flex !important»: se esconden desde el propio elemento, que manda más
+  const oculta=()=>[src,...(extra||[])].forEach(e=>{if(e&&e.style.getPropertyPriority('display')!=='important'){e.classList.add('bnHmOc');e.style.setProperty('display','none','important');}});oculta();
+  const bt=f.querySelector('.bnHmB'),L=f.querySelector('.bnHmL');
+  const cerrar=()=>{f.classList.remove('abierto');bt.setAttribute('aria-expanded','false');};
+  bt.onclick=e=>{e.stopPropagation();const o=!f.classList.contains('abierto');document.querySelectorAll('.m6Hm.abierto').forEach(x=>x.classList.remove('abierto'));f.classList.toggle('abierto',o);bt.setAttribute('aria-expanded',o);
+    if(o){const on=L.querySelector('.on');if(on)L.scrollTop=on.offsetTop-L.clientHeight/2;}};
+  let sig='';
+  const pinta=()=>{const B=[...src.querySelectorAll(':scope>button')].filter(b=>b.style.display!=='none');
+    const s=B.map(b=>txt(b)+(b.classList.contains('on')?'*':'')).join('|');if(s===sig)return;sig=s;
+    const i=B.findIndex(b=>b.classList.contains('on'));
+    f.querySelector('.bnHmT small').textContent=typeof window.trT==='function'?trT(tit):tit;
+    f.querySelector('.bnHmT b').textContent=i>=0?txt(B[i]):(B[0]?txt(B[0]):'');
+    f.classList.toggle('on',i>0);   // con un filtro puesto (no el «Todas»), el botón se marca en verde
+    L.innerHTML=B.map((b,k)=>`<button type="button" role="menuitem" data-k="${k}" class="${k===i?'on':''}"><span>${X(txt(b))}</span><b aria-hidden="true">✓</b></button>`).join('');
+    L.querySelectorAll('[data-k]').forEach(x=>x.onclick=e=>{e.stopPropagation();cerrar();const b=B[+x.dataset.k];if(b)b.click();setTimeout(pinta,0);});};
+  pinta();new MutationObserver(()=>{oculta();sig='';pinta();}).observe(src,{childList:true,subtree:true,attributes:true,attributeFilter:['class','style']});
+  f._pinta=pinta;return f;}
+window.bnHmFiltro=hm;
+
+/* ---------- 🦋 Flora y fauna ---------- */
+function flora(){const sec=$('t-biodiversidad');if(!sec)return;
+  const tp=$('biTp');if(tp&&!tp.dataset.bnHm)hm(tp,'Tipo');
+  [['biGBc','Grupo'],['biZBc','Zona']].forEach(([id,t])=>{const b=$(id);if(!b||b.dataset.bnHm)return;
+    const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;hm(b,t,[tl]);});
+  // en «Flores» y «Temporada» no hay grupos ni zonas: se esconden también sus desplegables
+  const on=tp&&tp.querySelector('button.on'),sin=!!on&&/^(Flores|__temp)$/.test(on.dataset.v||'');
+  ['biGBc','biZBc'].forEach(id=>{const b=$(id),f=b&&b.previousElementSibling&&b.previousElementSibling.classList.contains('bnHm')?b.previousElementSibling:null;
+    if(f)f.style.display=sin?'none':'';});}
+
+/* ---------- las demás listas de botones largas (bcChips) ---------- */
+const NOM={coZBc:'Zona',coEBc:'Cocina',doZBc:'Zona',paTBc:'Tipo',paZBc:'Zona',gsFuelBc:'Combustible'};
+function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.bnHm||b.id==='biGBc'||b.id==='biZBc')return;
+  if(b.querySelectorAll(':scope>button').length<=6)return;   // pocas opciones: se quedan en botones
+  const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;
+  hm(b,NOM[b.id]||(tl?tl.textContent:'Filtro'),[tl]);});}
+
+function repasa(){try{flora();}catch(e){}try{otras();}catch(e){}}
+let tm=0;const pide=()=>{clearTimeout(tm);tm=setTimeout(repasa,60);};
+['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);setTimeout(repasa,350);setTimeout(repasa,1200);return r;};}
+repasa();
+// el «atrás» del móvil primero cierra la lista abierta
+setTimeout(()=>{const _a=window.basatinaAtras;if(typeof _a!=='function')return;window.basatinaAtras=function(){const o=document.querySelector('.bnHm.abierto');if(o){o.classList.remove('abierto');return true;}return _a.apply(this,arguments);};},0);
+try{Object.assign(I18N.eu,{'Grupo':'Taldea','Zona':'Eremua','Tipo':'Mota','Cocina':'Sukaldaritza'});Object.assign(I18N.en,{'Grupo':'Group','Zona':'Area','Tipo':'Type','Cocina':'Cuisine'});Object.assign(I18N.fr,{'Grupo':'Groupe','Zona':'Zone','Tipo':'Type','Cocina':'Cuisine'});}catch(e){}
+})();
