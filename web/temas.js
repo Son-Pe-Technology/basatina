@@ -89,8 +89,11 @@ async function nwRender(){const D=await nwLoad();const L=(D.items||[]);
   $('nwC').innerHTML=NW_CAT.map(c=>`<button class="${c===NWC?'on':''}" data-c="${c}">${c}</button>`).join('');
   $('nwC').querySelectorAll('button').forEach(b=>b.onclick=()=>{NWC=b.dataset.c;nwRender();});
   const F=[...new Set(L.map(x=>x.f))].sort(),sel=$('nwF');if(sel.options.length<=1)F.forEach(f=>sel.insertAdjacentHTML('beforeend',`<option>${E(f)}</option>`));
-  const V=L.filter(x=>(NWC==='Todo'||x.c===NWC)&&(!NWF||x.f===NWF));
-  $('nwL').innerHTML=V.length?V.slice(0,300).map(nwRow).join(''):`<div class="note">${L.length?'No hay titulares de este tipo ahora mismo.':'Los titulares llegan en un rato (se preparan solos cada 2 horas).'}</div>`;nwBind($('nwL'));
+  // 8 dic. 2026 (Pedro): sin nombres de personas en los sucesos → los titulares de Sucesos de los medios no salen
+  // (su redacción no la controlamos); los sucesos los cuenta solo BasatiNA, anónimos (tools/ia_noticias.py)
+  const SUC=/\b(detenid|detenci|arrest|herid|atropell|muer|muri|fallec|cad[aá]ver|agres|robo|robad|apu[ñn]al|tiroteo|disparo|juzgad|condena)/i;
+  const V=L.filter(x=>x.c!=='Sucesos'&&!SUC.test(x.t)&&(NWC==='Todo'||x.c===NWC)&&(!NWF||x.f===NWF));
+  $('nwL').innerHTML=V.length?V.slice(0,300).map(nwRow).join(''):`<div class="note">${L.length?(NWC==='Sucesos'?'Los sucesos solo los contamos nosotros, sin nombres de personas: están arriba, en «Noticias de BasatiNA».':'No hay titulares de este tipo ahora mismo.'):'Los titulares llegan en un rato (se preparan solos cada 2 horas).'}</div>`;nwBind($('nwL'));
   $('nwT').textContent=D.t?'Actualizado '+hace(D.t)+'. Titulares y enlaces de cada medio; la noticia completa está en su web.':'';}
 $('nwF').onchange=e=>{NWF=e.target.value;nwRender();};
 hook('noticias',()=>nwRender());
@@ -164,7 +167,7 @@ const _stRf=showTab;showTab=function(t){_stRf(t);if(t==='mtiempo')rfHoyDraw();};
   // se pinta después y se ponía encima; si algo se mete delante, la cinta vuelve a subir sola.
   const arriba=()=>{const t=$('nwTk');if(t&&sec.firstElementChild!==t)sec.prepend(t);};
   try{new MutationObserver(arriba).observe(sec,{childList:true});}catch(e){}arriba();})();
-async function nwHome(force){const el=$('nwTkC');if(!el)return;const D=await nwLoad(force);const L=(D.items||[]).filter(x=>x.c!=='Sucesos').slice(0,15);
+async function nwHome(force){const el=$('nwTkC');if(!el)return;const D=await nwLoad(force);const L=(D.items||[]).filter(x=>x.c!=='Sucesos'&&!/\b(detenid|detenci|arrest|herid|atropell|muer|muri|fallec|cad[aá]ver|agres|robo|robad|apu[ñn]al|tiroteo|disparo|juzgad|condena)/i.test(x.t)).slice(0,15);   // 8 dic. 2026: tampoco sucesos sin marcar (pueden llevar nombres)
   if(!L.length){el.innerHTML='<span>Los titulares llegan en un rato</span>';el.style.animation='none';return;}
   const h=L.map(x=>`<span><b>${E(x.f)}</b> ${E(x.t)}</span>`).join('<i>•</i>');
   el.innerHTML=h+'<i>•</i>'+h+'<i>•</i>';   // dos veces seguidas: así la cinta da la vuelta sin saltos

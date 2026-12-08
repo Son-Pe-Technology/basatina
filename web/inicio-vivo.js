@@ -157,6 +157,9 @@ const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
 const MAX_SUC=2,MAX_CAT=3;
 function lista(){
   const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub));
+  // 8 dic. 2026 (Pedro): la primera, la más importante = la que cuentan más medios (3 o más), y que no sea un Suceso
+  {const nf=x=>(x.fuentes||[]).length,d=ia.filter(x=>x.cat!=='Sucesos'&&nf(x)>=3).sort((a,b)=>nf(b)-nf(a)||String(b.pub).localeCompare(String(a.pub)))[0];
+   if(d){ia.splice(ia.indexOf(d),1);ia.unshift(d);d.dest=true;}}
   const L=[],n={},cabe=c=>(n[c]||0)<(c==='Sucesos'?MAX_SUC:MAX_CAT),mete=x=>{L.push(x);n[x.cat]=(n[x.cat]||0)+1;};
   ia.forEach(x=>{if(L.length<N_MAX&&cabe(x.cat))mete(x);});
   const usadas=new Set(),vistas=L.map(x=>pal(x.titulo));
@@ -193,7 +196,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista();
     el.querySelector('.inL').outerHTML=grande(x,L.length);
   }else{
     el.dataset.sig=sig;
-    el.innerHTML=`<div class="inH"><span class="inPulso"></span><b><span>Últimas noticias</span></b><small><span>de BasatiNA</span></small><button class="inTodas"><span>Ver todas</span> ›</button></div>
+    el.innerHTML=`<div class="inH"><span class="inPulso"></span><b><span>Últimas noticias</span></b><small><span>de BasatiNA</span></small><button class="inTodas"><span>Ver todas${(()=>{const h=new Date().toDateString(),n=((D||{}).items||[]).filter(y=>y&&y.pub&&new Date(y.pub).toDateString()===h).length+((M||{}).items||[]).filter(y=>y&&y.d&&new Date(y.d).toDateString()===h).length;return n?' · '+n+' hoy':'';})()}</span> ›</button></div>
    ${grande(x,L.length)}
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
