@@ -156,8 +156,9 @@ async function abrir(centro,nombre,gps){if(V)return;
      terrain:{source:'dem',exaggeration:EXAG},sky:{'sky-color':'#8fa3b5','horizon-color':'#b9c4cc','fog-color':'#b9c4cc','sky-horizon-blend':.6,'horizon-fog-blend':.5,'fog-ground-blend':.3}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
   if(V.aqui)try{const el=document.createElement('div');el.className='l3Yo';el.innerHTML='<i></i><span>Estás aquí</span>';
-    new maplibregl.Marker({element:el,anchor:'bottom'}).setLngLat(yo).addTo(map);}catch(e){}
-  try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
+    new maplibregl.Marker({element:el,anchor:'bottom',opacityWhenCovered:'0.7'}).setLngLat(yo).addTo(map);}catch(e){}
+  try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='l3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left',opacityWhenCovered:'0.6'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
+  // 8 dic. 2026, Pedro: los nombres apenas se veían: MapLibre los deja al 20 % cuando cree que el relieve los tapa; ahora al 60 % (y «Estás aquí» al 70 %)
   // 6 dic. 2026: el lienzo YA NO va en la página encima del mapa: en el S25 Ultra un lienzo encima, aunque fuese
   // transparente, dejaba el mapa en NEGRO. Ahora se dibuja en un lienzo suelto y una capa del propio mapa (capa
   // «custom» de MapLibre, ver capaLienzo) lo pinta a pantalla completa en cada fotograma, encima de la foto y el relieve.

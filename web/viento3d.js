@@ -120,7 +120,7 @@ async function abrir(centro){if(V)return;
      terrain:{source:'dem',exaggeration:1.4},sky:{'sky-color':'#7fb3e8','horizon-color':'#c9d9e6','fog-color':'#c9d9e6','sky-horizon-blend':.6,'horizon-fog-blend':.6,'fog-ground-blend':.2}}});
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
   // pueblos de referencia
-  try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='v3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
+  try{(typeof TOWNS!=='undefined'?TOWNS:[]).forEach(p=>{const el=document.createElement('div');el.className='v3Pue';el.textContent=String(p[0]).split(/[\/(]/)[0].trim();new maplibregl.Marker({element:el,anchor:'left',opacityWhenCovered:'0.6'}).setLngLat([p[2],p[1]]).addTo(map);});}catch(e){}
   // el viento se dibuja en un lienzo que MapLibre «pega» encima del relieve (capa de tipo canvas): así las partículas y las
   // flechas siguen las laderas en 3D, y no hay que recalcular posiciones en pantalla al inclinar o girar el mapa
   const cont=$('vt3Map');const cv=V.cv=document.createElement('canvas');cv.width=cv.height=8;
