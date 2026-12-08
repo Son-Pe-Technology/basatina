@@ -3,7 +3,7 @@ import os, urllib.request
 UA = {"User-Agent": "BasatiNA/5 (+https://github.com/Son-Pe-Technology/basatina)"}
 os.makedirs("tools/dem", exist_ok=True); out = []
 for X in range(252, 256):
-    for Y in range(185, 189):
+    for Y in range(187, 191):
         u = f"https://s3.amazonaws.com/elevation-tiles-prod/terrarium/9/{X}/{Y}.png"
         try:
             b = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
