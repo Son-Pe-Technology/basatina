@@ -4679,6 +4679,7 @@ setTimeout(()=>{const s=document.getElementById('t-mtiempo');if(s&&s.classList.c
     busy=true;ind.classList.add('gira');show('<i>↻</i> Actualizando…');ind.style.transform='translate(-50%,24px)';
     try{await document.getElementById('dRefresh').onclick();}catch(e){}
     try{seHome(true);}catch(e){}
+    try{if(window.bnaActualizarYa&&await window.bnaActualizarYa()){ind.innerHTML='<i>↻</i> Poniendo la versión nueva…';return;}}catch(e){}   // 8 dic. 2026: también la versión de la app
     setTimeout(()=>{hide();busy=false;},700);},{passive:true});})();
 
 /* ---------- 🚲 TRANSPORTE SOSTENIBLE (NA Sostenible) ----------

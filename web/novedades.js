@@ -368,6 +368,16 @@ if(typeof checkUpdate==='function'&&APP&&window.AndroidNet.updateWeb){let PEND=f
      manda al fondo), así que casi nunca se «abre de cero», y además la descarga se hacía al volver, con lo
      que hacían falta dos vueltas de más de 3 minutos. Ahora: al salir de la app se descarga ya la pantalla
      nueva, y al volver tras 30 segundos o más se aplica en silencio (nunca mientras la estás usando). */
+  /* 8 dic. 2026 (Pedro): al deslizar la pantalla hacia abajo para actualizar, también se pone la versión nueva de la app
+     (si ya estaba descargada o la hay ahora). Devuelve true si va a recargar. */
+  window.bnaActualizarYa=async function(){try{
+    if(!PEND){const r=await updWeb().catch(()=>({ok:false}));if(!r||!r.ok)return false;
+      if(r.apk>r.myApk&&r.apkUrl&&!r.play&&!(typeof bnMudanza==='function'&&bnMudanza())){
+        if(window.AndroidNet.installApk&&typeof apkInstalar==='function')toast('📲 Hay una versión nueva de la app ('+r.apk+')','Instalar',()=>apkInstalar(r.apkUrl));
+        return false;}
+      if(r.changed>0)PEND=true;}
+    if(PEND){toast('✨ BasatiNA actualizada');setTimeout(recargar,900);return true;}
+  }catch(e){}return false;};
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden){OCULTA=Date.now();if(!PEND){LAST=0;checkUpdate(false);}return;}
     const fuera=OCULTA?Date.now()-OCULTA:0;OCULTA=0;

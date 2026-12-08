@@ -84,7 +84,8 @@ if($('cuPalB'))$('cuPalB').onclick=async()=>{const w=$('cuPal').value.trim().toL
 hook('curiosas',()=>cuRender(true));window.cuRender=cuRender;   // 22 nov. 2026: lo usa mejoras-sonia.js (Curiosas dentro de «Noticias»)
 
 /* ---------- tarjeta del Inicio ---------- */
-(function(){const ref=$('rfCard')||$('pdCard')||$('efHome')||$('seHome');if(!ref||$('cuCard'))return;
+(function(){return;   // 8 dic. 2026 (Pedro): fuera la noticia curiosa del Inicio
+  const ref=$('rfCard')||$('pdCard')||$('efHome')||$('seHome');if(!ref||$('cuCard'))return;
   ref.insertAdjacentHTML('afterend','<div id="cuCard" role="button" style="display:none"></div>');})();
 /* Tarjeta pequeña (19 nov. 2026): la elegida del turno y, con «Otra ›», van pasando las demás curiosas */
 let CUI=-1;
