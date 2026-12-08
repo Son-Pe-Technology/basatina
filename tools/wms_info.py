@@ -1,18 +1,21 @@
-"""Lista las capas WMS de IDENA relacionadas con bosques/vegetación (para el mapa forestal de la app)."""
-import re, ssl, urllib.request
-CTX = ssl._create_unverified_context()   # solo para listar capas del Ministerio
-UA = {"User-Agent": "PedritoControlRioArga/2.0 (+https://github.com/Son-Pe-Technology/basatina)"}
+"""Prueba (8 dic. 2026): ¿las fotos aéreas antiguas de IDENA se pueden pedir en EPSG:3857 (el de los mapas de la app)?"""
+import re, urllib.request
+UA = {"User-Agent": "BasatiNA/5 (+https://github.com/Son-Pe-Technology/basatina)"}
 out = []
-for url in ["https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0"]:
+x = urllib.request.urlopen(urllib.request.Request("https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0", headers=UA), timeout=120).read().decode("utf-8", "replace")
+crs = sorted(set(re.findall(r"<CRS>([^<]+)</CRS>", x)))
+out.append("CRS: " + " ".join(crs[:40]))
+# Zubiri, unos 1,5 km de lado, en EPSG:3857
+x0, y0 = -169100, 5289700
+for lay in ["ortofoto_2500_1929", "ortofoto_10000_1945", "ortofoto_10000_1957", "ortofoto_5000_1966", "ortofoto_5000_1982", "ortofoto_5000_2025"]:
+    u = ("https://idena.navarra.es/ogc/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=" + lay +
+         f"&STYLES=&CRS=EPSG:3857&BBOX={x0},{y0},{x0+1500},{y0+1500}&WIDTH=512&HEIGHT=512&FORMAT=image/jpeg")
     try:
-        x = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120, context=CTX).read().decode("utf-8", "replace")
-        out.append(f"## {url} ({len(x)} car.)")
-        for m in re.finditer(r"<Layer[^>]*>\s*<Name>([^<]+)</Name>\s*<Title>([^<]*)</Title>(.*?)</Layer>", x, re.S):
-            name, title, rest = m.group(1), m.group(2), m.group(3)
-            if re.search(r"orto|vuelo|fotogra|hist[oó]ric|19[0-9][0-9]|200[0-9]", name + " " + title, re.I):
-                q = "queryable" if 'queryable="1"' in m.group(0)[:200] else ""
-                out.append(f"- {name} :: {title} {q}")
+        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60)
+        b = r.read(); ct = r.headers.get("Content-Type")
+        open(f"tools/prueba_{lay}.jpg", "wb").write(b)
+        out.append(f"{lay}: {ct} {len(b)} bytes")
     except Exception as e:
-        out.append(f"fallo {url}: {e}")
+        out.append(f"{lay}: fallo {e}")
 open("tools/wms_info.txt", "w", encoding="utf-8").write("\n".join(out))
 print("\n".join(out))
