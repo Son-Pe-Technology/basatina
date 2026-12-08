@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e94cc5ad16cf",
+   "pub": "2026-12-08T19:05Z",
+   "titulo": "Rescatado un senderista en helicóptero en Biescas",
+   "texto": "Un senderista fue evacuado este sábado desde la pista de Piedrafita de Jaca, en Biescas (Huesca), después de sufrir problemas de salud durante una actividad en montaña. Los servicios de emergencia de Aragón recibieron el aviso a las 13:30 horas y movilizaron inmediatamente el operativo de rescate.\n\nIntervino la Unidad Aérea de Huesca, que localizó al afectado en la zona y lo trasladó hasta su vehículo. También participaron el Grupo de Rescate e Intervención en Montaña (GREIM) de Panticosa y un médico del 061. La evacuación se completó sin complicaciones.\n\nEste tipo de intervenciones son frecuentes en las zonas de montaña del Pirineo, donde las condiciones pueden cambiar con rapidez y los senderistas pueden verse en dificultades. La respuesta rápida de los equipos de emergencia resultó clave para resolver la situación.",
+   "pueblo": "Biescas (Huesca)",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/rescatado-en-helicoptero-un-senderista-de-pamplona-en-biescas/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/08/rescatado-senderista-pamplona-pista-biescas-845158-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "8d722c90872c",
    "pub": "2026-12-08T09:05Z",
    "titulo": "Mara Mara: siete artistas crean un circo nuevo para las Navidades",
@@ -754,5 +773,5 @@
    ]
   }
  ],
- "t": "2026-12-08T09:05Z"
+ "t": "2026-12-08T19:05Z"
 }
