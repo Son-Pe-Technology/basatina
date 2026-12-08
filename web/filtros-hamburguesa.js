@@ -110,6 +110,9 @@ function rutas(){const g=$('ruG'),F=document.querySelector('#ruLista .ruFil');if
   F.style.setProperty('display','none','important');}
 function trT(t){return typeof window.trT==='function'?window.trT(t):t;}
 
+/* ---------- 🚧 Incidencias (8 dic. 2026, Pedro): los tipos (Todas, Obras, Meteorológicas…) en un desplegable ---------- */
+function incid(){const c=$('inCats');if(c&&!c.dataset.bnHm&&c.querySelector('button'))hm(c,'Incidencias');}
+
 /* ---------- las demás listas de botones largas (bcChips) ---------- */
 const NOM={coZBc:'Zona',coEBc:'Cocina',doZBc:'Zona',paTBc:'Tipo',paZBc:'Zona',gsFuelBc:'Combustible'};
 function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.bnHm||b.id==='biGBc'||b.id==='biZBc'||b.id==='gsFuelBc')return;
@@ -117,9 +120,9 @@ function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.
   const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;
   hm(b,NOM[b.id]||(tl?tl.textContent:'Filtro'),[tl]);});}
 
-function repasa(){try{rutas();}catch(e){}try{flora();}catch(e){}try{gas();}catch(e){}try{otras();}catch(e){}}
+function repasa(){try{incid();}catch(e){}try{rutas();}catch(e){}try{flora();}catch(e){}try{gas();}catch(e){}try{otras();}catch(e){}}
 let tm=0;const pide=()=>{clearTimeout(tm);tm=setTimeout(repasa,60);};
-['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio','t-gas','t-monte'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
+['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio','t-gas','t-monte','t-incid'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);setTimeout(repasa,350);setTimeout(repasa,1200);return r;};}
 repasa();
 // el «atrás» del móvil primero cierra la lista abierta

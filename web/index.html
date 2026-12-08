@@ -3489,7 +3489,9 @@ function gsRender(){const V=window.VIAJE,f=document.getElementById('gsFuel').val
    <div class="note" style="margin-top:4px">${L.length} gasolineras · la más cara a ${fmtN(max,3)} € · precios ${GSLIVE?'en directo':'de '+(V.gasT||V.t||'')}.</div>`;
   document.getElementById('gsLeg').innerHTML='<b style="color:#43a047">●</b> barata <b style="color:#fdd835">●</b> media <b style="color:#e53935">●</b> cara · toca una para ver sus precios';
   document.getElementById('gsListT').textContent=GSPOS?'📋 Las más baratas a menos de 15 km':'📋 Las más baratas de Navarra';
-  document.getElementById('gsList').innerHTML=S.slice(0,30).map(x=>`<div class="st" data-i="${V.gas.indexOf(V.gas.find(g=>g.id===x.id))}" style="cursor:pointer"><div><b>${x.n}</b><div class="s">${x.mun} · ${x.dir}</div></div><div style="text-align:right"><b>${fmtN(x[f],3)} €</b>${x.d!=null?`<div class="note">${fmtN(x.d,1)} km</div>`:''}</div></div>`).join('')||'<div class="note">No hay gasolineras con este combustible cerca.</div>';
+  /* 8 dic. 2026 (Pedro): solo las 3 más baratas; el resto con «Ver más» */const GSN=window.GSMAS?30:3;
+  document.getElementById('gsList').innerHTML=S.slice(0,GSN).map(x=>`<div class="st" data-i="${V.gas.indexOf(V.gas.find(g=>g.id===x.id))}" style="cursor:pointer"><div><b>${x.n}</b><div class="s">${x.mun} · ${x.dir}</div></div><div style="text-align:right"><b>${fmtN(x[f],3)} €</b>${x.d!=null?`<div class="note">${fmtN(x.d,1)} km</div>`:''}</div></div>`).join('')+(S.length>3?`<div class="row"><button class="btn" id="gsMas" style="flex:1">${window.GSMAS?'Ver solo las 3 más baratas':'Ver más ('+Math.min(30,S.length)+')'}</button></div>`:'')||'<div class="note">No hay gasolineras con este combustible cerca.</div>';
+  {const m=document.getElementById('gsMas');if(m)m.onclick=()=>{window.GSMAS=!window.GSMAS;gsRender();};}
   document.querySelectorAll('#gsList [data-i]').forEach(d=>d.onclick=()=>{GSSEL={g:V.gas[+d.dataset.i]};gsFicha();GSM.fit(GSSEL.g.pt[0]-.03,GSSEL.g.pt[0]+.03,GSSEL.g.pt[1]-.04,GSSEL.g.pt[1]+.04);document.getElementById('gsc').scrollIntoView({behavior:'smooth'});});
   GSM&&GSM.draw();}
 function gsCol(v,min,max){const t=max>min?(v-min)/(max-min):.5;return t<.33?'#43a047':t<.66?'#fdd835':'#e53935';}
@@ -4529,9 +4531,15 @@ function abBtns(el){el.querySelectorAll('[data-url]').forEach(b=>b.onclick=()=>f
 async function abCerca(btn,redraw){btn.textContent='📍 Buscando…';try{await myPos();btn.textContent='📍 Ordenado por cercanía';btn.classList.add('on');redraw(true);}
   catch(e){btn.textContent='📍 Cerca de mí';toast('❌ '+e.message);}}
 // lista genérica: filtra por texto, ordena por cercanía si se pidió y enseña de 40 en 40
+/* 8 dic. 2026 (Pedro): con muchos resultados, la lista sale cerrada («Ver los 537 resultados ▾»): para eso están
+   los desplegables de zona, cocina, tipo… Con pocos (15 o menos, al filtrar o buscar), sale abierta. */
+const AB_ABIERTA={};
 function abLista(el,L,fila,cerca,n){let R=L.slice();if(cerca&&MYPOS)R.sort((a,b)=>(a._k??1e9)-(b._k??1e9));
-  el.innerHTML=(R.length?`<div class="note">${fmtN(R.length,0)} resultado${R.length>1?'s':''}</div>`+R.slice(0,n).map(fila).join('')+(R.length>n?`<div class="row"><button class="btn" id="${el.id}Mas">Ver más (${fmtN(R.length-n,0)})</button></div>`:''):'<div class="note">No hay resultados con esos filtros.</div>');
-  const m=document.getElementById(el.id+'Mas');if(m)m.onclick=()=>abLista(el,L,fila,cerca,n+40);abBtns(el);}
+  if(R.length>15&&!AB_ABIERTA[el.id]&&!(cerca&&MYPOS)){el.innerHTML=`<div class="row"><button class="btn" id="${el.id}Ver" style="flex:1;padding:12px">📋 Ver los ${fmtN(R.length,0)} resultados ▾</button></div><div class="note" style="text-align:center">O elige arriba la zona o el tipo para ver menos.</div>`;
+    document.getElementById(el.id+'Ver').onclick=()=>{AB_ABIERTA[el.id]=true;abLista(el,L,fila,cerca,n);};return;}
+  el.innerHTML=(R.length?`<div class="note" style="display:flex;justify-content:space-between;align-items:center"><span>${fmtN(R.length,0)} resultado${R.length>1?'s':''}</span>${R.length>15?`<button class="btn" id="${el.id}Ocu" style="padding:4px 10px;font-size:13px">Ocultar ▴</button>`:''}</div>`+R.slice(0,n).map(fila).join('')+(R.length>n?`<div class="row"><button class="btn" id="${el.id}Mas">Ver más (${fmtN(R.length-n,0)})</button></div>`:''):'<div class="note">No hay resultados con esos filtros.</div>');
+  const m=document.getElementById(el.id+'Mas');if(m)m.onclick=()=>abLista(el,L,fila,cerca,n+40);
+  const o=document.getElementById(el.id+'Ocu');if(o)o.onclick=()=>{AB_ABIERTA[el.id]=false;abLista(el,L,fila,cerca,n);};abBtns(el);}
 const abZonas=L=>[...new Set(L)].filter(Boolean).sort((a,b)=>a.localeCompare(b,'es'));
 
 /* ---------- 🛏️ DÓNDE DORMIR ---------- */

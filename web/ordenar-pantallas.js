@@ -52,7 +52,8 @@ function caja(card,res){if(!card||card.dataset.cj)return;const t=card.querySelec
 const CAJAS=[['t-astro','Próximos fenómenos','Lunas, lluvias de estrellas, eclipses y solsticios'],
   ['t-astro','¿Cómo nos afecta la Luna?','Mareas, huerta, sueño, madera y refranes'],
   ['t-energia','Todos los parques','La lista de todos los parques, con su potencia'],
-  ['t-enp','Los imprescindibles','Los espacios naturales que no te puedes perder']];
+  ['t-enp','Los imprescindibles','Los espacios naturales que no te puedes perder'],
+  ['t-incid','Lista','Todas las incidencias, una a una (o toca un punto del mapa)']];
 const QUITAR=[['t-astro','Dónde ver bien las estrellas']];
 const cardDe=(sid,txt)=>{const s=$(sid);if(!s)return null;return [...s.querySelectorAll('.card')].find(c=>{const b=c.querySelector(':scope>b,:scope>.cjCab>b');return b&&b.textContent.includes(txt);});};
 function cajas(){CAJAS.forEach(([s,t,r])=>{const c=cardDe(s,t);if(c)caja(c,r);});
@@ -98,7 +99,7 @@ if(typeof window.biRender==='function'){const _r=window.biRender;window.biRender
 /* ---------- cuándo se repasa ---------- */
 function repasa(t){try{cajas();}catch(e){}try{if(t)selMapa(t);}catch(e){}try{az();}catch(e){}}
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){const r=_st.apply(this,arguments);[0,120,400,1200].forEach(ms=>setTimeout(()=>repasa(t),ms));return r;};}
-let tm=0;['t-astro','t-energia','t-enp','t-biodiversidad'].forEach(k=>{const s=$(k);if(s)new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(()=>repasa(),80);}).observe(s,{childList:true,subtree:true});});
+let tm=0;['t-astro','t-energia','t-enp','t-biodiversidad','t-incid'].forEach(k=>{const s=$(k);if(s)new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(()=>repasa(),80);}).observe(s,{childList:true,subtree:true});});
 repasa();
 try{Object.assign(I18N.eu,{'Mapa':'Mapa','Radar de lluvia':'Euri-radarra','Satélite':'Satelitea','Navarra hora a hora':'Nafarroa orduz ordu'});
   Object.assign(I18N.en,{'Mapa':'Map','Radar de lluvia':'Rain radar','Satélite':'Satellite','Navarra hora a hora':'Navarre hour by hour'});
