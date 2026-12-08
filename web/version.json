@@ -1,5 +1,5 @@
 {
- "version": 870,
+ "version": 871,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -9,7 +9,7 @@
   "aitaball.js": "52213ae8dded242c2d4c4f9943fa90dda377cb06",
   "ajustes-plegable.js": "f28194ff5526128408c973fa5f2905c0a48879f1",
   "ampliacion.js": "cd481f2ef33a167e19f4b5d6262d10fb5bb16b0b",
-  "antes-ahora.js": "a8623bdf5bf51159184ddfce01116a1837568eaa",
+  "antes-ahora.js": "a804a80615fd59115a71a605563d1ee3ddc08599",
   "arbustos.js": "2c48ced4e33ef2f743b9edcc48f3243e00ccfb59",
   "astrocampo.js": "5d8c8c42af21d1b01bacf72eef64944a8e337817",
   "atras.js": "cc33948e217dfcbe3f64e640562a20befbcebf85",
@@ -249,7 +249,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "4f98989c204bbb9d27c4e32359054c6ff7b7305e",
   "idiomas.js": "1945a8ad75fea41382c5159b1502b8b1bbf48406",
-  "index.html": "239e1fb0108f984fa724752c9d76ac36cb7d919f",
+  "index.html": "28f626098f64deed41a59cf83511b670344c26e4",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "c9706097008a2fa00e90c9fbcb53db92e52aeba0",
