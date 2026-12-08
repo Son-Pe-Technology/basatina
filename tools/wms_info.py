@@ -3,7 +3,7 @@ import re, ssl, urllib.request
 CTX = ssl._create_unverified_context()   # solo para listar capas del Ministerio
 UA = {"User-Agent": "PedritoControlRioArga/2.0 (+https://github.com/Son-Pe-Technology/basatina)"}
 out = []
-for url in ["https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0""]:
+for url in ["https://idena.navarra.es/ogc/wms?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0"]:
     try:
         x = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120, context=CTX).read().decode("utf-8", "replace")
         out.append(f"## {url} ({len(x)} car.)")
