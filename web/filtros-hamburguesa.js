@@ -53,7 +53,7 @@ function hm(src,tit,extra,fuera){if(!src||src.dataset.bnHm)return null;src.datas
     const s=B.map(b=>txt(b)+(b.classList.contains('on')?'*':'')).join('|');if(s===sig)return;sig=s;
     const i=B.findIndex(b=>b.classList.contains('on'));
     // 8 dic. 2026 (Pedro): sin las tres rayas y diciendo qué hay dentro: «Grupo · Aves, Anfibios, Arbustos y 10 más»
-    const T=typeof window.trT==='function'?trT(tit):tit,O=B.slice(1).map(txt);
+    const T=typeof window.trT==='function'?trT(tit):tit,O=(B[0]&&/^(tod[oa]s?|cualquier)\b/i.test(txt(B[0]))?B.slice(1):B).map(txt);
     f.querySelector('.bnHmT small').textContent=O.length?`${T} · ${O.slice(0,3).join(', ')}${O.length>3?' y '+(O.length-3)+' más':''}`:T;
     f.querySelector('.bnHmT b').textContent=i>=0?txt(B[i]):(B[0]?txt(B[0]):'');
     f.classList.toggle('on',i>0);   // con un filtro puesto (no el «Todas»), el botón se marca en verde
@@ -73,16 +73,23 @@ function flora(){const sec=$('t-biodiversidad');if(!sec)return;
   ['biGBc','biZBc'].forEach(id=>{const b=$(id),f=b&&b.previousElementSibling&&b.previousElementSibling.classList.contains('bnHm')?b.previousElementSibling:null;
     if(f)f.style.display=(id==='biGBc'?sinG:sin)?'none':'';});}
 
+/* ---------- ⛽ Gasolineras (8 dic. 2026, Pedro): Combustible y Empresa, en dos desplegables ---------- */
+function gas(){const fb=$('gsFuelBc');if(fb&&!fb.dataset.bnHm){const tl=fb.previousElementSibling&&fb.previousElementSibling.classList.contains('bcTit')?fb.previousElementSibling:null;hm(fb,'Combustible',[tl]);}
+  const em=$('gsEmp');if(em&&!em.dataset.bnHm)hm(em,'Empresa',[$('gsEmpT')]);
+  // con «Recarga eléctrica» no hay empresas: se esconde su desplegable
+  const f=em&&em.previousElementSibling&&em.previousElementSibling.classList.contains('bnHm')?em.previousElementSibling:null,s=$('gsFuel');
+  if(f)f.style.display=s&&s.value==='rec'?'none':'';}
+
 /* ---------- las demás listas de botones largas (bcChips) ---------- */
 const NOM={coZBc:'Zona',coEBc:'Cocina',doZBc:'Zona',paTBc:'Tipo',paZBc:'Zona',gsFuelBc:'Combustible'};
-function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.bnHm||b.id==='biGBc'||b.id==='biZBc')return;
+function otras(){document.querySelectorAll('.bcChips').forEach(b=>{if(b.dataset.bnHm||b.id==='biGBc'||b.id==='biZBc'||b.id==='gsFuelBc')return;
   if(b.querySelectorAll(':scope>button').length<=6)return;   // pocas opciones: se quedan en botones
   const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;
   hm(b,NOM[b.id]||(tl?tl.textContent:'Filtro'),[tl]);});}
 
-function repasa(){try{flora();}catch(e){}try{otras();}catch(e){}}
+function repasa(){try{flora();}catch(e){}try{gas();}catch(e){}try{otras();}catch(e){}}
 let tm=0;const pide=()=>{clearTimeout(tm);tm=setTimeout(repasa,60);};
-['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
+['t-biodiversidad','t-comer','t-dormir','t-cocina','t-patrimonio','t-gas'].forEach(k=>{const s=$(k);if(s)new MutationObserver(pide).observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);setTimeout(repasa,350);setTimeout(repasa,1200);return r;};}
 repasa();
 // el «atrás» del móvil primero cierra la lista abierta
