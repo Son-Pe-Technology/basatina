@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "7bcc188d56d7",
+   "pub": "2026-12-08T21:05Z",
+   "titulo": "Dos jóvenes trasladados al hospital tras un accidente en Aranguren",
+   "texto": "Dos personas jóvenes resultaron con lesiones leves después de que su vehículo se saliera de la carretera NA-2310 en Aranguren. El suceso ocurrió alrededor de las 20:05 horas a la altura del kilómetro 11,5 de esta vía. Ambos fueron atendidos en el lugar y posteriormente trasladados al Hospital Universitario de Navarra para completar su evaluación médica.\n\nSegún informó la Policía Foral, una ambulancia de soporte vital avanzado se desplazó hasta la zona del incidente para prestar asistencia. Tras realizar las primeras valoraciones, se procedió a su evacuación hacia el centro hospitalario pamplonés.",
+   "pueblo": "Aranguren",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/dos-jovenes-de-18-y-19-anos-trasladados-al-hun-con-heridas-leves-tras-una-salida-de-via-en-aranguren/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/herido-pronostico-reservado-salida-carcar-dos-jovenes-heridos-leves-accidente-aranguren-845185-15.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e94cc5ad16cf",
    "pub": "2026-12-08T19:05Z",
    "titulo": "Rescatado un senderista en helicóptero en Biescas",
@@ -773,5 +792,5 @@
    ]
   }
  ],
- "t": "2026-12-08T19:05Z"
+ "t": "2026-12-08T21:05Z"
 }
