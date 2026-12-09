@@ -32,7 +32,9 @@ const st=document.createElement('style');st.textContent=`
 .taSL b{font-weight:800;font-size:15px;color:#1d1d1d;display:block}.taSL span{font-size:12px;color:${M}}
 .taMapa{position:relative;height:250px;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#8fa27a,#5f7552);box-shadow:0 2px 10px rgba(29,45,35,.18)}
 .taMapa>img,.taMapa>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.taMapa>canvas{mix-blend-mode:normal}
+.taMapa>canvas{mix-blend-mode:normal;background:transparent!important;border-radius:0!important}
+/* 9 dic. 2026 (Sonia): la foto aérea salía negra porque el estilo general «canvas{background:#0b1118}» de index.html
+   pintaba de casi negro el lienzo del relieve, que va encima de la foto y la tapaba entera */
 .taMapa .taVel{position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,18,28,.62) 0%,rgba(10,18,28,.30) 48%,rgba(10,18,28,.05) 75%),linear-gradient(0deg,rgba(10,18,28,.35),rgba(10,18,28,0) 40%)}
 .taMapa .taPto{position:absolute;left:63%;top:64%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#e53935;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5)}
 .taMapa .taIzq{position:absolute;left:16px;top:14px;right:44%;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.45)}
