@@ -733,8 +733,33 @@ IDENA GetFeature IDENA:DOTACI_Sym_Monumentos
 https://www.youtube.com/watch?v=wE0XRYflacw(1), www.murallasdepamplona.com(1), www.parroquiasannicolas.es(1), www.puentelareina-gares.es(1), www.roncesvalles.es(1), www.doneztebe.eus(1), https://www.youtube.com/watch?v=oZ-d1q_TE7g(1), https://qinnova.uned.es/palacioweb/app/#/app/informacion/(1), monasteriodetulebras.com(1), https://www.zamartze.info/(1), https://www.sanmigueldearalar.org/(1), www.monasteriodeleyre.com(1), http://www.castillodecortes.com/(1), https://www.navarra.es/es/gobierno-de-navarra/la-sede(1)
 
 ==========================================================================================
-IDENA GetFeature IDENA:DOTACI_Sym_OficTurismo
-  ERROR no se pudo descargar https://idena.navarra.es/ogc/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=IDENA%3ADOTACI_Sym_OficTurismo&outputFormat=application%2Fjson
+IDENA GetFeature IDENA:DOTACI_Sym_EdifReligi
+    geometría ej.: {"type": "Point", "coordinates": [-1.2173139, 42.91101783]}
+    filas: 1000
+    {"FEATURE": 7400092, "NOMBRE": "Iglesia de San Martin", "TIPO": "Iglesia", "ENTIDAD": "Abaurrepea / Abaurrea Baja", "CMUNICIPIO": 4, "MUNICIPIO": "Abaurrepea / Abaurrea Baja", "BEGINLIFE": "08/12/2021"}
+    {"FEATURE": 7400092, "NOMBRE": "Ermita de la Virgen del Camino", "TIPO": "Ermita", "ENTIDAD": "Fuera de núcleo", "CMUNICIPIO": 59, "MUNICIPIO": "Burgui / Burgi", "BEGINLIFE": "08/12/2021"}
+    {"FEATURE": 7400092, "NOMBRE": "Ermita de la Virgen del Castillo", "TIPO": "Ermita", "ENTIDAD": "Burgui / Burgi", "CMUNICIPIO": 59, "MUNICIPIO": "Burgui / Burgi", "BEGINLIFE": "08/12/2021"}
+    · TIPO: Iglesia(603), Ermita(357), Convento(21), Basílica(7), Capilla(5), Edificación religiosa(3), Monasterio(3), Catedral(1)
+
+==========================================================================================
+IDENA GetFeature IDENA:PATRIM_Sym_BICarquite
+    geometría ej.: {"type": "Point", "coordinates": [-1.2171677, 42.91101451]}
+    filas: 239
+    {"FEATURE": 9100013, "CBIC": 2, "BIC": "Iglesia de San Martín", "BIN": 1, "TIPO": "Monumento", "CMUNICIPIO": 4, "MUNICIPIO": "Abaurrepea / Abaurrea Baja", "POBLACION": "Abaurrepea / Abaurrea Baja", "BEGINLIFE": "15/12/2023"}
+    {"FEATURE": 9100013, "CBIC": 2446, "BIC": "Crucero de Abaurrea Baja, Gótico", "BIN": 0, "TIPO": "Monumento", "CMUNICIPIO": 4, "MUNICIPIO": "Abaurrepea / Abaurrea Baja", "POBLACION": "Abaurrepea / Abaurrea Baja", "BEGINLIFE": "15/12/2023"}
+    {"FEATURE": 9100013, "CBIC": 2447, "BIC": "Crucero de  Abaurrea Baja, Renacentista", "BIN": 0, "TIPO": "Monumento", "CMUNICIPIO": 4, "MUNICIPIO": "Abaurrepea / Abaurrea Baja", "POBLACION": "Abaurrepea / Abaurrea Baja", "BEGINLIFE": "15/12/2023"}
+    · BIN: 0(223), 1(16)
+    · TIPO: Monumento(225), Conjunto Histórico(12), Monasterio(1), Sitio Histórico(1)
+
+==========================================================================================
+IDENA GetFeature IDENA:PATRIM_Sym_BICarqueo
+    geometría ej.: {"type": "Point", "coordinates": [-1.18318644, 42.87755393]}
+    filas: 1000
+    {"FEATURE": 9100014, "CBIC": 1773, "BIC": "Llano De Erremendia II", "BIN": 0, "TIPO": "Túmulo", "CMUNICIPIO": 518, "MUNICIPIO": "Facería 18, Erremendia / 18. fazeria, Erremendia", "POBLACION": "Larraieta", "BEGINLIFE": "15/12/2023"}
+    {"FEATURE": 9100014, "CBIC": 1774, "BIC": "Llano De Erremendia I", "BIN": 0, "TIPO": "Dolmen", "CMUNICIPIO": 518, "MUNICIPIO": "Facería 18, Erremendia / 18. fazeria, Erremendia", "POBLACION": "Larraieta", "BEGINLIFE": "15/12/2023"}
+    {"FEATURE": 9100014, "CBIC": 1775, "BIC": "Raso De Armendi", "BIN": 0, "TIPO": "Túmulo", "CMUNICIPIO": 523, "MUNICIPIO": "Monte Común de las Améscoas / Ameskoako herri-mendia", "POBLACION": "Monte Común de las Améscoas", "BEGINLIFE": "15/12/2023"}
+    · BIN: 0(999), 1(1)
+    · TIPO: Dolmen(497), Cromlech(231), Túmulo(145), Monolito - Menhir(108), Zona Arqueológica(17), Cueva(2)
 
 ==========================================================================================
 IDENA GetFeature IDENA:DOTACI_Sym_Museos
@@ -760,6 +785,59 @@ Zubieta(1), Casa-museo de los Oficios y la Memoria(1), Museo del Castillo Amaiur
     · DESCRIPCIO: Alberga la colección personal del reconocido escultor y artista Jorge Oteiza compuesta por 1.650 esculturas, 2.000 piezas de su laboratorio experimental, además de una extensa presencia de dibujos y collages. El Museo está centrado en la difusión del(1), Instalado en una antigua fábrica conservera rehabilitada fue inaugurado en 2011. En su interior se exhiben los ajuares y restos materiales recuperados en la excavación del yacimiento de las Eretas (siglos VI y IV a.c.) que están acompañadas de elemen(1), El Museo de Arte Sacro se sitúa en el Antiguo Convento de la Encarnación que hasta 1970 fue de las Benedictinas, se llevó a cabo en el siglo XVII, de estilo barroco. La nave es de cruz latina y cuenta con cuatro tramos. Al exterior es de ladrillo. En(1), Infraestructura cultural del Gobierno de Navarra, inaugurado en 2010, que se ubica en el Palacio del Gobernador, construido a principios del siglo XVII. Está dedicado a preservar y conservar la historia del Carlismo en Navarra y en España en el context(1), Servicio público del Gobierno de Navarra destinado a acercar el patrimonio y la historia de la cultura de la Comunidad Foral al público general. Situado en el centro histórico de Pamplona, tiene su sede en el antiguo hospital renacentista de Nuestra S(1), El 2 de enero de 1990, coincidiendo con el centenario de la muerte de Julián Gayarre, se inauguró en Roncal la Casa-Museo que lleva su nombre, ubicada en el mismo edificio que el tenor roncalés hizo construir en 1879 sobre el solar de la que había si(1), Situado en la antigua sede de los deanes de la Catedral de Tudela representa una muestra de considerable valor histórico-artístico, tanto por la obra que contiene, como por los espacios palaciegos y claustrales. En su interior se encuentran piezas de e(1), Ubicado en un edificio reconstruido, que fue Casa-Palacio de los Veráiz, familia de la nobleza tudelana, con el objetivo de acoger el museo. Contiene una variada colección de pintura francesa del siglo XIX reunida por el pintor tudelano César Muñoz S(1), Fundado hacia 1949 es el primer cenobio cisterciense femenino de España. Se compone de tres salas, una de ellas es un antiguo dormitorio del siglo XII que se utilizó hasta el siglo XVII. Destaca su colección de arte sacro y se exponen obras de pintura(1), Original del siglo XVIII, el Molino de Zubieta fue rehabilitado y abierto al público en 1998. El proyecto de reforma respetó la configuración estructural y espacial del edificio, adaptando alguna de sus instalaciones para la utilización pública. Fue(1), Ubicada en la histórica y defensiva villa  de Aibar, se emplaza en un edificio agrícola rehabilitado que sirvió de sede a la antigua Sociedad Trilladora de Aibar que hoy recoge la cultura tradicional de la comarca, los modos de vida de antaño y el pa(1), El centro, inaugurado en 2020, contiene una exposición museográfica permanente sobre el Castillo de Amaiur y los restos arqueológicos encontrados en el mismo en las excavaciones llevadas a cabo por Aranzadi Zientzia Elkartea. Se exhiben espadas, punta(1), Adosado a la iglesia, en el centenario cementerio de la localidad, se ha musealizado un importante yacimiento arqueológico del cual se recuperaron más de una treintena de estelas medievales que se encuentran en su posición y orientación originales.(1), A 13 kilómetros de Estella-Lizarra y a medio camino entre Logroño y Pamplona se encuentra Arróniz. Esta pequeña localidad de poco más de 1.000 habitantes es la sede de una fiesta con mucho sabor, el Día de la Tostada y de este pequeño museo dedica(1), Situado en el valle del Baztán, su creador Xabier Santxotena concibió un museo escultórico al aire libre, en contacto directo con la naturaleza. En este espacio, la mitología vasca cobra protagonismo a través de la madera.  El artista ha tallado los(1), Es una iniciativa del escultor José Ulibarrena Arellano y constituye una muestra del interés de este artista por las manifestaciones de la cultura popular. Se abrió al público en 1962, por lo que se trata del museo etnográfico de iniciativa privada(1), Vicenta María López y Vicuña, primera Santa navarra, nació en esta casa de cuatro plantas propiedad de su abuela paterna, en el centro de Cascante. En su interior, se pueden visitar las antiguas estancias en las que nació y creció la Santa. Asimism(1), Ubicado en el antiguo Mercado de Abastos de Castejón, el museo muestra el pasado de la localidad a través de objetos y enseres que pertenecieron a sus diferentes pobladores, especialmente numerosos en la Edad del Hierro y en la Era del ferrocarril a fi(1), La Asociación Cultural de Almadieros Navarros reúne en una sala del ayuntamiento de Burgui, una colección de objetos etnográficos, fotografías y documentación que recrean para el visitante el trabajo y formas de vida de los antiguos almadieros.(1), Vivienda familiar con la arquitectura popular típica de la zona que ofrece la oportunidad de conocer el apasionante mundo de las abejas y el arte de la apicultura. Se compone de una exposición y un laboratorio apícola donde se explica la vida de las a(1), Ubicado en las antiguas escuelas de la pequeña localidad de Eugi cuenta con una exposición que reúne paneles, fotografías, herramientas antiguas, balas de cañón y minerales extraídos en la zona. De esta manera, se realiza un recorrido por las trad(1), Instalado en el antiguo palacio románico de los Reyes de Navarra, edificio emblemático de la ciudad de Estella, y reabierto en 1991 tras su remodelación. Se centra en la figura del escritor y pintor Gustavo de Maeztu y Whitney. Contiene una parte impo(1), Creado en 1994 por el Gobierno de Navarra y establecido, en sus inicios, en Santa María la Real de Iratxe. Desde el año 2007, la colección etnográfica y el centro de documentación ocupan un almacén en Estella mientras se desarrolla el proyecto de u(1), La Fundación Henri Lenaerts custodia y exhibe en este centro un conjunto de piezas realizadas por el propio escultor belga, además de obras de otros autores que fue adquiriendo a lo largo de su vida. Todas ellas recogen su evolución personal y artíst(1), Museo etnográfico del Valle del Roncal, que nace con el objetivo de conservar, difundir y dinamizar el patrimonio de estos valles, mostrando al visitante las claves para comprender la identidad roncalesa. El equipamiento consta de tres plantas y cuenta(1), El Castillo de Javier, cuyo origen se remonta al siglo X, se convirtió en museo en 1986 y se han realizado diversas reformas para mejorar su accesibilidad, seguridad y conservación. Conserva numerosas obras de arte y documentos históricos: una colecci(1), Peru-Harri es el museo que Iñaki Perurena ha dedicado a la piedra en pleno monte. Un lugar del Pirineo donde confluyen piedra, reto, mito e historia y al que se accede por un arco de piedra caliza. Un museo diferente en el que, de forma artesanal, Iñak(1), Ubicado en el antiguo convento carmelita de Nuestra Señora de los Dolores, del siglo XVIII, este centro es un foco de exposición e interpretación de estos dos elementos trascendentales en la vida de Lesaka. Consta de cuatro espacios diferenciados: exp(1), Ubicado en un moderno edificio desde el que se introduce al visitante en el mundo de la trufa, el centro de interpretación es pionero en España por su temática. Tiene como objetivo principal dar a conocer la trufa negra, su historia, la cultura que se(1), El Museo Arqueológico de la ciudad romana de Andelos está organizado en dos espacios: un ala de servicios y otra museográfica. Entre ambas se abre la galería a través de la cual se accede a la ciudad. En el interior del museo se exponen, en una gran(1), En 1995 se inicia la instalación de piezas del patrimonio artístico contemporáneo de Navarra con la intención de añadir un nuevo interés a este singular parque natural. Se trata de varias esculturas de gran formato, concebidas para este entorno en(1), Rada es un emplazamiento amurallado de época medieval. En este espacio se han llevado a cabo excavaciones que han permitido conocer su organización urbanística. La visita al yacimiento comprende un recorrido a través de sus calles, con paneles explic(1), Ubicado en el valle de la Valdorba, este ecomuseo muestra cómo era la vida de una familia de labradores en el siglo pasado, antes de la llegada de la industria y la modernización de la maquinaría agrícola. El espacio cuenta con una sala de exposició(1), Ubicado en el antiguo palacio del Santo Ángel, edificio del siglo XVII, la visita a la exposición se distribuye en cinco plantas. Se tratan los diferentes aspectos del vino mediante vídeos, maquetas, panales explicativos, puntos interactivos y la exhi(1), Contiene la colección de arte sacro de la Real Colegiata de Santa María (tallas, lienzos, numismática, libro antiguo, manuscrito e impreso, así como orfebrería, que constituye el fondo más importante).(1), Ultreia, inaugurado en 2019, es el Centro de Acogida al Peregrino y Centro de Interpretación del Camino que presenta la historia de la ciudad y su relación con el Camino de Santiago mediante recursos interactivos y audiovisuales. Es un espacio con impo(1), Ubicado en el Fortín de San Bartolomé, junto a la plaza de toros y el frontón Labrit, en el recinto amurallado de la ciudad. El espacio consta de 220 metros cuadrados y se divide en cinco casernas o salas abovedadas. Se exponen fotografías, dibujos,(1), Edificada junto a los depósitos de agua de Mendillorri, la Casa de las Aguas es un espacio expositivo que acerca, de forma dinámica y atractiva, las soluciones que a lo largo del tiempo se han dado a la necesidad de contar con agua potable. Rodeada por(1), Ubicado en la Facultad de Ciencias y creado con vocación didáctica y divulgativa. Distribuidas en las cinco plantas del edificio contiene las colecciones más importantes: conchas, geología, insectos, peces, anfibios y reptiles, y una sección dedicad(1), La historia del Museo se remonta a 1960, aunque fue remodelado en 1995. Ocupa espacios adyacentes a la Catedral, como el Refectorio, la Cocina y la Cillería de la antigua comunidad de canónigos. Se exponen piezas de arte sacro de Navarra, destacando en(1), Ubicado en el rehabilitado Palacio del Condestable, el museo se compone del legado ofrecido a la ciudad de Pamplona por el célebre intérprete y compositor de violín Pablo Sarasate Navascués (1844-1908). La muestra se divide en cuatro partes y exhibe(1), Museo universitario ubicado en el campus de la Universidad de Navarra, diseñado por Rafael Moneo, alberga dos colecciones, una de arte contemporáneo y otra de fotografía. La colección de arte, legado de María Josefa Huarte, se compone de obras pict(1), Contiene la exposición pedagógica sobre el célebre histólogo Santiago Ramón y Cajal (1852-1934), Premio Nobel de Fisiología y Medicina (1906) por sus investigaciones sobre el sistema nervioso, instalada en su casa natal. Se muestran reproducciones(1), Situado en el Monasterio de San Pedro, un edificio histórico del siglo XVIII, y acondicionado como centro de educación sostenible. Consta de un espacio para exposición permanente, una sala de conferencias y cuatro aulas, dos de ellas especializadas: O(1), Ubicado en la Casa del Vínculo de Puente la Reina recoge la exposición permanente Ultrapontem. Un recorrido por los caminos colgantes. Se compone de paneles y maquetas que acercan al visitante a aspectos muy diversos sobre puentes que constituyen(1), El museo, llamado "La Fábrica Vieja", ocupa la antigua fábrica de El Navarrico y se ubica en el centro de San Adrián. La visita, en la que se puede conocer y sentir la historia de la conserva en la localidad, se divide en diferentes espacios: exposici(1), Instalado en una casa restaurada del siglo XVII es fruto de la inquietud artística de la familia Pérez de Rada, marqueses de Jaureguízar. Su colección se ha ido formando durante siglos por continuas adquisiciones, por lo que contiene un variado y ric(1), Ubicado a pie de carretera, en las instalaciones de la quesería Kabila Enea, alberga todo tipo de enseres utilizados a lo largo de la historia para elaborar el queso de oveja de Roncal. El espacio contiene fotografías antiguas y paneles ilustrativos, v(1), El edificio, situado en la orilla derecha del río Ultzama, junto a un espectacular salto de agua y la iglesia Trinidad de Arre, ha sido varias veces reconstruido con diversos usos. Hoy en día es museo y centro de sensibilización del Parque Fluvial del(1), Situado entre Villava y Huarte, fue construido en el siglo XVI y ha sido rehabilitado como Centro de Información del Parque Fluvial. En el pasado, sirvió como molino harinero y como central eléctrica. El edificio cuenta con dos plantas: la planta baja(1), Ubicado en el antiguo hospital de Zugarramurdi y próximo a la célebre cueva aborda todas las cuestiones relacionadas con el mundo de la brujería, a la vez que retrata a la sociedad navarra del siglo XVII con sus mitos y leyendas.(1), El yacimiento de Santa Criz, uno de los mejor conservados de Navarra y declarado Bien de Interés Cultural, está ubicado frente a la localidad de Eslava en la Zona Media oriental de Navarra. En su interior se recogen los restos de una ciudad romana, y(1), Carlomagno y sus tropas, a su paso por el Pirineo fueron derrotados en los barrancos de Luzaide/Valcarlos por los vascones en el 778. La derrota tuvo un gran eco y fue cantada y reproducida cientos de veces durante toda la Edad Media. Desde entonces, son(1), A lo largo de los siglos X y XI, se levantó el monasterio de Urdazubi/Urdax. En la primera planta del cenobio, sobre el claustro, se sitúa el museo de San Salvador. Un espacio expositivo que abarca desde los orígenes del monasterio como hospital de pe(1), Conocido también como "Villa de las Musas", la visita al conjunto fue inaugurada en 2008 y se inicia en un moderno edificio que acoge el núcleo principal de la villa (siglos I y V d. C). Asimismo, se instalaron diversos paneles con información general(1), Con la foz de Lumbier como telón de fondo, los restos arqueológicos atestiguan que, hace miles de años, hubo en el lugar una magna villa rural romana de Liédena (siglos II-IV). Contó con más de 50 dependencias entre las que se incluían un trujal,(1), El Museo se ha ubicado en el edificio recuperado de Lakuntzetxe o Deierri, en la parte posterior del Santuario. Su rehabilitación, conseguida gracias al mecenazgo y aportaciones privadas, permitirá también habilitar estancias para el archivo y la sede(1)
     · DESCRIPEUS: Jorge Oteiza eskultore eta artista ezagunaren bilduma pertsonala dago museoan: 1.650 eskultura, laborategi esperimentaleko 2.000 pieza eta hainbat marrazki eta collage. Museoaren xedea da Oteizaren legatua hedatzea, XX. mendeko artearen bilakaeran ezinbe(1), Kontserba fabrika zahar batean jarria, 2011n mustu zen zaharberritu ondoren. Barnean kontserbatzen dira K.a. VI. mendeko eta IV. mendeko Las Eretasko aztarnategiaren indusketan berreskuratu ziren ostilamenduak eta hondakin materialak, eta horiekin batera(1), Arte Sakratuaren Museoa Gizakunde komentu izan zenean dago (1970. urtera arte beneditar emakumezkoak izan ziren bertan). XVII. mendean eraikia, estilo barrokokoa da. Habeartea latindar gurutzekoa da eta lau tarte ditu. Kanpoaldea adreiluzkoa da. Komentua(1), Nafarroako Gobernuaren kultura-azpiegitura hau 2010ean mustu zen eta XVII. mendearen hasieran eraikitako Gobernadorearen Jauregian dago. Karlismoaren XIX. eta XX. mendeetako historia Nafarroan eta Espainian gorde eta kontserbatzeko helburua du. Baditu er(1), Nafarroako Gobernuaren zerbitzu publikoa, Foru Komunitateko ondarea eta kulturaren historia herritar orori hurbiltzeko emana. Iruñeko alde historikoan kokatua, Errukiaren Andre Mariaren ospitale errenazentista zaharrean du egoitza. Bildumak Historiaurre(1), 1990eko urtarrilaren 2an, Julián Gayarreren heriotzaren mendeurrenarekin batera, mustu zen Erronkarin bere izena daraman museo etxea. Tenore erronkariarrak 1879. urtean eraikitzeko agindua eman zuen eraikin berean kokatuta dago, hots, bere sortetxea zeg(1), Tuterako katedralaren deanen egoitza zaharrean kokatua, balio historiko-artistiko handiko lagina da, bai barnean dauden obrengatik, bai jauregiko zein klaustroko guneengatik. Barnealdean badira eskulturak, pinturak, urregintzako gaiak, ornamentu liturgik(1), Museoa kokatuta dago berreraikitako etxe batean, antzina Tuterako nobleziako parte ziren beraiztarren jauretxean. XIX. mendeko pintura frantseseko bilduma askotarikoa dago, César Muñoz Sola pintore tuterarrak bildua. Erretratuak, bodegoiak, paisaiak et(1), 1149an fundatua, zenobio zistertar femeninoen artean lehena da Espainian. Hiru gela ditu, eta horietako bat XII. mendeko logela zahar bat da. XVII. mendera arte erabili zen. Arte sakratuko bilduma nabarmendu beharrekoa da. Halaber, pintura, eskultura eta(1), XVIII. mendean eraikia, 1998an zaharberritu eta jendearendako ireki zen.  Erreforma-proiektuak errespetatu zituen eraikinaren egitura eta espazioa eta haren instalazioetako baten bat jendeak erabiltzeko prestatu zen. Euskal Herriko Arkitektoen Elkargoak(1), Oibar herribildu historiko eta defentsarakoan kokatua dago, nekazaritzarako erabiltzen zen eraikin zaharberritu batean. Lehenago Oibarko "Sociedad Trilladora" zegoen bertan eta orain eskualdeko kultura tradizionala, antzinako bizimoduak eta herriko ondar(1), Museoa 2020an mustu zen eta hartan dago Amaiurko Gazteluaren eta Aranzadi Zientzia Elkarteko kideek egindako indusketetan aurkitutako hondakin arkeologikoaren gaineko erakusketa museografiko finko bat. Erakusgai dira ezpatak, gezi-puntak, kanoi-bolak, ze(1), Elizari itsatsita, ehun urte beteak dituen herriko hilerrian, aztarnategi arkeologiko garrantzitsua musealizatu da Erdi Aroko hogeita hamar hilarri baino gehiagorekin; jatorrizko posizioan eta orientazioan utzi dira.(1), Lizarratik 13 kilometrora dago Arroitz, Logroñoren eta Iruñearen artean, erdibidean. 1.000 biztanle baino zertxobait gehiago dituen herri honetan egiten da Ogi Txigortuaren Eguna. Gainera, oliba-olioari dedikatutako museo txiki bat badu. Interpretazio-(1), Baztango Arizkunen dago. Xabier Santxotena sortzaileak aire zabaleko museo eskultoriko moduan egin zuen, naturarekin harreman zuzena izateko. Eremu honetan, egurraren bidez, euskal mitologia protagonista berezia da.  Artistak paisaian nahastutako askotar(1), José Ulibarrena Arellano eskultorearen ekimena da, artista horrek herri kulturaren adierazpenei zor dien interesaren erakusgarri. 1962an hartu zituen lehen bisitariak eta, beraz, ekimen pribatuko museo etnografikorik zaharrena da Nafarroan. Inbentariatu(1), Vicenta María López y Vicuña, Nafarroako lehen santu andrea, lau solairuko etxe honetan jaio zen, Cascanteren erdialdean. Bere aitaren aldeko amatxirena zen. Barnealdean, santua jaio eta hazi zen egoitza zaharrak ikus daitezke. Era berean, erakutsitak(1), Castejongo Azoka zaharrean kokatua, museoan herriko iragana erakusten da castejondarren objektu eta tresnen bitartez; bereziki dira ugariak Burdin Arokoak eta Trenaren Arokoak, XIX. mendearen bukaerakoak. El Castilloko nekropoli zeltiberiarra berregin da(1), Nafarroako Almadiazainen Kultur Elkarteak antzinako almadiazainen lana eta bizimodua bildu ditu Burgiko udaletxeko gela batean. Bisitariek begi aurrean izanen dituzte almadiazainen objektu etnografikoak, argazkiak eta dokumentazioa.(1), Familia etxebizitza, inguruko herri-arkitekturakoa. Erleen mundu erakargarria eta apikulturaren artea ezagutzeko parada ematen du. Erakusketa eta erlezaintzako laborategia daude, zeinetan azaltzen baita nolakoa den erleen bizitza, nola egiten duten erlee(1), Eugiko eskola zaharretan kokatua dagoen erakusketa honetan biltzen dira panelak, argazkiak, tresna zaharrak, kanoi-balak eta eskualdean erauzitako mineralak. Herriaren eta inguruaren tradizioen, historiaren eta aberastasun naturalaren berri ematen duten(1), Nafarroako errege-erreginen jauregi erromaniko zaharrean kokatuta dago Lizarrako eraikin enblematiko hau, zeina 1991n berriz ireki baitzuten, birmoldatu ondoren. Gustavo de Maeztu y Whitney idazlearen eta pintorearen inguruan eratua. Haren lan plastikoar(1), Nafarroako Gobernuak 1994an sortu zuen eta hasiera batean Iratxeko Andre Maria Erreginaren eraikinean kokatu zen. 2007tik bilduma etnografikoa eta dokumentazio zentroa Lizarrako biltegi batean daude, behin betiko kokalekua noiz iritsiko zain.(1), Henri Lenaerts Fundazioak belgikar eskultoreak berak egindako lan multzo bat zaintzen eta erakusten du zentro horretan, bai eta bizitzan zehar erosi zituen beste egile batzuen lanak ere. Lan horiek guztiek erakusten dute haren bilakaera pertsonal eta art(1), Erronkaribarko museo etnografikoa, ibarreko ondarea kontserbatu, hedatu eta dinamizatzeko xedearekin sortu dena eta bisitariei erronkariarren nortasuna nolakoa den ulertzen laguntzen duena. Hiru solairu eta erakusketa ibiltarietarako bi gela ditu.(1), Xabierko Gaztelua X. mendean fundatu zen eta 1986an museo bilakatu zen. Zenbait erreforma egin dira irisgarritasuna, segurtasuna eta kontserbazioa hobetzeko. Baditu zernahi artelan eta dokumentu historiko, XV. mendetik -XX. mendera bitarteko pintura espa(1), Peru-Harri deitzen da Iñaki Perurenak harriari mendian egin duen museoa. Harria, erronka, mitoa eta historia biltzen dira toki honetan eta hartan sartzeko kareharrizko arku baten azpitik pasatu behar da. Museo desberdina, zeinetan, artisauen moduan, Iñ(1), XVIII. mendeko Andre Maria Doloretakoaren komentu karmeldar zahar batean kokatuta dagoen zentro honetan Lesakako bizimodurako ezinbestekoak diren bi elementu horiek azaldu eta interpretatzen dira. Lau gune berezitu ditu: erakusketa finkoa; forjaketa lant(1), Museoa eraikin moderno batean kokatuta dago eta aitzindaria da Espainian halako interpretazio zentro bat, gaia dela-eta. Bisitaria trufaren munduan murgiltzen da bertan. Helburu nagusia da boilur beltza ezagutzera ematea, haren inguruko historia eta kult(1), Andelosko erromatar hiriaren museo arkeologikoak bi gune ditu: zerbitzu gela eta museo gela. Bien artean galeria bat irekitzen da eta hartatik sartzen da hirian. Museoaren barnealdean, erakusmahai handi batean erakusten dira indusketetako material arkeol(1), 1995ean hasi zen Nafarroako ondare artistiko garaikideko piezen instalazioa, natura parke berezi honi interes berrria emateko. Formatu handiko zenbait eskultura dira, ingurune honetarako hainbat estilo eta materialetan eginak.(1), Arrada Erdi Aroko barruti harresiduna da. Eremu honetan indusketak egin dira eta haiei esker badakigu zein den haren hirigintza antolamendua. Bisitaldian, kaleetan barna ibilbide bat egiten da eta paneletan erakusten da nolakoa zen Erdi Aroko hirigintza.(1), Orbaibarren kokatua, ekomuseo honetan erakusten da nolakoa zen pasa den mendeko nekazarien familia baten bizitza, industria eta nekazaritzako makineriaren modernizazioa iritsi baino lehenago. Ekomuseoak baditu erakusketa gela bat, erlezaintza gela bat, e(1), XVII. mendeko Aingeru Santuaren jauregi zaharrean kokatua, erakusketa bost solairutan banatzen da. Ardoaren inguruko alderdiak lantzen dira, bideoekin, maketekin, azalpen-panelekin, puntu interaktiboekin, eta lantresnen eta pinturen erakusketarekin.(1), Andre Mariaren Errege Kolegiatako arte sakratuko bilduma dago (tailuak, mihiseak, numismatika, antzinako liburua, eskuizkribua eta inprimakia; eta funtsik garrantzitsuena, urregintza).(1), Ultreia, 2019an mustua, Erromesendako Harrera Zentroa eta Donejakue Bidearen Interpretazio Zentroa da, hiriko historia eta hark Donejakue Bidearekin duen lotura baliabide interaktibo eta ikus-entzunezkoen bidez erakusten duena. Gune honetan berrikuntza m(1), San Bartolome gotorlekuan kokatuta dago, zezen plazaren eta Labrit pilotalekuaren ondoan, hiriaren eremu harresidunean. 220 metro koadro ditu eta bost kaserna edo gela gangadunetan banatuta dago. Erakusketako argazkietan, marrazkietan, testuetan, ikus-en(1), Mendillorriko ur-biltegiaren ondoan dago Uren Etxea, edateko ura eskura izateko beharrari mendeak joan mendeak etorri emandako soluzioak modu dinamikoan eta erakargarrian erakusteko tokia. Lorategi zabala du, eta baditu kilometro bateko pasealeku botanik(1), Zientzietako Fakultatean kokatua, ikasteko eta hedatzeko bokazioa du. Eraikinaren bost solairutan banatuta daude bildumarik garrantzitsuenak: kontxak, geologia, intsektuak, arrainak, urlehortarrak eta narrastiak, eta disekatutako animalia handien atala.(1), Museoaren historia 1960an hasi bazen ere, 1995ean berritu zen. Katedralaren ondoko lekuak hartzen ditu, hala nola antzinako kalonjeen elkartearen errefektorioa, sukaldea eta janaritegia. Nafarroako arte sakratuko piezak erakusten dira, eta horien artean(1), Kondestablearen Jauregi zaharberrituan dago Pablo Sarasate Navascués (1844-1908) biolin interprete eta konpositore famatuak Iruñeko hiriari emandako ondarea. Erakusketa lau zatitan banatzen da, eta musikariak udalari utzitako ondarearen alderdi esangur(1), Unibertsitate-museo hau Nafarroako Unibertsitatearen campusean dago. Rafael Moneo arkitektoak diseinatu zuen eraikinean bi bilduma daude: bata, arte garaikidekoa, eta, bestea, argazkigintzakoa. Arte bilduman, María Josefa Huartek utzitakoan, pintura- et(1), Santiago Ramón y Cajal (1852-1934) histologo ospetsuaren gaineko erakusketa pedagogikoa dago jaiotetxean. Ramón y Cajalek Fisiologiako eta Medikuntzako nobel saria jaso zuen 1906. urtean nerbio-sistemaren gainean egindako ikerketengatik.  Bere tituluen(1), San Pedro Monasterioan dago, XVIII. mendeko eraikin historiko batean. Hezkuntza jasangarrirako zentroa izateko egokitu zen eraikina. Baditu erakusketa finkorako eremua, hitzaldi gela eta lau ikasgela, horietako bi espezializatuak: Iruñeko Jasangarritasu(1), Zubi erromanikoaren ondoan eraikin eder bat dago, berriki zaharberritua. Gaur egun turismo bulegoa eta erakusketa gela da.(1), "La Fábrica Vieja" deituriko Museoa El Navarrico fabrika ohia zegoen tokian dago, San Adrianen erdigunean. Herri honetako kontserbaren historia ezagutu eta sentitzeko tokia da hau. Bisitan eremu bat baino gehiago ezagut daitezke: erakusketa, zeinetan az(1), Zaharberritutako XVII. mendeko etxe batean instalatua, Pérez de Rada familiaren edo Jauregizarko markesen kezka artistiko baten fruitu da.  Menderen mende egindako erosketei esker, bilduma handitzen joan da. Hartara, koadroek, tapizek, dokumentuek eta a(1), Errepidearen ondoan kokatuta dago, Kabila Enea gaztandegiaren instalazioetan. Erronkariko ardi-gazta egiteko historian zehar erabilitako tresnak bildu dira bertan. Museoan badira argazki zaharrak, panel argigarriak, artzain-jantziak eta gazta modu artisa(1), Eraikin hau Ultzama ibaiaren eskuinaldean dago, ur-jauzi ikusgarri baten eta Arreko Trinitatea elizaren ondoan. Behin baino gehiagotan zaharberritu da eta erabilera bat baino gehiago izan ditu. Gaur egun Argaren ibai-parkearen museoa eta sentsibilizazio-(1), Atarrabiaren eta Uharteren artean dago XVI. mendean eraiki zen errota hau. Zaharberritu ondoren, gaur egun Ibai Parkearen Informazio Zentroa da. Iraganean irin-errota eta zentral elektrikoa izan zen. Eraikinak bi solairu ditu: beheko solairuan erakusketa(1), Zugarramurdiko ospitale zaharrean kokatua eta herriko leize ezagunetik hurbil, museo honetan ageri dira sorginekin zerikusia duten alderdi guztiak eta, horrekin batera, esaten da nolakoa zen XVII. mendeko gizarte nafarra, haren mito eta kondairekin bater(1), Santa Crizko aztarnategia, Nafarroan ongien kontserbatuenetakoa eta interes kulturaleko ondasun izendatua, Eslabaren aurrez aurre dago, Nafarroako Eki-Erdialdean. Barnealdean hiri erromatar baten hondakinak daude (lehenago hiri baskoia izan zen), hain zu(1), 778. urtean, baskoiek garaitu zituzten Karlomagno eta bere tropak Luzaideko amildegietan Pirinioak iragaten ari zirelarik. Porrotak oihartzun handia izan zuen, eta ehunka aldiz kantatu zen Erdi Aro osoan. Ordutik hona ezagunak dira gertaera horren gainek(1), X. eta XI. mendeetan zehar goratu zen Urdazubiko monasterioa. Zenobioaren lehen solairuan, klaustroaren gainean, San Salbatore museoa dago. Erakusketa honetan monasterioaren jatorria zein izan zen agertzen da --erromesen ospitalea--, baita gaur egun zer(1), "Musen Hiria" izena ere hartzen du. 2008. urtean mustu zen eta bisita hasten da hiriaren gune nagusia biltzen dueneraikin moderno batean (hiria K.o.-ko I. eta V. mendeen artekoa da). Era berean, informazio orokorra ematen duten panel zenbait jarri dira e(1), Irunberriko arroila atzeko planoan dugula, hondakin arkeologikoek esaten digute duela milaka urte Ledean izan zela erromatarren garaiko (II.-IV. mendeak) landa-hiri nagusi bat. 50 egoitza baino gehiago izan zituen eta, haien artean, olio-errota bat, dola(1), Museoa Lakuntzetxe edo Deierriko eraikinean dago, Santutegiaren atzealdean. Zaharberritzeak, mezenasgoari eta ekarpen pribatuei esker lortua, artxiborako eta kofradiaren egoitzarako egonaldiak prestatzea ahalbidetuko du.
 Museoak debozioa eta historia tr(1)
+
+==========================================================================================
+IDENA GetFeature IDENA:DOTACI_Sym_OfiTurismo
+    geometría ej.: {"type": "Point", "coordinates": [-1.613517, 43.13822004]}
+    filas: 9
+    {"FEATURE": 7400089, "TIPO": "Oficinas de Turismo", "RECTUR": "Oficina de Turismo de Bertiz", "ZONATUR": "Pirineos", "DIRECCION": "Centro de Turismo Rural", "PORTAL": "0", "PORTAL1": "", "CODPOSTAL": "0", "POBLACION": "Oieregi", "TELEFONO": 948592386, "TELEFONO1": 0, "EMAIL": "oit.bertiz@navarra.es", "URL": "https://www.parquedebertiz.es/informacion-es/equipamientos/oficina-de-informacion-y-turismo.html", "BEGINLIFE": "09/06/2021"}
+    {"FEATURE": 7400089, "TIPO": "Oficinas de Turismo", "RECTUR": "Oficina de Turismo de Javier", "ZONATUR": "Zona Media", "DIRECCION": "CL Zona Turística", "PORTAL": "0", "PORTAL1": "s/n", "CODPOSTAL": "0", "POBLACION": "Javier", "TELEFONO": 948884387, "TELEFONO1": 0, "EMAIL": "oit.javier@navarra.es", "URL": "https://www.turismoruralnavarra.com/listado/oficina-info-javier/", "BEGINLIFE": "09/06/2021"}
+    {"FEATURE": 7400089, "TIPO": "Oficinas de Turismo", "RECTUR": "Oficina de Turismo de Ochagavía / Otsagabia", "ZONATUR": "Pirineos", "DIRECCION": "CL Labaria", "PORTAL": "21", "PORTAL1": "", "CODPOSTAL": "31680", "POBLACION": "Ochagavía / Otsagabia", "TELEFONO": 948890641, "TELEFONO1": 0, "EMAIL": "oit.ochagavia@navarra.es", "URL": "https://www.ochagavia.com/conocenos/oficina-de-turismo-y-centro-de-interpretacion-de-la-naturaleza/", "BEGINLIFE": "09/06/2021"}
+    · RECTUR: Oficina de Turismo de Bertiz(1), Oficina de Turismo de Javier(1), Oficina de Turismo de Ochagavía / Otsagabia(1), Oficina de Turismo de Olite / Erriberri(1), Oficina de Turismo de Orreaga / Roncesvalles(1), Oficina de Turismo de Lekunberri(1), Oficina de Turismo de Roncal / Erronkari(1), Oficina de Turismo de Sangüesa / Zangoza(1), Oficina de Turismo de Pamplona / Iruña(1)
+    · ZONATUR: Pirineos(5), Zona Media(3), Cuenca de Pamplona(1)
+    · DIRECCION: Centro de Turismo Rural(1), CL Zona Turística(1), CL Labaria(1), PZ Teobaldos(1), Antiguo Molino(1), CL Plazaola(1), Centro de Interpretación de la Naturaleza(1), CL Mayor(1), Calle San Saturnino, planta baja(1)
+    · PORTAL: 0(4), 21(2), 2(2), 4(1)
+    · PORTAL1: (8), s/n(1)
+    · CODPOSTAL: 0(5), 31680(1), 31650(1), 31400(1), 31001(1)
+    · POBLACION: Oieregi(1), Javier(1), Ochagavía / Otsagabia(1), Olite / Erriberri(1), Orreaga/Roncesvalles(1), Lekunberri(1), Roncal / Erronkari(1), Sangüesa / Zangoza(1), Pamplona / Iruña(1)
+    · TELEFONO: 948592386(1), 948884387(1), 948890641(1), 948741703(1), 948760301(1), 948507204(1), 948475256(1), 948871411(1), 948420700(1)
+    · TELEFONO1: 0(7), 690090483(1), 639780937(1)
+    · EMAIL: oit.bertiz@navarra.es(1), oit.javier@navarra.es(1), oit.ochagavia@navarra.es(1), oit.olite@navarra.es(1), oit.roncesvalles@navarra.es(1), oit.lekunberri@navarra.es(1), oit.roncal@navarra.es(1), oit.sanguesa@navarra.es(1), oficinaturismo@pamplona.es(1)
+    · URL: https://www.parquedebertiz.es/informacion-es/equipamientos/oficina-de-informacion-y-turismo.html(1), https://www.turismoruralnavarra.com/listado/oficina-info-javier/(1), https://www.ochagavia.com/conocenos/oficina-de-turismo-y-centro-de-interpretacion-de-la-naturaleza/(1), http://www.olite.es/turismo/oficina-de-turismo/(1), https://www.roncesvalles.es/contenidos.php?c=24&s=155&t=&cat=&a=(1), https://www.plazaola.org(1), http://vallederoncal.es/planifica/oficina-de-turismo/(1), http://www.sanguesa.es/turismo/oficina-de-turismo/(1), https://www.pamplona.es/turismo/oficina-de-turismo(1)
+
+==========================================================================================
+IDENA GetFeature IDENA:BIODIV_Sym_EAPtosInfoEspNatur
+    geometría ej.: {"type": "Point", "coordinates": [-2.17826936, 42.86035511]}
+    filas: 7
+    {"FEATURE": 7100065, "NOMBRE": "Parque Natural Urbasa- Andia", "POBLACION": "", "TIPO": "Puntos de información de espacios naturales", "IMAGEN": "image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/5_Parque_Natural_Urbasa_Andia.jpg", "TITULAR": "Gobierno de Navarra", "TEMATICA": "Agua, Patrimonio histórico / cultural, Geología y paleontología", "ACTIVIDAD": "Visita libre, Paseos por senderos", "DESTINO": "Público general, Centros educativos", "PERIODOHAB": "Estacional (Invierno no)", "URL": "https://urbasa-andia.navarra.es/es/", "TEMATICO": "Puntos de información de espacios naturales", "BEGINLIFE": "06/03/2023"}
+    {"FEATURE": 7100065, "NOMBRE": "Área natural Recreativa Embalses de Leurtza", "POBLACION": "Urroz", "TIPO": "Puntos de información de espacios naturales", "IMAGEN": "image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/6_Area_Natural_Recreativa_Embalses_de_Leurtza.jpg", "TITULAR": "Ayuntamientos de Urrotz y Beintza-Labaien", "TEMATICA": "Biodiversidad, turismo, naturaleza, respeto al medio ambiente.", "ACTIVIDAD": "Visita libre, Paseos por senderos", "DESTINO": "Público general", "PERIODOHAB": "Todo el año", "URL": "https://www.leurtza.es", "TEMATICO": "Puntos de información de espacios naturales", "BEGINLIFE": "06/03/2023"}
+    {"FEATURE": 7100065, "NOMBRE": "Área Natural Recrativa Bosque de Orgi", "POBLACION": "Lizaso", "TIPO": "Puntos de información de espacios naturales", "IMAGEN": "image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/7_Area_Natural_Recreativa_Bosque_de_Orgi.jpg", "TITULAR": "Concejo de Lizaso", "TEMATICA": "Biodiversidad, turismo, naturaleza, respeto al medio ambiente.", "ACTIVIDAD": "Visita libre, Paseos por senderos", "DESTINO": "Público general", "PERIODOHAB": "Todo el año", "URL": "https://www.bosquedeorgi.com", "TEMATICO": "Puntos de información de espacios naturales", "BEGINLIFE": "06/03/2023"}
+    · NOMBRE: Parque Natural Urbasa- Andia(1), Área natural Recreativa Embalses de Leurtza(1), Área Natural Recrativa Bosque de Orgi(1), Punto de información turística de Irati(1), Área de acogida Arrazola(1), Nacedero del Urederra(1), Centro Información Turística de Bardenas(1)
+    · POBLACION: (1), Urroz(1), Lizaso(1), Ochagavía / Otsagabia(1), Orbaizeta(1), Baquedano / Bakedao(1), Arguedas(1)
+    · IMAGEN: image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/5_Parque_Natural_Urbasa_Andia.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/6_Area_Natural_Recreativa_Embalses_de_Leurtza.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/7_Area_Natural_Recreativa_Bosque_de_Orgi.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/8_Punto_de_información_turística_de_Irati.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/9_Area_de_acogida_Arrazola.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/10_Nacedero_del_Urederra.jpg(1), image_200_auto__https://administracionelectronica.navarra.es/AccesoFicheros/DownloadFile.aspx?codigoAcceso=WS_FICH_IDENA&fichero=CIN2025/11_Centro_Información_Turística_de_Bardenas.jpg(1)
+    · TITULAR: Gobierno de Navarra(1), Ayuntamientos de Urrotz y Beintza-Labaien(1), Concejo de Lizaso(1), Junta general del Valle de Salazar(1), Junta General del Valle de Aezkoa(1), Ayuntamiento de Baquedano(1), Comunidad de Bardenas Reales formada por 22 entidades congozantes(1)
+    · TEMATICA: Biodiversidad, turismo, naturaleza, respeto al medio ambiente.(3), Agua, Patrimonio histórico / cultural, Geología y paleontología(1), Biodiversidad(1), Biodiversidad, Sostenibilidad.(1), Biodiversidad, sostenibilidad.(1)
+    · ACTIVIDAD: Visita libre, Paseos por senderos(3), Visita libre(2), Explicación de senderos, rutas BTT.(1), (1)
+    · DESTINO: Público general(4), Público general, Centros educativos(1), Público general, Familias, Grupos organizados(1), (1)
+    · PERIODOHAB: Estacional (Invierno no)(4), Todo el año(3)
+    · URL: https://urbasa-andia.navarra.es/es/(1), https://www.leurtza.es(1), https://www.bosquedeorgi.com(1), https://iratibasoa.info/(1), https://valledeaezkoa.com/planifica-tu-estancia/areas-de-acogida/(1), https://www.amescoa.com/es/que-ver-y-hacer-en-amescoa/naturaleza/espacios-protegidos-valle-amescoa/nacedero-del-urederra/#urederra-section(1), https://bardenasreales.es/turismo/servicios/(1)
+
+==========================================================================================
+IDENA GetFeature IDENA:IDEMUN_Sym_QueVisitar
+    geometría ej.: {"type": "Point", "coordinates": [-1.89964272, 43.11913759]}
+    filas: 11
+    {"FEATURE": 80000027, "CMUNICIPIO": 149, "MUNICIPIO": "Leitza", "IDOBJECT": "149.008", "NOMBRE": "Izaietako izeidia / Abetal de Izaieta", "HELPBIDEA": 0, "ENTIDAD": "Leitza", "DIRECCION": "Izaieta (Leitzalarrea)", "CODPOSTAL": 31880, "TELEFONO": "", "DESCRIPCIO": "Tamaina handiko 53 izeien multzoa. Inguru honetan, 41 zuhaitz espezie desberdin aldatu ziren / Conjunto de 53 abetos que destacan por su gran porte. Se ha recreado un arboreto en este entorno con 41 especies distintas.", "EMAIL": "", "URL": "https://www.navarra.es/NR/rdonlyres/97AB6700-233B-4986-8A2F-A596B8AF6249/164075/MN24AbetosdeLeitzalarrea.pdf", "HORARIO": "", "SERVICIOS": "", "BEGINLIFE": "23/01/2020"}
+    {"FEATURE": 80000027, "CMUNICIPIO": 149, "MUNICIPIO": "Leitza", "IDOBJECT": "149.009", "NOMBRE": "Iberoko dorrea / Torre Ibero", "HELPBIDEA": 0, "ENTIDAD": "Leitza", "DIRECCION": "Ibero", "CODPOSTAL": 31880, "TELEFONO": "", "DESCRIPCIO": "XlV. mendean Urumea errekaren bazterrean eraikitako erdi aroko eraikin multzoa dugu. Dorre batek, meategiak eta baserriak osatzen dute ingurua, ibaia harrizko zubi batetik zeharkatuz. Nafarroan dagoen Erdi Aroko industri konplexu bakarra da", "EMAIL": "", "URL": "http://www.leitza.eus/eu/herritik-kanpo/ibero", "HORARIO": "", "SERVICIOS": "", "BEGINLIFE": "23/01/2020"}
+    {"FEATURE": 80000027, "CMUNICIPIO": 149, "MUNICIPIO": "Leitza", "IDOBJECT": "149.007", "NOMBRE": "Karobiak / Caleras", "HELPBIDEA": 0, "ENTIDAD": "Leitza", "DIRECCION": "Erreka auzoa", "CODPOSTAL": 31880, "TELEFONO": "", "DESCRIPCIO": "Karobi edo kisulabeak karea eskuratzeko kareharria erretzeko egindako labeak / Las caleras son hornos donde se calcina piedra caliza para conseguir cal", "EMAIL": "", "URL": "", "HORARIO": "", "SERVICIOS": "", "BEGINLIFE": "23/01/2020"}
+    · IDOBJECT: 149.008(1), 149.009(1), 149.007(1), 149.002(1), 149.004(1), 149.005(1), 149.001(1), 149.006(1), 149.003(1), 149.010(1), 149.011(1)
+    · NOMBRE: Izaietako izeidia / Abetal de Izaieta(1), Iberoko dorrea / Torre Ibero(1), Karobiak / Caleras(1), Aieneko garbilekua / Lavadero de Aienea(1), Done Mikel eliza / Iglesia de San Miguel(1), Itturrizarrea iturria / Fuente Itturrizarrea(1), Udaletxea / Ayuntamiento(1), Santa Krutz baseliza / Ermita de Santa Cruz(1), Herriko plaza zaharra / Antigua plaza del pueblo(1), Leitza zine eszenatoki / Leitza escenario de cine(1), Elorri zuria / Majuelo(1)
+    · HELPBIDEA: 0(7), 91275(1), 91388(1), 91393(1), 91265(1)
+    · DIRECCION: (2), Izaieta (Leitzalarrea)(1), Ibero(1), Erreka auzoa(1), DONE MIKEL KALEA, 53(1), DONE MIKEL KALEA, 12(1), Done Mikel kalea(1), ELBARREN KALEA, 1(1), Elgoien kalea(1), Monte Aritz(1)
+    · CODPOSTAL: 31880(10), 0(1)
+    · TELEFONO: (9), 948510080(1), 948510009(1)
+    · DESCRIPCIO: (2), Tamaina handiko 53 izeien multzoa. Inguru honetan, 41 zuhaitz espezie desberdin aldatu ziren / Conjunto de 53 abetos que destacan por su gran porte. Se ha recreado un arboreto en este entorno con 41 especies distintas.(1), XlV. mendean Urumea errekaren bazterrean eraikitako erdi aroko eraikin multzoa dugu. Dorre batek, meategiak eta baserriak osatzen dute ingurua, ibaia harrizko zubi batetik zeharkatuz. Nafarroan dagoen Erdi Aroko industri konplexu bakarra da(1), Karobi edo kisulabeak karea eskuratzeko kareharria erretzeko egindako labeak / Las caleras son hornos donde se calcina piedra caliza para conseguir cal(1), 1863. urtean eraikia, emakumeen lanaren lekuko izan zen herri arkitekturako adibide bikaina / De 1863, lugar donde las mujeres se reunían para lavar la ropa(1), XVll. mendearen azken laurdenean eraikia, XlX. mendean gehitutako kanpandorrea eta arkupe dotorea ditu ezaugarri nagusitzat / Construido en el último cuarto del siglo XIX, destaca su campanario añadido el siglo XVIII y su elegante pórtico.(1), Herriko iturri ezagunenetako hau, bere uraren kalitatearengatik da ezaguna. Plazaolako trenbide zaharra herrigunearekin lotzen duen bidezidorraren hasieran kokatzen da / Es una de las fuentes más conocidas del municipio por la calidad de sus aguas.(1), Garai bateko herriko plaza izana, bertan kokatzen dira garai batean udaletxea izandakoa eta herriko etxerik zaharrenak / Antigua plaza del pueblo, en la que se ubican la antigua Casa Consistorial y las casas más antiguas(1), Leitzan grabatu dira, besteak beste, Helena Tabernaren La buena nueva, Emilio Mtz. Lazaroren Ocho apellidos vascos edo Telmo Esnalen "Dantza" / Se han grabado en Leitza, entre otras,  La buena nueva, Ocho apellidos vascos y Dan(1), Espezie horrentzako oso tamaina eta neurri oneko elorria / Espino de muy buen porte y dimensiones para la especie de que se trata.(1)
+    · EMAIL: (9), leitzakoparrokia@yahoo.es(1), leitza@leitza.eus(1)
+    · URL: (4), https://www.navarra.es/NR/rdonlyres/97AB6700-233B-4986-8A2F-A596B8AF6249/164075/MN24AbetosdeLeitzalarrea.pdf(1), http://www.leitza.eus/eu/herritik-kanpo/ibero(1), http://www.leitza.eus/eu/herrian/itturrizarrea(1), http://www.leitza.eus(1), http://leitza.eus/eu/herrian/plaza-zaharra(1), https://www.turismo.navarra.es/eus/organice-viaje/recurso.aspx?o=6928&(1), https://www.navarra.es/NR/rdonlyres/97AB6700-233B-4986-8A2F-A596B8AF6249/164087/MN40MajuelodeLeitza.pdf(1)
 
 ==========================================================================================
 IDENA zip DOTACI_Sym_Monumentos.zip
@@ -821,22 +899,22 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
       26  Q26939879  Monumento Natural
       25  Q33506  museo
       24  Q34442  carretera
-      24  Q265764  hórreo
       24  Q131596  granja
+      24  Q265764  hórreo
       23  Q39816  valle
       22  Q7248094  escuela profesional
       21  Q355304  curso de agua
       21  Q44613  monasterio
       19  Q82794  región geográfica
-      19  Q55876909  iglesia parroquial católica
       19  Q1195942  estación de bomberos
+      19  Q55876909  iglesia parroquial católica
       19  Q2740933  Ikastola
       17  Q1128397  convento
       17  Q860861  escultura
-      16  Q3573670  facería
       16  Q317557  iglesia parroquial
       16  Q11939023  núcleo de población
       16  Q7075  biblioteca
+      16  Q3573670  facería
       14  Q150784  cañón
       14  Q131681  embalse
       14  Q79007  calle
@@ -848,27 +926,27 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
       12  Q253893  pozo de nieve
       12  Q11912920  caserío
       11  Q22698  parque
-      11  Q19860854  estructura arquitectónica desaparecida
       11  Q329683  polígono industrial
-      10  Q2469744  comarca de Navarra
+      11  Q19860854  estructura arquitectónica desaparecida
       10  Q23397  lago
+      10  Q2469744  comarca de Navarra
       10  Q16917  hospital
       10  Q163687  basílica
       10  Q44494  molino
-       9  Q22746  parque urbano
        9  Q1354045  estribaciones
+       9  Q22746  parque urbano
        9  Q57821  fortificación
+       9  Q5084  aldea
        9  Q108325  capilla
-       9  Q244326  salina
-       9  Q1880708  salina
-       9  Q63446439  pórtico de iglesia
        9  Q856234  biblioteca universitaria
        9  Q11396180  biblioteca sucursal
        9  Q134452452  centro educativo de personas adultas
-       9  Q5084  aldea
+       9  Q63446439  pórtico de iglesia
+       9  Q244326  salina
+       9  Q1880708  salina
        8  Q2202509  ciudad romana
-       8  Q27686  hotel
        8  Q180958  facultad universitaria
+       8  Q27686  hotel
        8  Q102496  parroquia eclesiástica
        8  Q34038  cascada
        8  Q12323  represa
@@ -883,140 +961,140 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
        7  Q192601  oppidum
        7  Q56320584  yacimiento arqueológico prehistórico
        6  Q15617994  tipo de división administrativa
-       6  Q160091  llanura
-       6  Q19979289  casa natal
        6  Q43229  organización
+       6  Q160091  llanura
+       6  Q12518  torre
+       6  Q19979289  casa natal
        6  Q1329623  centro cultural
+       6  Q54050  colina
        6  Q1786555  biblioteca de hospital
        6  Q166118  archivo
-       6  Q54050  colina
        6  Q15911738  central hidroeléctrica
-       6  Q12518  torre
        6  Q20616831  localidad sumergida
        6  Q811534  árbol singular
        5  Q3054037  merindad navarra
+       5  Q515  ciudad
        5  Q55863584  antiguo municipio de España
        5  Q811979  construcción
-       5  Q515  ciudad
        5  Q142085  burgo
        5  Q179700  estatua
+       5  Q532  pueblo
        5  Q11315  centro comercial
        5  Q62447  aeródromo
-       5  Q532  pueblo
+       5  Q48781653  Palacio cabo de armería
        5  Q1088552  iglesia de culto católico
+       5  Q13866185  biblioteca de museo
        5  Q1110689  escuela de educación especial
        5  Q19864292  biblioteca de asociación
-       5  Q13866185  biblioteca de museo
-       5  Q48781653  Palacio cabo de armería
        5  Q112254534  corriedo
-       4  Q56061  entidad territorial administrativa
-       4  Q46831  cordillera
-       4  Q171441  enclave
-       4  Q1061151  macizo
-       4  Q2080521  mercado cubierto
        4  Q19832712  división administrativa histórica
        4  Q135898845  Valle histórico de Navarra
-       4  Q494829  estación de autobús
-       4  Q17143723  parroquia católica
-       4  Q82117  puerta de la ciudad
-       4  Q207694  museo de arte
+       4  Q46831  cordillera
+       4  Q56061  entidad territorial administrativa
        4  Q31855  instituto de investigación
        4  Q39614  cementerio
-       4  Q14752696  estructura arquitectónica romana
-       4  Q88205  castrum
-       4  Q25504402  biblioteca de archivo
+       4  Q171441  enclave
+       4  Q494829  estación de autobús
+       4  Q2080521  mercado cubierto
+       4  Q17143723  parroquia católica
+       4  Q82117  puerta de la ciudad
        4  Q907116  monumento
-       4  Q48694540  Reserva Natural
+       4  Q207694  museo de arte
+       4  Q14752696  estructura arquitectónica romana
        4  Q1792623  institución educativa de artes
        4  Q124714  manantial
-       4  Q210999  hospital psiquiátrico
+       4  Q1061151  macizo
+       4  Q25504402  biblioteca de archivo
+       4  Q48694540  Reserva Natural
        4  Q2735929  caserío
        4  Q513550  eremitorio
        4  Q11705021  venta
-       4  Q23712  bien de interés cultural
+       4  Q210999  hospital psiquiátrico
+       4  Q88205  castrum
        4  Q1802963  mansión
-       3  Q474  acueducto
+       4  Q23712  bien de interés cultural
        3  Q6448147  autovía
-       3  Q132510  mercado
+       3  Q474  acueducto
+       3  Q1154710  estadio de fútbol
        3  Q641226  estadio cubierto
+       3  Q132510  mercado
        3  Q1068842  puente peatonal
+       3  Q207326  cumbre
+       3  Q483110  estadio
+       3  Q3914  escuela
        3  Q44377  túnel
        3  Q5004679  camino
        3  Q11707  restaurante
-       3  Q1154710  estadio de fútbol
        3  Q918230  villa romana
-       3  Q207326  cumbre
-       3  Q3914  escuela
-       3  Q1404150  peña
-       3  Q1191622  Zona Especial de Conservación
-       3  Q2221906  localización geográfica
-       3  Q57346  muralla
        3  Q35749  parlamento
        3  Q3322548  Escuela Oficial de Idiomas
+       3  Q57346  muralla
        3  Q322563  escuela taller
        3  Q9016264  judería
-       3  Q1690211  lavadero
-       3  Q178743  estela
-       3  Q53536964  residencia real
-       3  Q1776381  biblioteca monástica
-       3  Q483110  estadio
        3  Q160742  abadía
        3  Q820477  mina
        3  Q58683981  señorío jurisdiccional
        3  Q179049  reserva natural
+       3  Q53536964  residencia real
+       3  Q1690211  lavadero
+       3  Q1776381  biblioteca monástica
        3  Q2354973  túnel carretero
-       3  Q164240  megalito
        3  Q19948005  concejo
        3  Q156362  bodega
+       3  Q2221906  localización geográfica
+       3  Q164240  megalito
+       3  Q1404150  peña
+       3  Q1191622  Zona Especial de Conservación
+       3  Q178743  estela
        3  Q583593  esconjuradero
        3  Q9065457  quiñón
        2  Q1248784  aeropuerto
-       2  Q337912  ruta de peregrinación
-       2  Q728904  parque natural
-       2  Q15052846  partido judicial de España
        2  Q1345234  comarca de España
        2  Q2935978  canal de riego
        2  Q16149276  Parque Natural
+       2  Q337912  ruta de peregrinación
+       2  Q728904  parque natural
+       2  Q15052846  partido judicial de España
        2  Q110654987  universidad
-       2  Q531230  mancomunidad
-       2  Q1930585  columna triunfal
-       2  Q13032118  colegio escolapio
-       2  Q53060  puerta
-       2  Q537127  puente carretero
-       2  Q120531199  asociación a favor del euskera
-       2  Q3807410  instituto de educación secundaria
-       2  Q40357  prisión
-       2  Q56713714  seminario
-       2  Q13634881  pasaje
-       2  Q117531692  residencia de artistas
-       2  Q1231888  museo diocesano
        2  Q12156440  casa de misericordia
        2  Q667276  exhibición de arte
+       2  Q1231888  museo diocesano
        2  Q56242215  catedral católica
        2  Q24354  teatro
        2  Q902104  universidad privada
+       2  Q537127  puente carretero
        2  Q2385804  institución educativa
+       2  Q40357  prisión
        2  Q57831  fortaleza
        2  Q210272  patrimonio cultural
-       2  Q158438  puente en arco
+       2  Q1549731  centro de interpretación
+       2  Q1930585  columna triunfal
+       2  Q13032118  colegio escolapio
+       2  Q53060  puerta
+       2  Q120531199  asociación a favor del euskera
+       2  Q3807410  instituto de educación secundaria
+       2  Q13634881  pasaje
+       2  Q117531692  residencia de artistas
        2  Q1761572  barrio
+       2  Q158438  puente en arco
+       2  Q56713714  seminario
+       2  Q12340086  biblioteca educativa
+       2  Q115625328  estación permanente GPS/GNSS
+       2  Q4421  bosque
+       2  Q8567987  Centro joven autónomo
        2  Q118496730  escuela técnica superior
        2  Q184644  conservatorio
-       2  Q1549731  centro de interpretación
-       2  Q36539  horno
-       2  Q109607  ruinas
+       2  Q531230  mancomunidad
+       2  Q75520  meseta
        2  Q4671277  institución académica
        2  Q5761513  centro universitario
-       2  Q115625328  estación permanente GPS/GNSS
-       2  Q334383  iglesia abacial
-       2  Q12340086  biblioteca educativa
+       2  Q12104174  museo etnográfico
        2  Q1081138  sitio histórico
-       2  Q15661340  ciudad antigua
-       2  Q1587716  oficina de turismo
-       2  Q75520  meseta
-       2  Q4421  bosque
-       2  Q76529788  convento de frailes franciscanos
-       2  Q3318834  biblioteca de prisión
+       2  Q334383  iglesia abacial
+       2  Q1395985  cementerio municipal
+       2  Q699405  alojamiento humano
+       2  Q9028293  Manufactura Real
+       2  Q29553  santuario
 
 ==========================================================================================
 Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
@@ -1033,6 +1111,20 @@ Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
    Altarpiece of Saint Helena (Church of San Miguel, Estella) | pintura | Iglesia de San Miguel Arcángel | None
    Altarpiece of Saint John (Otsagabia) | retablo mayor | Q25479756 | None
    Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Iglesia de San Miguel | None
+   Porträt des Pedro Rodríguez de Campomanes | pintura | Catedral de Santa María de Tudela | None
+   Battle of the First Carlist war (1830-1846) | pintura | Museo del Carlismo de Estella | None
+   Batalla de Lacar | pintura | Museo del Carlismo de Estella | None
+   Altarpiece of Saint Helena (Church of San Miguel, Estella) | retablo | Iglesia de San Miguel Arcángel | None
+   Altarpiece of Saint Helena (Church of San Miguel, Estella) | pintura | Iglesia de San Miguel Arcángel | None
+   Retable of Saint Nicasius and Saint Sebastian | retablo | Iglesia de San Miguel Arcángel | None
+   Retable of Saint Nicasius and Saint Sebastian | pintura | Iglesia de San Miguel Arcángel | None
+   Bodegón con peces | pintura | Museo de Navarra | None
+   Retablo mayor de la iglesia del Convento de San Francisco de Pamplona | retablo mayor | Q109768691 | None
+   Virgen de la Merced con dos mercedarios | pintura | Pamplona | None
+   Tomb of bishop Miguel Sánchez de Asiáin | fresco | Claustro de la Catedral | None
+   Tomb of bishop Miguel Sánchez de Asiáin | tumba | Claustro de la Catedral | None
+   Tomb of bishop Miguel Sánchez de Asiáin | arcosolio | Claustro de la Catedral | None
+   Q136677778 | fresco | Claustro de la Catedral | None
    Retrato del Marqués de San Adrián | pintura | Museo de Navarra | None
    Paisaje nocturno | pintura | Museo de Navarra | None
    David y Betsabé o la Cava saliendo del baño | pintura | Museo de Navarra | None
@@ -1040,18 +1132,12 @@ Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
    Beata Brígida | pintura | Museo de Navarra | None
    Dos frailes | pintura | Museo de Navarra | None
    Ecce Homo | pintura | Museo de Navarra | None
-   Retablo mayor de la iglesia de Santa María (Tafalla) | sagrario | Iglesia Santa Maria | None
-   Retablo mayor de la iglesia de Santa María (Tafalla) | retablo mayor | Iglesia Santa Maria | None
-   Battle of the First Carlist war (1830-1846) | pintura | Museo del Carlismo de Estella | None
-   Batalla de Lacar | pintura | Museo del Carlismo de Estella | None
-   Altarpiece of Saint Helena (Church of San Miguel, Estella) | retablo | Iglesia de San Miguel Arcángel | None
-   Altarpiece of Saint Helena (Church of San Miguel, Estella) | pintura | Iglesia de San Miguel Arcángel | None
-   Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Catedral de Pamplona | None
    Inmaculada de los Siete Ángeles y Tetramorfos | pintura | Museo de Navarra | None
    Retrato de monja | pintura | Museo de Navarra | None
-   Bodegón con peces | pintura | Museo de Navarra | None
-   Retable of Saint Nicasius and Saint Sebastian | retablo | Iglesia de San Miguel Arcángel | None
-   Retable of Saint Nicasius and Saint Sebastian | pintura | Iglesia de San Miguel Arcángel | None
+   Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Catedral de Pamplona | None
+   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | retablo mayor | iglesia de la Asunción de Nuestra Señora | None
+   Retablo mayor de la iglesia de Santa María (Tafalla) | sagrario | Iglesia Santa Maria | None
+   Retablo mayor de la iglesia de Santa María (Tafalla) | retablo mayor | Iglesia Santa Maria | None
    El caballero del moustache en la frente | pintura | Museo Universidad de Navarra | None
    Mural de la iglesia San Julián | mural | Ororbia | None
    Mural de la iglesia San Julián | mural | Ororbia | None
@@ -1060,15 +1146,7 @@ Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
    Tabla de la Epifanía y la Presentación | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
    Tabla de la Epifanía y la Presentación | retablo | Museo Diocesano de la Catedral de Pamplona | None
    Tabla de la Crucifixión (catedral de Pamplona) | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
-   Tomb of bishop Miguel Sánchez de Asiáin | fresco | Claustro de la Catedral | None
-   Tomb of bishop Miguel Sánchez de Asiáin | tumba | Claustro de la Catedral | None
-   Tomb of bishop Miguel Sánchez de Asiáin | arcosolio | Claustro de la Catedral | None
-   Q136677778 | fresco | Claustro de la Catedral | None
-   Virgen de la Merced con dos mercedarios | pintura | Pamplona | None
-   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | retablo mayor | iglesia de la Asunción de Nuestra Señora | None
    Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | estructura arquitectónica desaparecida | iglesia de la Asunción de Nuestra Señora | None
-   Porträt des Pedro Rodríguez de Campomanes | pintura | Catedral de Santa María de Tudela | None
-   Retablo mayor de la iglesia del Convento de San Francisco de Pamplona | retablo mayor | Q109768691 | None
    Altarpiece of Saint John (Otsagabia) | retablo mayor | Q25479756 | None
 
 ==========================================================================================
@@ -1082,13 +1160,44 @@ Wikidata: protección patrimonial (P1435) en Navarra
       24  Q69873044  elemento de la Lista Roja del Patrimonio
        7  Q136344503  patrimonio arqueológico vasco destacado
        2  Q24238356  desconocido
-       1  Q26939879  Monumento Natural
        1  Q29585942  other building and industrial cleaning activities
+       1  Q26939879  Monumento Natural
+       1  Q4989906  monumento
+       1  Q48794661  Zona Arqueológica
+       1  Q29024527  Bien inventariado del patrimonio cultural vasco
        1  Q26932982  bien de interés cultural (genérico)
        1  Q127278541  Lugar de Memoria Democrática
        1  Q46169  parque nacional
        1  Q9259  Patrimonio de la Humanidad
        1  Q1377409  Itinerario Cultural Europeo
-       1  Q48794661  Zona Arqueológica
-       1  Q29024527  Bien inventariado del patrimonio cultural vasco
-       1  Q4989906  monumento
+
+==========================================================================================
+DATOS
+CKAN arte: 95
+IDENA IDENA:DOTACI_Sym_Monumentos: 190 (nuevos 119) · campos: FEATURE, NOMBRE, NOMBRE_eus, POBLACION, CMUNICIPIO, MUNICIPIO, CODPOSTAL, TELEFONO, DIRECCION, DIRECCEUS, EMAIL, URL, DESCRIPCIO, DESCRIPEUS, BEGINLIFE
+IDENA IDENA:DOTACI_Sym_EdifReligi: 1000 (nuevos 920) · campos: FEATURE, NOMBRE, TIPO, ENTIDAD, CMUNICIPIO, MUNICIPIO, BEGINLIFE
+IDENA IDENA:PATRIM_Sym_BICarquite: 239 (nuevos 0) · campos: FEATURE, CBIC, BIC, BIN, TIPO, CMUNICIPIO, MUNICIPIO, POBLACION, BEGINLIFE
+IDENA IDENA:PATRIM_Sym_BICarqueo: 1000 (nuevos 0) · campos: FEATURE, CBIC, BIC, BIN, TIPO, CMUNICIPIO, MUNICIPIO, POBLACION, BEGINLIFE
+IDENA IDENA:DOTACI_Sym_Museos: 57 (nuevos 43) · campos: FEATURE, CMUNICIPIO, MUNICIPIO, NOMBRE, NOMBRE_eus, DIRECCION, DIRECCEUS, CODPOSTAL, POBLACION, TELEFONO, EMAIL, URL, DESCRIPCIO, DESCRIPEUS, BEGINLIFE
+IDENA IDENA:DOTACI_Sym_OfiTurismo: 9 (nuevos 0) · campos: FEATURE, TIPO, RECTUR, ZONATUR, DIRECCION, PORTAL, PORTAL1, CODPOSTAL, POBLACION, TELEFONO, TELEFONO1, EMAIL, URL, BEGINLIFE
+IDENA IDENA:BIODIV_Sym_EAPtosInfoEspNatur: 7 (nuevos 7) · campos: FEATURE, NOMBRE, POBLACION, TIPO, IMAGEN, TITULAR, TEMATICA, ACTIVIDAD, DESTINO, PERIODOHAB, URL, TEMATICO, BEGINLIFE
+IDENA IDENA:IDEMUN_Sym_QueVisitar: 11 (nuevos 8) · campos: FEATURE, CMUNICIPIO, MUNICIPIO, IDOBJECT, NOMBRE, HELPBIDEA, ENTIDAD, DIRECCION, CODPOSTAL, TELEFONO, DESCRIPCIO, EMAIL, URL, HORARIO, SERVICIOS, BEGINLIFE
+Wikidata: 5703 filas, 4966 cosas, nuevas 2881
+Wikidata pinturas: 37 filas, 10 sitios
+TOTAL 4065 · por grupo: {'m': 295, 'f': 257, 'o': 807, 'r': 1439, 'p': 9, 'u': 64, 'a': 1415, 'i': 7}
+
+--- r: Barrio de San Pedro de la Rúa (Estella-Lizarra) | Basílica de Nuestra Señora del Puy (Estella-Lizarra) | Basílica de Nuestra Señora del Romero (Cascante) | Basílica San Gregorio Ostiense (Sorlada) | Capilla de San Fermín (Pamplona) | Castillo de Javier (Javier) | Catedral de Santa María (Pamplona) | Catedral de Santa María (Tudela) | Colegiata de Santa María de Orreaga/Roncesvalles (Orreaga / Roncesvalles) | Convento de San Francisco de Asís (Sangüesa) | El Cerco de Artajona (Artajona) | Ermita de Santa María de Arce (Arce) | Ermita de Santa María del Campo (Navascués) | Iglesia de Gazólaz (Gazólaz) | Iglesia de la Natividad (Garísoain) | Iglesia de San Martín de Artáiz (Artáiz) | Iglesia de San Martín de Tours (San Martín De Unx) | Iglesia de San Miguel (Estella-Lizarra) | Iglesia de San Miguel (Corella) | Iglesia de San Nicolás (Pamplona) | Iglesia de San Pedro (Olite) | Iglesia de San Pedro de Lezáun (Lezáun) | Iglesia de San Saturnino (Pamplona) | Iglesia de Santa María (Los Arcos) | Iglesia de Santa María (Viana) | Iglesia de Santa María de Eguiarte (Lácar) | Iglesia de Santa María de Eunate (Muruzábal) | Iglesia de Santa María la Real (Olite) | Iglesia de Santa María la Real (Sangüesa) | Iglesia de Santa María Magdalena (Tudela) | Iglesia de Santiago (Sangüesa) | Iglesia de Santiago el Mayor (Puente La Reina) | Iglesia del Crucifijo (Puente La Reina) | Iglesia del Santo Sepulcro (Estella-Lizarra) | Iglesia del Santo Sepulcro (Torres Del Río) | Iglesia Santa María Jus del Castillo (Estella-Lizarra) | Iglesia-fortaleza de Santa María de Ujué (Ujué) | Molino de Urdazubi/Urdax (Urdazubi / Urdax) | Monasterio de Fitero (Fitero) | Monasterio de Iratxe (Ayegui) | Monasterio de La Oliva (Carcastillo) | Monasterio de San Salvador de Leyre (Yesa) | Monasterio de Santa María de Irantzu (Abárzuza) | Monasterio y Museo de Tulebras (Tulebras) | Nuestra Señora de Muskilda (Ochagavía) | Retablo de San Miguel de Aralar (Uharte-Arakil) | Santa Catalina de Alejandría (Azcona) | Santa Fe de Urraúl Alto (Epároz) | Santuario de Nuestra Señora de Codés (Torralba Del Río) | Iglesia de San Martín de Tours (Abaurregaina / Abaurrea alta) | Crucero Aramendía, Ermita Santo Cristo (Aramendía) | Iglesia de San Saturnino (Artajona) | Iglesia de San Juan de Jerusalén (Cabanillas) | Iglesia de Santa Fe o del Cristo (Caparroso) | Ermita de San Zoilo (Cáseda) | Torre de Celigüeta (Celigüeta) | Iglesia Sanjuanista de Cizur Menor (Cizur Menor) | Iglesia de San Pedro de Gazaga (Dicastillo) | Palacio fortificado de Echarren (Echarren de Guirguillano (Capital)) | Ermita de Santiago de Itxasperri (Egiarreta) | Hórreo de Erdozáin (Erdozáin / Erdotzain) | Iglesia de San Juan Bautista (Eristain) | Iglesia de San Andrés de Learza (Etayo) | Iglesia de San Esteban de Eusa (Eusa) | Iglesia de San Salvador (Gallipienzo / Galipentzu) | Ermita del Santo Cristo de Cataláin (Garínoain) | Iglesia de Santa María, Iglesia de Ntra. Sra de la Purificación (Gazólaz (Capital)) | Palacio Cabo de Armer
+
+--- f: Archivo Real y General de Navarra (Pamplona) | Ayuntamiento de Pamplona (Pamplona) | Barrio de San Pedro de la Rúa (Estella-Lizarra) | Cámara de Comptos (Pamplona) | Castillo de Cortes (Cortes) | Castillo de Javier (Javier) | Castillo de Marcilla (Marcilla) | Colegiata de Santa María de Orreaga/Roncesvalles (Orreaga / Roncesvalles) | El Cerco de Artajona (Artajona) | Iglesia de Santa María la Real (Olite) | La Valdorba y el románico () | Murallas de Pamplona (Pamplona) | Palacio de los Mencos (Tafalla) | Palacio de los Reyes de Navarra / Museo Gustavo de Maeztu (Estella-Lizarra) | Palacio de Navarra (Pamplona) | Palacio de Ongay-Vallesantoro (Sangüesa) | Palacio del Condestable (Pamplona) | Palacio del Marqués de Huarte (Tudela) | Palacio Marqués de San Adrián (Tudela) | Torre de Donamaria (Donamaria) | Torre Monreal (Tudela) | Torre Palaciana de Olcoz (Olcoz) | Castillo de Ablitas (Ablitas) | Torre Basaluze (Altsasu / Alsasua) | Torre de Arellano (Arellano) | Palacio de Ursua, Urtsua Jauregia (Arizkun) | Palacio de Vergara, Torre de Bergara (Arizkun) | Torre Jaureguizarra, Casa-Torre Jauregizar (Arraioz) | Torre de Ayanz (Ayanz / Aiantz) | Torre de Celigüeta (Celigüeta) | Castillo, Palacio del Duque de Miranda (Cortes) | Torre Jaureguia, Casa Tablas (Donamaria) | Palacio fortificado de Echarren (Echarren de Guirguillano (Capital)) | Casco Histórico de Estella (Estella-Lizarra) | Zona de los Castillos (Estella-Lizarra) | Palacio Cabo de Armería de Guenduláin (Guenduláin / Gendulain) | Torre Dorrea (Irurita) | Palacio Sagardia (Ituren) | Peña (Javier) (Javier) | Paraje de Ibero (Leitza) | Torre Miniurienea, Torre Minyurinea (Lesaka) | Torre-Palacio de Zabaleta (Lesaka) | Torre de Sartaguda o Torre de Rada (Lodosa) | Torre de Fusileros (Miranda de Arga) | Castillo de Monteagudo (Monteagudo) | Puente y Palacio de Reparacea (Oieregi) | Torre de Olcoz (Olcoz) | Casco Histórico de Olite (Olite / Erriberri) | Palacio de los Teobaldos (Olite / Erriberri) | Castillo de Arazuri (Olza) | Baluarte de San Antón (Pamplona / Iruña) | Ciudadela de Pamplona (Pamplona / Iruña) | Fuerte de Alfonso XII (Pamplona / Iruña) | Casco Histórico de Puente La Reina (Puente la Reina / Gares) | Conjunto Histórico de Sangüesa (Sangüesa / Zangoza) | Palacio Príncipe de Viana o Torres del Batallador (Sangüesa / Zangoza) | Castillo de Santacara (Santacara) | Torre Beratxa (Tafalla) | Castillo de Tiebas (Tiebas (Capital)) | Conjunto amurallado de Torralba del Rio (Torralba del Río) | Casco Antiguo de Tudela (Tudela) | Cerro de Santa Bárbara y Castillo de Tudela (Tudela) | Torre de Úriz, Torre de Abajo (Úriz / Uritz) | Palacio de Artieda (Urraúl Bajo) | Casco Histórico de Viana (Viana) | Palacio de Viguria, Palacio del Marqués de Montehermoso (Viguria) | Castillo de San Esteban de Deyo o de Monjardín (Villamayor de Monjardín) | Torre de Yárnoz (Yárnoz) | Murallas de Zúñiga (Zúñiga) | Castillo de Amaiur (Amaiur / Maya) | Iglesia de La Asunción de Cáseda (Cáseda) | Iglesia de San Jai
+
+--- m: Acueducto de Noáin (Noáin) | Archivo Real y General de Navarra (Pamplona) | Barrio de San Pedro de la Rúa (Estella-Lizarra) | Cámara de Comptos (Pamplona) | Castillo de Javier (Javier) | Catedral de Santa María (Pamplona) | Ermita de Santa María de Arce (Arce) | Ermita de Santa María del Campo (Navascués) | Hórreos del Valle de Aezkoa (Aribe) | Iglesia de San Martín de Tours (San Martín De Unx) | Iglesia de San Miguel (Estella-Lizarra) | Iglesia de San Nicolás (Pamplona) | Iglesia de San Pedro (Olite) | Iglesia de San Saturnino (Pamplona) | Iglesia de Santa María (Los Arcos) | Iglesia de Santa María (Viana) | Iglesia de Santa María la Real (Olite) | Iglesia de Santa María la Real (Sangüesa) | Iglesia de Santa María Magdalena (Tudela) | Iglesia de Santiago (Sangüesa) | Iglesia de Santiago el Mayor (Puente La Reina) | Iglesia del Crucifijo (Puente La Reina) | Iglesia del Santo Sepulcro (Estella-Lizarra) | Iglesia del Santo Sepulcro (Torres Del Río) | Iglesia Santa María Jus del Castillo (Estella-Lizarra) | Iglesia-fortaleza de Santa María de Ujué (Ujué) | Mausoleo Julián Gayarre (Roncal) | Molino de Urdazubi/Urdax (Urdazubi / Urdax) | Molino de Zubieta (Zubieta) | Monasterio de Iratxe (Ayegui) | Monasterio y Museo de Tulebras (Tulebras) | Monumento al Encierro (Pamplona) | Murallas de Pamplona (Pamplona) | Nuestra Señora de Muskilda (Ochagavía) | Palacio de Navarra (Pamplona) | Palacio del Condestable (Pamplona) | Palacio del Marqués de Huarte (Tudela) | Palacio Marqués de San Adrián (Tudela) | Parque Eólico de la sierra de El Perdón (Zariquiegui) | Puente del Ebro (Tudela) | Puente Románico de Puente la Reina (Puente La Reina) | Retablo de San Miguel de Aralar (Uharte-Arakil) | Santa Fe de Urraúl Alto (Epároz) | Torre Monreal (Tudela) | Torre Palaciana de Olcoz (Olcoz) | Crucero Aramendía, Ermita Santo Cristo (Aramendía) | Torre de Arellano (Arellano) | Hórreo casa Apat (Aria) | Hórreo casa Etxeberri (Aria) | Hórreo casa Jamar (Aria) | Hórreo casa Domentx (Aribe) | Palacio de Ursua, Urtsua Jauregia (Arizkun) | Iglesia de San Saturnino (Artajona) | Torre de Ayanz (Ayanz / Aiantz) | Puente de San Miguel (Bera) | Iglesia de San Juan de Jerusalén (Cabanillas) | Trujal antiguo del Paraje de Belver o De la Marquesa (Cabanillas) | Casa Navascués (Cintruénigo) | Puente y calzada romana de Cirauqui (Cirauqui / Zirauki) | Casa Museo Arrese, Casa Palacio Arrese (Corella) | Torre Jaureguia, Casa Tablas (Donamaria) | Ermita de Santiago de Itxasperri (Egiarreta) | Hórreo casa Hospital (Ekai de Lónguida / Ekai-Longida) | Hórreo de Erdozáin (Erdozáin / Erdotzain) | Iglesia de San Andrés de Learza (Etayo) | Iglesia de San Esteban de Eusa (Eusa) | El Bocal (Fontellas) | Iglesia de San Salvador (Gallipienzo / Galipentzu) | Hórreo casa Maisterra (Garaioa) | Ermita del Santo Cristo de Cataláin (Garínoain) | Hórreo casa Masamiguel (Garralda) | Iglesia de Santa María, Iglesia de Ntra. Sra de la Purificación (Gazólaz (Capital)) | Hórreo casa Elizondo (Hiriberri / Villa
+
+--- p: Capilla de San Fermín (Pamplona) | Catedral de Santa María (Pamplona) | Catedral de Santa María (Tudela) | Iglesia de San Miguel (Estella-Lizarra) | Iglesia de la Asunción de Olleta (Olleta) | Museo de Navarra (Pamplona / Iruña) | Museo Universidad de Navarra (Pamplona / Iruña) | San Migel eliza (Arintzano) (Aberin) | Iglesia de San Julián de Ororbia (Ororbia)
+
+--- a: Cuevas de Arguedas (Arguedas) | Dólmenes del Portillo de Enériz y Mina de Farangortea (Artajona) | El Cerco de Artajona (Artajona) | Fábrica de armas (Orbaizeta) | Fábrica de armas de Eugi (Eugi) | Museo y Yacimiento Arqueológico "Las Eretas" (Berbinzana) | Museo y yacimiento arqueológico de Andelos (Mendigorría) | Museo y yacimiento arqueológico Villa de Arellano (Arellano) | Palomeras de Etxalar (Etxalar) | Recinto Amurallado de Rada (Murillo El Cuende) | Ruta de los Crómlech (Goizueta) | Ruta de los Dólmenes de Aralar (Etxarri-Aranatz) | Yacimiento arqueológico de Santa Criz (Eslava) | Yacimiento arqueológico Villa romana de Liédena (Liédena) | Puente y calzada romana de Cirauqui (Cirauqui / Zirauki) | Puente de los moros (Acueducto romano) (Lodosa) | Castillo de Tiebas (Tiebas (Capital)) | Cerro de Santa Bárbara y Castillo de Tudela (Tudela) | Castillo de San Esteban de Deyo o de Monjardín (Villamayor de Monjardín) | Dólmenes de Aralar (Unión de Aralar / Aralarko Elkartea) | Iglesia de San Miguel de Salinas de Oro (Salinas de Oro / Jaitz) | Ermita de la Trinidad (Guesálaz / Gesalatz) | Ermita de Gorriza (Guirguillano) | Iglesia de San Cristóbal (Guirguillano) | Santa Quiteria Ermita (Val de Goñi / Goñerri) | Iglesia de San Miguel de Salinas de Ibargoiti (Ibargoiti) | Ermita de Santa Coloma (Mendaza) | Ermita de San Bartolomé (Artajona) | Santa Lucia Ermita (Ultzama) | Ermita de la Virgen del Castillo (Miranda de Arga) | Casa de las Aguas de Mendillorri (Pamplona / Iruña) | Ciudad romana de Santa Criz (Eslava) | Karobiak / Caleras (Leitza) | La Custodia (Viana) | Cara (Santacara) | Cascantum (Cascante) | Poblado de Urri (Ibiricu) | Resa (Andosilla) | Dolmen de Portillo de Enériz (Villa de Artajona) | Erroldan harria (Realengo de Aralar) | Koskobilo (Olazagutía) | Muñaan (Alsasua) | Santa Marina (Navarra) | Mapa de Abauntz (Ulzama) | Alantone (Hispania Tarraconense) | Curnonium (Los Arcos) | Unidad triple y liviana (Pamplona) (Pamplona) | Bustitzako zutarria (Ituren) | Iruñarri (Elazmuño) (Erasun) | Albi (Baráibar) | Doneztebe monasterioa (Juslapeña) | Ermita de San Sebastián (Cintruénigo) | Descubrimiento arqueológico (Arbizu) | Montefrío (Goizueta) | Añoenea soroa (Goizueta) | Altzanburu 1 ekialde (Goizueta) | Burninburuko lepoa 1 (Arano) | Gasparren bordako 2 (Goizueta) | Etxolla (Goizueta) | Illasoro (Goizueta) | Arriurdiñetako lepoa (Goizueta) | Unamene ipar 2 (Arano) | San Miguel soro (Arano) | Unamene erdi 5 (Arano) | Errekaleku 1 (Arano) | Errekaleku 21 (Goizueta) | Lakendiko gaña 1 hego (Arano) | Ezkiturritako gaña 1 (Arano) | Urkamendi 1 ipar (Arano) | Urkamendi 2 hego (Arano) | Burninburu txabala 1 (Arano) | Burninburu soro (Arano) | Urgaratako lepoa 2 (Goizueta) | Urgaratako gaña 2 (Goizueta) | Lepakaestua 1 (Goizueta) | Iraurtza 1 (Goizueta) | Guriko zokoa (Goizueta) | Soroluze  (enterrado) (Goizueta) | Lakendiko gaña 2 ipar (Arano) | Guriko harria (Goizueta) | Idoiko lepoa (Goizueta) | Idoitako kaskoa (dudoso) (Goizueta) | Deskarg
+
+--- o: Ayuntamiento de Pamplona (Pamplona) | Barrio de San Pedro de la Rúa (Estella-Lizarra) | Cámara de Comptos (Pamplona) | Casa del Vínculo (Puente La Reina) | Castillo de Marcilla (Marcilla) | Edificio Castel-Ruiz (Tudela) | Fábrica de armas (Orbaizeta) | Iglesia de Gazólaz (Gazólaz) | Iglesia de San Nicolás (Pamplona) | Iglesia de San Pedro (Olite) | Iglesia de San Saturnino (Pamplona) | Iglesia de Santa María (Los Arcos) | Palacio del Condestable (Pamplona) | Plaza de los Fueros (Tudela) | Plaza de Toros de Pamplona (Pamplona) | Santa Fe de Urraúl Alto (Epároz) | Hórreo casa Apat (Aria) | Hórreo casa Etxeberri (Aria) | Hórreo casa Jamar (Aria) | Casco Histórico de Auritz Burguete (Auritz / Burguete) | Trujal antiguo del Paraje de Belver o De la Marquesa (Cabanillas) | Casa Navascués (Cintruénigo) | Señorío de Échalaz (Egüés) | Casa Duque de Granada o de los Reyes de Navarra (Estella-Lizarra) | Casco Histórico de Estella (Estella-Lizarra) | El Bocal (Fontellas) | Hórreo casa Elizondo (Hiriberri / Villanueva de Aezkoa) | Peña (Javier) (Javier) | Paraje de Ibero (Leitza) | Edificio Civil de Iracheta (Leoz / Leotz) | Torre Miniurienea, Torre Minyurinea (Lesaka) | Casco Histórico de Olite (Olite / Erriberri) | Palacio de los Teobaldos (Olite / Erriberri) | Casco Antiguo de Pamplona (Pamplona / Iruña) | Convento Agustinas Recoletas (Pamplona / Iruña) | Casa del Regadío o de los Cubiertos (Puente la Reina / Gares) | Casco Antiguo de Doneztebe (Doneztebe / Santesteban) | Casa Arguedas y Huerto del Rey (Tudela) | Casco Antiguo de Tudela (Tudela) | La Torraza (Valtierra) | Casco Histórico de Viana (Viana) | Murallas de Zúñiga (Zúñiga) | Fábrica de armas de Eugui (Eugui) | Mauselo Julíán Gayarre (Roncal / Erronkari) | Portillo de Enériz y Mina de Farangotea (Artajona) | Recorrido megalítico (Goizueta) | Iglesia de San Salvador de Izalzu (Izalzu / Itzaltzu) | Iglesia de San Andrés de Esparza (Esparza de Salazar / Espartza Zaraitzu) | Iglesia de La Asunción de Zugarramurdi (Zugarramurdi) | Iglesia de San Andrés (Aria) | Ermita de Nuestra Señora de Arquijas (Zúñiga) | Iglesia de San Millán de Petilla de Aragón (Petilla de Aragón) | Iglesia de San Miguel de Cárcar (Cárcar) | Iglesia de la Asunción de Cascante (Cascante) | Iglesia de San Román de Cirauqui (Cirauqui / Zirauki) | Iglesia de Santa María de Aibar (Aibar / Oibar) | Iglesia de San Juan Evangelista de Ochagavia (Ochagavía / Otsagabia) | Iglesia de San Martín de Arano (Arano) | Ermita de Nuestra Señora de la O (Ciriza / Ziritza) | Iglesia de Santa María de Abárzuza (Abárzuza / Abartzuza) | Iglesia de San Bartolomé (Erro) | Iglesia de San Pedro de Artajona (Artajona) | Iglesia de San Juan de Estella (Estella-Lizarra) | Iglesia de San Esteban (Valle de Elorz / Elortzibar) | Iglesia de San Martin (Valle de Elorz / Elortzibar) | Iglesia de San Pedro (Valle de Elorz / Elortzibar) | Izaietako izeidia / Abetal de Izaieta (Leitza) | Udaletxea / Ayuntamiento (Leitza) | Herriko plaza zaharra / Antigua plaza del 
+
+--- u: Castillo de Javier (Javier) | Colegiata de Santa María de Orreaga/Roncesvalles (Orreaga / Roncesvalles) | Molino de Zubieta (Zubieta) | Monasterio y Museo de Tulebras (Tulebras) | Museo y Yacimiento Arqueológico "Las Eretas" (Berbinzana) | Museo y yacimiento arqueológico Villa de Arellano (Arellano) | Palacio de los Reyes de Navarra / Museo Gustavo de Maeztu (Estella-Lizarra) | Recinto Amurallado de Rada (Murillo El Cuende) | Retablo de San Miguel de Aralar (Uharte-Arakil) | Yacimiento arqueológico Villa romana de Liédena (Liédena) | Casa Museo Arrese, Casa Palacio Arrese (Corella) | Casco Antiguo de Tudela (Tudela) | Castillo de Amaiur (Amaiur / Maya) | Iglesia de San Pedro de Burgui (Burgui / Burgi) | Iglesia de San Andrés (Villava / Atarrabia) | Monasterio de Urdax (Urdazubi / Urdax) | Fundación Museo Jorge Oteiza  Fundazio Museoa (Alzuza) | Museo de la Encarnación de Arte Sacro (Corella) | Museo del Carlismo (Estella-Lizarra) | Museo de Navarra (Pamplona / Iruña) | Casa-Museo Julián Gayarre (Roncal / Erronkari) | Museo Muñoz Sola de Arte Moderno (Tudela) | Casa-museo de los Oficios y la Memoria (Aibar / Oibar) | Museo de las estelas (Abaurregaina / Abaurrea alta) | Museo del Aceite de Arróniz (Arróniz) | Museo Santxotena (Arizkun) | Museo Etnográfico Reino de Pamplona (Arteta) | Casa-museo de la primera Santa navarra (Cascante) | Museo de Castejón (Castejón) | Museo de la Apicultura Ezkurdi (Eltso) | Centro de Referencia Histórica Olondo (Eugi) | Museo Etnológico de Navarra "Julio Caro Baroja" (Estella-Lizarra) | Centro Henri Lenaerts (Irurre) | Casa de la Memoria de Isaba/Izabako Oroipenaren Etxea (Isaba / Izaba) | Peru-Harri. Parque-museo de la piedra (Leitza) | Centro del Hierro y la Forja (Lesaka) | Museo de la Trufa (Metauten) | Andelos, ciudad romana (Mendigorria) | Exposición del Señorío de Bértiz (Oieregi) | Ecomuseo Valdorba-"Vivencias de antaño" (Orísoain) | Centro de exposición de la Viña y el Vino en Navarra (Olite / Erriberri) | Museo-Tesoro de la Real Colegiata de Roncesvalles (Orreaga / Roncesvalles) | Centro de Interpretación del Camino de Santiago-Ultreia (Pamplona / Iruña) | Centro de Interpretación de las Fortificaciones de Pamplona (Pamplona / Iruña) | Casa de las Aguas de Mendillorri (Pamplona / Iruña) | Museo de Ciencias Naturales de la Universidad de Navarra (Pamplona / Iruña) | Museo Catedralicio Diocesano (Pamplona / Iruña) | Museo de Pablo Sarasate (Pamplona / Iruña) | Museo Universidad de Navarra (Pamplona / Iruña) | Casa natal de Ramón y Cajal (Petilla de Aragón) | Museo de Educación Ambiental de San Pedro (Pamplona / Iruña) | Centro expositivo Ultrapontem (Puente la Reina / Gares) | La Fábrica Vieja-Museo de la Conserva (San Adrián) | Museo de Tabar (Tabar) | Museo del Queso y la Trashumancia (Uztárroz / Uztarroze) | Batán de Villava (Villava / Atarrabia) | Museo de las Brujas (Zugarramurdi) | Ciudad romana de Santa Criz (Eslava) | 778. La Batalla de Roncesvalles, Centro Expositivo y Punto de Información (Luzaide
+
+--- i: Parque Natural Urbasa- Andia () | Área natural Recreativa Embalses de Leurtza (Urroz) | Área Natural Recrativa Bosque de Orgi (Lizaso) | Punto de información turística de Irati (Ochagavía / Otsagabia) | Área de acogida Arrazola (Orbaizeta) | Nacedero del Urederra (Baquedano / Bakedao) | Centro Información Turística de Bardenas (Arguedas)
