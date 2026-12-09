@@ -1,5 +1,5 @@
 {
- "version": 912,
+ "version": 913,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -45,6 +45,7 @@
   "dia-navarra.js": "8db8d8e6d3e610d8a4670d332c3c7a8df8c4fb72",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "empleo-desap.js": "96de3dfa1bac829b5f698973a2c5cb30c7293f60",
+  "en-furgo.js": "f8318cde7406ded2c77c938ac15d415875da5390",
   "energia.js": "9e93de986f747c271f8cd0a421742ebfe671d827",
   "especies.js": "b8e4a9ab402ae8a5bcfa2b5fe974dc9cfd0cbe61",
   "eu.js": "8e229a636cb951e1bd9586b969d6e0270e38e9a6",
@@ -256,7 +257,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "bb0cb3896d1d6b5246247390964f0f4bd12361d4",
   "idiomas.js": "b322386b25c3a2259761c2d63c74918a5805360d",
-  "index.html": "1e41d495ddefe3745505097d519ddf3a1252f6f4",
+  "index.html": "807c6ef105fbc468a974cc6ca8b2a95e5e5b0a14",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
