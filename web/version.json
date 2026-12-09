@@ -1,5 +1,5 @@
 {
- "version": 922,
+ "version": 923,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -41,7 +41,7 @@
   "cuadrilla.js": "e1a9d1fe6963cf82b14025114a4cc0b874552de6",
   "cuenta.js": "d26a597793646f9021970e4f3340d203bf808781",
   "cultura-arte.js": "dc505229acdeff65ea1dd2a15adcfffc4a8712fd",
-  "cultura.js": "801c37a93c6cbf268cd2477a538ee4451f57d0f1",
+  "cultura.js": "5bac11b93e7a70b56f9d28e62623d1cace59d82d",
   "curiosas.js": "4a16e0beaea49036c1239f830f9c5a413ec701c8",
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
   "dia-navarra.js": "8db8d8e6d3e610d8a4670d332c3c7a8df8c4fb72",
