@@ -32,6 +32,7 @@ const hace=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))re
 const st=document.createElement('style');st.textContent=`
 .emChips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px}.emChips button{flex:none;border:1px solid var(--line);background:none;color:inherit;border-radius:18px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
 .emChips button.on{background:#303f9f;color:#fff;border-color:transparent}
+.emCo{border-top:1px solid var(--line);padding:8px 0}.emCo>summary{cursor:pointer;font-weight:800;font-size:15px}.emCo .note{line-height:1.55;margin-top:6px}
 .emIt{padding:10px 0;border-top:1px solid var(--line)}.emIt:first-child{border-top:0}.emIt b{font-size:15.5px}
 .emIt .d{font-size:14px;line-height:1.45;margin-top:4px}.emIt .a{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
 .emIt .a button,.emIt .a a{border:1px solid var(--line);background:none;color:var(--acc);border-radius:10px;padding:5px 9px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
@@ -57,22 +58,23 @@ try{Object.assign(BNI,{
 
 /* =================== 💼 EMPLEO =================== */
 const SNE='https://administracionelectronica.navarra.es/EmpleoIntermediacion/listadodeofertas';
-const EM_T=[['todo','✨ Todo'],['ofi','🏛️ Oficial'],['portal','🌐 Portales'],['publico','📝 Empleo público'],['joven','🎒 Jóvenes y sin experiencia'],['social','🤝 Entidades sociales'],['emprende','🚀 Emprender']];
+// 9 dic. 2026 (Pedro): menos pestañas repetidas → Oficial, Portales, Contactos de interés y Consejos
+const EM_T=[['todo','✨ Todo'],['ofi','🏛️ Oficial'],['portal','🌐 Portales'],['contacto','📇 Contactos de interés']];
 const EM_L=[
- {n:'Servicio Navarro de Empleo – Nafar Lansare (SNE–NL)',c:['ofi','joven'],d:'Las ofertas de trabajo de toda Navarra que gestiona el servicio público de empleo. En cada oferta pone cómo apuntarse (muchas, con el botón «Inscribirme»).',w:SNE},
- {n:'Agencia de Empleo de Tudela (SNE–NL)',c:['ofi'],d:'Ofertas, orientación y cursos para la Ribera. Calle Díaz Bravo, 20 (Tudela).',t:'948 82 18 70'},
+ {n:'Servicio Navarro de Empleo – Nafar Lansare (SNE–NL)',c:['ofi'],d:'Las ofertas de trabajo de toda Navarra que gestiona el servicio público de empleo. En cada oferta pone cómo apuntarse (muchas, con el botón «Inscribirme»).',w:SNE},
+ {n:'Agencia de Empleo de Tudela (SNE–NL)',c:['ofi','contacto'],d:'Ofertas, orientación y cursos para la Ribera. Calle Díaz Bravo, 20 (Tudela).',t:'948 82 18 70'},
  {n:'Indeed · empleo en Navarra',c:['portal'],d:'Buscador que junta ofertas de muchas webs y empresas.',w:'https://es.indeed.com/browsejobs/in/Navarra-provincia'},
  {n:'InfoJobs · ofertas en Navarra',c:['portal'],d:'El portal de empleo más usado en España. Hace falta cuenta para apuntarse a las ofertas.',w:'https://www.infojobs.net/ofertas-trabajo/navarra'},
  {n:'Jooble · Comunidad Foral de Navarra',c:['portal'],d:'Buscador de ofertas de muchas webs. Puedes recibir las nuevas en tu correo.',w:'https://es.jooble.org/trabajo/Comunidad-Foral-de-Navarra'},
  {n:'Cámara de Comercio de Navarra · ofertas de empleo',c:['portal'],d:'Ofertas que publican empresas navarras a través de la Cámara (también en pueblos como Andosilla).'},
- {n:'Empleo público del Gobierno de Navarra (oposiciones)',c:['publico'],d:'Convocatorias de oposiciones y listas de contratación temporal de la Administración foral.'},
- {n:'Universidad Pública de Navarra (UPNA) · empleo público',c:['publico'],d:'Convocatorias de plazas de la UPNA (personal técnico, de gestión y de servicios).',w:'https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?submenu=yes&opcion=3'},
- {n:'Boletín Oficial de Navarra (BON) · oposiciones de ayuntamientos',c:['publico'],d:'Ahí salen las convocatorias de ayuntamientos, mancomunidades y concejos de Navarra.'},
- {n:'Garantía Juvenil en Navarra (SEPE)',c:['joven'],d:'Para jóvenes de 16 a 29 años: boletines con ofertas sin experiencia, escuelas taller y cursos con contrato.'},
- {n:'Escuelas taller (formación + contrato)',c:['joven'],d:'Programas de 16 a 30 años en los que aprendes un oficio cobrando (hostelería en Tudela, comercio y almacén en Pamplona…).'},
- {n:'Red Navarra de Lucha contra la Pobreza · ofertas de entidades sociales',c:['social'],d:'Trabajo en el ámbito educativo y social: educadores, orientadores, atención directa…'},
- {n:'Navarra Emprende · Bolsa de relevo de negocios',c:['emprende'],d:'Negocios que buscan a alguien que los continúe, y asesoramiento gratis para emprender.'},
- {n:'Ruta 31 (CEIN)',c:['emprende','joven'],d:'Programa gratuito para validar tu idea y poner en marcha tu negocio en Navarra.'}
+ {n:'Empleo público del Gobierno de Navarra (oposiciones)',c:['ofi'],d:'Convocatorias de oposiciones y listas de contratación temporal de la Administración foral.'},
+ {n:'Universidad Pública de Navarra (UPNA) · empleo público',c:['ofi'],d:'Convocatorias de plazas de la UPNA (personal técnico, de gestión y de servicios).',w:'https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?submenu=yes&opcion=3'},
+ {n:'Boletín Oficial de Navarra (BON) · oposiciones de ayuntamientos',c:['ofi'],d:'Ahí salen las convocatorias de ayuntamientos, mancomunidades y concejos de Navarra.'},
+ {n:'Garantía Juvenil en Navarra (SEPE)',c:['contacto'],d:'Para jóvenes de 16 a 29 años: boletines con ofertas sin experiencia, escuelas taller y cursos con contrato.'},
+ {n:'Escuelas taller (formación + contrato)',c:['contacto'],d:'Programas de 16 a 30 años en los que aprendes un oficio cobrando (hostelería en Tudela, comercio y almacén en Pamplona…).'},
+ {n:'Red Navarra de Lucha contra la Pobreza · ofertas de entidades sociales',c:['contacto'],d:'Trabajo en el ámbito educativo y social: educadores, orientadores, atención directa…'},
+ {n:'Navarra Emprende · Bolsa de relevo de negocios',c:['contacto'],d:'Negocios que buscan a alguien que los continúe, y asesoramiento gratis para emprender.'},
+ {n:'Ruta 31 (CEIN)',c:['contacto'],d:'Programa gratuito para validar tu idea y poner en marcha tu negocio en Navarra.'}
 ];
 let EMT='todo';
 svs('empleo',`<div class="card"><b>💼 Empleo en Navarra</b><div class="note">Ofertas de trabajo abiertas ahora mismo. BasatiNA no gestiona ofertas: te lleva a las webs donde se publican.</div>
@@ -80,7 +82,12 @@ svs('empleo',`<div class="card"><b>💼 Empleo en Navarra</b><div class="note">O
 <div class="card"><b>🔎 Buscar un trabajo</b><div class="emQ"><input id="emK" class="town" placeholder="¿De qué? (camarero, soldador…)"><input id="emP" class="town" placeholder="¿Dónde? (Navarra)"></div>
  <div class="emQb"><button class="btn pri" data-q="indeed">Buscar en Indeed</button><button class="btn" data-q="jooble">En Jooble</button><button class="btn" data-q="google">En Google</button></div></div>
 <div class="card"><div class="emChips" id="emT"></div><div id="emL" style="margin-top:6px"></div></div>
-<div class="card"><b>💡 Consejos</b><div class="note" style="line-height:1.55">• Inscríbete como demandante de empleo en el SNE–NL: muchas ofertas lo piden y te pueden avisar a ti.<br>• Ten tu currículum en PDF en el móvil para enviarlo enseguida.<br>• Desconfía de ofertas que piden dinero, datos del banco o que llames a números de pago: ninguna oferta seria lo hace.<br>• ¿Conoces una bolsa de empleo navarra que falte? Cuéntanoslo en el <a href="#" id="emBuz">buzón de sugerencias</a>.</div></div>`);
+<div class="card"><b>💡 Consejos</b><div class="note">Para el currículum, la carta y la entrevista. Toca cada apartado para abrirlo.</div>
+ <details class="emCo"><summary>📄 El currículum</summary><div class="note">• Una página (dos como mucho si tienes mucha experiencia). Arriba: nombre, teléfono, correo y pueblo; la foto, opcional.<br>• Empieza por lo más reciente y pon lo que hiciste en cada trabajo, no solo el puesto: «atendía a 80 clientes al día», «llevaba el almacén»…<br>• Cámbialo un poco para cada oferta: pon arriba lo que más se parece a lo que piden y usa sus mismas palabras.<br>• Carnés (de conducir, de carretillero, manipulador de alimentos…), idiomas y programas que sabes usar, en su apartado.<br>• Sin faltas de ortografía: que lo lea otra persona antes. Guárdalo en PDF con tu nombre («CV-Ane-Goñi.pdf»).</div></details>
+ <details class="emCo"><summary>✉️ La carta o el correo de presentación</summary><div class="note">• Corto: 5 o 6 líneas. Di a qué oferta te apuntas, por qué encajas (una o dos cosas concretas) y cuándo puedes empezar.<br>• Escribe a la empresa por su nombre: se nota cuando es una carta para todas.<br>• En el asunto del correo, el puesto y tu nombre: «Camarero fin de semana – Iker Ruiz».<br>• Si llevas el currículum en mano, pregunta por la persona que contrata y deja tu teléfono bien claro.</div></details>
+ <details class="emCo"><summary>🗣️ La entrevista</summary><div class="note">• Antes: mira la web de la empresa y relee la oferta. Prepara 3 cosas que hayas hecho bien y cuéntalas con ejemplos.<br>• Preguntas que casi siempre salen: «háblame de ti», «por qué quieres este trabajo», «un punto fuerte y uno débil», «qué horario puedes hacer».<br>• Llega 10 minutos antes, con el móvil en silencio y ropa limpia y adecuada al puesto.<br>• Al final, pregunta tú algo (horario, cómo es el día a día, cuándo dirán algo): demuestra interés.<br>• Si es por videollamada: buena luz de frente, sin ruido y prueba la cámara antes.</div></details>
+ <details class="emCo"><summary>🛡️ Ofertas falsas</summary><div class="note">• Ninguna oferta seria te pide dinero, los datos del banco o que llames a números de pago (los que empiezan por 803, 806 o 807).<br>• Desconfía de sueldos muy altos por poco trabajo y de las empresas que no dicen su nombre.<br>• No mandes copia del DNI hasta que te contraten.</div></details>
+ <details class="emCo"><summary>✅ Antes de empezar a buscar</summary><div class="note">• Inscríbete como demandante de empleo en el SNE–NL: muchas ofertas lo piden y te pueden avisar a ti.<br>• Ten tu currículum en PDF en el móvil para enviarlo enseguida.<br>• Apúntate a las alertas de los portales con el puesto y la zona que buscas.<br>• ¿Conoces una bolsa de empleo navarra que falte? Cuéntanoslo en el <a href="#" id="emBuz">buzón de sugerencias</a>.</div></details></div>`);
 nuevo('empleo','Servicios','💼 Empleo','pueblo','i-maletin','b');
 
 function emRender(){

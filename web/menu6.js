@@ -37,7 +37,7 @@ const M6_FAM={
  tiempo:[['tiempo','Ahora'],['radar','Radar y satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
  caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión']],
  biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales'],['setas','Índice setero']],
- monte:[['monte','A pie'],['camino','Camino de Santiago'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic']],
+ monte:[['monte','A pie'],['camino','Camino de Santiago'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic'],['furgo','En furgo']],
  incid:[['incid','Incidencias'],['radares','Radares'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
  gas:[['gas','Gasolineras'],['transp','Recarga eléctrica']],
  comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional'],['patrimonio','Museos']],
@@ -48,7 +48,7 @@ const M6_FAM={
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
  tiempo:['El tiempo','Ahora, radar y satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
- biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, Camino de Santiago, en bici, en moto y de picnic'],
+ biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, Camino de Santiago, en bici, en moto, de picnic y en furgo'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos, cocina y museos'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],

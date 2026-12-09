@@ -143,15 +143,14 @@ const st=document.createElement('style');st.textContent=`
 .voIt .q{font-size:14px;line-height:1.45;margin-top:4px;padding:6px 9px;border-radius:10px;background:rgba(48,63,159,.07)}
 .voIt .a{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.voIt .a button,.voIt .a a{border:1px solid var(--line);background:none;color:var(--acc);border-radius:10px;padding:5px 9px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
 .voTag{display:inline-block;font-size:11.5px;border-radius:8px;padding:1px 6px;margin:3px 4px 0 0;background:rgba(0,0,0,.05)}
-.voTop{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.voTop button{border:1px solid var(--line);background:var(--panel,#fff);color:inherit;border-radius:14px;padding:10px 4px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;line-height:1.25}
-.voTop button span{display:block;font-size:24px;margin-bottom:2px}`;
+`;   /* 9 dic. 2026 (Pedro): Personas, Animales y Medio ambiente, con los botones de siempre (.seg) */
 document.head.appendChild(st);
 
 try{Object.assign(BNI,{'i-manos':'<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27s-10-6.2-10-13a5.5 5.5 0 0 1 10-3.2A5.5 5.5 0 0 1 26 14c0 6.8-10 13-10 13z" fill="currentColor" fill-opacity=".14"/><path d="M11 15h3l2-3 2 6 2-3h2"/></g>'});}catch(e){}
 
 const sec=(window.svSec?svSec:(id,h)=>{const s=document.createElement('section');s.id='t-'+id;s.innerHTML=h;(document.querySelector('.wrap')||document.body).appendChild(s);return s;})('voluntariado',
 `<div class="card"><b>🤝 Voluntariado en Navarra</b><div class="note">Dedica un rato a quien lo necesita: personas, animales o la naturaleza. Elige un tema, toca una entidad y escríbeles o llámales. Todo es gratis y sin compromiso al principio.</div>
- <div class="voTop"><button data-k="mayores"><span>🧓</span>Personas</button><button data-k="animales"><span>🐾</span>Animales</button><button data-k="ambiente"><span>🌳</span>Medio ambiente</button></div>
+ <div class="voTop seg" style="margin-top:8px"><button class="btn" data-k="mayores">Personas</button><button class="btn" data-k="animales">Animales</button><button class="btn" data-k="ambiente">Medio ambiente</button></div>
  <div class="row" style="margin-top:8px"><button class="btn pri" id="voNV">🔎 Buscar acciones abiertas ahora</button></div></div>
 <div class="card"><div class="voChips" id="voT"></div><input id="voQ" class="town" placeholder="🔎 Buscar por pueblo, entidad o tarea (pasear perros, ríos…)" style="width:100%;box-sizing:border-box">
  <div id="voL" style="margin-top:6px"></div></div>
@@ -162,6 +161,7 @@ nuevo('voluntariado','Servicios','🤝 Voluntariado','pueblo','i-manos','b');
 function voRender(){
   $('voT').innerHTML=VO_T.map(([k,l])=>`<button class="${k===VOT?'on':''}" data-k="${k}">${l}</button>`).join('');
   $('voT').querySelectorAll('button').forEach(b=>b.onclick=()=>{VOT=b.dataset.k;voRender();});
+  sec.querySelectorAll('.voTop button').forEach(b=>b.classList.toggle('on',b.dataset.k===VOT));
   const q=nrm(VOQ),tn=Object.fromEntries(VO_T);
   const L=VO_L.filter(x=>(VOT==='todo'||x.c.includes(VOT))&&(!q||nrm([x.n,x.z,x.d,x.q,x.c.map(c=>tn[c]).join(' ')].join(' ')).includes(q)));
   const el=$('voL');

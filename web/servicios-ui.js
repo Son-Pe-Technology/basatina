@@ -281,11 +281,11 @@ const ME_P=[
  ['Laurel','Laurus nobilis','Hojas','Digestivo y para cocinar.','Cultivado y asilvestrado en zonas templadas del norte.','Todo el año','No confundir con el laurel cerezo de los jardines, que es tóxico.']];
 svSec('medic',`<div class="card" style="border-left:4px solid #c62828"><b>⚠️ Antes de nada</b><div class="note">Aquí contamos los <b>usos tradicionales</b> de estas plantas en Navarra. No es un consejo médico ni sustituye al médico o al farmacéutico. Si estás embarazada, das el pecho, es para un niño o tomas medicación, pregunta antes.
   Recoge solo lo que conozcas con total seguridad, lejos de carreteras y campos tratados, corta solo una parte y nunca en espacios protegidos donde esté prohibido.</div></div>
-  <div class="card"><b>🌱 Plantas medicinales de Navarra</b><input class="town" id="meQ" type="search" placeholder="🔎 Buscar (p. ej. tos, digestión, té de roca)" style="width:100%;box-sizing:border-box;margin-top:8px"><div id="meList" style="margin-top:6px"></div></div>
+  <div class="card"><b>🌱 Plantas medicinales de Navarra</b><input class="town bnBusca" id="meQ" type="search" placeholder="🔎 Buscar (p. ej. tos, digestión, té de roca)" style="width:100%;box-sizing:border-box;margin-top:8px"><div id="meList" style="margin-top:6px"></div></div>
   <div class="note">Textos de divulgación redactados para BasatiNA. Sin fotos: para identificarlas, usa «Identificar plantas o aves» o una guía de campo.</div>`);
 function meRender(){const q=SV_N(document.getElementById('meQ').value.trim());
   const L=ME_P.filter(p=>!q||SV_N(p.join(' ')).includes(q));
-  document.getElementById('meList').innerHTML=L.length?L.map(([n,s,pa,u,d,e,o])=>`<details class="st" style="display:block"><summary><b>🌿 ${esc(n)}</b> <i class="note">${esc(s)}</i></summary>
+  document.getElementById('meList').innerHTML=L.length?L.map(([n,s,pa,u,d,e,o])=>`<details class="st" style="display:block"><summary><b>${esc(n)}</b> <i class="note">${esc(s)}</i></summary>
     <div class="s" style="margin-top:6px"><b>Se usa:</b> ${esc(pa)}</div><div class="s"><b>Uso tradicional:</b> ${esc(u)}</div><div class="s"><b>Dónde crece:</b> ${esc(d)}</div><div class="s"><b>Cuándo:</b> ${esc(e)}</div>
     <div class="s" style="color:#c62828"><b>⚠️ Ojo:</b> ${esc(o)}</div><div class="s"><a href="#" data-bio="${esc(s.split(' (')[0])}">🦉 Ver su ficha y dónde se ha visto</a></div></details>`).join(''):'<div class="note">No hay ninguna planta con eso.</div>';
   document.querySelectorAll('#meList [data-bio]').forEach(a=>a.onclick=e=>{e.preventDefault();BIQ=a.dataset.bio;showTab('biodiversidad');});}

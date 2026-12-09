@@ -3806,7 +3806,9 @@ const _showTabEd=showTab;showTab=function(t){_showTabEd(t);if(t==='editor')setTi
    ===================================================================== */
 const PN='https://my-api.plantnet.org/v2/';let IDORG='auto',IDLAST=null;
 const IDORGS=[['auto','🤖 Automático'],['leaf','🍃 Hoja'],['flower','🌸 Flor'],['fruit','🍒 Fruto'],['bark','🪵 Corteza']];
-function idOrgs(){const el=document.getElementById('idOrg');el.innerHTML='<span class="note" style="width:100%">¿Qué sale en la foto?</span>'+IDORGS.map(([k,t])=>`<button class="btn${k===IDORG?' on':''}" data-o="${k}" style="padding:5px 8px;font-size:13px">${t}</button>`).join('');
+function idOrgs(){const el=document.getElementById('idOrg');/* 9 dic. 2026 (Pedro): botones como en el resto de la app */
+  el.classList.add('seg');if(!document.getElementById('idOrgT'))el.insertAdjacentHTML('beforebegin','<div class="note" id="idOrgT" style="margin-top:6px">¿Qué sale en la foto?</div>');
+  el.innerHTML=IDORGS.map(([k,t])=>`<button class="btn${k===IDORG?' on':''}" data-o="${k}">${t}</button>`).join('');
   el.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{IDORG=b.dataset.o;idOrgs();});}
 function postImg(url,b64,field,extra){return new Promise(res=>{if(!window.AndroidNet||!window.AndroidNet.postImage){res({code:-1,body:''});return;}const id='p'+Date.now()+Math.random().toString(36).slice(2);
   window.__netCbs[id]=res;window.AndroidNet.postImage(url,b64,field,extra,id);});}
@@ -4336,6 +4338,8 @@ const agNorm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').to
 const agPueOk=e=>!AGPUE||agNorm((e.pueblo||'')+' '+(e.lugar||'')).includes(agNorm(AGPUE));
 const agIco=c=>(AG_CATS.find(x=>x[0]===c)||AG_CATS[8])[2];
 const agEnDia=(e,d)=>e.f===d||(e.ff&&e.f<=d&&e.ff>=d);
+// 9 dic. 2026 (Pedro): en cada día, lo de ese día y lo que dura una semana o menos; lo que dura más (exposiciones de meses), aparte y plegado
+const agLargo=e=>!!(e.ff&&e.ff!==e.f&&(Date.parse(e.ff)-Date.parse(e.f))/864e5>7);
 async function agRender(){const G=await jsLoad(AG_PATH,AG_DEF),hoy=hoyYmd();if(!AGMES)AGMES=hoy.slice(0,7);if(!AGSEL)AGSEL=hoy;
   const EM=await agMezcla();
   const E=EM.filter(e=>+e.pq!==2&&(!AGCAT||e.cat===AGCAT)&&agPueOk(e));
@@ -4350,12 +4354,13 @@ async function agRender(){const G=await jsLoad(AG_PATH,AG_DEF),hoy=hoyYmd();if(!
   const mt=d1.toLocaleDateString('es-ES',{month:'long',year:'numeric'});document.getElementById('agMes').textContent=mt.charAt(0).toUpperCase()+mt.slice(1);
   let c='<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center">'+['L','M','X','J','V','S','D'].map(x=>`<div class="note"><b>${x}</b></div>`).join('');
   for(let i=0;i<off;i++)c+='<div></div>';
-  for(let d=1;d<=nd;d++){const s=AGMES+'-'+String(d).padStart(2,'0'),n=E.filter(e=>agEnDia(e,s)).length;
+  for(let d=1;d<=nd;d++){const s=AGMES+'-'+String(d).padStart(2,'0'),n=E.filter(e=>!agLargo(e)&&agEnDia(e,s)).length;
     c+=`<button data-d="${s}" style="padding:6px 0;border-radius:9px;border:${s===hoy?'2px solid var(--acc)':'1px solid rgba(127,127,127,.25)'};background:${s===AGSEL?'var(--acc)':'transparent'};color:${s===AGSEL?'#fff':'inherit'};opacity:${s<hoy?.55:1};font:inherit;cursor:pointer">${d}<div style="height:7px;font-size:9px;line-height:7px;color:${s===AGSEL?'#fff':'#8e24aa'}">${n?'●'.repeat(Math.min(n,3)):''}</div></button>`;}
   const cal=document.getElementById('agCal');cal.innerHTML=c+'</div>';cal.querySelectorAll('button[data-d]').forEach(b=>b.onclick=()=>{AGSEL=b.dataset.d;agRender();});
   // eventos del día elegido + próximos
-  const del=E.filter(e=>agEnDia(e,AGSEL)).sort((a,b)=>((a.ff&&a.ff!==a.f)?1:0)-((b.ff&&b.ff!==b.f)?1:0)||(a.h||'99').localeCompare(b.h||'99'));
-  const prox=E.filter(e=>(e.ff||e.f)>=hoy&&!agEnDia(e,AGSEL)).sort((a,b)=>(a.f+(a.h||'')).localeCompare(b.f+(b.h||''))).slice(0,15);
+  const largos=E.filter(e=>agLargo(e)&&agEnDia(e,AGSEL)).sort((a,b)=>a.ff.localeCompare(b.ff));
+  const del=E.filter(e=>!agLargo(e)&&agEnDia(e,AGSEL)).sort((a,b)=>((a.ff&&a.ff!==a.f)?1:0)-((b.ff&&b.ff!==b.f)?1:0)||(a.h||'99').localeCompare(b.h||'99'));
+  const prox=E.filter(e=>(e.ff||e.f)>=hoy&&!agEnDia(e,AGSEL)&&!(agLargo(e)&&e.f<hoy)).sort((a,b)=>(a.f+(a.h||'')).localeCompare(b.f+(b.h||''))).slice(0,15);
   const fila=e=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${agIco(e.cat)} ${esc(e.t)}</b>
     <div class="s">${e.ff&&e.ff!==e.f?'Del '+foFecha(e.f)+' al '+foFecha(e.ff):fLarga(e.f)}${e.h?' · '+esc(e.h)+' h':''}</div>
     <div class="s">📍 ${esc(e.lugar||'')}${e.pueblo?(e.lugar?', ':'')+esc(e.pueblo):''}</div>${e.desc?`<div class="s">${esc(e.desc)}</div>`:''}
@@ -4364,6 +4369,7 @@ async function agRender(){const G=await jsLoad(AG_PATH,AG_DEF),hoy=hoyYmd();if(!
     ${TECH?`<div class="row"><button class="btn" data-mv="${esc(e.id)}">Mover</button><button class="btn" data-ed="${esc(e.id)}">✏️ Editar</button></div><div data-mvc="${esc(e.id)}"></div>`:''}</div></div>`;
   const fies=(typeof abFiestas==='function'?abFiestas(AGSEL):[]).filter(p=>!AGPUE||agNorm(p).includes(agNorm(AGPUE)));
   document.getElementById('agDia').innerHTML=`<b>📅 ${fLarga(AGSEL)}</b>${fies.length?`<div class="note" style="margin:4px 0">🎉 <b>Fiesta local</b> en ${fies.slice(0,25).map(esc).join(', ')}${fies.length>25?' y '+(fies.length-25)+' más':''} <span class="note">(calendario oficial de festivos)</span></div>`:''}${del.length?del.map(fila).join(''):'<div class="note">No tenemos nada apuntado este día.</div>'}
+    ${largos.length?`<details class="agLar" style="margin-top:10px"><summary style="cursor:pointer;font-weight:800">🖼️ Exposiciones y actividades de más de una semana (${largos.length})</summary>${largos.map(fila).join('')}</details>`:''}
     ${prox.length?'<div style="margin-top:12px"><b>Próximamente</b></div>'+prox.map(fila).join(''):''}`;
   document.querySelectorAll('#agDia [data-mv]').forEach(b=>b.onclick=()=>{const ev=EM.find(x=>x.id===b.dataset.mv),c=b.closest('.st').querySelector('[data-mvc]');if(ev&&c)agMover(ev,c,()=>agRender());});
   document.querySelectorAll('#agDia [data-ed]').forEach(b=>b.onclick=()=>{AGED=(G.eventos||[]).find(x=>x.id===b.dataset.ed)||null;agAdmin();document.getElementById('agAdm').scrollIntoView({behavior:'smooth'});});
@@ -4587,7 +4593,7 @@ function coRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getEleme
 let PACERCA=false;
 function paRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getElementById('paMus').innerHTML='<div class="note">❌ No se pudieron cargar los datos.</div>';return;}
   const tit=s=>s.replace(/ (De|Del|La|Las|El|Los|Y|E) /g,m=>m.toLowerCase());
-  const mu=document.getElementById('paMus');mu.innerHTML='<b>🏛️ Museos del Gobierno de Navarra</b>'+A.museos.map(m=>`<details class="st" style="display:block"><summary><b>${esc(tit(m.n))}</b> <span class="note">· ${esc(m.loc)}${abKmT(abKm(m.lat,m.lon))}</span></summary>
+  const mu0=document.getElementById('paMus');if(!document.getElementById('paMusL'))mu0.innerHTML='<b>🏛️ Museos del Gobierno de Navarra</b><div id="paMusL"></div>';const mu=document.getElementById('paMusL');/* 9 dic. 2026: el título fuera de la lista, para que el recuadro se pliegue (ordenar-pantallas.js) */mu.innerHTML=A.museos.map(m=>`<details class="st" style="display:block"><summary><b>${esc(tit(m.n))}</b> <span class="note">· ${esc(m.loc)}${abKmT(abKm(m.lat,m.lon))}</span></summary>
     ${m.des?`<div class="s" style="margin-top:6px">${esc(m.des)}</div>`:''}${m.hor?`<div class="s" style="white-space:pre-line;margin-top:6px"><b>🕒 Horario</b>\n${esc(m.hor)}</div>`:''}${m.pre?`<div class="s" style="white-space:pre-line;margin-top:6px"><b>🎟️ Precio</b>\n${esc(m.pre)}</div>`:''}
     <div class="s">📍 ${esc(m.dir)}, ${esc(m.loc)}</div><div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMaps(m.n+' '+m.dir+' '+m.loc))}">🗺️ Cómo llegar</button>${m.web?`<button class="btn" data-url="${esc(abWeb(m.web))}">🌐 Web</button>`:''}${m.tel?`<button class="btn" data-tel="${esc(m.tel.split('/')[0])}">📞 Llamar</button>`:''}</div></details>`).join('');abBtns(mu);
   const s=document.getElementById('paT');if(!s.dataset.ok){s.dataset.ok=1;
@@ -5142,6 +5148,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="radar-viva.js?v=a98485ee"></script>
 <script src="rios-plus.js?v=c504e5d6"></script>
 <script src="ocio-ui.js?v=d13d84d7"></script>
+<script src="en-furgo.js?v=1"></script>
 <script src="btt-plus.js?v=8f2d7031"></script>
 <script src="juegos.js?v=146763b4"></script>
 <script src="temas.js?v=3f568d36"></script>
@@ -5233,5 +5240,6 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="ruta-trabajo.js?v=fdfbe234"></script>
 <script src="camino-santiago.js?v=70f8ac28"></script>
 <script src="apartados.js?v=c0931904"></script>
+<script src="avisos-cinta.js?v=1"></script>
 </body>
 </html>

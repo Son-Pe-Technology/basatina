@@ -37,6 +37,7 @@ const CF={
  pedalea:['foto-cab2-pedalea.webp','bici de montaña en una pista',S,PR,''],   // 3 dic. 2026 (Pedro)
  moto:['foto-cab2-moto.webp','moto por una carretera entre árboles (foto libre)','','',''],
  picnic:['foto-cab2-picnic.webp','merendero en el hayedo en otoño (foto libre)','','',''],
+ furgo:['foto-cab2-enp.webp','río entre hayedos',S,PR,''],   // 9 dic. 2026: En furgo, de momento con la foto de los espacios naturales
  juegos:['foto-cab2-juegos.webp','fuegos artificiales',S,PR,''],
  sismo:['foto-cab2-sismo.webp','Foz de Lumbier',S,PR,''],
  medic:['foto-cab2-medic2.webp','margarita entre la hierba',S,PR,''],
