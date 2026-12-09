@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "283c3f6becf2",
+   "pub": "2026-12-09T13:05Z",
+   "titulo": "Pamplona presenta la novela francesa de Murail traducida al euskera",
+   "texto": "Marie-Aude Murail llega a las librerías en lengua vasca este jueves con «Aurrez ordua hartuta», versión en euskera de su obra «Sauveur et fils». La presentación pública tendrá lugar a las 19:00 en el salón de actos de la Escuela Oficial de Idiomas de Pamplona, con participación del director municipal de Cultura, Fiestas y Deporte Iñigo Gómez Eguíluz, representantes de EIZIE (Asociación de Traductores Vascos) y del editor Iñigo Satrustegi. También estará presente quien realizó el trabajo de traducción.\n\nLa novelista francesa, ganadora del Premio Hans Christian Andersen 2022 por el conjunto de su obra, presenta aquí el primer volumen de una serie de humor centrada en las situaciones que vive un psicólogo infantil en su consulta. Se trata de una de las sagas más populares de la literatura juvenil francesa. El libro tiene 291 páginas, edición rústica de Txalaparta, y el Ayuntamiento de Pamplona ha comprado cien copias para bibliotecas y promoción local.\n\nLa iniciativa se debe a la beca Minaberri, programa impulsado por EIZIE junto al Ayuntamiento, CEDRO y Txalaparta que busca enriquecer el catálogo de literatura juvenil en euskera con traducciones de obras internacionales de calidad. El nombre rinde homenaje a Marijane Minaberri, escritora y traductora bajonavarra. Cada año se elige una obra significativa y se otorga una dotación de 3.000 euros al traductor o traductora ganador.\n\nEsta es la segunda edición del programa, adjudicada en 2025. La persona elegida realizó un máster en Traducción por la Universidad de Granada y cuenta actualmente con formación en Estudios Vascos e experiencia en traducción y revisión de textos. Contó con el acompañamiento de Xabier Olarra Lizaso como mentor en el proceso de trasposición lingüística.\n\nEn la primera edición (2024) se seleccionó otro texto para traducir al euskera, mientras que en la tercera, anunciada en marzo, se ha premiado una nueva propuesta para trabajar con una obra de un autor suizo. El objetivo del programa es que cada año salga al mercado una novela juvenil traducida, sumando referencias internacionales al acervo literario vasco.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/aurrez-ordua-hartuta-la-novela-juvenil-de-marie-aude-murail-en-euskera-se-presenta-este-jueves-en-pamplona/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/pamplona-presenta-el-libro-aurrez-ordua-hartuta-la-traduccion-euskera-de-la"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e169a03a2be3",
    "pub": "2026-12-09T12:19Z",
    "titulo": "Anna Ferrer Perry galardonada con el Premio Navarra a la Solidaridad",
@@ -882,5 +901,5 @@
    ]
   }
  ],
- "t": "2026-12-09T11:05Z"
+ "t": "2026-12-09T13:05Z"
 }
