@@ -20,8 +20,10 @@ Lo lanza tiempo-pueblos.timer cada 30 minutos.
 import json, os, time, urllib.parse, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-SALIDA = "/datos/radar/publico/pueblos.json"
-REGISTRO = "/datos/radar/registro.log"
+# 9 dic. 2026: lo lanza también el robot de GitHub (.github/workflows/tiempo-casa.yml), que sale a internet con SU
+# conexión y así no gasta del cupo diario de Open‑Meteo de casa. Allí las rutas se cambian con estas variables.
+SALIDA = os.environ.get("BN_SALIDA", "/datos/radar/publico/pueblos.json")
+REGISTRO = os.environ.get("BN_REGISTRO", "/datos/radar/registro.log")
 OM = "https://api.open-meteo.com/v1/forecast"
 TZ = {"timezone": "Europe/Madrid"}
 PETICIONES = {

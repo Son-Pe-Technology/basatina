@@ -146,7 +146,7 @@ function horas(el){const {j}=TW,h=j.hourly,n=new Date(),key=ymd(n)+'T'+String(n.
     const k=g==null?-1:dirI(g),rc=r>=70?'r2':r>=50?'r1':'';
     filas+=`<tr class="${mm>=.1?'ll':''} ${TW.ar&&TW.ar[t]?'ar':''}"><td><b>${String(H).padStart(2,'0')}h</b></td><td style="font-size:18px">${wxIcon(h.weather_code[i],H)}</td><td><b>${Math.round(h.temperature_2m[i])}°</b></td>
       <td class="mm">${mm>=.1?fmtN(mm,1):'—'}${sn>=.1?` <span class="note">(${fmtN(sn,1)} cm)</span>`:''}</td><td>${pp!=null?pp+' %':'—'}</td>
-      <td><span class="tdW">${flecha(g,15)}${k>=0?D8[k]:''} ${Math.round(v)}</span></td><td class="${rc}">${Math.round(r)}</td><td>${h.relative_humidity_2m?h.relative_humidity_2m[i]+' %':'—'}</td></tr>`;}
+      <td><span class="tdW">${flecha(g,15)}${k>=0?D8[k]:''} ${Math.round(v)}</span></td><td class="${rc}">${Math.round(r)}</td><td>${h.relative_humidity_2m&&h.relative_humidity_2m[i]!=null?h.relative_humidity_2m[i]+' %':'—'}</td></tr>`;}
   el.innerHTML=`<b>Hora a hora (próximas 48 horas)</b>
   <div class="note">Lluvia en mm (litros por m²) en cada hora y, si nieva, en cm. Viento y rachas en km/h; la flecha marca hacia dónde sopla. Rachas de 50 o más en naranja y de 70 o más en rojo.</div>${Object.keys(TW.ar||{}).length?`<div class="note" style="margin-top:4px"><span style="display:inline-block;width:4px;height:12px;background:#3d7031;vertical-align:middle;margin-right:5px"></span><span>Las horas con raya verde vienen del modelo AROME de Météo‑France (1,5 km), el más fino para el viento y la lluvia en el monte.</span></div>`:''}
   <div class="tdTab"><table><thead><tr><th>Hora</th><th>Cielo</th><th>Temp.</th><th>Lluvia</th><th>Prob.</th><th>Viento</th><th>Rachas</th><th>Humedad</th></tr></thead><tbody>${filas}</tbody></table></div>`;}

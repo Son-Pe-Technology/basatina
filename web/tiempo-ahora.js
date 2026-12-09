@@ -65,7 +65,7 @@ function taNow(){if(typeof TW==='undefined'||!TW)return;const {j,town}=TW,c=j.cu
     ${tarjeta('paraguas','Lluvia hoy',pr!=null?pr+' %':'—',barra(pr||0,'#1e88e5'),`${fmtN(fell,1)} mm <span>caídos</span> · ${fmtN(rest,1)} mm <span>más</span>`)}
     ${tarjeta('reloj','Próximas 3 horas',p3!=null?p3+' %':'—',barra(p3||0,'#1e88e5'),'<span>probabilidad de lluvia</span>')}
     ${tarjeta('termo','Sensación',sen+'°',barra((sen+10)/50*100,'#ff9800'),dif>0?`${dif}° <span>menos que el aire</span>`:dif<0?`${-dif}° <span>más que el aire</span>`:'<span>igual que el aire</span>')}
-    ${tarjeta('humedad','Humedad',hum+' %',barra(hum,'#26a69a'))}
+    ${tarjeta('humedad','Humedad',hum==null?'—':hum+' %',hum==null?'':barra(hum,'#26a69a'))}
    </div>`;}
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{taNow();}catch(e){}return r;};
 

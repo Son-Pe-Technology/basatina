@@ -12,10 +12,15 @@ let J=null,JT=0,PIDE=null;
 async function archivo(){
   if(J&&Date.now()-JT<10*60e3)return J;
   if(PIDE)return PIDE;
-  PIDE=(async()=>{let base='';
+  PIDE=(async()=>{
+    // 9 dic. 2026: primero el que prepara GitHub (.github/workflows/tiempo-casa.yml; no necesita llave y no gasta el
+    // cupo de casa); si no llega o es viejo, el del HP como antes
+    const vale=j=>j&&j.t&&j.P&&Date.now()/1000-j.gen<4*3600;
+    try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-casa/tiempo3d.json?t='+Math.floor(Date.now()/600000));if(r.ok){const j=await r.json();if(vale(j)){J=j;JT=Date.now();return J;}}}catch(e){}
+    let base='';
     try{base=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){}
-    if(!base)return null;
-    try{const r=await fetch(base+'/radar/tiempo3d.json?t='+Math.floor(Date.now()/600000));if(r.ok){const j=await r.json();if(j&&j.t&&j.P){J=j;JT=Date.now();}}}catch(e){}
+    if(!base)return J;
+    try{const r=await fetch(base+'/radar/tiempo3d.json?t='+Math.floor(Date.now()/600000));if(r.ok){const j=await r.json();if(j&&j.t&&j.P&&(!J||j.gen>J.gen)){J=j;JT=Date.now();}}}catch(e){}
     return J;})();
   try{return await PIDE;}finally{PIDE=null;}}
 
