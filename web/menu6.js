@@ -55,7 +55,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
  cultura:['Agenda','Cultura, cine, deporte y peques'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
- buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};
+ buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],enviar:['Envía tu foto','Solo administradores'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};
 /* 👤 Lo mío */
 const M6_MIO=[['Tu cuenta',['cuenta','diario','sitios','misdep','mivias']],['Ajustes',['ajustes','about']]];
 /* fuera del menú (las pantallas siguen existiendo) */
@@ -179,7 +179,9 @@ function pintaJuegos(){const g=$('m6Jg');if(!g)return;
 
 /* ---------- iconos (23 nov. 2026: Pedro quiere iconos en vez de fotos en el menú) ---------- */
 const M6_ICO={'g:Noticias':['i-news','b','book-open-text'],'g:Tiempo y ríos':['i-tiempo','b','cloud-sun'],'g:Naturaleza y salidas':['i-hoja','g','tree'],
- 'g:Moverse':['i-carretera','r','car'],'g:Vivir en Navarra':['i-casa','g','buildings'],'g:Ocio':['i-agenda','r','calendar'],'g:Localidades':['i-pin','g','map-pin'],'g:Cuadrilla BasatiNA':['i-manos','b','users-three'],juegos:['i-juego','b','game-controller'],super:['i-cesta','r','basket'],lomio:['i-ajustes','b','user']};
+ 'g:Moverse':['i-carretera','r','car'],'g:Vivir en Navarra':['i-casa','g','buildings'],'g:Ocio':['i-agenda','r','calendar'],'g:Localidades':['i-pin','g','map-pin'],'g:Cuadrilla BasatiNA':['i-manos','b','users-three'],juegos:['i-juego','b','game-controller'],super:['i-cesta','r','basket'],lomio:['i-ajustes','b','user'],
+ /* 9 dic. 2026 (Sonia): estas no tenían icono y salían con otra letra y sin subtítulo (noticias-hoy.js lo intentaba con window.ICK, que no existe) */
+ titulares:['i-news','b','book-open-text'],reyno:['i-museo','r','buildings'],voces:['i-chat','r','chat-circle-text'],antes:['i-camara','r','clock-counter-clockwise']};
 try{Object.entries(M6_ICO).forEach(([k,[n,f,ic]])=>{BNK[k]=n;BNF[k]=f;if(!ICK[k])ICK[k]=ic;if(!ICC[k])ICC[k]={g:'#2e7d32',b:'#1565c0',r:'#e53935'}[f];});}catch(e){}
 function iconos(){try{applyIcons((CFG.iconos||'pro')==='pro');}catch(e){}}
 /* línea corta debajo del nombre de cada apartado */
