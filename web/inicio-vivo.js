@@ -157,9 +157,8 @@ const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
 const MAX_SUC=2,MAX_CAT=3;
 function lista(){
   const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub));
-  // 8 dic. 2026 (Pedro): la primera, la más importante = la que cuentan más medios (3 o más), y que no sea un Suceso
-  {const nf=x=>(x.fuentes||[]).length,d=ia.filter(x=>x.cat!=='Sucesos'&&nf(x)>=3).sort((a,b)=>nf(b)-nf(a)||String(b.pub).localeCompare(String(a.pub)))[0];
-   if(d){ia.splice(ia.indexOf(d),1);ia.unshift(d);d.dest=true;}}
+  // (8 dic. 2026: la primera era la que contaban más medios; el 9 dic. Pedro prefiere el orden de salida, ver abajo)
+  ia.sort((a,b)=>Date.parse(b.pub)-Date.parse(a.pub));
   const L=[],n={},cabe=c=>(n[c]||0)<(c==='Sucesos'?MAX_SUC:MAX_CAT),mete=x=>{L.push(x);n[x.cat]=(n[x.cat]||0)+1;};
   ia.forEach(x=>{if(L.length<N_MAX&&cabe(x.cat))mete(x);});
   const usadas=new Set(),vistas=L.map(x=>pal(x.titulo));
@@ -170,11 +169,13 @@ function lista(){
     const w=pal(y.t);if(vistas.some(v=>igual(v,w)))continue;
     vistas.push(w);usadas.add(y.u);
     mete({id:'m:'+y.u,titulo:y.t,cat:c,pub:y.d,fuente:y.f,url:y.u,med:true});}
-  // los Sucesos, separados y nunca el primero (la grande al abrir): en el 3.º y el 6.º puesto
-  const S=L.filter(x=>x.cat==='Sucesos'),R=L.filter(x=>x.cat!=='Sucesos');
-  if(!R.length)return L;
-  S.forEach((x,i)=>R.splice(Math.min(R.length,2+i*3),0,x));
-  return R;}
+  /* 9 dic. 2026 (Pedro): por orden de salida. La más nueva arriba del todo y las demás van bajando; la última de la
+     lista es la que más rato lleva publicada (y al día siguiente desaparece). Las de BasatiNA y los titulares de los
+     medios se mezclan por su hora. Única excepción, de antes (Sonia y Pedro): un Suceso nunca va el primero, el de la
+     foto grande; si el más nuevo es un Suceso, va el segundo. */
+  L.sort((a,b)=>(Date.parse(b.pub)||0)-(Date.parse(a.pub)||0));
+  if(L.length>1&&L[0].cat==='Sucesos'){const k=L.findIndex(x=>x.cat!=='Sucesos');if(k>0){const [x]=L.splice(k,1);L.unshift(x);}}
+  return L;}
 function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if(!now)return null;
   let el=$('inNw');if(!el){el=document.createElement('section');el.id='inNw';}
   const rz=$('rzTk'),hy=$('iaHoy'),tras=rz&&rz.parentNode===now?rz:hy&&hy.parentNode===now?hy:null;
