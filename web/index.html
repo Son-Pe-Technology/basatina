@@ -1814,11 +1814,15 @@ const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const DOW=LANG==='eu'?EU_DOW:['dom','lun','mar','mié','jue','vie','sáb'],MES=LANG==='eu'?EU_MES:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 function wDesc(c){if(c==null)return'';if(c===0)return'Despejado';if(c<=2)return'Poco nuboso';if(c===3)return'Cubierto';if(c===45||c===48)return'Niebla';
   if(c>=95)return'Tormenta';if(c>=85)return'Chubascos de nieve';if(c>=80)return'Chubascos';if(c>=71)return'Nieve';if(c>=61)return'Lluvia';if(c>=51)return'Llovizna';return'';}
+// 9 dic. 2026 (Sonia): el pueblo del tiempo se perdía al cerrar la app. «town» no estaba en la copia nativa (BN_COPIA)
+// y la copia se recuperaba DESPUÉS de leer el pueblo: ahora se recupera aquí, antes, y se guarda también el nombre (townN)
+try{const N=window.AndroidNet;if(N&&typeof N.getPref==='function')['town','townN','townExtra'].forEach(k=>{if(localStorage.getItem(k)==null){const v=N.getPref(k);if(v)localStorage.setItem(k,v);}});}catch(e){}
 let TOWN=0;try{TOWN=+(localStorage.getItem('town')||0)||0;}catch(e){}
 // 30 nov. 2026: cualquier pueblo de Navarra (tiempo-detalle.js). El elegido fuera de la lista va en un hueco extra al final de TOWNS
 const TOWNS_BASE=TOWNS.length;try{const x=JSON.parse(localStorage.getItem('townExtra')||'null');if(x&&x[0]&&isFinite(x[1])&&isFinite(x[2]))TOWNS.push(x[3]!=null?[String(x[0]),+x[1],+x[2],String(x[3])]:[String(x[0]),+x[1],+x[2]]);}catch(e){}if(!TOWNS[TOWN])TOWN=0;
+try{const n=localStorage.getItem('townN');if(n&&TOWNS[TOWN]&&TOWNS[TOWN][0]!==n){const j=TOWNS.findIndex(t=>t[0]===n);if(j>=0)TOWN=j;}}catch(e){}   // por si cambia el orden de la lista
 function fillTowns(sel){sel.innerHTML=TOWNS.map((t,i)=>`<option value="${i}">${t[0]}</option>`).join('');sel.value=TOWN;}
-function setTown(i){TOWN=+i;try{localStorage.setItem('town',TOWN);}catch(e){}document.getElementById('tTown').value=TOWN;document.getElementById('cTown').value=TOWN;
+function setTown(i){TOWN=+i;try{localStorage.setItem('town',TOWN);localStorage.setItem('townN',TOWNS[TOWN]?TOWNS[TOWN][0]:'');const N=window.AndroidNet;if(N&&typeof N.setPref==='function'){N.setPref('town',String(TOWN));N.setPref('townN',TOWNS[TOWN]?TOWNS[TOWN][0]:'');const x=localStorage.getItem('townExtra');if(x)N.setPref('townExtra',x);}}catch(e){}document.getElementById('tTown').value=TOWN;document.getElementById('cTown').value=TOWN;
   try{if(typeof isBna==='function'&&isBna()){PVD=null;pvLoad();}}catch(e){}}   // el tiempo del inicio sigue al pueblo elegido
 
 /* ---------- 🌦️ El tiempo ---------- */
@@ -2115,7 +2119,7 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 // ---------- ajustes ----------
 // 6 dic. 2026: copia de seguridad de los ajustes en la parte nativa (AndroidNet.getPref/setPref, app 6.3).
 // Si al actualizar se ha perdido la memoria del WebView, se recupera de la copia antes de leer nada.
-const BN_COPIA=['cfg','townExtra','bnaAitona','bnaSiUso','bnaFondoRuta','rdFondo2','bnaGpsSat','npCat'];
+const BN_COPIA=['cfg','town','townN','townExtra','bnaAitona','bnaSiUso','bnaFondoRuta','rdFondo2','bnaGpsSat','npCat'];
 (function(){try{const N=window.AndroidNet;if(!N||typeof N.getPref!=='function')return;
   BN_COPIA.forEach(k=>{if(localStorage.getItem(k)==null){const v=N.getPref(k);if(v)localStorage.setItem(k,v);}});
   const copia=()=>{try{BN_COPIA.forEach(k=>{const v=localStorage.getItem(k);if(v!=null)N.setPref(k,v);});}catch(e){}};
@@ -5187,7 +5191,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="inicio-vivo.js?v=c51188d9"></script>
 <script src="noticias-pestanas.js?v=3c3a0d28"></script>
 <script src="noticias-hoy.js?v=dc1449b6"></script>
-<script src="cultura-arte.js?v=18b4bb2d"></script>
+<script src="cultura-arte.js?v=dc505229"></script>
 <script src="menu6.js?v=eb36d0a1"></script>
 <script src="cuadrilla.js?v=e1a9d1fe"></script>
 <script src="superadmin.js?v=34a9857f"></script>

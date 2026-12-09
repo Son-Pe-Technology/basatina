@@ -113,6 +113,19 @@ function imgIcono(k){return new Promise(ok=>{const s=2,R=17,c=document.createEle
   const im=new Image();im.onload=()=>{x.drawImage(im,R+2-10,R+2-10,20,20);ok(x.getImageData(0,0,c.width,c.height));};
   im.onerror=()=>ok(x.getImageData(0,0,c.width,c.height));
   im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${GK[k][4]}</g></svg>`);});}
+/* 9 dic. 2026 (Sonia): nombres de los pueblos al acercarse, para situarse. Se dibujan como imagen (letra blanca con borde
+   oscuro, que se lee sobre la foto aérea) cuando el mapa los pide; si dos se pisan, sale solo uno. */
+function imgNombre(n){const s=2,f='800 13.5px system-ui,sans-serif',c=document.createElement('canvas'),x0=c.getContext('2d');x0.font=f;
+  const w=Math.ceil(x0.measureText(n).width)+10,h=20;c.width=w*s;c.height=h*s;const x=c.getContext('2d');x.scale(s,s);x.font=f;x.textAlign='center';x.textBaseline='middle';
+  x.lineJoin='round';x.lineWidth=4;x.strokeStyle='rgba(20,28,20,.85)';x.strokeText(n,w/2,h/2+.5);x.fillStyle='#fff';x.fillText(n,w/2,h/2+.5);
+  return x.getImageData(0,0,c.width,c.height);}
+function cortoN(n){return String(n||'').split(' / ')[0].trim();}   // «Abárzuza / Abartzuza» → «Abárzuza» (más limpio en el mapa)
+async function pueblos(m){try{if(!window.PUEBLOS)await carga('pueblos.js');const P=window.PUEBLOS&&PUEBLOS.pueblos;if(!P)return;
+  // los municipios (cabeceras) primero, para que ganen cuando no caben todos
+  // (cuanta más gente, antes): la cabecera de cada municipio lleva sus habitantes; los concejos, al final
+  const M=PUEBLOS.municipios||{};
+  m.getSource('pueb').setData({type:'FeatureCollection',features:P.filter(p=>p.pt&&p.n).map(p=>{const mu=M[p.m],cab=mu&&mu.n===p.n;
+    return {type:'Feature',properties:{n:cortoN(p.n),o:cab?-(mu.hab||1):0},geometry:{type:'Point',coordinates:[p.pt[1],p.pt[0]]}};})});}catch(e){}}
 function imgGrupo(t){const s=2,n=+String(t).replace(/\D/g,'')||0,R=n>=1000?22:n>=100?19:n>=10?16:14,c=document.createElement('canvas');c.width=c.height=(R*2+6)*s;const x=c.getContext('2d');x.scale(s,s);
   x.beginPath();x.arc(R+3,R+3,R+2,0,7);x.fillStyle='rgba(61,112,49,.28)';x.fill();
   x.beginPath();x.arc(R+3,R+3,R-1,0,7);x.fillStyle='#3d7031';x.fill();x.lineWidth=2;x.strokeStyle='#fff';x.stroke();
@@ -125,23 +138,26 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
   let m;try{m=new maplibregl.Map({container:W,attributionControl:{compact:true},dragRotate:false,pitchWithRotate:false,maxZoom:18,minZoom:6,
     bounds:[[-2.5,41.9],[-0.72,43.32]],fitBoundsOptions:{padding:10},
     style:{version:8,sources:{pnoa:{type:'raster',tiles:[ign+'/wmts/pnoa-ma'+PNOA_Q],tileSize:256,maxzoom:19,attribution:'Foto aérea © IGN (PNOA)'},
-        pts:{type:'geojson',data:{type:'FeatureCollection',features:[]},cluster:true,clusterMaxZoom:11,clusterRadius:42}},
+        pts:{type:'geojson',data:{type:'FeatureCollection',features:[]},cluster:true,clusterMaxZoom:11,clusterRadius:42},
+        pueb:{type:'geojson',data:{type:'FeatureCollection',features:[]}}},
       layers:[{id:'pnoa',type:'raster',source:'pnoa',paint:{'raster-saturation':-.25,'raster-brightness-max':.92}},
-        {id:'grupos',type:'symbol',source:'pts',filter:['has','point_count'],layout:{'icon-image':['concat','n:',['get','point_count_abbreviated']],'icon-allow-overlap':true,'icon-size':.5}},
+        {id:'grupos',type:'symbol',source:'pts',filter:['has','point_count'],layout:{'icon-image':['concat','n:',['get','point_count_abbreviated']],'icon-allow-overlap':true,'icon-ignore-placement':true,'icon-size':.5}},
         {id:'sel',type:'circle',source:'pts',filter:['==',['get','id'],-1],paint:{'circle-radius':21,'circle-color':'rgba(255,214,0,.55)','circle-stroke-color':'#ffd600','circle-stroke-width':2}},
-        {id:'sitios',type:'symbol',source:'pts',filter:['!',['has','point_count']],layout:{'icon-image':['concat','g:',['get','ic']],'icon-allow-overlap':true,'icon-size':.5}}]}});}
+        {id:'sitios',type:'symbol',source:'pts',filter:['!',['has','point_count']],layout:{'icon-image':['concat','g:',['get','ic']],'icon-allow-overlap':true,'icon-ignore-placement':true,'icon-size':.5}},
+        // nombres de los pueblos ENCIMA de los iconos (si no, en los cascos urbanos, llenos de iconos, no salían)
+        {id:'nombres',type:'symbol',source:'pueb',minzoom:9.5,layout:{'icon-image':['concat','t:',['get','n']],'icon-anchor':'bottom','icon-offset':[0,-6],'icon-allow-overlap':false,'icon-padding':6,'symbol-sort-key':['get','o']}}]}});}
   catch(e){W.innerHTML='<div class="note" style="padding:14px">No se pudo abrir el mapa. Abajo tienes la lista.</div>';return null;}
   m.touchZoomRotate.disableRotation();
   // los números de los círculos se dibujan cuando el mapa los pide (no hace falta letra del servidor)
-  m.on('styleimagemissing',e=>{const id=e.id;if(id.startsWith('n:')&&!m.hasImage(id))m.addImage(id,imgGrupo(id.slice(2)),{pixelRatio:2});});
+  m.on('styleimagemissing',e=>{const id=e.id;if(m.hasImage(id))return;if(id.startsWith('n:'))m.addImage(id,imgGrupo(id.slice(2)),{pixelRatio:2});else if(id.startsWith('t:'))m.addImage(id,imgNombre(id.slice(2)),{pixelRatio:2});});
   for(const g of G){const d=await imgIcono(g[0]);if(!m.hasImage('g:'+g[0]))m.addImage('g:'+g[0],d,{pixelRatio:2});}
   /* 9 dic. 2026 (Sonia): solo foto aérea, un poco apagada para que destaquen los iconos (el mapa con textos y colores quedaba muy cargado) */
   m.on('click','grupos',async e=>{const f=e.features[0];try{const z=await m.getSource('pts').getClusterExpansionZoom(f.properties.cluster_id);m.easeTo({center:f.geometry.coordinates,zoom:Math.min(z+.3,16)});}catch(x){m.easeTo({center:f.geometry.coordinates,zoom:m.getZoom()+2});}});
   m.on('click','sitios',e=>{const f=e.features[0];ficha(D[f.properties.id],false);});
   ['grupos','sitios'].forEach(l=>{m.on('mouseenter',l,()=>m.getCanvas().style.cursor='pointer');m.on('mouseleave',l,()=>m.getCanvas().style.cursor='');});
   m.on('moveend',()=>lista());
-  await new Promise(ok=>m.loaded()?ok():m.once('load',ok));
-  MAP=m;return m;}
+  await new Promise(ok=>m.loaded()?ok():m.once('load',ok));pueblos(m);
+  MAP=m;window.bnArteMapa=m;return m;}
 
 function pinta(){if(!D)return;const L=visibles();
   if(MAP){const s=MAP.getSource('pts');if(s)s.setData({type:'FeatureCollection',features:L.map(o=>({type:'Feature',properties:{id:o.id,ic:icoDe(o)},geometry:{type:'Point',coordinates:[o.lo,o.la]}}))});}
