@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "a6d21b708a35",
+   "pub": "2026-12-09T17:05Z",
+   "titulo": "Atropellada una mujer en Pamplona",
+   "texto": "Una mujer resultó herida este miércoles al ser embestida por un vehículo en Pamplona. Fue trasladada al Hospital Universitario de Navarra para recibir atención médica.\n\nLa herida presenta un traumatismo en una extremidad inferior, según informaron los sanitarios que acudieron al lugar. Su estado ha sido calificado como de pronóstico reservado por los médicos.\n\nLa Policía Municipal de Pamplona y una ambulancia de soporte vital avanzado se desplazaron hasta la zona tras recibir el aviso. El personal sanitario prestó los primeros auxilios en el sitio antes de proceder al traslado hospitalario.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/herida-joven-18-anos-atropellada-vehiculo-pamplona-845269-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-milagrosa-arrosadia/una-joven-de-18-anos-trasladada-al-hun-tras-sufrir-un-atropello-en-la-calle-arrosadia-de-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "bb587a724c29",
    "pub": "2026-12-09T15:20Z",
    "titulo": "Napike premia a Salvemos el Beti Jai por tres décadas defendiendo el frontón",
@@ -997,5 +1016,5 @@
    ]
   }
  ],
- "t": "2026-12-09T15:05Z"
+ "t": "2026-12-09T17:05Z"
 }
