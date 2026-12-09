@@ -63,6 +63,7 @@ const st=document.createElement('style');st.textContent=`
 #t-arte .arOp.arTodo b{color:#3d7031}#t-arte .arListo{display:block;width:calc(100% - 20px);margin:8px 10px 10px}
 #t-arte .arFila{display:flex;gap:8px;margin-top:10px}#t-arte .arFila .town{flex:1;min-width:0;margin:0}#t-arte .arFila .btn{flex:none;white-space:nowrap}
 #t-arte .arMapa{position:relative;height:58vh;min-height:320px;margin:0 6px 10px;border-radius:18px;overflow:hidden;background:#dfe6dc}
+#t-arte .arMapa.arFijo .maplibregl-canvas-container,#t-arte .arMapa.arFijo canvas{touch-action:pan-y!important}
 #t-arte .arMapa canvas{background:transparent!important;border-radius:0!important;width:100%}#t-arte .arMapa .maplibregl-canvas{outline:none}
 #t-arte .arFicha .arFoto{width:100%;max-height:240px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px;background:#eef1ec}
 #t-arte .arFicha h3{margin:0;font-size:18px;line-height:1.25}
@@ -158,6 +159,19 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
         {id:'nombres',type:'symbol',source:'pueb',minzoom:9.5,layout:{'icon-image':['concat','t:',['get','n']],'icon-anchor':'bottom','icon-offset':[0,-6],'icon-allow-overlap':false,'icon-padding':6,'symbol-sort-key':['get','o']}}]}});}
   catch(e){W.innerHTML='<div class="note" style="padding:14px">No se pudo abrir el mapa. Abajo tienes la lista.</div>';return null;}
   m.touchZoomRotate.disableRotation();
+  /* 9 dic. 2026 (Pedrito): con Navarra entera a la vista, el mapa queda FIJO (un dedo mueve la pantalla, no el mapa),
+     pero se puede ampliar (dos dedos, doble toque o tocando un círculo). Ya ampliado, se arrastra; al volver a
+     alejarlo del todo, se recoloca y vuelve a quedar fijo. */
+  const NAVB=[[-2.5,41.9],[-0.72,43.32]];let Z0=m.getZoom();
+  const fijo=()=>{const dentro=m.getZoom()>Z0+.35;if(dentro){if(!m.dragPan.isEnabled())m.dragPan.enable();}
+    else{if(m.dragPan.isEnabled())m.dragPan.disable();}
+    W.classList.toggle('arFijo',!dentro);};
+  m.once('load',()=>{Z0=m.getZoom();fijo();});
+  let recoloca=false;
+  m.on('zoomend',()=>{fijo();if(recoloca||m.getZoom()>Z0+.35)return;const c=m.getCenter();if(Math.abs(m.getZoom()-Z0)<.05&&Math.abs(c.lng+1.61)<.05&&Math.abs(c.lat-42.61)<.05)return;
+    recoloca=true;m.fitBounds(NAVB,{padding:10,duration:300},{arRecol:true});});
+  m.on('moveend',e=>{if(e&&e.arRecol){recoloca=false;Z0=m.getZoom();fijo();}});
+  fijo();
   // los números de los círculos se dibujan cuando el mapa los pide (no hace falta letra del servidor)
   m.on('styleimagemissing',e=>{const id=e.id;if(m.hasImage(id))return;if(id.startsWith('n:'))m.addImage(id,imgGrupo(id.slice(2)),{pixelRatio:2});else if(id.startsWith('t:'))m.addImage(id,imgNombre(id.slice(2)),{pixelRatio:2});});
   for(const g of G){const d=await imgIcono(g[0]);if(!m.hasImage('g:'+g[0]))m.addImage('g:'+g[0],d,{pixelRatio:2});}
