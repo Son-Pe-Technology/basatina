@@ -42,11 +42,13 @@ const st=document.createElement('style');st.textContent=`
 /* ---------- 1 · Últimas noticias ---------- */
 #inNw{display:block;margin:4px 0 6px}
 #inNw .inH{display:flex;align-items:center;gap:8px;margin:6px 2px 8px}
-#inNw .inH b{font-size:17px;font-weight:900;line-height:1.1;color:#1d1d1d}
-#inNw .inH small{font-size:12.5px;color:#5b6660;font-weight:700}
+#inNw .inH b{font-size:19px;font-weight:900;line-height:1.1;color:#1d1d1d;white-space:nowrap}
+#inNw .inH .inHt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}   /* 9 dic. 2026: el título en una línea y «Redacción BasatiNA» debajo */
+#inNw .inH .inNA{color:#d9481c}
+#inNw .inH small{font-size:12.5px;color:#5b6660;font-weight:700;white-space:nowrap}
 #inNw .inPulso{position:relative;flex:none;width:10px;height:10px;border-radius:50%;background:#e53935}
 #inNw .inPulso:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #e53935;animation:inPul 1.8s ease-out infinite}
-#inNw .inTodas{margin-left:auto;border:1.5px solid #2e6b2a;background:#fff;color:#2e6b2a;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+#inNw .inTodas{margin-left:auto;flex:none;white-space:nowrap;border:1.5px solid #2e6b2a;background:#fff;color:#2e6b2a;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
 #inNw .inL{position:relative;display:block;border-radius:20px;overflow:hidden;cursor:pointer;background:#fff;
   box-shadow:0 6px 20px -6px rgba(29,45,35,.28);border:1px solid rgba(29,45,35,.06);animation:inIn .55s cubic-bezier(.2,.8,.2,1)}
 #inNw .inF{position:relative;height:168px;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
@@ -196,7 +198,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista();
     el.querySelector('.inL').outerHTML=grande(x,L.length);
   }else{
     el.dataset.sig=sig;
-    el.innerHTML=`<div class="inH"><span class="inPulso"></span><b><span>Últimas noticias</span></b><small><span>de BasatiNA</span></small><button class="inTodas"><span>Ver todas${(()=>{const h=new Date().toDateString(),n=((D||{}).items||[]).filter(y=>y&&y.pub&&new Date(y.pub).toDateString()===h).length+((M||{}).items||[]).filter(y=>y&&y.d&&new Date(y.d).toDateString()===h).length;return n?' · '+n+' hoy':'';})()}</span> ›</button></div>
+    el.innerHTML=`<div class="inH"><span class="inPulso"></span><span class="inHt"><b><span>Últimas noticias</span></b><small><span>Redacción</span> Basati<span class="inNA">NA</span></small></span><button class="inTodas"><span>Ver todas${(()=>{const h=new Date().toDateString(),n=((D||{}).items||[]).filter(y=>y&&y.pub&&new Date(y.pub).toDateString()===h).length+((M||{}).items||[]).filter(y=>y&&y.d&&new Date(y.d).toDateString()===h).length;return n?' · '+n+' hoy':'';})()}</span></button></div>
    ${grande(x,L.length)}
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">

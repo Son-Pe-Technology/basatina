@@ -151,8 +151,16 @@ async function rfHoyDraw(){const el=$('rfCard');if(!el||typeof jsLoad!=='functio
   const band='<div class="vvBand"><div class="rfK">Refrán del día</div><span class="vvCom">“</span><span class="vvCom c2">”</span></div>';
   el.classList.add('viv');
   if(!L.length){el.innerHTML=`${band}<div class="rfX"><div class="rfT">${pal('¿Qué se dice en tu pueblo? Manda tu refrán y saldrá aquí para toda Navarra.')}</div></div>${env}`;}
-  else{const d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),r=L[(n*5)%L.length];
-    el.innerHTML=`${band}<div class="rfX"><div class="rfT">${pal('«'+r.t+'»')}</div><div class="rfM"><span class="vvPin"></span>${E(r.p||'Navarra')} · <span>lo mandó la cuadrilla</span></div></div>${env}`;}
+  else{/* 9 dic. 2026 (Pedro): cada refrán nuevo se queda 24 horas en el Inicio desde que llega («creado»); si en esas
+       24 horas hay varios, van pasando uno tras otro cada 4 segundos. Si no hay ninguno nuevo, el del día de siempre
+       (el mismo para todos, cambia a medianoche). */
+    const nuevos=L.filter(r=>r.creado&&Date.now()-r.creado<864e5).sort((a,b)=>b.creado-a.creado);
+    const d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),R=nuevos.length?nuevos:[L[(n*5)%L.length]];
+    const uno=r=>`<div class="rfT">${pal('«'+r.t+'»')}</div><div class="rfM"><span class="vvPin"></span>${E(r.p||'Navarra')} · <span>lo mandó la cuadrilla</span>${R.length>1?` · ${R.indexOf(r)+1}/${R.length}`:''}</div>`;
+    el.innerHTML=`${band}<div class="rfX">${uno(R[0])}</div>${env}`;
+    clearInterval(window.RF_ROTA);
+    if(R.length>1){let i=0;window.RF_ROTA=setInterval(()=>{const x=el.querySelector('.rfX');if(!x||!el.isConnected){clearInterval(window.RF_ROTA);return;}
+      if(document.hidden)return;i=(i+1)%R.length;x.innerHTML=uno(R[i]);},4000);}}
   el.onclick=()=>showTab('refranes');}
 
 /* tarjetas del Inicio: palabra del día + titulares */

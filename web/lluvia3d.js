@@ -325,7 +325,9 @@ function capaRelleno(id,color){let pr,bu,aP,uC;
 function botonTiempo(){const a=$('tdAhora');if(!a||a.querySelector('.l3T'))return;const b=document.createElement('button');b.className='btn pri l3T';b.type='button';
   b.style.cssText='margin-top:8px;width:100%';b.textContent='Ver el tiempo en 3D donde estás';
   b.onclick=()=>{const t=TOWNS[TOWN];abrir(t?[t[2],t[1]]:null,null,true);};a.appendChild(b);}
-if(typeof tiempoRender==='function'){const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{botonTiempo();}catch(e){}return r;};}
+// 9 dic. 2026 (Pedro): el botón suelto de la pantalla del Viento se quita; ahora se entra desde la foto de «Ahora»
+// (botón «Ver en 3D» de tiempo-ahora.js), que llama a esto
+window.bnTiempo3D=()=>{const t=TOWNS[TOWN];abrir(t?[t[2],t[1]]:null,null,true);};
 const _at=window.basatinaAtras;if(typeof _at==='function')window.basatinaAtras=function(){if(V){V.cerrar();return true;}return _at.apply(this,arguments);};
 const _st=showTab;showTab=function(){if(V)V.cerrar();return _st.apply(this,arguments);};
 })();

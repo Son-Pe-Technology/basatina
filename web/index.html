@@ -304,7 +304,7 @@ body{padding-bottom:58px}
 
 /* ===== «Navarra viva» (nov. 2026): paisaje vivo en el inicio + acabado moderno ===== */
 #pvBox{display:none}
-body.bna #pvBox{display:block;position:relative;height:270px;border-radius:28px;overflow:hidden;margin:2px 0 14px;cursor:pointer;color:#fff;isolation:isolate;
+body.bna #pvBox{display:block;position:relative;height:215px;border-radius:28px;overflow:hidden;margin:2px 0 14px;cursor:pointer;color:#fff;isolation:isolate;
   box-shadow:0 18px 40px -12px rgba(13,60,90,.45),0 2px 6px rgba(0,0,0,.08);transform:translateZ(0)}
 #pvBox .pvSky{position:absolute;inset:0;transition:background 1.5s}
 #pvBox .pvSun{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;transition:all 1.5s;z-index:1}
@@ -674,6 +674,7 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
   <div id="mtLeg" style="position:absolute;left:8px;bottom:8px;right:60px;font-size:12.5px;line-height:1.5;color:#1d2b36;background:rgba(255,255,255,.94);border:1px solid rgba(0,0,0,.15);box-shadow:0 2px 8px rgba(0,0,0,.25);border-radius:8px;padding:5px 9px;display:none"></div>
 </div>
 <div class="note" id="mtInfo">Toca un pueblo para ver su previsión.</div>
+<button class="btn pri" id="mtTodo" type="button" onclick="showTab('tiempo')" style="width:100%;margin-top:10px;padding:12px;font-size:16px">🌦️ Ver la previsión completa</button>
 </div>
 <div id="bnaHome" style="margin-top:12px"></div>
 <div id="seHome" style="margin-top:12px"><b style="display:block;font-size:17px;margin:4px 4px 8px">📊 La semana en Navarra</b><div id="seBody"></div></div>
@@ -4934,7 +4935,7 @@ function pvBuild(){const S=document.getElementById('t-mtiempo');if(!S||document.
     <path id="pvM1" d="${far}"/><path id="pvNv" d="${cum}" fill="#fff" opacity="0"/><path id="pvM2" d="${mid}"/><path id="pvM3" d="${near}"/></svg>
    <div class="pvMist"></div><canvas class="pvFx"></canvas><div class="pvFlash"></div>
    <div class="pvTxt"><div class="pvLoc"><i></i><span>${esc((TOWNS[TOWN]||TOWNS[0])[0])} · ahora</span></div><div class="pvT">--</div><div class="pvD"></div><div class="pvM"></div>
-    <div class="pvChips"></div><div class="pvGo">Ver previsión ›</div></div></div>`);
+    <div class="pvChips"></div></div></div>`);   /* 9 dic. 2026 (Pedro): sin «Ver previsión ›»: el botón va debajo del mapa */
   document.getElementById('pvBox').onclick=()=>showTab('tiempo');}
 async function pvLoad(){const T=TOWNS[TOWN]||TOWNS[0];const lb=document.querySelector('#pvBox .pvLoc span');if(lb)lb.textContent=T[0]+' · ahora';const bx=document.getElementById('pvBox');if(bx)bx.setAttribute('aria-label','El tiempo ahora en '+T[0]+'. Toca para ver la previsión');
   const j=await getJSON(`${OM}?latitude=${T[1]}&longitude=${T[2]}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,relative_humidity_2m,cloud_cover&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&forecast_days=1${TZ}`);
