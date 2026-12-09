@@ -30,6 +30,25 @@ const st=document.createElement('style');st.textContent=`
 .taSL{display:flex;gap:10px;margin-top:10px;background:#fff;border:1px solid rgba(29,45,35,.07);border-radius:18px;padding:12px 14px;box-shadow:0 1px 6px rgba(29,45,35,.06)}
 .taSL>div{flex:1 1 0;display:flex;align-items:center;gap:8px;min-width:0}
 .taSL b{font-weight:800;font-size:15px;color:#1d1d1d;display:block}.taSL span{font-size:12px;color:${M}}
+.taMapa{position:relative;height:250px;border-radius:20px;overflow:hidden;background:#7d8f6e;box-shadow:0 2px 10px rgba(29,45,35,.18)}
+.taMapa>img,.taMapa>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.taMapa>canvas{mix-blend-mode:normal}
+.taMapa .taVel{position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,18,28,.62) 0%,rgba(10,18,28,.30) 48%,rgba(10,18,28,.05) 75%),linear-gradient(0deg,rgba(10,18,28,.35),rgba(10,18,28,0) 40%)}
+.taMapa .taPto{position:absolute;left:63%;top:64%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#e53935;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.5)}
+.taMapa .taIzq{position:absolute;left:16px;top:14px;right:44%;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.taMapa .taIzq .ic{font-size:40px;line-height:1}
+.taMapa .taIzq .t{font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1}
+.taMapa .taIzq .d{font-size:14.5px;font-weight:700;margin-top:4px;line-height:1.3}
+.taMapa .taIzq .d2{font-size:13px;opacity:.92;margin-top:2px}
+.taMapa .taDer{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+#tNow .taMapa .taC.taPill,.taMapa .taPill{flex-direction:row;align-items:center;gap:7px;padding:7px 13px;border-radius:22px;background:rgba(20,24,34,.48);border:1px solid rgba(255,255,255,.28);color:#fff;box-shadow:none;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);font-weight:800;font-size:15px;min-width:0}
+.taMapa .taPill .taL{display:none}
+.taMapa .taPill svg{color:#fff}
+.taMapa .taPill small{font-weight:600;font-size:11.5px;opacity:.85;display:block;line-height:1.1}
+.taMapa .taPill b{display:block;line-height:1.1}
+#tNow .taMapa .taC.taPill.taBt:after{position:static!important;margin-left:2px;border-color:#fff!important;width:6px!important;height:6px!important}
+.taMapa .ta3d{position:absolute;left:12px;bottom:12px;border:0;border-radius:18px;padding:7px 12px;background:rgba(255,255,255,.92);color:#1e2a1c;font:inherit;font-weight:800;font-size:13.5px;cursor:pointer;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.taMapa .taCr{position:absolute;right:8px;bottom:5px;font-size:9.5px;color:rgba(255,255,255,.85);text-shadow:0 1px 2px rgba(0,0,0,.7)}
 .taFila{display:flex;gap:8px;align-items:center}
 .taFila>select{flex:1 1 auto;min-width:0;margin:0!important}
 .taFila>#tNear{flex:none;width:auto!important;margin:0!important;display:inline-flex;align-items:center;gap:6px;background:${V}!important;color:#fff!important;border:none!important;border-radius:23px!important;padding:0 16px!important;height:46px;font-weight:700}`;
@@ -52,6 +71,37 @@ const tarjeta=(i,l,v,ex,s)=>`<div class="taC"><span class="taL">${ic(i)}<span>${
   const f=document.createElement('div');f.className='taFila';s.parentNode.insertBefore(f,s);f.appendChild(s);f.appendChild(b);
   b.setAttribute('aria-label','El más cercano a mí');b.innerHTML=ic('gps',18)+'<span>Cerca</span>';})();
 
+/* 2b · 9 dic. 2026 (Pedro): arriba, en vez del sol grande y los cuadros de lluvia, sensación y humedad, la FOTO AÉREA
+   del pueblo (PNOA del IGN) con el RELIEVE (luces y sombras calculadas con las alturas Terrarium, como el mapa del
+   Inicio) y, encima, el cielo y los grados, y unas pastillas con Lluvia hoy (se toca y abre su pantalla), Sensación y
+   Humedad, como las del Inicio. Un botón «Ver en 3D» abre el tiempo en 3D (antes era un botón suelto en Viento). */
+const MER=6378137,mx=lo=>MER*lo*Math.PI/180,my=la=>MER*Math.log(Math.tan(Math.PI/4+la*Math.PI/360));
+const ANCHO=16000,FW=760,FH=420;   // unos 16 km de ancho, como se ve un pueblo y sus montes
+// el pueblo no va en el centro sino a la derecha y algo abajo (PX, PY), para que el punto no tape los grados
+const PX=.63,PY=.64;
+const caja=(la,lo)=>{const x=mx(lo),y=my(la),k=1/Math.cos(la*Math.PI/180),W=ANCHO*k,H=W*FH/FW;return [x-PX*W,y-(1-PY)*H,x+(1-PX)*W,y+PY*H];};
+const foto=(la,lo)=>'https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:3857&FORMAT=image/jpeg&WIDTH='+FW+'&HEIGHT='+FH+'&BBOX='+caja(la,lo).map(v=>v.toFixed(1)).join(',');
+const RELIEVE={};
+function relieve(la,lo){const key=la.toFixed(3)+','+lo.toFixed(3);if(RELIEVE[key])return RELIEVE[key];
+  const Z=12,n=2**Z,b=caja(la,lo),c=document.createElement('canvas');c.width=FW;c.height=FH;const g=c.getContext('2d');
+  const tile=v=>(v/MER/Math.PI+1)/2*n,X0=Math.floor(tile(b[0])),X1=Math.floor(tile(b[2])),Y0=Math.floor(n-tile(b[3])),Y1=Math.floor(n-tile(b[1]));
+  const px=X=>(X/n*2-1)*MER*Math.PI,py=Y=>(1-Y/n*2)*MER*Math.PI,sx=FW/(b[2]-b[0]),sy=FH/(b[3]-b[1]);
+  const R={c,listo:false,n:0};RELIEVE[key]=R;const tot=(X1-X0+1)*(Y1-Y0+1);
+  for(let X=X0;X<=X1;X++)for(let Y=Y0;Y<=Y1;Y++){const im=new Image();im.crossOrigin='anonymous';
+    im.onload=()=>{try{const s=sombra(im,Y,n),ax=(px(X)-b[0])*sx,ay=(b[3]-py(Y))*sy,bx=(px(X+1)-b[0])*sx,by=(b[3]-py(Y+1))*sy;g.drawImage(s,ax,ay,bx-ax+.6,by-ay+.6);}catch(e){}
+      if(++R.n>=tot){R.listo=true;const v=document.querySelector('#tNow .taMapa canvas');if(v&&v.dataset.k===key)v.getContext('2d').drawImage(c,0,0);}};
+    im.onerror=()=>{if(++R.n>=tot)R.listo=true;};im.src=`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${Z}/${X}/${Y}.png`;}
+  return R;}
+function sombra(im,Y,n){const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);
+  const d=g.getImageData(0,0,256,256).data,E=new Float32Array(65536);for(let i=0;i<65536;i++)E[i]=d[i*4]*256+d[i*4+1]+d[i*4+2]/256-32768;
+  const la=Math.atan(Math.sinh(Math.PI*(1-2*(Y+.5)/n))),cell=156543.03*Math.cos(la)/n,ex=1.8,azm=(360-315+90)*Math.PI/180,al=40*Math.PI/180,sa=Math.sin(al),ca=Math.cos(al);
+  const o=g.createImageData(256,256),q=o.data,e=(x,y)=>E[Math.max(0,Math.min(255,y))*256+Math.max(0,Math.min(255,x))];
+  for(let y=0;y<256;y++)for(let x=0;x<256;x++){const dx=((e(x+1,y-1)+2*e(x+1,y)+e(x+1,y+1))-(e(x-1,y-1)+2*e(x-1,y)+e(x-1,y+1)))/(8*cell)*ex,
+      dy=((e(x-1,y+1)+2*e(x,y+1)+e(x+1,y+1))-(e(x-1,y-1)+2*e(x,y-1)+e(x+1,y-1)))/(8*cell)*ex,sl=Math.atan(Math.hypot(dx,dy)),asp=Math.atan2(dy,-dx);
+    const v=sa*Math.cos(sl)+ca*Math.sin(sl)*Math.cos(azm-asp),f=v/sa-1,j=(y*256+x)*4;
+    if(f<0){q[j]=15;q[j+1]=22;q[j+2]=40;q[j+3]=Math.min(150,-f*190);}else{q[j]=255;q[j+1]=246;q[j+2]=222;q[j+3]=Math.min(70,f*120);}}
+  g.putImageData(o,0,0);return c;}
+
 // 2 · arriba (temperatura) y primeras tarjetas, con los datos de tiempoRender
 function taNow(){if(typeof TW==='undefined'||!TW)return;const {j,town}=TW,c=j.current,h=j.hourly,d=j.daily,n=new Date(),today=ymd(n),hh=n.getHours();
   let fell=0,rest=0;h.time.forEach((x,i)=>{if(x.slice(0,10)!==today)return;if(+x.slice(11,13)<=hh)fell+=h.precipitation[i]||0;else rest+=h.precipitation[i]||0;});
@@ -59,14 +109,21 @@ function taNow(){if(typeof TW==='undefined'||!TW)return;const {j,town}=TW,c=j.cu
   const i0=h.time.indexOf(today+'T'+String(hh).padStart(2,'0')+':00'),p3a=i0<0?[]:h.precipitation_probability.slice(i0+1,i0+4).filter(v=>v!=null),p3=p3a.length?Math.max(...p3a):null;
   const t=Math.round(c.temperature_2m),sen=Math.round(c.apparent_temperature),dif=t-sen;
   const hum=c.relative_humidity_2m;
-  $('tNow').innerHTML=`<div class="taHero"><div class="ic">${wxIcon(c.weather_code,hh)}</div>
-    <div><div class="t">${t}°</div><div class="d"><span>${wDesc(c.weather_code)}</span> · ${E(town)}${di>=0?` · <span>máx</span> ${Math.round(d.temperature_2m_max[di])}° · <span>mín</span> ${Math.round(d.temperature_2m_min[di])}°`:''}</div></div></div>
-   <div class="taG">
-    ${tarjeta('paraguas','Lluvia hoy',pr!=null?pr+' %':'—',barra(pr||0,'#1e88e5'),`${fmtN(fell,1)} mm <span>caídos</span> · ${fmtN(rest,1)} mm <span>más</span>`)}
-    ${tarjeta('reloj','Próximas 3 horas',p3!=null?p3+' %':'—',barra(p3||0,'#1e88e5'),'<span>probabilidad de lluvia</span>')}
-    ${tarjeta('termo','Sensación',sen+'°',barra((sen+10)/50*100,'#ff9800'),dif>0?`${dif}° <span>menos que el aire</span>`:dif<0?`${-dif}° <span>más que el aire</span>`:'<span>igual que el aire</span>')}
-    ${tarjeta('humedad','Humedad',hum==null?'—':hum+' %',hum==null?'':barra(hum,'#26a69a'))}
-   </div>`;}
+  const la=+j.latitude,lo=+j.longitude,ok=isFinite(la)&&isFinite(lo),R=ok?relieve(la,lo):null,key=ok?la.toFixed(3)+','+lo.toFixed(3):'';
+  const pill=(i,l,v)=>`<div class="taPill">${ic(i,16,'#fff')}<span><small>${l}</small><b>${v}</b></span></div>`;
+  $('tNow').innerHTML=`<div class="taMapa">${ok?`<img alt="" src="${foto(la,lo)}" onerror="this.style.display='none'"><canvas width="${FW}" height="${FH}" data-k="${key}"></canvas>`:''}
+    <div class="taVel"></div>${ok?'<span class="taPto" aria-hidden="true"></span>':''}
+    <div class="taIzq"><div class="ic">${wxIcon(c.weather_code,hh)}</div><div class="t">${t}°</div><div class="d"><span>${wDesc(c.weather_code)}</span> · ${E(town)}</div>
+      ${di>=0?`<div class="d2"><span>máx</span> ${Math.round(d.temperature_2m_max[di])}° · <span>mín</span> ${Math.round(d.temperature_2m_min[di])}°</div>`:''}</div>
+    <div class="taDer">
+      <div class="taC taPill" data-ta-k="Lluvia hoy"><span class="taL"><span>Lluvia hoy</span></span>${ic('paraguas',16,'#fff')}<span><small>Lluvia hoy</small><b>${pr!=null?pr+' %':'—'}</b></span></div>
+      ${pill('termo','Sensación',sen+'°')}
+      ${pill('humedad','Humedad',hum==null?'—':hum+' %')}
+    </div>
+    ${ok?'<button type="button" class="ta3d">🏔️ Ver en 3D</button>':''}
+    <span class="taCr">PNOA © IGN · relieve: AWS Terrain</span></div>`;
+  if(R&&R.listo){const v=$('tNow').querySelector('.taMapa canvas');if(v)v.getContext('2d').drawImage(R.c,0,0);}
+  const b3=$('tNow').querySelector('.ta3d');if(b3)b3.onclick=e=>{e.stopPropagation();const x=$('tdAhora')&&$('tdAhora').querySelector('.l3T');if(x)x.click();else if(window.bnTiempo3D)window.bnTiempo3D();};}
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{taNow();}catch(e){}return r;};
 
 // 3 · aire, UV, polen, sol y luna (con la calidad del aire que pide extraRender)
