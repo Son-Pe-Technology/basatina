@@ -140,9 +140,15 @@ def explorar():
 
 
 def idena(capa):
-    q = urllib.parse.urlencode({"service": "WFS", "version": "2.0.0", "request": "GetFeature", "typeNames": capa,
-                                "outputFormat": "application/json", "srsName": "EPSG:4326"})
-    return jget(WFS + "?" + q, timeout=300)
+    """todas las cosas de una capa (la WFS da como mucho 1000 de cada vez: se piden por páginas)"""
+    F, i = [], 0
+    while True:
+        q = urllib.parse.urlencode({"service": "WFS", "version": "2.0.0", "request": "GetFeature", "typeNames": capa,
+                                    "outputFormat": "application/json", "srsName": "EPSG:4326", "count": 1000, "startIndex": i})
+        j = jget(WFS + "?" + q, timeout=300); P = j.get("features", [])
+        F += P; i += len(P)
+        if len(P) < 1000 or i > 20000: break
+    return {"features": F}
 
 
 # ===================================================================== DATOS
@@ -169,8 +175,8 @@ PINT = ["Q3305213", "Q219423", "Q134194", "Q1056060", "Q22669139"]   # pintura, 
 
 RX = [("r", r"iglesia|ermita|bas[ií]lica|catedral|monasterio|convento|santuario|capilla|colegiata|parroquia|abad[ií]a|cartuja|claustro|templo|elizako?|baseliza"),
       ("u", r"\bmuseo|ecomuseo|casa[- ]museo|centro de interpretaci[oó]n|exposici[oó]n"),
-      ("f", r"castillo|palacio|torre|muralla|fortaleza|fuerte\b|ciudadela|amurallad|cabo de armer|baluarte|portal de|conjunto hist|casa[- ]torre|gaztelu|jauregi"),
-      ("a", r"dolmen|d[oó]lmen|menhir|cr[oó]mlech|cromlech|harrespil|yacimiento|castro|poblado|villa romana|ciudad romana|calzada|necr[oó]polis|cueva|arqueol|pozo de nieve|nevera|salina|etnogr|calera|tejer[ií]a"),
+      ("f", r"castillo|palacio|torre|muralla|fortaleza|fuerte\b|ciudadela|amurallad|cabo de armer|baluarte|portal de|conjunto hist|casco (antiguo|hist)|casa[- ]torre|gaztelu|jauregi"),
+      ("a", r"dolmen|d[oó]lmen|menhir|cr[oó]mlech|cromlech|harrespil|yacimiento|castro|poblado|villa romana|ciudad romana|calzada|necr[oó]polis|cueva|arqueol|pozo de nieve|nevera|^salinas? |etnogr|calera|tejer[ií]a"),
       ("m", r"puente|molino|h[oó]rreo|estatua|escultura|monumento|crucero|fuente|acueducto|lavadero|ferrer[ií]a|cruz\b|rollo|picota|esferas"),
       ("o", r"plaza|ayuntamiento|casa consistorial|mercado|teatro|plaza de toros|archivo|biblioteca|casino|balneario|estaci[oó]n")]
 RX_PINT = r"pinturas? murales?|frescos?\b|pintura g[oó]tica|pinturas g[oó]ticas|conjunto pict[oó]rico|pinturas? romá?nicas?"
@@ -211,11 +217,15 @@ def pon(L, it):
     for o in L:
         d = km(it["la"], it["lo"], o["la"], o["lo"])
         ko = o["_k"]
-        if d < 1.5 and (k == ko or (len(k) > 6 and (k in ko or ko in k))) or (d < 0.06 and (set(k.split()) & set(ko.split()))):
-            for c in ("loc", "tipo", "d", "url", "img", "tel", "dir", "hor", "pre", "wp"):
+        corto = k if len(k) <= len(ko) else ko
+        mismo = (d < 1.5 and k == ko) or (d < 0.5 and len(corto) > 8 and len(corto.split()) >= 2 and (k in ko or ko in k)) \
+            or (d < 0.03 and len(set(k.split()) & set(ko.split())) >= 2)
+        if mismo:
+            for c in ("loc", "tipo", "d", "url", "img", "tel", "dir", "hor", "pre", "wp", "obras"):
                 if not o.get(c) and it.get(c): o[c] = it[c]
+            if o["g"] == "o" and it["g"][0] != "o": o["g"] = it["g"]
             for g in it["g"]:
-                if g not in o["g"]: o["g"] += g
+                if g in "pui" and g not in o["g"]: o["g"] += g
             o["src"] = "".join(sorted(set(o["src"] + it["src"])))
             return
     it["_k"] = k; L.append(it)
@@ -250,16 +260,21 @@ def datos():
                 p = ft.get("properties") or {}; g = ft.get("geometry") or {}
                 if g.get("type") != "Point": continue
                 lo, la = g["coordinates"][:2]
-                nom = limpio(p.get("NOMBRE") or p.get("DENOMINACI") or p.get("NOMBRE_CAS") or p.get("DENOMINA") or p.get("TITULO") or p.get("NOMBRE_eus"))
+                nom = limpio(p.get("NOMBRE") or p.get("BIC") or p.get("BIN") or p.get("DENOMINACI") or p.get("TITULO") or p.get("NOMBRE_eus"))
+                if not nom and "OfiTurismo" in capa:
+                    nom = "Oficina de turismo de " + limpio(p.get("POBLACION") or p.get("ZONATUR") or "")
+                    if not p.get("POBLACION") and not p.get("ZONATUR"): nom = limpio(p.get("RECTUR") or "Oficina de turismo")
                 if not nom: continue
                 d = limpio(p.get("DESCRIPCIO") or p.get("DESCRIPCION") or "", 260)
+                if "OfiTurismo" in capa: d = d or limpio(p.get("ZONATUR") or "")
+                tipoI = limpio(p.get("TIPO") or "") if ("BIC" in capa or "EdifReligi" in capa) else ""
                 gg = gfijo or grupo_nombre(nom) or ("a" if "BICarqueo" in capa else "o")
                 if gg != "p" and re.search(RX_PINT, d.lower()): gg += "p"
                 url = limpio(p.get("URL") or p.get("WEB") or "")
                 if "youtube" in url.lower(): url = ""
                 pon(L, {"n": nom, "g": gg, "la": round(la, 5), "lo": round(lo, 5), "loc": limpio(p.get("POBLACION") or p.get("MUNICIPIO") or p.get("LOCALIDAD") or ""),
                         "d": d, "url": url, "tel": limpio(p.get("TELEFONO") or ""), "dir": limpio(p.get("DIRECCION") or p.get("DIRECCEUS") or ""),
-                        "tipo": "Bien de Interés Cultural" if "BIC" in capa else "", "src": "I"})
+                        "tipo": ("Bien de Interés Cultural" + (" · " + tipoI.lower() if tipoI else "")) if "BIC" in capa else tipoI, "src": "I"})
             info.append("IDENA %s: %d (nuevos %d) · campos: %s" % (capa, len(j.get("features", [])), len(L) - n0,
                         ", ".join(list((j["features"][0].get("properties") or {}).keys())[:25]) if j.get("features") else ""))
         except Exception as e:
@@ -288,7 +303,9 @@ def datos():
             if not m: continue
             gs = [WD[c] for c in w["c"] if c in WD]
             fuerte = [g for g in gs if not g.startswith("*")]
-            g = fuerte[0] if fuerte else (gs[0][1:] if (w["prot"] & PROT or w["img"]) else "")
+            cand = set(fuerte) or ({gs[0][1:]} if (w["prot"] & PROT or w["img"]) else set())
+            gn = grupo_nombre(w["n"])
+            g = gn if gn in cand else next((x for x in "rfuma o".replace(" ", "") if x in cand), "")
             if not g: continue
             if g == "o" and grupo_nombre(w["n"]): g = grupo_nombre(w["n"])
             pon(L, {"n": w["n"][0].upper() + w["n"][1:], "g": g, "la": round(float(m.group(2)), 5), "lo": round(float(m.group(1)), 5), "loc": w["loc"],
@@ -326,6 +343,21 @@ def datos():
         info.append("Wikidata pinturas: %d filas, %d sitios" % (len(B), len(P)))
     except Exception as e:
         info.append("Wikidata pinturas ERROR %s" % e)
+    # 4b · Wikipedia en español: artículos de Navarra que hablan de pinturas murales, frescos o pintura gótica
+    try:
+        T = set()
+        for q in ['"pinturas murales" Navarra', '"pintura mural" Navarra', 'frescos iglesia Navarra', '"pinturas góticas" Navarra', '"pintura gótica" Navarra ermita', '"pinturas románicas" Navarra']:
+            j = jget("https://es.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=500&srnamespace=0&srsearch=" + urllib.parse.quote(q))
+            for s in j.get("query", {}).get("search", []):
+                if re.search(r"pintur|fresco", s.get("snippet", ""), re.I): T.add(s["title"])
+        n = 0
+        for o in L:
+            tt = urllib.parse.unquote(o.get("wp", "").rsplit("/", 1)[-1]).replace("_", " ") if o.get("wp") else ""
+            if tt and tt in T and o["g"][0] in "rfo" and "p" not in o["g"]:
+                o["g"] += "p"; n += 1
+        info.append("Wikipedia pinturas: %d artículos, %d sitios marcados" % (len(T), n))
+    except Exception as e:
+        info.append("Wikipedia pinturas ERROR %s" % e)
     # 5 · horario y precio de los museos del Gobierno (CKAN «Museos de Navarra»)
     try:
         pk = jget(CKAN + "package_show?id=museos-de-navarra-")["result"]
