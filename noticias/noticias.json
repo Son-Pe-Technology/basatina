@@ -1,6 +1,13 @@
 {
-"t": "2026-12-09T19:50Z",
+"t": "2026-12-09T20:20Z",
 "items": [
+{
+"t": "Un herido al chocar tres vehículos tras la irrupción de una piara de jabalíes en una carretera de Corella",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/09/herido-chocar-tres-vehiculos-irrupcion-piara-jabalies-carretera-corella-845307-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-09T20:10Z",
+"c": "Sucesos"
+},
 {
 "t": "Navarros lideran en España el consumo de alcohol con casi un 30% embriagándose en el último año",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/casi-tres-de-cada-diez-navarros-se-emborracharon-el-ultimo-ano-la-tasa-mas-alta-de-espana/",
@@ -303,13 +310,6 @@
 "c": "Navarra"
 },
 {
-"t": "Hombre y mujer arrestados por ataque a policías durante pelea en San Juan",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/detenidos-un-hombre-y-una-mujer-por-agredir-a-tres-policias-municipales-que-mediaban-en-una-pelea-en-san-juan/",
-"f": "Pamplona Actual",
-"d": "2026-12-09T13:04Z",
-"c": "Sucesos"
-},
-{
 "t": "¿Conoces el Convenio Económico de Navarra?: un cómic del dibujante César Oroz te da las claves",
 "u": "https://cadenaser.com/navarra/2026/12/09/conoces-el-convenio-economico-de-navarra-radio-pamplona/",
 "f": "Cadena SER",
@@ -429,7 +429,7 @@
 "c": "Sucesos"
 },
 {
-"t": "El Premio Navarra a la Solidaridad reconoce la \"generosidad infinita\" de Anna Ferrer Perry",
+"t": "Navarra reconoce la labor de Anna Ferrer por su ayuda en India",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/premio-navarra-solidaridad-reconoce-generosidad-infinita-anna-ferrer-perry-845230-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-09T10:25Z",
@@ -576,25 +576,18 @@
 "c": "Navarra"
 },
 {
-"t": "Hemodiálisis en la habitación de casa: \"Esto nos ha dado la vida, sobre todo a mi padre, mientras le llega el trasplante\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/09/hemodialisis-habitacion-casa-esto-dado-vida-sobre-mi-padre-le-llega-trasplante-845160-19.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Anulan por \"exagerada\" una sanción de 245.000 euros a un comercial por incumplir la exclusividad",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/anulan-exagerada-sancion-245-000-euros-comercial-incumplir-exclusividad-845176-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T04:00Z",
-"c": "Economía"
-},
-{
 "t": "Primero cobra el inversor, después el promotor: la empresa navarra con la que los particulares invierten en proyectos inmobiliarios",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/primero-cobra-inversor-promotor-empresa-navarra-particulares-invierten-proyectos-inmobiliarios-845064-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-09T04:00Z",
 "c": "Economía"
+},
+{
+"t": "Hemodiálisis en la habitación de casa: \"Esto nos ha dado la vida, sobre todo a mi padre, mientras le llega el trasplante\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/09/hemodialisis-habitacion-casa-esto-dado-vida-sobre-mi-padre-le-llega-trasplante-845160-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-09T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "¿Qué vino elegir esta Navidad? 5 Vinos D.O. Navarra para acompañar tu menú de principio a fin",
