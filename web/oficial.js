@@ -52,7 +52,7 @@
     sismo:['ign','igme'], gas:['minetur'],
     caza:['idena','lexnavarra'], pesca:['idena','lexnavarra'], natura:['lexnavarra','espacios'],
     monte:['idena','espacios'], energia:['idena','ree'], pueblos:['navarra','turismo'],
-    patrimonio:['navarra','turismo'], cultura:['cultura'], agenda:['cultura','pamplona'], cerca:['salud','navarra'],
+    patrimonio:['navarra','turismo'], arte:['navarra','turismo','idena'], cultura:['cultura'], agenda:['cultura','pamplona'], cerca:['salud','navarra'],
     empleo:['sne','upna'], desaparecidos:['cndes','sos'], bus:['mcp','idena'], salud:['copernicus']
   };
   // 20 nov. 2026 (petición de Pedro): de dónde salen los datos que NO son oficiales (Open‑Meteo, OpenStreetMap…)

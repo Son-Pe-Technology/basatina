@@ -19,6 +19,7 @@ const CF={
  dormir:['foto-cab2-dormir.webp','luna sobre los tejados',P,PR,''],
  cocina:['foto-cab2-cocina.webp','garbanzos con chorizo',A,CE,''],
  patrimonio:['foto-cab2-patrimonio.webp','Virgen de Orreaga/Roncesvalles, Real Colegiata de Roncesvalles',P,PR,''],
+ arte:['foto-cab2-patrimonio.webp','Virgen de Orreaga/Roncesvalles, Real Colegiata de Roncesvalles',P,PR,''],   // 9 dic. 2026: Cultura y arte, de momento con la foto de Museos
  biodiversidad:['foto-cab2-biodiversidad.webp','milano real en vuelo',P,PR,''],   // 3 dic. 2026 (Pedro)
  ident:['foto-cab2-ident.webp','araña cangrejo sobre flores amarillas',S,PR,''],
  // 25 nov. 2026: 10 cabeceras más, elegidas por Pedro

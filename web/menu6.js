@@ -26,7 +26,7 @@ const M6_GRUPOS=[
  ['Historia','foto-patrimonio-roncesvalles.webp',['reyno','voces','antes']],   /* 8 dic. 2026: + Navarra antes y ahora (antes-ahora.js) */
  ['Noticias','foto-inicio-acc-cerca.webp',['noticias','titulares']],   /* 8 dic. 2026 (Pedro): la carpeta «Hoy» pasa a «Noticias»; fuera Inicio y Qué hay cerca (están abajo); + Titulares de otros medios (noticias-hoy.js) */
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
- ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte']],
+ ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte','arte']],   /* 9 dic. 2026 (Sonia): + Cultura y arte (cultura-arte.js), que sustituye a Museos */
  ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
@@ -40,7 +40,7 @@ const M6_FAM={
  monte:[['monte','A pie'],['camino','Camino de Santiago'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic'],['furgo','En furgo']],
  incid:[['incid','Incidencias'],['radares','Radares'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
  gas:[['gas','Gasolineras'],['transp','Recarga eléctrica']],
- comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional'],['patrimonio','Museos']],
+ comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional']],   // 9 dic. 2026: Museos pasa a «Cultura y arte»
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
  salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
  cultura:[['cultura','Cultura'],['cines','Cine'],['deporte','Deporte'],['peques','Peques']],
@@ -50,7 +50,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  tiempo:['El tiempo','Ahora, radar y satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, Camino de Santiago, en bici, en moto, de picnic y en furgo'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
- pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos, cocina y museos'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
+ pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
  cultura:['Agenda','Cultura, cine, deporte y peques'],juegos:['Juegos','Todos los juegos y la clasificación'],
@@ -61,7 +61,7 @@ const M6_MIO=[['Tu cuenta',['cuenta','diario','sitios','misdep','mivias']],['Aju
 /* fuera del menú (las pantallas siguen existiendo) */
 const M6_MIOSUB={cuenta:'Tu cuenta de BasatiNA',diario:'Tus salidas al monte',sitios:'Tus rincones guardados',misdep:'Tus equipos y partidos',mivias:'Tus carreteras de siempre',
  comunidad:'Avisos de la gente',fotos:'Las fotos de la Cuadrilla',buzon:'Cuéntanos qué mejorarías',refranes:'Los dichos de cada pueblo',enviar:'Solo administradores',ajustes:'Avisos, letra e iconos',about:'Quiénes somos, fuentes y créditos'};
-const M6_FUERA=['desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas','padel','rural'];
+const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas','padel','rural'];
 /* juegos: todos en una pantalla */
 const M6_JUEGOS=['jlugar','jsopa','jcruci','jsudoku','jparejas','jsoli','jaita','psombras','pcontar','ptruchas','jclasif'];   // 4 dic. 2026: fuera Las Cadenas, ¿Dónde está?, Chinchón y La Nutria del Arga
 document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"],#drawer [data-t="jdonde"],#drawer [data-t="jchinchon"],#drawer [data-t="jnutria"],#bnaDGrid [data-t="jcadenas"],#bnaDGrid [data-t="jdonde"],#bnaDGrid [data-t="jchinchon"],#bnaDGrid [data-t="jnutria"]{display:none!important}</style>');
