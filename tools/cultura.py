@@ -288,6 +288,35 @@ def depurar(L, info):
     return [o for k, o in enumerate(L) if k not in fuera]
 
 
+def silueta():
+    """el contorno de Navarra que usa la app (web/navarra-silueta.js, con Petilla de Aragón): anillos de [lat, lon]"""
+    s = open("web/navarra-silueta.js", encoding="utf-8").read()
+    return json.loads(s[s.index("=", s.index("NAV_SIL")) + 1:].strip().rstrip(";"))
+
+
+def en_navarra(la, lo, S, margen=1.0):
+    """dentro del contorno, o a menos de «margen» km de él (el contorno está simplificado a ~400 m y muchos
+    megalitos están justo en la muga)"""
+    c = False
+    for R in S:
+        j = len(R) - 1
+        for i in range(len(R)):
+            ya, xa = R[i]; yb, xb = R[j]
+            if (ya > la) != (yb > la) and lo < (xb - xa) * (la - ya) / (yb - ya) + xa: c = not c
+            j = i
+    if c: return True
+    import math
+    k = math.cos(la * math.pi / 180)
+    for R in S:
+        for i in range(len(R) - 1):
+            (y1, x1), (y2, x2) = R[i], R[i + 1]
+            ax, ay, bx, by = (x1 - lo) * k * 111, (y1 - la) * 111, (x2 - lo) * k * 111, (y2 - la) * 111
+            dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+            tt = max(0, min(1, -(ax * dx + ay * dy) / L)) if L else 0
+            if math.hypot(ax + tt * dx, ay + tt * dy) < margen: return True
+    return False
+
+
 def datos():
     L, info = [], []
     # 1 · CKAN «Arte y monumentos» (Turismo de Navarra): tipo y estilo
@@ -436,6 +465,15 @@ def datos():
     L = depurar(L, info)
     # salida: filas cortas para que el archivo pese poco
     L = [o for o in L if 41.8 < o["la"] < 43.4 and -2.6 < o["lo"] < -0.6]
+    # 9 dic. 2026 (Sonia): fuera lo que cae fuera de Navarra (p. ej. la «Ermita de San Elías» que Wikidata pone en
+    # Arróniz pero está en Araotz, Oñati: 18 km fuera)
+    try:
+        S = silueta(); n0 = len(L)
+        fuera = [o["n"] for o in L if not en_navarra(o["la"], o["lo"], S)]
+        L = [o for o in L if en_navarra(o["la"], o["lo"], S)]
+        info.append("Fuera de Navarra (quitados %d): %s" % (n0 - len(L), ", ".join(fuera[:40])))
+    except Exception as e:
+        info.append("Contorno de Navarra ERROR %s" % e)
     C = ["n", "g", "la", "lo", "loc", "tipo", "d", "url", "img", "wp", "tel", "dir", "hor", "pre", "obras", "src"]
     out = {"t": time.strftime("%Y-%m-%d"), "c": C, "p": [[o.get(c, "") for c in C] for o in sorted(L, key=lambda o: norm(o["n"]))]}
     cnt = collections.Counter(g for o in L for g in o["g"])

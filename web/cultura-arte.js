@@ -126,6 +126,11 @@ async function pueblos(m){try{if(!window.PUEBLOS)await carga('pueblos.js');const
   const M=PUEBLOS.municipios||{};
   m.getSource('pueb').setData({type:'FeatureCollection',features:P.filter(p=>p.pt&&p.n).map(p=>{const mu=M[p.m],cab=mu&&mu.n===p.n;
     return {type:'Feature',properties:{n:cortoN(p.n),o:cab?-(mu.hab||1):0},geometry:{type:'Point',coordinates:[p.pt[1],p.pt[0]]}};})});}catch(e){}}
+async function borde(m){try{if(!window.NAV_SIL)await carga('navarra-silueta.js');const S=window.NAV_SIL;if(!S)return;
+  const anillos=S.map(R=>{const L=R.map(p=>[p[1],p[0]]);const a=L[0],b=L[L.length-1];if(a[0]!==b[0]||a[1]!==b[1])L.push(a);return L;});
+  m.getSource('borde').setData({type:'FeatureCollection',features:[
+    {type:'Feature',properties:{k:'fuera'},geometry:{type:'Polygon',coordinates:[[[-6,38],[4,38],[4,47],[-6,47],[-6,38]]].concat(anillos)}},
+    {type:'Feature',properties:{k:'linea'},geometry:{type:'MultiLineString',coordinates:anillos}}]});}catch(e){}}
 function imgGrupo(t){const s=2,n=+String(t).replace(/\D/g,'')||0,R=n>=1000?22:n>=100?19:n>=10?16:14,c=document.createElement('canvas');c.width=c.height=(R*2+6)*s;const x=c.getContext('2d');x.scale(s,s);
   x.beginPath();x.arc(R+3,R+3,R+2,0,7);x.fillStyle='rgba(61,112,49,.28)';x.fill();
   x.beginPath();x.arc(R+3,R+3,R-1,0,7);x.fillStyle='#3d7031';x.fill();x.lineWidth=2;x.strokeStyle='#fff';x.stroke();
@@ -139,8 +144,13 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
     bounds:[[-2.5,41.9],[-0.72,43.32]],fitBoundsOptions:{padding:10},
     style:{version:8,sources:{pnoa:{type:'raster',tiles:[ign+'/wmts/pnoa-ma'+PNOA_Q],tileSize:256,maxzoom:19,attribution:'Foto aérea © IGN (PNOA)'},
         pts:{type:'geojson',data:{type:'FeatureCollection',features:[]},cluster:true,clusterMaxZoom:11,clusterRadius:42},
-        pueb:{type:'geojson',data:{type:'FeatureCollection',features:[]}}},
+        pueb:{type:'geojson',data:{type:'FeatureCollection',features:[]}},
+        borde:{type:'geojson',data:{type:'FeatureCollection',features:[]}}},
       layers:[{id:'pnoa',type:'raster',source:'pnoa',paint:{'raster-saturation':-.25,'raster-brightness-max':.92}},
+        // 9 dic. 2026 (Sonia): el borde de Navarra (con Petilla de Aragón) y lo de fuera un poco más oscuro
+        {id:'fuera',type:'fill',source:'borde',filter:['==',['get','k'],'fuera'],paint:{'fill-color':'#0b1410','fill-opacity':.28}},
+        {id:'bordeS',type:'line',source:'borde',filter:['==',['get','k'],'linea'],layout:{'line-join':'round'},paint:{'line-color':'rgba(10,20,14,.55)','line-width':['interpolate',['linear'],['zoom'],7,3,12,5.5]}},
+        {id:'bordeL',type:'line',source:'borde',filter:['==',['get','k'],'linea'],layout:{'line-join':'round'},paint:{'line-color':'#fff6d5','line-width':['interpolate',['linear'],['zoom'],7,1.4,12,2.6]}},
         {id:'grupos',type:'symbol',source:'pts',filter:['has','point_count'],layout:{'icon-image':['concat','n:',['get','point_count_abbreviated']],'icon-allow-overlap':true,'icon-ignore-placement':true,'icon-size':.5}},
         {id:'sel',type:'circle',source:'pts',filter:['==',['get','id'],-1],paint:{'circle-radius':21,'circle-color':'rgba(255,214,0,.55)','circle-stroke-color':'#ffd600','circle-stroke-width':2}},
         {id:'sitios',type:'symbol',source:'pts',filter:['!',['has','point_count']],layout:{'icon-image':['concat','g:',['get','ic']],'icon-allow-overlap':true,'icon-ignore-placement':true,'icon-size':.5}},
@@ -156,7 +166,7 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
   m.on('click','sitios',e=>{const f=e.features[0];ficha(D[f.properties.id],false);});
   ['grupos','sitios'].forEach(l=>{m.on('mouseenter',l,()=>m.getCanvas().style.cursor='pointer');m.on('mouseleave',l,()=>m.getCanvas().style.cursor='');});
   m.on('moveend',()=>lista());
-  await new Promise(ok=>m.loaded()?ok():m.once('load',ok));pueblos(m);
+  await new Promise(ok=>m.loaded()?ok():m.once('load',ok));pueblos(m);borde(m);
   MAP=m;window.bnArteMapa=m;return m;}
 
 function pinta(){if(!D)return;const L=visibles();
