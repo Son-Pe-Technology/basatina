@@ -36,7 +36,7 @@ if(typeof emInit==='function'){const _em=emInit;emInit=async function(){await _e
 // -------------------------------------------------- 2. previsión 3 días para todos los ríos
 const ARGA_PT={A152:[42.972,-1.507],A159:[42.832,-1.594],A313:[42.826,-1.616],A323:[42.824,-1.651],A324:[42.811,-1.719],A069:[42.793,-1.785],A004:[42.316,-1.800],
   A067:[42.866,-1.598],A355:[42.989,-1.837],A356:[42.993,-1.886],A322:[42.918,-1.831],A321:[42.894,-2.040],A068:[42.813,-1.762],A358:[42.704,-1.508],A270:[42.802,-1.661]};
-const PRIOS=[['arga','🌊','Arga'],['irati','🌲','Irati'],['ega','🍇','Ega'],['aragon','⛰️','Aragón'],['ebro','🏞️','Ebro']];
+const PRIOS=[['arga','🌊','Arga'],['irati','🌲','Irati'],['ega','🍇','Ega'],['aragon','⛰️','Aragón'],['ebro','🏞️','Ebro'],['bidasoa','🌿','Bidasoa']];   // 9 dic. 2026 (Pedro): + Bidasoa
 let PR='arga',PD=1,PM=null,PST={},PGF={},PSEL=null;
 (function(){const sec=$('t-prev');if(!sec)return;
   sec.insertAdjacentHTML('afterbegin',`<div class="card" id="prC">
@@ -46,13 +46,18 @@ let PR='arga',PD=1,PM=null,PST={},PGF={},PSEL=null;
    <canvas id="prMap" class="amMap" style="height:360px;margin-top:6px"></canvas>
    <div class="note" style="margin-top:6px;line-height:1.7"><span class="amPill" style="background:#43a047">●</span> Normal · <span class="amPill" style="background:#f9a825">●</span> Precaución (puede llegar al aviso amarillo) · <span class="amPill" style="background:#e53935">●</span> Alerta (aviso naranja o rojo) · <span class="amPill" style="background:#9e9e9e">●</span> sin datos</div>
    <div id="prInfo" class="note"></div></div><div id="prList"></div>
-   <div class="card note" id="prHow">ℹ️ <b>Cómo se calcula:</b> partimos del caudal de ahora de cada estación (SAIH Ebro) y lo hacemos subir o bajar como prevé el modelo europeo de ríos GloFAS (Copernicus) para ese tramo. El color compara el nivel esperado con los umbrales de aviso del SAIH. Es una estimación: <b>los avisos oficiales de la CHE y SOS Navarra mandan</b>.</div>`);
+   <div class="card note" id="prHow">ℹ️ <b>Cómo se calcula:</b> partimos del caudal de ahora de cada estación (SAIH Ebro; en el Bidasoa, la red del Gobierno de Navarra) y lo hacemos subir o bajar como prevé el modelo europeo de ríos GloFAS (Copernicus) para ese tramo. El color compara el nivel esperado con los umbrales de aviso del SAIH (en el Bidasoa, que no los tiene, cuánto se espera que crezca). Es una estimación: <b>los avisos oficiales de la CHE y SOS Navarra mandan</b>.</div>`);
   sec.querySelectorAll('#prR button').forEach(b=>b.onclick=()=>{PR=b.dataset.r;PSEL=null;sec.querySelectorAll('#prR button').forEach(x=>x.classList.toggle('on',x===b));prLoad();});
   // fuera «¿Y si lloviera más?»
   const fm=$('fm');if(fm){fm.value=1;fm.closest('div').style.display='none';}
   const fc=$('fcard');if(fc){const t=fc.querySelector('b');if(t)t.textContent='🌧️ Río Arga en Pamplona: caudal con la lluvia prevista (72 h)';}})();
 const dName=i=>{const d=new Date();d.setDate(d.getDate()+i);return i===0?'Hoy':i===1?'Mañana':d.toLocaleDateString(LOC,{weekday:'long',day:'numeric'});};
+/* 9 dic. 2026 (Pedro): el Bidasoa no está en el SAIH Ebro (va al Cantábrico): sus estaciones salen de la red del
+   Gobierno de Navarra, las mismas que en Caudal › Bidasoa (rios-norte.js, robot tools/rios_norte.py → rama rios-norte) */
+const NORTE_J='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/rios-norte/norte.json';
+async function norteEst(){try{const r=await fetch(NORTE_J+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)return [];const j=await r.json();return (j.est||[]).filter(e=>e.tipo!=='otro'&&e.pt);}catch(e){return [];}}
 async function prStations(r){if(PST[r])return PST[r];let L=[];
+  if(r==='bidasoa'){const E=await norteEst();L=E.map(e=>({code:'N:'+e.id,name:e.n,pt:e.pt,nb:e,io:e.tipo==='afl'?'in':''}));PST[r]=L;return L;}
   if(r==='arga'){L=CAU_ARGA.concat(CAU_AFL).map(([c,n])=>{const e=CAU&&CAU[c];let pt=ARGA_PT[c];if(e&&e.x&&typeof utm2ll==='function'){try{pt=utm2ll(+e.x,+e.y);}catch(x){}}return {code:c,name:n,pt};});}
   else{const st=await rivStations(r);L=st.filter(s=>s.tipo==='A'&&s.lat!=null).map(s=>({code:s.code,name:prettyName(s.name),pt:[s.lat,s.lon],io:s.io}));}
   PST[r]=L.filter(s=>s.pt);return PST[r];}
@@ -61,7 +66,7 @@ async function prGlofas(L){const need=L.filter(s=>!PGF[s.code]);if(!need.length)
     const j=await getJSON(`https://flood-api.open-meteo.com/v1/flood?latitude=${ch.map(s=>s.pt[0].toFixed(4)).join(',')}&longitude=${ch.map(s=>s.pt[1].toFixed(4)).join(',')}&daily=river_discharge,river_discharge_max&forecast_days=5`);
     const A=Array.isArray(j)?j:j?[j]:[];ch.forEach((s,k)=>{const d=A[k]&&A[k].daily;if(d)PGF[s.code]={t:d.time,q:d.river_discharge,mx:d.river_discharge_max};});}}
 // estado de un día: caudal previsto = caudal de ahora × (GloFAS ese día / GloFAS hoy); nivel ≈ nivel de ahora × factor^0,6
-function prEstado(s,d){const e=CAU&&CAU[s.code],q=e&&pick(e,'q'),n=e&&pick(e,'n'),g=PGF[s.code];
+function prEstado(s,d){if(s.nb)return prEstadoN(s,d);const e=CAU&&CAU[s.code],q=e&&pick(e,'q'),n=e&&pick(e,'n'),g=PGF[s.code];
   if(!g||(!q&&!n))return {c:'#9e9e9e',t:'sin datos'};const i0=Math.max(0,g.t.indexOf(ymd(new Date()))),g0=Math.max(.05,g.q[i0]||0),gd=g.q[Math.min(g.q.length-1,i0+d)];
   if(gd==null)return {c:'#9e9e9e',t:'sin datos'};const f=Math.max(.05,Math.min(20,gd/g0));
   const qp=q?q.VALOR_QM*f:null,np=n?n.VALOR_QM*Math.pow(f,.6):null,u=n&&umbralOf(n);let lv=0;
@@ -72,6 +77,9 @@ function prEstado(s,d){const e=CAU&&CAU[s.code],q=e&&pick(e,'q'),n=e&&pick(e,'n'
 async function prLoad(){const info=$('prInfo'),list=$('prList');
   $('prD').innerHTML=[0,1,2,3].map(i=>`<button class="btn${i===PD?' on':''}" data-d="${i}">${i<2?dName(i):dName(i).split(' ')[0].replace(/^./,c=>c.toUpperCase())}</button>`).join('');
   $('prD').querySelectorAll('button').forEach(b=>b.onclick=()=>{PD=+b.dataset.d;$('prD').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));prDraw();});
+  if(PR==='bidasoa'){info.textContent='Leyendo las estaciones del Bidasoa…';const L=await prStations(PR);
+    if(!L.length){info.textContent='❌ No he podido leer los datos del Bidasoa. Prueba en un rato.';list.innerHTML='';prMap();return;}
+    await prGlofas(L);info.textContent=`${L.length} estaciones del Gobierno de Navarra · previsión GloFAS`;prMap();prDraw();return;}
   if(!APP){info.textContent='';list.innerHTML='<div class="card"><div class="note">📱 La previsión de todos los ríos funciona en la app del móvil: el móvil lee los caudales del SAIH Ebro.</div></div>';prMap();return;}
   info.textContent='Buscando las estaciones…';const L=await prStations(PR);
   if(!L.length){info.textContent='❌ El SAIH no responde ahora. Prueba en un rato.';return;}
@@ -82,7 +90,7 @@ async function prLoad(){const info=$('prInfo'),list=$('prList');
   await prGlofas(L);info.textContent=`${L.length} estaciones del SAIH Ebro · previsión GloFAS`;prMap();prDraw();}
 /* 28 nov. 2026 (Pedro): el río elegido entero, de su nacimiento a su desembocadura (el Arga hasta el Aragón en Funes),
    bien marcado encima de los demás ríos, y el mapa encuadrado a todo su recorrido. Trazado: OpenStreetMap (rios.js). */
-const PR_RE={arga:/^arga( ibaia)?$/i,irati:/^irati( ibaia)?$/i,ega:/^ega( ibaia)?$/i,aragon:/^(r[ií]o arag[oó]n|aragoi ibaia)$/i,ebro:/^(r[ií]o ebro|ebro ibaia)$/i};
+const PR_RE={arga:/^arga( ibaia)?$/i,irati:/^irati( ibaia)?$/i,ega:/^ega( ibaia)?$/i,aragon:/^(r[ií]o arag[oó]n|aragoi ibaia)$/i,ebro:/^(r[ií]o ebro|ebro ibaia)$/i,bidasoa:/^((r[ií]o )?(bidasoa|baztan)( ibaia)?|bidasoa \/ la bidassoa)$/i};
 const prDelRio=w=>{const re=PR_RE[PR];return !!re&&[w.n,w.es,w.eu].some(n=>n&&re.test(String(n).trim()));};
 function prCauce(){if(!window.RIOS_GEO)return null;let s=90,n=-90,o=180,e=-180,hay=false;(RIOS_GEO.w||[]).forEach(w=>{if(!prDelRio(w))return;hay=true;
   w.p.forEach(q=>{s=Math.min(s,q[0]);n=Math.max(n,q[0]);o=Math.min(o,q[1]);e=Math.max(e,q[1]);});});return hay?{s,n,w:o,e}:null;}
@@ -98,11 +106,20 @@ function prFit(){const L=PST[PR]||[];if(!PM)return;const C=prCauce();
   const la=L.map(s=>s.pt[0]).concat(C?[C.s,C.n]:[]),lo=L.map(s=>s.pt[1]).concat(C?[C.w,C.e]:[]);
   if(!la.length)return PM.fit(41.9,43.3,-2.5,-0.7);
   PM.fit(Math.min(...la)-.03,Math.max(...la)+.03,Math.min(...lo)-.05,Math.max(...lo)+.05);}
+// Bidasoa: caudal de ahora (Gobierno de Navarra) × lo que sube o baja GloFAS. Si la estación no manda datos (fuera de
+// servicio o más de 3 h sin dato), se enseña el caudal que da el propio modelo. Sin umbrales oficiales: el color sale de
+// cuánto crece (como en los ríos sin umbral), y hoy, del estado que da la propia estación.
+function prEstadoN(s,d){const e=s.nb,g=PGF[s.code];if(!g)return {c:'#9e9e9e',t:'sin datos'};
+  const i0=Math.max(0,g.t.indexOf(ymd(new Date()))),g0=Math.max(.05,g.q[i0]||0),gd=g.q[Math.min(g.q.length-1,i0+d)];if(gd==null)return {c:'#9e9e9e',t:'sin datos'};
+  const vivo=e.q!=null&&e.h&&Date.now()-e.h<3*3600e3&&!/fuera de servicio|aver/i.test(e.estado||''),f=Math.max(.05,Math.min(20,gd/g0));
+  const qp=vivo?e.q*f:gd,np=vivo&&e.nv!=null?e.nv*Math.pow(f,.6):null;let lv=f>=4?2:f>=2.2?1:0;
+  if(d===0&&vivo){if(/alerta/i.test(e.estado)&&!/pre/i.test(e.estado))lv=2;else if(/prealerta|aviso|precauci/i.test(e.estado))lv=Math.max(lv,1);}
+  return {c:['#43a047','#f9a825','#e53935'][lv],lv,qp,np,f,q:vivo?e.q:null,n:vivo?e.nv:null,mod:!vivo};}
 function prDraw(){if(PM){prFit();PM.draw();}const L=PST[PR]||[];if(!L.length)return;
   const bar=(v,mx,c)=>`<span style="display:block;height:9px;border-radius:5px;background:rgba(127,127,127,.18);overflow:hidden;margin-top:4px"><span style="display:block;height:100%;width:${Math.max(2,Math.min(100,v/mx*100))}%;background:${c}"></span></span>`;
   $('prList').innerHTML=`<div class="card"><b>${PRIOS.find(r=>r[0]===PR)[1]} Río ${PRIOS.find(r=>r[0]===PR)[2]} · ${dName(PD).toLowerCase()}</b>${L.map(s=>{const E=[0,1,2,3].map(d=>prEstado(s,d)),e=E[PD],mx=Math.max(1,...E.map(x=>x.qp||0),e.q||0)*1.15;
     return `<div class="st" data-c="${s.code}" style="display:block;cursor:pointer"><div style="display:flex;justify-content:space-between;gap:8px"><b>${s.io==='in'?'⬅️ ':s.io==='out'?'➡️ ':''}${esc(s.name)}</b><span class="amPill" style="background:${e.c}">${e.lv===2?'Alerta':e.lv===1?'Precaución':e.c==='#9e9e9e'?'—':'Normal'}</span></div>
-     ${e.q!=null?`<div class="s">Ahora: <b>${fmtN(e.q,1)} m³/s</b>${e.n!=null?' · nivel '+fmtN(e.n,2)+' m':''}${bar(e.q,mx,'#1e88e5')}</div>`:'<div class="s">Sin caudal ahora</div>'}
+     ${e.q!=null?`<div class="s">Ahora: <b>${fmtN(e.q,1)} m³/s</b>${e.n!=null?' · nivel '+fmtN(e.n,2)+' m':''}${bar(e.q,mx,'#1e88e5')}</div>`:e.mod?'<div class="s">La estación no manda datos ahora: las cifras son <b>solo del modelo</b> GloFAS, menos fiables.</div>':'<div class="s">Sin caudal ahora</div>'}
      ${PD>0&&e.qp!=null?`<div class="s">${dName(PD)}: ≈ <b>${fmtN(e.qp,1)} m³/s</b> (${e.f>=1?'×'+fmtN(e.f,1):'baja'})${bar(e.qp,mx,e.c)}</div>`:''}
      <div class="s" style="margin-top:4px">${E.map((x,d)=>`<span title="${dName(d)}" style="display:inline-block;width:22%;text-align:center;border-radius:6px;padding:1px 0;margin-right:2%;background:${x.c}22;border:1px solid ${x.c};font-size:11.5px">${d===0?'hoy':dName(d).slice(0,3)} ${x.qp!=null?fmtN(x.qp,0):'—'}</span>`).join('')}</div>
      ${e.u?`<div class="s" style="opacity:.75">Umbrales de nivel: 🟡 ${fmtN(e.u.col1,2)} m · 🟠 ${fmtN(e.u.col2,2)} m · 🔴 ${fmtN(e.u.col3,2)} m</div>`:''}</div>`;}).join('')}</div>`;
