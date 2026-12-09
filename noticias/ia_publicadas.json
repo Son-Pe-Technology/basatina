@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "f06ebd84273e",
+   "pub": "2026-12-09T19:17Z",
+   "titulo": "Detenido en Tudela tras agredir a policías durante una intervención",
+   "texto": "La Policía Local de Tudela detuvo el martes 8 de diciembre, alrededor de las once de la mañana, a un hombre acusado de agredir a dos agentes y de varios delitos conexos. Los hechos sucedieron en la avenida de Zaragoza después de que cruzara la calzada de forma repentina mientras circulaba una patrulla.\n\nLa conductora del vehículo policial tuvo que frenar con brusquedad para evitar un atropello. Cuando los agentes le pidieron que se identificara, se negó a colaborar. Los policías también observaron que consumía drogas en la vía pública. Al intentar marcharse del lugar sin obedecer los requerimientos, la agente procedió a su detención.\n\nSegún la Policía Local, el detenido respondió con violencia contra ella y su compañero, originándose un forcejeo en el suelo donde los golpeó. Dos patrullas acudieron como refuerzo. Durante el incidente, un viandante que presenciaba la escena intervino para ayudar a los policías, aunque también resultó golpeado en el pecho y en una mano.\n\nTras la llegada de las dotaciones adicionales, se consumó la detención y fue trasladado a las dependencias de la Policía Foral. Tanto los dos agentes como el ciudadano que colaboró sufrieron lesiones. La Policía Local expresó su reconocimiento público hacia la ayuda prestada por el testigo.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-un-joven-de-23-anos-por-agredir-a-dos-agentes-de-la-policia-local-en-tudela-tras-ser-requerido-para-identificarse/"
+    },
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/joven-agrede-dos-policias-ciudadano-tudela-detencion-20261209_3490388.html"
+    }
+   ]
+  },
+  {
    "id": "93b278141f20",
    "pub": "2026-12-09T18:56Z",
    "titulo": "Detenidos tras agredir a tres policías durante una pelea en San Juan",
