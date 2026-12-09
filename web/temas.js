@@ -96,6 +96,7 @@ async function nwRender(){const D=await nwLoad();const L=(D.items||[]);
   $('nwL').innerHTML=V.length?V.slice(0,300).map(nwRow).join(''):`<div class="note">${L.length?(NWC==='Sucesos'?'Los sucesos solo los contamos nosotros, sin nombres de personas: están arriba, en «Noticias de BasatiNA».':'No hay titulares de este tipo ahora mismo.'):'Los titulares llegan en un rato (se preparan solos cada 2 horas).'}</div>`;nwBind($('nwL'));
   $('nwT').textContent=D.t?'Actualizado '+hace(D.t)+'. Titulares y enlaces de cada medio; la noticia completa está en su web.':'';}
 $('nwF').onchange=e=>{NWF=e.target.value;nwRender();};
+window.nwRender=nwRender;   // 9 dic. 2026: la pantalla «Titulares de otros medios» (noticias-hoy.js) la llama desde fuera; sin esto se quedaba en «Cargando…»
 hook('noticias',()=>nwRender());
 // 4 dic. 2026: las pestañas de arriba de Noticias (noticias-pestanas.js) eligen el tipo para los titulares
 window.nwSetCat=c=>{NWC=c||'Todo';nwRender();};
