@@ -31,7 +31,7 @@ const M6_GRUPOS=[
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
- ['Cuadrilla BasatiNA','foto-prev-valle.webp',['comunidad','fotos','buzon','refranes','enviar']]];
+ ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp',['comunidad','fotos','buzon','refranes','enviar']]];
 /* familias: la primera es la que sale en el menú; las demás, como pestañas dentro */
 const M6_FAM={
  tiempo:[['tiempo','Ahora'],['radar','Radar y satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
@@ -109,7 +109,7 @@ body.bna #bnaDGrid>.dgroup.m6G[data-m6="Vivir en Navarra"]{background-image:line
 /* «BasatiNA» lleva el «NA» en otro trozo: sin hueco entre «Basati» y «NA» (el icono lleva su propio margen) */
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]>span{gap:0 !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]>span>:first-child{margin-right:8px}
-body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-prev-valle.webp') !important}
+body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-cuadrilla2.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G[data-m6="Ocio"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-ocio.webp') !important}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>span{color:#fff !important;font-size:20px;font-weight:800;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 body.bna #bnaDGrid>.dgroup.m6G.m6Ft>i{color:#fff !important;text-shadow:0 1px 4px rgba(0,0,0,.6)}

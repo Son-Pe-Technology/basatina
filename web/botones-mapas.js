@@ -55,7 +55,7 @@ body.bna #t-cerca .card .st{background:#f7faf5;border:1.5px solid #d5dfd2!import
 /* 28 nov. 2026 · fotos nuevas de los grupos del menú, con su autor en una esquina */
 html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Noticias"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-hoy.webp') !important}
 html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Tiempo y ríos"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-rios.webp') !important}
-html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-cuadrilla.webp') !important}
+html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Cuadrilla BasatiNA"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('foto-menu-cuadrilla2.webp') !important}   /* 9 dic. 2026 (Sonia): acuarela de San Fermín en procesión (ilustración hecha con IA) */
 html body.bna #bnaDGrid>.dgroup.m6G{position:relative}
 html body.bna #bnaDGrid>.dgroup.m6G>.m6Cr{position:absolute;right:10px;top:8px;font-size:10px;font-weight:700;font-style:normal;color:#fff;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.7);pointer-events:none}`;
 document.head.appendChild(css);
@@ -154,11 +154,11 @@ const MOV=[['foto-moverse-tren.webp','Pedrito']];   // 5 dic. 2026: la vía del 
 const mv=MOV[Math.floor(Math.random()*MOV.length)];
 // url() no admite var(): se pone la regla con la foto que toca
 const cssMv=document.createElement('style');cssMv.textContent=`html body.bna #bnaDGrid>.dgroup.m6G[data-m6="Moverse"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%),url('${mv[0]}') !important}`;document.head.appendChild(cssMv);
-const CR={'Historia':'Pedrito','Noticias':'Sonia','Localidades':'Pedrito','Tiempo y ríos':'Pedrito','Naturaleza y salidas':'Sonia','Moverse':mv[1],'Vivir en Navarra':'Pedrito','Ocio':'Pedrito','Cuadrilla BasatiNA':'Foto libre'};   // las demás del menú son fotos de Pedro (24 nov.)
+const CR={'Historia':'Pedrito','Noticias':'Sonia','Localidades':'Pedrito','Tiempo y ríos':'Pedrito','Naturaleza y salidas':'Sonia','Moverse':mv[1],'Vivir en Navarra':'Pedrito','Ocio':'Pedrito','Cuadrilla BasatiNA':'Ilustración IA'};   // las demás del menú son fotos de Pedro (24 nov.)
 function creditos(){document.querySelectorAll('#bnaDGrid>.dgroup.m6G').forEach(g=>{const k=g.dataset.m6,
     fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[k],t=fp&&fp.f?(fp.a||'Foto libre'):CR[k];if(!t)return;   // la foto puesta desde el móvil manda
   let e=g.querySelector(':scope>.m6Cr');if(!e){e=document.createElement('em');e.className='m6Cr';g.appendChild(e);}
-  if(e.textContent!=='© '+t)e.textContent='© '+t;});}
+  const tx=/^Ilustración/.test(t)?t:'© '+t;if(e.textContent!==tx)e.textContent=tx;});}   // «Ilustración IA» sin ©
 window.m6Creditos=creditos;
 const dg=document.getElementById('bnaDGrid')||document.getElementById('drawer');
 if(dg)new MutationObserver(creditos).observe(dg,{childList:true,subtree:true});creditos();
