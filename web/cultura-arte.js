@@ -23,9 +23,10 @@ const N=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 
 /* ---------- los grupos: [clave, nombre corto, explicación, color, dibujo (SVG 24×24, en blanco)] ---------- */
 const G=[
- ['r','Religioso','Iglesias, ermitas, monasterios y catedrales','#6a4c93','<path d="M12 3v18M6.5 8.5h11"/>'],
+ /* 9 dic. 2026 (Sonia): en el desplegable, primero castillos, luego monumentos y luego lo religioso */
  ['f','Castillos y palacios','Castillos, palacios, murallas y conjuntos históricos','#a0522d','<path d="M6 21V9h12v12M6 9V5h2.4v2h2.2V5h2.8v2h2.2V5H18v4M10 21v-4a2 2 0 0 1 4 0v4"/>'],
  ['m','Monumentos','Estatuas, esculturas, puentes, molinos y hórreos','#00796b','<circle cx="12" cy="5" r="2"/><path d="M9.5 9h5l-.8 6h-3.4zM8.5 18h7M7 21h10"/>'],
+ ['r','Religioso','Iglesias, ermitas, monasterios y catedrales','#6a4c93','<path d="M12 3v18M6.5 8.5h11"/>'],
  ['p','Pinturas','Pinturas murales, frescos y retablos','#c2185b','<path d="M19 3.5l1.5 1.5-8 8L11 11.5zM10.5 12.5c-2 0-3.2 1.2-3.5 3-.3 1.6-1 2.8-2.5 3.5 3.5.5 6.5-.5 7-3.2.2-1.2-.2-2.4-1-3.3z"/>'],
  ['a','Arqueología','Dólmenes, menhires, crómlechs, yacimientos y patrimonio etnográfico','#795548','<path d="M12 3.5c2.6 0 4 3 4 6.3 0 2.6-1.4 4.4-4 4.4s-4-1.8-4-4.4c0-3.3 1.4-6.3 4-6.3zM9.8 17.3c0-1 1-1.6 2.2-1.6s2.2.6 2.2 1.6v1.2c0 1.2-1 2-2.2 2s-2.2-.8-2.2-2z"/>'],
  ['o','Otros lugares','Plazas, ayuntamientos y otros lugares de interés','#1565c0','<path d="M12 3.5l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.1l-5.1 2.8 1.1-5.6-4.2-3.9 5.7-.7z"/>'],
@@ -64,6 +65,16 @@ const st=document.createElement('style');st.textContent=`
 #t-arte .arFila{display:flex;gap:8px;margin-top:10px}#t-arte .arFila .town{flex:1;min-width:0;margin:0}#t-arte .arFila .btn{flex:none;white-space:nowrap}
 #t-arte .arMapa{position:relative;height:58vh;min-height:320px;margin:0 6px 10px;border-radius:18px;overflow:hidden;background:#dfe6dc}
 #t-arte .arMapa.arFijo .maplibregl-canvas-container,#t-arte .arMapa.arFijo canvas{touch-action:pan-y!important}
+#t-arte .arAmp{position:absolute;right:10px;bottom:34px;z-index:3;width:44px;height:44px;border:0;border-radius:14px;background:rgba(255,255,255,.94);color:#1e2a1c;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.arGrande{position:fixed!important;inset:0!important;z-index:9000!important;height:auto!important;min-height:0!important;margin:0!important;border-radius:0!important}
+.arGrande .arAmp{display:none}
+.arGrande{background:#dfe6dc!important}.arGrande canvas{background:transparent!important;border-radius:0!important;width:100%}
+.arGCab{position:absolute;left:0;right:0;top:0;z-index:4;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 10px;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0));color:#fff;font-weight:800;font-size:16px;pointer-events:none}
+.arGCab b{flex:1;text-shadow:0 1px 4px rgba(0,0,0,.6)}.arGCab button{pointer-events:auto;border:0;width:42px;height:42px;border-radius:21px;background:rgba(255,255,255,.94);color:#1e2a1c;font-size:18px;font-weight:900;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.arGFi{position:absolute;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 40px);z-index:4;display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.arGFi>i{flex:none;width:32px;height:32px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;background:var(--c)}
+.arGFi>div{flex:1;min-width:0}.arGFi b{display:block;font-size:15px;line-height:1.25}.arGFi small{display:block;color:#6b7a70;font-size:12.5px}
+.arGFi button{flex:none;border:0;border-radius:12px;background:#3d7031;color:#fff;font:inherit;font-weight:700;font-size:13.5px;padding:8px 11px;cursor:pointer}
 #t-arte .arMapa canvas{background:transparent!important;border-radius:0!important;width:100%}#t-arte .arMapa .maplibregl-canvas{outline:none}
 #t-arte .arFicha .arFoto{width:100%;max-height:240px;object-fit:cover;border-radius:12px;display:block;margin-bottom:10px;background:#eef1ec}
 #t-arte .arFicha h3{margin:0;font-size:18px;line-height:1.25}
@@ -163,12 +174,13 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
      pero se puede ampliar (dos dedos, doble toque o tocando un círculo). Ya ampliado, se arrastra; al volver a
      alejarlo del todo, se recoloca y vuelve a quedar fijo. */
   const NAVB=[[-2.5,41.9],[-0.72,43.32]];let Z0=m.getZoom();
-  const fijo=()=>{const dentro=m.getZoom()>Z0+.35;if(dentro){if(!m.dragPan.isEnabled())m.dragPan.enable();}
+  const fijo=()=>{const dentro=GRANDE||m.getZoom()>Z0+.35;if(dentro){if(!m.dragPan.isEnabled())m.dragPan.enable();}
     else{if(m.dragPan.isEnabled())m.dragPan.disable();}
     W.classList.toggle('arFijo',!dentro);};
   m.once('load',()=>{Z0=m.getZoom();fijo();});
   let recoloca=false;
-  m.on('zoomend',()=>{fijo();if(recoloca||m.getZoom()>Z0+.35)return;const c=m.getCenter();if(Math.abs(m.getZoom()-Z0)<.05&&Math.abs(c.lng+1.61)<.05&&Math.abs(c.lat-42.61)<.05)return;
+  window.__arFijo=fijo;
+  m.on('zoomend',()=>{fijo();if(GRANDE||recoloca||m.getZoom()>Z0+.35)return;const c=m.getCenter();if(Math.abs(m.getZoom()-Z0)<.05&&Math.abs(c.lng+1.61)<.05&&Math.abs(c.lat-42.61)<.05)return;
     recoloca=true;m.fitBounds(NAVB,{padding:10,duration:300},{arRecol:true});});
   m.on('moveend',e=>{if(e&&e.arRecol){recoloca=false;Z0=m.getZoom();fijo();}});
   fijo();
@@ -176,8 +188,10 @@ async function mapa(){const W=$('arMapW');if(MAP||!W)return MAP;
   m.on('styleimagemissing',e=>{const id=e.id;if(m.hasImage(id))return;if(id.startsWith('n:'))m.addImage(id,imgGrupo(id.slice(2)),{pixelRatio:2});else if(id.startsWith('t:'))m.addImage(id,imgNombre(id.slice(2)),{pixelRatio:2});});
   for(const g of G){const d=await imgIcono(g[0]);if(!m.hasImage('g:'+g[0]))m.addImage('g:'+g[0],d,{pixelRatio:2});}
   /* 9 dic. 2026 (Sonia): solo foto aérea, un poco apagada para que destaquen los iconos (el mapa con textos y colores quedaba muy cargado) */
+  const amp=document.createElement('button');amp.type='button';amp.className='arAmp';amp.textContent='⛶';amp.setAttribute('aria-label','Ampliar el mapa');
+  amp.onclick=e=>{e.stopPropagation();grande(true);};W.appendChild(amp);
   m.on('click','grupos',async e=>{const f=e.features[0];try{const z=await m.getSource('pts').getClusterExpansionZoom(f.properties.cluster_id);m.easeTo({center:f.geometry.coordinates,zoom:Math.min(z+.3,16)});}catch(x){m.easeTo({center:f.geometry.coordinates,zoom:m.getZoom()+2});}});
-  m.on('click','sitios',e=>{const f=e.features[0];ficha(D[f.properties.id],false);});
+  m.on('click','sitios',e=>{const f=e.features[0],o=D[f.properties.id];if(GRANDE)miniFicha(o);else ficha(o,false);});
   ['grupos','sitios'].forEach(l=>{m.on('mouseenter',l,()=>m.getCanvas().style.cursor='pointer');m.on('mouseleave',l,()=>m.getCanvas().style.cursor='');});
   m.on('moveend',()=>lista());
   await new Promise(ok=>m.loaded()?ok():m.once('load',ok));pueblos(m);borde(m);
@@ -199,6 +213,23 @@ function lista(){if(!D)return;const el=$('arList');let L=visibles(),dentro=L.len
     (L.length>VER?`<div class="row" style="margin-top:6px"><button class="btn" id="arMas" style="flex:1">Ver ${fmtN(Math.min(40,L.length-VER),0)} más</button></div>`:'');
   el.querySelectorAll('.arIt').forEach(x=>x.onclick=()=>ficha(D[+x.dataset.id],true));
   const mb=$('arMas');if(mb)mb.onclick=()=>{VER+=40;lista();};}
+
+/* ---------- ⛶ mapa a pantalla completa (9 dic. 2026, Sonia): como los demás mapas de la app. Dentro se mueve libremente;
+   al tocar un icono sale abajo su nombre con «Ver ficha». Se cierra con ✕, con el «atrás» del móvil o al cambiar de pantalla. ---------- */
+let GRANDE=false,HUECO=null;
+function grande(si){const W=$('arMapW');if(!W||!MAP||si===GRANDE)return;GRANDE=si;
+  if(si){engancheAtras();HUECO=document.createElement('div');HUECO.style.height=W.offsetHeight+'px';HUECO.style.margin='0 6px 10px';W.replaceWith(HUECO);document.body.appendChild(W);W.classList.add('arGrande');
+    W.insertAdjacentHTML('beforeend','<div class="arGCab"><b>Cultura y arte</b><button type="button" aria-label="Cerrar">✕</button></div>');
+    W.querySelector('.arGCab button').onclick=()=>grande(false);document.documentElement.style.overflow='hidden';}
+  else{W.querySelectorAll('.arGCab,.arGFi').forEach(x=>x.remove());W.classList.remove('arGrande');if(HUECO){HUECO.replaceWith(W);HUECO=null;}document.documentElement.style.overflow='';}
+  setTimeout(()=>{try{MAP.resize();if(window.__arFijo)__arFijo();}catch(e){}lista();},60);}
+function miniFicha(o){const W=$('arMapW');if(!W||!o)return;let c=W.querySelector('.arGFi');if(!c){c=document.createElement('div');c.className='arGFi';W.appendChild(c);}
+  const k=icoDe(o)||o.g[0],g=GK[k];c.style.setProperty('--c',g[3]);
+  c.innerHTML=`<i>${svg(k,17,'#fff')}</i><div><b>${X(o.n)}</b><small>${X([o.loc,g[1]].filter(Boolean).join(' · '))}</small></div><button type="button">Ver ficha ›</button>`;
+  if(MAP)MAP.setFilter('sel',['==',['get','id'],o.id]);
+  c.querySelector('button').onclick=()=>{grande(false);setTimeout(()=>ficha(o,false),120);};}
+// el «atrás» del móvil cierra el mapa grande (atras.js se carga después que este archivo: se engancha al abrir)
+function engancheAtras(){const _a=window.basatinaAtras;if(_a&&_a.__ar)return;const f=function(){if(GRANDE){grande(false);return true;}return _a?_a.apply(this,arguments):false;};f.__ar=1;window.basatinaAtras=f;}
 
 /* ---------- ficha ---------- */
 function ficha(o,volar){if(!o)return;SEL=o.id;const f=$('arFicha');
@@ -232,7 +263,7 @@ async function abre(){if(!listo){listo=true;
 svHook('arte',abre);
 
 /* «Museos y monumentos» (patrimonio) se queda sin menú: quien la abra (accesos, búsqueda, enlaces viejos) viene aquí */
-const _st=showTab;showTab=function(t){if(t==='patrimonio')t='arte';return _st.apply(this,[t].concat([].slice.call(arguments,1)));};
+const _st=showTab;showTab=function(t){if(GRANDE)grande(false);if(t==='patrimonio')t='arte';return _st.apply(this,[t].concat([].slice.call(arguments,1)));};
 
 try{const E={'Cultura y arte':['Kultura eta artea','Culture and art','Culture et art'],'Todo':['Dena','All','Tout'],'Religioso':['Erlijiosoa','Religious','Religieux'],
   'Castillos y palacios':['Gazteluak eta jauregiak','Castles and palaces','Châteaux et palais'],'Monumentos':['Monumentuak','Monuments','Monuments'],'Pinturas':['Margolanak','Paintings','Peintures'],
