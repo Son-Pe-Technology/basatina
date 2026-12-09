@@ -60,7 +60,7 @@ const CF={
  // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero y Vivienda
  vias3:['foto-cab2-vias3.webp','N-135 con niebla y lluvia',S,PR,''],
  setas:['foto-cab2-setas.webp','boletus entre el musgo','Alejandro P.',CE,''],   // 3 dic. 2026: la foto es de Alejandro P.
- comarcas:['foto-cab2-comarcas.webp','valle del Pirineo en otoño',S,PR,''],   // 3 dic. 2026: pestaña «Comarcas y valles» de Localidades
+ comarcas:['foto-cab2-comarcas.webp','valle del Pirineo en otoño','Txus',CE,''],   // 3 dic. 2026: pestaña «Comarcas y valles» de Localidades · 9 dic. 2026 (Sonia): la foto es de Txus
  vivienda:['foto-cab2-vivienda.webp','grúas al atardecer',P,PR,'']
 };
 const st=document.createElement('style');st.textContent=`
@@ -112,7 +112,8 @@ const CF_FULL=new Set(['comarcas','vias3','setas','vivienda','biodiversidad','mo
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;
-  const t=typeof BNTAB!=='undefined'?BNTAB:'';const m=(el.style.backgroundImage||'').match(/url\("?([^")]+)"?\)/);if(!m)return;
+  // 9 dic. 2026 (Sonia): en Localidades con la pestaña «Comarcas y valles» marcada, la foto grande es la de Comarcas, no la de Localidades
+  let t=typeof BNTAB!=='undefined'?BNTAB:'';if(t==='pueblos'&&document.querySelector('#pbTabs button.on[data-v="c"]'))t='comarcas';const m=(el.style.backgroundImage||'').match(/url\("?([^")]+)"?\)/);if(!m)return;
   const box=document.getElementById('foBox'),img=document.getElementById('foBoxI'),tx=document.getElementById('foBoxT');if(!box||!img)return;
   // las fotos enteras NO van sueltas en web/ (el actualizador las bajaría a todos los móviles): están en
   // web/fotos-full/ y se piden a GitHub solo cuando alguien toca la cabecera. Sin internet, se ve la cabecera.
