@@ -19,7 +19,7 @@ jobs:
       - name: Explorar (lista de fuentes y campos)
         run: python3 tools/cultura.py --explorar || true
       - name: Descargar
-        run: python3 tools/cultura.py --datos || true
+        run: python3 tools/cultura.py
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions"
