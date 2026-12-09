@@ -53,8 +53,8 @@ body.bna #pvSec.fsFoto .pvsT{z-index:1}
 .fsCred{font-size:11px;color:var(--mut);margin:0 8px 12px;line-height:1.45}.fsCred a{color:inherit}`;
 document.head.appendChild(st);
 
-// ── 3.ª tanda (22 nov. 2026): fotos de Pedro (Pedro Iglesias Goñi, fotos propias) en vez de las de Commons ──
-(function(){const P='Pedro Iglesias Goñi',F='foto propia';
+// ── 3.ª tanda (22 nov. 2026): fotos de Pedro (Pedrito, fotos propias) en vez de las de Commons ──
+(function(){const P='Pedrito',F='foto propia';
  Object.assign(FS_CAB,{natfau:'foto-natfau-cabecera.webp',astro:'foto-astro-cabecera.webp',monte:'foto-monte-cabecera.webp',patrimonio:'foto-patrimonio-cabecera.webp'});
  const cab={natfau:'Cabecera: milano real (galforro)',astro:'Cabecera: luna llena entre los árboles',monte:'Cabecera: cascada de Ixkier, valle de Larraun',patrimonio:'Cabecera: Palacio Real de Olite'};
  for(const k in cab){const L=FS_CRED[k]||(FS_CRED[k]=[]);const e=[cab[k],P,F,''];if(L.length&&/^Cabecera/.test(L[0][0]))L[0]=e;else L.unshift(e);}
@@ -63,7 +63,7 @@ document.head.appendChild(st);
 // Las secciones sin foto propia en FS_CAB usan la foto de su escena (PVS_ESC: cielo, agua, bosque…). Casi todas son fotos de Pedro.
 const FS_ESC={cielo:'foto-esc-cielo.webp',agua:'foto-esc-agua.webp',bosque:'foto-esc-bosque.webp',pueblo:'foto-esc-pueblo.webp',carretera:'foto-esc-carretera.webp',
  fiesta:'foto-esc-fiesta.webp',bokeh:'foto-esc-bokeh.webp',sismo:'foto-esc-sismo.webp',topo:'foto-esc-topo.webp',aurora:'foto-esc-aurora.webp',energia:'foto-esc-energia.webp'};
-const FS_ESC_CRED=(()=>{const P='Pedro Iglesias Goñi',F='foto propia';return{
+const FS_ESC_CRED=(()=>{const P='Pedrito',F='foto propia';return{
  cielo:[['Cabecera: cúmulo de tormenta',P,F,'']],agua:[['Cabecera: Nacedero del Urederra',P,F,'']],bosque:[['Cabecera: hayedo en otoño',P,F,'']],
  pueblo:[['Cabecera: Monumento a los Fueros, Pamplona',P,F,'']],fiesta:[['Cabecera: Frontón Labrit, Pamplona',P,F,'']],bokeh:[['Cabecera: cielo de nubes',P,F,'']],
  sismo:[['Cabecera: cueva de Mendukilo (Astitz, Larraun)',P,F,'']],topo:[['Cabecera: camino bajo los cortados de Urbasa',P,F,'']],aurora:[['Cabecera: luna entre los árboles',P,F,'']],
@@ -71,39 +71,39 @@ const FS_ESC_CRED=(()=>{const P='Pedro Iglesias Goñi',F='foto propia';return{
  energia:[['Cabecera: aerogeneradores en el Alto del Perdón','Ricardo Fernández','CC BY 2.0','https://commons.wikimedia.org/wiki/File:Alto_del_Perd%C3%B3n-richardfdez-02.jpg']]};})();
 FS_CAB.tiempo='foto-tiempo-miren.webp';FS_CRED.tiempo=[['Cabecera: gotas de lluvia en el cristal','Miren I.G.','foto propia','']];
 FS_CAB.clima='foto-clima-miren.webp';FS_CRED.clima=[['Cabecera: puesta de sol','Miren I.G.','foto propia','']];
-FS_CAB.nieve='foto-nieve-pedro.webp';FS_CRED.nieve=[['Cabecera: nevada en el parque','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.biodiversidad='foto-biodiv-pedro.webp';FS_CRED.biodiversidad=[['Cabecera: caballos en el bosque','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.ident='foto-ident-pedro.webp';FS_CRED.ident=[['Cabecera: hojas de haya','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.pueblos='foto-pueblos-pedro.webp';FS_CRED.pueblos[0]=['Cabecera: pueblo entre montes','Pedro Iglesias Goñi','foto propia',''];
-FS_CAB.comer='foto-comer-pedro.webp';(FS_CRED.comer=FS_CRED.comer||[[]])[0]=['Cabecera: plato con humo de hielo seco','Pedro Iglesias Goñi','foto propia',''];
+FS_CAB.nieve='foto-nieve-pedro.webp';FS_CRED.nieve=[['Cabecera: nevada en el parque','Pedrito','foto propia','']];
+FS_CAB.biodiversidad='foto-biodiv-pedro.webp';FS_CRED.biodiversidad=[['Cabecera: caballos en el bosque','Pedrito','foto propia','']];
+FS_CAB.ident='foto-ident-pedro.webp';FS_CRED.ident=[['Cabecera: hojas de haya','Pedrito','foto propia','']];
+FS_CAB.pueblos='foto-pueblos-pedro.webp';FS_CRED.pueblos[0]=['Cabecera: pueblo entre montes','Pedrito','foto propia',''];
+FS_CAB.comer='foto-comer-pedro.webp';(FS_CRED.comer=FS_CRED.comer||[[]])[0]=['Cabecera: plato con humo de hielo seco','Pedrito','foto propia',''];
 FS_CAB.cocina='foto-cocina-miren.webp';(FS_CRED.cocina=FS_CRED.cocina||[[]])[0]=['Cabecera: campo de trigo','Miren I.G.','foto propia',''];
 try{FS_CRED.cocina[1]=['Recetas: garbanzos con chorizo','Embutidos Arrieta','foto cedida',''];FS_CRED.cocina[2]=['Productos típicos: chistorra, morcilla y panceta','Embutidos Arrieta','foto cedida',''];}catch(e){}
-FS_CAB.patrimonio='foto-patrimonio-roncesvalles.webp';(FS_CRED.patrimonio=FS_CRED.patrimonio||[[]])[0]=['Cabecera: Real Colegiata de Roncesvalles, Nuestra Señora de Roncesvalles','Pedro Iglesias Goñi','foto propia',''];
+FS_CAB.patrimonio='foto-patrimonio-roncesvalles.webp';(FS_CRED.patrimonio=FS_CRED.patrimonio||[[]])[0]=['Cabecera: Real Colegiata de Roncesvalles, Nuestra Señora de Roncesvalles','Pedrito','foto propia',''];
 FS_CAB.temporada='foto-temporada-miren.webp';(FS_CRED.temporada=FS_CRED.temporada||[[]])[0]=['Cabecera: campo de trigo','Miren I.G.','foto propia',''];
 FS_CAB.salud='foto-salud-cielo.webp';(FS_CRED.salud=FS_CRED.salud||[[]])[0]=['Cabecera: cielo al atardecer','Miren I.G.','foto propia',''];
 FS_CAB.medic='foto-medic-lavanda.webp';(FS_CRED.medic=FS_CRED.medic||[[]])[0]=['Cabecera: campo de lavanda','Miren I.G.','foto propia',''];
 FS_CAB.farmacia='foto-farmacia-botica.webp';(FS_CRED.farmacia=FS_CRED.farmacia||[[]])[0]=['Cabecera: botica antigua','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com'];
 FS_CAB.centros='foto-centros-hospital.webp';(FS_CRED.centros=FS_CRED.centros||[[]])[0]=['Cabecera: entrada del antiguo Hospital de Navarra, Pamplona','Miren I.G.','foto propia',''];
-FS_CAB.relax='foto-relax-cascada.webp';(FS_CRED.relax=FS_CRED.relax||[[]])[0]=['Cabecera: cascada en el río','Pedro Iglesias Goñi','foto propia',''];
+FS_CAB.relax='foto-relax-cascada.webp';(FS_CRED.relax=FS_CRED.relax||[[]])[0]=['Cabecera: cascada en el río','Pedrito','foto propia',''];
 FS_CAB.sismo='foto-sismo-foz.webp';FS_CRED.sismo=[['Cabecera: foz entre cortados de roca','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com']];
-FS_CAB.jcadenas='foto-cadenas-escudo.webp';FS_CRED.jcadenas=[['Cabecera: escudo de Navarra en piedra','Pedro Iglesias Goñi','foto propia','']];
+FS_CAB.jcadenas='foto-cadenas-escudo.webp';FS_CRED.jcadenas=[['Cabecera: escudo de Navarra en piedra','Pedrito','foto propia','']];
 FS_CAB.jdonde='foto-jdonde-pueblo.webp';FS_CRED.jdonde=[['Cabecera: pueblo navarro','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com']];
 FS_CAB.jcruci='foto-cruci-ciudadela.webp';FS_CRED.jcruci=[['Cabecera: fosos de la Ciudadela de Pamplona','JLVwiki','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:La_Ciudadela_de_Pamplona_(Navarra)-10.jpg']];
 FS_CAB.cerca='foto-cerca-lesaka.webp';FS_CRED.cerca=[['Cabecera: calle con el regato, Lesaka','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com']];
-FS_CAB.caudal='foto-caudal-cascada.webp';FS_CRED.caudal=[['Cabecera: cascada en el río','Pedro Iglesias Goñi','foto propia','']];
+FS_CAB.caudal='foto-caudal-cascada.webp';FS_CRED.caudal=[['Cabecera: cascada en el río','Pedrito','foto propia','']];
 FS_CAB.emb='foto-emb-sonia.webp';FS_CRED.emb=[['Cabecera: embalse al atardecer','Sonia U.P.','foto propia','']];
-FS_CAB.prev='foto-prev-valle.webp';FS_CRED.prev=[['Cabecera: valle entre montes','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.incid='foto-incid-burguete.webp';FS_CRED.incid=[['Cabecera: coche antiguo en Burguete/Auritz (matrícula difuminada)','Pedro Iglesias Goñi','foto propia','']];
+FS_CAB.prev='foto-prev-valle.webp';FS_CRED.prev=[['Cabecera: valle entre montes','Pedrito','foto propia','']];
+FS_CAB.incid='foto-incid-burguete.webp';FS_CRED.incid=[['Cabecera: coche antiguo en Burguete/Auritz (matrícula difuminada)','Pedrito','foto propia','']];
 FS_CAB.puertos='foto-puertos-miren.webp';FS_CRED.puertos=[['Cabecera: carretera bajo un cielo aborregado','Miren I.G.','foto propia','']];
 FS_CAB.camaras='foto-camaras-ap15.webp';FS_CRED.camaras=[['Cabecera: autopista AP-15 en Marcilla','Zarateman','CC0','https://commons.wikimedia.org/wiki/File:Marcilla_-_AP-15_(1).jpg']];
 FS_CAB.vias3='foto-vias3-miren.webp';FS_CRED.vias3=[['Cabecera: cielo de tormenta (mammatus)','Miren I.G.','foto propia','']];
 FS_CAB.mercados='foto-mercados-sdomingo.webp';FS_CRED.mercados=[['Cabecera: Mercado de Santo Domingo, Pamplona','Millars','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Market_of_Santo_Domingo,_Pamplona_02.jpg']];
 FS_CAB.mascotas='foto-mascotas-chou.webp';(FS_CRED.mascotas=FS_CRED.mascotas||[[]])[0]=['Cabecera: Chou','Sonia U.P.','foto propia',''];
-FS_CAB.voluntariado='foto-volunt-haya.webp';FS_CRED.voluntariado=[['Cabecera: haya recién plantada','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.empleo='foto-empleo-gruas.webp';FS_CRED.empleo=[['Cabecera: grúas de obra junto a El Sadar, Pamplona','Pedro Iglesias Goñi','foto propia','']];
-FS_CAB.vivienda='foto-vivienda-eos.webp';(FS_CRED.vivienda=FS_CRED.vivienda||[[]])[0]=['Cabecera: obras de viviendas junto a El Sadar, Pamplona','Pedro Iglesias Goñi','foto propia',''];
+FS_CAB.voluntariado='foto-volunt-haya.webp';FS_CRED.voluntariado=[['Cabecera: haya recién plantada','Pedrito','foto propia','']];
+FS_CAB.empleo='foto-empleo-gruas.webp';FS_CRED.empleo=[['Cabecera: grúas de obra junto a El Sadar, Pamplona','Pedrito','foto propia','']];
+FS_CAB.vivienda='foto-vivienda-eos.webp';(FS_CRED.vivienda=FS_CRED.vivienda||[[]])[0]=['Cabecera: obras de viviendas junto a El Sadar, Pamplona','Pedrito','foto propia',''];
 FS_CAB.energia='foto-energia-miren.webp';FS_CRED.energia=[['Cabecera: molinos al atardecer','Miren I.G.','foto propia','']];
-FS_CAB.monte='foto-monte-aralar.webp';FS_CRED.monte=[['Cabecera: Santuario de San Miguel de Aralar','Pedro Iglesias Goñi','foto propia','']];
+FS_CAB.monte='foto-monte-aralar.webp';FS_CRED.monte=[['Cabecera: Santuario de San Miguel de Aralar','Pedrito','foto propia','']];
 // 22 nov. 2026 (Pedro): nuevas cabeceras para «Para los peques» (parque infantil de Aranzadi) y «Cartelera de cine» (cines Saide Carlos III)
 FS_CAB.peques='foto-peques-aranzadi.webp';(FS_CRED.peques=FS_CRED.peques||[[]])[0]=['Cabecera: parque infantil de Aranzadi, Pamplona','JLVwiki','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Parque_de_Aranzadi,_Pamplona_3.jpg'];
 FS_CAB.cines='foto-cines-cabecera.webp';FS_CRED.cines=[['Cabecera: cines Saide Carlos III, Pamplona','Zarateman','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Pamplona_-_Cines.JPG']];

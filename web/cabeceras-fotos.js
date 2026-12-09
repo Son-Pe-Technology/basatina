@@ -8,7 +8,7 @@
    ===================================================================== */
 (function(){
 const $=id=>document.getElementById(id);
-const P='Pedro Iglesias Goñi',S='Sonia U.P.',M='Miren I.G.',A='Embutidos Arrieta',PR='foto propia',CE='foto cedida';
+const P='Pedrito',S='Sonia U.P.',M='Miren I.G.',A='Embutidos Arrieta',PR='foto propia',CE='foto cedida';
 // sección: [foto, qué es, autor, licencia, enlace]
 const CF={
  agenda:['foto-cab2-agenda.webp','Gigantes en San Fermín','San Fermin Pamplona Navarra from España','CC0','https://commons.wikimedia.org/wiki/File:14_de_julio_d%C3%ADa_de_despedidas_(29969735828).jpg'],
