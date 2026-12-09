@@ -10,7 +10,7 @@ on:
   schedule:
     - cron: '9,39 * * * *'
   push:
-    branches: [main, tiempo-a-github]   # PRUEBA: quitar tiempo-a-github antes de fusionar
+    branches: [main]
     paths: ['raspberry/pueblos/tiempo_pueblos.py', 'raspberry/tiempo3d/tiempo3d.py', '.github/workflows/tiempo-casa.yml']
   workflow_dispatch:
 permissions:
