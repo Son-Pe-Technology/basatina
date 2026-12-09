@@ -41,7 +41,10 @@ css.textContent=`
 .ruHm .bnHm .bnHmT small{font-size:11px}
 .ruHm .bnHm .bnHmF{width:26px;height:26px}
 .ruHm .bnHm>.bnHmL{min-width:230px}
-.ruHm .bnHm:nth-child(2n)>.bnHmL{left:auto;right:0}`;
+.ruHm .bnHm:nth-child(2n)>.bnHmL{left:auto;right:0}
+input.bnBusca{display:block;width:100%!important;box-sizing:border-box;min-height:50px;padding:12px 16px!important;font-size:16px!important;border:1.5px solid #d6e2d1!important;border-radius:14px!important;background:#fff;margin:8px 0 4px!important}
+details.bnInfo{margin:4px 0 2px}details.bnInfo>summary{cursor:pointer;font-size:13.5px;font-weight:700;color:#5b6b60;list-style:none}details.bnInfo>summary::-webkit-details-marker{display:none}
+details.bnInfo[open]>summary{margin-bottom:4px}`;
 document.head.appendChild(css);
 const X=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const txt=b=>(b.textContent||'').replace(/\p{Extended_Pictographic}️?‍?\s*/gu,'').trim();
@@ -75,6 +78,13 @@ window.bnHmFiltro=hm;window.bnHmSel=(s,t)=>hmSel(s,t);
 /* ---------- 🦋 Flora y fauna ---------- */
 function flora(){const sec=$('t-biodiversidad');if(!sec)return;
   const tp=$('biTp');if(tp&&!tp.dataset.bnHm)hm(tp,'Tipo');
+  /* 9 dic. 2026 (Pedro): la explicación de arriba, plegada; el buscador encima del primer desplegable y más grueso;
+     fuera «Solo lo que se ve este mes» */
+  const card=tp&&tp.closest('.card');
+  if(card&&!card.dataset.bnFl){const nt=card.querySelector(':scope>.note');if(nt){card.dataset.bnFl='1';const d=document.createElement('details');d.className='bnInfo';
+      d.innerHTML='<summary>ℹ️ Sobre estas fichas</summary>';d.appendChild(nt);card.querySelector(':scope>b').after(d);}}
+  const q=$('biQ'),pr=card&&card.querySelector('.bnHm');if(q&&pr&&q.nextElementSibling!==pr){pr.before(q);q.classList.add('bnBusca');}
+  const mes=$('biMes');if(mes){if(mes.checked){mes.checked=false;mes.dispatchEvent(new Event('change'));}const l=mes.closest('label');if(l)l.style.setProperty('display','none','important');}
   [['biGBc','Grupo'],['biZBc','Zona']].forEach(([id,t])=>{const b=$(id);if(!b||b.dataset.bnHm)return;
     const tl=b.previousElementSibling&&b.previousElementSibling.classList.contains('bcTit')?b.previousElementSibling:null;hm(b,t,[tl],id==='biGBc'?['Setas','Arbustos']:null);});   // 8 dic. 2026 (Pedro): Setas y Arbustos ya están en «Tipo»: no se repiten en «Grupo»
   // en «Flores» y «Temporada» no hay grupos ni zonas: se esconden también sus desplegables

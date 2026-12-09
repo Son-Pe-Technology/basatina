@@ -47,10 +47,10 @@ $('ciQ').oninput=ciRender;$('ciD').querySelectorAll('button').forEach(b=>b.oncli
 svHook('cines',()=>svLoad('ocio.js','OCIO',ciRender));
 
 /* ---------- 🏍️ NA EN MOTO ---------- */
-svSec('moto',`<div class="card"><b>🏍️ NA en Moto</b><div class="note">Rutas por las carreteras más bonitas de Navarra: puertos, valles y foces. Con el recorrido, los kilómetros, el tiempo, el desnivel y el GPX para tu navegador.</div></div>
+svSec('moto',`<div class="card"><b>🏍️ En moto</b><div class="note">Rutas por las carreteras más bonitas de Navarra: puertos, valles y foces. Con el recorrido, los kilómetros, el tiempo, el desnivel y el GPX para tu navegador.</div></div>
  <div id="moF"></div><div id="moL">${cargando}</div>
  <div class="card" style="border-color:#ffb020"><div class="note">⚠️ Conduce con prudencia: curvas, ganado suelto, gravilla y ciclistas. En invierno los puertos pueden tener nieve o hielo: mira antes <b>🌨️ El tiempo en las carreteras</b> y las incidencias (948 423 500).</div></div>`);
-nuevo('moto','Qué hacer','🏍️ NA en Moto','carretera','i-moto','r');
+nuevo('moto','Qué hacer','🏍️ En moto','carretera','i-moto','r');
 let MOSEL=null,MOM=null;
 function moRender(){const O=window.OCIO,el=$('moL');if(!O||!O.moto||!O.moto.length){el.innerHTML=falta('Las rutas en moto');$('moF').innerHTML='';return;}
   if(MOSEL){const r=O.moto.find(x=>x.id===MOSEL);if(r)return moFicha(r);}

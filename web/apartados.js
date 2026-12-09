@@ -74,12 +74,15 @@ function empleo(){const S=$('t-empleo'),emT=$('emT');if(!S||!emT||S.dataset.ap||
   const lista=emT.closest('.card'),C=[...S.querySelectorAll(':scope>.card')],buscar=C.find(c=>/Buscar un trabajo/.test(titulo(c))),cons=C.find(c=>/Consejos/.test(titulo(c)));
   const cats=()=>[...emT.querySelectorAll('button')].map(b=>['c:'+(b.dataset.k||b.dataset.v||b.dataset.c||b.textContent.trim()),limpia(b.textContent),'Ofertas de trabajo'])
     .filter(x=>!/^todo$/i.test(x[1]));
-  const I=()=>[...cats(),['buscar','Buscar un trabajo','En Indeed, Jooble o Google'],['consejos','Consejos','Para el currículum y la entrevista']];
+  // 9 dic. 2026 (Pedro): «Buscar un trabajo» va dentro de Portales, y el botón grande del SNE solo en Oficial
+  const SUB={'c:ofi':'Servicio Navarro de Empleo y oposiciones','c:portal':'Indeed, InfoJobs, Jooble…','c:contacto':'Jóvenes, entidades sociales y emprender'};
+  const intro=C.find(c=>c.querySelector('#emSNE'));
+  const I=()=>[...cats().map(x=>[x[0],x[1],SUB[x[0]]||x[2]]),['consejos','Consejos','Currículum, carta y entrevista']];
   let A=null;
   const actual=()=>A||(()=>{const o=emT.querySelector('button.on');return o&&!/^todo$/i.test(limpia(o.textContent))?'c:'+(o.dataset.k||o.dataset.v||o.dataset.c||o.textContent.trim()):'';})();
   const elige=k=>{A=k.startsWith('c:')?null:k;
-    [lista,buscar,cons].forEach(c=>oc(c,true));
-    if(k==='buscar'&&buscar)oc(buscar,false);else if(k==='consejos'&&cons)oc(cons,false);
+    [lista,buscar,cons].forEach(c=>oc(c,true));if(intro)oc(intro,k!=='c:ofi');if(buscar&&k==='c:portal')oc(buscar,false);
+    if(k==='consejos'&&cons)oc(cons,false);
     else{oc(lista,false);const v=k.slice(2);const b=[...emT.querySelectorAll('button')].find(x=>(x.dataset.k||x.dataset.v||x.dataset.c||x.textContent.trim())===v);if(b)b.click();}};
   oc(emT,true);
   const f=rayas(S,'Empleo',I,actual,elige);new MutationObserver(()=>{oc(emT,true);f._pinta();}).observe(emT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});

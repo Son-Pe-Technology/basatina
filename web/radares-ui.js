@@ -51,8 +51,18 @@ function pinta(){const sec=$('t-incid');if(!sec)return;
   if(!R.length){c.innerHTML='<b>📸 Radares fijos y de tramo</b><div class="note">Cargando…</div>';return;}
   const nF=R.filter(r=>r.t!=='movil').length,nM=R.length-nF;
   c.innerHTML=`<b>📸 Radares (${nF} fijos y de tramo · ${nM} tramos de radar móvil)</b><div class="note">Los que publica Tráfico. Los «tramos de radar móvil» (en naranja en el mapa) son los tramos donde la DGT vigila más a menudo con radar móvil: no dicen dónde está el radar cada día. Respeta siempre los límites.</div>`+
-    R.map((r,i)=>{const t=radTxt(r);return `<div class="st" data-ri="${i}" style="cursor:pointer"><div><b>📸 ${E(t.tit)}</b><div class="s">${E(t.sub)}</div></div><span>›</span></div>`;}).join('')+
+    // 9 dic. 2026 (Pedro): por carreteras (A-15, A-1…) o, los de dentro de un pueblo, por pueblo (Pamplona…); sin repetidos
+    `<select class="town" id="radGr"><option value="">Elige carretera o pueblo…</option>${radGrupos(R).map(([g,L])=>`<option value="${E(g)}"${g===RADG?' selected':''}>${E(g)} (${L.length})</option>`).join('')}</select><div id="radLi"></div>`+
     `<div class="note" style="margin-top:8px">Fuentes: DGT (datos abiertos, Punto de Acceso Nacional) y © OpenStreetMap (ODbL). Actualizado ${E((window.RADARES||{}).t||'')}.</div>`;
+  const gs=$('radGr');gs.onchange=()=>{RADG=gs.value;radLista(R);};if(window.bnHmSel)try{window.bnHmSel(gs,'Carretera o pueblo');}catch(e){}radLista(R);}
+let RADG='';
+const radNat=a=>String(a).replace(/\d+/g,n=>n.padStart(4,'0'));
+function radGrupos(R){const G={},vistos=new Set();
+  R.forEach(r=>{const t=radTxt(r),k=t.tit+'|'+t.sub;if(vistos.has(k))return;vistos.add(k);const g=r.car||r.mun||'Otros';(G[g]=G[g]||[]).push(r);});
+  return Object.entries(G).sort((a,b)=>{const ca=/^[A-Z]{1,3}-?\d/.test(a[0]),cb=/^[A-Z]{1,3}-?\d/.test(b[0]);return ca!==cb?(ca?-1:1):radNat(a[0]).localeCompare(radNat(b[0]),'es');});}
+function radLista(R){const c=$('radLi');if(!c)return;const g=radGrupos(R).find(x=>x[0]===RADG);
+  if(!g){c.innerHTML='<div class="note" style="margin-top:6px">Elige una carretera o un pueblo para ver sus radares.</div>';return;}
+  c.innerHTML=g[1].map(r=>{const t=radTxt(r);return `<div class="st" data-ri="${R.indexOf(r)}" style="cursor:pointer"><div><b>📸 ${E(t.tit)}</b><div class="s">${E(t.sub)}</div></div><span>›</span></div>`;}).join('');
   c.querySelectorAll('[data-ri]').forEach(d=>d.onclick=()=>{const r=R[+d.dataset.ri];SEL=r;ON=true;pinta();ficha(r);
     try{const p=r.fin?[(r.pt[0]+r.fin[0])/2,(r.pt[1]+r.fin[1])/2]:r.pt;INM&&INM.fit(p[0]-.03,p[0]+.03,p[1]-.045,p[1]+.045);}catch(e){}
     const m=$('inc');if(m)m.scrollIntoView({behavior:'smooth',block:'center'});});}

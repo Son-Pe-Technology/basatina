@@ -143,11 +143,17 @@ const PJ=[['psombras','🧸 Peques: Las sombras','🐾 Las sombras'],['pcontar',
     if(typeof applyIcons==='function')applyIcons((CFG.iconos||'pro')==='pro');}catch(e){}
   // en «🧸 Para los peques», una tarjeta con los juegos
   const pq=$('t-peques');if(pq&&!$('pqJuegos')){const c=document.createElement('div');c.className='card';c.id='pqJuegos';
-    // 3 dic. 2026 (Pedro): «Juegos» desplegable; al tocarlo salen los 3 juegos
-    c.innerHTML=`<details class="pqJd"><summary><b>🎮 Juegos</b><span class="note">Las sombras, A contar y Atrapa las truchas</span><i>▸</i></summary>
-      <div class="note" style="margin-top:6px">Sin internet, con dibujos grandes y casi sin leer.</div><div class="row" style="margin-top:8px;flex-wrap:wrap">${PJ.map(([t,,n])=>`<button class="btn" data-go="${t}">${n}</button>`).join('')}</div></details>`;
-    if(!document.getElementById('pqJdCss')){const st=document.createElement('style');st.id='pqJdCss';st.textContent='.pqJd summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer}.pqJd summary::-webkit-details-marker{display:none}.pqJd summary .note{flex:1}.pqJd summary i{font-style:normal;transition:transform .2s}.pqJd[open] summary i{transform:rotate(90deg)}';document.head.appendChild(st);}
-    c.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showTab(b.dataset.go));const f=pq.querySelector('.card');f?f.after(c):pq.prepend(c);}
+    // 9 dic. 2026 (Pedro): «Juegos» va en la botonera con Agenda, Sitios, Parques y Paseos, y los juegos con botones grandes
+    c.innerHTML=`<b>🎮 Juegos</b><div class="note">Sin internet, con dibujos grandes y casi sin leer.</div><div class="pqJg">${PJ.map(([t,,n])=>{const m=n.match(/^(\S+)\s(.*)$/);return `<button type="button" data-go="${t}"><span>${m?m[1]:'🎮'}</span>${m?m[2]:n}</button>`;}).join('')}</div>`;
+    if(!document.getElementById('pqJdCss')){const st=document.createElement('style');st.id='pqJdCss';st.textContent='.pqJg{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}.pqJg button{display:flex;align-items:center;gap:14px;border:1.5px solid #d6e2d1;background:#fff;color:#1e2a1c;border-radius:18px;padding:16px 18px;font:inherit;font-size:19px;font-weight:800;cursor:pointer;text-align:left;box-shadow:0 2px 8px rgba(29,45,35,.06)}.pqJg button span{font-size:40px;line-height:1}.pqJg button:active{background:#eef4ec}';document.head.appendChild(st);}
+    c.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showTab(b.dataset.go));const f=pq.querySelector('.card');f?f.after(c):pq.prepend(c);
+    c.style.display='none';
+    const seg=$('pqSeg'),lst=$('pqList'),fil=$('pqFil');
+    const ver=on=>{c.style.display=on?'':'none';if(lst)lst.style.display=on?'none':'';if(on&&fil)fil.style.display='none';
+      if(seg)seg.querySelectorAll('button').forEach(b=>{if(on)b.classList.toggle('on',b.dataset.v==='pjuegos');else if(b.dataset.v==='pjuegos')b.classList.remove('on');});};
+    if(seg&&!seg.querySelector('[data-v="pjuegos"]')){const b=document.createElement('button');b.className='btn';b.dataset.v='pjuegos';b.textContent='🎮 Juegos';b.onclick=()=>ver(true);seg.appendChild(b);
+      seg.querySelectorAll('button:not([data-v="pjuegos"])').forEach(x=>x.addEventListener('click',()=>ver(false)));}
+    if(typeof svHook==='function')svHook('peques',()=>ver(false));}
   try{Object.assign(I18N.eu,{'Peques: Las sombras':'Txikiak: Itzalak','Peques: A contar':'Txikiak: Zenbatu','Peques: Atrapa las truchas':'Txikiak: Harrapatu amuarrainak'});
     Object.assign(I18N.en,{'Peques: Las sombras':'Kids: Shadows','Peques: A contar':'Kids: Counting','Peques: Atrapa las truchas':'Kids: Catch the trout'});
     Object.assign(I18N.fr,{'Peques: Las sombras':'Petits : Les ombres','Peques: A contar':'Petits : Compter','Peques: Atrapa las truchas':'Petits : Attrape les truites'});}catch(e){}})();
