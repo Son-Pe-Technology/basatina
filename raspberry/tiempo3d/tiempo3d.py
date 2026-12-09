@@ -20,8 +20,10 @@ Solo usa Python de serie. Lo lanza tiempo3d.timer.
 """
 import json, os, time, urllib.parse, urllib.request
 
-SALIDA = "/datos/radar/publico/tiempo3d.json"
-REGISTRO = "/datos/radar/registro.log"
+# 9 dic. 2026: lo lanza también el robot de GitHub (.github/workflows/tiempo-casa.yml), con su propia conexión.
+SALIDA = os.environ.get("BN_SALIDA", "/datos/radar/publico/tiempo3d.json")
+REGISTRO = os.environ.get("BN_REGISTRO", "/datos/radar/registro.log")
+CADA = int(os.environ.get("BN_CADA", "0"))   # en GitHub (que lo lanza cada media hora): no repetir si el archivo es más nuevo
 B = {"w": -2.55, "e": -0.65, "s": 41.85, "n": 43.35}
 PASO = 0.1   # 7 dic. 2026: de 0,075 a 0,1° (546 → 320 puntos) para dejar cupo al «almacén» de Open‑Meteo del HP
 COLS = int(round((B["e"] - B["w"]) / PASO)) + 1     # 20
@@ -62,6 +64,12 @@ def completo(A):
 
 
 def main():
+    if CADA:
+        try:
+            if time.time() - json.load(open(SALIDA, encoding="utf-8"))["gen"] < CADA:
+                return
+        except Exception:
+            pass
     la, lo = [], []
     for j in range(FILAS):
         for i in range(COLS):
