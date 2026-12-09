@@ -57,6 +57,6 @@ async function pon(root){if(!root)return;await carga();
     const f=tfFoto(b.textContent,a.dataset.u);if(!f)return;
     const w=document.createElement('span');w.className='tfT';while(a.firstChild)w.appendChild(a.firstChild);
     const im=document.createElement('img');im.src=f;im.alt='';im.loading='lazy';a.append(im,w);a.classList.add('tfF');});}
-const L=document.getElementById('nwL');
-if(L){new MutationObserver(()=>pon(L)).observe(L,{childList:true});pon(L);}
+// 9 dic. 2026 (Pedro): la lista de «Titulares de otros medios» va SIN fotos (las fotos siguen para las noticias del Inicio: tfFoto/tfCred)
+const L=null;
 })();

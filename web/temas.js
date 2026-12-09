@@ -69,7 +69,7 @@ body:not(.light):not(.bna):not(.alegre) .nwTkC b{color:#90caf9}.nwTkC i{font-sty
 /* =====================================================================
    1. 📰 TITULARES DE NAVARRA
    ===================================================================== */
-const NW_CAT=['Todo','Navarra','Deportes','El tiempo','Cultura','Economía','Sucesos'];
+const NW_CAT=['Todo','Navarra','Deportes','El tiempo','Cultura','Economía'];   // 9 dic. 2026: sin «Sucesos» (sus titulares no salen nunca: los cuenta solo BasatiNA)
 let NW=null,NWC='Todo',NWF='';
 // mezcla los medios: el más reciente de cada medio, luego el segundo de cada uno… (así no salen todos seguidos los del mismo diario)
 function nwMezcla(L){const G={};L.slice().sort((a,b)=>b.d.localeCompare(a.d)).forEach(x=>(G[x.f]=G[x.f]||[]).push(x));
