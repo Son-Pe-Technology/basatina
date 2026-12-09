@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "93b278141f20",
+   "pub": "2026-12-09T18:56Z",
+   "titulo": "Detenidos tras agredir a tres policías durante una pelea en San Juan",
+   "texto": "La Policía Municipal de Pamplona ha arrestado a dos personas tras golpear a agentes que intervinieron en una reyerta entre ellos en la madrugada del martes 8 de diciembre. Los hechos ocurrieron alrededor de las 6:30 horas en el barrio de San Juan, en las cercanías de un establecimiento de ocio.\n\nSegún informó el cuerpo policial, ambos individuos agredieron a los tres efectivos que se personaron en el lugar para mediar en su disputa. Los policías resultaron con heridas leves y recibieron asistencia médica. Las detenciones se realizaron horas después de los hechos, acusados de agredir a la autoridad.\n\nParalelamente, durante este fin de semana largo de la Inmaculada, se registró otro incidente de gravedad en la zona de Agustinos. Un hombre sufrió un paro cardiorrespiratorio dentro de un comercio y fue necesario aplicarle un desfibrilador semiautomático. Posteriormente fue trasladado al Hospital Universitario de Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/detenidos-un-hombre-y-una-mujer-por-agredir-a-tres-policias-municipales-que-mediaban-en-una-pelea-en-san-juan/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenidos-hombre-mujer-san-juan-golpear-tres-policias-mediaron-pelea-845219-16.html"
+    }
+   ]
+  },
+  {
    "id": "bea2ee072726",
    "pub": "2026-12-09T17:35Z",
    "titulo": "Alrededor de treinta y cinco proyectos de la Ribera optan a 780.000 euros en ayudas Leader",
