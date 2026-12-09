@@ -1,5 +1,5 @@
 {
- "version": 931,
+ "version": 932,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -262,7 +262,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "bb0cb3896d1d6b5246247390964f0f4bd12361d4",
   "idiomas.js": "b322386b25c3a2259761c2d63c74918a5805360d",
-  "index.html": "063ec0b9b0482bff9e5723c9fa9a517918faa82e",
+  "index.html": "16ee462685fabb90dba0b355b844ea2bc1192a79",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
@@ -291,7 +291,7 @@
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "e70b24a30d748cce6ef8c10a5b4b01c58f3b7571",
-  "menu6.js": "eb36d0a1e2363b6e898fa44da326b0f2b0701358",
+  "menu6.js": "9f3002ca31d4f80852d82d8b83c583f313e8d118",
   "mis-rutas.js": "5781b12d5a52f539f3124b11dd5a06140d575a7b",
   "modo-aitona.js": "73156193fa90a9968334dd1ecd2ed4fcf750bf56",
   "monte-avisos.js": "d7015b708f30b81fd041a4604ffac3c22b561a59",
