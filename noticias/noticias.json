@@ -1,6 +1,62 @@
 {
-"t": "2026-12-09T12:20Z",
+"t": "2026-12-09T12:50Z",
 "items": [
+{
+"t": "Medallas para reconocer el compromiso y la labor de servicio a los demás en Navarra",
+"u": "https://cadenaser.com/navarra/2026/12/09/medallas-para-reconocer-el-compromiso-y-la-labor-de-servicio-a-los-demas-en-navarra-radio-rioja/",
+"f": "Cadena SER",
+"d": "2026-12-09T12:46Z",
+"c": "Navarra"
+},
+{
+"t": "Un joven agrede a dos policías y a un ciudadano en Tudela durante una detención",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/joven-agrede-dos-policias-ciudadano-tudela-detencion-20261209_3490388.html",
+"f": "COPE",
+"d": "2026-12-09T12:42Z",
+"c": "Sucesos"
+},
+{
+"t": "Mérieux Equity Partners, nuevo accionista de la navarra 3P Biovian",
+"u": "https://navarracapital.es/merieux-equity-partners-nuevo-accionista-de-la-navarra-3p-biovian/",
+"f": "Navarra Capital",
+"d": "2026-12-09T12:40Z",
+"c": "Navarra"
+},
+{
+"t": "Reconocimiento a policías y familias de Navarra por su actuación en distintas situaciones de emergencia",
+"u": "https://www.europapress.es/navarra/noticia-reconocimiento-policias-familias-navarra-actuacion-distintas-situaciones-emergencia-20261209133543.html",
+"f": "Europa Press",
+"d": "2026-12-09T12:35Z",
+"c": "Sucesos"
+},
+{
+"t": "Nueva oferta para volar entre Pamplona y Canarias desde 85 euros",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/nueva-oferta-volar-pamplona-canarias-85-euros-845249-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-09T12:31Z",
+"c": "Economía"
+},
+{
+"t": "Marie-Aude Murail lanza la novela juvenil 'Aurrez ordua hartuta' este jueves en Pamplona",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/aurrez-ordua-hartuta-la-novela-juvenil-de-marie-aude-murail-en-euskera-se-presenta-este-jueves-en-pamplona/",
+"f": "Pamplona Actual",
+"d": "2026-12-09T12:31Z",
+"c": "Navarra"
+},
+{
+"t": "Pamplona invertirá 392.461 euros en 2027 para el comedor municipal On Egin",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-destinara-392461-euros-en-2027-a-las-comidas-cenas-y-desayunos-del-comedor-municipal-on-egin/",
+"f": "Pamplona Actual",
+"d": "2026-12-09T12:27Z",
+"c": "Economía"
+},
+{
+"t": "Pedraz separa el 'caso Leire' en dos: desestabilización judicial y operaciones en empresas públicas",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/pedraz-divide-el-caso-leire-en-dos-causas-una-por-la-trama-para-desestabilizar-procesos-judiciales-y-otra-por-las-operaciones-en-empresas-publicas/",
+"f": "Pamplona Actual",
+"d": "2026-12-09T12:23Z",
+"c": "Economía"
+},
 {
 "t": "El Gobierno en funciones ignora demandas fuera del marco legal del traspaso de poderes",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/el-gobierno-en-funciones-no-atendera-peticiones-que-excedan-el-marco-legal-del-traspaso-de-poderes/",
@@ -9,7 +65,14 @@
 "c": "Navarra"
 },
 {
-"t": "¿Conoces el Convenio Económico de Navarra?",
+"t": "Gloria Verdoy desnuda la imperfección humana que se esconde tras las vidas perfectas en 'Parque Alto 44'",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/gloria-verdoy-desnuda-imperfeccion-humana-esconde-vidas-perfectas-parque-alto-44-20261209_3490346.html",
+"f": "COPE",
+"d": "2026-12-09T12:17Z",
+"c": "Navarra"
+},
+{
+"t": "¿Conoces el Convenio Económico de Navarra?: un cómic del dibujante César Oroz te da las claves",
 "u": "https://cadenaser.com/navarra/2026/12/09/conoces-el-convenio-economico-de-navarra-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-09T12:13Z",
@@ -534,13 +597,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Dos jóvenes heridos leves tras accidente en Aranguren y trasladados al HUN",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/dos-jovenes-de-18-y-19-anos-trasladados-al-hun-con-heridas-leves-tras-una-salida-de-via-en-aranguren/",
-"f": "Pamplona Actual",
-"d": "2026-12-08T20:48Z",
-"c": "Sucesos"
-},
-{
 "t": "El calor del público pudo con el frío",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/08/calor-publico-pudo-frio-845173-51.html",
 "f": "Diario de Navarra",
@@ -548,31 +604,10 @@
 "c": "El tiempo"
 },
 {
-"t": "Niña de 9 años hospitalizada en San Adrián por inhalación de monóxido de carbono en casa",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/una-nina-de-9-anos-evacuada-al-centro-de-salud-de-san-adrian-tras-inhalar-monoxido-de-carbono-en-una-vivienda/",
-"f": "Pamplona Actual",
-"d": "2026-12-08T19:51Z",
-"c": "Navarra"
-},
-{
-"t": "La ultraderecha toma la presidencia de un land alemán, un hito desde 1945",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/la-ultraderecha-rompe-el-cordon-sanitario-en-alemania-y-alcanza-la-presidencia-de-un-land-aleman-por-primera-vez-desde-1945/",
-"f": "Pamplona Actual",
-"d": "2026-12-08T19:21Z",
-"c": "Navarra"
-},
-{
 "t": "Un detenido y varios identificados tras apedrear a los policías en el centro de acogida de Marcilla",
 "u": "https://cadenaser.com/navarra/2026/12/08/un-detenido-y-varios-identificados-tras-apedrear-a-los-policias-en-el-centro-de-acogida-de-marcilla-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-08T19:08Z",
-"c": "Sucesos"
-},
-{
-"t": "Fiscalía solicita 17 años de prisión para autor de homicidio e incendio en Mendavia",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/la-fiscalia-pide-17-anos-de-carcel-para-el-autor-del-homicidio-en-mendavia-y-de-incendiar-la-vivienda-de-la-victima/",
-"f": "Pamplona Actual",
-"d": "2026-12-08T18:52Z",
 "c": "Sucesos"
 },
 {
@@ -618,13 +653,6 @@
 "c": "Sucesos"
 },
 {
-"t": "¿Qué golazo es mejor? Comparan el de Aimar Oroz con uno de Butragueño al Cádiz",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/08/golazo-mejor-comparan-aimar-oroz-butragueno-cadiz-845137-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T12:44Z",
-"c": "Navarra"
-},
-{
 "t": "Navarra activa el plan de actuaciones preventivas por bajas temperaturas",
 "u": "https://cadenaser.com/navarra/2026/12/08/navarra-activa-el-plan-de-actuaciones-preventivas-por-bajas-temperaturas-radio-pamplona/",
 "f": "Cadena SER",
@@ -658,13 +686,6 @@
 "f": "Cadena SER",
 "d": "2026-12-08T11:30Z",
 "c": "Navarra"
-},
-{
-"t": "Irujo defiende el 'Made in Europe' industrial: \"Hablamos de asegurar miles de puestos de trabajo en Europa y en Navarra\"",
-"u": "https://www.europapress.es/navarra/noticia-irujo-defiende-made-in-europe-industrial-hablamos-asegurar-miles-puestos-trabajo-europa-navarra-20261208102417.html",
-"f": "Europa Press",
-"d": "2026-12-08T09:24Z",
-"c": "Economía"
 },
 {
 "t": "De la Premier League y Osasuna al fútbol más modesto de Martinica",
@@ -741,20 +762,6 @@
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-rinde-ritmo-nostalgico-habanera-centenar-voces-sobre-escenario-20261207_3489482.html",
 "f": "COPE",
 "d": "2026-12-07T12:58Z",
-"c": "Navarra"
-},
-{
-"t": "Más de 30 belenes en Baluarte con emblemáticos rincones de Navarra y del mundo",
-"u": "https://cadenaser.com/navarra/2026/12/07/mas-de-30-belenes-en-baluarte-con-emblematicos-rincones-de-navarra-y-del-mundo-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-07T12:42Z",
-"c": "Cultura"
-},
-{
-"t": "Ana Yerro, Institución Futuro: \"Más del 50% de la población española cree que recibe menos servicios de lo que paga en impuestos\".",
-"u": "https://www.cope.es/emisoras/navarra/noticias/ana-yerro-institucion-futuro-50-poblacion-espanola-cree-recibe-servicios-paga-impuestos-20261207_3489354.html",
-"f": "COPE",
-"d": "2026-12-07T12:42Z",
 "c": "Navarra"
 }
 ]
