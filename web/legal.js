@@ -15,7 +15,7 @@
   const a=(u,t)=>`<a href="#" class="bnaSrcA" data-url="${u}">${t||u.replace(/^https?:\/\//,'')} ↗</a>`;
   const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`;
   const noUso=()=>typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true;   // 4 dic. 2026: en la web, apagado hasta que se acepta
-  const usoPon=si=>{try{if(si){localStorage.removeItem('bnaNoUso');localStorage.setItem('bnaSiUso','1');}else{localStorage.setItem('bnaNoUso','1');localStorage.removeItem('bnaSiUso');}}catch(e){}};
+  const usoPon=si=>{try{if(si){localStorage.removeItem('bnaNoUso');localStorage.setItem('bnaSiUso','1');try{window.bnWebNueva&&window.bnWebNueva();}catch(e){}}else{localStorage.setItem('bnaNoUso','1');localStorage.removeItem('bnaSiUso');}}catch(e){}};
 
   const LEG=[
   ['📜','Aviso legal',()=>`
