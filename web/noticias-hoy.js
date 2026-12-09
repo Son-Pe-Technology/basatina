@@ -25,7 +25,7 @@ const tit=($('nwC')&&$('nwC').closest('.card'))||N.querySelector('.npTit');   //
 if(tit){const b=tit.querySelector('b');if(b&&/Titulares de Navarra/.test(b.textContent))b.textContent='📰 Titulares de otros medios';}
 try{TITLES.titulares='📰 Titulares de otros medios';BNL.titulares='Titulares de otros medios';PVS_ESC.titulares='pueblo';}catch(e){}
 try{if(window.ICK&&ICK.noticias)ICK.titulares=ICK.noticias;if(window.ICC&&ICC.noticias)ICC.titulares=ICC.noticias;if(window.BNK&&BNK.noticias)BNK.titulares=BNK.noticias;if(window.BNF&&BNF.noticias)BNF.titulares=BNF.noticias;}catch(e){}
-if(window.svHook)svHook('titulares',()=>{try{nwRender();}catch(e){}});
+if(window.svHook)svHook('titulares',()=>{try{window.nwRender&&window.nwRender();}catch(e){}});   // (nwRender vive en temas.js)
 
 // 2 · «Noticias BasatiNA»: fuera las pestañas por temas y las curiosas
 const st=document.createElement('style');st.textContent='#t-noticias #npTabs,#t-noticias #msCur{display:none!important}';document.head.appendChild(st);
