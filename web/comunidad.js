@@ -24,10 +24,13 @@ const CM_T=[['arbol','🌳','Árbol caído',72],['desprendimiento','🪨','Despr
   ['accidente','🚑','Accidente',6,1],['veneno','☠️','Cebos envenenados',168,1],['otro','❓','Otro',24,1]];
 const CMT=Object.fromEntries(CM_T.map(t=>[t[0],t]));
 const CM_MOT={datos:'Contiene datos personales de otra persona',acusa:'Acusa a una persona concreta',falso:'Aviso falso o no comprobable',
-  yano:'Ya no está / desactualizado',ofensivo:'Lenguaje ofensivo o contenido inapropiado',notema:'No es un aviso (publicidad, política, otro tema)',ilegal:'Contenido ilegal',otro:'Otro motivo'};
-const CM_NORMAS=2;   // versión de las normas aceptadas (2 = con cuentas, 16 nov. 2026)
+  yano:'Ya no está / desactualizado',ofensivo:'Lenguaje ofensivo o contenido inapropiado',notema:'No es un aviso (publicidad, política, otro tema)',ilegal:'Contenido ilegal',control:'Avisa de un control policial, un radar o de dónde hay agentes',otro:'Otro motivo'};
+const CM_NORMAS=3;   // versión de las normas aceptadas (2 = con cuentas, 16 nov. 2026; 3 = sin controles ni radares, 9 dic. 2026)
 const NORMAS_URL='https://basatina.es/normas-comunidad.html',PRIV_URL='https://basatina.es/privacidad.html#comunidad';
 const abre=u=>{try{if(typeof foOpenUrl==='function')return foOpenUrl(u);}catch(e){}window.open(u,'_blank');};
+// 9 dic. 2026 (Pedro): prohibido avisar de controles de policía o Guardia Civil, de radares móviles o de dónde está un agente.
+// Lo comprueba la app y también la base de datos (firestore.rules, textoPolicial).
+const POLI=/(guardia\s*civil|benem[eé]rita|picolet|polic[ií]a|policial|polic[ií]as|ertzain|patrulla|alcoholemia|alcohol[ií]metro|narcotest|control(es)?\s+(de\s+)?(polic|alcohol|drog|velocidad|tr[aá]fico|documenta|carretera)|radar|cinem[oó]metro|pegasus|helic[oó]ptero\s+de\s+tr[aá]fico|multando|agentes?\s+de\s+tr[aá]fico|txakur|madero)/i;
 const dudoso=t=>/[0-9]{4}[ -]?[BCDFGHJKLMNPRSTVWXYZ]{3}/i.test(t)||/([0-9][ .-]?){9}/.test(t)||/@/.test(t);
 const hace=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'ahora mismo':m<60?`hace ${m} min`:m<1440?`hace ${Math.round(m/60)} h`:`hace ${Math.round(m/1440)} días`;};
 const rnd=n=>{const a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789',b=crypto.getRandomValues(new Uint8Array(n));return [...b].map(x=>a[x%62]).join('');};
@@ -169,10 +172,10 @@ function cmNuevo(){const el=$('cmBody'),ok=lsGet('cmNormas',0)>=CM_NORMAS;CMPT=n
      <canvas id="cmPick" height="280" style="width:100%;border-radius:10px;margin-top:6px;touch-action:none"></canvas>
      <div class="row" style="margin-top:6px"><button class="btn" id="cmPIn">＋</button><button class="btn" id="cmPOut">－</button><button class="btn" id="cmPYo">📍 Estoy aquí</button></div><div class="note" id="cmPN">Sin marcar todavía.</div></div>
    <div class="card"><b>3. Cuéntalo (opcional)</b><textarea id="cmTx" class="town" maxlength="300" rows="3" placeholder="Ej.: Pino caído que corta el camino a 200 m de la ermita" style="width:100%;box-sizing:border-box;margin-top:6px"></textarea>
-     <div class="note"><span id="cmTxN">0</span>/300 · ⚠️ Sin nombres, matrículas, teléfonos ni acusaciones a nadie.</div></div>
+     <div class="note"><span id="cmTxN">0</span>/300 · ⚠️ Sin nombres, matrículas, teléfonos ni acusaciones a nadie. Prohibido avisar de controles, radares o agentes.</div></div>
    <div class="card"><div class="note" style="line-height:1.5">ℹ️ <b>Tu aviso sale con tu apodo (${esc((CU().perfil()||{}).apodo||'')}).</b> Tu correo no lo ve nadie más que los administradores, si hiciera falta. Se guarda en Google Firebase (Madrid) para revisarlo y publicarlo. Lo verá cualquiera que use BasatiNA. Desaparece solo y se borra del todo a los 30 días. Puedes pedir que lo borremos cuando quieras. <a href="#" id="cmPr">Más información</a></div>
      ${ok?'':`<label class="note" style="display:flex;gap:8px;align-items:flex-start;margin-top:8px"><input type="checkbox" id="cmC1"> <span>Tengo <b>14 años o más</b>.</span></label>
-     <label class="note" style="display:flex;gap:8px;align-items:flex-start;margin-top:6px"><input type="checkbox" id="cmC2"> <span>He leído y acepto las <a href="#" id="cmNo">Normas de la comunidad</a>. Mi aviso no incluye nombres, matrículas ni datos de otras personas.</span></label>`}
+     <label class="note" style="display:flex;gap:8px;align-items:flex-start;margin-top:6px"><input type="checkbox" id="cmC2"> <span>He leído y acepto las <a href="#" id="cmNo">Normas de la comunidad</a>. Mi aviso no incluye nombres, matrículas ni datos de otras personas, ni avisa de controles de policía o radares.</span></label>`}
      <div style="margin-top:8px;color:#b71c1c;font-weight:600">🚨 Si hay heridos o peligro, llama primero al 112.</div>
      <div class="row" style="margin-top:8px"><button class="btn pri" id="cmEnv" style="flex:1">📣 Enviar aviso</button></div><div class="note" id="cmMsg"></div></div>`;
   $('cmPr').onclick=e=>{e.preventDefault();abre(PRIV_URL);};if($('cmNo'))$('cmNo').onclick=e=>{e.preventDefault();abre(NORMAS_URL);};
@@ -192,6 +195,7 @@ async function cmEnviar(){const msg=$('cmMsg'),tx=$('cmTx').value.trim(),ok=lsGe
   if(!CMPT)return msg.textContent='Marca el sitio en el mapa (paso 2).';
   if(!(CMPT[0]>41.85&&CMPT[0]<43.35&&CMPT[1]>-2.55&&CMPT[1]<-0.70))return msg.textContent='El sitio tiene que estar en Navarra.';
   if(!ok&&!($('cmC1').checked&&$('cmC2').checked))return msg.textContent='Marca las dos casillas para poder enviarlo.';
+  if(POLI.test(tx))return msg.textContent='🚫 No se puede avisar de controles de policía o Guardia Civil, radares ni de dónde hay agentes (está prohibido en las normas). Quita esa parte del texto.';
   const t=CMT[CMTIPO],rev=!!t[4]||dudoso(tx);msg.textContent='Enviando…';$('cmEnv').disabled=true;
   try{const u=await cmTok(),id=rnd(20),pf=(await CU().cargaPerfil().catch(()=>null))||CU().perfil();if(!pf)throw Object.assign(new Error('sin perfil'),{status:403});
     await fsCommit([
