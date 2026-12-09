@@ -231,6 +231,63 @@ def pon(L, it):
     it["_k"] = k; L.append(it)
 
 
+CLAVE = r"catedral|colegiata|bas[ií]lica|monasterio|santuario|abad[ií]a|castillo|palacio|ciudadela|murallas?|museo|oficina de turismo"
+UNICO = {"r": 0.045, "f": 0.025, "u": 0.08, "i": 0.08}
+EUS = {"petri": "pedro", "pedro": "pedro", "eztebe": "esteban", "esteban": "esteban", "joan": "juan", "joanes": "juan", "joane": "juan", "juan": "juan",
+       "martin": "martin", "martine": "martin", "migel": "miguel", "miguel": "miguel", "salbatore": "salvador", "salvador": "salvador",
+       "andres": "andres", "bartolome": "bartolome", "jurgi": "jorge", "jorge": "jorge", "lorentzo": "lorenzo", "lorenzo": "lorenzo",
+       "kristobal": "cristobal", "cristobal": "cristobal", "bizente": "vicente", "vicente": "vicente", "fermin": "fermin", "nikolas": "nicolas", "nicolas": "nicolas"}
+
+
+def santo(n):
+    """el santo o la advocación del nombre (en castellano o en euskera), para no juntar dos iglesias distintas"""
+    s = norm_s(n)
+    m = re.search(r"\b(?:san|santo|santa|sta|done|santi)\s+(\w+)", s)
+    if m: return EUS.get(m.group(1), m.group(1))
+    m = re.search(r"\b(\w+?)(?:ko|ren|en)?\s+(?:eliza|baseliza|ermita)\b", s)
+    if m and m.group(1) in EUS: return EUS[m.group(1)]
+    if re.search(r"andre maria|santa maria|nuestra senora|virgen|asuncion|jasokunde|natividad|purificacion", s): return "maria"
+    return ""
+
+
+def norm_s(n):
+    import unicodedata
+    s = unicodedata.normalize("NFD", (n or "").lower())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn")   # en estos grupos, dos fichas a menos de estos km son el mismo sitio
+
+
+def rico(o):
+    return sum(1 for c in ("d", "img", "url", "tipo", "wp", "hor", "tel") if o.get(c)) + (2 if "T" in o["src"] or "I" in o["src"] else 0)
+
+
+def depurar(L, info):
+    """9 dic. 2026 (Sonia): fuera repetidos («Catedral de Santa María» y «Catedral de Pamplona»…).
+    Se juntan dos fichas del mismo grupo si están casi en el mismo punto (iglesias, castillos, museos, oficinas), o si
+    están a menos de 400 m y comparten la palabra clave (catedral, castillo, palacio, museo…). Se queda la más completa."""
+    L = sorted(L, key=lambda o: -rico(o)); fuera = set(); n = 0
+    for i, a in enumerate(L):
+        if i in fuera: continue
+        ga = a["g"][0]; ka = set(re.findall(CLAVE, a["n"].lower()))
+        for j in range(i + 1, len(L)):
+            if j in fuera: continue
+            b = L[j]
+            if b["g"][0] != ga or abs(a["la"] - b["la"]) > 0.005: continue
+            d = km(a["la"], a["lo"], b["la"], b["lo"])
+            kb = set(re.findall(CLAVE, b["n"].lower()))
+            sa, sb = santo(a["n"]), santo(b["n"])
+            if sa and sb and sa != sb: continue
+            mismo = (ga in UNICO and d < UNICO[ga]) or (d < 0.4 and ka & kb) or (d < 0.3 and norm(a["n"]) == norm(b["n"]))
+            if mismo:
+                for c in ("loc", "tipo", "d", "url", "img", "tel", "dir", "hor", "pre", "wp", "obras"):
+                    if not a.get(c) and b.get(c): a[c] = b[c]
+                for g in b["g"]:
+                    if g not in a["g"]: a["g"] += g
+                a["src"] = "".join(sorted(set(a["src"] + b["src"])))
+                fuera.add(j); n += 1
+    info.append("Repetidos quitados: %d" % n)
+    return [o for k, o in enumerate(L) if k not in fuera]
+
+
 def datos():
     L, info = [], []
     # 1 · CKAN «Arte y monumentos» (Turismo de Navarra): tipo y estilo
@@ -303,7 +360,9 @@ def datos():
             if not m: continue
             gs = [WD[c] for c in w["c"] if c in WD]
             fuerte = [g for g in gs if not g.startswith("*")]
-            cand = set(fuerte) or ({gs[0][1:]} if (w["prot"] & PROT or w["img"]) else set())
+            # 9 dic. 2026: los edificios y casas «a secas» solo si son BIC o tienen artículo (si no, cientos de casas llenan el mapa)
+            bic = bool(w["prot"] & {"Q66087628", "Q23712", "Q43113623"})
+            cand = set(fuerte) or ({gs[0][1:]} if (bic or w["wp"] or ((w["prot"] & PROT) and gs[0][1:] != "o")) else set())
             gn = grupo_nombre(w["n"])
             g = gn if gn in cand else next((x for x in "rfuma o".replace(" ", "") if x in cand), "")
             if not g: continue
@@ -374,6 +433,7 @@ def datos():
             break
     except Exception as e:
         info.append("CKAN museos ERROR %s" % e)
+    L = depurar(L, info)
     # salida: filas cortas para que el archivo pese poco
     L = [o for o in L if 41.8 < o["la"] < 43.4 and -2.6 < o["lo"] < -0.6]
     C = ["n", "g", "la", "lo", "loc", "tipo", "d", "url", "img", "wp", "tel", "dir", "hor", "pre", "obras", "src"]
