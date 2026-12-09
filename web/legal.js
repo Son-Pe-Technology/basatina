@@ -11,7 +11,7 @@
    Se carga después de oficial.js (que pone el aviso de «app no oficial»).
    ===================================================================== */
 (function(){
-  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='4 de diciembre de 2026';
+  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='9 de diciembre de 2026';
   const a=(u,t)=>`<a href="#" class="bnaSrcA" data-url="${u}">${t||u.replace(/^https?:\/\//,'')} ↗</a>`;
   const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`;
   const noUso=()=>typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true;   // 4 dic. 2026: en la web, apagado hasta que se acepta
@@ -19,7 +19,7 @@
 
   const LEG=[
   ['📜','Aviso legal',()=>`
-<p><b>Quién está detrás.</b> BasatiNA (app y web basatina.es) es un proyecto gratuito y sin ánimo de lucro de <b>Son&amp;Pe Technology Systems</b> (marca registrada). Titular: Pedro Iglesias Goñi · Navarra (España). Contacto: ${mail}.</p>
+<p><b>Quién está detrás.</b> BasatiNA (app y web basatina.es) es un proyecto gratuito y sin ánimo de lucro de <b>Son&amp;Pe Technology Systems</b> (marca registrada). Titular: Pedro Iglesias Goñi · Navarra (España) · <a href="mailto:pedro@sonpe-technology.es">pedro@sonpe-technology.es</a>. Contacto general: ${mail}.</p>
 <p><b>Proyecto independiente.</b> BasatiNA no representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público. Los datos públicos se muestran tal como los publican sus fuentes, pueden tener retrasos o errores y no sustituyen a los avisos oficiales. En una emergencia, llama al <b>112</b>.</p>
 <p><b>Propiedad intelectual.</b> El nombre, el logo y el diseño de BasatiNA y de Son&amp;Pe son de sus titulares. Los datos de terceros son de sus fuentes y se usan según sus licencias. Las fotos de la comunidad siguen siendo de quien las hizo.</p>
 <p><b>Noticias.</b> Las «Noticias de BasatiNA» se redactan con inteligencia artificial a partir de al menos dos medios, que se citan y enlazan; cada una indica si la ha revisado una persona. Para corregir o retirar una noticia: ${mail}.</p>
@@ -34,7 +34,8 @@
 <li><b>Ubicación, cámara y fotos:</b> solo cuando tú las usas, y no las guardamos. Para calcular una ruta, el GPS envía la salida y el destino a nuestro servidor en Navarra (o, si falla, a OpenRouteService, en Alemania); no guardamos las rutas.</li>
 <li><b>Reloj:</b> las pulsaciones y los pasos se quedan solo en el reloj.</li>
 <li><b>Noticias de BasatiNA:</b> se redactan con inteligencia artificial a partir de los medios, sin usar datos de nadie de la app; cada una dice si la ha revisado una persona.</li>
-<li><b>Dónde:</b> Google Firebase (base de datos en Madrid, UE). No vendemos ni cedemos tus datos.</li>
+<li><b>Personas desaparecidas:</b> solo titulares y enlaces que ya han publicado los medios y las alertas oficiales, para ayudar a encontrar a la persona; se quitan a los 15 días, o antes si la persona o su familia nos lo piden en ${mail}.</li>
+<li><b>Dónde:</b> Google Firebase (base de datos en Madrid, UE; el inicio de sesión puede pasar por EE. UU., con las garantías del RGPD). No vendemos ni cedemos tus datos.</li>
 <li><b>Tus derechos:</b> acceder, corregir, borrar u oponerte escribiendo a ${mail}. Puedes reclamar ante la AEPD (aepd.es).</li>
 <li><b>Edad:</b> para crear cuenta o enviar algo hay que tener 14 años o más.</li>
 </ul>

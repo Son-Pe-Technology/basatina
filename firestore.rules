@@ -47,6 +47,10 @@ service cloud.firestore {
         || t.matches('(?s).*([0-9][ .-]?){9}.*')
         || t.matches('(?s).*@.*');
     }
+    // 9 dic. 2026: prohibido avisar de controles de policía o Guardia Civil, radares o de dónde hay agentes (texto en minúsculas)
+    function textoPolicial(t) {
+      return t.lower().matches('(?s).*(guardia ?civil|benem[eé]rita|picolet|polic[ií]a|policial|ertzain|patrulla|alcoholemia|alcohol[ií]metro|narcotest|control(es)? (de )?(polic|alcohol|drog|velocidad|tr[aá]fico|documenta|carretera)|radar|cinem[oó]metro|pegasus|multando|agentes? de tr[aá]fico|txakur|madero).*');
+    }
 
     // ---------- administradores: pueden todo ----------
     match /{todo=**} {
@@ -75,6 +79,7 @@ service cloud.firestore {
         && request.resource.data.apodo == perfil().apodo
         && request.resource.data.tipo in horas()
         && request.resource.data.texto is string && request.resource.data.texto.size() <= 300
+        && !textoPolicial(request.resource.data.texto)
         && enNavarra(request.resource.data)
         && request.resource.data.creado == request.time
         && request.resource.data.si == 0 && request.resource.data.no == 0
