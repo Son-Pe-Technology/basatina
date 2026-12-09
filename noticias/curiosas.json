@@ -1,14 +1,7 @@
 {
-"t": "2026-12-08T18:44Z",
-"turno": "2026-12-08-n",
+"t": "2026-12-09T04:09Z",
+"turno": "2026-12-09-m",
 "dest": [
-{
-"k": "2026-12-03-t",
-"t": "Un granjero busca voluntarios para trabajar en su finca de olivar de la Alpujarra en Granada a cambio de alojamiento y comida",
-"u": "https://www.telecinco.es/noticias/andalucia/20261203/granjero-voluntarios-trabajar-olivar-alpujarra-granada-alojamiento-comida_18_020858523.html",
-"f": "Telecinco",
-"d": "2026-12-03T04:30Z"
-},
 {
 "k": "2026-12-03-n",
 "t": "El vídeo más surrealista: Belén Esteban se queda atrapada en las escaleras mecánicas de los Ídolo",
@@ -85,14 +78,21 @@
 "u": "https://cadenaser.com/canarias/2026/12/08/el-sol-de-la-graciosa-brillara-en-la-onu-ser-lanzarote/",
 "f": "Cadena SER",
 "d": "2026-12-08T18:24Z"
+},
+{
+"k": "2026-12-09-m",
+"t": "Mario Vaquerizo cuenta una divertida anécdota sobre su boda con Alaska",
+"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVHNuZWp6XzBocmoxM3NUd0Q4R3hvQ1JlNlRydFRMUFNwM3ktZGpxbXYydUtlUVJ4cUJvUG5ZVlVjR0cyVVE?oc=5",
+"f": "RTVE.es",
+"d": "2026-12-07T23:02Z"
 }
 ],
 "items": [
 {
-"t": "Carmen Machi cuenta en 'La Revuelta' la surrealista anécdota que vivió con Robert De Niro en Madrid",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
-"f": "La Opinión de Zamora",
-"d": "2026-12-07T19:08Z",
+"t": "Mario Vaquerizo cuenta una divertida anécdota sobre su boda con Alaska",
+"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVHNuZWp6XzBocmoxM3NUd0Q4R3hvQ1JlNlRydFRMUFNwM3ktZGpxbXYydUtlUVJ4cUJvUG5ZVlVjR0cyVVE?oc=5",
+"f": "RTVE.es",
+"d": "2026-12-07T23:02Z",
 "p": 5
 },
 {
@@ -101,6 +101,27 @@
 "f": "COPE",
 "d": "2026-12-07T18:37Z",
 "p": 5
+},
+{
+"t": "Carmen Machi cuenta en 'La Revuelta' la surrealista anécdota que vivió con Robert De Niro en Madrid",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
+"f": "La Opinión de Zamora",
+"d": "2026-12-07T19:08Z",
+"p": 4
+},
+{
+"t": "De la peluquería al mar, el curioso caso de Elena García: «Se trata de vivir y disfrutar de la vida»",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRC1mR1dnQWV5N1pIVjhXcExmeWplSk1XeXZLNUNSRXk2QnpRZDFkTHAyUzFzekMyTS1WWmp3RXFFRVEtc2g4V0lPZTRuWE9DcGw1dUZ3eFhubjRUZHhEV3pCcF9OQUFELXUtMEYzMFV6ZVJfbzdtLWxlMlBTQTB1ZGduR01Qa0ZZaGR2TzlycDdkVzRKYklOUHNIMmpqQXFBcF9qZ2R2S1o5NEN4WFBXb2JkcFRDdEdibjZwVGQ3OEp4M0VRMmlLRngtcEhtMjhuN2tKUU9KbHXSAdgBQVVfeXFMTkFJZk5Gcmgxb2FMSGIwcGpNZExDZGhVVWdwZjFmYzJVV243Wll6RERydl92MkhXS2NWODVUS291emxISmVWWFRGVU1lUDV2aUtmVWFkTndlNWFNbm5pN3VONGZpZ2VWYm4wZnFNTjJxNlNzRXloc1N1QnYzVk9qSUEtMmIwVXRhLUgxd253SDZWWE5JWmFOQTJzcGFDQVU0NUxzdkc5QmVyTlQtdWk0UHZrOERfcnp5RXMxeW15aUo2Wk1ibWppejNvWkdKbUZKYWx3NFhRMmVU?oc=5",
+"f": "Ultima Hora",
+"d": "2026-12-09T03:48Z",
+"p": 3
+},
+{
+"t": "El día en que una rata dejó sin luz a cuatro pueblos de Castellón: un insólito apagón que cumple 20 años",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWTRzNnBxRGUxOUFOelJ0aGxIVGNVVzR4VlhjTGMxam9ZamtFQkRFYXVqT0F5Z1h0ay1ibzh2MFlZeGdHX3B3akp3NnNjVnA4VFRleDBrTThkVnVsck8tVnRJSDBEajBJakEwVzFZMjdSekVOREJ3MG14SFNxaGh5XzRmSFdyYTVJOC1xaWtsSHhQUFBQWVhuUnFNUjZidlppbEpydnZKOVk1Vi1rWHlKNkhnQjQ4SEwxVHVGSWtKZlN3UFlSYW42RzNWZVRQRjRIN0HSAdcBQVVfeXFMUDFObzlYTmd3b1hCbFlOWFAtZ1F3VmNldTY2SlZMSGxpWk9xMmZDWWRDV19ua0QwVmV3d2paMEdFT1JCam0wWjYxTW53TDYxdGwwVE5vRm5KdGNhcmNDZllSQzVTaXVuRnVKSlhDeEpKQlVnSS1Tc1paUzlyeUNLY0p1NHMtWDlRUmxuTlBNWm5aQWYtd2JjeEI5T21rb284UVQwX19RTTRUUzNyVllQX0trMnBWZjE3SEJMajFoelFVb1FYcEwzNE5xNVdXYnBqUjUtTXpfTlE?oc=5",
+"f": "El Periódico Mediterráneo",
+"d": "2026-12-08T18:46Z",
+"p": 3
 },
 {
 "t": "'El Sol de La Graciosa' brillará en la ONU",
@@ -180,18 +201,18 @@
 "p": 3
 },
 {
-"t": "El curioso negocio que el rapero americano Snoop Dogg ha montado en Barcelona: un café de cannabis",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWFUzRzNyNm85REFoNHMwLXlieUFRdnpMMnUyWXBGTFEzSkhnQWdUSVNaMlRTZGNSNlh6TS1UUW41M1dBYkRLMnoyUVJydWhfMXcyWm9vcGpOVHZVaHBCbnRrMGVvTTFNTldyckNnR3JqbDdDSzg4bF9uUkYxZ2pleWVHOVltZGtleWdMbExGS3FZVDJMQ243UW9qMmpIU3pJRDFSTkVlTWNxUDFuSkRmWUdySHktYjhZWHdUVWNIUlU?oc=5",
-"f": "Vanitatis",
-"d": "2026-12-08T04:00Z",
-"p": 3
-},
-{
 "t": "\"Usamos solo el 10% del cerebro\": el origen real de uno de los mitos más repetidos sobre la mente humana",
 "u": "https://www.telecinco.es/noticias/curioso/20261207/usamos-10-por-ciento-cerebro-origen-mito_18_020637607.html",
 "f": "Telecinco",
 "d": "2026-12-07T05:15Z",
 "p": 3
+},
+{
+"t": "El curioso negocio que el rapero americano Snoop Dogg ha montado en Barcelona: un café de cannabis",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWFUzRzNyNm85REFoNHMwLXlieUFRdnpMMnUyWXBGTFEzSkhnQWdUSVNaMlRTZGNSNlh6TS1UUW41M1dBYkRLMnoyUVJydWhfMXcyWm9vcGpOVHZVaHBCbnRrMGVvTTFNTldyckNnR3JqbDdDSzg4bF9uUkYxZ2pleWVHOVltZGtleWdMbExGS3FZVDJMQ243UW9qMmpIU3pJRDFSTkVlTWNxUDFuSkRmWUdySHktYjhZWHdUVWNIUlU?oc=5",
+"f": "Vanitatis",
+"d": "2026-12-08T04:00Z",
+"p": 2
 },
 {
 "t": "Banksy rinde un homenaje insólito a la mirada caída de Michael Caine",
@@ -202,7 +223,7 @@
 },
 {
 "t": "El tremendo error en un pedido online que desata las risas: entrega estimada para el año 2050",
-"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTlFwZFFKSVZyc0ZLRlBqUlhnSEhIZFNLVVhQQ21OSHhyLXQtZnZ2V1FmRjFpajZjQm8teTNyb0w2My1WTFFuVTh5WWpENnl6cG5mYkpUOTlGT3BGYWw4Zk5ESWo2OFNnNWJlVkVCSkpYUUhaT3lSZjBCOUstUkdNR0ZqMV9KaEVUTVZJclN2QTFVeUw5VGFiaHFFVkRPNDY2SzRzZmduQ19wRHNvdjNfOTE1THlURDZTN1QtMTluOXFGVWpfbUEtend5UFF0TG5OMzFKMdIB1AFBVV95cUxQTlFwZFFKSVZyc0ZLRlBqUlhnSEhIZFNLVVhQQ21OSHhyLXQtZnZ2V1FmRjFpajZjQm8teTNyb0w2My1WTFFuVTh5WWpENnl6cG5mYkpUOTlGT3BGYWw4Zk5ESWo2OFNnNWJlVkVCSkpYUUhaT3lSZjBCOUstUkdNR0ZqMV9KaEVUTVZJclN2QTFVeUw5VGFiaHFFVkRPNDY2SzRzZmduQ19wRHNvdjNfOTE1THlURDZTN1QtMTluOXFGVWpfbUEtend5UFF0TG5OMzFKMQ?oc=5",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV2tENFA0eWd1MzE0OUN4VkJTcXlBQ2lZYVJqYUljS2VWRm81LWxId0Q3c3otUTFaN0JWN2RIQ2cyWURpbDVfcmhOMmpkR3FtWXRKM3p1X0lnSHFYUWFyaDJhR1RLTjA0MG5kOU9mcG96eE5oZUJsR0NoVW9Jejg2b04zZ2d4UGFWUXl5cGVyV1EzaUpjOGNGal91MFk1U2RraFBSMk5GZnRCLXJ4aDAyQWRUX0hkU2ZDMTJmQWo1S3ZjU3h1OEI0RWpzeFByUTTSAdQBQVVfeXFMUE5RcGRRSklWcnNGS0ZQalJYZ0hISGRTS1VYUENtTkh4ci10LWZ2dldRZkYxaWo2Y0JvLXkzcm9MNjMtVkxRblU4eVlqRDZ5enBuZmJKVDk5Rk9wRmFsOGZORElqNjhTZzViZVZFQkpKWFFIWk95UmYwQjlLLVJHTUdGajFfSmhFVE1WSXJTdkExVXlMOVRhYmhxRVZETzQ2Nks0c2ZnbkNfcERzb3YzXzkxNUx5VEQ2UzdULTE5bjlxRlVqX21BLXp3eVBRdExuTjMxSjE?oc=5",
 "f": "Noticias de Navarra",
 "d": "2026-12-07T16:00Z",
 "p": 2
@@ -229,24 +250,10 @@
 "p": 2
 },
 {
-"t": "El curioso puente gallego que permite caminar sobre el río sin mojarse cuando llueve",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDJSb2NPNFY3bVZoOERtR3FoT0hnQmw0NzJZQzZWeGJmRjB2TVFJc2piS0tSak0yTDZEMmJIT0poZURabWt2WGJpN19EVUFsRHYxci1PRXQtNnpZUjI0bE9TZjA0X3d6SGNNVXpLY3lta2sxaVlTRXN4TXpxSWhrM1QxNW85WXcwbVZPVTlwRnpPTjZha1R5M3QtOGIyWFNaaVRmSHJHR2FqSUZGcG55VjZyRVZxRnN1ZktIc3ZtODFHeEItTm1SUVlYONIB0AFBVV95cUxPcTIxeC15Ukx4QnJXYVpMVnJDYm9sTzBpY0sxc0JCLTNjd3VBSEV1Sml1MlJfQlpOMGNBOXE1UExPUW9tMnY1SE0tUGtrV2U2eVdvTEZnb1BrbmJGUVlSRDBxbVRnMWtwVTJrWU5VOUthejFHanU2M3pBMjFzR28tVTRIaVJxVUNVSTlNb19COXBDVDhQRHp0YUZUMDZGVlBFQTk3dDd1VElUMkVYdkZwZUM1VGJGVVFwMHJBWW1IQU9BUzlEVEl2Nl9JYkpsQ1pN?oc=5",
-"f": "El Debate",
-"d": "2026-12-07T03:30Z",
-"p": 2
-},
-{
 "t": "\"Incluso con lluvia, fue divertido...\", la huella 'underground' de Green Day en casas okupas valencianas antes de llenar estadios por todo el mundo",
 "u": "https://www.eldiario.es/comunitat-valenciana/lluvia-divertido-huella-underground-green-day-casas-okupas-valencianas-llenar-estadios-mundo_1_13711853.html",
 "f": "elDiario.es",
 "d": "2026-12-06T21:35Z",
-"p": 2
-},
-{
-"t": "Los momentos más inesperados de La Voz 2026: confesiones, despistes y situaciones para recordar",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUEtkWkhLbU5xcjM5R0o4MEJFb29zWnpJT1h4b1RkallQdWxrVzVnbFc1RU1DMkhwdFZhT203ejNTbXdMVkpVUGFsUnBqaU9KM0JIRmdaVEFNajJnU0F0d21XcUpEel9mSGlnelVZSEpCX3RGRXo4dXhqWFJ5WmNaU3k5NkNFal8tbUJVOGFDQk9TaURzVkc5SFBHeTF4MWNGUi1hZ3EtcGxyd3h2QnFrbk9wQjUwZ0JMMWs1Y0VkYVFmd3ZGU3lLT0tZeXJkdzUxTU9SMkNyMlZwVHFnQnpR0gHfAUFVX3lxTE5QS2RaSEttTnFyMzlHSjgwQkVvb3NaeklPWHhvVGRqWVB1bGtXNWdsVzVFTUMySHB0VmFPbTd6M1Ntd0xWSlVQYWxScGppT0ozQkhGZ1pUQU1qMmdTQXR3bVdxSkR6X2ZIaWd6VVlISkJfdEZFejh1eGpYUnlaY1pTeTk2Q0VqXy1tQlU4YUNCT1NpRHNWRzlIUEd5MXgxY0ZSLWFncS1wbHJ3eHZCcWtuT3BCNTBnQkwxazVjRWRhUWZ3dkZTeUtPS1l5cmR3NTFNT1IyQ3IyVnBUcWdCelE?oc=5",
-"f": "Antena 3",
-"d": "2026-12-06T19:00Z",
 "p": 2
 }
 ]
