@@ -65,7 +65,8 @@ const st=document.createElement('style');st.textContent=`
 #t-arte .arFila{display:flex;gap:8px;margin-top:10px}#t-arte .arFila .town{flex:1;min-width:0;margin:0}#t-arte .arFila .btn{flex:none;white-space:nowrap}
 #t-arte .arMapa{position:relative;height:58vh;min-height:320px;margin:0 6px 10px;border-radius:18px;overflow:hidden;background:#dfe6dc}
 #t-arte .arMapa.arFijo .maplibregl-canvas-container,#t-arte .arMapa.arFijo canvas{touch-action:pan-y!important}
-#t-arte .arAmp{position:absolute;right:10px;bottom:34px;z-index:3;width:44px;height:44px;border:0;border-radius:14px;background:rgba(255,255,255,.94);color:#1e2a1c;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+/* 9 dic. 2026 (Sonia): abajo a la izquierda, como en los mapas fijos de Terremotos y Gasolineras (botones-mapas.js), lejos de la ⓘ */
+#t-arte .arAmp{position:absolute;left:8px;bottom:8px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:20px;line-height:44px;padding:0;cursor:pointer;color:#2f4a2a}
 .arGrande{position:fixed!important;inset:0!important;z-index:9000!important;height:auto!important;min-height:0!important;margin:0!important;border-radius:0!important}
 .arGrande .arAmp{display:none}
 .arGrande{background:#dfe6dc!important}.arGrande canvas{background:transparent!important;border-radius:0!important;width:100%}
