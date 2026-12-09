@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "1870dce2df39",
+   "pub": "2026-12-09T11:05Z",
+   "titulo": "Navarra colaborará con Ubtech en tres pilotos de robótica humanoide",
+   "texto": "Nasertic, la sociedad pública navarra, y la empresa Ubtech Robotics han firmado un Memorando de Entendimiento para desarrollar tres proyectos experimentales con robots humanoides en la Comunidad foral. El acuerdo contempla iniciativas en tres áreas: aplicaciones industriales, asistencia sanitaria y social, y ámbito educativo.\n\nEl primer proyecto analizará cómo integrar sistemas robóticos en empresas navarras para tareas como la manipulación de materiales, inspección, mantenimiento o labores repetitivas que requieran colaboración entre máquinas y trabajadores. La segunda línea explorará robots orientados a mejorar la calidad de vida de personas mayores, con discapacidad o en situación de soledad, utilizando el Centro ViDAAs como espacio de prueba. En el tercer ámbito se busca acercar estas tecnologías y la inteligencia artificial al sistema educativo mediante formación STEM, iniciación a la programación y retos de innovación para alumnado, docentes y profesionales.\n\nEl acuerdo surgió de una misión comercial e institucional que Navarra realizó en Shenzhen en junio de 2026, en la que se conocieron los avances de la empresa y se identificaron posibles líneas de trabajo. Los tres pilotos se presentarán el 8 de enero en una jornada en el Polo IRIS Navarra, donde se explicarán los detalles de cada iniciativa tras un período de constitución de comités de seguimiento e identificación de participantes.\n\nEl memorando tiene carácter preliminar y no vinculante. Cada piloto deberá formalizarse después mediante acuerdos específicos que concreten recursos, financiación, seguridad de datos y propiedad intelectual. El objetivo compartido es que Navarra se consolide como referencia europea para validar la adopción responsable de robótica humanoide, generando conocimiento y capacidades que beneficien al ecosistema local más allá de simples demostraciones tecnológicas.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/09/navarra-firma-acuerdo-ubtech-impulsar-robotica-humanoide-industria-cuidados-formacion-845232-84.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-china-ubtech-robotics-preve-desarrollar-tres-proyectos-piloto-de-robotica-en-navarra/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "88bb1381e310",
    "pub": "2026-12-09T09:05Z",
    "titulo": "Tudela cierra su programa de empleo con 26 personas insertadas laboralmente",
@@ -811,5 +830,5 @@
    ]
   }
  ],
- "t": "2026-12-09T09:05Z"
+ "t": "2026-12-09T11:05Z"
 }
