@@ -34,10 +34,31 @@ const css=document.createElement('style');css.textContent=`
 document.head.appendChild(css);
 sec.insertAdjacentHTML('beforeend',`<div class="card"><b>🐚 El Camino de Santiago en Navarra</b><div class="note">Las etapas de cada camino, en orden. Toca un camino para ver sus etapas y una etapa para ver su ficha: mapa, perfil, desnivel, el tiempo previsto y el GPX.</div></div><div id="csL"><div class="card note">Cargando las etapas…</div></div>`);
 
+/* 9 dic. 2026 (Pedro): repaso de las etapas. Algunas venían de OpenStreetMap repetidas o al revés del sentido del peregrino:
+   - se ocultan las repetidas (el Aragonés por Ezperun y Aldunate, Los Arcos–Estella, el Sakana hasta Irurtzun —el mismo
+     recorrido que el «Camino de las Asturias»—, la variante desde Saint-Jean por Luzaide —ya es la etapa 1 del Francés— y un trozo de 1,2 km);
+   - se dan la vuelta las del Baztán (de Dantxarinea a Arre, como se camina hacia Santiago) y la variante del Aragonés por Javier. */
+const CS_OCULTA=new Set(['o2163937e1','o2163937e2','o2163937e3','o2163569e2','o18013057e1','o18013057e2','o4625660','o14386699']);
+const CS_GIRA={o7201036e4:'Baztango Donejakue bidea · etapa 1: Dantxarinea – Urdazubi',o7201036e3:'Baztango Donejakue bidea · etapa 2: Urdazubi – Irurita',
+  o7201036e2:'Baztango Donejakue bidea · etapa 3: Irurita – Aritzu',o7201036e1:'Baztango Donejakue bidea · etapa 4: Aritzu – Trinidad de Arre',
+  o6684758:'Camino Aragonés · variante por Javier: Javier – Sangüesa/Zangoza'};
+const fmt=v=>String(v).replace('.',',');
+function gira(r,n){r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
+  if(Array.isArray(r.lin))r.lin.reverse();if(Array.isArray(r.pf))r.pf.reverse();if(Array.isArray(r.pasa))r.pasa.reverse();
+  if(Array.isArray(r.wp))r.wp=r.wp.map(w=>{const x=w.slice();x[0]=Math.max(0,Math.round((r.km-x[0])*10)/10);return x;}).reverse();
+  const u=r.up;r.up=r.dn;r.dn=u;
+  if(Array.isArray(r.ps)&&Array.isArray(r.pb)){const ps=r.ps,pb=r.pb;r.ps=[pb[0],Math.round((r.km-pb[1])*10)/10];r.pb=[ps[0],Math.round((r.km-ps[1])*10)/10];}
+  if(r.lin&&r.lin[0]&&r.pt)r.pt=r.lin[0];
+  const pf=r.pf||[],h0=pf.length?Math.round(pf[0]):null,h1=pf.length?Math.round(pf[pf.length-1]):null;
+  r.desc=`Sale de ${r.pueblo}${h0!=null?' ('+h0+' m)':''} y llega a ${r.fin}${h1!=null?' ('+h1+' m)':''}.`+(r.pasa&&r.pasa.length?` Pasa por ${r.pasa.slice(0,-1).join(', ')}${r.pasa.length>1?' y ':''}${r.pasa[r.pasa.length-1]}.`:'')+
+    (r.mx!=null?` Punto más alto: ${r.mx} m.`:'')+` Sube ${r.up} m y baja ${r.dn} m en ${fmt(r.km.toFixed(1))} km.`;}
+function arregla(){const R=window.RUTAS;if(!R||!R.rutas||R._cs)return;R._cs=1;
+  R.rutas.forEach(r=>{if(CS_OCULTA.has(r.id))r.csOculta=true;if(CS_GIRA[r.id])try{gira(r,CS_GIRA[r.id]);}catch(e){}});}
+window.csArregla=arregla;arregla();setInterval(arregla,1500);   // por si las rutas se cargan desde otra pantalla
 const etapa=n=>{const m=String(n).match(/etapa\s*(\d+)/i);return m?+m[1]:99;};
 let HECHO=false,ABIERTOS=new Set([0]);
-function pinta(){const el=$('csL');if(!el||!window.RUTAS)return;
-  const R=(typeof RU!=='undefined'&&RU.todas.length?RU.todas:RUTAS.rutas.map((r,i)=>Object.assign(r,{i}))).filter(r=>r.grupo==='Camino de Santiago');
+function pinta(){const el=$('csL');if(!el||!window.RUTAS)return;arregla();
+  const R=(typeof RU!=='undefined'&&RU.todas.length?RU.todas:RUTAS.rutas.map((r,i)=>Object.assign(r,{i}))).filter(r=>r.grupo==='Camino de Santiago'&&!r.csOculta);
   if(!R.length){el.innerHTML='<div class="card note">No hay etapas del Camino ahora mismo.</div>';return;}
   const G=CAMINOS.map(c=>({c,L:[]}));
   R.forEach(r=>{const g=G.find(x=>x.c[0].test(r.n));g.L.push(r);});
