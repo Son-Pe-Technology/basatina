@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "a17454728c5a",
+   "pub": "2026-12-09T12:18Z",
+   "titulo": "Pamplona acogerá los CrossFit Games 2027, primer evento fuera de EE.UU.",
+   "texto": "Pamplona será la sede de los CrossFit Games 2027, una competición que, desde su nacimiento hace 21 años, nunca se ha celebrado fuera de Estados Unidos. El evento tendrá lugar del 29 de julio al 1 de agosto en el Navarra Arena, con capacidad para 14.000 espectadores. La decisión se anunció este miércoles en rueda de prensa por la consejera de Cultura, Deporte y Turismo del Gobierno de Navarra, Rebeca Esnaola, acompañada por representantes de CrossFit Games y de Velites, la empresa navarra que impulsó la candidatura.\n\nLa organización espera recibir alrededor de 8.000 visitantes durante el fin de semana, de los cuales aproximadamente el 80 % procederá del extranjero, con una presencia importante de público estadounidense. A la competición accederán los 40 atletas hombres y 40 mujeres con mejores resultados tras un riguroso proceso de clasificación mundial que comienza en febrero con el Open y cuenta con más de 300.000 inscritos en su primera fase. Solo el 25 % de los mejores avanza a las siguientes rondas: cuarterfinales, semifinales y finales.\n\nVelites, fundada en 2015 y con sede en Navarra, ha sido el puente clave entre la organización estadounidense y las instituciones locales para traer este evento a Europa. Desde 2025, la empresa es partner oficial de los CrossFit Games en las categorías de ropa, calzado y accesorios deportivos. Durante más de un año, Velites negoció con la organización internacional mientras el equipo técnico de CrossFit visitaba Pamplona en dos ocasiones, finalmente eligiendo la ciudad sobre candidaturas de París y Berlín.\n\nNavarra reúne condiciones que atrajeron a los organizadores: más del 57 % de la población practica deporte regularmente, Pamplona alberga uno de los mayores números de centros de CrossFit por habitante en Europa, y España es el cuarto país mundial con más gimnasios afiliados, tras Estados Unidos, Francia y Reino Unido. Además, la comunidad foral cuenta con infraestructuras deportivas de calidad, entornos naturales variados, oferta gastronómica y una ubicación estratégica con conexiones aéreas a Madrid, Barcelona, Bilbao y otros centros europeos.\n\nEl Navarra Arena será el centro neurálgico del evento, aunque la organización estudia desplazar algunas competiciones a espacios al aire libre e incluso a zonas de la ciudad. Los detalles de las pruebas se revelarán más adelante, manteniéndose en secreto hasta la fecha del evento, como es habitual. La cita pasa a formar parte del calendario de grandes eventos dentro de la designación de Navarra como Región Europea del Deporte 2027 y se desarrollará poco después de que finalicen las fiestas de San Fermín.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/pamplona-acogera-los-crossfit-games-2027-la-primera-edicion-fuera-de-eeuu-en-21-anos-de-historia/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/09/los-crossfit-games-2027-llegan-a-pamplona-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/pamplona-atraera-hasta-9-000-visitantes-durante-los-primeros-crossfit-games-lejos-de-estados-unidos/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/09/navarra-hara-historia-acoger-2027-primeros-crossfit-games-fuera-estados-unidos-845144-30.html"
+    }
+   ]
+  },
+  {
    "id": "1870dce2df39",
    "pub": "2026-12-09T11:05Z",
    "titulo": "Navarra colaborará con Ubtech en tres pilotos de robótica humanoide",
