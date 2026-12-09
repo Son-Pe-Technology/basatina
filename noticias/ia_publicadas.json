@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "d2d38e3876c9",
+   "pub": "2026-12-09T15:05Z",
+   "titulo": "Pamplona suma 39 espacios de ocio comprometidos contra la violencia sexista",
+   "texto": "El Ayuntamiento de Pamplona ha entregado este miércoles acreditaciones a 25 locales y espacios que se adhieren al protocolo municipal para prevenir y actuar contra la violencia sexista en lugares de diversión y entretenimiento. Con esta nueva remesa y tres renovaciones de bares ya adheridos, el programa alcanza ahora los 39 espacios inscritos. La concejala de Igualdad, Zaloa Basabe Gutiérrez, presidió la ceremonia de reconocimiento.\n\nLos establecimientos reciben documentación con sus compromisos, carteles identificativos y pegatinas para que sus clientes vean fácilmente que forman parte de la iniciativa. También se entregan brazaletes a quienes han completado la formación, permitiendo que las personas sepan a quién acudir si sufren una agresión. Las acreditaciones tienen validez de dos años.\n\nEntre los nuevos adheridos hay salas de conciertos como DLC Kultur, festivales como Iruña Rock, Bizi Fest, Dantz Point y elektrAV, espacios culturales, cines y catorce peñas tradicionales de la ciudad. Los tres locales que renuevan son Sala Zentral, La Antigua Farmacia y Herriko Taberna. Pueden unirse desde bares permanentes hasta organizadores de eventos puntuales.\n\nEl consistorio financia sesiones formativas para preparar al personal de estos espacios en la detección de comportamientos sexistas y el apoyo a víctimas. Este año ha realizado tres encuentros en mayo, junio y noviembre, donde participaron 84 personas, sumándose a las 83 que recibieron formación en 2025. Quien desee adherirse puede contactar a través del correo ociolibredeviolenciasexista@pamplona.es o consultar la web municipal.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/otros-25-locales-y-eventos-se-suman-al-protocolo-contra-la-violencia-sexista-en-el-ocio-de-pamplona-que-ya-reune-39-espacios/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-protocolo-para-la-prevencion-de-la-violencia-sexista-en-los-espacios-de-ocio"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "c28df0dc37a1",
+   "pub": "2026-12-09T15:05Z",
+   "titulo": "Pamplona adjudica 28,3 millones para mantener parques y árboles hasta 2031",
+   "texto": "El Ayuntamiento de Pamplona ha formalizado la adjudicación de un contrato para los trabajos de limpieza y cuidado de zonas verdes, fuentes y estanques de la ciudad durante cuatro años. El importe total es de 28.321.336,52 euros, cifra inferior al presupuesto inicial en 510.466 euros. El servicio comenzará el 1 de febrero de 2027 y se prolongará hasta el 31 de enero de 2031.\n\nEl acuerdo cubre el mantenimiento de más de 3,6 millones de metros cuadrados de espacios verdes y abarca el cuidado de más de 65.500 árboles distribuidos en los barrios de la capital navarra. Las tareas incluyen el mantenimiento de rutina, el programado y trabajos de mejora, así como la limpieza y conservación de fuentes y depósitos ornamentales. El contrato se divide en tres lotes según zonas geográficas.\n\nTalher SA se encargará de las zonas del norte —entre ellas Txantrea-Magdalena, Rochapea, San Jorge, Landaben, Santa Lucía, Buztintxuri, San Juan, Trinitarios, Ermitagaña, Mendebaldela y Etxabakoitz— por 13.603.954,40 euros. Eulen SA gestionará el sur, donde están la Ciudadela y la Taconera, además de Iturrama, Donapea, Azpilagaña, Casco Antiguo, Ensanche, Mendillorri, Lezkairu, Beloso, Aranzadi y Erripagaña, por 13.059.956,12 euros. Talleres Auxiliares de Subcontratación Industria Navarra SA optará a las labores básicas de Milagrosa y Santa María la Real, incluida la limpieza de papeleras en toda la ciudad, por 1.657.426 euros. Este último lote está reservado a entidades de empleo especial.\n\nEl presupuesto anual se eleva en más del 22 % respecto a 2023, cuando se pagaban 5,77 millones al año. Esta vez la cantidad anual ronda los 7,08 millones. El incremento permitirá atender más superficie, con la incorporación de espacios nuevos como el parque de las Pioneras, además de tareas adicionales como la eliminación de plantas invasoras en las murallas. En enero de este año se firmó el primer acuerdo de jardinería con las empresas contratadas, que incluye mejoras en salarios y jornada laboral, reflejadas en los costes finales.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-adjudica-por-283-millones-el-mantenimiento-de-zonas-verdes-y-fuentes-durante-cuatro-anos/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/adjudicados-por-283-millones-de-euros-los-trabajos-de-conservacion-de-zonas"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "8a74d8422f9c",
    "pub": "2026-12-09T13:43Z",
    "titulo": "Detenido en Ansoáin por robos en ocho autocaravanas",
@@ -919,5 +957,5 @@
    ]
   }
  ],
- "t": "2026-12-09T13:05Z"
+ "t": "2026-12-09T15:05Z"
 }
