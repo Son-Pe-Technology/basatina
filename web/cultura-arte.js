@@ -65,7 +65,8 @@ const st=document.createElement('style');st.textContent=`
 #t-arte .arFila{display:flex;gap:8px;margin-top:10px}#t-arte .arFila .town{flex:1;min-width:0;margin:0}#t-arte .arFila .btn{flex:none;white-space:nowrap}
 #t-arte .arMapa{position:relative;height:58vh;min-height:320px;margin:0 6px 10px;border-radius:18px;overflow:hidden;background:#dfe6dc}
 #t-arte .arMapa.arFijo .maplibregl-canvas-container,#t-arte .arMapa.arFijo canvas{touch-action:pan-y!important}
-#t-arte .arAmp{position:absolute;right:10px;bottom:34px;z-index:3;width:44px;height:44px;border:0;border-radius:14px;background:rgba(255,255,255,.94);color:#1e2a1c;font-size:22px;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+/* 9 dic. 2026 (Sonia): abajo a la izquierda, como en los mapas fijos de Terremotos y Gasolineras (botones-mapas.js), lejos de la ⓘ */
+#t-arte .arAmp{position:absolute;left:8px;bottom:8px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);font-size:20px;line-height:44px;padding:0;cursor:pointer;color:#2f4a2a}
 .arGrande{position:fixed!important;inset:0!important;z-index:9000!important;height:auto!important;min-height:0!important;margin:0!important;border-radius:0!important}
 .arGrande .arAmp{display:none}
 .arGrande{background:#dfe6dc!important}.arGrande canvas{background:transparent!important;border-radius:0!important;width:100%}
@@ -93,7 +94,7 @@ let D=null,ON=new Set(G.map(g=>g[0])),MAP=null,ML=null,SEL=null,VER=40,CERCA=fal
 function carga(src,css){return new Promise((ok,ko)=>{const e=document.createElement(css?'link':'script');if(css){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
 async function datos(){if(D)return D;if(!window.CULTURA){try{await carga('cultura.js');}catch(e){}}
   const C=window.CULTURA;if(!C||!C.p)return null;
-  D=C.p.map((r,i)=>{const o={id:i};C.c.forEach((c,j)=>o[c]=r[j]);o.k=N(o.n+' '+o.loc);return o;});return D;}
+  D=C.p.map((r,i)=>{const o={id:i};C.c.forEach((c,j)=>o[c]=r[j]);o.k=N(o.n+' '+o.loc+' '+(o.cj||''));return o;});return D;}
 const icoDe=o=>{for(const c of o.g)if(ON.has(c))return c;return null;};
 const visibles=()=>{const q=N($('arQ').value.trim());return D.filter(o=>icoDe(o)&&(!q||o.k.includes(q)));};
 const kmA=(o)=>typeof abKm==='function'?abKm(o.la,o.lo):null;
@@ -240,7 +241,7 @@ function ficha(o,volar){if(!o)return;SEL=o.id;const f=$('arFicha');
   const ir=typeof abMapsPt==='function'?abMapsPt(o.la,o.lo):'https://www.google.com/maps/search/?api=1&query='+o.la+','+o.lo;
   f.innerHTML=`<button type="button" class="arX" aria-label="Cerrar">✕</button>${foto}<h3>${X(o.n)}</h3><div class="arG">${gs}</div>
    ${o.loc||o.dir?`<div class="s">📍 ${X([o.dir,o.loc].filter(Boolean).join(', '))}</div>`:''}${o.tipo?`<div class="s">${X(o.tipo)}</div>`:''}
-   ${o.d?`<div class="s">${X(o.d)}</div>`:''}${o.obras?`<div class="s"><b>Obras:</b> ${X(o.obras)}</div>`:''}
+   ${o.d?`<div class="s">${X(o.d)}</div>`:''}${o.obras?`<div class="s"><b>Obras:</b> ${X(o.obras)}</div>`:''}${o.cj?`<div class="s"><b>Conjunto de ${o.cj.split(', ').length}:</b> ${X(o.cj)}</div>`:''}
    ${o.hor?`<div class="s" style="white-space:pre-line"><b>🕒 Horario</b>\n${X(o.hor)}</div>`:''}${o.pre?`<div class="s" style="white-space:pre-line"><b>🎟️ Precio</b>\n${X(o.pre)}</div>`:''}
    <div class="row" style="margin-top:10px;flex-wrap:wrap;gap:6px"><button class="btn" data-url="${X(ir)}">🗺️ Cómo llegar</button>${url?`<button class="btn" data-url="${X(url)}">🌐 Web</button>`:''}${o.wp?`<button class="btn" data-url="${X(o.wp)}">📖 Wikipedia</button>`:''}${o.tel?`<button class="btn" data-tel="${X(o.tel.split('/')[0])}">📞 Llamar</button>`:''}</div>
    ${o.img?`<div class="note" style="margin-top:8px">Foto: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(o.img)}" data-url="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(o.img)}">Wikimedia Commons</a> (ver autor y licencia)</div>`:''}`;

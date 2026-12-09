@@ -317,6 +317,55 @@ def en_navarra(la, lo, S, margen=1.0):
     return False
 
 
+ROM = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10, "xi": 11, "xii": 12, "xiii": 13, "xiv": 14, "xv": 15}
+SUF = r"(?:ipar|hego|ekialde|mendebalde|erdi|norte|sur|este|oeste)"
+
+
+def base_num(n):
+    """«Genzelaia II» → ('genzelaia', 2); «Aikoa 1 ipar (arrasado)» → ('aikoa', 1); «Genzelaia» → ('genzelaia', None)"""
+    s = re.sub(r"\s*\([^)]*\)", "", norm_s(n)).strip()
+    m = re.match(r"^(.*?)[\s\-]+(\d+|[ivx]+)(?:\s+" + SUF + r")?$", s)
+    if m:
+        k = m.group(2); num = int(k) if k.isdigit() else ROM.get(k)
+        if num: return m.group(1).strip(), num
+    return s, None
+
+
+def conjuntos(L, info):
+    """9 dic. 2026 (Sonia, Genzelaia): los túmulos, dólmenes y crómlechs numerados de un mismo sitio (Genzelaia,
+    Genzelaia 1, 2, 3, II…) salen en una sola ficha del conjunto, con sus partes dentro."""
+    G = collections.defaultdict(list)
+    for o in L:
+        if o["g"][0] == "a": G[base_num(o["n"])[0]].append(o)
+    fuera, n = set(), 0
+    for b, lst in G.items():
+        while len(lst) >= 2:
+            o0 = lst[0]
+            cerca = [x for x in lst if km(o0["la"], o0["lo"], x["la"], x["lo"]) < 0.4]
+            lst = [x for x in lst if x not in cerca]
+            nums = {base_num(x["n"])[1] for x in cerca} - {None}
+            if len(cerca) < 2 or not nums: continue
+            sin = [x for x in cerca if base_num(x["n"])[1] is None]
+            jefe = max(sin or cerca, key=rico)
+            nombre = re.sub(r"\s*\([^)]*\)", "", jefe["n"]).strip() if sin else re.sub(r"[\s\-]+(\d+|[IVXivx]+)(\s+\w+)?(\s*\(.*\))?$", "", jefe["n"]).strip()
+            porn = {}   # una parte por número: «Genzelaia 2» y «Genzelaia II» son el mismo túmulo
+            for x in sorted(cerca, key=rico, reverse=True):
+                k = base_num(x["n"])[1]
+                if k is not None and k not in porn: porn[k] = re.sub(r"\s*\([^)]*\)", "", x["n"]).strip()
+            partes = [porn[k] for k in sorted(porn)]
+            o = dict(jefe); o["n"] = nombre or jefe["n"]
+            o["la"] = round(sum(x["la"] for x in cerca) / len(cerca), 5); o["lo"] = round(sum(x["lo"] for x in cerca) / len(cerca), 5)
+            for x in cerca:
+                for c in ("loc", "tipo", "d", "url", "img", "wp"):
+                    if not o.get(c) and x.get(c): o[c] = x[c]
+                o["src"] = "".join(sorted(set(o["src"] + x["src"])))
+            o["cj"] = ", ".join(partes)
+            for x in cerca: fuera.add(id(x))
+            L.append(o); n += 1
+    info.append("Conjuntos de megalitos: %d (fichas juntadas: %d)" % (n, len(fuera) - n))
+    return [o for o in L if id(o) not in fuera]
+
+
 def datos():
     L, info = [], []
     # 1 · CKAN «Arte y monumentos» (Turismo de Navarra): tipo y estilo
@@ -463,6 +512,7 @@ def datos():
     except Exception as e:
         info.append("CKAN museos ERROR %s" % e)
     L = depurar(L, info)
+    L = conjuntos(L, info)
     # salida: filas cortas para que el archivo pese poco
     L = [o for o in L if 41.8 < o["la"] < 43.4 and -2.6 < o["lo"] < -0.6]
     # 9 dic. 2026 (Sonia): fuera lo que cae fuera de Navarra (p. ej. la «Ermita de San Elías» que Wikidata pone en
@@ -474,7 +524,7 @@ def datos():
         info.append("Fuera de Navarra (quitados %d): %s" % (n0 - len(L), ", ".join(fuera[:40])))
     except Exception as e:
         info.append("Contorno de Navarra ERROR %s" % e)
-    C = ["n", "g", "la", "lo", "loc", "tipo", "d", "url", "img", "wp", "tel", "dir", "hor", "pre", "obras", "src"]
+    C = ["n", "g", "la", "lo", "loc", "tipo", "d", "url", "img", "wp", "tel", "dir", "hor", "pre", "obras", "cj", "src"]
     out = {"t": time.strftime("%Y-%m-%d"), "c": C, "p": [[o.get(c, "") for c in C] for o in sorted(L, key=lambda o: norm(o["n"]))]}
     cnt = collections.Counter(g for o in L for g in o["g"])
     info.append("TOTAL %d · por grupo: %s" % (len(L), dict(cnt)))
