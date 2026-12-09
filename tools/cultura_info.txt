@@ -912,9 +912,9 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
       17  Q1128397  convento
       17  Q860861  escultura
       16  Q3573670  facería
+      16  Q7075  biblioteca
       16  Q317557  iglesia parroquial
       16  Q11939023  núcleo de población
-      16  Q7075  biblioteca
       14  Q150784  cañón
       14  Q131681  embalse
       14  Q79007  calle
@@ -936,118 +936,118 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
        9  Q1354045  estribaciones
        9  Q57821  fortificación
        9  Q22746  parque urbano
-       9  Q108325  capilla
        9  Q244326  salina
        9  Q1880708  salina
        9  Q63446439  pórtico de iglesia
-       9  Q856234  biblioteca universitaria
+       9  Q108325  capilla
        9  Q5084  aldea
+       9  Q856234  biblioteca universitaria
        9  Q11396180  biblioteca sucursal
        9  Q134452452  centro educativo de personas adultas
        8  Q2202509  ciudad romana
+       8  Q102496  parroquia eclesiástica
        8  Q27686  hotel
        8  Q180958  facultad universitaria
-       8  Q102496  parroquia eclesiástica
-       8  Q12323  represa
        8  Q34038  cascada
+       8  Q12323  represa
        8  Q8776398  entidad colectiva de población
        7  Q3284867  cendea
        7  Q5003624  monumento conmemorativo
        7  Q483453  fuente
        7  Q120560  basílica menor
-       7  Q83405  fábrica
-       7  Q192601  oppidum
        7  Q50379845  biblioteca religiosa
+       7  Q83405  fábrica
        7  Q1399576  cista
+       7  Q192601  oppidum
        7  Q56320584  yacimiento arqueológico prehistórico
-       6  Q15617994  tipo de división administrativa
-       6  Q160091  llanura
        6  Q43229  organización
+       6  Q160091  llanura
+       6  Q15617994  tipo de división administrativa
        6  Q19979289  casa natal
        6  Q1329623  centro cultural
        6  Q12518  torre
        6  Q54050  colina
        6  Q1786555  biblioteca de hospital
        6  Q166118  archivo
+       6  Q15911738  central hidroeléctrica
        6  Q20616831  localidad sumergida
        6  Q811534  árbol singular
-       6  Q15911738  central hidroeléctrica
        5  Q3054037  merindad navarra
        5  Q55863584  antiguo municipio de España
        5  Q811979  construcción
+       5  Q532  pueblo
        5  Q515  ciudad
        5  Q142085  burgo
-       5  Q532  pueblo
        5  Q179700  estatua
-       5  Q11315  centro comercial
        5  Q1088552  iglesia de culto católico
+       5  Q11315  centro comercial
+       5  Q48781653  Palacio cabo de armería
        5  Q62447  aeródromo
+       5  Q13866185  biblioteca de museo
        5  Q1110689  escuela de educación especial
        5  Q19864292  biblioteca de asociación
-       5  Q13866185  biblioteca de museo
-       5  Q48781653  Palacio cabo de armería
        5  Q112254534  corriedo
        4  Q56061  entidad territorial administrativa
        4  Q19832712  división administrativa histórica
        4  Q135898845  Valle histórico de Navarra
+       4  Q88205  castrum
        4  Q46831  cordillera
        4  Q171441  enclave
-       4  Q494829  estación de autobús
+       4  Q1061151  macizo
        4  Q2080521  mercado cubierto
+       4  Q494829  estación de autobús
        4  Q17143723  parroquia católica
        4  Q82117  puerta de la ciudad
-       4  Q207694  museo de arte
        4  Q31855  instituto de investigación
-       4  Q39614  cementerio
-       4  Q88205  castrum
-       4  Q907116  monumento
+       4  Q207694  museo de arte
        4  Q124714  manantial
+       4  Q39614  cementerio
+       4  Q907116  monumento
        4  Q14752696  estructura arquitectónica romana
-       4  Q1061151  macizo
        4  Q25504402  biblioteca de archivo
        4  Q2735929  caserío
        4  Q1792623  institución educativa de artes
-       4  Q210999  hospital psiquiátrico
        4  Q48694540  Reserva Natural
        4  Q513550  eremitorio
+       4  Q210999  hospital psiquiátrico
        4  Q11705021  venta
        4  Q23712  bien de interés cultural
        4  Q1802963  mansión
        3  Q474  acueducto
+       3  Q1404150  peña
+       3  Q207326  cumbre
+       3  Q132510  mercado
        3  Q6448147  autovía
        3  Q641226  estadio cubierto
        3  Q1068842  puente peatonal
-       3  Q132510  mercado
-       3  Q207326  cumbre
+       3  Q1154710  estadio de fútbol
+       3  Q1191622  Zona Especial de Conservación
        3  Q44377  túnel
        3  Q5004679  camino
        3  Q11707  restaurante
-       3  Q1154710  estadio de fútbol
-       3  Q1404150  peña
-       3  Q3914  escuela
-       3  Q483110  estadio
-       3  Q1191622  Zona Especial de Conservación
        3  Q2221906  localización geográfica
+       3  Q483110  estadio
+       3  Q3914  escuela
+       3  Q57346  muralla
        3  Q918230  villa romana
-       3  Q1776381  biblioteca monástica
+       3  Q160742  abadía
+       3  Q820477  mina
+       3  Q58683981  señorío jurisdiccional
        3  Q179049  reserva natural
        3  Q3322548  Escuela Oficial de Idiomas
+       3  Q9016264  judería
+       3  Q1776381  biblioteca monástica
        3  Q322563  escuela taller
        3  Q2354973  túnel carretero
        3  Q19948005  concejo
-       3  Q9016264  judería
-       3  Q156362  bodega
-       3  Q160742  abadía
-       3  Q178743  estela
-       3  Q164240  megalito
-       3  Q1690211  lavadero
        3  Q53536964  residencia real
-       3  Q57346  muralla
+       3  Q1690211  lavadero
+       3  Q156362  bodega
        3  Q35749  parlamento
-       3  Q58683981  señorío jurisdiccional
-       3  Q820477  mina
-       3  Q9065457  quiñón
+       3  Q164240  megalito
        3  Q583593  esconjuradero
+       3  Q178743  estela
+       3  Q9065457  quiñón
        2  Q1248784  aeropuerto
        2  Q337912  ruta de peregrinación
        2  Q728904  parque natural
@@ -1055,6 +1055,7 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
        2  Q2935978  canal de riego
        2  Q110654987  universidad
        2  Q1345234  comarca de España
+       2  Q531230  mancomunidad
        2  Q16149276  Parque Natural
        2  Q1930585  columna triunfal
        2  Q13032118  colegio escolapio
@@ -1063,38 +1064,37 @@ Wikidata: clases (P31) de cosas con coordenadas en Navarra
        2  Q120531199  asociación a favor del euskera
        2  Q3807410  instituto de educación secundaria
        2  Q40357  prisión
-       2  Q56713714  seminario
-       2  Q13634881  pasaje
-       2  Q117531692  residencia de artistas
-       2  Q1231888  museo diocesano
        2  Q12156440  casa de misericordia
        2  Q667276  exhibición de arte
+       2  Q1231888  museo diocesano
        2  Q56242215  catedral católica
        2  Q24354  teatro
        2  Q902104  universidad privada
        2  Q2385804  institución educativa
        2  Q57831  fortaleza
-       2  Q210272  patrimonio cultural
-       2  Q1761572  barrio
-       2  Q118496730  escuela técnica superior
-       2  Q184644  conservatorio
-       2  Q75520  meseta
-       2  Q4421  bosque
        2  Q1549731  centro de interpretación
        2  Q36539  horno
        2  Q109607  ruinas
+       2  Q13634881  pasaje
+       2  Q117531692  residencia de artistas
+       2  Q1761572  barrio
+       2  Q75520  meseta
+       2  Q4421  bosque
+       2  Q56713714  seminario
+       2  Q210272  patrimonio cultural
+       2  Q118496730  escuela técnica superior
+       2  Q184644  conservatorio
+       2  Q12104174  museo etnográfico
+       2  Q1081138  sitio histórico
+       2  Q334383  iglesia abacial
        2  Q158438  puente en arco
        2  Q8567987  Centro joven autónomo
-       2  Q531230  mancomunidad
        2  Q4671277  institución académica
        2  Q5761513  centro universitario
+       2  Q1395985  cementerio municipal
        2  Q115625328  estación permanente GPS/GNSS
        2  Q699405  alojamiento humano
        2  Q12340086  biblioteca educativa
-       2  Q3318834  biblioteca de prisión
-       2  Q12973014  equipo
-       2  Q29553  santuario
-       2  Q933394  exclave
 
 ==========================================================================================
 Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
@@ -1111,11 +1111,10 @@ Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
    Altarpiece of Saint Helena (Church of San Miguel, Estella) | pintura | Iglesia de San Miguel Arcángel | None
    Altarpiece of Saint John (Otsagabia) | retablo mayor | Q25479756 | None
    Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Iglesia de San Miguel | None
-   Virgen de la Merced con dos mercedarios | pintura | Pamplona | None
-   El caballero del moustache en la frente | pintura | Museo Universidad de Navarra | None
-   Tabla de la Epifanía y la Presentación | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
-   Tabla de la Epifanía y la Presentación | retablo | Museo Diocesano de la Catedral de Pamplona | None
-   Tabla de la Crucifixión (catedral de Pamplona) | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
+   Tomb of bishop Miguel Sánchez de Asiáin | fresco | Claustro de la Catedral | None
+   Tomb of bishop Miguel Sánchez de Asiáin | tumba | Claustro de la Catedral | None
+   Tomb of bishop Miguel Sánchez de Asiáin | arcosolio | Claustro de la Catedral | None
+   Q136677778 | fresco | Claustro de la Catedral | None
    Retrato del Marqués de San Adrián | pintura | Museo de Navarra | None
    Paisaje nocturno | pintura | Museo de Navarra | None
    David y Betsabé o la Cava saliendo del baño | pintura | Museo de Navarra | None
@@ -1126,28 +1125,29 @@ Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)
    Porträt des Pedro Rodríguez de Campomanes | pintura | Catedral de Santa María de Tudela | None
    Inmaculada de los Siete Ángeles y Tetramorfos | pintura | Museo de Navarra | None
    Retrato de monja | pintura | Museo de Navarra | None
-   Tomb of bishop Miguel Sánchez de Asiáin | fresco | Claustro de la Catedral | None
-   Tomb of bishop Miguel Sánchez de Asiáin | tumba | Claustro de la Catedral | None
-   Tomb of bishop Miguel Sánchez de Asiáin | arcosolio | Claustro de la Catedral | None
-   Q136677778 | fresco | Claustro de la Catedral | None
    Bodegón con peces | pintura | Museo de Navarra | None
-   Retable of Saint Nicasius and Saint Sebastian | retablo | Arínzano | None
-   Retable of Saint Nicasius and Saint Sebastian | pintura | Arínzano | None
-   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | retablo mayor | iglesia de la Asunción de Nuestra Señora | None
-   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | estructura arquitectónica desaparecida | iglesia de la Asunción de Nuestra Señora | None
-   Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Catedral de Pamplona | None
-   Retablo mayor de la iglesia del Convento de San Francisco de Pamplona | retablo mayor | Q109768691 | None
-   Retablo mayor de la iglesia de Santa María (Tafalla) | sagrario | Iglesia Santa Maria | None
-   Retablo mayor de la iglesia de Santa María (Tafalla) | retablo mayor | Iglesia Santa Maria | None
-   Mural de la iglesia San Julián | mural | Ororbia | None
-   Mural de la iglesia San Julián | mural | Ororbia | None
+   Virgen de la Merced con dos mercedarios | pintura | Pamplona | None
    Battle of the First Carlist war (1830-1846) | pintura | Museo del Carlismo de Estella | None
    Batalla de Lacar | pintura | Museo del Carlismo de Estella | None
    Altarpiece of Saint Helena (Church of San Miguel, Estella) | retablo | Iglesia de San Miguel Arcángel | None
    Altarpiece of Saint Helena (Church of San Miguel, Estella) | pintura | Iglesia de San Miguel Arcángel | None
    Retable of Saint Nicasius and Saint Sebastian | retablo | Iglesia de San Miguel Arcángel | None
    Retable of Saint Nicasius and Saint Sebastian | pintura | Iglesia de San Miguel Arcángel | None
+   Main altarpiece of the Church of San Miguel, Pamplona | retablo mayor | Catedral de Pamplona | None
+   Retablo mayor de la iglesia del Convento de San Francisco de Pamplona | retablo mayor | Q109768691 | None
+   Retablo mayor de la iglesia de Santa María (Tafalla) | sagrario | Iglesia Santa Maria | None
+   Retablo mayor de la iglesia de Santa María (Tafalla) | retablo mayor | Iglesia Santa Maria | None
+   El caballero del moustache en la frente | pintura | Museo Universidad de Navarra | None
+   Mural de la iglesia San Julián | mural | Ororbia | None
+   Mural de la iglesia San Julián | mural | Ororbia | None
+   Tabla de la Epifanía y la Presentación | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
+   Tabla de la Epifanía y la Presentación | retablo | Museo Diocesano de la Catedral de Pamplona | None
+   Tabla de la Crucifixión (catedral de Pamplona) | pintura sobre tabla | Museo Diocesano de la Catedral de Pamplona | None
+   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | retablo mayor | iglesia de la Asunción de Nuestra Señora | None
+   Rretablo mayor de la Parroquia de la Asunción de Cascante (Bengoechea) | estructura arquitectónica desaparecida | iglesia de la Asunción de Nuestra Señora | None
    Altarpiece of Saint John (Otsagabia) | retablo mayor | Q25479756 | None
+   Retable of Saint Nicasius and Saint Sebastian | retablo | Arínzano | None
+   Retable of Saint Nicasius and Saint Sebastian | pintura | Arínzano | None
 
 ==========================================================================================
 Wikidata: protección patrimonial (P1435) en Navarra
@@ -1160,16 +1160,16 @@ Wikidata: protección patrimonial (P1435) en Navarra
       24  Q69873044  elemento de la Lista Roja del Patrimonio
        7  Q136344503  patrimonio arqueológico vasco destacado
        2  Q24238356  desconocido
-       1  Q29585942  other building and industrial cleaning activities
-       1  Q26932982  bien de interés cultural (genérico)
        1  Q127278541  Lugar de Memoria Democrática
-       1  Q46169  parque nacional
+       1  Q29585942  other building and industrial cleaning activities
        1  Q26939879  Monumento Natural
        1  Q29024527  Bien inventariado del patrimonio cultural vasco
-       1  Q4989906  monumento
-       1  Q48794661  Zona Arqueológica
+       1  Q26932982  bien de interés cultural (genérico)
+       1  Q46169  parque nacional
        1  Q9259  Patrimonio de la Humanidad
        1  Q1377409  Itinerario Cultural Europeo
+       1  Q4989906  monumento
+       1  Q48794661  Zona Arqueológica
 
 ==========================================================================================
 DATOS
@@ -1185,7 +1185,7 @@ IDENA IDENA:IDEMUN_Sym_QueVisitar: 11 (nuevos 11) · campos: FEATURE, CMUNICIPIO
 Wikidata: 5703 filas, 4966 cosas, nuevas 3043
 Wikidata pinturas: 37 filas, 10 sitios
 Wikipedia pinturas: 373 artículos, 13 sitios marcados
-TOTAL 5764 · por grupo: {'m': 277, 'f': 297, 'o': 1056, 'r': 1953, 'p': 22, 'u': 64, 'a': 2114, 'i': 16}
+TOTAL 5764 · por grupo: {'m': 277, 'f': 297, 'o': 1057, 'r': 1953, 'p': 22, 'u': 64, 'a': 2113, 'i': 16}
 
 --- r: Basílica de Nuestra Señora del Puy (Estella-Lizarra) | Basílica de Nuestra Señora del Romero (Cascante) | Basílica San Gregorio Ostiense (Sorlada) | Capilla de San Fermín (Pamplona) | Catedral de Santa María (Pamplona) | Catedral de Santa María (Tudela) | Colegiata de Santa María de Orreaga/Roncesvalles (Orreaga / Roncesvalles) | Convento de San Francisco de Asís (Sangüesa) | Ermita de Santa María de Arce (Arce) | Ermita de Santa María del Campo (Navascués) | Iglesia de Gazólaz (Gazólaz) | Iglesia de la Natividad (Garísoain) | Iglesia de San Martín de Artáiz (Artáiz) | Iglesia de San Martín de Tours (San Martín De Unx) | Iglesia de San Miguel (Estella-Lizarra) | Iglesia de San Miguel (Corella) | Iglesia de San Nicolás (Pamplona) | Iglesia de San Pedro (Olite) | Iglesia de San Pedro de Lezáun (Lezáun) | Iglesia de San Saturnino (Pamplona) | Iglesia de Santa María (Los Arcos) | Iglesia de Santa María (Viana) | Iglesia de Santa María de Eguiarte (Lácar) | Iglesia de Santa María de Eunate (Muruzábal) | Iglesia de Santa María la Real (Olite) | Iglesia de Santa María la Real (Sangüesa) | Iglesia de Santa María Magdalena (Tudela) | Iglesia de Santiago (Sangüesa) | Iglesia de Santiago el Mayor (Puente La Reina) | Iglesia del Crucifijo (Puente La Reina) | Iglesia del Santo Sepulcro (Estella-Lizarra) | Iglesia del Santo Sepulcro (Torres Del Río) | Iglesia Santa María Jus del Castillo (Estella-Lizarra) | Iglesia-fortaleza de Santa María de Ujué (Ujué) | Monasterio de Fitero (Fitero) | Monasterio de Iratxe (Ayegui) | Monasterio de La Oliva (Carcastillo) | Monasterio de San Salvador de Leyre (Yesa) | Monasterio de Santa María de Irantzu (Abárzuza) | Monasterio de Urdax (Urdazubi / Urdax) | Monasterio y Museo de Tulebras (Tulebras) | Nuestra Señora de Muskilda (Ochagavía) | Santa Catalina de Alejandría (Azcona) | Santa Fe de Urraúl Alto (Epároz) | Santuario de Nuestra Señora de Codés (Torralba Del Río) | Monasterio de Iranzu (Abárzuza / Abartzuza) | Iglesia y Cripta, Iglesia de San Martín de Tours (Orísoain) | Convento Agustinas Recoletas (Pamplona / Iruña) | Iglesia San Saturnino, Iglesia de San Cernin de Pamplona (Pamplona / Iruña) | Iglesia de Santiago (Puente la Reina / Gares) | Iglesia de Salvador de Sangüesa (Sangüesa / Zangoza) | Iglesia de Santa María de Sangüesa (Sangüesa / Zangoza) | Iglesia de Santiago Apostol de Sangüesa (Sangüesa / Zangoza) | Iglesia San Adrián de Vadoluengo (Sangüesa / Zangoza) | Iglesia de la Magdalena (Tudela) | Monasterio Cisterciense de Nuestra Señora de la Caridad (Tulebras) | Monasterio de Santa María de Zamartze (Uharte Arakil) | Castillo-Basílica de Santa María la Real (Ujué / Uxue) | Iglesia de San Martín de Montalbán (Valle de Yerri / Deierri) | Iglesia de la Purificación de Vesolla (Vesolla) | Monasterio de San Salvador de Leire (Yesa) | Iglesia de San Andrés (Zizur Mayor / Zizur Nagusia) | Iglesia de San Pedro (Lezaun) | Iglesia de San Saturnino (Artajona) | Ermita de Santa Catalina de Azcona (Azcona / Aizkoa) | Igles
 
@@ -1193,11 +1193,11 @@ TOTAL 5764 · por grupo: {'m': 277, 'f': 297, 'o': 1056, 'r': 1953, 'p': 22, 'u'
 
 --- m: Acueducto de Noáin (Noáin) | Hórreos del Valle de Aezkoa (Aribe) | Mausoleo Julián Gayarre (Roncal) | Molino de Urdazubi/Urdax (Urdazubi / Urdax) | Molino de Zubieta (Zubieta) | Monumento al Encierro (Pamplona) | Parque Eólico de la sierra de El Perdón (Zariquiegui) | Puente del Ebro (Tudela) | Puente Románico de Puente la Reina (Puente La Reina) | Retablo de San Miguel de Aralar (Uharte-Arakil) | Hórreo casa Jamar (Aria) | Hórreo casa Estanquero (Orbaizeta) | Hórreo casa Jabat (Orbara) | Hórreo casa Jauri (Aria) | Puente de la Magdalena (Pamplona / Iruña) | Puente de Miluce (Pamplona / Iruña) | Hórreo casa Domentx (Aribe) | Puente de San Pedro (Pamplona / Iruña) | Hórreo casa Estoki (Urraúl Alto) | La Torraza (Valtierra) | Puente de San Miguel (Bera) | Hórreo casa Hospital (Ekai de Lónguida / Ekai-Longida) | Hórreo de Erdozáin (Erdozáin / Erdotzain) | Hórreo casa Maisterra (Garaioa) | Hórreo casa Masamiguel (Garralda) | Hórreo casa Elizondo (Hiriberri / Villanueva de Aezkoa) | Hórreo casa Jauki (Hiriberri / Villanueva de Aezkoa) | Hórreo casa Reka (Hiriberri / Villanueva de Aezkoa) | Hórreo casa Ballaz (Izal / Itzalle) | Puente de los moros (Acueducto romano) (Lodosa) | Hórreo casa Apat (Aria) | Hórreo de Lusarreta (Lusarreta) | Hórreo casa Etxeberri (Aria) | Crucero de Santacara (Santacara) | Crucero de Etxalar (Etxalar) | Crucero de Izco (Izco) | Puente de Reparacea (Oieregi) | Crucero de Pitillas (Pitillas) | Crucero de Irantzu (Irantzu) | Crucero de Abartzuza (Abárzuza / Abartzuza) | Crucero Arleta (Arleta) | Crucero Artajona (Artajona) | Crucero de Estella-Lizarra (Estella-Lizarra) | Crucero de Garralda (Garralda) | Crucero de Rípodas (Rípodas) | Crucero de Berriosuso (Berrioplano / Berriobeiti) | Crucero de Urroz (Uroz / Urotz) | Crucero de Zalba (Zalba) | Crucero Ardanaz de Izagandoa (Ardanaz de Izagaondoa) | Hórreo de Santa Fe de Epároz (Santa Fe) | Crucero de Iruñela (Iruñela) | Crucero de Villanueva de Yerri (Villanueva de Yerri / Hiriberri Deierri) | Crucero de Zábal (Zábal / Zabal) | Crucero de Roncesvalles (Orreaga / Roncesvalles) | Crucero de Tafalla - Rincón de Los Mencos (Tafalla) | Crucero de Tafalla - Santa María (Tafalla) | Crucero de Orkoien (Orkoien) | Crucero de Ororbia (Ororbia) | Crucero de Olite - San Antón (Olite / Erriberri) | Crucero de los Franciscanos - Olite (Olite / Erriberri) | Edificio número 7, de la Calle General Chinchilla (Pamplona / Iruña) | Crucero de Abaurrea Baja, Gótico (Abaurrepea / Abaurrea Baja) | Crucero de Pamplona - Bosquecillo (Pamplona / Iruña) | Crucero de Pamplona - Comptos (Pamplona / Iruña) | Crucero de Pamplona- Cruz Negra (Pamplona / Iruña) | Crucero de Pamplona - Mentidero (Pamplona / Iruña) | Crucero de Lesaka (Lesaka) | Crucero-humillarero de Fitero (Fitero) | Crucero de Ujué (Ujué / Uxue) | Crucero de Garaioa (Garaioa) | Crucero de Amaiur (Amaiur / Maya) | Crucero de Elizondo (Elizondo) | Crucero de Abaurrea Alta (Abaurregaina / Abaurrea Alta) | Crucero de Abaurrea Baja, Renacentista (
 
---- p: Basílica San Gregorio Ostiense (Sorlada) | Capilla de San Fermín (Pamplona) | Castillo de Javier (Javier) | Catedral de Santa María (Pamplona) | Catedral de Santa María (Tudela) | Iglesia de San Miguel (Estella-Lizarra) | Nuestra Señora de Muskilda (Ochagavía) | Iglesia de la Asunción de Olleta (Olleta) | Iglesia de San Julián (Cendea de Olza / Oltza Zendea) | Capilla del Museo de Navarra (Pamplona / Iruña) | Iglesia de San Francisco Javier (Pamplona / Iruña) | Ermita de la Virgen del Soto (Caparroso) | Iglesia de la Asunción (Olleta) | Museo Universidad de Navarra (Pamplona / Iruña) | Catedral de Pamplona (Pamplona) | Iglesia de San Antonio (Pamplona) (Pamplona) | Hospital de peregrinos de La Trinidad de Arre (Ezcabarte) | Antigua iglesia de San Sebastián (Yesa) | Iglesia de Santa María de Eristáin (Olóriz) | Iglesia de San Julián de Ororbia (Ororbia) | San Migel eliza (Arintzano) (Aberin) | Ermita de San Pedro de Usún (Romanzado)
+--- p: Basílica San Gregorio Ostiense (Sorlada) | Capilla de San Fermín (Pamplona) | Castillo de Javier (Javier) | Catedral de Santa María (Pamplona) | Catedral de Santa María (Tudela) | Iglesia de San Miguel (Estella-Lizarra) | Nuestra Señora de Muskilda (Ochagavía) | Iglesia de la Asunción de Olleta (Olleta) | Iglesia de San Julián (Cendea de Olza / Oltza Zendea) | Capilla del Museo de Navarra (Pamplona / Iruña) | Iglesia de San Francisco Javier (Pamplona / Iruña) | Ermita de la Virgen del Soto (Caparroso) | Iglesia de la Asunción (Olleta) | Museo Universidad de Navarra (Pamplona / Iruña) | Catedral de Pamplona (Pamplona) | Iglesia de San Antonio (Pamplona) (Pamplona) | Antigua iglesia de San Sebastián (Yesa) | San Migel eliza (Arintzano) (Aberin) | Hospital de peregrinos de La Trinidad de Arre (Ezcabarte) | Ermita de San Pedro de Usún (Romanzado) | Iglesia de Santa María de Eristáin (Olóriz) | Iglesia de San Julián de Ororbia (Ororbia)
 
 --- a: Cuevas de Arguedas (Arguedas) | Dólmenes del Portillo de Enériz y Mina de Farangortea (Artajona) | Fábrica de armas (Orbaizeta) | Fábrica de armas de Eugi (Eugi) | Museo y Yacimiento Arqueológico "Las Eretas" (Berbinzana) | Museo y yacimiento arqueológico de Andelos (Mendigorría) | Museo y yacimiento arqueológico Villa de Arellano (Arellano) | Palomeras de Etxalar (Etxalar) | Recinto Amurallado de Rada (Murillo El Cuende) | Ruta de los Crómlech (Goizueta) | Ruta de los Dólmenes de Aralar (Etxarri-Aranatz) | Yacimiento arqueológico de Santa Criz (Eslava) | Yacimiento arqueológico Villa romana de Liédena (Liédena) | Dólmenes de Aralar (Unión de Aralar / Aralarko Elkartea) | Puente y calzada romana de Cirauqui (Cirauqui / Zirauki) | Llano De Erremendia II (Larraieta) | Mortxe IV (Mortxe) (Facería 35) | Olegi Mendebalde (Ezkurra) | Jeneralaren Tonba (Beartzun) | Zaho 1 (Zagua Ipar) (Beartzun) | Urrizka Bizkarra (Beartzun) | Urkitze 1 (Berro) | Mizkiritzen Borda (Oiza) (Berro) | Meakako Lepoa (Berro) | Urkitze (Berro) | Urkitze 4 (Berro) | Urkitze 3 (Berro) | Urkitze 2 (Berro) | Ezkainko Lepoa II (Ezkurra) | Oiza (Berro) | Argibel 6 (Beartzun) | Argibel 5 (Beartzun) | Baseiko Haitza (Beartzun) | Argibel 4 (Beartzun) | Zaharreta Bizkarra (Beartzun) | Argibelgo Lepoa (Beartzun) | Eihartzeko Munoa (Beartzun) | Zaho Hego (Zagua) (Beartzun) | Argibel 8 (Beartzun) | Aztun (Ezkurra) | Argibel 7 (Beartzun) | Zaharreta (2) (Beartzun) | Arrondo (Beartzun) | Munddurru (Beartzun) | Burdimotx (Beartzun) | Berdaritz 2 Ipar (Beartzun) | Turreiko Aska (Beartzun) | Errolan I (Beartzun) | Sustera 2 Ipar (Beartzun) | Munautz (Beartzun) | Maloko Harria (Ezkurra) | Argibel 9 (Beartzun) | Zaharreta 1 Ekialde (Beartzun) | Kola (Beartzun) | Larrebeltz 1 Mendebalde (Beartzun) | Argibel (Beartzun) | Zagua Txiki (Beartzun) | Zaharretako Lepoa (Beartzun) | Argibel 2 (Beartzun) | Argibel 1 (Beartzun) | Malo Ekiakde (Malo 2 Ekialde) (Ezkurra) | Tranpako Borda (Beartzun) | Larrebeltz 2 Ekialde (Beartzun) | Irazabal (Gartzain) | Autrin (Gartzain) | Azaldegiko Lepoa 1 Ipar (Gartzain) | Argintzuko Lepoa 3 Ipar (Gartzain) | Urrixka 1 Hego (Beartzun) | Argibel 3 (Beartzun) | Etxeberriko Borda (Pertalats) | Azaldegiko Lepoa 2 Hego (Gartzain) | Malo Mendebalde I (Malo 1 Mendebalde) (Ezkurra) | Zagua (Beartzun) | Tranpako Lepoa (Beartzun) | Sustera 1 Hego (Beartzun) | Lamizilo (Beartzun) | Larrebeltz (Beartzun) | Urrixka 2 Ipar (Beartzun) | Urritzketa 1 Ipar (Arraioz) | Xaldarri 3 Mendebalde (Arraioz) | Enpazabal (Arraioz) | Matxeta (Arraioz) | Urriki 1 Ekialde (Arraioz) | Mairu - Harri (Arraioz) | Xaldarri 2 Hego (Arraioz) | Urritzketa 2 Hego (Arraioz) | Xaldarri 1 Ipar (Arraioz) | Legate 4 (Arakan) (Arraioz) | Urriki 2 Mendebalde (Arraioz) | Olegi Ekialde (Ezkurra) | Urbide (Gartzain) | Antzabal (Gartzain) | Luurzu 2 Ipar (Gartzain) | Luurzuko Lepoa (Gartzain) | Katillegi (Aniz) | Olariaga (Aniz) | Katillegiko Lepoa Ipar (Aniz) | Aitzalegi (Aniz) | Urdintz (Ziga) | Bidegurutzeta (Berroet
 
---- o: Ayuntamiento de Pamplona (Pamplona) | Casa del Vínculo (Puente La Reina) | Edificio Castel-Ruiz (Tudela) | Plaza de los Fueros (Tudela) | Plaza de Toros de Pamplona (Pamplona) | Fábrica de Armas de Orbaizeta (Orbaizeta) | Casa del Condestable (Pamplona / Iruña) | Casa del Regadío o de los Cubiertos (Puente la Reina / Gares) | Conjunto arquitectónico de Santa Fe (Urraúl Alto) | Fábrica de armas de Eugui (Eugui) | Mauselo Julíán Gayarre (Roncal / Erronkari) | Portillo de Enériz y Mina de Farangotea (Artajona) | Recorrido megalítico (Goizueta) | Trujal antiguo del Paraje de Belver o De la Marquesa (Cabanillas) | Señorío de Échalaz (Egüés) | Casa Duque de Granada o de los Reyes de Navarra (Estella-Lizarra) | El Bocal (Fontellas) | Peña (Javier) (Javier) | Paraje de Ibero (Leitza) | Edificio Civil de Iracheta (Leoz / Leotz) | Crucrero de Urzainqui (Urzainqui / Urzainki) | Izaietako izeidia / Abetal de Izaieta (Leitza) | Leitza zine eszenatoki / Leitza escenario de cine (Leitza) | Elorri zuria / Majuelo (Leitza) | Udaletxea / Ayuntamiento (Leitza) | Herriko plaza zaharra / Antigua plaza del pueblo (Leitza) | Plaza de Toros Monumental de Pamplona (Pamplona) | Instituto Navarro de Administración Pública (Pamplona) | Plaza Consistorial (Pamplona) | Edificio del Banco de España en Pamplona (Pamplona) | Gobierno Civil de Navarra (Pamplona) | Mercado del Ensanche (Pamplona) | Plaza de toros de Tudela (Tudela) | Plaza de San José (Pamplona) | Casa consistorial de Pamplona (Pamplona) | Escuela Navarra de Teatro (Pamplona) | Edificio Singular (Pamplona) | Plaza de los Fueros (Pamplona) | Casa consistorial de Sangüesa (Sangüesa) | Erregenegaraia (Lesaca) | Asilo de las Hermanitas de los Pobres (Pamplona) | Plaza de toros de Estella (Estella) | Plaza de toros de Corella (Corella) | Hospitalillo de Niños Huérfanos (Tudela) | Casa consistorial de Erro (Erro) | Mancomunidad de aguas (Pamplona) | Plaza Príncipe de Viana (Pamplona) (Pamplona) | Casa consistorial de Goizueta (Goizueta) | Plaza Merindades (Pamplona) | Plaza de Conde de Rodezno (Pamplona) | Mercado de Santo Domingo (Pamplona) | Caballo Blanco (Pamplona) | Plaza de Santiago (Pamplona) | Edificio La Agrícola (Pamplona) | Frontón Labrit (Pamplona) | Plaza de San Francisco (Pamplona) | Plaza de San Nicolás (Pamplona) | Plaza de Santa Ana (Pamplona) | Plaza de los Fueros de Estella (Estella) | Casa Baleztena (Pamplona) | Residencia Oblatas (Pamplona) | Escuela de Peritos Agricolas (Villava) | Casa consistorial de Villava (Villava) | Casa consistorial de Burlada (Burlada) | Casa consistorial de Valle de Egüés (Valle de Egüés) | Casa consistorial de Noáin (Valle de Elorz) (Valle de Elorz) | Casa consistorial de Berriozar (Berriozar) | Casa consistorial de Barañáin (Barañáin) | Casa consistorial de Ansoáin (Ansoáin) | Plaza del Consejo (Pamplona) | Casa consistorial de Leiza (Leiza) | Casa consistorial de Orcoyen (Orcoyen) | Casa consistorial de Cendea de Cizur (Cendea de Cizur) | Casa consistorial de Huarte (
+--- o: Ayuntamiento de Pamplona (Pamplona) | Casa del Vínculo (Puente La Reina) | Edificio Castel-Ruiz (Tudela) | Plaza de los Fueros (Tudela) | Plaza de Toros de Pamplona (Pamplona) | Fábrica de Armas de Orbaizeta (Orbaizeta) | Casa del Condestable (Pamplona / Iruña) | Casa del Regadío o de los Cubiertos (Puente la Reina / Gares) | Conjunto arquitectónico de Santa Fe (Urraúl Alto) | Fábrica de armas de Eugui (Eugui) | Mauselo Julíán Gayarre (Roncal / Erronkari) | Portillo de Enériz y Mina de Farangotea (Artajona) | Recorrido megalítico (Goizueta) | Trujal antiguo del Paraje de Belver o De la Marquesa (Cabanillas) | Señorío de Échalaz (Egüés) | Casa Duque de Granada o de los Reyes de Navarra (Estella-Lizarra) | El Bocal (Fontellas) | Peña (Javier) (Javier) | Paraje de Ibero (Leitza) | Edificio Civil de Iracheta (Leoz / Leotz) | Crucrero de Urzainqui (Urzainqui / Urzainki) | Izaietako izeidia / Abetal de Izaieta (Leitza) | Leitza zine eszenatoki / Leitza escenario de cine (Leitza) | Elorri zuria / Majuelo (Leitza) | Udaletxea / Ayuntamiento (Leitza) | Herriko plaza zaharra / Antigua plaza del pueblo (Leitza) | Plaza de Toros Monumental de Pamplona (Pamplona) | Instituto Navarro de Administración Pública (Pamplona) | Edificio Singular (Pamplona) | Plaza de los Fueros (Pamplona) | Mercado del Ensanche (Pamplona) | Plaza de toros de Tudela (Tudela) | Casa consistorial de Pamplona (Pamplona) | Gobierno Civil de Navarra (Pamplona) | Plaza Consistorial (Pamplona) | Edificio del Banco de España en Pamplona (Pamplona) | Escuela Navarra de Teatro (Pamplona) | Mancomunidad de aguas (Pamplona) | Plaza Príncipe de Viana (Pamplona) (Pamplona) | Casa consistorial de Goizueta (Goizueta) | Plaza Merindades (Pamplona) | Plaza de Conde de Rodezno (Pamplona) | Mercado de Santo Domingo (Pamplona) | Caballo Blanco (Pamplona) | Plaza de Santiago (Pamplona) | Edificio La Agrícola (Pamplona) | Frontón Labrit (Pamplona) | Plaza de San Francisco (Pamplona) | Plaza de San Nicolás (Pamplona) | Plaza de Santa Ana (Pamplona) | Plaza de los Fueros de Estella (Estella) | Casa Baleztena (Pamplona) | Residencia Oblatas (Pamplona) | Escuela de Peritos Agricolas (Villava) | Casa consistorial de Villava (Villava) | Casa consistorial de Burlada (Burlada) | Casa consistorial de Valle de Egüés (Valle de Egüés) | Casa consistorial de Noáin (Valle de Elorz) (Valle de Elorz) | Casa consistorial de Berriozar (Berriozar) | Casa consistorial de Barañáin (Barañáin) | Casa consistorial de Ansoáin (Ansoáin) | Plaza del Consejo (Pamplona) | Casa consistorial de Leiza (Leiza) | Casa consistorial de Orcoyen (Orcoyen) | Casa consistorial de Cendea de Cizur (Cendea de Cizur) | Casa consistorial de Huarte (Huarte) | Casa consistorial de Zizur Mayor (Zizur Mayor) | Edificio para la Sociedad "La Vasco Navarra" (Pamplona) | Edificio de la Caja de Ahorros de Pamplona y viviendas (Pamplona) | Chalet Felipe Huarte (Pamplona) | Casa consistorial de Santesteban (Santesteban) | Casa consistorial de Roncal (Roncal) 
 
 --- u: Castillo de Javier (Javier) | Molino de Zubieta (Zubieta) | Monasterio y Museo de Tulebras (Tulebras) | Museo y Yacimiento Arqueológico "Las Eretas" (Berbinzana) | Museo y yacimiento arqueológico Villa de Arellano (Arellano) | Palacio de los Reyes de Navarra / Museo Gustavo de Maeztu (Estella-Lizarra) | Recinto Amurallado de Rada (Murillo El Cuende) | Retablo de San Miguel de Aralar (Uharte-Arakil) | Yacimiento arqueológico Villa romana de Liédena (Liédena) | Castillo de Amaiur (Amaiur / Maya) | Casa Museo Arrese, Casa Palacio Arrese (Corella) | Capilla del Museo de Navarra (Pamplona / Iruña) | Museo de la Encarnación de Arte Sacro, Convento de la Encarnación (Corella) | Museo de Navarra, Hospital Gral de Ntra Sra de la Misericordia (Pamplona / Iruña) | Ciudad Romana de Santa Criz (Eslava) | Fundación Museo Jorge Oteiza  Fundazio Museoa (Alzuza) | Casa-museo de los Oficios y la Memoria (Aibar / Oibar) | Museo de las estelas (Abaurregaina / Abaurrea alta) | Museo del Aceite de Arróniz (Arróniz) | Museo Santxotena (Arizkun) | Museo Etnográfico Reino de Pamplona (Arteta) | Casa-museo de la primera Santa navarra (Cascante) | Museo de Castejón (Castejón) | Museo de la Almadía de Burgui (Burgui / Burgi) | Museo de la Apicultura Ezkurdi (Eltso) | Centro de Referencia Histórica Olondo (Eugi) | Museo Etnológico de Navarra "Julio Caro Baroja" (Estella-Lizarra) | Centro Henri Lenaerts (Irurre) | Casa de la Memoria de Isaba/Izabako Oroipenaren Etxea (Isaba / Izaba) | Peru-Harri. Parque-museo de la piedra (Leitza) | Centro del Hierro y la Forja (Lesaka) | Museo de la Trufa (Metauten) | Andelos, ciudad romana (Mendigorria) | Exposición del Señorío de Bértiz (Oieregi) | Ecomuseo Valdorba-"Vivencias de antaño" (Orísoain) | Centro de exposición de la Viña y el Vino en Navarra (Olite / Erriberri) | Museo-Tesoro de la Real Colegiata de Roncesvalles (Orreaga / Roncesvalles) | Centro de Interpretación del Camino de Santiago-Ultreia (Pamplona / Iruña) | Centro de Interpretación de las Fortificaciones de Pamplona (Pamplona / Iruña) | Casa de las Aguas de Mendillorri (Pamplona / Iruña) | Museo de Ciencias Naturales de la Universidad de Navarra (Pamplona / Iruña) | Museo del Carlismo (Estella-Lizarra) | Museo Catedralicio Diocesano (Pamplona / Iruña) | Museo de Pablo Sarasate (Pamplona / Iruña) | Museo Universidad de Navarra (Pamplona / Iruña) | Casa natal de Ramón y Cajal (Petilla de Aragón) | Museo de Educación Ambiental de San Pedro (Pamplona / Iruña) | Centro expositivo Ultrapontem (Puente la Reina / Gares) | La Fábrica Vieja-Museo de la Conserva (San Adrián) | Museo de Tabar (Tabar) | Museo del Queso y la Trashumancia (Uztárroz / Uztarroze) | Batán de Villava (Villava / Atarrabia) | Molino de San Andrés (Villava / Atarrabia) | Museo de las Brujas (Zugarramurdi) | 778. La Batalla de Roncesvalles, Centro Expositivo y Punto de Información (Luzaide / Valcarlos) | Centro de Interpretación "Urdazubi-Urdax: los caminos del Monasterio" (Urdazubi / Urdax) | Casa-Museo Juliá
 
