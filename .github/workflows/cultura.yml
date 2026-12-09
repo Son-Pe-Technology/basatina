@@ -1,29 +1,33 @@
-name: Agenda cultural
+# 🏛️ Cultura y arte: monumentos, museos, pinturas y oficinas de turismo (tools/cultura.py → web/cultura.js).
+# Se ejecuta los lunes, cuando cambia tools/cultura.py (en cualquier rama) o a mano desde la pestaña Actions.
+name: Cultura y arte
 on:
+  push:
+    paths: ['tools/cultura.py']
   schedule:
-    - cron: '30 5 * * *'   # cada día a las 06:30 (España)
+    - cron: '41 5 * * 1'
   workflow_dispatch:
 permissions:
   contents: write
-  issues: write
-concurrency: cultura
 jobs:
   cultura:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/cultura.py
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 3 dic. 2026: la IA pone cada evento en su sitio
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - run: |
+      - name: Preparar
+        run: pip install pyproj pyshp
+      - name: Explorar (lista de fuentes y campos)
+        run: python3 tools/cultura.py --explorar || true
+      - name: Descargar
+        run: python3 tools/cultura.py
+      - name: Guardar en el repositorio
+        run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add agenda/cultura.json agenda/ia_cats.json noticias/ia_gasto.json
-          git commit -m "Agenda cultural actualizada (Cultura Navarra y Ayuntamiento de Pamplona)" || exit 0
-          for i in 1 2 3 4 5 6; do
-            git pull --rebase -X theirs || true
-            git push && break
-            sleep $((i*15))
-          done
+          [ -f tools/cultura_info.txt ] && git add tools/cultura_info.txt
+          [ -f web/cultura.js ] && git add web/cultura.js
+          git commit -m "Cultura y arte: datos actualizados" || exit 0
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase origin "$B"
+          if [ "$B" = "main" ]; then python3 tools/make_version.py && git add web/version.json && git commit -m "Nueva versión de la pantalla" || true; fi
+          for i in 1 2 3 4 5; do git push origin "HEAD:$B" && break; sleep $((i*15)); git pull --rebase -X theirs origin "$B" || true; done
