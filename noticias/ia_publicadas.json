@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "8a74d8422f9c",
+   "pub": "2026-12-09T13:43Z",
+   "titulo": "Detenido en Ansoáin por robos en ocho autocaravanas",
+   "texto": "La Policía Foral ha detenido a un joven como presunto responsable de múltiples robos en vehículos de recreo estacionados en Ansoáin. Los hechos ocurrieron el pasado domingo alrededor de las 08:15, cuando saltó la alarma de una autocaravana en la calle Larrazko.\n\nAl llegar los agentes, vieron a un individuo huyendo del lugar. Lo persiguieron y lo atraparon cuando intentaba esconderse entre otros vehículos en la calle Carretera de Ansoáin. En el registro de sus efectos personales, encontraron artículos de procedencia sospechosa: un teléfono de gama elevada, cargadores, iluminación portátil, una batería auxiliar y una cantidad notable de monedas.\n\nTras este hallazgo, la Policía Foral inspeccionó la zona y comprobó que nueve autocaravanas presentaban daños: puertas y ventanas forzadas, con sus interiores desordenados. Según la Policía Foral, el detenido tiene varios antecedentes policiales previos por delitos similares.\n\nTrasladado a comisaría, se instruyeron los trámites iniciales para su comparecencia ante la autoridad judicial.",
+   "pueblo": "Ansoáin",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenido-ansoain-sorprendido-robando-interior-ocho-autocaravanas-845237-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-ansoain/detenido-un-joven-de-18-anos-en-ansoain-por-robar-en-el-interior-de-ocho-autocaravanas/"
+    }
+   ]
+  },
+  {
    "id": "283c3f6becf2",
    "pub": "2026-12-09T13:05Z",
    "titulo": "Pamplona presenta la novela francesa de Murail traducida al euskera",
