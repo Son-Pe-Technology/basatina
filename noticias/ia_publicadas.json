@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "88bb1381e310",
+   "pub": "2026-12-09T09:05Z",
+   "titulo": "Tudela cierra su programa de empleo con 26 personas insertadas laboralmente",
+   "texto": "El Ayuntamiento de Tudela ha dado por finalizado su programa de Empleo Social Protegido tras ocho meses y medio de funcionamiento. Entre el 16 de marzo y el 30 de noviembre de 2026, la iniciativa permitió contratar a 26 personas en situación de vulnerabilidad, combinando experiencia laboral con formación y seguimiento personalizado.\n\nDe los participantes, 19 trabajaron a tiempo completo y 7 a jornada reducida. El grupo estaba compuesto por 17 mujeres y 9 hombres, más del 60 % de los cuales percibían Renta Garantizada o Ingreso Mínimo Vital al incorporarse. El Ayuntamiento invirtió 472.748,85 euros en la iniciativa, cofinanciados por el Gobierno de Navarra y el Fondo Social Europeo Plus.\n\nLas tareas realizadas se distribuyeron según las necesidades de distintos departamentos municipales: Educación, Bienestar Social, Festejos, Juventud y Deportes. Entre los trabajos destaca la reforma integral de dos viviendas municipales para la bolsa de alojamiento social, mejoras en varios edificios públicos, limpieza y conservación de fachadas y zonas urbanas, y reparación de mobiliario como bancos y farolas.\n\nEl alcalde visitó a los participantes el 30 de noviembre, coincidiendo con el acto de clausura, para reconocer su contribución a la ciudad. El programa contó con un equipo técnico de cuatro profesionales: dos monitores especializados, una integradora social y una trabajadora social, encargados de la formación, supervisión y acompañamiento de los contratados mediante talleres y actividades orientadas al desarrollo personal y profesional.",
+   "pueblo": "Tudela",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-cierra-programa-empleo-social-26-contratados-reforma-viviendas-espacios-publicos-20261209_3490101.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/el-programa-de-empleo-social-protegido-de-tudela-concluye-tras-ocho-meses-y-medio-con-26-personas-contratadas/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "7bcc188d56d7",
    "pub": "2026-12-08T21:05Z",
    "titulo": "Dos jóvenes trasladados al hospital tras un accidente en Aranguren",
@@ -792,5 +811,5 @@
    ]
   }
  ],
- "t": "2026-12-08T21:05Z"
+ "t": "2026-12-09T09:05Z"
 }
