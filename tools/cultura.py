@@ -1,243 +1,152 @@
-# Agenda cultural de Navarra para la app (agenda/cultura.json).
-# Junta dos agendas públicas:
-#   · Cultura Navarra (Gobierno de Navarra): https://www.culturanavarra.es/es/agenda  (día a día, toda Navarra)
-#   · Ayuntamiento de Pamplona: https://www.pamplona.es/actualidad/eventos  (solo los del tema «Cultura»)
-# Los eventos que se meten a mano desde la app (id sin prefijo «cn»/«pa») se conservan siempre.
-# Si una fuente falla, se quedan sus eventos anteriores.
-import html, json, os, re, sys, time, datetime, urllib.request
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from reglas_noticias import prohibida   # 2 dic. 2026 (Pedro): nada de toros en la agenda, ni nada de lo que nunca se publica
+"""
+🏛️ CULTURA Y ARTE (9 dic. 2026, Sonia) · datos para la pantalla «Cultura y arte» de BasatiNA.
 
-PATH = "agenda/cultura.json"
-UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36 BasatiNA"}
-HOY = datetime.date.today()
-DIAS = int(os.environ.get("CULTURA_DIAS", "45"))   # cuántos días hacia delante
-HASTA = HOY + datetime.timedelta(days=DIAS)
+  python3 tools/cultura.py --explorar   -> escribe tools/cultura_info.txt con lo que hay en cada fuente
+  python3 tools/cultura.py              -> descarga y guarda web/cultura.js
 
-def get(url, enc="utf-8", timeout=40):
-    for i in range(3):
+Fuentes (todas abiertas):
+  - Datos abiertos del Gobierno de Navarra (CKAN): arte y monumentos, museos, oficinas de turismo…
+  - IDENA (Gobierno de Navarra): capa de monumentos DOTACI_Sym_Monumentos y otras de turismo/patrimonio
+  - Wikidata (CC0): iglesias, castillos, dólmenes, pinturas murales… situados en Navarra (Q4018)
+Lo ejecuta GitHub Actions (cultura.yml), que sí tiene internet.
+"""
+import json, sys, time, urllib.request, urllib.parse, io, zipfile, re, collections
+
+UA = {"User-Agent": "BasatiNA/1.0 (+https://github.com/Son-Pe-Technology/basatina; app de Navarra)", "Accept": "*/*"}
+CKAN = "https://datosabiertos.navarra.es/api/3/action/"
+WFS = "https://idena.navarra.es/ogc/wfs"
+SPARQL = "https://query.wikidata.org/sparql"
+
+
+def get(url, tries=4, data=None, headers=None, timeout=120):
+    h = dict(UA); h.update(headers or {})
+    for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-                return r.read().decode(enc, "replace")
+            return urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h), timeout=timeout).read()
         except Exception as e:
-            err = e; time.sleep(2 + i * 3)
-    raise err
+            print("  reintento", i + 1, url[:150], e, flush=True); time.sleep(5 * (i + 1))
+    raise RuntimeError("no se pudo descargar " + url[:150])
 
-def txt(s):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
-def cat_de(s):
-    s = (s or "").lower()
-    for c, pat in (("coro", r"\bcoro|coral|abesbatza"), ("concierto", r"concierto|música|musica|kontzert|recital|orquesta|gaita|jota"),
-                   ("danza", r"danza|ballet|dantza"), ("cine", r"\bcine|proyecci|película|documental|zine"),
-                   ("teatro", r"teatro|títeres|titeres|monólogo|monologo|circo|narraci|cuentacuentos|clown|antzerki"),
-                   ("expo", r"exposici|arte contempor|instalaci|pintura|escultura|erakusket|fotograf"),
-                   ("charla", r"conferencia|charla|mesa redonda|presentaci|encuentro|club de lectura|coloquio|jornada|congreso|recital poético|poes")):
-        if re.search(pat, s):
-            return c
-    return "otros"
+def jget(url, **k):
+    return json.loads(get(url, **k).decode("utf-8-sig"))
 
-NOCULT = r"mercadillo|semana de los bares|bares rojillos|escuela de formaci|\bcursos?\b|inscripci|feria de|campeonato|carrera|torneo"
 
-def ymd(d, m, y):
-    return "%04d-%02d-%02d" % (int(y), int(m), int(d))
+def sparql(q):
+    return jget(SPARQL + "?format=json&query=" + urllib.parse.quote(q), headers={"Accept": "application/sparql-results+json"}, timeout=300)["results"]["bindings"]
 
-# ---------------- Cultura Navarra ----------------
-def traer_cn():
-    ev = {}
-    d = HOY
-    while d <= HASTA:
+
+def filas(res_id):
+    j = jget("https://datosabiertos.navarra.es/datastore/dump/%s?format=json" % res_id)
+    campos = [f["id"] for f in j.get("fields", [])]
+    return [dict(zip(campos, r)) for r in j.get("records", [])], j.get("fields", [])
+
+
+def resumen(F, out, n=3):
+    out.append("    filas: %d" % len(F))
+    for f in F[:n]:
+        out.append("    " + json.dumps(f, ensure_ascii=False)[:1500])
+    if F:
+        for k in F[0].keys():
+            c = collections.Counter(str(f.get(k)) for f in F)
+            if 1 < len(c) <= 80:
+                out.append("    · %s: %s" % (k, ", ".join("%s(%d)" % x for x in c.most_common(80))))
+
+
+def explorar():
+    out = []
+    def S(t): out.append("\n" + "=" * 90 + "\n" + t); print(t, flush=True)
+    # 1 · CKAN: qué conjuntos hay
+    vistos = set()
+    for q in ["monumentos", "patrimonio", "arte", "oficinas de turismo", "turismo", "arqueologia", "megalitos", "ermitas", "pintura", "museos", "bienes culturales", "iglesias", "castillos"]:
+        S("CKAN package_search q=" + q)
         try:
-            h = get("https://www.culturanavarra.es/es/agenda/" + d.isoformat(), enc="cp1252")
+            R = jget(CKAN + "package_search?rows=60&q=" + urllib.parse.quote(q))["result"]["results"]
         except Exception as e:
-            print("cn", d, e); d += datetime.timedelta(days=1); continue
-        for b in h.split('<div class="agenda_evento')[1:]:
-            a = re.search(r'<h4><a href="([^"]+)">(.*?)</a>', b, re.S)
-            if not a:
-                continue
-            url = "https://www.culturanavarra.es/" + a.group(1).lstrip("/")
-            if url in ev:
-                continue
-            fe = re.findall(r"(\d\d)/(\d\d)/(\d{4})", txt((re.search(r'class="fecha">(.*?)</span>', b, re.S) or [None, ""])[1]))
-            if not fe:
-                continue
-            f = ymd(*fe[0]); ff = ymd(*fe[-1]) if len(fe) > 1 else ""
-            tipo = txt((re.search(r"<h3>(.*?)</h3>", b, re.S) or [None, ""])[1])
-            loc = txt((re.search(r'class="localidad">(.*?)</div>', b, re.S) or [None, ""])[1])
-            ent = txt((re.search(r'class="entradilla">(.*?)</div>', b, re.S) or [None, ""])[1])
-            # «ARTAJONA» / «MENDAVIA Vestíbulo Ayuntamiento» / «Biblioteca de Navarra. Sala…» (en Pamplona)
-            w = loc.split(" "); k = 0
-            while k < len(w) and (w[k] == "/" or (len(w[k]) > 1 and w[k] == w[k].upper() and re.search(r"[A-ZÁÉÍÓÚÑ]", w[k]))):
-                k += 1
-            pueblo = " ".join(w[:k]).title().replace(" / ", "/") if k else ""
-            lugar = " ".join(w[k:]).strip(" .")
-            if not pueblo and " - " in loc:
-                pueblo, lugar = [x.strip(" .") for x in loc.split(" - ", 1)]
-            if not pueblo and re.search(r"Biblioteca de Navarra|Archivo Real|Museo de Navarra|Filmoteca|Baluarte|Gayarre|Ciudadela|Planetario", loc):
-                pueblo = "Pamplona"
-            ev[url] = {"id": "cn" + re.sub(r"[^a-z0-9]", "", a.group(1).split("/")[-1])[:40] + f.replace("-", ""),
-                       "t": txt(a.group(2)).strip("“”\"« »"), "cat": cat_de(tipo + " " + ent), "f": f, "ff": ff if ff != f else "", "h": "",
-                       "lugar": lugar, "pueblo": pueblo, "url": url, "desc": (ent if ent.lower() != tipo.lower() else "")[:160], "src": "Cultura Navarra"}
-        d += datetime.timedelta(days=1)
-        time.sleep(0.4)
-    # hora y entradilla de los de un solo día (en la ficha)
-    for e in ev.values():
-        if e["ff"]:
-            continue
-        try:
-            h = get(e["url"], enc="cp1252")
-            m = re.search(r"\d{4}\s*-\s*(\d{1,2}:\d\d)\s*h", txt(h))
-            if m and m.group(1).zfill(5) != "00:00":
-                e["h"] = m.group(1).zfill(5)
-        except Exception as x:
-            print("cn ficha", e["url"], x)
-        time.sleep(0.3)
-    return list(ev.values())
-
-# ---------------- Ayuntamiento de Pamplona ----------------
-def traer_pa():
-    out, vistos = [], set()
-    for p in range(0, 40):
-        h = get("https://www.pamplona.es/actualidad/eventos?page=%d" % p)
-        arts = h.split('<div class="views-row"><article')[1:]
-        if not arts:
-            break
-        pasado = 0
-        for a in arts:
-            t = re.search(r'<h3><a href="([^"]+)"[^>]*>(.*?)</a>', a, re.S)
-            if not t:
-                continue
-            temas = re.findall(r">([^<>]+)</a>", (re.search(r"field--name-field-theme.*?</section>", a, re.S) or [""])[0])
-            if "Cultura" not in temas:
-                continue
-            if re.search(NOCULT, txt(t.group(2)), re.I):
-                continue
-            ds = re.findall(r'<time datetime="(\d{4}-\d\d-\d\d)', a)
-            if not ds:
-                continue
-            f, ff = ds[0], (ds[-1] if len(ds) > 1 and ds[-1] != ds[0] else "")
-            if f > HASTA.isoformat():
-                pasado += 1; continue
-            if (ff or f) < HOY.isoformat():
-                continue
-            url = "https://www.pamplona.es" + t.group(1)
-            if url in vistos:
-                continue
-            vistos.add(url)
-            ent = txt((re.search(r"field-event-info.*?<a [^>]*>([^<]+)</a>", a, re.S) or [None, ""])[1])
-            parts = [x.strip() for x in txt(t.group(2)).split(" - ")]
-            tipo = parts[0]
-            if len(parts) >= 3:
-                tit = " - ".join(parts[1:-1])
-            elif len(parts) == 2:
-                tit = parts[1]
-            else:
-                tit = parts[0]
-            out.append({"id": "pa" + re.sub(r"[^a-z0-9]", "", t.group(1).split("/")[-1])[:40] + f.replace("-", ""), "t": tit, "cat": cat_de(txt(t.group(2))),
-                        "f": f, "ff": ff, "h": "", "lugar": ent or (parts[-1] if len(parts) >= 3 else ""), "pueblo": "Pamplona", "url": url,
-                        "desc": tipo if tipo != tit else "", "src": "Ayuntamiento de Pamplona"})
-        if pasado == len(arts):
-            break
-        time.sleep(0.4)
-    for e in out:
-        if e["ff"]:
-            continue
-        try:
-            m = re.search(r"\d{4}\s*-\s*(\d{1,2}:\d\d)\s*h", txt(get(e["url"]))[:3000])
-            if m and m.group(1).zfill(5) != "00:00":
-                e["h"] = m.group(1).zfill(5)
-        except Exception as x:
-            print("pa ficha", e["url"], x)
-        time.sleep(0.3)
-    return out
-
-# ---------------- juntar ----------------
-old = json.load(open(PATH)) if os.path.exists(PATH) else {"eventos": []}
-E = old.get("eventos", [])
-manual = [e for e in E if not str(e.get("id", "")).startswith(("cn", "pa"))]
-nuevos = {}
-for pre, fn in (("cn", traer_cn), ("pa", traer_pa)):
+            out.append("  ERROR " + str(e)); continue
+        for p in R:
+            out.append("  * %s | %s" % (p["name"], p.get("title")))
+            if p["name"] in vistos: continue
+            vistos.add(p["name"])
+            for r in p.get("resources", []):
+                out.append("      - %s | %s | ds=%s | %s | %s" % (r.get("name"), r.get("format"), r.get("datastore_active"), r.get("id"), (r.get("url") or "")[:160]))
+    # 2 · el recurso que pasó Sonia
+    S("CKAN recurso 894305b9-2ea8-4620-9cf5-065ebbf35c66")
     try:
-        L = fn(); print(pre, len(L), "eventos")
-    except Exception as x:
-        print("ERROR", pre, x); L = [e for e in E if str(e.get("id", "")).startswith(pre)]
-    nuevos[pre] = L
-norm = lambda s: re.sub(r"[^a-z0-9]", "", html.unescape(s or "").lower().translate(str.maketrans("áéíóúüñ", "aeiouun")))
-# si un evento de Pamplona ya sale en Cultura Navarra (mismo día y título), se queda el de Cultura Navarra
-cnk = [(e["f"], norm(e["t"])) for e in nuevos["cn"]]
-pa = [e for e in nuevos["pa"] if not any(f == e["f"] and len(t) > 8 and (t in norm(e["t"]) or norm(e["t"]) in t) for f, t in cnk)]
-ayer = (HOY - datetime.timedelta(days=1)).isoformat()
-todo = [e for e in manual + nuevos["cn"] + pa if (e.get("ff") or e.get("f", "")) >= ayer]
-vis, uni = set(), []
-for e in todo:
-    k = (e.get("f"), norm(e.get("t")))
-    if k not in vis:
-        vis.add(k); uni.append(e)
-todo = uni
-# fuera los toros (corridas, ferias taurinas, vaquillas…) y lo demás que BasatiNA no publica nunca
-fuera = [e for e in todo if prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat")))]
-for e in fuera: print("  🚫", prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat"))), "·", e.get("t"))
-todo = [e for e in todo if e not in fuera]
-# 3 dic. 2026 (Pedro): lo que los administradores han movido desde la app (agenda/ajustes.json) manda
-try:
-    AJ = json.load(open("agenda/ajustes.json")).get("ev", {})
-except Exception:
-    AJ = {}
-
-# 🤖 3 dic. 2026 (Pedro): la IA (la misma de las noticias, tools/ia.py) pone cada evento en su sitio: el tipo
-# (concierto, teatro…) y si es para los peques. Cada evento se mira UNA sola vez y se guarda en agenda/ia_cats.json,
-# así que solo gasta con los eventos nuevos (céntimos al mes). Lo que los administradores mueven a mano (AJ) manda
-# sobre la IA. Los eventos metidos a mano desde la app no se tocan.
-IA_PATH = "agenda/ia_cats.json"   # 3 dic. 2026: vaciado y rehecho con las instrucciones estrictas
-CATS = ("concierto", "teatro", "charla", "expo", "coro", "cine", "danza", "otros")
-SIS_IA = """Clasificas eventos de la agenda cultural de Navarra para la app BasatiNA. Para cada evento decides:
-- "cat": el tipo, uno de estos: concierto (música en directo, recitales, orquestas, bandas, jotas), teatro (teatro,
-  musicales, monólogos, circo, magia, títeres), charla (conferencias, presentaciones de libros, mesas redondas, clubes
-  de lectura, visitas guiadas), expo (exposiciones), coro (coros y corales), cine (proyecciones, ciclos de cine,
-  documentales), danza (danza, ballet, dantzas) u otros (todo lo demás: talleres, ferias, fiestas, actividades).
-- "pq": si sale en la pestaña «Para los peques» de la app. SÉ MUY ESTRICTO: la gran mayoría de eventos son 0.
-  2 = dirigido a niños y niñas pequeños (hasta unos 12 años) o a familias con peques, y el texto lo deja claro:
-      cuentacuentos, pintacaras, hinchables, títeres o teatro infantil, talleres infantiles, ludotecas, cine infantil,
-      «para niños», «infantil», «familiar», edades como «de 3 a 8 años».
-  1 = para todo el público, pero es de lo que se suele ir a ver con peques: belenes, cabalgata, Olentzero, Reyes,
-      gigantes y cabezudos, comparsas, pasacalles y fiestas de calle navideñas.
-  0 = todo lo demás (conciertos, teatro, exposiciones, charlas, danza, cine… normales), lo de jóvenes o
-      adolescentes (Casa de la Juventud, Tarjeta Joven, Tarjeta Túnel…), las visitas escolares cerradas a colegios,
-      y cualquier evento en el que dudes. Que un evento no tenga nada de adultos NO lo hace infantil.
-Te paso una línea JSON por evento. Contesta SOLO con un objeto JSON {"<id>": {"cat": "...", "pq": 0|1|2}, ...}
-con TODOS los ids que te paso, sin texto alrededor."""
-try:
-    IAC = json.load(open(IA_PATH, encoding="utf-8"))
-except Exception:
-    IAC = {}
-falta = [e for e in todo if str(e.get("id", "")).startswith(("cn", "pa")) and e["id"] not in IAC and e["id"] not in AJ]
-if falta and os.environ.get("ANTHROPIC_API_KEY"):
-    from ia import llamar, json_de, IAError, avisar_error
-    for i in range(0, len(falta), 40):
-        lote = falta[i:i + 40]; ids = {e["id"] for e in lote}
-        texto = "\n".join(json.dumps({"id": e["id"], "t": (e.get("t") or "")[:160], "desc": (e.get("desc") or "")[:220],
-                                      "lugar": (e.get("lugar") or "")[:80]}, ensure_ascii=False) for e in lote)
+        F, campos = filas("894305b9-2ea8-4620-9cf5-065ebbf35c66")
+        out.append("    campos: " + ", ".join("%s:%s" % (c["id"], c.get("type")) for c in campos))
+        resumen(F, out)
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    for rid in ["d7c5a8f5-e7bc-4fdc-8670-270482b008a2"]:   # bienes inmuebles 2025 (para ver si sirve)
+        S("CKAN recurso bienes inmuebles " + rid)
         try:
-            r = json_de(llamar(SIS_IA, texto, max_tokens=40 * len(lote) + 300))
-        except IAError as x:
-            avisar_error(x); break
-        for k, v in (r.items() if isinstance(r, dict) else []):
-            if k in ids and isinstance(v, dict) and v.get("cat") in CATS and v.get("pq") in (0, 1, 2):
-                IAC[k] = {"cat": v["cat"], "pq": v["pq"]}
-    print("IA: clasificados", sum(1 for e in falta if e["id"] in IAC), "de", len(falta), "eventos nuevos")
-vivos = {e.get("id") for e in todo}
-IAC = {k: v for k, v in IAC.items() if k in vivos}   # se olvida de los eventos que ya han pasado
-json.dump(IAC, open(IA_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-for e in todo:
-    a = IAC.get(e.get("id"))
-    if a:
-        e["cat"], e["pq"] = a["cat"], a["pq"]
-for e in todo:
-    a = AJ.get(e.get("id"))
-    if a:
-        if a.get("cat"): e["cat"] = a["cat"]
-        if "pq" in a: e["pq"] = a["pq"]
-todo.sort(key=lambda e: (e["f"], e.get("h") or "99", e["t"]))
-os.makedirs("agenda", exist_ok=True)
-json.dump({"eventos": todo, "act": time.strftime("%Y-%m-%d %H:%M")}, open(PATH, "w"), ensure_ascii=False, indent=1)
-print(len(todo), "eventos en total ·", len(manual), "a mano ·", len(nuevos["cn"]), "Cultura Navarra ·", len(pa), "Pamplona")
+            F, campos = filas(rid); resumen(F, out, 2)
+        except Exception as e:
+            out.append("  ERROR " + str(e))
+    # 3 · IDENA: capas de la WFS
+    S("IDENA WFS GetCapabilities")
+    try:
+        cap = get(WFS + "?service=WFS&request=GetCapabilities").decode("utf-8", "ignore")
+        capas = re.findall(r"<(?:wfs:)?Name>([^<]+)</(?:wfs:)?Name>\s*<(?:wfs:)?Title>([^<]*)<", cap)
+        out.append("  capas: %d" % len(capas))
+        for n, t in capas:
+            if re.search(r"DOTACI|PATRIM|TURIS|MONUM|ARQ|CULT|MUSE|RELIG|OCIO|INFORM", n + t, re.I):
+                out.append("   - %s | %s" % (n, t))
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    for capa in ["IDENA:DOTACI_Sym_Monumentos", "IDENA:DOTACI_Sym_OficTurismo", "IDENA:DOTACI_Sym_Museos"]:
+        S("IDENA GetFeature " + capa)
+        try:
+            j = idena(capa)
+            F = [f["properties"] for f in j["features"]]
+            out.append("    geometría ej.: " + json.dumps(j["features"][0]["geometry"])[:200] if j["features"] else "    (vacía)")
+            resumen(F, out)
+        except Exception as e:
+            out.append("  ERROR " + str(e))
+    S("IDENA zip DOTACI_Sym_Monumentos.zip")
+    try:
+        z = zipfile.ZipFile(io.BytesIO(get("https://idena.navarra.es/descargas/DOTACI_Sym_Monumentos.zip")))
+        out.append("  archivos: " + ", ".join(z.namelist()))
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    # 4 · Wikidata
+    S("Wikidata: clases (P31) de cosas con coordenadas en Navarra")
+    try:
+        B = sparql("""SELECT ?c ?cLabel (COUNT(DISTINCT ?i) AS ?n) WHERE { ?i wdt:P131+ wd:Q4018; wdt:P625 ?co; wdt:P31 ?c .
+          SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } } GROUP BY ?c ?cLabel ORDER BY DESC(?n) LIMIT 250""")
+        for b in B: out.append("   %5s  %s  %s" % (b["n"]["value"], b["c"]["value"].rsplit("/", 1)[1], b.get("cLabel", {}).get("value")))
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    S("Wikidata: pinturas, murales y retablos en Navarra (con o sin coordenadas)")
+    try:
+        B = sparql("""SELECT ?i ?iLabel ?cLabel ?lugarLabel ?co WHERE { VALUES ?k { wd:Q3305213 wd:Q219423 wd:Q134194 wd:Q1056060 }
+          ?i wdt:P31/wdt:P279* ?k . ?i wdt:P31 ?c . { ?i wdt:P131+ wd:Q4018 } UNION { ?i wdt:P276 ?lugar . ?lugar wdt:P131+ wd:Q4018 }
+          OPTIONAL { ?i wdt:P276 ?lugar } OPTIONAL { ?i wdt:P625 ?co }
+          SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } } LIMIT 400""")
+        out.append("  %d" % len(B))
+        for b in B[:200]: out.append("   %s | %s | %s | %s" % (b.get("iLabel", {}).get("value"), b.get("cLabel", {}).get("value"), b.get("lugarLabel", {}).get("value"), b.get("co", {}).get("value")))
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    S("Wikidata: protección patrimonial (P1435) en Navarra")
+    try:
+        B = sparql("""SELECT ?h ?hLabel (COUNT(DISTINCT ?i) AS ?n) WHERE { ?i wdt:P131+ wd:Q4018; wdt:P1435 ?h .
+          SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". } } GROUP BY ?h ?hLabel ORDER BY DESC(?n)""")
+        for b in B: out.append("   %5s  %s  %s" % (b["n"]["value"], b["h"]["value"].rsplit("/", 1)[1], b.get("hLabel", {}).get("value")))
+    except Exception as e:
+        out.append("  ERROR " + str(e))
+    open("tools/cultura_info.txt", "w", encoding="utf-8").write("\n".join(out) + "\n")
+    print("ok: tools/cultura_info.txt")
+
+
+def idena(capa):
+    q = urllib.parse.urlencode({"service": "WFS", "version": "2.0.0", "request": "GetFeature", "typeNames": capa,
+                                "outputFormat": "application/json", "srsName": "EPSG:4326"})
+    return jget(WFS + "?" + q, timeout=300)
+
+
+if __name__ == "__main__":
+    if "--explorar" in sys.argv:
+        explorar()
+    else:
+        print("aún sin --datos")

@@ -35,9 +35,10 @@ const CF={
  // 25 nov. 2026 (2.ª tanda): 7 cabeceras más, elegidas por Pedro (Plantas medicinales cambia la lavanda por la margarita)
  monte:['foto-cab2-monte.webp','caminando por una pista',S,PR,''],   // 3 dic. 2026 (Pedro)
  pedalea:['foto-cab2-pedalea.webp','bici de montaña en una pista',S,PR,''],   // 3 dic. 2026 (Pedro)
- moto:['foto-cab2-moto.webp','moto por una carretera entre árboles (foto libre)','','',''],
+ moto:['foto-cab2-moto2.webp','moto por una pista entre hayas','Sil',CE,''],   // 9 dic. 2026 (Sonia): la foto es de Sil
  picnic:['foto-cab2-picnic.webp','merendero en el hayedo en otoño (foto libre)','','',''],
- furgo:['foto-cab2-enp.webp','río entre hayedos',S,PR,''],   // 9 dic. 2026: En furgo, de momento con la foto de los espacios naturales
+ furgo:['foto-cab2-furgo.webp','furgoneta camper bajo un cielo de nubes','Bea A.',CE,''],   // 9 dic. 2026 (Sonia): la foto es de Bea A.
+ camino:['foto-cab2-camino.webp','puente de piedra sobre el río',S,PR,''],   // 9 dic. 2026 (Sonia): Camino de Santiago, foto de Sonia
  juegos:['foto-cab2-juegos.webp','fuegos artificiales',S,PR,''],
  sismo:['foto-cab2-sismo.webp','Foz de Lumbier',S,PR,''],
  medic:['foto-cab2-medic2.webp','margarita entre la hierba',S,PR,''],
