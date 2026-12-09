@@ -1,4 +1,4 @@
-Áreas: 53 · Campings: 28 · Vaciados sueltos: 6
+Áreas: 55 · Campings: 28 · Vaciados sueltos: 6
 
   camping  Camping Acedo (Acedo)
   area     (sin nombre) (Alli)
@@ -9,6 +9,8 @@
   vaciado  (sin nombre) (Ansoáin / Antsoain)
   vaciado  (sin nombre) (Aoiz / Agoitz)
   area     (sin nombre) (Aranarache / Aranaratxe)
+  area     (sin nombre) (Arguedas)
+  area     (sin nombre) (Arguedas)
   area     (sin nombre) (Arguedas)
   area     (sin nombre) (Arguedas)
   area     Área autocaravanas Sendaviva en Arguedas (Arguedas)
@@ -24,7 +26,6 @@
   area     Area de caravanas de Ayegui (Ayegui / Aiegi)
   area     Área de Autocaravanas de Azagra (Azagra)
   area     Área de autocaravanas de Bera (Bera)
-  area     (sin nombre) (Cabanillas)
   area     Area de autocaravanas de Cabanillas (Cabanillas)
   area     Área de Autocaravanas Carcastillo (Carcastillo)
   area     Área autocaravanas Cascante (Cascante)
@@ -32,6 +33,7 @@
   area     (sin nombre) (Contiendas)
   area     Área autocaravanas Dantxarinea (Dantxarinea)
   vaciado  (sin nombre) (Dantxarinea)
+  area     Área de Autocaravanas (Dicastillo)
   area     Parking Hotel Ekai (Ekai de Lónguida / Ekai-Longida)
   area     Trujal Artajo (El Bocal)
   camping  Baztan Camping (Erratzu)
