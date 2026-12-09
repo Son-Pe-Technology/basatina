@@ -219,7 +219,7 @@ function abre(id){
   showTab('noticias');
   // 5 dic. 2026: abre la noticia en el lector a pantalla completa (ia-noticias.js)
   setTimeout(()=>{if(window.iaLeer)iaLeer(id);},150);}
-async function arranca(){await carga();pinta();}
+async function arranca(){await carga();try{if(window.tfListo)await tfListo;}catch(e){}pinta();}   // 9 dic. 2026: esperar a las fotos por temas
 /* si el Inicio se vuelve a pintar, el bloque vuelve a su sitio */
 const H=$('bnaHome');if(H)new MutationObserver(()=>{const el=$('inNw'),now=H.querySelector('.bnaNow');
   if(now&&(!el||el.parentNode!==now||($('rzTk')&&$('rzTk').nextElementSibling!==el)))pinta();}).observe(H,{childList:true,subtree:true});

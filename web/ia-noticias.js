@@ -127,6 +127,7 @@ window.iaLeer=async id=>{if(!IA_PUB.length){try{IA_PUB=(await jsLoad(PUB_PATH,PU
 // botón «atrás» del móvil: cierra el lector
 window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
 async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
+  try{if(window.tfListo)await tfListo;}catch(e){}   // 9 dic. 2026: esperar a la lista de fotos por temas
   // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
   // nuevas arriba) y cada una desaparece a los 5 días.
   const npC='Todo',CINCO=5*864e5;
