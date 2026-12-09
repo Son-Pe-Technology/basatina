@@ -30,7 +30,7 @@ const st=document.createElement('style');st.textContent=`
 .taSL{display:flex;gap:10px;margin-top:10px;background:#fff;border:1px solid rgba(29,45,35,.07);border-radius:18px;padding:12px 14px;box-shadow:0 1px 6px rgba(29,45,35,.06)}
 .taSL>div{flex:1 1 0;display:flex;align-items:center;gap:8px;min-width:0}
 .taSL b{font-weight:800;font-size:15px;color:#1d1d1d;display:block}.taSL span{font-size:12px;color:${M}}
-.taMapa{position:relative;height:250px;border-radius:20px;overflow:hidden;background:#7d8f6e;box-shadow:0 2px 10px rgba(29,45,35,.18)}
+.taMapa{position:relative;height:250px;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#8fa27a,#5f7552);box-shadow:0 2px 10px rgba(29,45,35,.18)}
 .taMapa>img,.taMapa>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .taMapa>canvas{mix-blend-mode:normal}
 .taMapa .taVel{position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,18,28,.62) 0%,rgba(10,18,28,.30) 48%,rgba(10,18,28,.05) 75%),linear-gradient(0deg,rgba(10,18,28,.35),rgba(10,18,28,0) 40%)}
@@ -80,7 +80,20 @@ const ANCHO=16000,FW=760,FH=420;   // unos 16 km de ancho, como se ve un pueblo 
 // el pueblo no va en el centro sino a la derecha y algo abajo (PX, PY), para que el punto no tape los grados
 const PX=.63,PY=.64;
 const caja=(la,lo)=>{const x=mx(lo),y=my(la),k=1/Math.cos(la*Math.PI/180),W=ANCHO*k,H=W*FH/FW;return [x-PX*W,y-(1-PY)*H,x+(1-PX)*W,y+PY*H];};
-const foto=(la,lo)=>'https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:3857&FORMAT=image/jpeg&WIDTH='+FW+'&HEIGHT='+FH+'&BBOX='+caja(la,lo).map(v=>v.toFixed(1)).join(',');
+// 9 dic. 2026: la foto se pinta con las TESELAS del PNOA (WMTS, las mismas del tiempo y el viento en 3D); la imagen
+// suelta del WMS no llegaba en el móvil de Pedro (salía negro)
+const PNOA=(z,x,y)=>`https://www.ign.es/wmts/pnoa-ma?service=WMTS&request=GetTile&version=1.0.0&format=image/jpeg&layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&tilematrix=${z}&tilerow=${y}&tilecol=${x}`;
+const FOTO={};
+function fotoAerea(la,lo){const key=la.toFixed(3)+','+lo.toFixed(3);if(FOTO[key])return FOTO[key];
+  const Z=13,n=2**Z,b=caja(la,lo),c=document.createElement('canvas');c.width=FW;c.height=FH;const g=c.getContext('2d');
+  const tile=v=>(v/MER/Math.PI+1)/2*n,X0=Math.floor(tile(b[0])),X1=Math.floor(tile(b[2])),Y0=Math.floor(n-tile(b[3])),Y1=Math.floor(n-tile(b[1]));
+  const px=X=>(X/n*2-1)*MER*Math.PI,py=Y=>(1-Y/n*2)*MER*Math.PI,sx=FW/(b[2]-b[0]),sy=FH/(b[3]-b[1]);
+  const R={c,listo:false,n:0,ok:0};FOTO[key]=R;const tot=(X1-X0+1)*(Y1-Y0+1);
+  const pinta=()=>{const v=document.querySelector('#tNow .taMapa canvas.taF');if(v&&v.dataset.k===key){const x=v.getContext('2d');x.clearRect(0,0,FW,FH);x.drawImage(c,0,0);}};
+  for(let X=X0;X<=X1;X++)for(let Y=Y0;Y<=Y1;Y++){const im=new Image();
+    im.onload=()=>{const ax=(px(X)-b[0])*sx,ay=(b[3]-py(Y))*sy,bx=(px(X+1)-b[0])*sx,by=(b[3]-py(Y+1))*sy;g.drawImage(im,ax,ay,bx-ax+.6,by-ay+.6);R.ok++;if(++R.n>=tot)R.listo=true;pinta();};
+    im.onerror=()=>{if(++R.n>=tot)R.listo=true;};im.src=PNOA(Z,X,Y);}
+  return R;}
 const RELIEVE={};
 function relieve(la,lo){const key=la.toFixed(3)+','+lo.toFixed(3);if(RELIEVE[key])return RELIEVE[key];
   const Z=12,n=2**Z,b=caja(la,lo),c=document.createElement('canvas');c.width=FW;c.height=FH;const g=c.getContext('2d');
@@ -89,7 +102,7 @@ function relieve(la,lo){const key=la.toFixed(3)+','+lo.toFixed(3);if(RELIEVE[key
   const R={c,listo:false,n:0};RELIEVE[key]=R;const tot=(X1-X0+1)*(Y1-Y0+1);
   for(let X=X0;X<=X1;X++)for(let Y=Y0;Y<=Y1;Y++){const im=new Image();im.crossOrigin='anonymous';
     im.onload=()=>{try{const s=sombra(im,Y,n),ax=(px(X)-b[0])*sx,ay=(b[3]-py(Y))*sy,bx=(px(X+1)-b[0])*sx,by=(b[3]-py(Y+1))*sy;g.drawImage(s,ax,ay,bx-ax+.6,by-ay+.6);}catch(e){}
-      if(++R.n>=tot){R.listo=true;const v=document.querySelector('#tNow .taMapa canvas');if(v&&v.dataset.k===key)v.getContext('2d').drawImage(c,0,0);}};
+      if(++R.n>=tot){R.listo=true;const v=document.querySelector('#tNow .taMapa canvas.taR');if(v&&v.dataset.k===key)v.getContext('2d').drawImage(c,0,0);}};
     im.onerror=()=>{if(++R.n>=tot)R.listo=true;};im.src=`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${Z}/${X}/${Y}.png`;}
   return R;}
 function sombra(im,Y,n){const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(im,0,0);
@@ -109,9 +122,9 @@ function taNow(){if(typeof TW==='undefined'||!TW)return;const {j,town}=TW,c=j.cu
   const i0=h.time.indexOf(today+'T'+String(hh).padStart(2,'0')+':00'),p3a=i0<0?[]:h.precipitation_probability.slice(i0+1,i0+4).filter(v=>v!=null),p3=p3a.length?Math.max(...p3a):null;
   const t=Math.round(c.temperature_2m),sen=Math.round(c.apparent_temperature),dif=t-sen;
   const hum=c.relative_humidity_2m;
-  const la=+j.latitude,lo=+j.longitude,ok=isFinite(la)&&isFinite(lo),R=ok?relieve(la,lo):null,key=ok?la.toFixed(3)+','+lo.toFixed(3):'';
+  const la=+j.latitude,lo=+j.longitude,ok=isFinite(la)&&isFinite(lo),R=ok?relieve(la,lo):null,FA=ok?fotoAerea(la,lo):null,key=ok?la.toFixed(3)+','+lo.toFixed(3):'';
   const pill=(i,l,v)=>`<div class="taPill">${ic(i,16,'#fff')}<span><small>${l}</small><b>${v}</b></span></div>`;
-  $('tNow').innerHTML=`<div class="taMapa">${ok?`<img alt="" src="${foto(la,lo)}" onerror="this.style.display='none'"><canvas width="${FW}" height="${FH}" data-k="${key}"></canvas>`:''}
+  $('tNow').innerHTML=`<div class="taMapa">${ok?`<canvas class="taF" width="${FW}" height="${FH}" data-k="${key}"></canvas><canvas class="taR" width="${FW}" height="${FH}" data-k="${key}"></canvas>`:''}
     <div class="taVel"></div>${ok?'<span class="taPto" aria-hidden="true"></span>':''}
     <div class="taIzq"><div class="ic">${wxIcon(c.weather_code,hh)}</div><div class="t">${t}°</div><div class="d"><span>${wDesc(c.weather_code)}</span> · ${E(town)}</div>
       ${di>=0?`<div class="d2"><span>máx</span> ${Math.round(d.temperature_2m_max[di])}° · <span>mín</span> ${Math.round(d.temperature_2m_min[di])}°</div>`:''}</div>
@@ -122,7 +135,8 @@ function taNow(){if(typeof TW==='undefined'||!TW)return;const {j,town}=TW,c=j.cu
     </div>
     ${ok?'<button type="button" class="ta3d">🏔️ Ver en 3D</button>':''}
     <span class="taCr">PNOA © IGN · relieve: AWS Terrain</span></div>`;
-  if(R&&R.listo){const v=$('tNow').querySelector('.taMapa canvas');if(v)v.getContext('2d').drawImage(R.c,0,0);}
+  if(R&&R.listo){const v=$('tNow').querySelector('.taMapa canvas.taR');if(v)v.getContext('2d').drawImage(R.c,0,0);}
+  if(FA&&FA.ok){const v=$('tNow').querySelector('.taMapa canvas.taF');if(v)v.getContext('2d').drawImage(FA.c,0,0);}
   const b3=$('tNow').querySelector('.ta3d');if(b3)b3.onclick=e=>{e.stopPropagation();const x=$('tdAhora')&&$('tdAhora').querySelector('.l3T');if(x)x.click();else if(window.bnTiempo3D)window.bnTiempo3D();};}
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{taNow();}catch(e){}return r;};
 

@@ -70,7 +70,7 @@ function prEstado(s,d){const e=CAU&&CAU[s.code],q=e&&pick(e,'q'),n=e&&pick(e,'n'
   else if(f>=4)lv=2;else if(f>=2.2)lv=1;
   return {c:['#43a047','#f9a825','#e53935'][lv],lv,qp,np,f,u,q:q&&q.VALOR_QM,n:n&&n.VALOR_QM};}
 async function prLoad(){const info=$('prInfo'),list=$('prList');
-  $('prD').innerHTML=[0,1,2,3].map(i=>`<button class="btn${i===PD?' on':''}" data-d="${i}">${dName(i)}</button>`).join('');
+  $('prD').innerHTML=[0,1,2,3].map(i=>`<button class="btn${i===PD?' on':''}" data-d="${i}">${i<2?dName(i):dName(i).split(' ')[0].replace(/^./,c=>c.toUpperCase())}</button>`).join('');
   $('prD').querySelectorAll('button').forEach(b=>b.onclick=()=>{PD=+b.dataset.d;$('prD').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));prDraw();});
   if(!APP){info.textContent='';list.innerHTML='<div class="card"><div class="note">📱 La previsión de todos los ríos funciona en la app del móvil: el móvil lee los caudales del SAIH Ebro.</div></div>';prMap();return;}
   info.textContent='Buscando las estaciones…';const L=await prStations(PR);
@@ -108,6 +108,67 @@ function prDraw(){if(PM){prFit();PM.draw();}const L=PST[PR]||[];if(!L.length)ret
      ${e.u?`<div class="s" style="opacity:.75">Umbrales de nivel: 🟡 ${fmtN(e.u.col1,2)} m · 🟠 ${fmtN(e.u.col2,2)} m · 🔴 ${fmtN(e.u.col3,2)} m</div>`:''}</div>`;}).join('')}</div>`;
   $('prList').querySelectorAll('[data-c]').forEach(d=>d.onclick=()=>{PSEL=d.dataset.c;const s=L.find(x=>x.code===PSEL);if(PM&&s){PM.fit(s.pt[0]-.08,s.pt[0]+.08,s.pt[1]-.12,s.pt[1]+.12);}});}
 svHook('prev',()=>{prLoad();});
+
+// -------------------------------------------------- 3. en cada río (9 dic. 2026, Pedro): «Previsión desde el caudal real» con un desplegable
+// de todos sus puntos de medida, y el mapa «El río y sus estaciones» (como el del Bidasoa). Fuera el botón del mapa de Burlada.
+let RRM=null,RRR=null,RRSEL=null;
+(function(){const st=document.createElement('style');st.textContent=`
+.rrDias{display:flex;gap:4px;margin:6px 0}.rrDias>div{flex:1 1 0;min-width:0;border:1px solid;border-radius:8px;padding:3px 2px;text-align:center;line-height:1.25}
+.rrDias span{display:block;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rrDias b{display:block;font-size:14px}.rrDias i{display:block;font-style:normal;font-size:10.5px;opacity:.8}
+#prD{display:flex!important;flex-wrap:nowrap!important;gap:4px!important;grid-template-columns:none!important}
+#prD>button{flex:1 1 0!important;min-width:0!important;font-size:12.5px!important;padding:6px 2px!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}`;document.head.appendChild(st);})();
+const rrNom=w=>[w.n,w.es,w.eu].filter(Boolean).map(x=>String(x).trim());
+const rrG=()=>typeof RGRP!=='undefined'?RGRP[RRR]:null;
+function rrCrea(){if($('rrPrev'))return;
+  const a=document.createElement('div');a.className='card';a.id='rrPrev';
+  a.innerHTML=`<b>🔮 Previsión desde el caudal real</b><div class="note" style="margin:4px 0">Elige el punto de medida:</div><select id="rrSel" class="rrSel"></select><div id="rrOut"></div>
+    <div class="note" style="opacity:.75;margin-top:6px">Caudal de ahora del SAIH Ebro, subido o bajado como prevé el modelo europeo de ríos GloFAS. Es una estimación: haz caso siempre a los avisos oficiales.</div>`;
+  const b=document.createElement('div');b.className='card';b.id='rrMapC';
+  b.innerHTML=`<b>🗺️ El río y sus estaciones</b><canvas id="rrMap" class="amMap" style="height:330px;margin-top:6px"></canvas><div id="rrMapI" class="note">Toca un punto para ver su previsión.</div>`;
+  const tmp=document.createElement('div');tmp.id='rrHome';tmp.style.display='none';tmp.append(a,b);document.body.appendChild(tmp);
+  $('rrSel').onchange=()=>{RRSEL=$('rrSel').value;rrOut();if(RRM)RRM.draw();};
+  if(window.bnHmSel)try{window.bnHmSel($('rrSel'),'Punto de medida');}catch(e){}}
+function rrColor(s){const e=CAU&&CAU[s.code];if(!e)return ['Sin datos ahora','#9e9e9e'];const n=pick(e,'n'),q=pick(e,'q');
+  const a=n&&alertOf(n);if(a)return a;return q||n?['Sin umbral de aviso','#1e88e5']:['Sin datos ahora','#9e9e9e'];}
+function rrMapa(){if(typeof NavMap!=='function')return;
+  if(!window.RIOS_GEO&&!rrMapa.pide){rrMapa.pide=1;const sc=document.createElement('script');sc.src='rios.js';sc.onload=()=>{if(RRM){rrFit();RRM.draw();}};document.body.appendChild(sc);}
+  if(RRM){rrFit();RRM.draw();return;}
+  RRM=NavMap('rrMap',(x,P,b,M)=>{const G=rrG(),L=PST[RRR]||[];
+    if(window.RIOS_GEO){const W=RIOS_GEO.w||[],lin=w=>{x.beginPath();w.p.forEach((q,i)=>{const [px,py]=P(q[0],q[1]);i?x.lineTo(px,py):x.moveTo(px,py);});x.stroke();};
+      const esM=w=>G&&rrNom(w).some(n=>G.main.test(n)),esT=w=>G&&!esM(w)&&rrNom(w).some(n=>G.trib.test(n));
+      x.strokeStyle='#1e88e5';x.lineWidth=1.1;x.globalAlpha=.35;W.forEach(w=>{if(!esM(w)&&!esT(w))lin(w);});x.globalAlpha=1;x.lineCap='round';x.lineJoin='round';
+      [['#fff',5],['#1565c0',2.6]].forEach(([c,lw])=>{x.strokeStyle=c;x.lineWidth=lw;W.forEach(w=>{if(esT(w))lin(w);});});
+      [['#fff',7],['#0d47a1',4]].forEach(([c,lw])=>{x.strokeStyle=c;x.lineWidth=lw;W.forEach(w=>{if(esM(w))lin(w);});});}
+    L.forEach(s=>{const [px,py]=P(s.pt[0],s.pt[1]),sel=RRSEL===s.code;x.beginPath();x.arc(px,py,sel?11:8,0,7);x.fillStyle=rrColor(s)[1];x.fill();x.strokeStyle=sel?'#000':'#fff';x.lineWidth=sel?3:2;x.stroke();
+      if(sel||M.z>2.5){x.font='bold 10.5px system-ui';x.textAlign='left';x.fillStyle='#10202a';x.strokeStyle='#fff';x.lineWidth=3;x.strokeText(s.name,px+11,py+4);x.fillText(s.name,px+11,py+4);}});},
+   (px,py,M)=>{let best=null,bd=24;(PST[RRR]||[]).forEach(s=>{const [x,y]=M.P(s.pt[0],s.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=s;}});
+     if(!best)return;RRSEL=best.code;const sel=$('rrSel');if(sel){sel.value=best.code;sel.dispatchEvent(new Event('change',{bubbles:true}));}
+     const [t]=rrColor(best);$('rrMapI').innerHTML=`<b>${esc(best.name)}</b> · ${esc(t)}`;M.draw();});
+  rrFit();}
+function rrFit(){if(!RRM)return;const L=PST[RRR]||[],G=rrG();let la=L.map(s=>s.pt[0]),lo=L.map(s=>s.pt[1]);
+  if(window.RIOS_GEO&&G)(RIOS_GEO.w||[]).forEach(w=>{if(rrNom(w).some(n=>G.main.test(n)))w.p.forEach(q=>{la.push(q[0]);lo.push(q[1]);});});
+  if(!la.length)return RRM.fit(41.9,43.3,-2.5,-0.7);
+  RRM.fit(Math.min(...la)-.03,Math.max(...la)+.03,Math.min(...lo)-.05,Math.max(...lo)+.05);}
+function rrOut(){const o=$('rrOut');if(!o)return;const L=PST[RRR]||[],s=L.find(x=>x.code===RRSEL)||L[0];if(!s){o.innerHTML='<div class="note">Cargando los puntos de medida…</div>';return;}
+  const E=[0,1,2,3].map(d=>prEstado(s,d)),e=E[0],corto=d=>d===0?'Hoy':d===1?'Mañana':dName(d).split(' ')[0].replace(/^./,c=>c.toUpperCase());
+  o.innerHTML=`<div class="s" style="margin-top:6px">Ahora: ${e.q!=null?`<b>${fmtN(e.q,1)} m³/s</b>`:'sin caudal'}${e.n!=null?' · nivel '+fmtN(e.n,2)+' m':''}</div>
+   <div class="rrDias">${E.map((x,d)=>`<div style="border-color:${x.c};background:${x.c}22"><span>${corto(d)}</span><b>${x.qp!=null?fmtN(x.qp,1):'—'}</b><i>${x.lv===2?'Alerta':x.lv===1?'Precaución':x.qp!=null?'Normal':'sin datos'}</i></div>`).join('')}</div>
+   ${e.u?`<div class="note" style="opacity:.75">Umbrales de nivel: 🟡 ${fmtN(e.u.col1,2)} m · 🟠 ${fmtN(e.u.col2,2)} m · 🔴 ${fmtN(e.u.col3,2)} m</div>`:''}<div class="note" style="opacity:.75">Caudal previsto en m³/s.</div>`;}
+async function rrShow(r){rrCrea();RRR=r;const v=r==='arga'?$('cauArgaView'):$('cauRivView');if(!v)return;
+  const a=$('rrPrev'),b=$('rrMapC'),ref=r==='arga'?$('cauMap')&&$('cauMap').closest('.row'):$('rivNote');
+  if(ref&&ref.parentNode===v){v.insertBefore(a,ref);v.insertBefore(b,ref);}else{v.append(a,b);}
+  if(!APP){$('rrOut').innerHTML='<div class="note">📱 La previsión funciona en la app del móvil: el móvil lee los caudales del SAIH Ebro.</div>';}
+  let L=[];try{L=await prStations(r);}catch(e){}if(RRR!==r)return;
+  if(!L.find(s=>s.code===RRSEL))RRSEL=L[0]?L[0].code:null;
+  const sel=$('rrSel');sel.innerHTML=L.map(s=>`<option value="${s.code}">${esc(s.name)}</option>`).join('');if(RRSEL)sel.value=RRSEL;sel.dispatchEvent(new Event('change',{bubbles:true}));
+  $('rrMapI').textContent=L.length?'Toca un punto para ver su previsión. El color es el aviso de ahora.':'';rrMapa();
+  if(APP&&L.length){try{if(!UMB){const u=await netGet(SAIH+'/api/info/getTablaUmbrales');UMB=JSON.parse(u.body);}}catch(e){}
+    try{await prGlofas(L);}catch(e){}if(RRR===r){rrOut();if(RRM)RRM.draw();}}}
+if(typeof rivShow==='function'){const _rs=rivShow;rivShow=function(r){_rs.apply(this,arguments);rrShow(r);};
+  document.querySelectorAll('#rivSeg button').forEach(b=>b.onclick=()=>rivShow(b.dataset.r));}
+if(typeof rivRender==='function'){const _rr=rivRender;rivRender=function(){_rr.apply(this,arguments);if(RRR&&RRR===RIV){rrOut();if(RRM)RRM.draw();}};}
+if(typeof cauRender==='function'){const _cr=cauRender;cauRender=function(){_cr.apply(this,arguments);if(RRR==='arga'){rrOut();if(RRM)RRM.draw();}};}
+svHook('caudal',()=>{rrShow(typeof RIV!=='undefined'?RIV:'arga');});
 
 // gráfica del Arga con fondo claro (misma lógica que antes)
 if(typeof fcRender==='function'){fcRender=function(){const res=$('fres');FQ=fcModel();if(!fx||fcc.clientWidth<10)return;
