@@ -36,30 +36,30 @@ const IF_ACC={tiempo:'foto-inicio-acc-tiempo.webp',caudal:'foto-inicio-acc-rios.
 const IF_RIO={arga:'foto-inicio-rio-arga.webp',irati:'foto-inicio-rio-irati.webp',ega:'foto-inicio-rio-ega.webp',aragon:'foto-inicio-rio-aragon.webp',ebro:'foto-inicio-rio-ebro.webp'};
 const IF_CRED=[
  ['Titulares de hoy: niño vendedor de periódicos (foto antigua)','foto libre','dominio público',''],
- ['Cabecera: hayedo en otoño (1 dic. 2026)','Pedro Iglesias Goñi','foto propia',''],
- ['Cabecera de otoño: hayedo','Pedro Iglesias Goñi','foto propia',''],
- ['Cabecera de invierno: nevada en el parque','Pedro Iglesias Goñi','foto propia',''],
- ['Cabecera de primavera: doble arcoíris','Pedro Iglesias Goñi','foto propia',''],
- ['Cabecera de verano: Nacedero del Urederra','Pedro Iglesias Goñi','foto propia',''],
+ ['Cabecera: hayedo en otoño (1 dic. 2026)','Pedrito','foto propia',''],
+ ['Cabecera de otoño: hayedo','Pedrito','foto propia',''],
+ ['Cabecera de invierno: nevada en el parque','Pedrito','foto propia',''],
+ ['Cabecera de primavera: doble arcoíris','Pedrito','foto propia',''],
+ ['Cabecera de verano: Nacedero del Urederra','Pedrito','foto propia',''],
  ['El tiempo: gotas de lluvia en el cristal','Amplio Espectro','foto cedida',''],
- ['Ríos: río entre árboles','Pedro Iglesias Goñi','foto propia',''],
- ['Carreteras: carretera con niebla en el bosque','Pedro Iglesias Goñi','foto propia',''],
- ['Cerca de mí: Monumento a los Fueros, Pamplona','Pedro Iglesias Goñi','foto propia',''],
- ['NA a Pie: camino en el bosque','Pedro Iglesias Goñi','foto propia',''],
- ['Deporte: estadio de El Sadar','Pedro Iglesias Goñi','foto propia',''],
- ['Inicio: Ayuntamiento de Pamplona con los gigantes','Pedro Iglesias Goñi','foto propia',''],
+ ['Ríos: río entre árboles','Pedrito','foto propia',''],
+ ['Carreteras: carretera con niebla en el bosque','Pedrito','foto propia',''],
+ ['Cerca de mí: Monumento a los Fueros, Pamplona','Pedrito','foto propia',''],
+ ['NA a Pie: camino en el bosque','Pedrito','foto propia',''],
+ ['Deporte: estadio de El Sadar','Pedrito','foto propia',''],
+ ['Inicio: Ayuntamiento de Pamplona con los gigantes','Pedrito','foto propia',''],
  ['Noticias: vendedor de periódicos (foto antigua)','[autor por confirmar]','[licencia por confirmar]',''],
- ['Actividad sísmica: cueva','Pedro Iglesias Goñi','foto propia',''],
- ['Gasolineras: gasolinera de noche','Pedro Iglesias Goñi','foto propia',''],
- ['Localidades: pueblo al pie del monte','Pedro Iglesias Goñi','foto propia',''],
+ ['Actividad sísmica: cueva','Pedrito','foto propia',''],
+ ['Gasolineras: gasolinera de noche','Pedrito','foto propia',''],
+ ['Localidades: pueblo al pie del monte','Pedrito','foto propia',''],
  ['Comidas: chistorra, morcilla y panceta','Embutidos Arrieta','foto cedida',''],
- ['Vivienda: grúas de obra junto a El Sadar, Pamplona','Pedro Iglesias Goñi','foto propia',''],
- ['Empleo: obra de viviendas, Pamplona','Pedro Iglesias Goñi','foto propia (retocada con IA)',''],
+ ['Vivienda: grúas de obra junto a El Sadar, Pamplona','Pedrito','foto propia',''],
+ ['Empleo: obra de viviendas, Pamplona','Pedrito','foto propia (retocada con IA)',''],
  ['Salud: cruz de farmacia y su sombra','[autor por confirmar]','[licencia por confirmar]',''],
  ['Voluntariado: recogiendo basura junto al agua','[autor por confirmar]','[licencia por confirmar]',''],
  ['Productos de temporada: campo de trigo','Miren I.G.','foto propia',''],
- ['La semana: doble arcoíris','Pedro Iglesias Goñi','foto propia',''],
- ['Las sombras: Luna entre los árboles','Pedro Iglesias Goñi','foto propia',''],
+ ['La semana: doble arcoíris','Pedrito','foto propia',''],
+ ['Las sombras: Luna entre los árboles','Pedrito','foto propia',''],
  ['Agenda: Sanfermines','San Fermín Pamplona (Flickr)','CC0','https://commons.wikimedia.org/wiki/File:San_Ferm%C3%ADn_la_fiesta_est%C3%A1_en_la_calle_(42031343420).jpg'],
  ['Recolección: setas en el bosque','GenGH','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Oudemansiella_mucida,_Asturias_04.jpg']];
 
@@ -132,5 +132,5 @@ const _st=showTab;showTab=function(){_st.apply(this,arguments);ifTodo();};
 const H=$('bnaHome');if(H)new MutationObserver(()=>{ifAcc();ifRio();try{if(enIni())ifCred();}catch(e){}}).observe(H,{childList:true,subtree:true});
 const T=$('t-mtiempo');if(T)new MutationObserver(()=>ifPar()).observe(T,{childList:true});
 ifTodo();setTimeout(ifTodo,600);setTimeout(ifTodo,2500);
-try{Object.assign(window.BNA_DATOS||{},{fotosInicio:'fotos del Inicio: Wikimedia Commons (autores al final del Inicio) y Pedro Iglesias Goñi'});}catch(e){}
+try{Object.assign(window.BNA_DATOS||{},{fotosInicio:'fotos del Inicio: Wikimedia Commons (autores al final del Inicio) y Pedrito'});}catch(e){}
 })();
