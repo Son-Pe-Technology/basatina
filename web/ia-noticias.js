@@ -51,6 +51,8 @@ const st=document.createElement('style');st.textContent=`
  backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.06)}
 #iaLec .lcBar button{border:none;background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px;box-shadow:0 1px 4px rgba(0,0,0,.15);cursor:pointer}
 #iaLec .lcBar span{font-weight:800;font-size:14px;color:#5b6660}
+#iaLec .lcBar span{flex:1}
+#iaLec .lcBar .lcLogo{width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.15);object-fit:contain;padding:3px;box-sizing:border-box}   /* 9 dic. 2026 (Pedro): el logo de BasatiNA en nuestras noticias */
 #iaLec .lcFoto{position:relative;height:230px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat}
 #iaLec .lcFoto small{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 #iaLec .lcIn{max-width:680px;margin:0 auto;padding:18px 20px 40px}
@@ -109,7 +111,7 @@ function iaLeer(id){const x=IA_PUB.find(y=>y.id===id);if(!x)return;iaCierra();
   const c=iaCol(x.cat),f=iaFoto(x),k=f&&window.tfCred?tfCred(f):null;
   const fu=(x.fuentes||[]).filter((g,i,a)=>a.findIndex(y=>y.f===g.f)===i);
   const L=document.createElement('div');L.id='iaLec';L.style.cssText=`--c1:${c[0]};--c2:${c[1]}`;
-  L.innerHTML=`<div class="lcBar"><button aria-label="Volver">‹</button><span>Noticias de BasatiNA</span></div>
+  L.innerHTML=`<div class="lcBar"><button aria-label="Volver">‹</button><span>Noticias de BasatiNA</span><img class="lcLogo" src="logo.png" alt="BasatiNA" onerror="this.style.display='none'"></div>
    <div class="lcFoto"${f?` style="background-image:url('${X(f)}')"`:''}>${k?`<small>${X(k.txt)}</small>`:''}</div>
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
