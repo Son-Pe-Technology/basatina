@@ -59,4 +59,9 @@ async function pon(root){if(!root)return;await carga();
     const im=document.createElement('img');im.src=f;im.alt='';im.loading='lazy';a.append(im,w);a.classList.add('tfF');});}
 // 9 dic. 2026 (Pedro): la lista de «Titulares de otros medios» va SIN fotos (las fotos siguen para las noticias del Inicio: tfFoto/tfCred)
 const L=null;
+/* 9 dic. 2026 (Pedro: «en las noticias redactadas de BasatiNA no aparecen fotos»): la lista de fotos solo se cargaba
+   al ponerlas en los titulares de otros medios; al quitarlas de ahí, tfFoto() se quedaba sin datos y devolvía nada.
+   Ahora se carga siempre al abrir la app, y window.tfListo avisa cuando está lista (ia-noticias.js e inicio-vivo.js
+   la esperan antes de pintar). */
+window.tfListo=carga().catch(()=>null);
 })();
