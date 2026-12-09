@@ -177,7 +177,7 @@ svHook('monte', ruInit);
 // ---------- lista de rutas ----------
 function ruFiltra() {
   const q = SV_N(RU.q).split(/\s+/).filter(Boolean);
-  let L = RU.todas.filter(r => (RU.q || r.grupo !== 'Camino de Santiago') && (!RU.g || r.grupo === RU.g) && (!RU.z || r.zona === RU.z) && (!RU.d || RU_DUR[r.dif] === RU.d) && (!RU.c || r.circ)
+  let L = RU.todas.filter(r => !r.csOculta && (RU.q || r.grupo !== 'Camino de Santiago') && (!RU.g || r.grupo === RU.g) && (!RU.z || r.zona === RU.z) && (!RU.d || RU_DUR[r.dif] === RU.d) && (!RU.c || r.circ)
     && (!RU.k || (() => {const [a, b] = RU.k.split('-').map(Number); return r.km >= a && r.km < b;})()) && q.every(w => r._s.includes(w)));
   const by = {nombre: (a, b) => a.n.localeCompare(b.n, 'es'), km: (a, b) => a.km - b.km, kmd: (a, b) => b.km - a.km, up: (a, b) => a.up - b.up,
     cerca: (a, b) => a._d - b._d}[RU.o];
