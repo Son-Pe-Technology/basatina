@@ -1,0 +1,933 @@
+{
+ "t": "2026-12-10",
+ "fuente": "https://resultados.fundacionmiguelindurain.com/es/deporte/dep-adaptados",
+ "res": [
+  {
+   "f": "2026-11-29",
+   "ff": "2026-12-05",
+   "fecha": "29 nov. – 5 dic. 2026",
+   "puesto": "14ª selec.",
+   "podio": false,
+   "texto": "Selección FEDC: 14ª en el Cto. del Mundo IBSA Juvenil de Goalball 2026 en Sub-21 Masculina",
+   "lugar": "Astaná, Kazajistán",
+   "modalidad": "Técnico AD Selección",
+   "quienes": [
+    "Martina Goñi Santesteban (técnica/o)"
+   ],
+   "clubes": [
+    "Club Deportivo para Ciegos de Navarra-Goalball Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/goni-santesteban-martina"
+  },
+  {
+   "f": "2026-11-29",
+   "ff": "2026-12-05",
+   "fecha": "29 nov. – 5 dic. 2026",
+   "puesto": "14º selec.",
+   "podio": false,
+   "texto": "Selección FEDC: 14º en el Cto. del Mundo IBSA Juvenil de Goalball 2026 en Sub-21 Masculina",
+   "lugar": "Astaná, Kazajistán",
+   "modalidad": "GB España JVM/MUN",
+   "quienes": [
+    "Dimitri Odrel Dzoake Djampa",
+    "Ibai López Ilzarbe",
+    "David Pardiño Cabós"
+   ],
+   "clubes": [
+    "Club Deportivo para Ciegos de Navarra-Goalball Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/dzoake-djampa-dimitri-odrel"
+  },
+  {
+   "f": "2026-11-26",
+   "ff": "2026-11-28",
+   "fecha": "26–28 nov. 2026",
+   "puesto": "1ª selec.",
+   "podio": true,
+   "texto": "Selección FEDDF: 1ª en el Cto. del Mundo Femenino de Baloncesto 3x3 en Silla de Ruedas 2026",
+   "lugar": "El Cairo, Egipto",
+   "modalidad": "BSR España/3x3 ABF",
+   "quienes": [
+    "Beatriz Zudaire García"
+   ],
+   "clubes": [
+    "BSR Valladolid"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/zudaire-garcia-beatriz"
+  },
+  {
+   "f": "2026-11-14",
+   "ff": "2026-11-15",
+   "fecha": "14–15 nov. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDC Femenino de Goalball",
+   "lugar": "Valencia",
+   "modalidad": "GB/España x Clubes",
+   "quienes": [
+    "Goalball Aragón"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/goalball-aragon"
+  },
+  {
+   "f": "2026-11-08",
+   "ff": "2026-11-08",
+   "fecha": "8 nov. 2026",
+   "puesto": "1º",
+   "podio": true,
+   "texto": "1º en la Copa de España FEDPC de Fútbol-7 2026",
+   "lugar": "",
+   "modalidad": "Fútbol-7/1º con Clubes",
+   "quienes": [
+    "Ibai Goikoetxea Fonseca"
+   ],
+   "clubes": [
+    "SD Eibar"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/goikoetxea-fonseca-ibai"
+  },
+  {
+   "f": "2026-10-24",
+   "ff": "2026-10-24",
+   "fecha": "24 oct. 2026",
+   "puesto": "3ª",
+   "podio": true,
+   "texto": "3ª en el Cto. de España FEDDI de Doma Clásica en Competición",
+   "lugar": "Centro Ecuestre El Robledal; Golmayo, Soria",
+   "modalidad": "Doma ESP FEDDI",
+   "quienes": [
+    "Alberto Fernández Alcoz"
+   ],
+   "clubes": [
+    "El Molino"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/fernandez-alcoz-alberto"
+  },
+  {
+   "f": "2026-10-24",
+   "ff": "2026-10-24",
+   "fecha": "24 oct. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Doma Clásica en Competición",
+   "lugar": "Centro Ecuestre El Robledal; Golmayo, Soria",
+   "modalidad": "Doma ESP FEDDI",
+   "quienes": [
+    "Saioa Iturri Arregui"
+   ],
+   "clubes": [
+    "Anfas Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/iturri-arregui-saioa"
+  },
+  {
+   "f": "2026-10-24",
+   "ff": "2026-10-24",
+   "fecha": "24 oct. 2026",
+   "puesto": "2º",
+   "podio": true,
+   "texto": "2º en el Cto. de España FEDDI de Doma Clásica en Adaptada",
+   "lugar": "Centro Ecuestre El Robledal; Golmayo, Soria",
+   "modalidad": "Doma ESP FEDDI",
+   "quienes": [
+    "Mateo Zuluaga Vásquez"
+   ],
+   "clubes": [
+    "El Molino"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/zuluaga-vasquez-mateo"
+  },
+  {
+   "f": "2026-10-24",
+   "ff": "2026-10-24",
+   "fecha": "24 oct. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Doma Clásica en Adaptada",
+   "lugar": "Centro Ecuestre El Robledal; Golmayo, Soria",
+   "modalidad": "Doma ESP FEDDI",
+   "quienes": [
+    "Itsaso Gilabert"
+   ],
+   "clubes": [
+    "El Molino"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gilabert-itsaso"
+  },
+  {
+   "f": "2026-10-24",
+   "ff": "2026-10-24",
+   "fecha": "24 oct. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Doma Clásica en Habilidades Deportivas",
+   "lugar": "Centro Ecuestre El Robledal; Golmayo, Soria",
+   "modalidad": "Doma ESP FEDDI",
+   "quienes": [
+    "Mila Barricarte Moreno"
+   ],
+   "clubes": [
+    "El Molino"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/barricarte-moreno-mila"
+  },
+  {
+   "f": "2026-10-04",
+   "ff": "2026-10-04",
+   "fecha": "4 oct. 2026",
+   "puesto": "—",
+   "podio": false,
+   "texto": "*Liga FEDC de 1ª División Masculina de Goalball 2025-2026. > GOALBALL NAVARRA: Dimitri Odrel Dzoake Djampa, Aritz Huarte Abad, Ibai López Ilzarbe, Jon Morán Bernabé, David Pardiño Cabós y Martina Goñi Santesteban.",
+   "lugar": "",
+   "modalidad": "GB MC/Navarros en 1ª",
+   "quienes": [
+    "Navarros en 1ª Categoría"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/navarros-en-1-categoria"
+  },
+  {
+   "f": "2026-10-04",
+   "ff": "2026-10-04",
+   "fecha": "4 oct. 2026",
+   "puesto": "6º",
+   "podio": false,
+   "texto": "6º en la Liga FEDC de 1ª División Masculina de Goalball 2025-2026, desciende a 2ª División",
+   "lugar": "",
+   "modalidad": "GB MASC Ligas ESP",
+   "quienes": [
+    "Club Deportivo para Ciegos de Navarra-Goalball Navarra"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/club-deportivo-para-ciegos-de-navarra-goalball-navarra"
+  },
+  {
+   "f": "2026-09-25",
+   "ff": "2026-09-27",
+   "fecha": "25–27 sept. 2026",
+   "puesto": "5º",
+   "podio": false,
+   "texto": "5º en el EGCA Espoo Grand Prix de Goalball 2026 en Categoría Masculina",
+   "lugar": "Espoo, Finlandia",
+   "modalidad": "GB/Clubes Internacional",
+   "quienes": [
+    "Club Deportivo para Ciegos de Navarra-Goalball Navarra"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/club-deportivo-para-ciegos-de-navarra-goalball-navarra"
+  },
+  {
+   "f": "2026-09-19",
+   "ff": "2026-09-27",
+   "fecha": "19–27 sept. 2026",
+   "puesto": "7º selec.",
+   "podio": false,
+   "texto": "Selección FEDC: 7º en el Cto. del Mundo IBSA de Judo en J2M -95 kg; y 7ª ESP en la competición por Equipos Masculinos",
+   "lugar": "Tbilisi, Georgia",
+   "modalidad": "Judo MUNDO FEDC",
+   "quienes": [
+    "Íñigo Gerbolés Lopes"
+   ],
+   "clubes": [
+    "Federación Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gerboles-lopes-inigo"
+  },
+  {
+   "f": "2026-09-09",
+   "ff": "2026-09-16",
+   "fecha": "9–16 sept. 2026",
+   "puesto": "6ª selec.",
+   "podio": false,
+   "texto": "Selección FEDDF: 6ª en el Cto. del Mundo Femenino de Baloncesto en Silla de Ruedas 2026",
+   "lugar": "Ottawa, Canadá",
+   "modalidad": "BSR España FM/MUN",
+   "quienes": [
+    "Beatriz Zudaire García"
+   ],
+   "clubes": [
+    "BSR Valladolid"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/zudaire-garcia-beatriz"
+  },
+  {
+   "f": "2026-09-07",
+   "ff": "2026-09-16",
+   "fecha": "7–16 sept. 2026",
+   "puesto": "3º selec.",
+   "podio": true,
+   "texto": "Selección FEDDF: 3º en el Cto. del Mundo WSPS de Tiro Paralímpico en PT2-Open Trap Standing SG-L",
+   "lugar": "Changwon, Corea del Sur",
+   "modalidad": "Tiro MUNDO WSPS",
+   "quienes": [
+    "Iñaki Olóriz Sanz"
+   ],
+   "clubes": [
+    "DIFNA-CD Discapacitados Físicos de Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/oloriz-sanz-inaki"
+  },
+  {
+   "f": "2026-08-26",
+   "ff": "2026-09-04",
+   "fecha": "26 ago. – 4 sept. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Seleccionador Nacional Boccia FEDPC: Cto. del Mundo - Seoul 2026 World Boccia Championships",
+   "lugar": "Seúl, Corea del Sur",
+   "modalidad": "Técnico AD Selección",
+   "quienes": [
+    "Francisco José Padilla Martín (técnica/o)"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/padilla-martin-francisco-jose"
+  },
+  {
+   "f": "2026-08-14",
+   "ff": "2026-08-16",
+   "fecha": "14–16 ago. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Selección FEDC: Eliminatorias en el Cto. de Europa IBSA Sénior de Judo en J2M -95 kg; y 4ª ESP en la competición por Equipos Masculinos",
+   "lugar": "Heidelberg, Alemania",
+   "modalidad": "Judo EUROPA FEDC",
+   "quienes": [
+    "Íñigo Gerbolés Lopes"
+   ],
+   "clubes": [
+    "Federación Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gerboles-lopes-inigo"
+  },
+  {
+   "f": "2026-07-25",
+   "ff": "2026-07-26",
+   "fecha": "25–26 jul. 2026",
+   "puesto": "1º",
+   "podio": true,
+   "texto": "1º en el Cto. de España Absoluto de Natación para Personas con Discapacidad por Clubes P50 en 50 m braza Absoluta, 1º en 100 m libre Absoluta y 2º en 50 m libre Absoluta",
+   "lugar": "Castellón",
+   "modalidad": "NAT España x Clubes",
+   "quienes": [
+    "Iván Salguero Oteiza"
+   ],
+   "clubes": [
+    "AD Rivas Natación - Rivas Vaciamadrid"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/salguero-oteiza-ivan"
+  },
+  {
+   "f": "2026-07-25",
+   "ff": "2026-07-31",
+   "fecha": "25–31 jul. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Seleccionador Nacional Boccia FEDPC: Cairo 2026 World Boccia Challenger - Egypt",
+   "lugar": "El Cairo, Egipto",
+   "modalidad": "Técnico AD Selección",
+   "quienes": [
+    "Francisco José Padilla Martín (técnica/o)"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/padilla-martin-francisco-jose"
+  },
+  {
+   "f": "2026-07-25",
+   "ff": "2026-07-31",
+   "fecha": "25–31 jul. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Selección FEDPC: Cairo 2026 World Boccia Challenger - Egypt",
+   "lugar": "El Cairo, Egipto",
+   "modalidad": "Boccia/Selección España",
+   "quienes": [
+    "Elena Valencia Eslava"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/valencia-eslava-elena"
+  },
+  {
+   "f": "2026-07-10",
+   "ff": "2026-07-11",
+   "fecha": "10–11 jul. 2026",
+   "puesto": "5º selec.",
+   "podio": false,
+   "texto": "Selección FEDC: 5º en el IBSA Judo Grand Prix São Paulo en J2M -95 kg",
+   "lugar": "São Paulo, Brasil",
+   "modalidad": "Judo/Internacionales",
+   "quienes": [
+    "Íñigo Gerbolés Lopes"
+   ],
+   "clubes": [
+    "León Pamplona"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gerboles-lopes-inigo"
+  },
+  {
+   "f": "2026-06-27",
+   "ff": "2026-06-28",
+   "fecha": "27–28 jun. 2026",
+   "puesto": "2ª",
+   "podio": true,
+   "texto": "2ª en el Cto. de España Absoluto de Atletismo para Personas con Discapacidad por Clubes en 1.500 m pie",
+   "lugar": "Fuenlabrada, Madrid",
+   "modalidad": "Atletismo ESP x Clubes",
+   "quienes": [
+    "Izaskun Osés Ayúcar"
+   ],
+   "clubes": [
+    "Hiru Herri"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/oses-ayucar-izaskun"
+  },
+  {
+   "f": "2026-06-21",
+   "ff": "2026-06-21",
+   "fecha": "21 jun. 2026",
+   "puesto": "3º",
+   "podio": true,
+   "texto": "3º/16 en LaLiga Genuine de Fútbol 2025-2026. 3 Fases en 5 Sedes + Fase Final; Clubes anfitriones: 1ªF Nàstic de Tarragona; 2ªF Cádiz CF y Sporting de Gijón; 3ªF Granada CF y Burgos CF; Fase Final en Las Rozas 19-21/06/2026).",
+   "lugar": "",
+   "modalidad": "Fútbol Liga Genuine",
+   "quienes": [
+    "Osasuna Genuine"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/osasuna-genuine"
+  },
+  {
+   "f": "2026-06-12",
+   "ff": "2026-06-14",
+   "fecha": "12–14 jun. 2026",
+   "puesto": "2º",
+   "podio": true,
+   "texto": "2º en el Cto. de España FEDC Masculino de Judo en -95 kg J",
+   "lugar": "Tomelloso, Ciudad Real",
+   "modalidad": "Judo ESPAÑA FEDC",
+   "quienes": [
+    "Dimitri Odrel Dzoake Djampa"
+   ],
+   "clubes": [
+    "Club Deportivo para Ciegos de Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/dzoake-djampa-dimitri-odrel"
+  },
+  {
+   "f": "2026-06-12",
+   "ff": "2026-06-14",
+   "fecha": "12–14 jun. 2026",
+   "puesto": "1º",
+   "podio": true,
+   "texto": "1º en el Cto. de España FEDC Masculino de Judo en -95 kg S",
+   "lugar": "Tomelloso, Ciudad Real",
+   "modalidad": "Judo ESPAÑA FEDC",
+   "quienes": [
+    "Íñigo Gerbolés Lopes"
+   ],
+   "clubes": [
+    "León Pamplona"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gerboles-lopes-inigo"
+  },
+  {
+   "f": "2026-06-08",
+   "ff": "2026-06-11",
+   "fecha": "8–11 jun. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Selección FEDDF: Cto. Clasificatorio Grupo B para el Cto. del Mundo Femenino de Baloncesto en Silla de Ruedas 2026; ESP clasificada para el Cto. del Mundo 2026",
+   "lugar": "Guadalajara",
+   "modalidad": "BSR España FM/MUN",
+   "quienes": [
+    "Beatriz Zudaire García"
+   ],
+   "clubes": [
+    "BSR Valladolid"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/zudaire-garcia-beatriz"
+  },
+  {
+   "f": "2026-05-31",
+   "ff": "2026-05-31",
+   "fecha": "31 may. 2026",
+   "puesto": "3º",
+   "podio": true,
+   "texto": "3º en la Liga Nacional ACPFE de 2ª División de Powerchair 2025-2026",
+   "lugar": "",
+   "modalidad": "Powerchair Ligas ESP",
+   "quienes": [
+    "Aspace Navarra"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/aspace-navarra"
+  },
+  {
+   "f": "2026-05-30",
+   "ff": "2026-05-31",
+   "fecha": "30–31 may. 2026",
+   "puesto": "2º",
+   "podio": true,
+   "texto": "2º en el Cto. de España FEDPC de Slalom en Silla de Ruedas en prueba cronometrada WS1A y 2º en prueba de eliminación individual WS1A",
+   "lugar": "Coma-ruga - El Vendrell, Tarragona",
+   "modalidad": "Slalom Silla ESPAÑA",
+   "quienes": [
+    "David Pastrana Martínez"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/pastrana-martinez-david"
+  },
+  {
+   "f": "2026-05-30",
+   "ff": "2026-05-31",
+   "fecha": "30–31 may. 2026",
+   "puesto": "2ª",
+   "podio": true,
+   "texto": "2ª en el Cto. de España FEDPC de Slalom en Silla de Ruedas en prueba cronometrada WS4F y 3ª en prueba de eliminación individual WS4 Femenino; y 1ª en prueba de eliminación por equipos",
+   "lugar": "Coma-ruga - El Vendrell, Tarragona",
+   "modalidad": "Slalom Silla ESPAÑA",
+   "quienes": [
+    "Idoia Iturri Romeo"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/iturri-romeo-idoia"
+  },
+  {
+   "f": "2026-05-30",
+   "ff": "2026-05-31",
+   "fecha": "30–31 may. 2026",
+   "puesto": "1º",
+   "podio": true,
+   "texto": "1º en el Cto. de España FEDPC de Slalom en Silla de Ruedas en prueba cronometrada WS5M y 1º en prueba de eliminación individual WS5 Masculino; y 2º en prueba de eliminación por equipos",
+   "lugar": "Coma-ruga - El Vendrell, Tarragona",
+   "modalidad": "Slalom Silla ESPAÑA",
+   "quienes": [
+    "Javier Félix Ibáñez Piñar"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/ibanez-pinar-javier-felix"
+  },
+  {
+   "f": "2026-05-30",
+   "ff": "2026-05-31",
+   "fecha": "30–31 may. 2026",
+   "puesto": "2ª",
+   "podio": true,
+   "texto": "2ª en el Cto. de España FEDPC de Slalom en Silla de Ruedas en prueba cronometrada WS5F y 2ª en prueba de eliminación individual WS5 Femenino; y 1ª en prueba de eliminación por equipos",
+   "lugar": "Coma-ruga - El Vendrell, Tarragona",
+   "modalidad": "Slalom Silla ESPAÑA",
+   "quienes": [
+    "Carmen Biurrun López"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/biurrun-lopez-carmen"
+  },
+  {
+   "f": "2026-05-30",
+   "ff": "2026-05-30",
+   "fecha": "30 may. 2026",
+   "puesto": "6ª",
+   "podio": false,
+   "texto": "6ª en el Cto. de España FEDDF de Powerlifting para Personas con Discapacidad Física por CCAA",
+   "lugar": "El Viso de San Juan, Toledo",
+   "modalidad": "Powerlifting ESP x CCAA",
+   "quienes": [],
+   "clubes": [],
+   "url": ""
+  },
+  {
+   "f": "2026-05-24",
+   "ff": "2026-05-24",
+   "fecha": "24 may. 2026",
+   "puesto": "—",
+   "podio": false,
+   "texto": "*Liga FEDC de 1ª División Femenina de Goalball 2025-2026. > GOALBALL ARAGÓN: Eukene Esáin Arrarás.",
+   "lugar": "",
+   "modalidad": "GB FM/Navarras en 1ª",
+   "quienes": [
+    "Navarras en 1ª Categoría"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/navarras-en-1-categoria"
+  },
+  {
+   "f": "2026-05-23",
+   "ff": "2026-05-23",
+   "fecha": "23 may. 2026",
+   "puesto": "—",
+   "podio": false,
+   "texto": "*SuperLiga de Baloncesto en Silla de Ruedas FEDDF 2025-2026. > BSR VALLADOLID/Fundación Aliados: Beatriz Zudaire García.",
+   "lugar": "",
+   "modalidad": "BSR Ligas/Nav 1ª-2ª",
+   "quienes": [
+    "Navarras/os en 1ª Categoría"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/navarras-os-en-1-categoria"
+  },
+  {
+   "f": "2026-05-17",
+   "ff": "2026-05-17",
+   "fecha": "17 may. 2026",
+   "puesto": "5º",
+   "podio": false,
+   "texto": "5º en la Liga Norte de Baloncesto en Silla de Ruedas 2025-2026",
+   "lugar": "",
+   "modalidad": "BSR Ligas ESPAÑA",
+   "quienes": [
+    "BSR Navarra"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/bsr-navarra"
+  },
+  {
+   "f": "2026-05-16",
+   "ff": "2026-05-17",
+   "fecha": "16–17 may. 2026",
+   "puesto": "3º",
+   "podio": true,
+   "texto": "3º en el Cto. de España AXA de Jóvenes por Categorías de Edad de Natación P25 m en Júnior en 100 m mariposa",
+   "lugar": "Málaga",
+   "modalidad": "NAT ESPAÑA AXA",
+   "quienes": [
+    "Antonio Abadiano Ventura"
+   ],
+   "clubes": [
+    "Federación Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/abadiano-ventura-antonio"
+  },
+  {
+   "f": "2026-05-16",
+   "ff": "2026-05-17",
+   "fecha": "16–17 may. 2026",
+   "puesto": "10ª",
+   "podio": false,
+   "texto": "10ª en el Cto. de España AXA de Jóvenes por Categorías de Edad de Natación P25 m en Entidades",
+   "lugar": "Málaga",
+   "modalidad": "NAT ESPAÑA AXA",
+   "quienes": [],
+   "clubes": [],
+   "url": ""
+  },
+  {
+   "f": "2026-05-16",
+   "ff": "2026-05-17",
+   "fecha": "16–17 may. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España AXA de Jóvenes por Categorías de Edad de Natación P25 m en Alevín en 50 m espalda, 2ª en 50 m mariposa, 2ª en 100 m libre y 2ª en 50 m libre",
+   "lugar": "Málaga",
+   "modalidad": "NAT ESPAÑA AXA",
+   "quienes": [
+    "Judit Jiya Goicoechea Preboste"
+   ],
+   "clubes": [
+    "Federación Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/goicoechea-preboste-judit-jiya"
+  },
+  {
+   "f": "2026-05-12",
+   "ff": "2026-05-13",
+   "fecha": "12–13 may. 2026",
+   "puesto": "3º selec.",
+   "podio": true,
+   "texto": "Selección FEDC: 3º en el IBSA Judo Grand Prix Astana en J2M -95 kg",
+   "lugar": "Astana, Kazajistán",
+   "modalidad": "Judo/Internacionales",
+   "quienes": [
+    "Íñigo Gerbolés Lopes"
+   ],
+   "clubes": [
+    "León Pamplona"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/gerboles-lopes-inigo"
+  },
+  {
+   "f": "2026-05-10",
+   "ff": "2026-05-10",
+   "fecha": "10 may. 2026",
+   "puesto": "1º",
+   "podio": true,
+   "texto": "1º en la Liga Nacional FEDPC de 1ª División de Fútbol-7 2026",
+   "lugar": "",
+   "modalidad": "Fútbol-7/1º con Clubes",
+   "quienes": [
+    "Ibai Goikoetxea Fonseca"
+   ],
+   "clubes": [
+    "SD Eibar"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/goikoetxea-fonseca-ibai"
+  },
+  {
+   "f": "2026-05-10",
+   "ff": "2026-05-10",
+   "fecha": "10 may. 2026",
+   "puesto": "—",
+   "podio": false,
+   "texto": "*Liga Nacional FEDPC de 1ª División de Fútbol-7 2026. > SD EIBAR: Ibai Goikoetxea Fonseca.",
+   "lugar": "",
+   "modalidad": "Fútbol-7/Navarros en 1ª",
+   "quienes": [
+    "Navarros en 1ª Categoría"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/navarros-en-1-categoria"
+  },
+  {
+   "f": "2026-05-09",
+   "ff": "2026-05-09",
+   "fecha": "9 may. 2026",
+   "puesto": "—",
+   "podio": false,
+   "texto": "*Liga de 1ª División de Baloncesto en Silla de Ruedas FEDDF 2025-2026. > BERA BERA/Salto Bera Bera: Jesús Los Arcos Rey.",
+   "lugar": "",
+   "modalidad": "BSR Ligas/Nav 1ª-2ª",
+   "quienes": [
+    "Navarras/os en 2ª Categoría"
+   ],
+   "clubes": [],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/club/navarras-os-en-2-categoria"
+  },
+  {
+   "f": "2026-04-26",
+   "ff": "2026-05-04",
+   "fecha": "26 abr. – 4 may. 2026",
+   "puesto": "— selec.",
+   "podio": false,
+   "texto": "Seleccionador Nacional Boccia FEDPC: Montreal 2026 World Boccia Cup - Canada",
+   "lugar": "Montreal, Canadá",
+   "modalidad": "Técnico AD Selección",
+   "quienes": [
+    "Francisco José Padilla Martín (técnica/o)"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/padilla-martin-francisco-jose"
+  },
+  {
+   "f": "2026-04-18",
+   "ff": "2026-04-19",
+   "fecha": "18–19 abr. 2026",
+   "puesto": "2ª",
+   "podio": true,
+   "texto": "2ª en el Cto. de España FEDPC de Boccia por Equipos y Parejas en Competición Parejas BC4",
+   "lugar": "Cáceres",
+   "modalidad": "Boccia ESPAÑA",
+   "quienes": [
+    "Elena Valencia Eslava"
+   ],
+   "clubes": [
+    "Aspace Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/valencia-eslava-elena"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Gimnasia Rítmica en Conjuntos Adaptada",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Alba Salazar Esparza",
+    "Maite Maeztu de Andrés",
+    "Oihane Romeo Zapatero"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/salazar-esparza-alba"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Habilidades Deportivas Sub-18 Femenina",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Marta Santafé Otero"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/santafe-otero-marta"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Competición Sub-18 Femenina",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Ángela Álvarez Candela"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/alvarez-candela-angela"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "3ª",
+   "podio": true,
+   "texto": "3ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Adaptada Sub-18 Femenina",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Inés Alli Rincón"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/alli-rincon-ines"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Adaptada Sub-18 Femenina; y 1ª en Conjuntos Adaptada",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Sara Ledesma Monzón"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/ledesma-monzon-sara"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "2ª",
+   "podio": true,
+   "texto": "2ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Competición Absoluta Femenina",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Andrea De Jesús Zulet"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/de-jesus-zulet-andrea"
+  },
+  {
+   "f": "2026-04-12",
+   "ff": "2026-04-12",
+   "fecha": "12 abr. 2026",
+   "puesto": "1ª",
+   "podio": true,
+   "texto": "1ª en el Cto. de España FEDDI de Gimnasia Rítmica en Individual Competición Absoluta Femenina",
+   "lugar": "Pamplona",
+   "modalidad": "Gimnasia ESP FEDDI",
+   "quienes": [
+    "Nerea Díaz Tres"
+   ],
+   "clubes": [
+    "Otra Mirada Rítmica"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/diaz-tres-nerea"
+  },
+  {
+   "f": "2026-04-09",
+   "ff": "2026-04-12",
+   "fecha": "9–12 abr. 2026",
+   "puesto": "2º",
+   "podio": true,
+   "texto": "2º en el Cto. de España FEDDI de Natación P50 m en 50 m libre S16",
+   "lugar": "Vitoria",
+   "modalidad": "NAT ESPAÑA FEDDI",
+   "quienes": [
+    "Óscar Magaña Mondéjar"
+   ],
+   "clubes": [
+    "Anfas Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/magana-mondejar-oscar"
+  },
+  {
+   "f": "2026-04-09",
+   "ff": "2026-04-12",
+   "fecha": "9–12 abr. 2026",
+   "puesto": "3ª",
+   "podio": true,
+   "texto": "3ª en el Cto. de España FEDDI de Natación P50 m en 200 m espalda S14 Absoluta",
+   "lugar": "Vitoria",
+   "modalidad": "NAT ESPAÑA FEDDI",
+   "quienes": [
+    "Laura Ngo Ta"
+   ],
+   "clubes": [
+    "Anfas Navarra"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/ngo-ta-laura"
+  },
+  {
+   "f": "2026-04-09",
+   "ff": "2026-04-12",
+   "fecha": "9–12 abr. 2026",
+   "puesto": "3ª",
+   "podio": true,
+   "texto": "3ª en el Cto. de España FEDDI de Natación P50 m en 100 m libre S16",
+   "lugar": "Vitoria",
+   "modalidad": "NAT ESPAÑA FEDDI",
+   "quienes": [
+    "Andrea Hermoso Armendáriz"
+   ],
+   "clubes": [
+    "Ardoi"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/hermoso-armendariz-andrea"
+  },
+  {
+   "f": "2026-04-09",
+   "ff": "2026-04-12",
+   "fecha": "9–12 abr. 2026",
+   "puesto": "3º",
+   "podio": true,
+   "texto": "3º en el Cto. de España FEDDI de Natación P50 m en 50 m libre Sub-18 y 3º en 50 m mariposa Sub-18",
+   "lugar": "Vitoria",
+   "modalidad": "NAT ESPAÑA FEDDI",
+   "quienes": [
+    "Antonio Abadiano Ventura"
+   ],
+   "clubes": [
+    "Ardoi"
+   ],
+   "url": "https://resultados.fundacionmiguelindurain.com/es/deportista/abadiano-ventura-antonio"
+  }
+ ],
+ "prox": []
+}

@@ -38,7 +38,8 @@ const st=document.createElement('style');st.textContent=`
 .adM b{font-size:15px}.adM i{display:block;font-style:normal;font-size:12.5px;color:var(--mut);margin-top:2px}.adM p{margin:3px 0 0;font-size:13.5px;line-height:1.4}
 .adC{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}.adC:first-child{border-top:0}
 .adC .d{flex:none;width:44px;text-align:center;border-radius:10px;background:rgba(9,123,164,.1);padding:3px 0;line-height:1.1}.adC .d b{display:block;font-size:18px}.adC .d small{font-size:11px}
-.adC .s{font-size:12.5px;color:var(--mut);margin-top:2px}.adC .r{flex:none;font-weight:800;color:var(--acc)}`;
+.adC .s{font-size:12.5px;color:var(--mut);margin-top:2px}.adC .r{flex:none;font-weight:800;color:var(--acc)}
+.adC .adP{min-width:34px;text-align:center;border-radius:10px;padding:4px 6px;background:rgba(127,127,127,.12);color:inherit}.adC .adP.po{background:#f4c430;color:#3a2a00}`;
 document.head.appendChild(st);
 
 (window.svSec?svSec:(id,h)=>{const s=document.createElement('section');s.id='t-'+id;s.innerHTML=h;(document.querySelector('.wrap')||document.body).appendChild(s);return s;})('adaptado',
@@ -47,7 +48,8 @@ document.head.appendChild(st);
 <div class="card"><b>📅 Próximas citas</b><div id="adP" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
 <div class="card"><b>🏁 Últimos resultados</b><div id="adR" style="margin-top:6px"></div></div>
 <div class="card"><b>🏆 Ligas y competiciones</b><div class="note">Donde compiten los equipos y deportistas navarros.</div><div class="adM" id="adL"></div></div>
-<div class="card"><b>🥇 Logros navarros</b><div class="adM" id="adO"></div></div>
+<div class="card"><b>🥇 Resultados de navarros en campeonatos</b><div class="note">Mundiales, campeonatos de España y ligas. Se actualiza solo cada semana.</div><div id="adF" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
+<div class="card"><b>⭐ Logros navarros</b><div class="adM" id="adO"></div></div>
 <div class="card"><b>📖 Modalidades y clubes</b><div class="adM" id="adM"></div></div>
 <div class="card"><b>🙋 ¿Quieres empezar?</b><div class="note" style="line-height:1.5">Pregunta en el club de la modalidad que te guste o en el servicio de deportes de tu ayuntamiento. Muchos clubes dejan probar antes de apuntarse. ¿Conoces un club o una cita que falte? Cuéntanoslo en el Buzón de sugerencias.</div></div>`);
 try{window.amNuevo('adaptado','Qué hacer','♿ Deporte adaptado','fiesta','i-adaptado','b');}catch(e){}
@@ -64,7 +66,17 @@ async function adRender(){
   let D={ligas:[],logros:[]};try{D=await jsLoad('deporte/adaptado.json',D)||D;}catch(e){}
   $('adL').innerHTML=(D.ligas||[]).map(l=>`<div><b>${E(l.n)}</b><i>${E(l.quien)} · ${E(l.org)}</i><p>${E(l.d)}</p>${urlOk(l.url)?`<p><a href="#" data-u="${E(l.url)}">Más información ›</a></p>`:''}</div>`).join('')||'<div class="note">Pronto.</div>';
   $('adO').innerHTML=(D.logros||[]).map(l=>`<div><b>${E(l.t)}</b><i>${E(l.cuando)}</i><p>${E(l.d)}</p></div>`).join('')||'<div class="note">Pronto.</div>'
-  if(urlOk(D.fuente_logros))$('adO').insertAdjacentHTML('beforeend',`<div class="note" style="border:0;padding:4px 0">Todos los resultados de deportistas navarros: <a href="#" data-u="${E(D.fuente_logros)}">registro del Gobierno de Navarra y la Fundación Miguel Induráin ›</a></div>`);
+  /* resultados oficiales (robot tools/deporte_adaptado.py): Gobierno de Navarra y Fundación Miguel Induráin */
+  let F={res:[]};try{F=await jsLoad('deporte/adaptado_resultados.json',F)||F;}catch(e){}
+  const FR=(F.res||[]).filter(x=>x.puesto&&x.puesto!=='—'&&!/^\*/.test(x.texto||''));
+  const filaF=x=>{const dt=new Date(x.f+'T12:00');const q=[x.quienes.join(', '),x.clubes.filter(c=>!x.quienes.includes(c)).join(', ')].filter(Boolean).join(' · ');
+    return `<div class="adC"><div class="d"><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.getFullYear()}</small></div>
+    <div style="flex:1;min-width:0"><b>${E(x.texto)}</b><div class="s">${E(q)}</div><div class="s">${[x.fecha,x.lugar].filter(Boolean).map(E).join(' · ')}</div></div><div class="r adP${x.podio?' po':''}">${E(String(x.puesto).replace(/\s*selec\.?/,''))}</div></div>`;};
+  let verF=12;const pintaF=()=>{$('adF').innerHTML=FR.length?FR.slice(0,verF).map(filaF).join('')+(FR.length>verF?`<div class="row" style="margin-top:6px"><button class="btn" id="adFm">Ver más resultados (${FR.length-verF}) ›</button></div>`:'')
+      +(urlOk(F.fuente)?`<div class="note" style="margin-top:6px">Fuente: registro «Mejores resultados» del Gobierno de Navarra y la Fundación Miguel Induráin. <a href="#" data-u="${E(F.fuente)}">Ver todos ›</a></div>`:''):'<div class="note">Pronto.</div>';
+    const b=$('adFm');if(b)b.onclick=()=>{verF+=20;pintaF();};
+    $('adF').querySelectorAll('[data-u]').forEach(a=>a.onclick=e=>{e.preventDefault();abre(a.dataset.u);});};
+  pintaF();
   const P=(G.partidos||[]).filter(x=>x.dep==='adaptado').map(x=>({t:[x.comp,[x.loc,x.vis].filter(Boolean).join(' – ')].filter(Boolean).join(': '),f:x.f,h:x.h,lugar:x.lugar,url:x.url,res:x.res}));
   const Ag=(A.eventos||[]).filter(e=>(e.ff||e.f)>=hoy&&AD_KW.test((e.t||'')+' '+(e.desc||''))).map(e=>({t:e.t,f:e.f<hoy?hoy:e.f,h:e.h,lugar:[e.lugar,e.pueblo].filter(Boolean).join(', '),url:e.url}));
   const asc=(a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99'));
@@ -76,8 +88,8 @@ async function adRender(){
 $('adDep').onclick=()=>{try{DPDEP='adaptado';DPCOMP='';}catch(e){}showTab('deporte');setTimeout(()=>{const b=document.querySelector('#dpDep button.on');if(b)b.scrollIntoView({inline:'center',block:'nearest'});},500);};
 hook('adaptado',adRender);
 try{(window.BNA_DATOS||{}).adaptado='citas: Deporte navarro (apuntadas por BasatiNA) y Agenda cultural';}catch(e){}
-try{Object.assign(I18N.eu,{'Deporte adaptado':'Kirol egokitua','Deporte adaptado navarro':'Nafarroako kirol egokitua','Modalidades y clubes':'Modalitateak eta klubak','¿Quieres empezar?':'Hasi nahi duzu?','Ligas y competiciones':'Ligak eta lehiaketak','Logros navarros':'Nafarroako lorpenak','Partidos':'Partidak','Pádel':'Padela'});
-  Object.assign(I18N.en,{'Deporte adaptado':'Adapted sport','Deporte adaptado navarro':'Adapted sport in Navarre','Modalidades y clubes':'Sports and clubs','¿Quieres empezar?':'Want to start?','Ligas y competiciones':'Leagues and competitions','Logros navarros':'Navarre achievements','Partidos':'Matches','Pádel':'Padel'});
-  Object.assign(I18N.fr,{'Deporte adaptado':'Sport adapté','Deporte adaptado navarro':'Sport adapté en Navarre','Modalidades y clubes':'Disciplines et clubs','¿Quieres empezar?':'Envie de commencer ?','Ligas y competiciones':'Ligues et compétitions','Logros navarros':'Réussites navarraises','Partidos':'Matchs','Pádel':'Padel'});}catch(e){}
+try{Object.assign(I18N.eu,{'Deporte adaptado':'Kirol egokitua','Deporte adaptado navarro':'Nafarroako kirol egokitua','Modalidades y clubes':'Modalitateak eta klubak','¿Quieres empezar?':'Hasi nahi duzu?','Ligas y competiciones':'Ligak eta lehiaketak','Logros navarros':'Nafarroako lorpenak','Resultados de navarros en campeonatos':'Nafarroarren emaitzak txapelketetan','Partidos':'Partidak','Pádel':'Padela'});
+  Object.assign(I18N.en,{'Deporte adaptado':'Adapted sport','Deporte adaptado navarro':'Adapted sport in Navarre','Modalidades y clubes':'Sports and clubs','¿Quieres empezar?':'Want to start?','Ligas y competiciones':'Leagues and competitions','Logros navarros':'Navarre achievements','Resultados de navarros en campeonatos':'Navarre athletes in championships','Partidos':'Matches','Pádel':'Padel'});
+  Object.assign(I18N.fr,{'Deporte adaptado':'Sport adapté','Deporte adaptado navarro':'Sport adapté en Navarre','Modalidades y clubes':'Disciplines et clubs','¿Quieres empezar?':'Envie de commencer ?','Ligas y competiciones':'Ligues et compétitions','Logros navarros':'Réussites navarraises','Resultados de navarros en campeonatos':'Navarrais en championnats','Partidos':'Matchs','Pádel':'Padel'});}catch(e){}
 window.AD_M=AD_M;
 })();
