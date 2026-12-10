@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "97adb1b75b11",
+   "pub": "2026-12-10T15:46Z",
+   "titulo": "Pamplona aprueba presupuestos de 299,6 millones para 2027 con apoyo socialista",
+   "texto": "El Ayuntamiento de Pamplona ha alcanzado un acuerdo presupuestario entre el gobierno municipal (EH Bildu, Geroa Bai y Contigo Zurekin) y el grupo socialista. Los presupuestos para el próximo año, dotados con 299.607.465,56 euros, serán los terceros más elevados de la historia de la ciudad, un 1,9% superior a los actuales. El acuerdo se firmó esta mañana en la Casa Consistorial y será sometido a votación en el Pleno del próximo jueves, 17 de diciembre.\n\nEl pacto contempla inversiones en proyectos considerados estratégicos y 4.250.000 euros distribuidos en 43 modificaciones presupuestarias. Entre las actuaciones previstas figura la continuidad del corredor ecológico de Pío XII, el acabado de la reurbanización del paseo de Sarasate, mejoras en la calle Monasterio de Urdax, avances en el plan municipal de vivienda económica, el soterramiento de la rotonda de San Jorge, la supermanzana de Iturrama y un servicio de bicis eléctricas en colaboración con la Comarca.\n\nDe los fondos adicionales, 950.000 euros irán a reparación de pavimentos en Mendillorri y Buztintxuri, otros 950.000 a proyectos de caminabilidad como los itinerarios Ciudadela-Media Luna, Sancho Ramírez y San Juan Bosco, y 400.000 a grandes eventos culturales y deportivos junto a NICDO. El resto se destina a alumbrado LED (280.000 euros), un aparcamiento disuasorio en la zona de Lezkairu (180.000 euros), redacción del proyecto de piscinas en esa misma zona (150.000 euros) y múltiples partidas de 100.000 euros para climatización de escuelas infantiles, presupuestos participativos, rehabilitación de viviendas vacías, mobiliario urbano y mejoras en mercados municipales.\n\nEl acuerdo político contiene dieciocho apartados que abarcan seguridad, feminismo, personas mayores, colectivo LGTBI, educación, comercio, cultura, deporte y promoción del euskera. Destaca la elaboración de un Plan de Adaptación al Cambio Climático y Prevención del Calor Extremo, continuidad en vivienda y regeneración urbana, impulso de espacios cívicos en Lezkairu, Guelbenzu-Milagrosa y Erripagaña. El gobierno municipal se compromete a que los socialistas participen en 2027 en la elaboración de nuevos planes de inversión. Las enmiendas saldrán mayoritariamente del fondo de contingencia de 4 millones de euros, manteniendo así la previsión de gasto total.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/noticias/pamplona-aprueba-presupuestos-expansivos-historia-pacto-fuerzas-progresistas-20261210_3491434.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/10/pamplona-tendra-presupuestos-para-2027-ante-el-enfrentamiento-y-recortes-dialogo-y-ampliacion-de-derechos-radio-pamplona/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-cuarto-acuerdo-presupuestario-de-la-legislatura-garantiza-2996-millones-para"
+    }
+   ]
+  },
+  {
    "id": "2a5934b43da9",
    "pub": "2026-12-10T15:41Z",
    "titulo": "Reyno Gourmet prepara un año de actos para conmemorar sus dos décadas",
