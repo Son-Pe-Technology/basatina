@@ -29,7 +29,7 @@ const M6_GRUPOS=[
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte','arte']],   /* 9 dic. 2026 (Sonia): + Cultura y arte (cultura-arte.js), que sustituye a Museos */
  ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
  ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
- ['Ocio','foto-agenda-cabecera.webp',['cultura','juegos']],
+ ['Ocio','foto-agenda-cabecera.webp',['cultura','deporte','juegos']],   /* 10 dic. 2026 (Pedro): Deporte sale de la Agenda y va aparte, con deporte adaptado, rural y pádel */
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp',['comunidad','fotos','buzon','refranes','enviar']]];
 /* familias: la primera es la que sale en el menú; las demás, como pestañas dentro */
@@ -43,7 +43,8 @@ const M6_FAM={
  comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional']],   // 9 dic. 2026: Museos pasa a «Cultura y arte»
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
  salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
- cultura:[['cultura','Cultura'],['cines','Cine'],['deporte','Deporte'],['peques','Peques']],
+ cultura:[['cultura','Cultura'],['cines','Cine'],['peques','Peques']],
+ deporte:[['deporte','Partidos'],['adaptado','Deporte adaptado'],['rural','Deporte rural'],['padel','Pádel']],   // 10 dic. 2026: deporte-adaptado.js
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
@@ -53,7 +54,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
- cultura:['Agenda','Cultura, cine, deporte y peques'],juegos:['Juegos','Todos los juegos y la clasificación'],
+ cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, deporte adaptado, rural y pádel'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
  buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],enviar:['Envía tu foto','Solo administradores'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};
 /* 👤 Lo mío */
@@ -61,7 +62,7 @@ const M6_MIO=[['Tu cuenta',['cuenta','diario','sitios','misdep','mivias']],['Aju
 /* fuera del menú (las pantallas siguen existiendo) */
 const M6_MIOSUB={cuenta:'Tu cuenta de BasatiNA',diario:'Tus salidas al monte',sitios:'Tus rincones guardados',misdep:'Tus equipos y partidos',mivias:'Tus carreteras de siempre',
  comunidad:'Avisos de la gente',fotos:'Las fotos de la Cuadrilla',buzon:'Cuéntanos qué mejorarías',refranes:'Los dichos de cada pueblo',enviar:'Solo administradores',ajustes:'Avisos, letra e iconos',about:'Quiénes somos, fuentes y créditos'};
-const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas','padel','rural'];
+const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas'];
 /* juegos: todos en una pantalla */
 const M6_JUEGOS=['jlugar','jsopa','jcruci','jsudoku','jparejas','jsoli','jaita','psombras','pcontar','ptruchas','jclasif'];   // 4 dic. 2026: fuera Las Cadenas, ¿Dónde está?, Chinchón y La Nutria del Arga
 document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"],#drawer [data-t="jdonde"],#drawer [data-t="jchinchon"],#drawer [data-t="jnutria"],#bnaDGrid [data-t="jcadenas"],#bnaDGrid [data-t="jdonde"],#bnaDGrid [data-t="jchinchon"],#bnaDGrid [data-t="jnutria"]{display:none!important}</style>');
