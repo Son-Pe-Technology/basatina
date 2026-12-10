@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "id": "3df5d4eaf555",
+   "pub": "2026-12-10T15:05Z",
+   "titulo": "Navarra apuesta por el sector aeroespacial con 40 millones en 2027",
+   "texto": "El Gobierno foral presentó este jueves un plan estratégico para impulsar el sector aeroespacial navarro durante 2027-2029, con un presupuesto cercano a los 40 millones de euros. El sector, que agrupa a 35 empresas y entidades navarras en los subsectores de espacio, aeronáutica y drones, genera en torno a 950 empleos directos y una facturación agregada de unos 500 millones de euros.\n\nEn el último año, el sector ha crecido significativamente: la facturación ha aumentado entre 100 y 140 millones respecto a 2025, mientras que el empleo se ha incrementado entre 200 y 250 puestos. De la facturación total, 185 millones corresponden de forma directa a actividad aeroespacial. El crecimiento anual del sector se sitúa entre el 8% y el 20% según el subsector, lo que sitúa a Navarra ante una oportunidad importante de diversificación económica.\n\nLa estrategia se estructura en tres ejes: impulsar el crecimiento de empresas actuales mediante apoyo a licitaciones públicas, financiación y desarrollo de talento; ampliar la cadena de valor identificando proyectos estratégicos y atrayendo nuevas empresas en nichos competitivos; y reforzar el posicionamiento internacional de Navarra con espacios de prueba, misiones empresariales y desarrollo del Polo Aeroespacial de Estella.\n\nEl plan cuenta con actuaciones transversales para reforzar el ecosistema, como mantener un catálogo empresarial actualizado, adecuar convocatorias públicas y monitorizar la evolución del sector. El Gobierno foral destaca que las ayudas a inversión para grandes empresas y pymes, junto con el apoyo financiero de Sodena, serán instrumentos clave para impulsar el crecimiento y la internacionalización.\n\nLa implementación se apoya en la colaboración entre AIN, NAITEC, Tracasa Global y Sodena, que coordinan grupos de trabajo especializados en cada subsector. Sodena coordina el despliegue general de la estrategia mientras que las otras tres entidades lideran los trabajos en aeronáutica, drones y espacio respectivamente.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/las-empresas-navarras-que-operan-en-el-sector-aeroespacial-preven-facturar-hasta-140-millones-mas-que-en-2025/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/navarra-impulsa-apuesta-aeroespacial-presupuesto-cercano-40-millones-2027-845374-84.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-foral-ve-sector-aeroespacial-oportunidad-consolidarse-diversificar-economia-navarra-20261210133805.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "a7727d70cc28",
+   "pub": "2026-12-10T15:05Z",
+   "titulo": "Villavesa reanuda el servicio de autobús entre Pamplona y el aeropuerto de Noáin",
+   "texto": "El aeropuerto de Noáin vuelve a conectarse con la estación de autobuses de Pamplona mediante la línea A desde este viernes, 11 de diciembre. Los autobuses funcionarán con horarios sincronizados con los vuelos que despegan o llegan a la terminal, que opera conexiones hacia Madrid, Barcelona, Tenerife, Las Palmas y Sevilla.\n\nEl proyecto surge de la colaboración entre la Mancomunidad de la Comarca de Pamplona, las direcciones generales de Transporte y Turismo del Gobierno de Navarra y la gestión del aeropuerto. Hacia el aeródromo, los autobuses partirán aproximadamente hora y media antes de cada despegue, harán parada en la avenida de Zaragoza número 72 —donde conectan con las líneas 5, 16 y 19— y cubrirán el trayecto en unos veinticinco minutos, dejando a los pasajeros con sesenta y cinco minutos de margen. En el regreso, iniciarán la marcha cuarenta y cinco minutos después del aterrizaje de cada avión, se detendrán en la misma avenida y terminarán en Yanguas y Miranda, frente a la estación.\n\nLa oferta inicial comprenderá veinticinco servicios semanales de salida hacia el aeropuerto y veintiocho de regreso, con mayor número de salidas los domingos y menor concentración los miércoles. El primer autobús de la semana hacia el aeródromo partirá el lunes a las siete de la mañana; los últimos saldrán a las veinte horas veinticinco desde lunes a domingo. En sentido inverso, el más temprano será a las ocho cuarenta y cinco también los lunes, y el último circulará diariamente a las diez de la noche. La única salida sin cobertura será el vuelo madrileño de las seis cuarenta y cinco; para esa franja sigue disponible el taxi a demanda desde las cinco treinta, al coste de noventa céntimos por persona. Los horarios podrán modificarse si cambia la operativa del aeropuerto.\n\nEsta no es la primera vez que Villavesa intenta llegar al aeropuerto. En 2007 estableció una conexión que se suprimió en diciembre de 2010 por escasa demanda. Luego, entre 2017 y 2019, funcionó otra línea A que finalmente se retiró cuando se implantó el servicio de taxi. La información sobre horarios está disponible en postes, marquesinas, en la web tuvillavesa.es y en la aplicación Tu Villavesa.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-noain-beriain/nace-la-linea-a-las-villavesas-vuelven-al-aeropuerto-de-pamplona-noain-con-horarios-adaptados-a-los-vuelos/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/10/la-villavesa-al-aeropuerto-de-noain-pamplona-comienza-a-funcionar-este-viernes-radio-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/nace-linea-villavesa-estacion-autobuses-pamplona-aeropuerto-845358-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "a840e020dfcb",
+   "pub": "2026-12-10T15:05Z",
+   "titulo": "Diecisiete personas se gradúan en cuidados de demencia a domicilio",
+   "texto": "Un grupo de diecisiete personas ha terminado esta mañana en Pamplona un programa de capacitación para atender en casa a enfermos de demencia. La formación, que se desarrolló a lo largo de octubre y noviembre, contó con 136 horas de duración y fue impartida en las instalaciones del Equipo de Incorporación Sociolaboral (EISOL) en la Rochapea. Los participantes, derivados de servicios de Atención Primaria y Especializada del área municipal de Acción Social, recibieron sus diplomas acreditativos en un acto de clausura al que asistieron el concejal delegado de Acción Social, Txema Mauleón, y la vicepresidenta de la Asociación de Familiares de Personas con Alzheimer y otras demencias de Navarra (AFAN), Dolores Villar.\n\nEl programa combinó componentes teóricos y prácticos, abordando aspectos como el comportamiento de las personas con demencia, cómo la enfermedad afecta al entorno familiar, técnicas básicas de cuidados sanitarios y el perfil profesional que debe tener quien se dedique a estas labores. La Fundación Koine Equalitas enriqueció el currículo con módulos sobre el sector doméstico y aptitudes generales aplicables a cualquier empleo. Además, los alumnos completaron veinte horas de prácticas en colaboración con el Servicio de Atención a Domicilio municipal, en las que aprendieron sobre los recursos disponibles en torno a esta problemática de salud.\n\nLa iniciativa nace de un acuerdo firmado en 2014 entre el Ayuntamiento y AFAN. En su decimotercera edición, el curso demuestra mantener relevancia debido a la creciente demanda de profesionales cualificados en este ámbito y la necesidad de proporcionar mejor atención tanto a los enfermos como a sus familias. El municipio ha invertido 6.000 euros en esta convocatoria.\n\nEl programa no termina en la formación. El Servicio Municipal de Intermediación Laboral de EISOL acompañará a los graduados en su búsqueda de empleo, realizando el seguimiento necesario para enlazarlos con oportunidades laborales que se ajusten a su nuevo perfil. El sector de la atención domiciliaria mantiene una demanda continua de personal capacitado.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/diecisiete-personas-se-forman-en-pamplona-para-atender-a-domicilio-a-personas-con-demencia/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/quince-mujeres-y-dos-hombres-han-recibido-durante-dos-meses-formacion"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "5379458dd6dd",
+   "pub": "2026-12-10T15:05Z",
+   "titulo": "Navascués abre Casa Ascunce como espacio público tras invertir 740.000 euros",
+   "texto": "El municipio de Navascués ha completado la primera fase de transformación de Casa Ascunce en un centro para actividades comunitarias. La obra, que ha costado cerca de 740.000 euros, fue financiada por fondos europeos del Programa de Rehabilitación de Edificios Públicos (PIREP) y por el Gobierno de Navarra. El consejero de Cohesión Territorial, Óscar Chivite, visitó las instalaciones este jueves junto al alcalde y el director general de Administración Local y Despoblación.\n\nEl inmueble, construido en 1950, se abrirá para acoger encuentros de asociaciones, actividades culturales, cursos, jornadas y otras reuniones. La planta baja ha sido acondicionada como espacio polivalente de uso público. Las intervenciones realizadas incluyeron consolidación de la estructura, rehabilitación del tejado y fachadas, y mejora del acceso.\n\nLos trabajos también comprendieron refuerzo del aislamiento térmico, cambio de puertas y ventanas, y actualización de redes de agua, electricidad, calefacción, iluminación, desagües e instalaciones contra incendios. El consejero destacó que estos proyectos ayudan a fortalecer la cohesión territorial y la calidad de vida en zonas de baja densidad poblacional como el Pirineo navarro.\n\nEl alcalde expresó su gratitud por la colaboración entre administraciones e insistió en que iniciativas como esta deben completarse con compromisos duraderos sobre vivienda, servicios básicos, conectividad y apoyo a actividades agrarias y ganaderas en municipios de pequeño tamaño.\n\nEl Gobierno foral tiene programada una segunda fase de mejora para 2027, con un presupuesto máximo superior a 325.000 euros. En ella se acondicionará la planta superior con salas multiusos, se completará el equipamiento de la planta baja y se urbanizará la parcela exterior con nuevos pavimentos, zonas verdes, iluminación y mobiliario.",
+   "pueblo": "Navascués",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/10/concluyen-obras-primera-fase-rehabilitacion-casa-ascunce-navascues-845372-26.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-sangesa-y-pirineos/navascues-recupera-casa-ascunce-como-espacio-de-encuentro-tras-una-inversion-de-740000-euros/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "39b6958dac03",
    "pub": "2026-12-10T14:15Z",
    "titulo": "Condenado a 3 años por intentar meter cocaína y hachís en la cárcel de Pamplona",
@@ -1126,5 +1210,5 @@
    ]
   }
  ],
- "t": "2026-12-10T05:00Z"
+ "t": "2026-12-10T15:05Z"
 }
