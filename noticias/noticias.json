@@ -1,11 +1,60 @@
 {
-"t": "2026-12-10T12:50Z",
+"t": "2026-12-10T13:20Z",
 "items": [
 {
-"t": "¿De dónde salen las vacas francesas que cruzan a Urdax?",
+"t": "Orkoien y su apuesta por aumentar la oferta de vivienda",
+"u": "https://cadenaser.com/navarra/2026/12/10/orkoien-y-su-apuesta-por-aumentar-la-oferta-de-vivienda-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-10T13:14Z",
+"c": "Economía"
+},
+{
+"t": "Brecha en la pensiones entre mujeres y hombres: 526 euros en Navarra",
+"u": "https://cadenaser.com/navarra/2026/12/10/brecha-en-la-pensiones-entre-mujeres-y-hombres-526-euros-en-navarra-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-10T13:12Z",
+"c": "Economía"
+},
+{
+"t": "Navascués transforma Casa Ascunce en un nuevo punto de encuentro tras invertir 740.000 euros",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-sangesa-y-pirineos/navascues-recupera-casa-ascunce-como-espacio-de-encuentro-tras-una-inversion-de-740000-euros/",
+"f": "Pamplona Actual",
+"d": "2026-12-10T13:08Z",
+"c": "Economía"
+},
+{
+"t": "El sector aeroespacial de Navarra prevé facturar hasta 140 millones más este año",
+"u": "https://navarracapital.es/las-empresas-navarras-que-operan-en-el-sector-aeroespacial-preven-facturar-hasta-140-millones-mas-que-en-2025/",
+"f": "Navarra Capital",
+"d": "2026-12-10T13:08Z",
+"c": "Economía"
+},
+{
+"t": "Navarra impulsa su apuesta aeroespacial con un presupuesto cercano a los 40 millones en 2027",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/navarra-impulsa-apuesta-aeroespacial-presupuesto-cercano-40-millones-2027-845374-84.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T13:00Z",
+"c": "Economía"
+},
+{
+"t": "Las vacas francesas \"sin papeles\" que cruzan a Urdax",
 "u": "https://cadenaser.com/navarra/2026/12/10/de-donde-salen-las-vacas-francesas-que-cruzan-a-urdax-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-10T12:47Z",
+"c": "Navarra"
+},
+{
+"t": "La estrella Michelin que brota de la tierra y florece en la huerta de Tudela",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/estrella-michelin-brota-tierra-florece-huerta-tudela-20261210_3491432.html",
+"f": "COPE",
+"d": "2026-12-10T12:46Z",
+"c": "Navarra"
+},
+{
+"t": "El Gobierno foral ve en el sector aeroespacial una oportunidad para consolidarse y diversificar la economía navarra",
+"u": "https://www.europapress.es/navarra/noticia-gobierno-foral-ve-sector-aeroespacial-oportunidad-consolidarse-diversificar-economia-navarra-20261210133805.html",
+"f": "Europa Press",
+"d": "2026-12-10T12:38Z",
 "c": "Navarra"
 },
 {
@@ -161,13 +210,6 @@
 "f": "Europa Press",
 "d": "2026-12-10T10:25Z",
 "c": "Navarra"
-},
-{
-"t": "Los cuerpos policiales en Navarra colaboran en un dispositivo conjunto para reforzar la seguridad durante las Navidades",
-"u": "https://www.europapress.es/navarra/noticia-cuerpos-policiales-navarra-colaboran-dispositivo-conjunto-reforzar-seguridad-navidades-20261210112401.html",
-"f": "Europa Press",
-"d": "2026-12-10T10:24Z",
-"c": "Sucesos"
 },
 {
 "t": "Gimeno considera \"desproporcionada e injusta\" la huelga en el 0-3 y dice que el ciclo está \"mejor que nunca\"",
@@ -366,8 +408,8 @@
 "c": "Cultura"
 },
 {
-"t": "Los dibujos del vallado junto a la obra de la Misericordia de Pamplona incorporan a las mujeres",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/dibujos-vallado-obra-misericordia-pamplona-incorporan-mujeres-845310-16.html",
+"t": "El Gobierno de Navarra compra en Idealista",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/10/gobierno-navarra-compra-idealista-845268-22.html",
 "f": "Diario de Navarra",
 "d": "2026-12-10T04:00Z",
 "c": "Navarra"
@@ -375,13 +417,6 @@
 {
 "t": "En venta un piso de 136 metros cuadrados para vivir en la mejor zona de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/10/venta-piso-136-metros-cuadrados-vivir-mejor-zona-pamplona-845254-101.html",
-"f": "Diario de Navarra",
-"d": "2026-12-10T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "El Gobierno de Navarra compra en Idealista",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/10/gobierno-navarra-compra-idealista-845268-22.html",
 "f": "Diario de Navarra",
 "d": "2026-12-10T04:00Z",
 "c": "Navarra"
@@ -534,31 +569,10 @@
 "c": "Sucesos"
 },
 {
-"t": "Zizur Mayor vota este domingo para elegir las fechas de sus fiestas con tres opciones posibles",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-decide-este-domingo-las-fechas-de-sus-fiestas-en-una-votacion-popular-con-tres-opciones/",
-"f": "Pamplona Actual",
-"d": "2026-12-09T19:06Z",
-"c": "Cultura"
-},
-{
-"t": "Zizur Mayor fusiona magia, cine y chocolate para adelantar la Navidad en la ludoteca",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/magia-cine-y-chocolate-zizur-mayor-adelanta-la-navidad-en-la-ludoteca/",
-"f": "Pamplona Actual",
-"d": "2026-12-09T18:55Z",
-"c": "Cultura"
-},
-{
 "t": "María Eugenia Sancena y José Joaquín Garralda, familia de acogida por la que han pasado más de 20 bebés: \"Este premio es para todo el colectivo, nos llamamos la tribu\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/maria-eugenia-sancena-jose-joaquin-garralda-familia-acogida-han-pasado-20-bebes-premio-colectivo-llamamos-tribu-845263-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-09T18:26Z",
-"c": "Navarra"
-},
-{
-"t": "El Gobierno de Navarra alerta a 37 concejos sobre su posible extinción en 2027 por falta de candidaturas",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-de-navarra-advierte-a-37-concejos-de-que-pueden-extinguirse-si-vuelven-a-no-presentar-candidaturas-en-2027/",
-"f": "Pamplona Actual",
-"d": "2026-12-09T17:59Z",
 "c": "Navarra"
 },
 {
@@ -763,13 +777,6 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-09T09:10Z",
 "c": "Cultura"
-},
-{
-"t": "Pamplona atraerá hasta 9.000 visitantes en los primeros CrossFit Games lejos de Estados Unidos",
-"u": "https://navarracapital.es/pamplona-atraera-hasta-9-000-visitantes-durante-los-primeros-crossfit-games-lejos-de-estados-unidos/",
-"f": "Navarra Capital",
-"d": "2026-12-09T08:45Z",
-"c": "Navarra"
 },
 {
 "t": "Tudela cierra su programa de Empleo Social con 26 contratados y la reforma de viviendas y espacios públicos",
