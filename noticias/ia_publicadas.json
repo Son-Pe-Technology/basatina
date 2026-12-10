@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "17a42da1d984",
+   "pub": "2026-12-10T22:40Z",
+   "titulo": "Pensionistas convocan concentración contra lonas de obra en Pamplona",
+   "texto": "El Movimiento Pensionista de Iruña ha convocado una concentración para el próximo 21 de diciembre a las 11:00 horas, frente a las obras de VDR junto a la Casa de la Misericordia, en protesta por unas lonas que considera contienen mensajes discriminatorios hacia las personas mayores.\n\nEl colectivo denuncia que los elementos gráficos de estas vallas incluyen ventanas y frases que, bajo apariencia de humor, resultan ofensivos. Según el Movimiento Pensionista, los mensajes refuerzan prejuicios edadistas y sexistas, reduciendo a los mayores a tópicos de incapacidad. Subrayan que, aunque bromear sobre la edad puede, de alguna forma, relativizar el envejecimiento, pero los contenidos de estas lonas cruzan la línea hacia la falta de respeto.\n\nEl Defensor del Pueblo ya ha solicitado la retirada u ocultación de al menos dos de estas lonas, petición a la que el Ayuntamiento de Pamplona ha respondido favorablemente. El Movimiento Pensionista respalda estas decisiones, aunque exige que la empresa constructora proceda de inmediato a eliminar los elementos cuestionados. Los pensionistas critican que los mensajes transmiten rechazo hacia quienes observan trabajos en construcción, interpretándolo como una actitud despectiva hacia personas de edad o con limitaciones de salud, aunque aclaran que esto no les define como inactivos en su vida cotidiana.\n\nLa concentración del 21 de diciembre constituirá un acto de protesta contra lo que el colectivo considera una muestra de discriminación por edad en el espacio público pamplonés.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/movimiento-pensionistas-pamplona-pide-retirada-lonas-obra-vdr-no-ninguna-gracia-845415-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-movimiento-de-pensionistas-de-iruna-sobre-las-polemicas-lonas-en-una-obra-junto-a-la-misericordia-no-solo-no-nos-gusta-no-nos-hace-ni-punetera-gracia/"
+    }
+   ]
+  },
+  {
    "id": "a7c13e310a4f",
    "pub": "2026-12-10T22:37Z",
    "titulo": "Un herido leve en una colisión de dos coches en el polígono de Arazuri",
