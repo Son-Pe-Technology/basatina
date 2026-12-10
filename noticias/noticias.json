@@ -1,6 +1,34 @@
 {
-"t": "2026-12-10T14:20Z",
+"t": "2026-12-10T14:50Z",
 "items": [
+{
+"t": "Pamplona aprueba los presupuestos más expansivos de su historia con el pacto de las fuerzas progresistas",
+"u": "https://www.cope.es/emisoras/navarra/noticias/pamplona-aprueba-presupuestos-expansivos-historia-pacto-fuerzas-progresistas-20261210_3491434.html",
+"f": "COPE",
+"d": "2026-12-10T14:46Z",
+"c": "Navarra"
+},
+{
+"t": "Los mercados de Pamplona se preparan para la Navidad: los clientes adelantan las compras para esquivar la subida de precios",
+"u": "https://www.cope.es/emisoras/navarra/noticias/mercados-pamplona-preparan-navidad-clientes-adelantan-compras-esquivar-subida-precios-20261210_3491663.html",
+"f": "COPE",
+"d": "2026-12-10T14:38Z",
+"c": "Economía"
+},
+{
+"t": "La criminalidad cae un 1,5% en Navarra en los nueve primeros meses de 2026",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/criminalidad-cae-1-5-navarra-nueve-primeros-meses-2026-845388-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T14:25Z",
+"c": "Navarra"
+},
+{
+"t": "Firmado el III Convenio de Intervención Social de Navarra con incrementos salariales de hasta el 28% hasta 2032",
+"u": "https://www.europapress.es/navarra/noticia-firmado-iii-convenio-intervencion-social-navarra-incrementos-salariales-28-2032-20261210152329.html",
+"f": "Europa Press",
+"d": "2026-12-10T14:23Z",
+"c": "Navarra"
+},
 {
 "t": "Martín Torres, médico de urgencias, triunfa con su thriller 'La Enfermera': \"Los casos clínicos son todos reales\"",
 "u": "https://www.cope.es/emisoras/navarra/noticias/martin-torres-medico-urgencias-triunfa-thriller-enfermera-casos-clinicos-son-todos-reales-20261210_3491625.html",
@@ -100,6 +128,13 @@
 "c": "Economía"
 },
 {
+"t": "Organizaciones sociales de Navarra reivindican el cumplimiento efectivo de la Declaración de los Derechos Humanos",
+"u": "https://www.europapress.es/navarra/noticia-organizaciones-sociales-navarra-reivindican-cumplimiento-efectivo-declaracion-derechos-humanos-20261210140423.html",
+"f": "Europa Press",
+"d": "2026-12-10T13:04Z",
+"c": "Navarra"
+},
+{
 "t": "Navarra impulsa su apuesta aeroespacial con un presupuesto cercano a los 40 millones en 2027",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/navarra-impulsa-apuesta-aeroespacial-presupuesto-cercano-40-millones-2027-845374-84.html",
 "f": "Diario de Navarra",
@@ -149,10 +184,17 @@
 "c": "Navarra"
 },
 {
-"t": "La Audiencia de Navarra condena a 3 años de prisión a un varón que intentó introducir drogas en la cárcel de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/audiencia-navarra-condena-3-anos-prision-varon-intento-introducir-drogas-carcel-pamplona-845375-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-10T12:28Z",
+"t": "Las mujeres en Navarra cobran pensiones 526 euros más bajas que los hombres, según un estudio de CCOO",
+"u": "https://www.europapress.es/navarra/noticia-mujeres-navarra-cobran-pensiones-526-euros-mas-bajas-hombres-estudio-ccoo-20261210133245.html",
+"f": "Europa Press",
+"d": "2026-12-10T12:32Z",
+"c": "Economía"
+},
+{
+"t": "La Audiencia de Navarra condena a 3 años a un varón que intentó introducir drogas en la prisión de Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-audiencia-navarra-condena-anos-varon-intento-introducir-drogas-prision-pamplona-20261210132416.html",
+"f": "Europa Press",
+"d": "2026-12-10T12:24Z",
 "c": "Navarra"
 },
 {
@@ -195,13 +237,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/la-recogida-de-objetos-abre-la-nueva-edicion-de-truequeando-por-el-valle-ando-en-el-valle-de-eges-para-impulsar-la-reutilizacion-y-el-intercambio-vecinal/",
 "f": "Pamplona Actual",
 "d": "2026-12-10T11:30Z",
-"c": "Navarra"
-},
-{
-"t": "El Gobierno foral celebra el 20º aniversario de Reyno Gourmet reivindicando que estos productos son lo cotidiano",
-"u": "https://www.europapress.es/navarra/noticia-gobierno-foral-celebra-20-aniversario-reyno-gourmet-reivindicando-productos-son-cotidiano-20261210122744.html",
-"f": "Europa Press",
-"d": "2026-12-10T11:27Z",
 "c": "Navarra"
 },
 {
@@ -378,13 +413,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-10T08:26Z",
 "c": "Navarra"
-},
-{
-"t": "Dos heridos en una salida de vía en Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-dos-heridos-salida-via-pamplona-20261210091107.html",
-"f": "Europa Press",
-"d": "2026-12-10T08:11Z",
-"c": "Sucesos"
 },
 {
 "t": "Jordi Merca revive el humor de los 80 en la Escuela Navarra de Teatro con «Yo sobreviví a la EGB»",
@@ -625,13 +653,6 @@
 "c": "Navarra"
 },
 {
-"t": "El Instituto Navarro de Inversiones amplía al 10,74% su participación en el Grupo Azkoyen",
-"u": "https://www.europapress.es/navarra/noticia-instituto-navarro-inversiones-amplia-1074-participacion-grupo-azkoyen-20261209152736.html",
-"f": "Europa Press",
-"d": "2026-12-09T14:27Z",
-"c": "Economía"
-},
-{
 "t": "El sector público navarro tiene ya el 18 por ciento del accionariado de Azkoyen",
 "u": "https://cadenaser.com/navarra/2026/12/09/el-sector-publico-navarro-tiene-ya-el-18-por-ciento-del-accionariado-de-azkoyen-radio-pamplona/",
 "f": "Cadena SER",
@@ -867,13 +888,6 @@
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/08/fotos-celebracion-dia-inmaculada-acuartelamiento-aizoain.html",
 "f": "Diario de Navarra",
 "d": "2026-12-08T15:27Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos del Cross de las Peñas de Tafalla 2026",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/08/fotos-cross-penas-tafalla-2026.html",
-"f": "Diario de Navarra",
-"d": "2026-12-08T14:32Z",
 "c": "Navarra"
 }
 ]
