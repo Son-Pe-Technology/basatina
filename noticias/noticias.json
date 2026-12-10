@@ -1,6 +1,27 @@
 {
-"t": "2026-12-10T07:20Z",
+"t": "2026-12-10T07:50Z",
 "items": [
+{
+"t": "Dos heridos tras sufrir una salida de vía en la Rochapea",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/dos-heridos-sufrir-salida-rochapea-845336-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T07:49Z",
+"c": "Sucesos"
+},
+{
+"t": "La SER cierra 2026 aumentando su liderazgo en Navarra",
+"u": "https://cadenaser.com/navarra/2026/12/10/la-ser-cierra-2026-aumentando-su-liderazgo-en-navarra-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-10T07:49Z",
+"c": "Navarra"
+},
+{
+"t": "Rotxapea vive un accidente con dos heridos y un atrapado tras salida de vía",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/dos-heridos-uno-de-ellos-atrapado-tras-una-aparatosa-salida-de-via-en-la-rotxapea/",
+"f": "Pamplona Actual",
+"d": "2026-12-10T07:46Z",
+"c": "Sucesos"
+},
 {
 "t": "Mari Carmen Luri Medrano, matriarca azagresa",
 "u": "https://www.diariodenavarra.es/contenidos/navarra/2026/12/10/mari-carmen-luri-medrano-matriarca-azagresa.html",
@@ -86,13 +107,6 @@
 "c": "Cultura"
 },
 {
-"t": "Industria: refuerzo en las ayudas a la inversión en los presupuestos de Navarra para 2027 tras el fin de los Next",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/industria-refuerzo-ayudas-inversion-presupuestos-navarra-2027-next-844786-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-10T04:00Z",
-"c": "Economía"
-},
-{
 "t": "Preocupación en Urdax por vacas sueltas que llegan a la carretera",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/10/preocupacion-urdax-vacas-sueltas-llegan-carretera-845288-25.html",
 "f": "Diario de Navarra",
@@ -154,6 +168,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-10T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Industria: refuerzo en las ayudas a la inversión en los presupuestos de Navarra para 2027 tras el fin de los Next",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/industria-refuerzo-ayudas-inversion-presupuestos-navarra-2027-next-844786-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T04:00Z",
+"c": "Economía"
 },
 {
 "t": "La visión, la gran olvidada tras un ictus: \"Tiene que ocupar un lugar central en la rehabilitación\"",
@@ -238,13 +259,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-09T20:39Z",
 "c": "Navarra"
-},
-{
-"t": "Un herido al chocar tres vehículos tras la irrupción de una piara de jabalíes en una carretera de Corella",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/09/herido-chocar-tres-vehiculos-irrupcion-piara-jabalies-carretera-corella-845307-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T20:10Z",
-"c": "Sucesos"
 },
 {
 "t": "Volkswagen planea salidas para 15.000 empleados en Alemania mientras Landaben queda al margen",
@@ -563,9 +577,9 @@
 },
 {
 "t": "Detenido en Ansoáin tras ser sorprendido robando en el interior de ocho autocaravanas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenido-ansoain-sorprendido-robando-interior-ocho-autocaravanas-845237-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T11:08Z",
+"u": "https://www.europapress.es/navarra/noticia-detenido-ansoain-ser-sorprendido-robando-interior-ocho-autocaravanas-20261209120449.html",
+"f": "Europa Press",
+"d": "2026-12-09T11:04Z",
 "c": "Sucesos"
 },
 {
@@ -688,13 +702,6 @@
 "c": "Economía"
 },
 {
-"t": "Los emprendedores que querían abrir un café de especialidad en Pamplona y han abierto dos por culpa de la burocracia",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/emprendedores-querian-abrir-cafe-especialidad-pamplona-han-abierto-dos-culpa-burocracia-845167-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Estas son las principales empresas gacela de Navarra: de Baztan a Ablitas, en 39 localidades",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/09/son-principales-empresas-gacela-navarra-baztan-ablitas-39-localidades-841996-84.html",
 "f": "Diario de Navarra",
@@ -707,6 +714,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-09T04:00Z",
 "c": "Economía"
+},
+{
+"t": "Los emprendedores que querían abrir un café de especialidad en Pamplona y han abierto dos por culpa de la burocracia",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/emprendedores-querian-abrir-cafe-especialidad-pamplona-han-abierto-dos-culpa-burocracia-845167-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-09T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Camino Fábregas pasa a liderar la consultora Iniciativas Innovadoras tras la jubilación de Javier Baztarrika",
@@ -728,6 +742,13 @@
 "f": "COPE",
 "d": "2026-12-08T16:30Z",
 "c": "Deportes"
+},
+{
+"t": "El año que Sito Miñanco perdió a su padre en Pamplona: \"Venía cada semana para poder estar con él\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/ano-sito-minanco-perdio-padre-pamplona-venia-semana-845132-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T16:24Z",
+"c": "Navarra"
 },
 {
 "t": "Navarra activa el plan de actuaciones preventivas por bajas temperaturas",
