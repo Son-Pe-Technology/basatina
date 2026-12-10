@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "785b7ace69d7",
+   "pub": "2026-12-10T17:20Z",
+   "titulo": "Pamplona aprueba presupuesto de 14,9 millones para escuelas infantiles en 2027",
+   "texto": "El organismo autónomo de Escuelas Infantiles de Pamplona ha elevado a Pleno su proyecto presupuestario para 2027, dotado con 14,9 millones de euros. Esto representa un crecimiento del 15,6% respecto a 2026. La aprobación definitiva ocurrirá el 17 de diciembre. Los doce centros municipales acogen a más de mil menores de entre cero y tres años.\n\nLa mayor inversión corresponde a retribuciones y costes laborales, con 13,1 millones. Esta partida aumenta un 17,1% debido a varios factores: una revisión salarial del 5% prevista para el próximo año, incrementos por antigüedad y cambios de categoría profesional, además de seguros, cursos de formación y ayudas sociales para la plantilla.\n\nLos gastos de funcionamiento descienden a 1,6 millones, un 3,6% menos. Esta reducción responde al ajuste conforme a lo ejecutado en 2026 y a que el mantenimiento de inmuebles pasará a depender del contrato general municipal desde septiembre, buscando eficiencia. Las inversiones alcanzan 267.500 euros para trabajos de conservación, acondicionamiento de espacios exteriores y valla protectora en la Escuela Infantil Mendillorri, adaptaciones frente a olas de calor, y renovación de equipos y mobiliario.\n\nLos ingresos proceden de las tasas pagadas por usuarios, comedor del personal y fondos municipales por importe de 13,8 millones, además de los 267.500 euros para inversión. El servicio de comedor público genera ingresos estimados en 880.000 euros. El Departamento de Educación del Gobierno de Navarra financia aproximadamente el 60% de los gastos de personal y funcionamiento.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/pamplona-destinara-14-9-millones-euros-escuelas-infantiles-845398-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-de-presupuesto-de-escuelas-infantiles-para-el-ano-que-viene"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "600a20f2e195",
+   "pub": "2026-12-10T17:20Z",
+   "titulo": "Transportistas, agricultores y taxistas se movilizan juntos en Pamplona el sábado",
+   "texto": "Tres sectores profesionales se movilizarán el próximo sábado 12 de diciembre en Pamplona. TRADISNA (transporte de mercancías), UAGN (agricultura y ganadería) y AITAN (taxi) compartirán protesta para exigir al Gobierno de Navarra medidas que hagan viable sus actividades frente a lo que describen como una situación de asfixia económica.\n\nLas organizaciones denuncian una combinación de factores que erosiona sus márgenes de rentabilidad: cargas fiscales que superan las de otras regiones, incrementos continuos en costes de explotación, competencia que consideran desigual y trámites administrativos excesivos. Según Mikel Saralegui, vicepresidente de TRADISNA, una empresa familiar de transporte con ingresos anuales de 125.000 euros soportaría en Navarra una carga tributaria cuatro veces superior a la que pagaría en el País Vasco. La asociación de transportistas lleva meses presentando propuestas a las consejerías responsables sin recibir respuestas que considere satisfactorias.\n\nTambién rechazan de forma frontal cualquier implantación de peajes. «Cada vez que se aprieta más, terminamos fuera del sector», advirtió Saralegui. Por su parte, Félix Bariáin, presidente de UAGN, subraya que agricultores y ganaderos no pueden trasladar automáticamente al precio de venta los aumentos en gasóleo, fertilizantes, maquinaria, seguros y energía. Citando datos de la Comisión Europea, señaló que apenas el 31 % de las empresas agrarias europeas logra cubrir la totalidad de sus costes. Sin rentabilidad, advirtió, desaparece el relevo generacional.\n\nImanol Vélaz, presidente de AITAN, centró su crítica en los servicios urbanos prestados por plataformas VTC. Según datos de movilidad de la Mancomunidad de la Comarca de Pamplona que presentó la asociación, al menos el 40 % de estos servicios operan en ámbito urbano, lo que considera competencia desleal frente al taxi regulado. AITAN reclama que se haga cumplir la normativa sobre estos vehículos.\n\nLas tres organizaciones subrayan que ya no les valen declaraciones de intención: exigen respuestas concretas y medidas legislativas. Han convocado movilizaciones conjuntas y hacen un llamamiento a profesionales de los tres sectores y a la ciudadanía navarra para que se sumen. «Aspiramos a vivir dignamente de nuestro trabajo, no simplemente a subsistir», resumieron en un mensaje común.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/camiones-tractores-y-taxis-saldran-a-la-calle-en-pamplona-este-sabado-para-exigir-medidas-al-gobierno-de-navarra/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/tractores-camiones-taxis-manifestaran-sabado-pamplona-recorrido-845362-15.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-tradisna-uagn-aitan-movilizan-sabado-pamplona-contra-presion-fiscal-incremento-costes-20261210112508.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "97adb1b75b11",
    "pub": "2026-12-10T15:46Z",
    "titulo": "Pamplona aprueba presupuestos de 299,6 millones para 2027 con apoyo socialista",
@@ -1258,5 +1300,5 @@
    ]
   }
  ],
- "t": "2026-12-10T15:05Z"
+ "t": "2026-12-10T17:20Z"
 }
