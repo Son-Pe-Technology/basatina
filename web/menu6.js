@@ -44,7 +44,7 @@ const M6_FAM={
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
  salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
  cultura:[['cultura','Cultura'],['cines','Cine'],['peques','Peques']],
- deporte:[['deporte','Partidos'],['adaptado','Deporte adaptado'],['rural','Deporte rural'],['padel','Pádel']],   // 10 dic. 2026: deporte-adaptado.js
+ deporte:[['deporte','Partidos'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
@@ -54,7 +54,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
- cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, deporte adaptado, rural y pádel'],juegos:['Juegos','Todos los juegos y la clasificación'],
+ cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, deporte adaptado y deporte rural'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
  buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],enviar:['Envía tu foto','Solo administradores'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};
 /* 👤 Lo mío */
