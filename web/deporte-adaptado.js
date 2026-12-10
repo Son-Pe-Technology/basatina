@@ -63,7 +63,8 @@ async function adRender(){
   try{A=await jsLoad('agenda/cultura.json',{eventos:[]})||A;}catch(e){}
   let D={ligas:[],logros:[]};try{D=await jsLoad('deporte/adaptado.json',D)||D;}catch(e){}
   $('adL').innerHTML=(D.ligas||[]).map(l=>`<div><b>${E(l.n)}</b><i>${E(l.quien)} · ${E(l.org)}</i><p>${E(l.d)}</p>${urlOk(l.url)?`<p><a href="#" data-u="${E(l.url)}">Más información ›</a></p>`:''}</div>`).join('')||'<div class="note">Pronto.</div>';
-  $('adO').innerHTML=(D.logros||[]).map(l=>`<div><b>${E(l.t)}</b><i>${E(l.cuando)}</i><p>${E(l.d)}</p></div>`).join('')||'<div class="note">Pronto.</div>';
+  $('adO').innerHTML=(D.logros||[]).map(l=>`<div><b>${E(l.t)}</b><i>${E(l.cuando)}</i><p>${E(l.d)}</p></div>`).join('')||'<div class="note">Pronto.</div>'
+  if(urlOk(D.fuente_logros))$('adO').insertAdjacentHTML('beforeend',`<div class="note" style="border:0;padding:4px 0">Todos los resultados de deportistas navarros: <a href="#" data-u="${E(D.fuente_logros)}">registro del Gobierno de Navarra y la Fundación Miguel Induráin ›</a></div>`);
   const P=(G.partidos||[]).filter(x=>x.dep==='adaptado').map(x=>({t:[x.comp,[x.loc,x.vis].filter(Boolean).join(' – ')].filter(Boolean).join(': '),f:x.f,h:x.h,lugar:x.lugar,url:x.url,res:x.res}));
   const Ag=(A.eventos||[]).filter(e=>(e.ff||e.f)>=hoy&&AD_KW.test((e.t||'')+' '+(e.desc||''))).map(e=>({t:e.t,f:e.f<hoy?hoy:e.f,h:e.h,lugar:[e.lugar,e.pueblo].filter(Boolean).join(', '),url:e.url}));
   const asc=(a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99'));
