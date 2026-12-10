@@ -1,5 +1,5 @@
 {
- "version": 945,
+ "version": 946,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -262,8 +262,8 @@
   "gps.js": "306af0504f68baa563789514e1deb938020aeae7",
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "39899fceb442bcf51370dbdc1f8d696f18d26671",
-  "idiomas.js": "b322386b25c3a2259761c2d63c74918a5805360d",
-  "index.html": "d5e787fc2584345edf7dd1bc9fc8009511d3ed86",
+  "idiomas.js": "1946f6ec25fb57ab8dccdd310751cadecf61a3c7",
+  "index.html": "282819bf16d7f05e61f0c030efda7371bf43af66",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
