@@ -12,7 +12,7 @@
   para que sigan valiendo siempre aunque cambie algo.
   - Móvil Android + PLAY = true → va solo a Google Play.
   - iPhone, ordenador o PLAY = false → enseña la página con los botones.
-  CUANDO LA APP ESTÉ PUBLICADA EN GOOGLE PLAY (producción, no solo prueba cerrada): poner PLAY = true.
+  PUBLICADA EN GOOGLE PLAY (producción) el 10 dic. 2026: PLAY = true.
   No lleva contador ni nada que siga a nadie.
 -->
 <style>
@@ -40,7 +40,7 @@ h1{font-size:34px;margin:16px 0 0;letter-spacing:.2px}h1 span{color:var(--na)}
 </div>
 <script>
 // ⚠️ Cambiar a true el día que BasatiNA esté publicada para todo el mundo en Google Play
-const PLAY = false;
+const PLAY = true;
 const URL_PLAY = 'https://play.google.com/store/apps/details?id=es.sonpe.basatina';
 const ua = navigator.userAgent || '';
 const android = /Android/i.test(ua), iphone = /iPhone|iPad|iPod/i.test(ua);
