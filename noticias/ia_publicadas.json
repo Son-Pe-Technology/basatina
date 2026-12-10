@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "39b6958dac03",
+   "pub": "2026-12-10T14:15Z",
+   "titulo": "Condenado a 3 años por intentar meter cocaína y hachís en la cárcel de Pamplona",
+   "texto": "Un hombre ha sido condenado a tres años de prisión y 850 euros de multa por tratar de introducir drogas en el centro penitenciario de Pamplona el pasado 5 de febrero. La Sección Primera de la Audiencia de Navarra dictó la sentencia tras un acuerdo entre la Fiscalía y la defensa, considerándolo autor de un delito vinculado a la comercialización de sustancias ilícitas. El tribunal reconoció la atenuante de drogadicción en su caso.\n\nLos hechos sucedieron alrededor de las 11.00 horas, durante el horario autorizado de visitas íntimas. Cuando llegó al recinto, se encontró con un control de seguridad que la Guardia Civil había montado de forma aleatoria, con perro detector incluido. Al verlo, solicitó al personal que lo dejara salir. Una vez en el exterior, dejó caer en unas zarzas un paquete rojo que contenía un preservativo con dos tipos de drogas: tres bellotas de resina de cannabis (38,18 gramos, con pureza del 28,4%) y cocaína (11,19 gramos, pureza del 58%). Las autoridades valoraron el hachís en 259,14 euros y la cocaína en 844,41.\n\nEl tribunal estimó acreditado que el condenado pretendía distribuir esas sustancias entre otros internos y que en ese momento su estado psicofísico estaba ligeramente comprometido por el consumo de estupefacientes. La Audiencia ha decidido suspender la pena de cárcel siempre que no cometa nuevos delitos en los próximos cuatro años, pague la multa a plazos y mantenga el programa de desintoxicación que actualmente sigue hasta completarlo o recibir el alta médica.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/condenado-a-tres-anos-por-intentar-introducir-cocaina-y-hachis-en-la-prision-de-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/audiencia-navarra-condena-3-anos-prision-varon-intento-introducir-drogas-carcel-pamplona-845375-15.html"
+    }
+   ]
+  },
+  {
    "id": "0016bf1c7b82",
    "pub": "2026-12-10T05:00Z",
    "titulo": "Zizur Mayor vota este domingo para elegir cuándo celebrar sus fiestas",
