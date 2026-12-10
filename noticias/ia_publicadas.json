@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "0016bf1c7b82",
+   "pub": "2026-12-10T05:00Z",
+   "titulo": "Zizur Mayor vota este domingo para elegir cuándo celebrar sus fiestas",
+   "texto": "El próximo domingo, 13 de diciembre, los vecinos de Zizur Mayor acudirán a las urnas para decidir en qué fechas quieren que se celebren sus fiestas locales. La consulta popular, convocada por el Ayuntamiento, forma parte de un proceso de participación ciudadana que ha contado con la colaboración de representantes políticos, un grupo motor de recogida de firmas y colectivos del Consejo de Cultura.\n\nSe plantean tres alternativas diferentes. La primera propone iniciar las festividades el último miércoles de agosto, extendiéndose durante cinco días hasta el domingo posterior. La segunda centra la celebración en torno al primer domingo de septiembre, comenzando el miércoles anterior y finalizando ese mismo domingo. La tercera mantiene la tradición histórica, con cinco jornadas que giren en torno al 14 de septiembre incluyendo el fin de semana próximo a esa fecha. El Ayuntamiento ha proporcionado un calendario con las fechas exactas que resultarían de cada opción entre 2027 y 2031, para que los votantes conozcan las implicaciones prácticas de su elección.\n\nPueden participar todas las personas empadronadas en Zizur Mayor mayores de 16 años. El censo quedó cerrado el 29 de octubre, por lo que solo votarán quienes estuvieran ya registrados en esa fecha. Para ejercer el voto será obligatorio presentar el DNI, NIE o pasaporte original; no se aceptarán fotografías ni documentos digitales.\n\nLa votación se llevará a cabo en tres ubicaciones diferentes en función del barrio: quienes residan en la Urbanización irán a la Casa Consistorial en el parque Erreniega; los del Casco Antiguo, al Local de la Banda de Música en la avenida Belascoáin; y los de Ardoi, al Servicio Social de Base en la plaza de la Mujer.",
+   "pueblo": "Zizur Mayor",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/pueblo-navarra-llamado-urnas-domingo-decidir-fecha-fiestas-845275-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-decide-este-domingo-las-fechas-de-sus-fiestas-en-una-votacion-popular-con-tres-opciones/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "07d4279436d9",
    "pub": "2026-12-09T21:05Z",
    "titulo": "Un herido en Corella tras un choque múltiple provocado por jabalíes",
@@ -1089,5 +1108,5 @@
    ]
   }
  ],
- "t": "2026-12-09T21:05Z"
+ "t": "2026-12-10T05:00Z"
 }
