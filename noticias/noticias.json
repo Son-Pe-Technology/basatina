@@ -1,6 +1,41 @@
 {
-"t": "2026-12-10T10:50Z",
+"t": "2026-12-10T11:20Z",
 "items": [
+{
+"t": "El Museo Oteiza organiza taller infantil sobre espacio y mil historias",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/el-museo-oteiza-programa-el-taller-infantil-habitar-el-espacio-un-museo-mil-historias/",
+"f": "Pamplona Actual",
+"d": "2026-12-10T11:04Z",
+"c": "Cultura"
+},
+{
+"t": "¿Necesitas el título de la ESO? Estos son los pasos que tienes que seguir",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/necesitas-titulo-son-pasos-tienes-seguir-845360-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T11:03Z",
+"c": "Navarra"
+},
+{
+"t": "Tudela impulsa sus corredores verdes en Santa Quiteria con una inversión de más de 250.000 euros",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-impulsa-corredores-verdes-santa-quiteria-inversion-250-000-euros-20261210_3491258.html",
+"f": "COPE",
+"d": "2026-12-10T11:02Z",
+"c": "Economía"
+},
+{
+"t": "La villavesa al aeropuerto de Noáin - Pamplona comienza a funcionar este viernes",
+"u": "https://cadenaser.com/navarra/2026/12/10/la-villavesa-al-aeropuerto-de-noain-pamplona-comienza-a-funcionar-este-viernes-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-10T10:59Z",
+"c": "Navarra"
+},
+{
+"t": "El Teatro Gaztambide de Tudela presenta una ilusionante temporada para 2027 con 24 espectáculos",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/teatro-gaztambide-tudela-presenta-ilusionante-temporada-2027-24-espectaculos-20261210_3491251.html",
+"f": "COPE",
+"d": "2026-12-10T10:55Z",
+"c": "Cultura"
+},
 {
 "t": "Entra en servicio este viernes la línea del TUC al aeropuerto de Noáin - Pamplona",
 "u": "https://www.europapress.es/navarra/noticia-entra-servicio-viernes-linea-tuc-aeropuerto-noain-pamplona-20261210114653.html",
@@ -51,10 +86,17 @@
 "c": "Navarra"
 },
 {
-"t": "Transportistas, agricultores y taxistas tomarán este sábado las calles de Pamplona para denunciar la \"asfixia económica\"",
+"t": "Transportistas, agricultores y taxistas tomarán este sábado las calles de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/transportistas-agricultores-taxistas-tomaran-sabado-calles-pamplona-denunciar-asfixia-economica-845355-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-10T10:14Z",
+"c": "Economía"
+},
+{
+"t": "El Ayuntamiento de Pamplona abre un proceso participativo sobre el futuro de la parcela del paseo de Anelier destinada a vivienda y plaza pública",
+"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-abre-un-proceso-participativo-sobre-el-futuro-de-la",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-10T10:04Z",
 "c": "Economía"
 },
 {
@@ -111,6 +153,13 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ermitanaga-mendebaldea/un-jovende-22-anos-herido-tras-ser-atropellado-en-la-zona-de-hospitales/",
 "f": "Pamplona Actual",
 "d": "2026-12-10T09:13Z",
+"c": "Sucesos"
+},
+{
+"t": "Una mujer herida en un accidente entre un patinete y una bicicleta en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/mujer-herida-accidente-patinete-bicicleta-pamplona-845346-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-10T09:07Z",
 "c": "Sucesos"
 },
 {
@@ -317,13 +366,6 @@
 "c": "Economía"
 },
 {
-"t": "La meteorología decidirá si la campa de autobuses se abre en uno o dos meses",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/meteorologia-decidira-campa-autobuses-abre-dos-meses-845309-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-10T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Hasta 34 proyectos empresariales riberos solicitan la ayuda del Consorcio EDER",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/10/34-proyectos-empresariales-riberos-solicitan-ayuda-consorcio-eder-845256-22.html",
 "f": "Diario de Navarra",
@@ -347,13 +389,6 @@
 {
 "t": "Preocupación en Urdax por vacas sueltas que llegan a la carretera",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/10/preocupacion-urdax-vacas-sueltas-llegan-carretera-845288-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-10T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Falces consolida el certamen para saxofonistas Pedro Iturralde",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/10/falces-consolida-certamen-saxofonistas-pedro-iturralde-845314-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-10T04:00Z",
 "c": "Navarra"
@@ -632,13 +667,6 @@
 "c": "Navarra"
 },
 {
-"t": "Condenan a 11 años de prisión al hombre que mató a otro a golpes y prendió fuego a su vivienda en Mendavia",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/09/condenan-11-anos-prision-hombre-mato-golpes-prendio-fuego-vivienda-mendavia-845228-19.html",
-"f": "Diario de Navarra",
-"d": "2026-12-09T11:51Z",
-"c": "Economía"
-},
-{
 "t": "Un acordeonista del Conservatorio Superior de Navarra gana el 25º Intercentros",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/09/acordeonista-conservatorio-superior-navarra-gana-25o-intercentros-845244-104.html",
 "f": "Diario de Navarra",
@@ -769,6 +797,13 @@
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/pelota/2026/12/08/fotos-cuatro-medio-huarte.html",
 "f": "Diario de Navarra",
 "d": "2026-12-08T21:18Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos de la celebración del Día de la Inmaculada en la iglesia de San Lorenzo",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/08/fotos-celebracion-dia-inmaculada-iglesia-san-lorenzo.html",
+"f": "Diario de Navarra",
+"d": "2026-12-08T19:55Z",
 "c": "Navarra"
 },
 {
