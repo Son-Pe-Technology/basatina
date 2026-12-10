@@ -7,6 +7,12 @@
    ===================================================================== */
 window.I18N = {
   eu: {
+    "Femenino": "Emakumezkoak",
+    "Masculino": "Gizonezkoak",
+    "Categoría": "Kategoria",
+    "Femenina": "Emakumezkoa",
+    "Masculina": "Gizonezkoa",
+    "Mixta": "Mistoa",
     "¿Contamos tu visita?": "Zure bisita zenbatuko dugu?",
     "Sí, contadla": "Bai, zenbatu",
     "No, gracias": "Ez, eskerrik asko",
@@ -244,6 +250,12 @@ window.I18N = {
     "heladas": "izozteak"
   },
   en: {
+    "Femenino": "Women",
+    "Masculino": "Men",
+    "Categoría": "Category",
+    "Femenina": "Women's",
+    "Masculina": "Men's",
+    "Mixta": "Mixed",
     "Redactada con IA": "Written with AI",
     "Redactada con ayuda de IA y revisada por el equipo": "Written with AI help and checked by the team",
     "con IA": "with AI",
@@ -1070,6 +1082,12 @@ window.I18N = {
     "Domingo": "Sunday"
   },
   fr: {
+    "Femenino": "Féminin",
+    "Masculino": "Masculin",
+    "Categoría": "Catégorie",
+    "Femenina": "Féminine",
+    "Masculina": "Masculine",
+    "Mixta": "Mixte",
     "Redactada con IA": "Rédigée avec l'IA",
     "Redactada con ayuda de IA y revisada por el equipo": "Rédigée avec l'aide de l'IA et vérifiée par l'équipe",
     "con IA": "avec l'IA",

@@ -521,6 +521,20 @@
    "res": ""
   },
   {
+   "id": "osf10",
+   "dep": "futbol",
+   "comp": "Primera Federación femenina",
+   "o": 2,
+   "gen": "f",
+   "loc": "Osasuna Femenino",
+   "vis": "Atlético de Madrid B",
+   "f": "2026-12-12",
+   "h": "13:00",
+   "lugar": "Instalaciones de Tajonar",
+   "url": "https://www.osasuna.es/resultados-femenino",
+   "res": ""
+  },
+  {
    "id": "pel1212202613001",
    "dep": "pelota",
    "comp": "Pala corta parejas · 1ª · semifinales",
@@ -1844,6 +1858,20 @@
    "h": "11:00",
    "lugar": "Velodromo, Tafalla",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "osf11",
+   "dep": "futbol",
+   "comp": "Primera Federación femenina",
+   "o": 2,
+   "gen": "f",
+   "loc": "Real Unión Tenerife",
+   "vis": "Osasuna Femenino",
+   "f": "2026-12-20",
+   "h": "11:00",
+   "lugar": "Tenerife",
+   "url": "https://www.osasuna.es/resultados-femenino",
    "res": ""
   },
   {
@@ -3885,6 +3913,20 @@
    "h": "20:30",
    "lugar": "Instalaciones Dep. Univ. de Navarra, Pamplona/Iruña",
    "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
+  },
+  {
+   "id": "osf07",
+   "dep": "futbol",
+   "comp": "Primera Federación femenina",
+   "o": 2,
+   "gen": "f",
+   "loc": "Osasuna Femenino",
+   "vis": "CD Tenerife B",
+   "f": "2027-01-20",
+   "h": "12:00",
+   "lugar": "Instalaciones de Tajonar",
+   "url": "https://www.osasuna.es/resultados-femenino",
    "res": ""
   },
   {
