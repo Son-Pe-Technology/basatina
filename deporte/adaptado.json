@@ -1,5 +1,5 @@
 {
- "_nota": "Deporte adaptado navarro (web/deporte-adaptado.js). ligas: competiciones con equipos o deportistas navarros. logros: medallas y hitos (cuando = texto libre, el más nuevo arriba). Los partidos van en deporte/partidos.json con dep = adaptado.",
+ "_nota": "Deporte adaptado navarro (web/deporte-adaptado.js). ligas: competiciones con equipos o deportistas navarros. logros: medallas y hitos (cuando = texto libre, el más nuevo arriba). Los partidos van en deporte/partidos.json con dep = adaptado. Los resultados oficiales los trae solo el robot tools/deporte_adaptado.py a deporte/adaptado_resultados.json.",
  "ligas": [
   {
    "n": "Liga Norte de baloncesto en silla de ruedas",
@@ -9,10 +9,10 @@
    "url": "https://bsrnavarra.com/"
   },
   {
-   "n": "Liga Nacional de Goalball · Primera División masculina",
+   "n": "Liga Nacional de Goalball · Segunda División masculina",
    "quien": "Goalball Navarra (Club Deportivo para Ciegos de Navarra)",
    "org": "Federación Española de Deportes para Ciegos",
-   "d": "La liga se juega en concentraciones de fin de semana. En septiembre de 2026 Goalball Navarra debutó también en Europa, en el EGCA Grand Prix de Finlandia.",
+   "d": "Goalball Navarra jugó la temporada 2025-2026 en Primera División: acabó 6.º y baja a Segunda. La liga se juega en concentraciones de fin de semana. En septiembre de 2026 debutó en Europa, 5.º en el EGCA Grand Prix de Espoo (Finlandia).",
    "url": "https://www.fedc.es/"
   },
   {
@@ -39,16 +39,6 @@
  ],
  "logros": [
   {
-   "cuando": "29 nov. – 5 dic. 2026",
-   "t": "Goalball Navarra, en el Mundial juvenil",
-   "d": "Dimitri Odrel Dzoake Djampa, Ibai López Ilzarbe y David Pardiño Cabós jugaron con España el Mundial IBSA juvenil sub-21 de goalball en Astaná (Kazajistán), y Martina Goñi Santesteban fue segunda entrenadora. España acabó 14.ª."
-  },
-  {
-   "cuando": "26–28 nov. 2026",
-   "t": "Beatriz Zudaire, campeona del mundo de baloncesto 3x3 en silla",
-   "d": "La navarra (BSR Valladolid) ganó con España el Mundial femenino de baloncesto 3x3 en silla de ruedas, en El Cairo."
-  },
-  {
    "t": "BSR Navarra gana su primer partido de liga",
    "d": "43-30 al Bathco BSR Cantabria en la primera jornada de la Liga Norte, en el polideportivo de la UPNA.",
    "cuando": "22 de noviembre de 2026"
@@ -57,21 +47,6 @@
    "t": "Plata en el Campeonato de España de pádel FEDDI",
    "d": "Iosu Resa y Alejo Zapata, del Club Deportivo El Molino, segundos en la categoría de habilidades (Carbajosa de la Sagrada, Salamanca).",
    "cuando": "15 de noviembre de 2026"
-  },
-  {
-   "cuando": "14–15 nov. 2026",
-   "t": "Eukene Esáin, campeona de España de goalball",
-   "d": "La navarra ganó con Goalball Aragón el Campeonato de España femenino de la Federación Española de Deportes para Ciegos."
-  },
-  {
-   "cuando": "8 nov. 2026",
-   "t": "Ibai Goikoetxea gana la Copa de España de fútbol 7",
-   "d": "El navarro ganó con la SD Eibar la Copa de España de fútbol 7 para personas con parálisis cerebral."
-  },
-  {
-   "cuando": "24 oct. 2026",
-   "t": "Tres medallas navarras en doma clásica",
-   "d": "En el Campeonato de España FEDDI de Golmayo (Soria): Saioa Iturri (Anfas Navarra), oro en competición; Mateo Zuluaga (El Molino), plata en adaptada; y Alberto Fernández (El Molino), bronce en competición."
   },
   {
    "t": "Goalball Navarra, primera vez en Europa",
@@ -88,6 +63,5 @@
    "d": "La jugadora del Club Deportivo Aspace cierra la temporada entre las mejores del país en su clase.",
    "cuando": "Temporada 2026"
   }
- ],
- "fuente_logros": "https://resultados.fundacionmiguelindurain.com/es/deporte/dep-adaptados"
+ ]
 }
