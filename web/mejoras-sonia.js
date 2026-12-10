@@ -116,12 +116,8 @@ renombra('pueblos','Localidades y Comarcas','🗺️');esconde('comarcas');
 
 /* ---------- 5. Pádel y deporte rural, desde Deporte navarro ---------- */
 esconde('padel');esconde('rural');
-(function(){const D=$('t-deporte'),pr=$('dpProx');if(!D||$('msMasDep'))return;
-  const h=`<div class="card" id="msMasDep"><b>➕ Más deporte navarro</b><div class="row" style="margin-top:6px">
-    <button class="btn" data-go2="padel">🎾 <span>Pistas y clubes de pádel</span></button><button class="btn" data-go2="rural">🪓 <span>Deporte rural: modalidades y citas</span></button></div></div>`;
-  // justo debajo de los botones de deportes (la lista de partidos es muy larga: abajo del todo no se vería)
-  if(pr)pr.insertAdjacentHTML('beforebegin',h);else D.insertAdjacentHTML('beforeend',h);
-  D.querySelectorAll('#msMasDep [data-go2]').forEach(b=>b.onclick=()=>showTab(b.dataset.go2));})();
+/* 10 dic. 2026 (Pedro): fuera la tarjeta «Más deporte navarro». Deporte rural está en el ☰ de Deporte (menu6.js)
+   y las pistas de pádel salen al elegir «Pádel» en los botones de deportes (index.html, dpRender). */
 
 /* ---------- 6. «Actividad sísmica» ---------- */
 renombra('sismo','Actividad sísmica, fallas y placas','🌍');

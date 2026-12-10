@@ -4455,7 +4455,7 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
     return h;};
   const prox=P.filter(x=>x.f>=hoy).sort(asc),res=P.filter(x=>x.f<hoy).sort(desc);
   const mx=DPDEP?6:3;
-  document.getElementById('dpProx').innerHTML='<b>📅 Próximos partidos</b>'+pinta(prox,mx,'Todavía no hay partidos apuntados.');
+  document.getElementById('dpProx').innerHTML=(DPDEP==='padel'?`<div class="row" style="margin-bottom:8px"><button class="btn" onclick="showTab('padel')">Pistas y clubes de pádel ›</button></div>`:'')+'<b>📅 Próximos partidos</b>'+pinta(prox,mx,'Todavía no hay partidos apuntados.');
   document.getElementById('dpRes').innerHTML='<b>🏁 Últimos resultados</b>'+pinta(res,mx,'Aún no hay resultados.');
   document.querySelectorAll('#dpProx [data-cc],#dpRes [data-cc]').forEach(b=>b.onclick=()=>{DPDEP=b.dataset.dd;DPCOMP=b.dataset.cc;dpRender();document.getElementById('t-deporte').scrollIntoView({behavior:'smooth'});});
   document.querySelectorAll('#dpProx [data-ed],#dpRes [data-ed]').forEach(b=>b.onclick=()=>{DPED=(G.partidos||[]).find(x=>x.id===b.dataset.ed)||null;dpAdmin();document.getElementById('dpAdm').scrollIntoView({behavior:'smooth'});});
@@ -5188,7 +5188,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="vivienda.js?v=ce3e6e70"></script>
 <script src="juego-fijo.js?v=5cd1df00"></script>
 <script src="horas-mapa.js?v=a94cbfd5"></script>
-<script src="mejoras-sonia.js?v=af0171d9"></script>
+<script src="mejoras-sonia.js?v=a74c0795"></script>
 <script src="filtros-chips.js?v=e9124b12"></script>
 <script src="tiempo-ahora.js?v=74b4b6c6"></script>
 <script src="accesos-libres.js?v=f1f843a4"></script>
@@ -5200,7 +5200,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="noticias-pestanas.js?v=3c3a0d28"></script>
 <script src="noticias-hoy.js?v=e9c2c1d5"></script>
 <script src="cultura-arte.js?v=f89e2cce"></script>
-<script src="menu6.js?v=3aece2a0"></script>
+<script src="menu6.js?v=932cd3ed"></script>
 <script src="cuadrilla.js?v=e1a9d1fe"></script>
 <script src="superadmin.js?v=34a9857f"></script>
 <script src="perfil-foto.js?v=1fb34f35"></script>
