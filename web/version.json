@@ -1,5 +1,5 @@
 {
- "version": 946,
+ "version": 947,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -43,6 +43,7 @@
   "cultura-arte.js": "f89e2ccecade9c8f52480e5dfbfe1dbd08de9b7d",
   "cultura.js": "14373a9718f84717a76b2e0f88a12cfffc146910",
   "curiosas.js": "4a16e0beaea49036c1239f830f9c5a413ec701c8",
+  "deporte-adaptado.js": "590169e421a263f1458098d7cc4a85b57072079f",
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
   "dia-navarra.js": "8db8d8e6d3e610d8a4670d332c3c7a8df8c4fb72",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
@@ -263,7 +264,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "39899fceb442bcf51370dbdc1f8d696f18d26671",
   "idiomas.js": "1946f6ec25fb57ab8dccdd310751cadecf61a3c7",
-  "index.html": "282819bf16d7f05e61f0c030efda7371bf43af66",
+  "index.html": "34a63aa57e063fbb4c86dcda38ff836cf9c719ed",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
@@ -292,7 +293,7 @@
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "e70b24a30d748cce6ef8c10a5b4b01c58f3b7571",
-  "menu6.js": "4d496040f3abdd04f7a5d01944daf42c84bd1287",
+  "menu6.js": "3aece2a0db240f841891348f3de30a5a38d84ed5",
   "mis-rutas.js": "5781b12d5a52f539f3124b11dd5a06140d575a7b",
   "modo-aitona.js": "73156193fa90a9968334dd1ecd2ed4fcf750bf56",
   "monte-avisos.js": "d7015b708f30b81fd041a4604ffac3c22b561a59",
