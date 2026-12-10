@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "a7c13e310a4f",
+   "pub": "2026-12-10T22:37Z",
+   "titulo": "Un herido leve en una colisión de dos coches en el polígono de Arazuri",
+   "texto": "Dos vehículos chocaron este jueves en el Polígono Industrial de Arazuri, en la Cendea de Olza, dejando a un hombre con lesiones leves. El suceso se registró alrededor de las 14:04 horas y movilizó a varios efectivos de emergencia hasta la zona.\n\nEl Servicio de Emergencias activó a los bomberos del parque de Cordovilla, agentes de la Policía Foral y una ambulancia de soporte vital básico. Según los datos facilitados, el herido sufrió una contusión de carácter leve y fue trasladado al Hospital Universitario de Navarra para recibir atención médica.\n\nNo se han facilitado más detalles sobre las circunstancias del accidente, el estado actual del herido ni el número de ocupantes de los vehículos implicados.",
+   "pueblo": "Arazuri",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/herido-leve-hombre-37-anos-choque-dos-vehiculos-arazuri-845412-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/herido-leve-un-hombre-de-37-anos-tras-una-colision-entre-dos-vehiculos-en-el-poligono-de-arazuri/"
+    }
+   ]
+  },
+  {
    "id": "efd26701ee19",
    "pub": "2026-12-10T22:36Z",
    "titulo": "Un profesor navarro colabora en «Evolution», finalista a los Premios Forqué",
