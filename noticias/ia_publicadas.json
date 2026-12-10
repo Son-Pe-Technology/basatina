@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "2a5934b43da9",
+   "pub": "2026-12-10T15:41Z",
+   "titulo": "Reyno Gourmet prepara un año de actos para conmemorar sus dos décadas",
+   "texto": "La marca navarra de productos agroalimentarios de calidad Reyno Gourmet atravesará 2027 con un amplio programa de eventos y actividades para celebrar su vigésimo aniversario. El Gobierno foral, a través de la Dirección General de Desarrollo Rural y la sociedad pública INTIA, presentó este jueves el plan de actuaciones que incluye patrocinio de premios cinematográficos, encuentros sectoriales y campañas en comercios para acercar estos productos a la población.\n\nEntre los hitos principales destaca el respaldo a los Premios Goya de la Academia de Cine, que se entregarán el 6 de febrero en Pamplona. El Gobierno considera esta gala una plataforma relevante para mostrar a nivel nacional e internacional la gastronomía y los alimentos de Navarra. También está prevista una gala de empresas, consejos reguladores y entidades integradas en Reyno Gourmet el 3 de marzo en Baluarte, donde se realizará un encuentro de conexión entre profesionales del sector.\n\nEl consejero de Desarrollo Rural y Medio Ambiente, José Mari Aierdi, subrayó que el aniversario representa una oportunidad para fortalecer la relación entre productores y consumidores. \"Nuestro reto no es solo que la gente sepa que nuestros alimentos son excelentes, sino que los sienta cercanos\", afirmó. La administración foral busca que estos productos dejen de asociarse exclusivamente con ocasiones especiales y se integren en el consumo habitual de las familias navarras.\n\nLa campaña comunicativa del aniversario, con concepto 'Lo gourmet es lo cotidiano', pretende normalizar el consumo de alimentos certificados mostrándolos en situaciones del día a día: en la comida de trabajo, en meriendas, en reuniones familiares informales o en picnics. Según datos del Gobierno foral, el reconocimiento de la marca casi se duplicó entre 2020 y 2022, pasando del 26 % al 49 % de consumidores que declaraban conocerla o usarla.\n\nActualmente, Reyno Gourmet agrupa 2.860 productos certificados de 118 empresas, integrando dieciocho Denominaciones de Origen (DO), Indicaciones Geográficas Protegidas (IGP) y sistemas de producción ecológica, artesanal e integrada. La marca cuenta con una valoración superior al 90 % en Navarra y País Vasco. Beatriz Preciado, responsable de Reyno Gourmet, señaló que el aniversario es ocasión para conectar con nuevas generaciones de consumidores utilizando un lenguaje más accesible y participativo, recordando que cada producto certificado representa empleo, riqueza y compromiso territorial.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-foral-celebra-20-aniversario-reyno-gourmet-reivindicando-productos-son-cotidiano-20261210122744.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/10/reyno-gourmet-celebra-su-20-aniversario-reivindicando-que-en-navarra-los-alimentos-gourmet-son-lo-cotidiano-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/reyno-gourmet-que-agrupa-a-118-empresas-prepara-un-ambicioso-programa-para-su-20-aniversario/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/reyno-gourmet-celebrara-20o-aniversario-reivindicando-navarra-gourmet-cotidiano-845348-84.html"
+    }
+   ]
+  },
+  {
    "id": "3df5d4eaf555",
    "pub": "2026-12-10T15:05Z",
    "titulo": "Navarra apuesta por el sector aeroespacial con 40 millones en 2027",
