@@ -1,0 +1,67 @@
+{
+ "_nota": "Deporte adaptado navarro (web/deporte-adaptado.js). ligas: competiciones con equipos o deportistas navarros. logros: medallas y hitos (cuando = texto libre, el más nuevo arriba). Los partidos van en deporte/partidos.json con dep = adaptado.",
+ "ligas": [
+  {
+   "n": "Liga Norte de baloncesto en silla de ruedas",
+   "quien": "BSR Navarra",
+   "org": "Federación Vasca de Deporte Adaptado",
+   "d": "Liga del norte de España con equipos del País Vasco, Cantabria y Navarra. Temporada 2026-2027 en marcha desde noviembre.",
+   "url": "https://bsrnavarra.com/"
+  },
+  {
+   "n": "Liga Nacional de Goalball · Primera División masculina",
+   "quien": "Goalball Navarra (Club Deportivo para Ciegos de Navarra)",
+   "org": "Federación Española de Deportes para Ciegos",
+   "d": "La liga se juega en concentraciones de fin de semana. En septiembre de 2026 Goalball Navarra debutó también en Europa, en el EGCA Grand Prix de Finlandia.",
+   "url": "https://www.fedc.es/"
+  },
+  {
+   "n": "Boccia · Campeonatos de España por clubes",
+   "quien": "Club Deportivo Aspace",
+   "org": "Federación Española de Deportes de Personas con Parálisis Cerebral",
+   "d": "Competición individual y por clubes en las clases BC1 a BC4.",
+   "url": ""
+  },
+  {
+   "n": "Pádel FEDDI",
+   "quien": "Club Deportivo El Molino",
+   "org": "Federación Española de Deportes para Personas con Discapacidad Intelectual",
+   "d": "Campeonato de España en categorías masculina, femenina y mixta.",
+   "url": ""
+  },
+  {
+   "n": "Juegos Deportivos de Navarra (deporte adaptado)",
+   "quien": "Clubes y centros de Navarra",
+   "org": "Federación Navarra de Deportes Adaptados",
+   "d": "Competición de deporte escolar y de iniciación durante el curso.",
+   "url": "https://deportenavarro.com/federacion/deporte-adaptado"
+  }
+ ],
+ "logros": [
+  {
+   "t": "BSR Navarra gana su primer partido de liga",
+   "d": "43-30 al Bathco BSR Cantabria en la primera jornada de la Liga Norte, en el polideportivo de la UPNA.",
+   "cuando": "22 de noviembre de 2026"
+  },
+  {
+   "t": "Plata en el Campeonato de España de pádel FEDDI",
+   "d": "Iosu Resa y Alejo Zapata, del Club Deportivo El Molino, segundos en la categoría de habilidades (Carbajosa de la Sagrada, Salamanca).",
+   "cuando": "15 de noviembre de 2026"
+  },
+  {
+   "t": "Goalball Navarra, primera vez en Europa",
+   "d": "El equipo del Club Deportivo para Ciegos de Navarra disputa el EGCA Grand Prix de Finlandia: es la primera vez que un equipo navarro de goalball compite fuera de España.",
+   "cuando": "Septiembre de 2026"
+  },
+  {
+   "t": "Un técnico navarro en el Mundial de boccia",
+   "d": "Francisco José Padilla, seleccionado para el World Boccia Championships de Seúl 2026.",
+   "cuando": "2026"
+  },
+  {
+   "t": "Elena Valencia, entre las mejores de España en boccia BC4",
+   "d": "La jugadora del Club Deportivo Aspace cierra la temporada entre las mejores del país en su clase.",
+   "cuando": "Temporada 2026"
+  }
+ ]
+}

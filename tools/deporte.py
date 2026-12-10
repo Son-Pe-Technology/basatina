@@ -239,7 +239,9 @@ for nom, es, traer in FUENTES:
         nuevos = [x for x in viejos if es(x)]
         print("%s: ERROR (%s), se conservan %d" % (nom, e, len(nuevos)), file=sys.stderr)
     P += nuevos
-P = [x for x in P if x.get("f", "") >= desde]
+# 10 dic. 2026: lo apuntado a mano de deporte adaptado, rural y pádel se guarda 60 días (hay pocos partidos)
+desde60 = (HOY - datetime.timedelta(days=60)).isoformat()
+P = [x for x in P if x.get("f", "") >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
 P.sort(key=lambda x: (x.get("f", ""), x.get("h") or "99", x.get("dep", "")))
 json.dump({"partidos": P}, open(PATH, "w"), ensure_ascii=False, indent=1)
 print("Total: %d partidos" % len(P))
