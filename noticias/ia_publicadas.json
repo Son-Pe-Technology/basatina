@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "bfd988ba5b7c",
+   "pub": "2026-12-10T22:56Z",
+   "titulo": "Navarra registra la tercera mayor desigualdad de pensiones entre hombres y mujeres",
+   "texto": "La diferencia en las prestaciones de jubilación entre géneros en Navarra alcanza los 526 euros mensuales, según datos de abril de 2026 presentados hoy por el Observatorio de las Personas Mayores de la Fundación Primero de Mayo, en un acto organizado por CCOO en Pamplona. Los varones perciben una pensión media de 1.971 euros mientras que las mujeres cobran 1.445 euros. Solo Asturias y el País Vasco presentan disparidades superiores en todo el Estado, donde la diferencia promedio es de 361 euros.\n\nEl sindicato atribuye esta desigualdad a las trayectorias laborales más discontinuas de las mujeres durante su vida profesional: mayor frecuencia de desempleo, empleos temporales, jornadas parciales y pausas para conciliación. Los hombres acumulan más años de cotización y mayores posibilidades de promoción, lo que incide directamente en sus pensiones futuras. CCOO subraya que Navarra se posiciona como la cuarta comunidad autónoma con pensiones más elevadas en general, fenómeno que el sindicato relaciona con la potencia industrial de la región y los salarios más altos que genera.\n\nEn la Comunidad Foral hay registrados 136.368 pensionistas que perciben prestaciones contributivas, cifra que incluye jubilación, incapacidad permanente, viudedad y orfandad. De los 104.168 jubilados contabilizados, el gasto total ascendió a 233.479.039,65 euros, siendo la jubilación responsable de 182.529.419,68 euros, el 78,18 % del presupuesto. El desembolso en prestaciones de jubilación ha aumentado casi un 11 % entre 2024 y 2026.\n\nEl sindicato reclama mantener la revalorización de las pensiones según la evolución del IPC, rechazando fórmulas que según su criterio erosionan el poder adquisitivo con el tiempo. CCOO considera que el aumento de población anciana y la jubilación del baby boom constituyen un desafío que requiere incrementar la financiación del sistema, no recortar prestaciones. Insiste en que el modelo de reparto actual distribuye equitativamente el esfuerzo entre generaciones.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/las-mujeres-cobran-en-navarra-pensiones-526-euros-mas-bajas-que-los-hombres-la-tercera-mayor-brecha-del-estado/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/10/brecha-en-la-pensiones-entre-mujeres-y-hombres-526-euros-en-navarra-radio-pamplona/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-mujeres-navarra-cobran-pensiones-526-euros-mas-bajas-hombres-estudio-ccoo-20261210133245.html"
+    }
+   ]
+  },
+  {
    "id": "36701fe2cb36",
    "pub": "2026-12-10T22:41Z",
    "titulo": "Navarra firma el III Convenio de Intervención Social con subidas salariales del 28%",
