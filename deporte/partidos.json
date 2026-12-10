@@ -1,6 +1,20 @@
 {
  "partidos": [
   {
+   "id": "bsrn01",
+   "dep": "adaptado",
+   "comp": "Liga Norte de baloncesto en silla de ruedas",
+   "o": 5,
+   "gen": "x",
+   "loc": "BSR Navarra",
+   "vis": "Bathco BSR Cantabria",
+   "f": "2026-11-22",
+   "h": "11:00",
+   "lugar": "Polideportivo de la UPNA, Pamplona",
+   "url": "https://bsrnavarra.com/",
+   "res": "43-30"
+  },
+  {
    "id": "fnb56103",
    "dep": "balonc",
    "comp": "2ª Autonómica femenina",
