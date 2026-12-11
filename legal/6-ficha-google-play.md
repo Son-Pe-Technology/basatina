@@ -1,4 +1,4 @@
-# Ficha de Google Play (descripción completa) — 22 nov. 2026
+# Ficha de Google Play — 11 dic. 2026 (según el plan de comunicación)
 
 Pegar tal cual en Play Console → Aumentar usuarios → Fichas de Play Store → Ficha predeterminada → Descripción completa.
 Google rechazó la app el 20 nov. 2026 por «afirmaciones engañosas: no se han proporcionado suficientes fuentes» y el 22 nov. 2026 por «enlace de fuente roto o inaccesible».
@@ -6,28 +6,32 @@ Google rechazó la app el 20 nov. 2026 por «afirmaciones engañosas: no se han 
 **Regla:** cada vez que una pantalla use datos de un organismo público nuevo, hay que añadirlo AQUÍ y en Play Console
 (y en `FUENTES`/`SRC_TAB` de `web/oficial.js`). Máximo 4.000 caracteres.
 
+**Nombre de la aplicación (máx. 30):** BasatiNA: Navarra al día
+**Descripción breve (máx. 80):** Ríos, tiempo, carreteras, noticias y rutas de Navarra. También en euskera.
+**Capturas (docs/play):** 1-inicio, 2-rios, 3-carreteras, 4-rutas, 5-tiempo, 9-localidades, 7-reyno, 8-noticias (en ese orden). 6-satelite queda de reserva.
+**Ojo:** no usar «Noticias de Navarra» como frase: se confunde con el Diario de Noticias de Navarra.
+
 ---
+
+Toda Navarra en una app: el tiempo, los ríos, las carreteras, las noticias y las rutas, en castellano, euskera, inglés y francés. Hecha en Navarra por dos personas, sin publicidad.
 
 ℹ️ BasatiNA es un proyecto independiente de Son&Pe Technology Systems. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET, a la DGT, al Ministerio del Interior ni a ningún otro organismo público. Es un proyecto privado y sin ánimo de lucro. Para avisos y decisiones importantes, consulta siempre la fuente oficial. En una emergencia, llama al 112.
 
-BasatiNA · Navarra en tu bolsillo
-
-Ríos, tiempo, naturaleza, pueblos, rutas y vida diaria de Navarra en una sola app.
-
-• Ríos: caudal y nivel de ríos y embalses, con avisos en el móvil.
-• El tiempo: previsión, radar, lluvia, viento, nieve y aludes.
-• NA a Pie: rutas con distancia, desnivel, perfil y GPX.
-• Vida silvestre: flora, fauna, flores y espacios protegidos.
-• Localidades, comarcas, patrimonio y agenda cultural.
-• Carreteras, cámaras, puertos y precios de carburantes.
-• Terremotos en Navarra y alrededores.
-• Empleo: enlaces a las ofertas abiertas.
-• Personas desaparecidas: enlaces a las alertas oficiales y avisos al momento.
-• Dato del día, personaje de la semana, deporte navarro y juegos.
-• Cuadrilla BasatiNA: alertas ciudadanas moderadas cada día.
+QUÉ TIENES EN BASATINA
+• El tiempo en Navarra, pueblo a pueblo: previsión hora a hora, radar de lluvia, viento, nieve y aludes, en Pamplona / Iruña y en los 272 municipios.
+• Ríos: caudal y nivel del Arga, el Ebro, el Aragón, el Bidasoa y el resto de ríos y embalses, con avisos en el móvil cuando suben.
+• Carreteras: incidencias, cámaras de tráfico, nieve y hielo, y precios de las gasolineras.
+• Lo que pasa en Navarra cada día: noticias propias y titulares de los medios navarros.
+• Escapadas: rutas de monte y senderismo con GPS, distancia, desnivel, perfil y descarga GPX.
+• Naturaleza: flora, fauna, setas, espacios protegidos, caza y pesca.
+• Pueblos, comarcas, patrimonio, agenda cultural y fiestas.
+• Historia de un Reyno: la historia de Navarra contada tomo a tomo.
+• Modo Aitona eta Amonak: letra grande y pantalla sencilla para las personas mayores.
+• Terremotos, empleo, alertas de personas desaparecidas, deporte navarro y juegos.
+• Cuadrilla BasatiNA: alertas ciudadanas revisadas cada día.
 
 FUENTES OFICIALES DE LOS DATOS PÚBLICOS (lista completa)
-La app enlaza estas fuentes en cada pantalla y en «🏛️ Fuentes oficiales»:
+La app enlaza estas fuentes en cada pantalla y en «Fuentes oficiales»:
 1. Confederación Hidrográfica del Ebro y su sistema SAIH Ebro – caudal y nivel de ríos y embalses, avisos y crecidas: https://www.chebro.es
 2. AEMET – avisos, datos, aludes y montaña: https://www.aemet.es
 3. Gobierno de Navarra – información general, carreteras, SOS Navarra 112 y Salud: https://www.navarra.es
@@ -54,6 +58,8 @@ La app enlaza estas fuentes en cada pantalla y en «🏛️ Fuentes oficiales»:
 
 OTRAS FUENTES (no oficiales)
 Open-Meteo, OpenStreetMap, EMSC, RainViewer, Wikipedia, Wikidata y Wikimedia Commons, GBIF, Pl@ntNet, TomTom y titulares con enlace a medios navarros (Diario de Navarra, Europa Press, Cadena SER, COPE, Pamplona Actual, Navarra Capital y Ayuntamiento de Pamplona).
+
+¿Tienes iPhone? Usa BasatiNA desde la web: https://basatina.es
 
 Contacto: participa@basatina.es · Web: https://basatina.es
 Creado por Son&Pe Technology Systems.
