@@ -1,6 +1,75 @@
 {
  "items": [
   {
+   "id": "795a2009a085",
+   "pub": "2026-12-11T13:05Z",
+   "titulo": "La Plaza del Castillo abre su Feria de Navidad con 36 puestos de artesanía navarra",
+   "texto": "Este viernes a las 18 horas inaugura en la Plaza del Castillo de Pamplona la Feria de Navidad, que se mantendrá abierta hasta el 6 de enero. El mercado cuenta con 36 casetas de madera donde artesanos navarros venden alimentos, textiles, joyería y productos de comercio responsable.\n\nEl horario será de 10:30 a 14 horas y de 17 a 20:30 horas. Permanecerá cerrado el 25 de diciembre y el 1 de enero; el día de Reyes solo funcionará por la mañana. La Asociación de Elaboradores de Alimentos Artesanos de Navarra coordina el evento, que reúne a 20 empresas procedentes de zonas rurales, además de otros vendedores.\n\nLa oferta gastronómica comprende embutidos, quesos, mermeladas, miel, conservas y dulces, junto a una churrería artesanal con zona de degustación. Asimismo, hay puestos de ropa, complementos, bisutería y orfebrería. Todos los artículos cuentan con sello oficial de producto artesano o poseen certificación de calidad. El Ayuntamiento ha destinado dos casetas a proyectos sociales: SETEM Navarra-Nafarroa las utiliza para impulsar el comercio justo, mientras que la otra acoge a varias organizaciones no gubernamentales.\n\nLa programación complementaria incluye espacio infantil, juegos, talleres, encuentros con Olentzero y sorteos. El recinto está diseñado como un pequeño pueblo para crear un ambiente festivo durante estas semanas previas al Año Nuevo.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/feria-navidad-vuelve-plaza-castillo-pamplona-son-horarios-fechas-845502-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-plaza-del-castillo-estrena-este-viernes-la-tradicional-feria-de-navidad-con-36-puestos-y-producto-navarro/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-feria-de-navidad-de-la-plaza-del-castillo-se-inaugura-este-viernes-con-36"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "74aa0d32405b",
+   "pub": "2026-12-11T13:05Z",
+   "titulo": "Pamplona regala un año de Biziki a 3.159 antiguos usuarios de bicicleta",
+   "texto": "El Ayuntamiento de Pamplona ha anunciado este viernes que entregará de forma gratuita abonos anuales en Biziki, la nueva plataforma de bicicletas eléctricas, a quienes tenían suscripción activa en el servicio anterior. Los beneficiados serán 3.159 personas, como compensación por los daños que sufrieron cuando la gestora anterior cesó la actividad hace diez meses.\n\nLa inversión municipal para esta medida asciende a 110.565 euros, calculada a razón de 35 euros por persona. Muchos de estos usuarios habían contratado o renovado sus abonos en las promociones que se lanzaron a finales de 2025, justo antes de que Ride On dejara de prestar el servicio en febrero de 2026 sin previo aviso.\n\nEl Ayuntamiento había impulsado dos campañas de descuentos en noviembre de 2025. Una, bautizada como «Gracias», ofrecía seis meses sin coste a quienes ya contaban con un abono anual, como reconocimiento por mantener la fidelidad a pesar de los problemas que ya mostraba entonces el sistema. La otra, «Batuz», buscaba captar nuevos usuarios con 500 abonos con descuento del 50 % y bonus de cinco euros para usar. Esta segunda contó con apoyo económico del Ministerio de Transportes y Movilidad Sostenible.\n\nA partir de febrero próximo, los afectados recibirán un mensaje de correo con instrucciones para activar sus nuevos derechos. El Consistorio ha garantizado que el trámite será accesible y directo, para que puedan empezar a usarlo cuando Biziki comience a funcionar.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-ayuntamiento-compensara-con-un-abono-anual-gratis-en-biziki-a-las-3159-personas-abonadas-del-anterior-servicio-de/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-compensara-abono-anual-gratis-biziki-3159-personas-abonadas-anterior-servicio-20261211121505.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/abonados-anterior-servicio-alquiler-bicicletas-electricas-tendran-ano-gratis-biziki-845490-16.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/11/abono-anual-gratis-para-las-mas-de-3000-personas-abonadas-en-el-anterior-servicio-de-alquiler-de-bicicletas-de-pamplona-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "6e75b931224a",
+   "pub": "2026-12-11T13:05Z",
+   "titulo": "IRUHBI cierra tras invertir 3,6 millones en impulsar la pelota vasca",
+   "texto": "El proyecto transfronterizo IRUHBI ha finalizado este viernes después de tres años dedicados a promover la pelota vasca desde una perspectiva cultural y turística. La iniciativa, que comenzó en enero de 2024, ha movilizado una inversión total de 3.602.895,50 euros, de los que la Unión Europea ha financiado el 65% a través de fondos FEDER del programa POCTEFA 2021-2027. El Ayuntamiento de Pamplona ha recibido 624.000 euros de esos fondos europeos para ejecutar su parte del proyecto.\n\nLa iniciativa ha reunido a seis socios: los ayuntamientos de Pamplona, Biarritz y Huarte, la Federación Navarra de Pelota Vasca, Biarritz Athletic Club e Iparralde Pilota Batzordea. IRUHBI se ha estructurado en torno a tres ejes: crear una red de cooperación transfronteriza, revitalizar la pelota mediante la recuperación de instalaciones clave, y desarrollar productos turísticos conectados con este deporte histórico.\n\nDesde Pamplona se han impulsado múltiples acciones: visitas temáticas sobre la historia de la pelota, competiciones en los frontones de Labrit y la Mañueta, presentación de un futuro espacio de interpretación dedicado a la disciplina, y la organización del Congreso de la Pelota Vasca en noviembre. También se pusieron en marcha los «Jueves del Labrit» con jornadas de remonte que finalizarán el 20 de diciembre, y se puso en marcha un concurso gastronómico que unía pinchos con este deporte.\n\nLa jornada de clausura, celebrada en Civivox Pompelo, ha contado con la participación de representantes municipales. Durante el evento, los socios han compartido los logros conseguidos en sus respectivos territorios, y se han presentado iniciativas complementarias como el proyecto Kiski para recuperar patrimonio inmaterial y Artisaubidea enfocado en la artesanía tradicional. Como colofón final, se ha reabierto el frontón Euskal Jai Berri en Huarte, una infraestructura restaurada gracias a esta cooperación transfronteriza.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-proyecto-iruhbi-para-impulsar-la-pelota-vasca-se-cierra-tras-invertir-36-millones-en-tres-anos/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-transfronterizo-iruhbi-cierra-tres-anos-de-trabajos-para-el-fomento"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "8b5933ca9bec",
    "pub": "2026-12-11T12:58Z",
    "titulo": "Investigado por almacenar residuos ilegales y reparar palés sin permiso en la Barranca",
@@ -1439,5 +1508,5 @@
    ]
   }
  ],
- "t": "2026-12-11T05:05Z"
+ "t": "2026-12-11T13:05Z"
 }
