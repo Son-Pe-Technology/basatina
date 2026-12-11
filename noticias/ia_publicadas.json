@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "7607a806513c",
+   "pub": "2026-12-11T05:05Z",
+   "titulo": "Osasuna prepara su visita al Bernabéu con sesiones en Tajonar",
+   "texto": "El equipo de Jagoba Arrasate completó este jueves su segundo entrenamiento de la semana en Tajonar, pensando en el partido contra el Real Madrid en el Santiago Bernabéu el domingo 13 de diciembre a las 21:00.\n\nDurante la sesión matinal con acceso para aficionados, los jugadores trabajaron aspectos técnicos, realizaron rondos y ejercicios de juego. En cuanto a las lesiones, Moi Gómez realizó trabajo diferenciado respecto al grupo, mientras que Aitor Fernández y Abel Bretones continuaron su recuperación.\n\nEl club ha programado otro entrenamiento este viernes, que comenzará a las 10:30 en Tajonar, nuevamente abierto a los seguidores. El sábado llegará el último ensayo previo a la salida hacia Madrid, en esta ocasión a puerta cerrada.\n\nMás allá de lo deportivo, según el Diario de Navarra, la afición rojilla presenta 113 expedientes con ocho propuestas de demandas hacia el club. El mismo medio informa de que Osasuna sigue de cerca la evolución de Anai Morales.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/113-expedientes-ocho-propuestas-demandas-aficion-osasuna-845437-32.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/osasuna-sigue-cerca-recuperacion-anai-morales-845439-32.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-completa-su-segunda-sesion-de-entrenamiento-para-preparar-el-duelo-en-el-bernabeu/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "bfd988ba5b7c",
    "pub": "2026-12-10T22:56Z",
    "titulo": "Navarra registra la tercera mayor desigualdad de pensiones entre hombres y mujeres",
@@ -1394,5 +1417,5 @@
    ]
   }
  ],
- "t": "2026-12-10T17:20Z"
+ "t": "2026-12-11T05:05Z"
 }
