@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "9bacab30caa6",
+   "pub": "2026-12-11T13:22Z",
+   "titulo": "Pamplona abre su ciclo navideño con 17 conciertos en iglesias y espacios públicos",
+   "texto": "El Ayuntamiento de Pamplona inaugura este sábado a las 20 horas su programación de conciertos navideños con la actuación del coro Alaikapela en la iglesia de Santo Domingo. Hasta el 30 de diciembre habrá diecisiete conciertos repartidos en ocho templos, dos centros Civivox y el auditorio Baluarte, todos ellos a la misma hora.\n\nLa mayoría de actuaciones tendrán acceso gratuito: todas las que se celebren en iglesias y en la red Civivox no cobrarán entrada. Solo el concierto de la Sinfonietta de Pamplona en Baluarte, el 23 de diciembre, requiere adquirir entrada por 15 euros. Pueden comprarse en la web de Baluarte o en sus dependencias.\n\nTras Alaikapela, seguirán el Trío Arga en San Lorenzo (13 de diciembre), el Coro Voces Graves en Nuestra Señora del Carmen (14), el Dúo Illargimun en San Saturnino (16) y el coro de hombres Gizonok en San Miguel (17). La Coral Liguori cantará en San Ignacio el 18, y la Coral San Fermín en San Antonio el 21. Los centros Civivox acogerán a The Spolem Girls y al Quorum Concerto en Pompelo, mientras que en Iturrama pasarán Blue Vibes, el Conservatorio Superior de Música de Navarra y la Coral de Cámara navarra en distintas fechas.\n\nEn la última semana de diciembre, Voces Ahotsak Gaztelu actuará en Nuestra Señora del Carmen (27), el Cuarteto Nexus en la Milagrosa (28), In tempore en Santo Domingo (29) y el Ensemble Vivalma cerrará el ciclo en San Saturnino (30). La propuesta de Baluarte incluye un paseo por el universo, el cine y el sonido sinfónico, con acompañamiento visual.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/son-conciertos-ciclo-navideno-programado-ayuntamiento-pamplona-dias-horas-protagonistas-845509-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/el-gospel-de-alaikapela-abre-este-sabado-en-pamplona-un-ciclo-con-17-conciertos-navidenos/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-coro-gospel-alaikapela-abre-este-sabado-en-la-iglesia-de-santo-domingo-los"
+    }
+   ]
+  },
+  {
    "id": "4c93877f0cae",
    "pub": "2026-12-11T13:17Z",
    "titulo": "Pamplona reparte 25.000 calendarios con el río Arga el 17 de diciembre",
