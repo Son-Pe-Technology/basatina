@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "id": "9b97f9c5e993",
+   "pub": "2026-12-11T17:05Z",
+   "titulo": "El servicio 012 cumple 25 años con más de 5,2 millones de llamadas",
+   "texto": "El teléfono 012 del Gobierno de Navarra ha alcanzado un cuarto de siglo de funcionamiento desde noviembre de 2001. En este tiempo, ha recibido 5.230.175 llamadas, lo que supone una media superior a 200.000 anuales. El servicio se ha convertido en un canal fundamental para que la ciudadanía acceda a trámites administrativos sin necesidad de desplazarse físicamente a las oficinas.\n\nEl vicepresidente Javier Remírez visitó las instalaciones para conmemorar el aniversario y subrayó cómo el 012 permite solicitar citas, apuntarse a actividades o resolver dudas sobre gestiones sin moverse de casa. Entre noviembre de 2001 y octubre de 2026, el servicio ha procesado 918.179 inscripciones en cursos y actividades, 366.541 trámites municipales vinculados al padrón, catastro e impuestos, y 259.782 citas previas. También ha vendido 61.391 entradas y registrado 15.628 reclamaciones, sugerencias y avisos.\n\nMás allá de las llamadas entrantes, el 012 ha generado 3,8 millones de contactos salientes mediante distintos canales: 3,5 millones fueron mensajes de texto, acompañados de 120.000 correos y 115.000 llamadas. Más de 24.000 personas completaron encuestas valorando los servicios recibidos. La cobertura se ha ampliado significativamente: pasó de colaborar con 12 ayuntamientos que representaban 76.508 habitantes en 2001 a trabajar con 46 consistorios que agrupan ahora 215.776 vecinos.\n\nLa plataforma ha incorporado herramientas de automatización para consultas frecuentes sobre padrón, catastro y reserva de citas. Durante 2025 y hasta octubre de 2026, estas consultas automatizadas registraron cerca de 5.800 interacciones, mientras que la función de chat recibió en torno a 1.400 contactos en ese mismo lapso. El servicio pasó a depender de Nasertic desde agosto de 2024, tras ser gestionado anteriormente por Animsa y Tracasa.\n\nLa Oficina Móvil de Atención Ciudadana, impulsada desde el Gobierno foral, recibió el premio Innovation in Politics Award 2026 en la categoría de Democracia. Un jurado internacional de más de 1.000 personas reconoció este modelo como iniciativa destacada entre más de 300 candidaturas de 35 países. El proyecto acerca la Administración a municipios rurales y favorece el acceso igualitario a los servicios públicos.\n\nEl Ejecutivo prevé invertir alrededor de un millón de euros durante los próximos cinco años en reforzar y mejorar la plataforma multicanal. Remírez explicó que el objetivo es permitir que cada persona contacte con la Administración por el medio que prefiera, manteniendo la importancia de la atención telefónica junto a las nuevas opciones digitales.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-telefono-012-suma-mas-de-52-millones-de-llamadas-en-25-anos-de-atencion-a-la-ciudadania-navarra/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/012-celebra-25-anos-atencion-ciudadana-5-2-millones-llamadas-atendidas-845504-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-servicio-atencion-ciudadana-012-cumple-25-anos-mas-52-millones-llamadas-recibidas-20261211125108.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/11/el-servicio-de-atencion-ciudadana-012-cumple-25-anos-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "7fea4e473a7d",
+   "pub": "2026-12-11T17:05Z",
+   "titulo": "Sancionado por celebrar una fiesta ruidosa en un piso de Iturrama",
+   "texto": "La Policía Municipal de Pamplona propuso una sanción a un joven tras negarse a interrumpir una celebración en su domicilio de Iturrama en la madrugada de este jueves. Vecinos alertaron a los agentes pasadas las 00:15 horas debido al ruido excesivo que emanaba de la vivienda.\n\nAl llegar al lugar, los policías percibieron desde la calle gritos, voces de personas cantando y sonido a alto nivel. Cuando accedieron al rellano, el estruendo era aún más perceptible. Tras varios intentos de llamada al timbre y golpes en la puerta sin respuesta inmediata, el propietario abrió finalmente.\n\nLos agentes le solicitaron que pusiera término a la fiesta. Según la Policía Municipal, el joven respondió que no estaba dispuesto a hacerlo ni a abandonar el piso. Únicamente se comprometió a reducir la intensidad sonora. Ante esta respuesta, los policías decidieron formular la propuesta de sanción.\n\nLa conducta podría constituir una infracción de la normativa municipal sobre civismo y protección del descanso. Corresponderá al Ayuntamiento de Pamplona determinar el importe de la multa en función de cómo califique los hechos.\n\nEsta intervención se enmarca en una noche de intenso trabajo de la Policía Municipal, que registró 20 denuncias adicionales y realizó la detención de un hombre como presunto responsable de quebrantamiento de orden de alejamiento. En controles de tráfico, se practicaron 474 pruebas de alcoholemia con apenas un resultado positivo.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-iturrama/multazo-para-un-joven-que-se-nego-a-parar-una-fiesta-en-un-piso-de-iturrama-tras-acudir-la-policia-municipal/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/multado-joven-21-anos-iturrama-negarse-finalizar-fiesta-piso-845481-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "5d7fe12ed634",
+   "pub": "2026-12-11T17:05Z",
+   "titulo": "Pamplona reduce la interinidad municipal al 17,4% en 2026",
+   "texto": "El Ayuntamiento de Pamplona ha reducido significativamente la tasa de personal temporal: pasó del 21% en 2025 al 17,4% a cierre de 2026. Este progreso forma parte de un cambio más amplio que comenzó en 2021, cuando el Estado impulsó medidas para estabilizar las plantillas públicas; hace cinco años, el consistorio tenía una interinidad del 40%.\n\nActualmente, el municipio cuenta con 1.511 puestos de trabajo ocupados en su estructura. De estos, 1.248 están cubiertos por funcionarios o empleados con vínculos laborales permanentes, mientras que 263 corresponden a trabajadores temporales. La plantilla total aprobada para 2027 suma 1.659 plazas distribuidas en 340 categorías diferentes: 1.350 con carácter funcionarial, 265 de trabajadores en régimen laboral y 44 puestos de personal eventual de designación directa.\n\nLas dos áreas más grandes del consistorio son Seguridad y Convivencia Ciudadana y Acción Social. La Policía Municipal tiene 464 efectivos, a los que hay que sumar 40 personas más en otras funciones de seguridad. El Área de Acción Social, que engloba el servicio de atención domiciliaria, suma 398 trabajadores. Les siguen Conservación Urbana con 195 y Educación con 155.\n\nPara el próximo ejercicio, la Junta de Gobierno Local ha aprobado una plantilla revisada que incluye cambios en varias áreas. Se crearán nuevas plazas, entre ellas una docencia de canto moderno en la Escuela de Música a media jornada, así como puestos de limpieza dedicados a aseos automáticos. Además, se reconvertirán algunas posiciones: una vacante administrativa pasará a técnico de Recursos Humanos para mejorar la evaluación del desempeño, y otra de especialista en Derecho se redenominará técnico jurídico.\n\nEn materia salarial, se completará el incremento escalonado del complemento para trabajadoras familiares, llegando al 22,9%. Los responsables de centros de Bienestar Social verán ajustados sus complementos al 26,73%, y el personal de referencia en servicios especializados recibirá un complemento semestral del 5%. En la Policía Municipal habrá reorganización de funciones y equiparación progresiva de complementos en seguridad vial, sustitución de siete plazas de Proximidad por puestos de Grupos de Prevención, y creación de tres nuevas plazas administrativas. El proyecto deberá ser ratificado en el Pleno municipal.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-interinidad-en-el-ayuntamiento-de-pamplona-baja-al-174-casi-cuatro-puntos-menos-en-un-ano/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-interinidad-en-la-plantilla-organica-del-ayuntamiento-desciende-cerca-de"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "14f85d67c481",
    "pub": "2026-12-11T15:05Z",
    "titulo": "Cierre de la N-121-A entre Ventas de Arraitz y Almandoz por obras",
@@ -1659,5 +1724,5 @@
    ]
   }
  ],
- "t": "2026-12-11T15:05Z"
+ "t": "2026-12-11T17:05Z"
 }
