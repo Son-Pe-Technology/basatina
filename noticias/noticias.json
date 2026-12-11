@@ -1,5 +1,5 @@
 {
-"t": "2026-12-11T06:50Z",
+"t": "2026-12-11T07:20Z",
 "items": [
 {
 "t": "Lenguaje incorrecto en televisión",
@@ -37,13 +37,6 @@
 "c": "Sucesos"
 },
 {
-"t": "113 expedientes, ocho propuestas: las demandas de la afición de Osasuna",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/113-expedientes-ocho-propuestas-demandas-aficion-osasuna-845437-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-11T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Osasuna sigue de cerca la recuperación de Anai Morales",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/osasuna-sigue-cerca-recuperacion-anai-morales-845439-32.html",
 "f": "Diario de Navarra",
@@ -60,6 +53,13 @@
 {
 "t": "La voz de las mujeres de la India, en Villava: \"La educación lo cambia todo\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/voz-mujeres-india-villava-educacion-cambia-845396-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El Alde Zaharreko Kluba o la familia del Casco Viejo de Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/11/alde-zaharreko-kluba-familia-casco-viejo-pamplona-845430-37.html",
 "f": "Diario de Navarra",
 "d": "2026-12-11T04:00Z",
 "c": "Navarra"
@@ -107,11 +107,11 @@
 "c": "Navarra"
 },
 {
-"t": "El Alde Zaharreko Kluba o la familia del Casco Viejo de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/11/alde-zaharreko-kluba-familia-casco-viejo-pamplona-845430-37.html",
+"t": "113 expedientes, ocho propuestas: las demandas de la afición de Osasuna",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/113-expedientes-ocho-propuestas-demandas-aficion-osasuna-845437-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-11T04:00Z",
-"c": "Navarra"
+"c": "Deportes"
 },
 {
 "t": "Navarra y otras 50 ciudades recogen en Bruselas el título de 'Deportivas'",
