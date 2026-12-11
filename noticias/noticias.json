@@ -1,6 +1,69 @@
 {
-"t": "2026-12-11T11:50Z",
+"t": "2026-12-11T12:20Z",
 "items": [
+{
+"t": "El Aldeano Delicatessen renace en Tudela con una apuesta por el producto artesano y de proximidad",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/aldeano-delicatessen-renace-tudela-apuesta-producto-artesano-proximidad-20261211_3492268.html",
+"f": "COPE",
+"d": "2026-12-11T12:14Z",
+"c": "Navarra"
+},
+{
+"t": "Miguel Medrano: \"Algunos llaman al 012 cuando en realidad necesitan el 112\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/miguel-medrano-llaman-012-realidad-necesitan-112-845508-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T12:12Z",
+"c": "Navarra"
+},
+{
+"t": "Ainara Echeverría (atención ciudadana 012): \"Muchas veces somos el teléfono de la esperanza\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/ainara-echeverria-atencion-ciudadana-012-muchas-veces-telefono-esperanza-845506-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T12:12Z",
+"c": "Navarra"
+},
+{
+"t": "El campo navarro se une para afrontar sus grandes retos: \"Cada explotación que sigue funcionando significa una actividad económica, empleo y familias que pueden seguir viviendo de nuestros pueblos\"",
+"u": "https://www.cope.es/emisoras/navarra/noticias/campo-navarro-une-afrontar-grandes-retos-explotacion-sigue-funcionando-significa-actividad-economica-empleo-familias-seguir-viviendo-pueblos-20261211_3492261.html",
+"f": "COPE",
+"d": "2026-12-11T12:11Z",
+"c": "Economía"
+},
+{
+"t": "Estella-Lizarra obtiene el prestigioso reconocimiento Best Tourism Villages 2026 que concede Naciones Unidas",
+"u": "https://cadenaser.com/navarra/2026/12/11/estella-lizarra-obtiene-el-prestigioso-reconocimiento-best-tourism-villages-2026-que-concede-naciones-unidas-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-11T12:05Z",
+"c": "Navarra"
+},
+{
+"t": "El 012 celebra 25 años de atención ciudadana con más de 5,2 millones de llamadas atendidas",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/012-celebra-25-anos-atencion-ciudadana-5-2-millones-llamadas-atendidas-845504-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T11:58Z",
+"c": "Economía"
+},
+{
+"t": "El coronel César Mazás toma el mando del Regimiento de Infantería América 66",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/coronel-cesar-mazas-toma-mando-regimiento-infanteria-america-66-845503-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T11:52Z",
+"c": "Navarra"
+},
+{
+"t": "El servicio de atención ciudadana 012 cumple 25 años con más de 5,2 millones de llamadas recibidas",
+"u": "https://www.europapress.es/navarra/noticia-servicio-atencion-ciudadana-012-cumple-25-anos-mas-52-millones-llamadas-recibidas-20261211125108.html",
+"f": "Europa Press",
+"d": "2026-12-11T11:51Z",
+"c": "Economía"
+},
+{
+"t": "Suakai y los Gigantes de Pamplona se unen en un espectáculo 360 para luchar contra la apatía con música",
+"u": "https://www.cope.es/emisoras/navarra/noticias/suakai-gigantes-pamplona-unen-espectaculo-360-luchar-apatia-musica-20261211_3481859.html",
+"f": "COPE",
+"d": "2026-12-11T11:49Z",
+"c": "Cultura"
+},
 {
 "t": "El río Arga ilumina el calendario de Pamplona que se distribuirá el 17 de diciembre",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-rio-arga-protagoniza-el-calendario-municipal-de-pamplona-que-se-repartira-el-jueves-17-de-diciembre/",
@@ -135,20 +198,6 @@
 "c": "Navarra"
 },
 {
-"t": "Estella-Lizarra obtiene el prestigioso reconocimiento Best Tourism Villages 2026 que concede Naciones Unidas",
-"u": "https://cadenaser.com/navarra/2026/12/11/estella-lizarra-obtiene-el-prestigioso-reconocimiento-best-tourism-villages-2026-que-concede-naciones-unidas-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-11T11:10Z",
-"c": "Navarra"
-},
-{
-"t": "La interinidad en la plantilla orgánica del Ayuntamiento de Pamplona desciende cerca de cuatro puntos en un año",
-"u": "https://www.europapress.es/navarra/noticia-interinidad-plantilla-organica-ayuntamiento-pamplona-desciende-cerca-cuatro-puntos-ano-20261211120754.html",
-"f": "Europa Press",
-"d": "2026-12-11T11:07Z",
-"c": "Navarra"
-},
-{
 "t": "Los abonados del anterior servicio de alquiler de bicicletas eléctricas tendrán un año gratis en Biziki",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/abonados-anterior-servicio-alquiler-bicicletas-electricas-tendran-ano-gratis-biziki-845490-16.html",
 "f": "Diario de Navarra",
@@ -273,6 +322,13 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-11T09:36Z",
 "c": "Economía"
+},
+{
+"t": "El Ayuntamiento de Pamplona mejora la señalética de la Casa Consistorial para facilitar el acceso a las personas con movilidad reducida a las sesiones plenarias",
+"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-mejora-la-senaletica-de-la-casa-consistorial-para",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:32Z",
+"c": "Navarra"
 },
 {
 "t": "Muere a los 81 años el cantautor estadounidense Don McLean, compositor de 'American Pie'",
@@ -408,13 +464,6 @@
 "c": "Economía"
 },
 {
-"t": "Osasuna sigue de cerca la recuperación de Anai Morales",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/osasuna-sigue-cerca-recuperacion-anai-morales-845439-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-11T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "El Alde Zaharreko Kluba o la familia del Casco Viejo de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/11/alde-zaharreko-kluba-familia-casco-viejo-pamplona-845430-37.html",
 "f": "Diario de Navarra",
@@ -422,15 +471,15 @@
 "c": "Navarra"
 },
 {
-"t": "La ruta con vistas espectaculares a las Bardenas que sugiere para invierno la revista Conocer Navarra",
-"u": "https://www.diariodenavarra.es/noticias/vivir/turismo/conocer-navarra/2026/12/11/ruta-vistas-espectaculares-bardenas-sugiere-invierno-revista-conocer-navarra-845364-112.html",
+"t": "Doce meses para enamorarse de Navarra: este domingo, gratis con el periódico, el calendario de 2027",
+"u": "https://www.diariodenavarra.es/noticias/vivir/turismo/conocer-navarra/2026/12/11/doce-meses-enamorarse-navarra-845414-112.html",
 "f": "Diario de Navarra",
 "d": "2026-12-11T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Doce meses para enamorarse de Navarra: este domingo, gratis con el periódico, el calendario de 2027",
-"u": "https://www.diariodenavarra.es/noticias/vivir/turismo/conocer-navarra/2026/12/11/doce-meses-enamorarse-navarra-845414-112.html",
+"t": "La ruta con vistas espectaculares a las Bardenas que sugiere para invierno la revista Conocer Navarra",
+"u": "https://www.diariodenavarra.es/noticias/vivir/turismo/conocer-navarra/2026/12/11/ruta-vistas-espectaculares-bardenas-sugiere-invierno-revista-conocer-navarra-845364-112.html",
 "f": "Diario de Navarra",
 "d": "2026-12-11T04:00Z",
 "c": "Navarra"
@@ -448,13 +497,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-11T04:00Z",
 "c": "Navarra"
-},
-{
-"t": "El Gobierno destinará a políticas de euskera 15,57 millones de euros en 2027",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/gobierno-destinara-politicas-euskera-15-57-millones-euros-2027-845431-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-11T04:00Z",
-"c": "Economía"
 },
 {
 "t": "Denuncia un intento de robo en un kiosco de la ONCE de la Plaza del Castillo a las 17 horas",
@@ -730,17 +772,17 @@
 "c": "Navarra"
 },
 {
-"t": "Quince mujeres y dos hombres han recibido durante dos meses formación cualificada para atender a personas con demencia en sus domicilios",
-"u": "https://www.pamplona.es/actualidad/noticias/quince-mujeres-y-dos-hombres-han-recibido-durante-dos-meses-formacion",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-10T10:12Z",
-"c": "Navarra"
-},
-{
 "t": "El Ayuntamiento de Pamplona abre un proceso participativo sobre el futuro de la parcela del paseo de Anelier destinada a vivienda y plaza pública",
 "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-abre-un-proceso-participativo-sobre-el-futuro-de-la",
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-10T10:04Z",
+"c": "Economía"
+},
+{
+"t": "El proyecto de presupuesto de Escuelas Infantiles para el año que viene asciende a 14,9 millones de euros, un 15% más que el aprobado para este 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-de-presupuesto-de-escuelas-infantiles-para-el-ano-que-viene",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-10T09:52Z",
 "c": "Economía"
 },
 {
@@ -749,13 +791,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-10T09:34Z",
 "c": "Navarra"
-},
-{
-"t": "El cuarto acuerdo presupuestario de la legislatura garantiza 299,6 millones para avanzar en una Pamplona-Iruña más “innovadora, próspera, social, plural y solidaria”",
-"u": "https://www.pamplona.es/actualidad/noticias/el-cuarto-acuerdo-presupuestario-de-la-legislatura-garantiza-2996-millones-para",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-10T09:23Z",
-"c": "Economía"
 },
 {
 "t": "Un pueblo de Navarra, entre los 10 mejores elegidos por National Geographic para pasar la Navidad",
@@ -882,27 +917,6 @@
 "f": "COPE",
 "d": "2026-12-09T12:42Z",
 "c": "Sucesos"
-},
-{
-"t": "Gloria Verdoy desnuda la imperfección humana que se esconde tras las vidas perfectas en 'Parque Alto 44'",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/gloria-verdoy-desnuda-imperfeccion-humana-esconde-vidas-perfectas-parque-alto-44-20261209_3490346.html",
-"f": "COPE",
-"d": "2026-12-09T12:17Z",
-"c": "Navarra"
-},
-{
-"t": "La Cabalgata de Pamplona, a punto para celebrar su centenario",
-"u": "https://cadenaser.com/navarra/2026/12/09/la-cabalgata-de-pamplona-a-punto-para-celebrar-su-centenario-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-09T12:02Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra reivindica la contribución de personas migrantes frente a los discursos \"utilitaristas\"",
-"u": "https://cadenaser.com/navarra/2026/12/09/navarra-reivindica-la-contribucion-de-personas-migrantes-frente-a-los-discursos-utilitaristas-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-09T11:54Z",
-"c": "Navarra"
 }
 ]
 }
