@@ -1,6 +1,13 @@
 {
-"t": "2026-12-11T22:50Z",
+"t": "2026-12-11T23:20Z",
 "items": [
+{
+"t": "Altuna reina en Amorebieta",
+"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/12/altuna-reina-amorebieta-845590-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-11T23:00Z",
+"c": "Navarra"
+},
 {
 "t": "Fotos de la reinauguración del Euskal Jai Berri",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/pelota/2026/12/11/fotos-reinauguracion-euskal-jai-berri.html",
@@ -310,6 +317,13 @@
 "c": "Navarra"
 },
 {
+"t": "La Casa de las Mujeres celebra su séptimo aniversario como espacio de encuentro y formación renovando su convenio de gestión hasta 2030",
+"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-las-mujeres-celebra-su-septimo-aniversario-como-espacio-de-encuentro",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T13:18Z",
+"c": "Navarra"
+},
+{
 "t": "La mejor época para comprar coche ya está aquí con ofertas y modelos para todos los gustos",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/mejor-epoca-comprar-coche-ofertas-modelos-todos-gustos-20261211_3492379.html",
 "f": "COPE",
@@ -329,13 +343,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-11T12:53Z",
 "c": "Economía"
-},
-{
-"t": "Los eléctricos de fuera de la UE comprados este año conservarán la deducción del 30%",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/electricos-fuera-ue-comprados-ano-conservaran-deduccion-30-845505-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-11T12:46Z",
-"c": "Navarra"
 },
 {
 "t": "Burlada da la bienvenida a las personas llegadas al municipio durante el último año",
@@ -534,6 +541,13 @@
 "c": "Cultura"
 },
 {
+"t": "El proyecto transfronterizo IRUHBI cierra tres años de trabajos para el fomento de la pelota vasca con una inversión de más de 3,5 millones",
+"u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-transfronterizo-iruhbi-cierra-tres-anos-de-trabajos-para-el-fomento",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T10:19Z",
+"c": "Deportes"
+},
+{
 "t": "Carolina Durante, Barry B y MaiteQuiero se suman al cartel del Festival En Vivo 2027",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/11/carolina-barry-b-maitequiero-suman-cartel-festival-vivo-845483-104.html",
 "f": "Diario de Navarra",
@@ -548,10 +562,52 @@
 "c": "Navarra"
 },
 {
+"t": "Los calendarios municipales, con el río Arga como protagonista, se repartirán el jueves 17 de diciembre en trece puntos de la ciudad",
+"u": "https://www.pamplona.es/actualidad/noticias/los-calendarios-municipales-con-el-rio-arga-como-protagonista-se-repartiran-el",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:57Z",
+"c": "Navarra"
+},
+{
+"t": "El programa municipal Deporte e Inclusión, en el que han participado 6 asociaciones y más de 50 personas, celebra este sábado su jornada final en el polideportivo Ezcaba",
+"u": "https://www.pamplona.es/actualidad/noticias/el-programa-municipal-deporte-e-inclusion-en-el-que-han-participado-6",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:53Z",
+"c": "Navarra"
+},
+{
+"t": "La interinidad en la plantilla orgánica del Ayuntamiento desciende cerca de cuatro puntos en un año y se sitúa en el 17,4%",
+"u": "https://www.pamplona.es/actualidad/noticias/la-interinidad-en-la-plantilla-organica-del-ayuntamiento-desciende-cerca-de",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:50Z",
+"c": "Navarra"
+},
+{
+"t": "El coro gospel Alaikapela abre este sábado en la iglesia de Santo Domingo los conciertos navideños que organiza el Ayuntamiento de Pamplona en espacios interiores",
+"u": "https://www.pamplona.es/actualidad/noticias/el-coro-gospel-alaikapela-abre-este-sabado-en-la-iglesia-de-santo-domingo-los",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:47Z",
+"c": "Cultura"
+},
+{
 "t": "Koma publica 'Enemigos del silencio', su nuevo disco en directo",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/11/koma-publica-enemigos-silencio-nuevo-disco-directo-845476-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-11T09:38Z",
+"c": "Navarra"
+},
+{
+"t": "La Feria de Navidad de la Plaza del Castillo se inaugura este viernes con 36 puestos que ofrecen productos locales de alimentación, artesanía y comercio justo",
+"u": "https://www.pamplona.es/actualidad/noticias/la-feria-de-navidad-de-la-plaza-del-castillo-se-inaugura-este-viernes-con-36",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:36Z",
+"c": "Economía"
+},
+{
+"t": "El Ayuntamiento de Pamplona mejora la señalética de la Casa Consistorial para facilitar el acceso a las personas con movilidad reducida a las sesiones plenarias",
+"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-mejora-la-senaletica-de-la-casa-consistorial-para",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-11T09:32Z",
 "c": "Navarra"
 },
 {
@@ -812,6 +868,13 @@
 "f": "Cadena SER",
 "d": "2026-12-10T10:38Z",
 "c": "Navarra"
+},
+{
+"t": "El proyecto de presupuesto de Escuelas Infantiles para el año que viene asciende a 14,9 millones de euros, un 15% más que el aprobado para este 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-de-presupuesto-de-escuelas-infantiles-para-el-ano-que-viene",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-10T09:52Z",
+"c": "Economía"
 },
 {
 "t": "Un pueblo de Navarra, entre los 10 mejores elegidos por National Geographic para pasar la Navidad",
