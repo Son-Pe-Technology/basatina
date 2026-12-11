@@ -1,5 +1,5 @@
 {
-"t": "2026-12-11T05:00Z",
+"t": "2026-12-11T05:25Z",
 "turno": "2026-12-11-m",
 "dest": [
 {
@@ -89,6 +89,13 @@
 ],
 "items": [
 {
+"t": "Los amantes de los \"teckels\" en Gandia y el resto de la Safor se reúnen en una \"salchiquedada\" que busca batir un Récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVYzaUZMWnlkRmpvRXZzYlczSTUzOEx6dWxucm1wZFdIV1dWa0xBOU5DRzNKWE5YOTNCLW15Wi1DamNuMV81N2VnOHlZZUMyTlB2VVI0SWt3ZW5WbFF1alU2Z29aSW1Jc0hTSlpKT1pfS29lV2tVbWhhMjFBeVhYOUQ3NzFDUmZ1NzFITE9oRjRGMWhMQlZSRVdR0gGfAUFVX3lxTE5Zb2s2OVp6QXVkaEREdmh2TURnbXdlWmYzUkY1ZUN5SlpQcmFKWE5wbDc0YXVYbTkzUUxvck40SC1zdkk2U1Nwd2F1NkdIbWotSDhhbmpRc2xScWhkd1ZUV1ZBS2gtbjk0NzR6RGowOHphQmM2UGxQMVljTWt1S0hzTFdXaHNOV1dxZDNNc1dBVFRzNkxXdVdMOFBiQXRzSQ?oc=5",
+"f": "Levante-EMV",
+"d": "2026-12-11T05:01Z",
+"p": 6
+},
+{
 "t": "La curiosa anécdota de Guillermo Hermoso de Mendoza en Caxuxi: del ruedo al supermercado",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjYwRTl0NC1NRURBQkxsZ3ZwZV84Q0VEbnU0Y2l0eWtVcFBBSUhyZE1EOTEtSG5PVlVpa3hOR1g3ek4xWmQ2QW5OcF9tX2h2YTVIMFdGU2RwOGlhM0tPZzNSS05pc3pZR2RIVmNyTUNJTzdrSk5icXktd2FpSUp2X3JSamUwb2hXTHh1UXFSV2F5XzA3SWY0UHFqUG01cDVFUDcxa0p5dG5NR29tVlZEWXhB0gG3AUFVX3lxTFBaUUcteERLYzY4NTc3aXVENFZrYXpVMmRIaHIyVjI3V2UwZmpUSDlva1VSeFQ1dXhYN2xSR1hpTFloWmVaMDhWUXJVdVBiV0treDBqcE40Ujg2Y1NsYkhuaHptbWp5Mkl1dXFPZURFWkZpMHRMcUJzWkU3Q0dnWlBKVHE1RFFsdERVbEFXNE95RGo0NXVDRmpqV1BXSWVfVFY0TGdfWlVzODlNaVdnMTNYUkhmYWpBaw?oc=5",
 "f": "Aplausos.es",
@@ -159,11 +166,11 @@
 "p": 4
 },
 {
-"t": "\"Cómo no iba a cantarte...\": un novio jerezano rompió su promesa en plena boda y el momento se hace viral",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazdJOVZBa2xuQWhla2xWMlZ0N1hMS1pFZkRzTVZIRDJtRzA3U3ZNWkxFUlQ4aE9qQ1hxLWZScGQ0dnQzclppWThFeWdNZ0JxdEhXOHZxUkNraWpacUlPMHhlWW9tNmFqT0Y5d1pXcHA0cjBMRktpM2hTczdsdVpoUnpGWDlacDU1aXAtR0RsaVnSAZYBQVVfeXFMUFR1SnFqN24tbTUwSy1rcXM3ZW1rNi1GTWFmNkpvdXpLclBGM3lRUm04eWtWZGo4dGh6UXA0X1pvNzVIenlEZ3BhRjhTUWloSHgyRVFNRkgxbkhNWjlyRVFOdzNWa0lBMWRBcW1fMXlvOXRVaGtuVXpoTFNhMmNRNzVRSU1md29Ib1p3ZkVXWnIzTFRpVGt3?oc=5",
-"f": "Diario de Jerez",
-"d": "2026-12-10T05:01Z",
-"p": 4
+"t": "‘Matar a un oso’, un excelente thriller para un insólito caso real",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWVMcURibmlpODZaMHp3ZWc5c0FxMmN0T2JoYzVhck96bDd1alY3TXRmMjFseDlZREhDRFFieWFBa1pGN204N0ZXakNVendKTHU3bWF4NTYyOWNQeUFhMFRfdGhtVkRrM3Z2VEFNek92YjZROUwtblN4d0w4ci10dHo3MnVydzNQcGhmOV9UancyMi00OXFocjFNdkUwZHd1a25FRURNMnc5MVhqcGZOYV84S1pha2vSAcsBQVVfeXFMUGp0U040YWo0My0tTmJ3MFcxc1BRZ0czTm5DNDR2ZWxlbWU3WkU2eHE0b0hISWwzTlVLdlQwcTRpYldGV0drRlNLYWkyTFFTaVE0c1J5dW9sMnBHTG1MbnJ4MEtMbl9BUDcwYksyT3N1ZnlheW14R20xM3pjVWRVVGNlV2h4NzFYMmRjR0FGZVdDYkpBbkVzWFRSWUh3Z0twVE1YT3kzLVBuWmoxU2lzSThlOU5mMDNZRGZYMVVneGs2RzFlZ2YxQ1ZsMjQ?oc=5",
+"f": "EL PAÍS",
+"d": "2026-12-11T04:30Z",
+"p": 3
 },
 {
 "t": "La llamada más surrealista de 'El hormiguero': una espectadora se la juega a Karlos Arguiñano",
@@ -282,6 +289,13 @@
 "u": "https://www.20minutos.es/gonzoo/divertida-queja-may-te-sobre-las-navidades-las-influencers-veo-videos-pienso-que-mi-casa-celebramos-otra-cosa_7071335_0.html",
 "f": "20minutos",
 "d": "2026-12-10T06:16Z",
+"p": 3
+},
+{
+"t": "\"Cómo no iba a cantarte...\": un novio jerezano rompió su promesa en plena boda y el momento se hace viral",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazdJOVZBa2xuQWhla2xWMlZ0N1hMS1pFZkRzTVZIRDJtRzA3U3ZNWkxFUlQ4aE9qQ1hxLWZScGQ0dnQzclppWThFeWdNZ0JxdEhXOHZxUkNraWpacUlPMHhlWW9tNmFqT0Y5d1pXcHA0cjBMRktpM2hTczdsdVpoUnpGWDlacDU1aXAtR0RsaVnSAZYBQVVfeXFMUFR1SnFqN24tbTUwSy1rcXM3ZW1rNi1GTWFmNkpvdXpLclBGM3lRUm04eWtWZGo4dGh6UXA0X1pvNzVIenlEZ3BhRjhTUWloSHgyRVFNRkgxbkhNWjlyRVFOdzNWa0lBMWRBcW1fMXlvOXRVaGtuVXpoTFNhMmNRNzVRSU1md29Ib1p3ZkVXWnIzTFRpVGt3?oc=5",
+"f": "Diario de Jerez",
+"d": "2026-12-10T05:01Z",
 "p": 3
 },
 {
