@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "169be5bc8a49",
+   "pub": "2026-12-11T17:16Z",
+   "titulo": "Una mujer resulta herida al impactar su vehículo contra un desnivel en Bera",
+   "texto": "Un accidente de tráfico ha dejado herida a una mujer este viernes en Bera. Los hechos ocurrieron alrededor de las 13:12 horas en la carretera NA-1210, en el kilómetro 44,4, cuando el vehículo que conducía se desvió de la vía y terminó golpeando un talud lateral.\n\nLa conductora logró abandonar el automóvil sin ayuda externa, lo que permitió que fuera atendida rápidamente. Según informaron los servicios de emergencia, presentaba un traumatismo de pronóstico reservado. Una ambulancia de Soporte Vital Básico y un equipo médico la asistieron en el lugar y la trasladaron al Hospital Bidasoa de Irún para recibir atención especializada.\n\nAl lugar del suceso acudieron los Bomberos de Oronoz y efectivos de la Policía Foral para colaborar en las tareas de auxilio y recogida de información sobre las circunstancias del accidente.",
+   "pueblo": "Bera",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/11/herida-mujer-sufrir-salida-chocar-talud-bera-845529-25.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herida-una-mujer-de-61-anos-tras-salirse-de-la-via-y-chocar-contra-un-talud-en-bera/"
+    }
+   ]
+  },
+  {
    "id": "9b97f9c5e993",
    "pub": "2026-12-11T17:05Z",
    "titulo": "El servicio 012 cumple 25 años con más de 5,2 millones de llamadas",
