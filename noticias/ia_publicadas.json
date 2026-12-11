@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "4c93877f0cae",
+   "pub": "2026-12-11T13:17Z",
+   "titulo": "Pamplona reparte 25.000 calendarios con el río Arga el 17 de diciembre",
+   "texto": "El Ayuntamiento de Pamplona distribuirá mañana jueves, 17 de diciembre, un total de 25.000 ejemplares del calendario municipal de 2027. El río Arga es el hilo conductor de esta edición, que reúne fotografías históricas del cauce y sus alrededores en la ciudad.\n\nLa recogida será sin coste y cada persona podrá llevarse hasta dos ejemplares. El reparto se realizará en trece ubicaciones repartidas por distintos barrios. Entre las 10 y las 14 horas habrá disponibilidad en todos los puntos; en seis civivox (San Jorge, Mendillorri, Iturrama, Jus la Rocha, Pompelo y Milagrosa) se extenderá también de 17 a 20 horas, con un 30% de los ejemplares reservados para la tarde. También participarán la Casa Consistorial, el área de Cultura, la Casa de la Juventud y cuatro centros comunitarios (Salesianas, Etxabakoitz, Ermitagaña y Buztingune), aunque estos últimos solo por la mañana.\n\nEn el reparto colaborarán 50 voluntarios: 30 del servicio municipal Plaza On y 20 de las asociaciones Tasubinsa y ANFAS. Si quedan calendarios sin distribuir, el viernes 18 de diciembre habrá una segunda oportunidad de recogida en el área de Cultura a partir de las 10 horas. El Ayuntamiento informará en tiempo real a través de redes sociales (Instagram, Facebook y X) y WhatsApp sobre disponibilidad e incidencias.\n\nEl calendario reúne imágenes del Archivo Municipal que abarcan desde 1890 hasta 1972. Cada mes muestra una fotografía histórica de una localización del Arga —como las pasarelas, el Molino de Caparroso, los puentes de la Magdalena, San Pedro, Curtidores y Miluze, o la playa infantil de San Pedro— junto a otra actual del mismo lugar. Los textos incluyen el año de la foto y su autoría cuando se conocen, acompañados de extractos de prensa de la época que contextualizan las imágenes.\n\nEs la primera vez que el calendario destaca las festividades de los barrios además de las de Pamplona. En la web municipal (https://www.pamplona.es/calendario2027) se puede descargar el calendario completo, ver las fotografías con sus descripciones y acceder a vídeos generados con inteligencia artificial que animan esas imágenes históricas.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-rio-arga-protagoniza-el-calendario-municipal-de-pamplona-que-se-repartira-el-jueves-17-de-diciembre/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/calendarios-municipales-repartiran-jueves-17-diciembre-trece-puntos-ciudad-845500-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/los-calendarios-municipales-con-el-rio-arga-como-protagonista-se-repartiran-el"
+    }
+   ]
+  },
+  {
    "id": "795a2009a085",
    "pub": "2026-12-11T13:05Z",
    "titulo": "La Plaza del Castillo abre su Feria de Navidad con 36 puestos de artesanía navarra",
