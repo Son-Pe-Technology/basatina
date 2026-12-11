@@ -312,7 +312,7 @@ public class RiverJob extends JobService {
         canal(c, CH_DATO, "Dato del día", "Un dato histórico o curioso de Navarra cada mañana", NotificationManager.IMPORTANCE_DEFAULT, R.raw.suave);
         PendingIntent pi = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, CH_DATO) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(title).setContentText(text)
+        b.setSmallIcon(R.drawable.ic_noti_dato).setContentTitle(title).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(500, b.build()); } catch (SecurityException ignored) {}
@@ -352,7 +352,7 @@ public class RiverJob extends JobService {
         PendingIntent pi = PendingIntent.getActivity(c, 501, it, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         String text = x.optString("t") + " (" + x.optString("f") + ")";
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, CH_CUR) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle("😄 La noticia curiosa " + cuando).setContentText(text)
+        b.setSmallIcon(R.drawable.ic_noti_curiosa).setContentTitle("😄 La noticia curiosa " + cuando).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(510, b.build()); } catch (SecurityException ignored) {}
@@ -599,7 +599,7 @@ public class RiverJob extends JobService {
         }
         PendingIntent pi = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, ch) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(title).setContentText(text)
+        b.setSmallIcon(icono(ch, id)).setContentTitle(title).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         if (Build.VERSION.SDK_INT < 26) b.setSound(snd);
@@ -805,7 +805,7 @@ public class RiverJob extends JobService {
         canal(c, ch, chName, chDesc, NotificationManager.IMPORTANCE_HIGH, CH_SISMO.equals(ch) ? R.raw.alerta : R.raw.aviso);
         PendingIntent pi = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, ch) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(title).setContentText(text)
+        b.setSmallIcon(icono(ch, id)).setContentTitle(title).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(id, b.build()); } catch (SecurityException ignored) {}
@@ -816,10 +816,37 @@ public class RiverJob extends JobService {
         canal(c, CHANNEL, "Avisos del río", "Avisos cuando el Arga pasa de los umbrales que elijas", NotificationManager.IMPORTANCE_HIGH, R.raw.aviso);
         PendingIntent pi = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, CHANNEL) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(title).setContentText(text)
+        int ico = id == 1 ? R.drawable.ic_noti_rio_baja : icono(CHANNEL, id);
+        b.setSmallIcon(ico).setContentTitle(title).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(id, b.build()); } catch (SecurityException ignored) {}
+    }
+
+    /* ---------- 🎨 Un dibujo para cada aviso (11 dic. 2026, lo pidió Pedro) ----------
+       Antes todos los avisos salían con el mismo icono (dos olas, que en el móvil parecía niebla).
+       Ahora el icono pequeño de la barra de avisos se elige por el canal y, si el canal se comparte, por el número de aviso. */
+    static int icono(String ch, int id) {
+        if (ch != null) switch (ch) {
+            case CH_LLUVIA_S: return R.drawable.ic_noti_lluvia;
+            case CH_TORMENTA: return R.drawable.ic_noti_tormenta;
+            case CH_VIENTO:   return R.drawable.ic_noti_viento;
+            case CH_HELADA:   return R.drawable.ic_noti_helada;
+            case CH_CALOR:    return R.drawable.ic_noti_calor;
+            case CH_NIEBLA:   return R.drawable.ic_noti_niebla;
+            case CH_SISMO:    return R.drawable.ic_noti_sismo;
+            case CH_DATO:     return R.drawable.ic_noti_dato;
+            case CH_CUR:      return R.drawable.ic_noti_curiosa;
+            case "push_desaparecidos_2": return R.drawable.ic_noti_desaparecidos;
+        }
+        // canal del río (compartido con carreteras, nieve y monte) y avisos de prueba: por el número de aviso
+        if (id >= 300 && id < 320) return R.drawable.ic_noti_carretera;
+        if (id == 400) return R.drawable.ic_noti_nieve;
+        if (id == 410) return R.drawable.ic_noti_monte;
+        if (id == 912) return R.drawable.ic_noti_admin;
+        if (id == 913) return R.drawable.ic_noti_refran;
+        if ("push_avisos_2".equals(ch)) return R.drawable.ic_noti_aviso;
+        return R.drawable.ic_noti_rio;
     }
     /* ---------- 🔔 Probar avisos (26 nov. 2026, lo pidió Pedro; APK 5.8 / código 38) ----------
        Lanza al momento un aviso de prueba de cada tipo POR SU CANAL DE VERDAD, para oír exactamente cómo suena en el móvil
@@ -859,7 +886,7 @@ public class RiverJob extends JobService {
         NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
         PendingIntent pi = PendingIntent.getActivity(c, 0, new Intent(c, MainActivity.class), PendingIntent.FLAG_IMMUTABLE);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, ch) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(title).setContentText(text)
+        b.setSmallIcon(icono(ch, id)).setContentTitle(title).setContentText(text)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(text))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(id, b.build()); } catch (SecurityException ignored) {}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño del aviso de tomo nuevo de Historia de un Reyno (libro abierto). Android lo pinta en blanco -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M12,6C10,4.5 6,4 3,4.5V19c3,-0.5 7,0 9,1.5 2,-1.5 6,-2 9,-1.5V4.5C18,4 14,4.5 12,6Z M12,6v14.5" />
+</vector>

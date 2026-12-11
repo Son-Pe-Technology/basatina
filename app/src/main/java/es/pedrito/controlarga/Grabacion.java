@@ -53,7 +53,7 @@ public class Grabacion extends Service implements LocationListener {
         Intent abre = new Intent(this, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
         PendingIntent pi = PendingIntent.getActivity(this, 44, abre, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(this, CH) : new Notification.Builder(this);
-        Notification n = b.setSmallIcon(R.drawable.ic_stat_river)
+        Notification n = b.setSmallIcon(R.drawable.ic_noti_monte)
                 .setContentTitle("⏺️ Grabando tu salida")
                 .setContentText("BasatiNA sigue grabando aunque apagues la pantalla. Toca para abrir.")
                 .setContentIntent(pi).setOngoing(true).build();

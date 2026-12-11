@@ -73,7 +73,14 @@ public class PushService extends FirebaseMessagingService {
         int id = "admin".equals(tema) ? 699 : 700 + (int) (System.currentTimeMillis() / 1000 % 200);
         PendingIntent pi = PendingIntent.getActivity(c, id, i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         android.app.Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new android.app.Notification.Builder(c, ch) : new android.app.Notification.Builder(c);
-        b.setSmallIcon(R.drawable.ic_stat_river).setContentTitle(titulo).setContentText(texto)
+        // un dibujo para cada aviso (11 dic. 2026): estrella a los administradores (bocadillo si es un refrán),
+        // lupa para los desaparecidos, libro para los tomos de Historia de un Reyno y campana para lo demás
+        String tl = titulo == null ? "" : titulo.toLowerCase(java.util.Locale.ROOT);
+        int ico = "admin".equals(tema) ? (tl.contains("refrán") || tl.contains("refran") ? R.drawable.ic_noti_refran : R.drawable.ic_noti_admin)
+                : "desaparecidos".equals(tema) ? R.drawable.ic_noti_desaparecidos
+                : "reyno".equals(tab) ? R.drawable.ic_noti_reyno
+                : R.drawable.ic_noti_aviso;
+        b.setSmallIcon(ico).setContentTitle(titulo).setContentText(texto)
                 .setStyle(new android.app.Notification.BigTextStyle().bigText(texto))
                 .setContentIntent(pi).setAutoCancel(true);
         try { nm.notify(id, b.build()); } catch (SecurityException ignored) {}

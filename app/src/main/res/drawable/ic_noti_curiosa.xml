@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño de la noticia curiosa (cara sonriente). Android lo pinta en blanco -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M12,3a9,9 0 1 0 0.01,0Z M9,10v0.5 M15,10v0.5 M8,14.5a4.5,4.5 0 0 0 8,0" />
+</vector>
