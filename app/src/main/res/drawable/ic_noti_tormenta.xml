@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño del aviso de lluvia fuerte (nube con rayo). Android lo pinta en blanco -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M6.5,13A3.5,3.5 0 0 1 6.2,6.02A5.5,5.5 0 0 1 16.6,5.1A4,4 0 0 1 17,13Z M12.5,14L9,19H11.8L10.8,23 15,17.2H12.3L13.6,14Z" />
+</vector>
