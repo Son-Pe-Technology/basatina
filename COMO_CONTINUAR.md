@@ -344,6 +344,7 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Un tomo con `relato:true` (en `web/reyno-datos.js`) se lee **seguido**, sin desplegables: cada apartado de `secs` es un título + párrafos. Los apartados con `caja:true` salen como **recuadro** («Lo que dice la tierra…», «Las claves del Tomo…»). La Cronología y las Fuentes siguen en desplegables al final.
 - Los números de delante del título de un apartado («I.», «2.», «3)»…) se quitan solos (`sinNum` en `reyno.js`); los años (3–4 cifras) se respetan.
 - **Tomo 0** metido el 3 dic. 2026 desde el documento «Tomo 0 · El relato» de Pedro (sin «Antes de empezar» ni «Notas para vosotros», que eran notas internas). Cronología sacada solo de las fechas del propio relato.
+- **Tomo II** metido el 11 dic. 2026 a partir de la ficha revisada «Tomo II Ampliado 824-905» de Pedro (corregida y ampliada con la RAH, Annales Bertiniani y la carta de Eulogio). Sale el sábado 12 dic. a las 10:00 (socios) y el lunes para todos.
 
 ### 🎧 Historia de un Reyno narrada (3 dic. 2026)
 - Robot `tools/reyno_voz.py` (workflow `reyno-voz.yml`, al cambiar `web/reyno-datos.js` o a mano): genera UNA vez el audio de cada tomo con texto (`secs`) con Google Cloud Text-to-Speech, voz **Chirp 3 HD** (`REYNO_VOZ`, por defecto `es-ES-Chirp3-HD-Charon`), y lo deja en `docs/audio/reyno-<n>.mp3` + `docs/audio/reyno.json` (`h` = huella del texto+voz, `seg`, `pk` = segundo en que empieza cada apartado). Solo regenera si cambia el texto o la voz. Lee título, apartados y recuadros; no la Cronología ni las Fuentes.
