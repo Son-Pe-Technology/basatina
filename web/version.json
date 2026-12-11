@@ -1,5 +1,5 @@
 {
- "version": 960,
+ "version": 961,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -509,7 +509,7 @@
   "tit-vivienda-cf3b54afc6f.webp": "342e9044e8c0164f1cd1dd62d49867f2f441f566",
   "titulares-fotos.js": "f53dd89bbec1fa1ca80e6e8d185f3ab6b36e321e",
   "titulares-fotos.json": "b502b0f6927818f5cda1f87d9f6f17ee4404c70f",
-  "viaje.js": "8c7c2c3032945cf8ac166e4a5ef36bf07128044c",
+  "viaje.js": "731d3d44acc2f8373898c998aa9354424776bfd6",
   "viento3d.js": "fcb991d607aca153e68d812fedc20483ab1119f1",
   "vista3d.js": "6218ec5d345b764087d0735dee391ad568ec08ef",
   "vivienda.js": "ce3e6e7063d10a77745f92621c0474b4b4355dc3",
