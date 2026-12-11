@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "8b5933ca9bec",
+   "pub": "2026-12-11T12:58Z",
+   "titulo": "Investigado por almacenar residuos ilegales y reparar palés sin permiso en la Barranca",
+   "texto": "La Guardia Civil investiga a un hombre como presunto responsable de dos infracciones ambientales en una instalación industrial ubicada en la Barranca. El caso salió a la luz tras realizar una inspección a una empresa con operaciones en Gipuzkoa y Navarra, el 27 de noviembre de 2025.\n\nEl Servicio de Protección de la Naturaleza (SEPRONA) ha encontrado en el lugar una acumulación considerable de residuos cuya gestión no sigue la normativa establecida. Los agentes detectaron que estos materiales se mantenían almacenados durante largos períodos, lo que podría ocasionar daños ambientales en la zona.\n\nAdemás de lo anterior, los investigadores comprobaron que en la misma ubicación se llevaba a cabo la reparación, reciclaje y reutilización de palés de madera sin contar con los permisos administrativos necesarios. Esta práctica vulneraba la norma internacional NIMF 15, que regula los embalajes de madera utilizados en comercio internacional para evitar la propagación de plagas que afecten a la sanidad vegetal.\n\nLa operación se enmarca dentro de las labores habituales de vigilancia que realiza el SEPRONA para detectar y prevenir prácticas irregulares en el manejo de residuos y garantizar la protección del entorno natural de Navarra.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-investigado-responsable-instalacion-barranca-acumular-residuos-dificil-gestion-20261211095908.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/11/investigado-hombre-barranca-almacenar-residuos-reparar-pales-autorizacion-845470-25.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/residuos-acumulados-y-pales-sin-permiso-destapan-un-posible-delito-ambiental-en-la-barranca/"
+    }
+   ]
+  },
+  {
    "id": "7607a806513c",
    "pub": "2026-12-11T05:05Z",
    "titulo": "Osasuna prepara su visita al Bernabéu con sesiones en Tajonar",
