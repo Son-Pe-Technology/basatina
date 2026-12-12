@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "75c8689c9d10",
+   "pub": "2026-12-12T17:05Z",
+   "titulo": "'Un hombre gris' gana el 14º certamen Navarra, Tierra de Cine",
+   "texto": "El cortometraje 'Un hombre gris', dirigido por Teresa Ruiz Velasco y rodado en Allo, se ha llevado el premio principal de la decimocuarta edición del festival Navarra, Tierra de Cine. Su protagonista también recibió el galardón a mejor interpretación. El viernes se conocieron los resultados en una ceremonia celebrada en Peralta, en el auditorio de la Casa de Cultura.\n\n'Sempiterno', de Ander Santamaría rodado en Tafalla, quedó en segundo lugar y obtuvo asimismo el premio a mejor fotografía. 'El rey de bastos', de Clara Ibañez y Xabier Leal, filmado en Viana, recibió tanto el premio especial del jurado como el voto del público.\n\nEl jurado elogió en 'Un hombre gris' su capacidad para presentar a un personaje con identidad dual en un entorno rural, valorando especialmente cómo su intérprete transmite emociones como el rechazo y la inadaptación. 'Sempiterno' fue reconocida por contar una relación juvenil con fluidez, así como por su manejo de la iluminación para contrastar tiempos diferentes. 'El rey de bastos' mereció reconocimiento por su arriesgada realización y su acierto al convertir un hecho histórico en una propuesta cómica y accesible.\n\nDurante la ceremonia, conducida por Pablo del Mundillo y Marta Casielles con actuación de Francesco Casali, se entregó el premio de Honor a Ángel M. Chivite y Luis Galindo, fundadores de Elcon Films, por su trayectoria impulsando la creación audiovisual en Navarra.\n\nAdemás de los tres cortometrajes premiados, llegaron a la final otras siete obras rodadas en diferentes municipios: Arguedas, Urdax, Peralta, Pamplona, Olazti/Olazagutia, Dicastillo y Mendavia. El festival, creado en 2013 para difundir los recursos históricos, culturales y naturales de Navarra mediante historias de ficción, ha impulsado rodajes en 39 localidades hasta la fecha. Cuenta con el respaldo de la Navarra Film Commission y financiación del Departamento de Cultura.",
+   "pueblo": "Peralta",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/12/hombre-gris-teresa-ruiz-velasco-gana-14o-certamen-cortometrajes-navarra-tierra-cine-845624-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/un-hombre-gris-rodado-en-allo-conquista-el-certamen-navarra-tierra-de-cine/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "552e7f320e47",
    "pub": "2026-12-12T09:05Z",
    "titulo": "Estella-Lizarra entra en la red mundial de pueblos turísticos de la ONU",
@@ -1831,5 +1850,5 @@
    ]
   }
  ],
- "t": "2026-12-12T09:05Z"
+ "t": "2026-12-12T17:05Z"
 }
