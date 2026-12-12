@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "02e07daba9c3",
+   "pub": "2026-12-12T05:00Z",
+   "titulo": "Estreno de 'Kronos': cómo Navarra vivió cambios de tres generaciones",
+   "texto": "El documental Kronos, dirigido por Miguel Eraso Ascunce, se presentó hoy en los cines Golem Baiona de Pamplona. La película examina cómo la vida cotidiana se transformó en apenas tres generaciones: desde la llegada del automóvil y los antibióticos hasta la radio, el teléfono y la variedad alimentaria durante todo el año.\n\nEn el acto de presentación participaron Joaquín Sevilla, director de la Cátedra Laboral Kutxa de Divulgación del Conocimiento y Cultura Científica de la UPNA; el realizador; Ramón Gonzalo, rector de la universidad, y Javier Cortajarena, director territorial de Laboral Kutxa. Sevilla señaló que el proyecto responde a una pregunta sobre la complejidad del mundo actual y cómo los últimos decenios han acelerado cambios profundos. Mientras que durante siglos la alimentación dependió del entorno próximo y la vida se organizó en torno al pueblo, la generación de los abuelos comenzó a ver modificarse esas rutinas. «Nuestros hijos y nietos habitan un mundo radicalmente distinto», explicó.\n\nPara construir la narración, Eraso Ascunce combinó testimonios de expertos de distintas áreas con imágenes de archivo, películas antiguas y una banda sonora original. El director decidió situar el relato en Navarra para mostrar cómo procesos globales se vivieron en la región. Consultó colecciones del Archivo Real y General de Navarra, el Archivo Municipal de Pamplona, la Filmoteca de Navarra, la Filmoteca Vasca y la Filmoteca Española. Algunas piezas proceden de principios del siglo XX; otras, de etapas aún más tempranas. «Fue una suerte de trabajo de arqueología», resumió Eraso.\n\nEl proceso incluyó revisar miles de imágenes, cotejar referencias entre instituciones y evitar duplicados. A esto se sumaron entrevistas con investigadores de la UPNA, que aportan el contexto científico a lo que se ve en pantalla. Eraso destacó lo laborioso del trabajo y la disposición de la universidad para colaborar.\n\nEl film también reflexiona sobre qué recordamos, cómo construimos esos recuerdos y el papel que juegan las imágenes conservadas en nuestra comprensión del presente. «Es un mundo que ya no regresará en términos audiovisuales», afirmó sobre la importancia de preservar ese patrimonio visual.\n\nKronos es el proyecto 2026 de la Cátedra Laboral Kutxa. En sus cinco años, ha alternado investigaciones sobre asuntos sociales desde la óptica científica con festivales y concursos. Las ediciones anteriores abordaron pandemias en 2021, energía en 2024 e inteligencia artificial en 2025.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/12/kronos-tres-generaciones-mundo-vivio-mayor-metamorfosis-845567-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/kronos-llega-a-los-cines-de-pamplona-con-un-repaso-a-tres-generaciones-de-cambios-en-la-vida-cotidiana/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "cbf0d66eba9b",
    "pub": "2026-12-11T20:03Z",
    "titulo": "Productoras navarras presentan proyectos a RTVE, Amazon e Infinia Studios",
@@ -1774,5 +1793,5 @@
    ]
   }
  ],
- "t": "2026-12-11T17:05Z"
+ "t": "2026-12-12T05:00Z"
 }
