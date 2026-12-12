@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "552e7f320e47",
+   "pub": "2026-12-12T09:05Z",
+   "titulo": "Estella-Lizarra entra en la red mundial de pueblos turísticos de la ONU",
+   "texto": "Estella-Lizarra ha recibido el galardón Best Tourism Villages 2026 de ONU Turismo, anunciado el jueves por la noche en Buenos Aires. El reconocimiento sitúa a la localidad navarra entre los destinos que combinan la actividad turística con un modelo de desarrollo equilibrado, protegiendo su patrimonio cultural y natural e implicando a los residentes en el proceso.\n\nCon esta distinción, Estella-Lizarra se suma a más de 300 localidades integradas en la red internacional. En esta edición han ingresado 49 pueblos de 26 naciones. Entre las tres españolas seleccionadas figuran también Baños de Montemayor (Cáceres) y Garachico (Tenerife). Navarra cuenta ahora con dos localidades en esta red: Estella-Lizarra y Lekunberri. España alcanza en total 15 pueblos reconocidos.\n\nLa candidatura destacó el vínculo histórico de la ciudad con el Camino de Santiago y atributos naturales como el Diapiro y el río Ega. Los proyectos presentados incluyen mejoras de eficiencia energética en el Albergue Municipal de Peregrinos, renovación del alumbrado monumental, creación de un espacio para descansar junto a la iglesia del Santo Sepulcro, impulso del comercio local y acciones de protección del paisaje en torno a la ruta jacobea. La candidatura subrayó el papel de asociaciones locales, negocios y entidades como la Asociación de Amigos del Camino de Santiago, ANFAS y la Asociación de Belenistas.\n\nLa concejala de Turismo, Cristina Pérez, expresó el viernes que el premio va más allá de lo turístico, calificándolo de «reconocimiento internacional de alto valor» que coloca la ciudad en el panorama global. Ana Rivas, directora general de Turismo del Gobierno de Navarra, señaló que su departamento ha invertido aproximadamente 700.000 euros en iniciativas de la localidad procedentes de fondos Next Generation, e insistió en que «un destino agradable para visitar debe serlo también para sus habitantes».\n\nEl galardón cobra importancia ante 2027, designado Año Jacobeo, que brinda la oportunidad de fortalecer la posición de Estella-Lizarra como ciudad jacobea. El municipio podrá usar el sello oficial en su promoción web, materiales impresos y campañas, además de participar en el intercambio de experiencias con otros pueblos de la red.",
+   "pueblo": "Estella-Lizarra",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/estella-lizarra-obtiene-el-prestigioso-reconocimiento-best-tourism-villages-2026-que-concede-naciones-unidas/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/11/estella-lizarra-obtiene-el-prestigioso-reconocimiento-best-tourism-villages-2026-que-concede-naciones-unidas-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "797650a4ce47",
+   "pub": "2026-12-12T09:05Z",
+   "titulo": "Cierra la cafetería Reta tras más de cinco décadas en plaza de la Libertad",
+   "texto": "La cafetería Reta ha bajado la persiana hoy sábado en la plaza de la Libertad de Pamplona, poniendo fin a más de cinco décadas de actividad en uno de los espacios más emblemáticos del II Ensanche. El local fue abierto en los años 70 por hermanos de la familia Reta y ocupaba el lugar donde antes funcionaba la cafetería La Imperial.\n\nDesde su apertura, el establecimiento se caracterizó por ofrecer entretenimiento más allá de bebidas y comidas. En sus primeros años, contaba con una bolera en el sótano que fue la primera de Pamplona y atrajo gran número de clientes. Posteriormente, billares y futbolín fueron atractivos habituales en los decenios de 1980 y 1990. Su oferta gastronómica incluía platos combinados y pinchos elaborados en casa, como tortilla o anchoas con ensaladilla sobre pan tostado.\n\nDesde hace un cuarto de siglo, el negocio estuvo bajo la dirección de Eugenio Goñi y dos socios más. El local resultaba fácil de identificar por sus característicos marcos de madera en las ventanas con cristales pequeños y por la terraza que se abría directamente a la plaza. La atención a los clientes fue otro de sus sellos distintivos.\n\nAl anunciar su cierre, la cafetería compartió un mensaje emotivo con su clientela, destacando que un espacio de este tipo va más allá de lo físico: son los encuentros y las personas las que le dan sentido. La dirección expresó su gratitud hacia quienes pasaron por sus puertas durante estas décadas, cerrando con un \"agur eta eskerrik asko\" que resume la despedida de un referente local.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ensanches/pamplona-se-despide-de-la-mitica-cafeteria-reta-un-clasico-de-la-plaza-de-la-libertad/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/cafeteria-reta-cierra-hay-despedidas-nunca-son-faciles-845571-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "02e07daba9c3",
    "pub": "2026-12-12T05:00Z",
    "titulo": "Estreno de 'Kronos': cómo Navarra vivió cambios de tres generaciones",
@@ -1793,5 +1831,5 @@
    ]
   }
  ],
- "t": "2026-12-12T05:00Z"
+ "t": "2026-12-12T09:05Z"
 }
