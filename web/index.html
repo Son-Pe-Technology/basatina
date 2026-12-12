@@ -1035,10 +1035,14 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 </div>
 <!-- ============ 📊 DESCARGAS DE LA APP (solo administrador) ============ -->
 <section id="t-descargas">
-<div class="card"><b>📊 Descargas de la app</b><div class="note">Cuántas veces se ha descargado el archivo de la app (APK) desde GitHub, que es donde apunta el botón de la web.</div>
+<!-- 12 dic. 2026 (Pedro): desde el 10 dic. la app se descarga de Google Play, y esas descargas GitHub no las ve.
+     Por eso el número de abajo se quedó parado en la v44 (7 dic.). Las de verdad están en Play Console. -->
+<div class="card" style="border:2px solid #3d7031"><b>📲 Las descargas de ahora están en Google Play</b><div class="note">Desde el <b>10 de diciembre de 2026</b> la app se descarga desde Google Play, y el botón de la web lleva allí. Esas descargas <b>no</b> se ven aquí: míralas en Play Console → Panel de control (descargas, dispositivos activos y valoraciones). Hay que entrar con la cuenta de desarrollador.</div>
+ <div class="row"><button class="btn pri" data-url="https://play.google.com/console/developers/7682243273384823505/app/4972678093734994156/app-dashboard" onclick="(window.AndroidNet&&AndroidNet.openUrl)?AndroidNet.openUrl(this.dataset.url):window.open(this.dataset.url,'_blank')">📊 Abrir Play Console</button></div></div>
+<div class="card"><b>📦 Descargas antiguas, desde GitHub</b><div class="note">Cuántas veces se descargó el archivo de la app (APK) desde GitHub, que es adonde apuntaba el botón de la web <b>hasta el 10 de diciembre</b>. Este número ya casi no se moverá.</div>
  <div class="row"><button class="btn pri" id="dsB">🔄 Actualizar</button></div></div>
 <div id="dsBody"></div>
-<div class="card"><b>ℹ️ Cómo leer estos números</b><div class="note">• Cuenta <b>descargas del archivo</b>, no personas: si alguien la descarga dos veces, cuenta 2.<br>• Cuenta las del botón «Descargar para Android» de la web y también las de los móviles que se actualizan a una <b>versión nueva de la APK</b>.<br>• Las actualizaciones de pantalla (las más frecuentes, las que no necesitan APK nueva) <b>no</b> cuentan.<br>• Las primeras incluyen vuestras propias pruebas.<br>• Los datos son de GitHub y se actualizan casi al momento.</div></div>
+<div class="card"><b>ℹ️ Cómo leer estos números</b><div class="note">• Cuenta <b>descargas del archivo</b>, no personas: si alguien la descarga dos veces, cuenta 2.<br>• Contaba las del botón «Descargar para Android» de la web (hasta el 10 dic.) y también las de los móviles que se actualizan a una <b>versión nueva de la APK</b>.<br>• Las actualizaciones de pantalla (las más frecuentes, las que no necesitan APK nueva) <b>no</b> cuentan.<br>• Las primeras incluyen vuestras propias pruebas.<br>• Los datos son de GitHub y se actualizan casi al momento.</div></div>
 </section>
 <!-- ============ 🎭 AGENDA CULTURAL ============ -->
 <section id="t-cultura">
