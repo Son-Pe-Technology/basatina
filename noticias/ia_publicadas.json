@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "c5cea9e40ad2",
+   "pub": "2026-12-12T17:07Z",
+   "titulo": "Una mujer herida en colisión frontal en la NA-7027 de Cizur Menor",
+   "texto": "Una mujer ha resultado herida en un accidente de tráfico ocurrido el viernes a las 19:43 en la carretera NA-7027 de Cizur Menor, en el punto kilométrico 0,4. El siniestro ha implicado la colisión frontal de dos vehículos.\n\nEl estado de la herida es leve. Ha sido atendida en el lugar por los Bomberos de Cordovilla y una ambulancia de soporte vital básico y trasladada al Hospital Universitario de Navarra para su valoración. También se desplazó la Policía Foral al lugar de los hechos.",
+   "pueblo": "Cizur Menor",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/joven-herida-colision-frontal-dos-vehiculos-cizur-menor-845605-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-cizur/herida-una-mujer-de-26-anos-en-una-colision-frontal-entre-dos-vehiculos-en-la-na-7027-en-cizur-menor/"
+    }
+   ]
+  },
+  {
    "id": "75c8689c9d10",
    "pub": "2026-12-12T17:05Z",
    "titulo": "'Un hombre gris' gana el 14º certamen Navarra, Tierra de Cine",
