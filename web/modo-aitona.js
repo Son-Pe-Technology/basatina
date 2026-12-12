@@ -74,7 +74,11 @@ function aplica(){const a=on();document.body.classList.toggle('aitona',a);
   document.documentElement.classList.toggle('aitWeb',a&&!APPN());
   try{if(APPN())window.AndroidNet.setTextZoom(a?150:(+(typeof CFG!=='undefined'&&CFG.letra)||100));}catch(e){}
   vozTiempo();}
-window.bnAitona={on,pon:v=>{try{v?localStorage.setItem('bnaAitona','1'):localStorage.removeItem('bnaAitona');}catch(e){}aplica();}};
+// 12 dic. 2026: al quitar el modo se guarda '0' (no se borra), y se apunta también en la copia nativa
+// (AndroidNet.setPref). Antes se borraba solo de localStorage y, al volver a abrir la app, la copia
+// de seguridad de index.html (BN_COPIA) lo recuperaba con el '1' viejo: el modo volvía a encenderse solo.
+window.bnAitona={on,pon:v=>{const x=v?'1':'0';try{localStorage.setItem('bnaAitona',x);}catch(e){}
+  try{if(window.AndroidNet&&typeof AndroidNet.setPref==='function')AndroidNet.setPref('bnaAitona',x);}catch(e){}aplica();}};
 
 // cfgApply (index.html) vuelve a poner el zoom de «Tamaño de letra»: después, el del modo
 try{const _ca=cfgApply;cfgApply=function(){const r=_ca.apply(this,arguments);aplica();return r;};}catch(e){}
