@@ -1,5 +1,5 @@
-Titulares 2026-12-12T09:20
-Diario de Navarra    110 leídos ·  50 publicados · https://www.diariodenavarra.es/rss/contenidos.xml
+Titulares 2026-12-12T09:50
+Diario de Navarra    106 leídos ·  47 publicados · https://www.diariodenavarra.es/rss/contenidos.xml
 Pamplona Actual       25 leídos ·  20 publicados · https://pamplonaactual.com/feed/
 Navarra Capital       10 leídos ·  10 publicados · https://navarracapital.es/feed/
 Europa Press          10 leídos ·   6 publicados · https://www.europapress.es/rss/rss.aspx?ch=293
@@ -8,4 +8,4 @@ COPE                 112 leídos ·  17 publicados · https://www.cope.es/rss/em
 Onda Vasca             0 leídos ·   0 publicados · SIN RSS (medio saltado)
 Orain                  0 leídos ·   0 publicados · SIN RSS (medio saltado)
 Ayuntamiento de Pamplona   0 leídos ·   0 publicados · SIN RSS (medio saltado)
-Total: 122
+Total: 119
