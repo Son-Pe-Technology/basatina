@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "0a8acba176ac",
+   "pub": "2026-12-12T18:09Z",
+   "titulo": "Fernando Vidaurre recibe el Premio a la Trayectoria de la Cámara de Comercio",
+   "texto": "La Cámara de Comercio de Navarra ha entregado este viernes sus galardones anuales en el Hotel Tres Reyes de Pamplona, en un acto que reunió a empresarios e instituciones. Fernando Vidaurre ha sido distinguido con el Premio a la Trayectoria Empresarial y Profesional. El presidente de la institución, Javier Taberna, ha elogiado su humildad, generosidad y capacidad de superación a lo largo de su carrera.\n\nLa ceremonia ha coincidido con el trigésimo aniversario de los Premios Cámara Navarra. Taberna ha aprovechado la ocasión para reflexionar sobre la situación política y económica de Navarra, haciendo hincapié en la necesidad de recuperar espacios de diálogo y consenso. Ha señalado que las elecciones del 29 de noviembre, con una participación cercana al 80%, demuestran el compromiso democrático de la ciudadanía.\n\nEl presidente cameral ha advertido sobre la pérdida de competitividad fiscal de Navarra, que ha dejado desde estar entre las tres regiones más competitivas del estado hasta ocupar la posición 12, aunque ha mejorado dos posiciones en el último año. Ha reclamado una política industrial ambiciosa que atraiga inversión, tecnología y talento, además de simplificar trámites administrativos.\n\nOtros dos premios se han distribuido en la jornada: el galardón a la Innovación ha ido para Professor Octopus AI Lab, reconociendo su trabajo en inteligencia artificial aplicada a empresas, mientras que el premio a la Internacionalización ha recaído en Almameat, por su labor llevando productos de Navarra a mercados externos. CaixaBank ha ha sido patrocinador.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/fernando-vidaurre-premio-camara-de-comercio-2026/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/11/constructor-vidaurre-recoger-premio-naci-calle-mayor-pamplona-navarro-espanol-mi-no-me-echa-nadie-845555-84.html"
+    }
+   ]
+  },
+  {
    "id": "c5cea9e40ad2",
    "pub": "2026-12-12T17:07Z",
    "titulo": "Una mujer herida en colisión frontal en la NA-7027 de Cizur Menor",
