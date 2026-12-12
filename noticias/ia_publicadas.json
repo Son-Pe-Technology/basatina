@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "c1ad4292731d",
+   "pub": "2026-12-12T18:11Z",
+   "titulo": "Ciclista herido grave tras atropello en la NA-2310 de Ardanaz de Egüés",
+   "texto": "Un ciclista resultó herido de gravedad este viernes tras ser atropellado por un vehículo en la carretera NA-2310, a su paso por Ardanaz de Egüés, en el Valle de Egüés. El suceso ocurrió en el punto kilométrico 17,4 de la vía.\n\nSOS Navarra 112 recibió el aviso a las 16:07 horas y desplegó en el lugar una ambulancia medicalizada de soporte vital avanzado y patrullas de la Policía Foral. El herido fue trasladado al Hospital Universitario de Navarra en Pamplona con pronóstico grave, presentando politraumatismos.\n\nLa Policía Foral está instruyendo las diligencias del accidente. Hasta el momento no se han ofrecido más detalles sobre las circunstancias en que se produjo el atropello.",
+   "pueblo": "Ardanaz de Egüés",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/herido-grave-ciclista-41-anos-sufrir-atropello-ardanaz-eguees-845541-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/herido-grave-un-ciclista-de-41-anos-tras-ser-atropellado-en-la-na-2310-en-ardanaz-de-eges/"
+    }
+   ]
+  },
+  {
    "id": "461fe55ced59",
    "pub": "2026-12-12T18:10Z",
    "titulo": "El juez Moreno cita a técnicos de Belate y reclama documentos a Comptos",
