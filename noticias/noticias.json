@@ -1,19 +1,19 @@
 {
-"t": "2026-12-12T09:50Z",
+"t": "2026-12-12T10:20Z",
 "items": [
+{
+"t": "Fernando Vidaurre recibe el premio Cámara de Comercio 2026",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/fernando-vidaurre-premio-camara-de-comercio-2026/",
+"f": "Pamplona Actual",
+"d": "2026-12-12T09:55Z",
+"c": "Economía"
+},
 {
 "t": "SITNA impulsa avances en IDENA con nuevos servicios geográficos presentados en JIIDE de Oporto",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-tecnologia/navarra-presenta-en-oporto-dos-desarrollos-pioneros-del-visor-de-informacion-geografica-idena/",
 "f": "Pamplona Actual",
 "d": "2026-12-12T09:48Z",
 "c": "Navarra"
-},
-{
-"t": "Al menos 700 heridos y un muerto tras fuertes detonaciones en fábrica de explosivos serbia",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/12/700-heridos-muerto-fuertes-detonaciones-fabrica-explosivos-serbia-845599-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T09:44Z",
-"c": "Sucesos"
 },
 {
 "t": "Murillo el Cuende decide el futuro de las plantas de biometano este domingo",
@@ -121,13 +121,6 @@
 "c": "Navarra"
 },
 {
-"t": "¿Quiénes son los citados a declarar por el caso Belate? Cuatro funcionarios que vieron cosas raras y no se callaron",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/quienes-son-citados-declarar-caso-belate-cuatro-funcionarios-vieron-cosas-raras-no-callaron-845564-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Felipa, de 91 años, a las sanitarias que la atienden en casa: \"A estas alturas, ya os quiero como si fuerais hijas mías\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/12/felipa-91-anos-sanitarias-atienden-casa-alturas-quiero-fuerais-hijas-845560-22.html",
 "f": "Diario de Navarra",
@@ -144,6 +137,13 @@
 {
 "t": "La tienda que hace \"la vida más sencilla\" en el mundo de la informática",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/12/tienda-vida-sencilla-mundo-informatica-845473-24.html",
+"f": "Diario de Navarra",
+"d": "2026-12-12T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "¿Quiénes son los citados a declarar por el caso Belate? Cuatro funcionarios que vieron cosas raras y no se callaron",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/quienes-son-citados-declarar-caso-belate-cuatro-funcionarios-vieron-cosas-raras-no-callaron-845564-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-12T04:00Z",
 "c": "Navarra"
@@ -172,6 +172,20 @@
 {
 "t": "Vuelve el Euskal Jai Berri",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/12/vuelve-euskal-jai-berri-845575-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-12T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El Tribunal Constitucional vuelve a examinar la plusvalía municipal de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/tribunal-constitucional-vuelve-examinar-plusvalia-municipal-navarra-845556-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-12T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El hospital que lleva 20 años entrando en las casas de la Ribera",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/12/hospital-lleva-20-anos-entrando-casas-ribera-845546-22.html",
 "f": "Diario de Navarra",
 "d": "2026-12-12T04:00Z",
 "c": "Navarra"
@@ -342,13 +356,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/doble-derrota-de-navarra-en-su-estreno-en-primera-del-campeonato-de-espana-femenino-sub-14-y-sub-16/",
 "f": "Pamplona Actual",
 "d": "2026-12-11T17:27Z",
-"c": "Navarra"
-},
-{
-"t": "Pamplona reduce infracciones penales un 6,2 % en los primeros nueve meses del año",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/las-infracciones-penales-han-descendido-un-62-en-los-nueve-primeros-meses-del-ano-en-pamplona/",
-"f": "Pamplona Actual",
-"d": "2026-12-11T17:13Z",
 "c": "Navarra"
 },
 {
@@ -658,13 +665,6 @@
 "f": "Europa Press",
 "d": "2026-12-11T08:16Z",
 "c": "Sucesos"
-},
-{
-"t": "La Orquesta Mondragón, Carolina Yuste y J. J. Vaquero, en Tudela",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/11/orquesta-mondragon-carolina-yuste-j-j-vaquero-tudela-845397-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-11T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "Tafalla aprueba un presupuesto al alza con 4,4 millones en inversiones",
