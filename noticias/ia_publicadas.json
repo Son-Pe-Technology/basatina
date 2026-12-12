@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "461fe55ced59",
+   "pub": "2026-12-12T18:10Z",
+   "titulo": "El juez Moreno cita a técnicos de Belate y reclama documentos a Comptos",
+   "texto": "La Audiencia Nacional ha ordenado que comparezcan ante el juzgado cuatro personas relacionadas con las obras del túnel de Belate. Tres de ellas integraban la mesa de contratación y emitieron votos en sentido contrario a la mayoría; la cuarta es un auditor de la Cámara de Comptos que alertó sobre posibles irregularidades. El auto judicial, fechado el 30 de noviembre y notificado el 1 de diciembre, también exige al organismo de control que aporte toda la documentación sobre la duplicación de los túneles.\n\nEl magistrado Ismael Moreno ha respondido así a un requerimiento del fiscal de Anticorrupción Luis Pastor. La investigación se centra en cómo el Gobierno de Navarra otorgó el contrato de obras por 62,8 millones de euros a una unión temporal de empresas formada por Acciona y Servinabar. Esta última mantiene vínculos con un exdirigente socialista que está siendo investigado en otra causa sobre supuestos amaños en contratación pública. En noviembre, la Guardia Civil remitió un informe con cinco páginas detallando lo que considera \"posibles irregularidades\".\n\nEn julio de este año, la Cámara de Comptos concluyó que no existían problemas contables. También la comisión de investigación del Parlamento de Navarra desestimó la existencia de presiones políticas. Sin embargo, uno de sus auditores había manifestado su desacuerdo mediante una cláusula de discrepancia en las cuentas generales autonómicas, lo que motivó que el caso llegara al juzgado.\n\nEl Gobierno de Navarra ha manifestado su disposición a colaborar en la investigación y ha señalado que el llamamiento a declarar de personas como testigos es un trámite normal en un proceso judicial que \"no implica conclusión alguna\" sobre posibles responsabilidades. Las fechas concretas de las comparecencias aún no se han fijado y dependerán de las notificaciones que curse el juzgado.",
+   "pueblo": "Belate",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/el-juez-moreno-citara-como-testigos-a-los-tres-vocales-discrepantes-de-la-mesa-de-belate-y-reclama-documentacion-a-comptos/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/juez-pedraz-citara-declarar-testigos-tecnicos-juridicos-mesa-belate-auditor-comptos-845526-15.html"
+    }
+   ]
+  },
+  {
    "id": "0a8acba176ac",
    "pub": "2026-12-12T18:09Z",
    "titulo": "Fernando Vidaurre recibe el Premio a la Trayectoria de la Cámara de Comercio",
