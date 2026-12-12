@@ -1,4 +1,4 @@
-Noticias curiosas 2026-12-12T00:43 (turno 2026-12-11-n)
+Noticias curiosas 2026-12-12T06:00 (turno 2026-12-12-m)
 Telecinco           30 leídos ·   5 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
 Telecinco           30 leídos ·   0 curiosas · https://www.telecinco.es/noticias/rss.xml
 Cuatro              30 leídos ·   0 curiosas · https://www.cuatro.com/noticias/rss.xml
@@ -7,13 +7,13 @@ laSexta             18 leídos ·   0 curiosas · https://www.lasexta.com/rss/35
 20minutos          190 leídos ·   1 curiosas · https://www.20minutos.es/rss/
 El Español          30 leídos ·   0 curiosas · https://www.elespanol.com/rss/curiosidades/
 COPE                50 leídos ·   0 curiosas · https://www.cope.es/rss/actualidad/sociedad.xml
-ABC                  0 leídos ·   0 curiosas · SIN RSS
+ABC                 25 leídos ·   0 curiosas · https://www.abc.es/rss/2.0/sociedad/
 La Vanguardia      100 leídos ·   1 curiosas · https://www.lavanguardia.com/rss/vida.xml
-HuffPost            48 leídos ·   0 curiosas · https://www.huffingtonpost.es/feeds/index.xml
+HuffPost            42 leídos ·   0 curiosas · https://www.huffingtonpost.es/feeds/index.xml
 elDiario.es        112 leídos ·   0 curiosas · https://www.eldiario.es/rss/
 Cadena SER         100 leídos ·   0 curiosas · https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
 El Correo          100 leídos ·   0 curiosas · https://www.elcorreo.com/rss/2.0/?section=
-Diario de Navarra  110 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
-Google Noticias    338 leídos ·  46 curiosas · 5 búsquedas (35 medios)
+Diario de Navarra  109 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
+Google Noticias    332 leídos ·  46 curiosas · 5 búsquedas (35 medios)
 Total: 53
-Noticia del turno: Qué.es · El mayor mercado de abastos de Europa está en Bilbao: récord Guinness y el mejor pescado para Nochebuena
+Noticia del turno: Viajar · El mayor mercado de abastos cubierto de Europa tiene récord Guinness y está junto a una ría del norte de España: vidrieras art déco y el mejor pescado de la costa para la cena de Nochebuena

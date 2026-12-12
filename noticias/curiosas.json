@@ -1,14 +1,7 @@
 {
-"t": "2026-12-11T23:43Z",
-"turno": "2026-12-11-n",
+"t": "2026-12-12T05:00Z",
+"turno": "2026-12-12-m",
 "dest": [
-{
-"k": "2026-12-08-m",
-"t": "Carmen Machi cuenta en 'La Revuelta' la surrealista anécdota que vivió con Robert De Niro en Madrid",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcXJYYk9Fb056ZGxSN3lnZThjRUw5bkZBMHRFTUQ1WEoxSU1JUFZQdkYxM0ZseENMUm83cXpyQ0hPWU1wWEJkY0ZmYXppOGt0RkczRHh5dmxZZXlXYURhNWpUNlJId3B4eWJlNVg3dFlCdm55cFNSaTYyaDhibF9RMkZCNHVBUXZsQ0FDR3JacGZkdGhpNzQzeXI5MGlnVHlUeU9KV3QwTF8zdE1TdWs1UTc5aWRQS3dxOWRB0gHAAUFVX3lxTE5OQk5HMmE5M21EVWVQcUVmZjBmV0ZzOWtQM0JsRHEyaVRydFZCZHNGazJtdlJfRnBmRXc5dHBWTHo4ZHlLNHU3ZThtMS1VaDZNNk9QVDFubVYxUjVjSkJnMlBjSWlLNEZ0TWpPMW9RejdCUFR2SVJRSnJrRzJDbEJ4VWlfYU5pSG9CSVZzRmtEM0RyVDBwT2dDMldtd29oNTMwY1VIazhkcDlvSGRTS2c2WFZ3QWZPQVJOdFIyS0ZJcA?oc=5",
-"f": "La Opinión de Zamora",
-"d": "2026-12-07T19:08Z"
-},
 {
 "k": "2026-12-08-t",
 "t": "La curiosa razón por la que los marineros vascos llevaban tanta sidra en sus barcos",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iTFM0and4TkRUSzE1N0lxMnIzdEN5SkU2Q2NyV3ZVQ2hnWW5kYUxZMTRjSW5HdmpieGtYcmF2UHVTelQzbU85cVJfV0VXYjJaZF9YdTN3Vmo5bFhvX29XMXBLZTU2amkydkdHaTc3bWQweEV0?oc=5",
 "f": "Qué.es",
 "d": "2026-12-11T19:46Z"
+},
+{
+"k": "2026-12-12-m",
+"t": "El mayor mercado de abastos cubierto de Europa tiene récord Guinness y está junto a una ría del norte de España: vidrieras art déco y el mejor pescado de la costa para la cena de Nochebuena",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2daaXVyb2w1TWd4OVRmREgydEV2R2taNF80TmM0c25JQVlFcU1DazB4bzJ4UVZ4eTg4TFdQVUVwblpZeWJiNTNXZXdORVZWekFaODM4RGFNUXJOS1dGUldERWlDaEJfbU9lLVJ2NW95UEhPR3VJLXViQ0hFcjBBQzFYa3pPTng1NHhoam1Fa2dFcE5ocDZmZ0hoLTfSAaIBQVVfeXFMTmVrSWdEbUZBLVNBRUNLWnNWTVQzdkduRFpDMGxHclBPcl9maXBYQ25mRlBNRGtubEQtVl9YYkE1aWdrNmYxTEY2RlJGLXV5WFJWWFZNRGxoWmwwQ1drMEFWZEY4MHZTaWxvNmVDVFZndW94VERleHE1RmhhMWJ1clRudlVILTB1Uk14V0c5c2p6UEdva2VrbTc5X3E4OG85ZHBR?oc=5",
+"f": "Viajar",
+"d": "2026-12-11T13:15Z"
 }
 ],
 "items": [
@@ -166,20 +166,6 @@
 "p": 4
 },
 {
-"t": "Por qué la flor de Pascua se convirtió en uno de los símbolos de la Navidad: su historia y origen",
-"u": "https://www.telecinco.es/noticias/curioso/20261211/historia-flor-pascua-simbolo-navidad-origenes_18_020762020.html",
-"f": "Telecinco",
-"d": "2026-12-11T04:00Z",
-"p": 4
-},
-{
-"t": "Rasal, el pequeño pueblo aragonés cuya fuente centenaria esconde una curiosa tradición meteorológica",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlVPeXdEUHNNWWdGMFR6Z0ZtbFJpbkd1ZXZ2N3E1bHZDUGtDaVZIUWhIT0hNWllQRmxUY1JKWnBkekVaU2kyZkRQWU1mMFNOVHd0R0RadFBhVTdqVXc2Q2RYQkJxVlV4S2lCSnhtQnd3ZFdUcFVHWnctVkpSVTFRcDdDMHZSTXd1Wkd6RlR5Z2QzRTJENm5wNEVNeFdicG0weHVEYzB4SHpEZEtxd2NvX2JZZ0tFeTA?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-11T02:00Z",
-"p": 4
-},
-{
 "t": "La curiosa anécdota de Guillermo Hermoso de Mendoza en Caxuxi: del ruedo al supermercado",
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjYwRTl0NC1NRURBQkxsZ3ZwZV84Q0VEbnU0Y2l0eWtVcFBBSUhyZE1EOTEtSG5PVlVpa3hOR1g3ek4xWmQ2QW5OcF9tX2h2YTVIMFdGU2RwOGlhM0tPZzNSS05pc3pZR2RIVmNyTUNJTzdrSk5icXktd2FpSUp2X3JSamUwb2hXTHh1UXFSV2F5XzA3SWY0UHFqUG01cDVFUDcxa0p5dG5NR29tVlZEWXhB0gG3AUFVX3lxTFBaUUcteERLYzY4NTc3aXVENFZrYXpVMmRIaHIyVjI3V2UwZmpUSDlva1VSeFQ1dXhYN2xSR1hpTFloWmVaMDhWUXJVdVBiV0treDBqcE40Ujg2Y1NsYkhuaHptbWp5Mkl1dXFPZURFWkZpMHRMcUJzWkU3Q0dnWlBKVHE1RFFsdERVbEFXNE95RGo0NXVDRmpqV1BXSWVfVFY0TGdfWlVzODlNaVdnMTNYUkhmYWpBaw?oc=5",
 "f": "Aplausos.es",
@@ -192,6 +178,13 @@
 "f": "La Razón",
 "d": "2026-12-10T06:00Z",
 "p": 4
+},
+{
+"t": "Un popular restaurante de Vigo ya se puede saborear a sorbos, así es su curiosa nueva propuesta",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWjIyYXZGXzdoUEN0NkxBRE9NME1SZ2xSaXdxNjRKZGNxdTRqYkNNNmpzd1UwQ0JtTi1IRk9pTGRvZll0WVFiM1U5d1FVZXBBMzFTV0E2RGl5YmphemlFQTR5eERsMkpkSVE1WWZNQy1IUmFROTcwQzctRjRXbGx6Mjl2N3VnRDNlTE9GSUIwbzRROWNRbFJ2S3RmTFJNcmNtbnBDRzhyWW13U29GM0ttMjFaU2JWSC16U2oxUHZsbHRiQ1dYdWNLR9IBzgFBVV95cUxPUWlpbnhkcXRQenVPTVFWanBqaEI5aURpUFQxc1ZldmNMRnlqc1UzUU16Qi02WWg5Z0p3NnlEQThGRk1HLVV0YmhUWEJGTDRnZkpPQzc4cHNhc3g3bXVjZFdJRHhVUlI5d1FtdEI5Ny1TcUtJdjdlUDJTSlpRdkhLV282RUFXUWhCeVh6M3VwSDJVSXdKQ2l3S28wQ2h3RHJYbldTLVoxckgyRmpWTW1sdzk3d1hjMnNVUnNLR2lFbXdYM3pxbmN5TUZhWnlvUQ?oc=5",
+"f": "Metropolitano.gal",
+"d": "2026-12-11T22:42Z",
+"p": 3
 },
 {
 "t": "Objetivo: salvar al desmán ibérico o toupeira de agua, un curioso vecino de los ríos de Ourense al borde la extinción",
@@ -285,10 +278,17 @@
 "p": 3
 },
 {
-"t": "‘Matar a un oso’, un excelente thriller para un insólito caso real",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWVMcURibmlpODZaMHp3ZWc5c0FxMmN0T2JoYzVhck96bDd1alY3TXRmMjFseDlZREhDRFFieWFBa1pGN204N0ZXakNVendKTHU3bWF4NTYyOWNQeUFhMFRfdGhtVkRrM3Z2VEFNek92YjZROUwtblN4d0w4ci10dHo3MnVydzNQcGhmOV9UancyMi00OXFocjFNdkUwZHd1a25FRURNMnc5MVhqcGZOYV84S1pha2vSAcsBQVVfeXFMUGp0U040YWo0My0tTmJ3MFcxc1BRZ0czTm5DNDR2ZWxlbWU3WkU2eHE0b0hISWwzTlVLdlQwcTRpYldGV0drRlNLYWkyTFFTaVE0c1J5dW9sMnBHTG1MbnJ4MEtMbl9BUDcwYksyT3N1ZnlheW14R20xM3pjVWRVVGNlV2h4NzFYMmRjR0FGZVdDYkpBbkVzWFRSWUh3Z0twVE1YT3kzLVBuWmoxU2lzSThlOU5mMDNZRGZYMVVneGs2RzFlZ2YxQ1ZsMjQ?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-11T04:30Z",
+"t": "Por qué la flor de Pascua se convirtió en uno de los símbolos de la Navidad: su historia y origen",
+"u": "https://www.telecinco.es/noticias/curioso/20261211/historia-flor-pascua-simbolo-navidad-origenes_18_020762020.html",
+"f": "Telecinco",
+"d": "2026-12-11T04:00Z",
+"p": 3
+},
+{
+"t": "Rasal, el pequeño pueblo aragonés cuya fuente centenaria esconde una curiosa tradición meteorológica",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlVPeXdEUHNNWWdGMFR6Z0ZtbFJpbkd1ZXZ2N3E1bHZDUGtDaVZIUWhIT0hNWllQRmxUY1JKWnBkekVaU2kyZkRQWU1mMFNOVHd0R0RadFBhVTdqVXc2Q2RYQkJxVlV4S2lCSnhtQnd3ZFdUcFVHWnctVkpSVTFRcDdDMHZSTXd1Wkd6RlR5Z2QzRTJENm5wNEVNeFdicG0weHVEYzB4SHpEZEtxd2NvX2JZZ0tFeTA?oc=5",
+"f": "El Confidencial",
+"d": "2026-12-11T02:00Z",
 "p": 3
 },
 {
@@ -332,6 +332,13 @@
 "f": "Telecinco",
 "d": "2026-12-09T06:30Z",
 "p": 3
+},
+{
+"t": "‘Matar a un oso’, un excelente thriller para un insólito caso real",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWVMcURibmlpODZaMHp3ZWc5c0FxMmN0T2JoYzVhck96bDd1alY3TXRmMjFseDlZREhDRFFieWFBa1pGN204N0ZXakNVendKTHU3bWF4NTYyOWNQeUFhMFRfdGhtVkRrM3Z2VEFNek92YjZROUwtblN4d0w4ci10dHo3MnVydzNQcGhmOV9UancyMi00OXFocjFNdkUwZHd1a25FRURNMnc5MVhqcGZOYV84S1pha2vSAcsBQVVfeXFMUGp0U040YWo0My0tTmJ3MFcxc1BRZ0czTm5DNDR2ZWxlbWU3WkU2eHE0b0hISWwzTlVLdlQwcTRpYldGV0drRlNLYWkyTFFTaVE0c1J5dW9sMnBHTG1MbnJ4MEtMbl9BUDcwYksyT3N1ZnlheW14R20xM3pjVWRVVGNlV2h4NzFYMmRjR0FGZVdDYkpBbkVzWFRSWUh3Z0twVE1YT3kzLVBuWmoxU2lzSThlOU5mMDNZRGZYMVVneGs2RzFlZ2YxQ1ZsMjQ?oc=5",
+"f": "EL PAÍS",
+"d": "2026-12-11T04:30Z",
+"p": 2
 },
 {
 "t": "La llamada más surrealista de 'El hormiguero': una espectadora se la juega a Karlos Arguiñano",
@@ -384,8 +391,8 @@
 },
 {
 "t": "El insólito reto de esta Navidad: comer un bocadillo de polvorones sin beber agua",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmJvd1gxbzZGQkowQzBHM3NKWVlwVF9EMHdCX0I2MzdQdENIQ0lYenhBampqTTlqSzUyQXRuQ3ZFUUMxWmxiSk1SLVg1LW0yaDBwak5LQ2xVMUlOZXhuWUJlVXBzNUlHYkJXVlhGMlBxTXZzSDUwSy1PNlJNdUxxZ1AyVWRKcDBjcWlYMVNWeE9xWnlkVGZHNU5UbkoxRU5JZDUxbXdkZWt1YTJGYkpLRno5SGhaOUdCNGfSAb8BQVVfeXFMTkhUZDQ5aFlrU09UYTBrX1dabFNGX0M2NjV4OTBYMnBOakxYd01aT3lEazVfa0pmeW5odE1qa0VrSzhuTUdNUm1lN1FoX290RS0tdXpPSGdDYVJxM0tzcVRBNFNwOU1ONGotaDhFeWtxeHB3aXkxcGw2YlMtaUVndlE3TWlkOHNmMnhmQ3o2ZVppekktVTdBQ1VTeFhtYjI2ZDZPLVFod05obE53TlNxeWVad2d5T01TMjRENF9XTXc?oc=5",
-"f": "Deia",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMC03bS02S2dLaHNyNDNHT1l1V051aFRMUnVoelFfVGMxTXRKeVoyZkpFek8zbWhqZ0tYcWZMZ2FUcmFZdk9LWlNNOVpFQ3E5SjJmeTh2dERHQW9hcGkyYlFJS2xqOXJkaHFMN1dVN09FajBseGY2OUVFTlNzd2tHSUZjRVJZLXFXaS1kWXlpU2t3bklzTm9Fdm53WTZ4TUowaWJ4X2dmeHdlSzNTWU1yVE5oNEpmN3JKN195UGx1MERkbC1NbEcyREphSdIB0AFBVV95cUxOSHNLRHFLQnVTcmF5c3pyRW42WXBGdFpwNkxmcENVUDlPU3ZBTTRtWW9OQ0swVkFqVlFvRW4zYlh6TldzdEV4X3JFYTAwdTJsVFNVSlB3OXExa2J2aktCRFYtT1dKVlNzRHJpMXp1NGtKS054THJ6YXNtcHJzY1MtSWVucXBOWm1PblZWdnltclN0QnpMRkJLdEpCSG1VRUpkTWl3dDhjbl9XTm5ZV2lObnpYeURlcXlLVDlqOUpCNW00ZHlkcEpKZ2lpSjVPTjc2?oc=5",
+"f": "Noticias de Navarra",
 "d": "2026-12-10T12:37Z",
 "p": 2
 },
@@ -450,13 +457,6 @@
 "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRmNrTWM0dGtrbWFBaEF6X3BJWmxiNFVucDYyVnMxWEZ1eEp3Q1E3UHdGZXh6UnhPaXk0WWJyRGdBN2VGMDFKTFdIc3o2R1B1VGhjU0twZnZRSGlQMUhaVjk4ZVJNSXdHMmFMdENsVlI2VmpOTFczaFpJUjQ0eHNvc1ZRbXkxQ0sxejEydW5fcFFpU1Rkb192NWFVYnpSTjZPVm9XMDl2bjJ0VllpaWhYZzRSeWZTcnJQbXFPR3BKc0RRSFpfb3lqWlBrTW41QVItRnJSYTg2V3ZSckZmRmV5d2owSFpLTkk0aGZoTw?oc=5",
 "f": "20 Minutos",
 "d": "2026-12-10T06:16Z",
-"p": 2
-},
-{
-"t": "La curiosa fobia de Patricia Conde y cómo la descubrió: \"No lo pude soportar\"",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeFZoWnBvdXJFcXlqMEQ2dnVBMnBCZW15djJyZXdCRmF6NUZhamZjQkVBc3FIdmJ6U01DM3VFVHMzQm1Ec3RLVUlaa2hyaGRSaWdzUVg1XzBiSUdaZFFJQnRlX01LblJoc21GNEU2RkNidlAyV1NqUll0WWxLMXdDdF9LMmNlMjJ4YmtNVWdlWW56SmdDR1lWaE5XeUN3cFF0X1dHcnYxXzVvUTZhWVFJMg?oc=5",
-"f": "20 Minutos",
-"d": "2026-12-10T01:30Z",
 "p": 2
 }
 ]
