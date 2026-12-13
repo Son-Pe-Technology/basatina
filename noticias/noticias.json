@@ -1,6 +1,20 @@
 {
-"t": "2026-12-13T09:20Z",
+"t": "2026-12-13T09:50Z",
 "items": [
+{
+"t": "Un libro analiza cómo el cambio en Navarra generó ruido pero transformó poco",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/un-libro-colectivo-concluye-que-el-cambio-en-navarra-ha-hecho-mucho-ruido-y-ha-transformado-poco/",
+"f": "Pamplona Actual",
+"d": "2026-12-13T09:41Z",
+"c": "Cultura"
+},
+{
+"t": "Muere apuñalado un joven en Sevilla tras discutir por el volumen de la música de un coche",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/13/muere-apunalado-joven-sevilla-discutir-volumen-musica-coche-845686-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T09:27Z",
+"c": "Sucesos"
+},
 {
 "t": "Dos atendidos por inhalación de humo en el incendio de una vivienda en Badostáin",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/dos-atendidos-inhalacion-humo-incendio-vivienda-badostain-845685-16.html",
@@ -51,18 +65,18 @@
 "c": "Navarra"
 },
 {
-"t": "Fallece Demetrio Martínez de Azagra, expresidente del consejo de Diario de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fallece-demetrio-martinez-azagra-expresidente-consejo-diario-navarra-845680-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T07:49Z",
-"c": "Sucesos"
-},
-{
 "t": "Ramis cuestiona su salida de Osasuna: \"En dos meses es complicado asentar un proyecto, no tuvimos continuidad\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/ramis-cuestiona-salida-osasuna-dos-meses-complicado-asentar-proyecto-no-tuvimos-continuidad-845679-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T07:49Z",
 "c": "Deportes"
+},
+{
+"t": "Fallece Demetrio Martínez de Azagra, expresidente del consejo de Diario de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fallece-demetrio-martinez-azagra-expresidente-consejo-diario-navarra-845680-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T07:49Z",
+"c": "Sucesos"
 },
 {
 "t": "Ardor guerrero",
@@ -749,48 +763,6 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-11T09:53Z",
 "c": "Navarra"
-},
-{
-"t": "La interinidad en la plantilla orgánica del Ayuntamiento desciende cerca de cuatro puntos en un año y se sitúa en el 17,4%",
-"u": "https://www.pamplona.es/actualidad/noticias/la-interinidad-en-la-plantilla-organica-del-ayuntamiento-desciende-cerca-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T09:50Z",
-"c": "Navarra"
-},
-{
-"t": "El coro gospel Alaikapela abre este sábado en la iglesia de Santo Domingo los conciertos navideños que organiza el Ayuntamiento de Pamplona en espacios interiores",
-"u": "https://www.pamplona.es/actualidad/noticias/el-coro-gospel-alaikapela-abre-este-sabado-en-la-iglesia-de-santo-domingo-los",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T09:47Z",
-"c": "Cultura"
-},
-{
-"t": "La Feria de Navidad de la Plaza del Castillo se inaugura este viernes con 36 puestos que ofrecen productos locales de alimentación, artesanía y comercio justo",
-"u": "https://www.pamplona.es/actualidad/noticias/la-feria-de-navidad-de-la-plaza-del-castillo-se-inaugura-este-viernes-con-36",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T09:36Z",
-"c": "Economía"
-},
-{
-"t": "El Ayuntamiento de Pamplona mejora la señalética de la Casa Consistorial para facilitar el acceso a las personas con movilidad reducida a las sesiones plenarias",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-mejora-la-senaletica-de-la-casa-consistorial-para",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T09:32Z",
-"c": "Navarra"
-},
-{
-"t": "El Ayuntamiento compensará con un abono anual gratis en Biziki a las 3.159 personas abonadas del anterior servicio de alquiler de bicicletas eléctricas",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-compensara-con-un-abono-anual-gratis-en-biziki-las-3159",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T09:26Z",
-"c": "Navarra"
-},
-{
-"t": "Nueva normativa contra el gas radón: 12 municipios de Navarra obligados a medir sus centros de trabajo",
-"u": "https://cadenaser.com/navarra/2026/12/11/nueva-normativa-contra-el-gas-radon-12-municipios-de-navarra-obligados-a-medir-sus-centros-de-trabajo-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-11T09:25Z",
-"c": "Deportes"
 }
 ]
 }
