@@ -1,6 +1,20 @@
 {
-"t": "2026-12-13T12:50Z",
+"t": "2026-12-13T13:20Z",
 "items": [
+{
+"t": "La Guardia Civil confirma falsa alarma en Huarte tras maletín sospechoso encontrado en portal",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/la-guardia-civil-descarta-peligro-tras-hallar-un-maletin-sospechoso-en-un-portal-de-huarte-y-confirma-una-falsa-alarma-de-madrugada/",
+"f": "Pamplona Actual",
+"d": "2026-12-13T12:57Z",
+"c": "Sucesos"
+},
+{
+"t": "Cruel derrota para Zabaleta en la Jaula femenina",
+"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/13/cruel-derrota-zabaleta-jaula-femenina-845699-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T12:50Z",
+"c": "Navarra"
+},
 {
 "t": "La Guardia Civil descarta la peligrosidad de un maletín en el interior de un portal en Huarte",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/guardia-civil-descarta-peligrosidad-maletin-interior-portal-huarte-845698-16.html",
@@ -49,13 +63,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-13T09:41Z",
 "c": "Cultura"
-},
-{
-"t": "Muere apuñalado un joven en Sevilla tras discutir por el volumen de la música de un coche",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/13/muere-apunalado-joven-sevilla-discutir-volumen-musica-coche-845686-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T09:27Z",
-"c": "Sucesos"
 },
 {
 "t": "Dos atendidos por inhalación de humo en el incendio de una vivienda en Badostáin",
@@ -401,6 +408,13 @@
 "c": "Cultura"
 },
 {
+"t": "Bomberos forestales reclaman su contratación durante todo el año para no \"jugar a la ruleta rusa\" con los montes",
+"u": "https://www.europapress.es/navarra/noticia-bomberos-forestales-reclaman-contratacion-todo-ano-no-jugar-ruleta-rusa-montes-20261212130719.html",
+"f": "Europa Press",
+"d": "2026-12-12T12:07Z",
+"c": "Navarra"
+},
+{
 "t": "Eba Blanco asegura que el partido queda saneado y sin cargas",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/eba-blanco-dejamos-el-partido-saneado-ordenado-encaminado-y-sin-cargas/",
 "f": "Pamplona Actual",
@@ -468,13 +482,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/murillo-el-cuende-vota-este-domingo-sobre-las-plantas-de-biometano/",
 "f": "Pamplona Actual",
 "d": "2026-12-12T09:42Z",
-"c": "Navarra"
-},
-{
-"t": "Berrioplano ofrece huertas ecológicas vacantes en Berriosuso este lunes",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berrioplano/listado-definitivo-huertas-berriosuso/",
-"f": "Pamplona Actual",
-"d": "2026-12-12T08:42Z",
 "c": "Navarra"
 },
 {
@@ -623,27 +630,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-11T13:42Z",
 "c": "Navarra"
-},
-{
-"t": "La Casa de las Mujeres celebra su séptimo aniversario como espacio de encuentro y formación renovando su convenio de gestión hasta 2030",
-"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-las-mujeres-celebra-su-septimo-aniversario-como-espacio-de-encuentro",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-11T13:18Z",
-"c": "Navarra"
-},
-{
-"t": "La mejor época para comprar coche ya está aquí con ofertas y modelos para todos los gustos",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/mejor-epoca-comprar-coche-ofertas-modelos-todos-gustos-20261211_3492379.html",
-"f": "COPE",
-"d": "2026-12-11T13:09Z",
-"c": "Navarra"
-},
-{
-"t": "Laboral Kutxa ve “señales de mejora” en la industria navarra, aunque la recuperación “sigue sin consolidarse”",
-"u": "https://navarracapital.es/laboral-kutxa-ve-senales-de-mejora-en-la-industria-navarra-aunque-la-recuperacion-sigue-sin-consolidarse/",
-"f": "Navarra Capital",
-"d": "2026-12-11T12:53Z",
-"c": "Economía"
 }
 ]
 }
