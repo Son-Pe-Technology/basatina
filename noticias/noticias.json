@@ -1,6 +1,13 @@
 {
-"t": "2026-12-13T20:50Z",
+"t": "2026-12-13T21:20Z",
 "items": [
+{
+"t": "Moncayola: \"Ya sabemos dónde estamos y los penaltis que le pitan al Madrid\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/moncayola-penaltis-le-pitan-madrid-845733-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T21:03Z",
+"c": "Navarra"
+},
 {
 "t": "Laso-Landa, cuando el sufrimiento tiene premio",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/13/punto-resistencia-laso-landa-aire-peio-martija-845730-47.html",
@@ -23,7 +30,7 @@
 "c": "Deportes"
 },
 {
-"t": "Real Madrid - Osasuna, en directo: Osasuna amenaza antes del descanso",
+"t": "Real Madrid - Osasuna, en directo: Torró falla el gol; Bernardo no perdona",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/real-madrid-osasuna-directo-osasuna-desafia-bernabeu-busca-noche-historica-845724-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T18:21Z",
@@ -84,6 +91,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-13T16:38Z",
 "c": "Navarra"
+},
+{
+"t": "Extinguido un incendio en una vivienda de Estella",
+"u": "https://www.europapress.es/navarra/noticia-extinguido-incendio-vivienda-estella-20261213173546.html",
+"f": "Europa Press",
+"d": "2026-12-13T16:35Z",
+"c": "Sucesos"
 },
 {
 "t": "Fallece a los 87 años Lee Majors, icono de 'El hombre de los seis millones de dólares'",
@@ -240,13 +254,6 @@
 "c": "Navarra"
 },
 {
-"t": "Ramis cuestiona su salida de Osasuna: \"En dos meses es complicado asentar un proyecto, no tuvimos continuidad\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/ramis-cuestiona-salida-osasuna-dos-meses-complicado-asentar-proyecto-no-tuvimos-continuidad-845679-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T07:49Z",
-"c": "Deportes"
-},
-{
 "t": "Fallece Demetrio Martínez de Azagra, expresidente del consejo de Diario de Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fallece-demetrio-martinez-azagra-expresidente-consejo-diario-navarra-845680-15.html",
 "f": "Diario de Navarra",
@@ -284,13 +291,6 @@
 {
 "t": "Fuku Cards llega a Pamplona el 19 de diciembre",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fuku-cards-llega-pamplona-19-diciembre-845510-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "La Cadena, el bar restaurante de Lerín donde los nietos continúan lo que empezaron sus abuelos",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/cadena-bar-restaurante-lerin-nietos-continuan-empezaron-abuelos-845381-19.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
@@ -354,6 +354,13 @@
 {
 "t": "Familias de la zona de Lekunberri exigen en Pamplona tener pediatra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/familias-zona-lekunberri-exigen-pamplona-pediatra-845655-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "La Cadena, el bar restaurante de Lerín donde los nietos continúan lo que empezaron sus abuelos",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/cadena-bar-restaurante-lerin-nietos-continuan-empezaron-abuelos-845381-19.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
