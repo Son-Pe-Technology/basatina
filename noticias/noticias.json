@@ -1,6 +1,20 @@
 {
-"t": "2026-12-13T07:50Z",
+"t": "2026-12-13T08:20Z",
 "items": [
+{
+"t": "El accidente de un camión articulado provoca un estrechamiento en la calzada de la N-121-A en Olave",
+"u": "https://www.europapress.es/navarra/noticia-accidente-camion-articulado-provoca-estrechamiento-calzada-121-olave-20261213091044.html",
+"f": "Europa Press",
+"d": "2026-12-13T08:10Z",
+"c": "Sucesos"
+},
+{
+"t": "Tudela presenta el nuevo modelo para sus piscinas con la gestión directa de Narangel y abonos más baratos",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-presenta-nuevo-modelo-piscinas-gestion-directa-narangel-abonos-baratos-20261213_3492309.html",
+"f": "COPE",
+"d": "2026-12-13T08:00Z",
+"c": "Navarra"
+},
 {
 "t": "Fallece Demetrio Martínez de Azagra, expresidente del consejo de Diario de Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fallece-demetrio-martinez-azagra-expresidente-consejo-diario-navarra-845680-15.html",
@@ -58,8 +72,8 @@
 "c": "Navarra"
 },
 {
-"t": "Tratamiento mecánico, reducción de emisiones y producción de biogás",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/tratamiento-mecanico-reduccion-emisiones-produccion-biogas-845649-16.html",
+"t": "La comarca tratará, casi tres décadas después, sus residuos",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/comarca-tratara-tres-decadas-residuos-845644-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
@@ -95,6 +109,13 @@
 {
 "t": "El gran desafío de Goiuri Zabaleta en la Jaula",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/13/gran-desafio-goiuri-zabaleta-jaula-845664-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Tratamiento mecánico, reducción de emisiones y producción de biogás",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/tratamiento-mecanico-reduccion-emisiones-produccion-biogas-845649-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
@@ -179,6 +200,13 @@
 {
 "t": "Una pareja de Barañáin recrea en un belén navideño la fábrica de Knorr-Bremse de Agustinos",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/pareja-baranain-recrea-belen-navideno-fabrica-knorr-bremse-agustinos-dnexclusivo-845626-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-12T18:00Z",
+"c": "Navarra"
+},
+{
+"t": "La huella del oso se alarga en Roncal",
+"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/12/huella-oso-alarga-roncal-dnexclusivo-845621-26.html",
 "f": "Diario de Navarra",
 "d": "2026-12-12T18:00Z",
 "c": "Navarra"
@@ -322,13 +350,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-12T11:27Z",
 "c": "Deportes"
-},
-{
-"t": "Herido en una colisión entre un coche y una moto en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/herido-colision-coche-moto-pamplona-845606-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T11:23Z",
-"c": "Sucesos"
 },
 {
 "t": "Una joven, herida en una colisión frontal entre dos vehículos en Cizur Menor",
@@ -784,13 +805,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-11T08:25Z",
 "c": "Economía"
-},
-{
-"t": "Policía Foral y Gobierno de Navarra inician una campaña especial de control del transporte escolar",
-"u": "https://www.europapress.es/navarra/noticia-policia-foral-gobierno-navarra-inician-campana-especial-control-transporte-escolar-20261211091649.html",
-"f": "Europa Press",
-"d": "2026-12-11T08:16Z",
-"c": "Sucesos"
 }
 ]
 }
