@@ -1,5 +1,5 @@
 {
-"t": "2026-12-13T05:25Z",
+"t": "2026-12-13T11:25Z",
 "turno": "2026-12-13-m",
 "dest": [
 {
@@ -89,18 +89,25 @@
 ],
 "items": [
 {
-"t": "Eneko Aruabarrena, el juguetero vasco que ha dado un \"petardazo\" con este peculiar regalo: una cabeza con granos y puntos negros para reventar",
-"u": "https://www.telecinco.es/noticias/euskadi/20261212/eneko-aruabarrena-juguetero-xenpelar-kulturdenda-errenteria-guipuzcoa-cabeza-espinillas-exito-redes_18_020941498.html",
-"f": "Telecinco",
-"d": "2026-12-12T05:30Z",
-"p": 6
-},
-{
 "t": "Los amantes de los perros salchicha en Gandia y el resto de la Safor buscan batir un Récord Guinness",
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVYzaUZMWnlkRmpvRXZzYlczSTUzOEx6dWxucm1wZFdIV1dWa0xBOU5DRzNKWE5YOTNCLW15Wi1DamNuMV81N2VnOHlZZUMyTlB2VVI0SWt3ZW5WbFF1alU2Z29aSW1Jc0hTSlpKT1pfS29lV2tVbWhhMjFBeVhYOUQ3NzFDUmZ1NzFITE9oRjRGMWhMQlZSRVdR0gGfAUFVX3lxTE5Zb2s2OVp6QXVkaEREdmh2TURnbXdlWmYzUkY1ZUN5SlpQcmFKWE5wbDc0YXVYbTkzUUxvck40SC1zdkk2U1Nwd2F1NkdIbWotSDhhbmpRc2xScWhkd1ZUV1ZBS2gtbjk0NzR6RGowOHphQmM2UGxQMVljTWt1S0hzTFdXaHNOV1dxZDNNc1dBVFRzNkxXdVdMOFBiQXRzSQ?oc=5",
 "f": "Levante-EMV",
 "d": "2026-12-11T05:01Z",
 "p": 6
+},
+{
+"t": "Un profesor de Madrid convierte 'La Graciosa' de Quevedo en un villancico viral con sus alumnos",
+"u": "https://cadenaser.com/canarias/2026/12/13/un-profesor-de-madrid-convierte-la-graciosa-de-quevedo-en-un-villancico-viral-con-sus-alumnos-radio-club-tenerife/",
+"f": "Cadena SER",
+"d": "2026-12-13T10:57Z",
+"p": 5
+},
+{
+"t": "Eneko Aruabarrena, el juguetero vasco que ha dado un \"petardazo\" con este peculiar regalo: una cabeza con granos y puntos negros para reventar",
+"u": "https://www.telecinco.es/noticias/euskadi/20261212/eneko-aruabarrena-juguetero-xenpelar-kulturdenda-errenteria-guipuzcoa-cabeza-espinillas-exito-redes_18_020941498.html",
+"f": "Telecinco",
+"d": "2026-12-12T05:30Z",
+"p": 5
 },
 {
 "t": "El mayor mercado de abastos de Europa está en Bilbao: récord Guinness y el mejor pescado para Nochebuena",
@@ -145,17 +152,38 @@
 "p": 4
 },
 {
+"t": "El insólito motivo por el que los niños de Jerez ya no podrán disfrutar del columpio principal de la Plaza del Progreso después de que el Ayuntamiento haya optado por dejar la estructura vacía",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oM0JzeWVGMXNqNEI5b29RUDhHYTdXVHU5UWJvenpLZVpDbzhObWJMWV9QbzVhVFZ3OFZGRGtDQnFvMVNFa2VLTlVCOW13UEpYVC1pX3JOYkpGbGlVSllQV3JKRlBCLWNUbHo4Nm9fT2ptR2dqXzFSeW5OQ0Jldw?oc=5",
+"f": "Jerez Sin Fronteras",
+"d": "2026-12-13T09:31Z",
+"p": 3
+},
+{
+"t": "Este robot aspirador tiene IA para reconocer objetos: es especial para casa con perros o gatos",
+"u": "https://www.20minutos.es/ofertas-descuentos/este-robot-aspirador-tiene-ia-para-reconocer-objetos-es-especial-para-casa-con-perros-gatos_7072439_0.html",
+"f": "20minutos",
+"d": "2026-12-13T09:00Z",
+"p": 3
+},
+{
+"t": "Natalia Lacunza: \"Monetizar tu creatividad no mola. Tu música vale menos si no es viral\"",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/13/natalia-lacunza-monetizar-creatividad-no-mola-musica-vale-no-viral-845684-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T08:42Z",
+"p": 3
+},
+{
+"t": "Marouane y Toni, de los mercadillos a vender duchas por toda España gracias a un vídeo viral: \"Le hemos salido a la gente hasta en la sopa\"",
+"u": "https://www.20minutos.es/nacional/marouane-toni-los-mercadillos-vender-duchas-por-toda-espana-gracias-un-video-viral-le-hemos-salido-gente-hasta-sopa_7069880_0.html",
+"f": "20minutos",
+"d": "2026-12-13T07:02Z",
+"p": 3
+},
+{
 "t": "El Jaén insólito que se esconde entre olivos",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGtmYXVQdEJ6YlpOdlFXNGpjOFJHbnl5TXF5VGdieV8yaExZR1h3V1hENzI5LUZCWGpUTjBoWnh2UXV5YjlmUFlFVHNwM0R6UzVXbkFLX3M3c1dud3BnZTRlaFpqbmxxMjU1Ukp0d2E1WXFVWUNSYkhkOXFzb2dkanJwTU9IRUJaU0dHVm4tUnZ4czlEY0MtWFFUcGFtTDBOaEZTNEFBY9IBrAFBVV95cUxOZ2NuVkYxNkhDS004d3FSQVhXUXhHZTdjWDRzYWxBZWt2Qi1feUtMZDVUVU1KQ3RhRkZlNTdrQzA4dXFRRS1oa3ZJc2tDMnpZRE1ISHU3TzJTSTljVFhGMjNHNHJBWGZpUlBEcUIwNmJFX2FfRGZWeDNoRmhTdHlWMTd0N3FST1J3TjJiMl9JcjdEWTc5bjVPTVhDZzF5TXV4MEpEQ1VuX0RHcTdG?oc=5",
 "f": "La Opinión de Málaga",
 "d": "2026-12-12T22:59Z",
-"p": 3
-},
-{
-"t": "Raphinha y Fermín hacen olvidar las ausencias de Lamine Yamal y Pedri en el Barça a base de récords",
-"u": "https://cadenaser.com/nacional/2026/12/12/raphinha-y-fermin-hacen-olvidar-las-ausencias-de-lamine-yamal-y-pedri-en-el-barca-a-base-de-records-cadena-ser/",
-"f": "Cadena SER",
-"d": "2026-12-12T21:06Z",
 "p": 3
 },
 {
@@ -170,41 +198,6 @@
 "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaYnZHcm1fUW5sN1NvWnlWUnc3dEdMck5JcWF1aURJU0plQ0EteVpsLTNfSk8yX3VJQ3hmMVNIVjdpYktVV1pucGZCN0J3Qi13b0oyR1MxRGw4d1haVG1vM1Q5alNHX0pNU3RBMFhWQTV2ZVZFNWdR?oc=5",
 "f": "Qué.es",
 "d": "2026-12-12T13:06Z",
-"p": 3
-},
-{
-"t": "La I Grinch Run reúne a 600 participantes en una divertida carrera",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG1yTE00cEg4UUtqT3MtdXZQTVBkbzVZd3BXb3hvV2JINWV5MDhHVFdKUDJDeXZaMnpWWmxUOEpBMEFCd1ZUWXg3cVFYN0JlN0FmbkRoZ202QmwxUVJYa0llUVNlNkw2TWphWjQ0OUxHTl9YWWtuUmJXQ3FjMlQ4X1ZVbWhxQk8yalBtczZVU0lmMmVJbllTNk55dU9vTXVlNVExczItRWFzdnU3anZlS1lhT3NyQ2U3OUNDeW9KRGZHUmJYcWgwVUU0T3FJTS05cWUzX3QzYUdFZTBFVTZFbQ?oc=5",
-"f": "Ayuntamiento de Aljaraque",
-"d": "2026-12-12T09:23Z",
-"p": 3
-},
-{
-"t": "¿Tomas Ozempic? El insólito hallazgo en las mamografías que tiene en vilo a los radiólogos",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSVVNSHllZGZfMXQ5Rlpqam9WTkVwa2c3NEJhSmJNRDdrVFJtbkYzT0h5TUhRSUhUWWJBUnVSQ0NIRnMzTElvNzE5RW52dWl3WHUxMUlEYm5iTnRwd2M3RndyNDJPdGJOS29rTEhpV1dLRGZaNHc?oc=5",
-"f": "El Faro de Ceuta",
-"d": "2026-12-12T08:33Z",
-"p": 3
-},
-{
-"t": "'Casos pendientes', una divertida y disparatada parodia de 'Expediente X'",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVpZY0FTOUs4TUdNazQzU1ljQm5SSE1VbXh1UU1ITHZoMExRNXB6cXRXc2tlM0JPLVhOdkRVWnl4NWE3cGx6VGtfOFFKVDRRTHF6VWhnczc2NFcxb2ptOHFEWG16elRwSGFucUFpRzVXTmxyVVhUUlRPU2t5NWY0VzN0YVp5YllkRjRUcTUxVHR3cGtsN2J2T1JhUzNfV0R0MGpXVGw2VElsNWZUaGE4?oc=5",
-"f": "RTVE.es",
-"d": "2026-12-12T08:24Z",
-"p": 3
-},
-{
-"t": "El Deportivo más insólito: un once con Nikola Tesla, Darwin y Blas de Lezo",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdnEwUnlkQzJXQUZSX0pTREJwWjhKdS02RG9xSXhLT3N3Xzk5bFJWNm5EYXRvUFNheTlac2JkTUI1TklNalpUSHZZM3Rtc1lzVzBodTVob3ltSkg4d2ROZnc4YUNvY0R2eXg2LS0wbEp1TUZ6Q3hHbWNUUW5sSU1abUxnRXRYcVMxNG42YmlLSE01eFVxLS1WWXNLbDdlbE9sd2JYMmE0c3pMRDdTeHZjZlBXdDhQZ2tKU0RWRGI1OXZIOWE1Y2tYMkQ4NExTRVNPWHJ2QkFrSnN3UdIB2gFBVV95cUxPdnEwUnlkQzJXQUZSX0pTREJwWjhKdS02RG9xSXhLT3N3Xzk5bFJWNm5EYXRvUFNheTlac2JkTUI1TklNalpUSHZZM3Rtc1lzVzBodTVob3ltSkg4d2ROZnc4YUNvY0R2eXg2LS0wbEp1TUZ6Q3hHbWNUUW5sSU1abUxnRXRYcVMxNG42YmlLSE01eFVxLS1WWXNLbDdlbE9sd2JYMmE0c3pMRDdTeHZjZlBXdDhQZ2tKU0RWRGI1OXZIOWE1Y2tYMkQ4NExTRVNPWHJ2QkFrSnN3UQ?oc=5",
-"f": "Cadena SER",
-"d": "2026-12-12T06:11Z",
-"p": 3
-},
-{
-"t": "La BBC destapa quién paga los vídeos virales contra la píldora anticonceptiva: una empresa da un guion y al menos 435 euros al mes a influencers desde los 16 años",
-"u": "https://www.huffingtonpost.es/sociedad/la-bbc-destapa-paga-videos-virales-pildora-anticonceptiva-empresa-da-guion-435-euros-mes-influencers-16-anos-f202612.html",
-"f": "HuffPost",
-"d": "2026-12-12T06:03Z",
 "p": 3
 },
 {
@@ -236,11 +229,32 @@
 "p": 3
 },
 {
-"t": "Por qué se hunden barcos en el mar para crear arrecifes y qué importancia tiene su forma: \"Se aporta relieve para que la vida se asiente\"",
-"u": "https://www.telecinco.es/noticias/curioso/20261210/por-que-hunden-barcos-mar-crear-arrecifes-importancia-forma_18_020817878.html",
-"f": "Telecinco",
-"d": "2026-12-10T11:00Z",
-"p": 3
+"t": "La I Grinch Run reúne a 600 participantes en una divertida carrera",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG1yTE00cEg4UUtqT3MtdXZQTVBkbzVZd3BXb3hvV2JINWV5MDhHVFdKUDJDeXZaMnpWWmxUOEpBMEFCd1ZUWXg3cVFYN0JlN0FmbkRoZ202QmwxUVJYa0llUVNlNkw2TWphWjQ0OUxHTl9YWWtuUmJXQ3FjMlQ4X1ZVbWhxQk8yalBtczZVU0lmMmVJbllTNk55dU9vTXVlNVExczItRWFzdnU3anZlS1lhT3NyQ2U3OUNDeW9KRGZHUmJYcWgwVUU0T3FJTS05cWUzX3QzYUdFZTBFVTZFbQ?oc=5",
+"f": "Ayuntamiento de Aljaraque",
+"d": "2026-12-12T09:23Z",
+"p": 2
+},
+{
+"t": "¿Tomas Ozempic? El insólito hallazgo en las mamografías que tiene en vilo a los radiólogos",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSVVNSHllZGZfMXQ5Rlpqam9WTkVwa2c3NEJhSmJNRDdrVFJtbkYzT0h5TUhRSUhUWWJBUnVSQ0NIRnMzTElvNzE5RW52dWl3WHUxMUlEYm5iTnRwd2M3RndyNDJPdGJOS29rTEhpV1dLRGZaNHc?oc=5",
+"f": "El Faro de Ceuta",
+"d": "2026-12-12T08:33Z",
+"p": 2
+},
+{
+"t": "'Casos pendientes', una divertida y disparatada parodia de 'Expediente X'",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVpZY0FTOUs4TUdNazQzU1ljQm5SSE1VbXh1UU1ITHZoMExRNXB6cXRXc2tlM0JPLVhOdkRVWnl4NWE3cGx6VGtfOFFKVDRRTHF6VWhnczc2NFcxb2ptOHFEWG16elRwSGFucUFpRzVXTmxyVVhUUlRPU2t5NWY0VzN0YVp5YllkRjRUcTUxVHR3cGtsN2J2T1JhUzNfV0R0MGpXVGw2VElsNWZUaGE4?oc=5",
+"f": "RTVE.es",
+"d": "2026-12-12T08:24Z",
+"p": 2
+},
+{
+"t": "El Deportivo más insólito: un once con Nikola Tesla, Darwin y Blas de Lezo",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdnEwUnlkQzJXQUZSX0pTREJwWjhKdS02RG9xSXhLT3N3Xzk5bFJWNm5EYXRvUFNheTlac2JkTUI1TklNalpUSHZZM3Rtc1lzVzBodTVob3ltSkg4d2ROZnc4YUNvY0R2eXg2LS0wbEp1TUZ6Q3hHbWNUUW5sSU1abUxnRXRYcVMxNG42YmlLSE01eFVxLS1WWXNLbDdlbE9sd2JYMmE0c3pMRDdTeHZjZlBXdDhQZ2tKU0RWRGI1OXZIOWE1Y2tYMkQ4NExTRVNPWHJ2QkFrSnN3UdIB2gFBVV95cUxPdnEwUnlkQzJXQUZSX0pTREJwWjhKdS02RG9xSXhLT3N3Xzk5bFJWNm5EYXRvUFNheTlac2JkTUI1TklNalpUSHZZM3Rtc1lzVzBodTVob3ltSkg4d2ROZnc4YUNvY0R2eXg2LS0wbEp1TUZ6Q3hHbWNUUW5sSU1abUxnRXRYcVMxNG42YmlLSE01eFVxLS1WWXNLbDdlbE9sd2JYMmE0c3pMRDdTeHZjZlBXdDhQZ2tKU0RWRGI1OXZIOWE1Y2tYMkQ4NExTRVNPWHJ2QkFrSnN3UQ?oc=5",
+"f": "Cadena SER",
+"d": "2026-12-12T06:11Z",
+"p": 2
 },
 {
 "t": "Objetivo: salvar al desmán ibérico o toupeira de agua, un curioso vecino de los ríos de Ourense al borde la extinción",
@@ -306,52 +320,10 @@
 "p": 2
 },
 {
-"t": "El surrealista momento de Karlos Arguiñano y la tarjeta de ‘El hormiguero’: “Soy Pablo Motos, pero por favor, no hagas más rimas”",
-"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSDVQaGVqOV9hS29vSWlSZktIc0tmZjNPdWVBUHFWaVhla1JyNDhBNnowZFphU2RPcHJfQjFyNzRCMXhkdGFOYk5RWHlqdU9rdkRxcmJzUy0xc0ZvRF9GZkV6dmVha0tqUXRLdW9ocFlMb0U1bm91RzB5d09Rb0x0ZUJzZE5jZ2tqQmNvelBaTXlhdVQ0RmRaeG5hM3MxZE1IcXVHd0JZa2dWdmZkX3NoMzVhOWhaclZyc3lpM3R6NGNjaDJ0QW5xSk5IeTc0LUFzYWxjSnlrTDlraFN5RU9YNGdkZTczSE9uZUF2clVoSENMMktVYmhlcWpFdDfSAZACQVVfeXFMTVRManpvOGd3c1ZBRjh0a01ISFBBM0QyVExad3VJVFYyRnVvTW1RYzdRQTc1UUlxc0FSaTVrc1hTVTBzeDJsb3IwcnFBU3BmaGc1TzlDT0RNYUlZSS1kVFhJc256cnczNExCYWYtaGxUOWxmZ25lV25vSjlZaHl2X1JoMlFxTXFIVk8zMzV1VF9ZQ1I4NGFtWU1ueGxHOEZGVDhCWTZIU2JTTElWbHZNVXRSa1VUTnpCU1RiWDFhenZncnRHbEtBZzl6aEdocEQzVzJRanhHbHlDdWNLQTQwa185RDNreGZtM2Vucm5KZlJpa2g5RlZ0N0hOa3VIcnpJZFRiRVFLS3YzMThiUllpcTY?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-11T08:02Z",
-"p": 2
-},
-{
-"t": "El flamenco más emotivo, el swing más navideño de la Big Band Torrejón y la divertida aventura de Los Hermanos Aragón, este fin de semana en el Teatro José María Rodero",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkFfMU1HNE5oTUZFUEJtMjRzd29WN1p6VnI4XzVmN0VuU0hVd2J6eE9FRlZjRGt0ZkNBVTk0YXRSSmZubVVkTTRGbi1TLTBmeDljUUFQTXRPU1R5WUl4WjFZZzBSSFhqNnFHSm4tYnB3LVR0UzNlbWJqaDIxbzUxVXZCeVNnMXhHM1VYcnVHUEg1dVEzMTh2SjdOeEhCWThIZk1HVUg5X1Yxc2VzNXdfczc4NW1SSEVFTDVramNIZnBOYU8t?oc=5",
-"f": "Ayuntamiento de Torrejon",
-"d": "2026-12-11T08:00Z",
-"p": 2
-},
-{
-"t": "Surrealista llamada en directo en 'El Hormiguero' durante la visita de Karlos Arguiñano: «Con la p*lla en la mano»",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSXh4UHBlc2FrbnhsU2x0WWJmbFkyV2NfSFRrc2p5QkRWVGZlMEN3cDdMWXQ5MC1jd09WVDRZX0VtWEtyUjZ3UnF2RE1mUGdfTWxBTUdiM21RdHVIaW00dFdRT1dHLTVhYm1iUjJsVS1JSllYY0VCTVB6ZHUwTHAyeGZPVDFvUzU3c1ptN0l6bUI3aS1tenpMa0NjVzJCbGdaOVdCWi1lSU1FZFVGY2FyWGZyVGktcEtrZEhuaE5nWmwxdC1kNTdEQkhDQnlhU0NPLXlZMXB5bEdRNnM?oc=5",
-"f": "El Periódico de Ceuta",
-"d": "2026-12-11T07:29Z",
-"p": 2
-},
-{
-"t": "Orts, el insólito artista sonoro que hace “cantar” al mar con el movimiento del espectador",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSUk0YWYwZURvYlI1UEZKajdnUlFwbkFrb2xZcXFCSXVkRVJPbk5jUlg3cU9ZMi1tZHdrS0JCS1NDczlmTUR4UHZyZmhRaHBIeHF2LXdCZG9GR0lTNHJTM2MzMUdxRG81cldqa3ZBNjMxNUw5cDIzUUxlOTRpbHdxYzhHa2Y3UGlaMEdSaEpaTlFQTmhlbFhMdmtRek54UEVXSDBDQ1RRMElqYWdBY0c5STdkU20yQ3N0TzJHX01PemlTdnlHYjB5ZWt5X1R3YWxfcG1Kczh3MTZtNURuLUhaRzQyamPSAfgBQVVfeXFMT3ZPMjhudEVvTmZsU0o5MXJkakJYVmVPMWg0TnNRQWZoSnl6UWw1TGRqY254dzlDRE13TzNWc3hVeEs0MDk3aURMMTJKTjBCbzdLbEowY29yNkxIY3NLbnBsUXBzRlREZ3JRMHBXZEdFbnJLS1hrY3VxYlBnclJLZmRTVnh6c2FHdHFXRmhUcFFFczZQaU5KX2lLc0JGQ3otYnhBd29hME1MRlFSb05RVXFLTTRFVGdkN0w3RnpqNzBTVEJWWXNMcm1faHJ1Wm1vemRGQjJwYkllUUNQYk10bUhlNFlTdHVLVE85MnJEdTgwMU16RXUzZVg?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-11T07:14Z",
-"p": 2
-},
-{
-"t": "Una curiosa paradoja",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ056czZKTEE3QW5EM0FGaHRsUVZsa2tKWW9oVmhCajVRZXlNTTdoWWJucUt3WUxKTHUzdDVJMHRHTFpUaXB1Z3hUV0dMalhXNFZhMF9aYlUzLUl5dTdEQ3RvYmlwaGduUWRwYXBCYjRRSU5fWWxwT2xEdloxQUJRc0VhWEhSblRiMEhv0gGQAUFVX3lxTFBQeXJKYUl1aDRSekVZQW9uUG55OXpjbThpY05Oei01bGJBbjNURU9hQVRjT0hxYmY5aV9VY09BYkFGVjZXVHE0dnVudHpBcXZRMV9hbnFqakJNVWliVERVLTFRYkJzc1ZOZGNaRWtaRWwyZ2QyN0V0dkFsbVZKWGF4OTJmMl9VMy1odl9scWRVRg?oc=5",
-"f": "La Opinión de Málaga",
-"d": "2026-12-11T06:00Z",
-"p": 2
-},
-{
 "t": "El insólito reto de esta Navidad: comer un bocadillo de polvorones sin beber agua",
 "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMC03bS02S2dLaHNyNDNHT1l1V051aFRMUnVoelFfVGMxTXRKeVoyZkpFek8zbWhqZ0tYcWZMZ2FUcmFZdk9LWlNNOVpFQ3E5SjJmeTh2dERHQW9hcGkyYlFJS2xqOXJkaHFMN1dVN09FajBseGY2OUVFTlNzd2tHSUZjRVJZLXFXaS1kWXlpU2t3bklzTm9Fdm53WTZ4TUowaWJ4X2dmeHdlSzNTWU1yVE5oNEpmN3JKN195UGx1MERkbC1NbEcyREphSdIB0AFBVV95cUxOSHNLRHFLQnVTcmF5c3pyRW42WXBGdFpwNkxmcENVUDlPU3ZBTTRtWW9OQ0swVkFqVlFvRW4zYlh6TldzdEV4X3JFYTAwdTJsVFNVSlB3OXExa2J2aktCRFYtT1dKVlNzRHJpMXp1NGtKS054THJ6YXNtcHJzY1MtSWVucXBOWm1PblZWdnltclN0QnpMRkJLdEpCSG1VRUpkTWl3dDhjbl9XTm5ZV2lObnpYeURlcXlLVDlqOUpCNW00ZHlkcEpKZ2lpSjVPTjc2?oc=5",
 "f": "Noticias de Navarra",
 "d": "2026-12-10T12:37Z",
-"p": 2
-},
-{
-"t": "El misterio de la camiseta viral de Robert Pattinson y Las Petunias: \"La banda es genial\"",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkFpb3JRQmdlYm9kSS1WZUtOLXBLb2duN2ZUcTJPRDQ5MS1qWWwyd3lGVnZVTEU1S1BLR1JtaWRlWTg5Q2ZGYm43OF9zWlR2LWtwSkUzRkhiUlhONTZ4Tm9kWlVxNndEM1hTdEJ3RGdNb2c5THI1bHA3MzljMWZwaS1QTU1IaWNzaTRjMGVfd0Fucm9NTjFGdDkzQ1JWdDBWU2djNE5CNkjSAa4BQVVfeXFMT19MUGpFSGluTExVRTVwbEoweXIzRmJ5RUU4djRkaVRnMWxrdmpqM2lwYmZlWmFPZi1PUGJuVGdGME9sMjBrVUpZSVlwN1RsVENRQk1qcjVrWUpLWkR3Ykplejl2Mkk0RTI0TXQ4M0VBZEw3RnJGMTZNRUJMZk9BYi1FYzN5NGdhczdxT2xHdjNYbFVEaDFVVkhzUXJHQm1fakEwWF9SMVRheDRaUkxB?oc=5",
-"f": "Noticias de Navarra",
-"d": "2026-12-10T08:53Z",
 "p": 2
 }
 ]
