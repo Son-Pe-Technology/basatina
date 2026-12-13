@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "78c16036296b",
+   "pub": "2026-12-13T05:00Z",
+   "titulo": "Fangoria cierra 2026 con concierto electropop en Navarra Arena",
+   "texto": "El dúo Alaska y Nacho Canut actuó el sábado en Pamplona para despedir el año con una propuesta que combinó electrónica, pop y grandes éxitos. Miles de personas llenaron Navarra Arena en un evento que comenzó a las 19.30 con sesión de DJ y continuó con el concierto de Fangoria a las 21.30.\n\nEl escenario apostó por la sencillez visual pero brilló por sus efectos de iluminación y la presencia de bailarines que acompañaron toda la actuación. El repertorio mezcló canciones del nuevo trabajo discográfico con clásicos que el público recordaba. Entre los temas sonaron 'La verdad o la imaginación', 'Espectacular', 'Bailo', 'El fin del mundo', 'A quién le importa' y temas de su etapa con Alaska y Dinarama como 'Perlas ensangrentadas' o 'Héroes', en la versión que Parálisis Permanente grabó del clásico de David Bowie.\n\nAlaska aprovechó para agradecer a la promotora In & Out y realizó un homenaje a Jokin Zamarbide, recordando que fue una de las últimas presencias del grupo en Pamplona durante Sanfermines. Señaló que este concierto tenía especial significado por ser el último de 2026 para la banda. Durante el recital incluyeron también una versión techno sin voz de 'I promise myself', la canción que hizo famoso Nick Kamen en los años 90.\n\nFangoria cerró el año apostando por una propuesta que alternó su producción más reciente con composiciones que se han convertido en himnos para varias generaciones de seguidores.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-fangoria-convierte-el-navarra-arena-en-una-fiesta-electropop-en-su-ultimo-concierto-del-ano/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/12/arena-todos-fangoria-845666-104.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "95b610442b24",
    "pub": "2026-12-12T22:09Z",
    "titulo": "Un chorizo de Tafalla gana medalla de plata en los London Tasting Awards",
@@ -1936,5 +1955,5 @@
    ]
   }
  ],
- "t": "2026-12-12T17:05Z"
+ "t": "2026-12-13T05:00Z"
 }
