@@ -21,7 +21,7 @@ const CM_MODS=['Pedro','Sonia'];   // quién modera (para el registro de moderac
 // [clave, icono, nombre, horas que dura, ¿revisión previa?]
 const CM_T=[['arbol','🌳','Árbol caído',72],['desprendimiento','🪨','Desprendimiento',72],['camino','🚧','Camino o carretera cortada',72],
   ['lluvia','🌧️','Lluvia muy intensa o granizo',6],['crecida','🌊','Crecida del río',24],['animal','🐗','Animal suelto en la carretera',6],
-  ['accidente','🚑','Accidente',6,1],['veneno','☠️','Cebos envenenados',168,1],['otro','❓','Otro',24,1]];
+  ['caceria','📯','Cacería o batida en curso',8],['accidente','🚑','Accidente',6,1],['veneno','☠️','Cebos envenenados',168,1],['otro','❓','Otro',24,1]];
 const CMT=Object.fromEntries(CM_T.map(t=>[t[0],t]));
 const CM_MOT={datos:'Contiene datos personales de otra persona',acusa:'Acusa a una persona concreta',falso:'Aviso falso o no comprobable',
   yano:'Ya no está / desactualizado',ofensivo:'Lenguaje ofensivo o contenido inapropiado',notema:'No es un aviso (publicidad, política, otro tema)',ilegal:'Contenido ilegal',control:'Avisa de un control policial, un radar o de dónde hay agentes',otro:'Otro motivo'};
@@ -180,7 +180,7 @@ function cmNuevo(){const el=$('cmBody'),ok=lsGet('cmNormas',0)>=CM_NORMAS;CMPT=n
      <div class="row" style="margin-top:8px"><button class="btn pri" id="cmEnv" style="flex:1">📣 Enviar aviso</button></div><div class="note" id="cmMsg"></div></div>`;
   $('cmPr').onclick=e=>{e.preventDefault();abre(PRIV_URL);};if($('cmNo'))$('cmNo').onclick=e=>{e.preventDefault();abre(NORMAS_URL);};
   $('cmTp').querySelectorAll('button').forEach(b=>b.onclick=()=>{CMTIPO=b.dataset.t;$('cmTp').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const t=CMT[CMTIPO];
-    $('cmTpN').innerHTML=(t[4]?'👀 Este tipo de aviso lo revisa un administrador antes de publicarlo. ':'')+`Se verá durante ${t[3]>=48?t[3]/24+' días':t[3]+' horas'}.`+(CMTIPO==='veneno'?'<br>☠️ Avisa también a la Policía Foral (112) o al SEPRONA (062). No digas quién crees que lo ha puesto.':'')+(CMTIPO==='accidente'?'<br>🚑 Si hay heridos, llama al 112. No pongas datos de las personas ni matrículas.':'');});
+    $('cmTpN').innerHTML=(t[4]?'👀 Este tipo de aviso lo revisa un administrador antes de publicarlo. ':'')+`Se verá durante ${t[3]>=48?t[3]/24+' días':t[3]+' horas'}.`+(CMTIPO==='veneno'?'<br>☠️ Avisa también a la Policía Foral (112) o al SEPRONA (062). No digas quién crees que lo ha puesto.':'')+(CMTIPO==='caceria'?'<br>📯 Solo si ves carteles de «Cacería en curso» o «Batida», o estás oyendo una. Sin nombres de cazadores ni matrículas.':'')+(CMTIPO==='accidente'?'<br>🚑 Si hay heridos, llama al 112. No pongas datos de las personas ni matrículas.':'');});
   $('cmTx').oninput=e=>{$('cmTxN').textContent=e.target.value.length;};
   CMF=NavMap('cmPick',(x,P)=>{if(!CMPT)return;const [px,py]=P(CMPT[0],CMPT[1]);x.font='30px system-ui';x.textAlign='center';x.textBaseline='bottom';x.fillText('📍',px,py+4);},
     (px,py,M)=>{const b=M.box();CMPT=[+(b.n-(b.n-b.s)*py/b.H).toFixed(4),+(b.w+(b.e-b.w)*px/b.W).toFixed(4)];M.draw();cmPN();});
@@ -305,4 +305,7 @@ try{PVS_ESC.comunidad='pueblo';}catch(e){}
 try{ICK.comunidad='broadcast';ICC.comunidad='#e53935';BNK.comunidad='i-chat';BNF.comunidad='r';}catch(e){}
 try{if(typeof applyIcons==='function')applyIcons((CFG.iconos||'pro')==='pro');}catch(e){}
 window.cmRender=cmRender;
+// 13 dic. 2026: para «Zonas de caza y batidas» (batidas.js): los avisos vigentes de un tipo y abrir «Avisar» con el tipo elegido
+window.cmAvisosTipo=async t=>{if(CMCARGA!==2)await cmCargar();return CMA.filter(a=>a.tipo===t);};
+window.cmAvisar=t=>{CMV='nuevo';showTab('comunidad');setTimeout(()=>{const b=document.querySelector('#cmTp [data-t="'+t+'"]');if(b)b.click();},120);};
 })();

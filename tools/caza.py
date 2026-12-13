@@ -39,7 +39,7 @@ for name in ["CAZAPE_Pol_Cotos", "CAZAPE_Pol_CotoCaza", "CAZAPE_Pol_Coto", "CAZA
 # ---- descargar las capas útiles y guardarlas en web/caza.js ----
 import shapefile
 from pyproj import Transformer
-KEEP = {'MATRICULA', 'COTO', 'TOPONIMO', 'VIGENCIA', 'EXCLUIDA', 'TIPO', 'COMPARTIDO', 'IDPUESTO', 'IDCHOZAPAL', 'IDFRENTE', 'IDMONTERIA', 'IDRESERVA', 'IDREFUGIO', 'IDZCODORNI'}
+KEEP = {'MATRICULA', 'COTO', 'TOPONIMO', 'VIGENCIA', 'EXCLUIDA', 'TIPO', 'COMPARTIDO', 'IDPUESTO', 'IDCHOZAPAL', 'IDFRENTE', 'IDMONTERIA', 'IDRESERVA', 'IDREFUGIO', 'IDZCODORNI', 'IDRESAQUE', 'IDRESAQCM', 'RESAQUE', 'NOMBRE'}
 tr = Transformer.from_crs("EPSG:25830", "EPSG:4326", always_xy=True)
 def simplify(pts, tol):
     if len(pts) < 3: return pts
@@ -50,7 +50,7 @@ def simplify(pts, tol):
     if best <= tol: return [a, b]
     return simplify(pts[:idx+1], tol)[:-1] + simplify(pts[idx:], tol)
 out = {"t": time.strftime("%Y-%m-%d")}
-UTILES = ["CAZAPE_Pol_Monterias", "CAZAPE_Sym_PuesPaloma", "CAZAPE_Sym_ChozaPaloma", "CAZAPE_Lin_FrenPaloma",
+UTILES = ["CAZAPE_Pol_Monterias", "CAZAPE_Pol_ResaqueCazaM", "CAZAPE_Sym_PuesPaloma", "CAZAPE_Sym_ChozaPaloma", "CAZAPE_Lin_FrenPaloma",
            "CAZAPE_Sym_EsperaNoct", "CAZAPE_Pol_Reservas", "CAZAPE_Pol_Refugios", "CAZAPE_Pol_ZonaCodor", "CAZAPE_Sym_PuesMalviz", "CAZAPE_Sym_PuesAnade"]
 for u in urls:
     if not u.lower().endswith(".zip") or u.rsplit("/", 1)[1][:-4] not in UTILES: continue

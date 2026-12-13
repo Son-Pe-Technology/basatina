@@ -32,7 +32,7 @@ service cloud.firestore {
     // horas que dura cada tipo de aviso (la caducidad se calcula con «creado» + estas horas)
     function horas() {
       return {'arbol': 72, 'desprendimiento': 72, 'camino': 72, 'lluvia': 6, 'crecida': 24,
-              'animal': 6, 'accidente': 6, 'veneno': 168, 'otro': 24};
+              'animal': 6, 'caceria': 8, 'accidente': 6, 'veneno': 168, 'otro': 24};
     }
     // tipos que siempre revisa un administrador antes de publicarse
     function conRevision() { return ['accidente', 'veneno', 'otro']; }

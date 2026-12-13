@@ -1,5 +1,5 @@
 {
- "version": 983,
+ "version": 984,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -17,6 +17,7 @@
   "atras.js": "754b7d59f6f971f080fb59aa6ba0d0c207d6d69e",
   "avisos-cinta.js": "1b9080042bb742aaaaaa35a9ec53751502329223",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
+  "batidas.js": "1791f76931475e180649c43b30e5e6664996ec2a",
   "bici.js": "4e066607e67ce512d15e3ae010c2bea5da149477",
   "bienvenida.js": "5cd14996cfc75fb5aaca6d6a2653cf1c4c4c0052",
   "bna-lato-400.woff2": "fcd4136085f2a03481d9958cc6793a5ed98e714c",
@@ -35,7 +36,7 @@
   "cierre.js": "88ceb10fe0332f0ccfa5aaa66a7304efc2b16935",
   "clasif.js": "0004711610da36b9809e2b438a73ba17f489b07b",
   "claves.js": "223e9a46db484f203b7b57a0717422fe3429a090",
-  "comunidad.js": "a2074fd3f5d261fe1faf83e337cfab658ff6854c",
+  "comunidad.js": "f3d21bade64c099550afa7b1a2a1900badb562ce",
   "contador-web.js": "09d4b6fb143669df25bf530191fb1df326451be7",
   "contador.js": "6d48c76e19e51081b0a5aeda3ae5805865dcb30e",
   "cristal.js": "ce6a3e18935fbbf53d6c57b496fca7c4f6ed8ba2",
@@ -265,7 +266,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "39899fceb442bcf51370dbdc1f8d696f18d26671",
   "idiomas.js": "c8d63453399b8c51440b6c676b3620596aea0c6f",
-  "index.html": "de9f6b2db54f271cda5ec5980a67cd89f7a7fc3b",
+  "index.html": "c6edd1922df6dccdebcd5869c4d42f540add2b2e",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
