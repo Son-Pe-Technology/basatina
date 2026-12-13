@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "a6931d257f97",
+   "pub": "2026-12-13T17:05Z",
+   "titulo": "Sofocado un incendio en una vivienda de Estella sin heridos",
+   "texto": "Los bomberos de Estella extinguieron este domingo un fuego que se originó en una habitación de una vivienda. El suceso no dejó personas heridas ni requirió traslado alguno a instalaciones médicas.\n\nLa alerta llegó a los servicios de emergencia a las 14.18 horas. Acudieron al lugar equipos del parque de Bomberos de Estella, efectivos de la Policía Municipal y una ambulancia que se mantuvo disponible como medida de precaución mientras duraban las labores de extinción.\n\nLos bomberos lograron controlar las llamas a las 15.15 y, una vez sofocado el fuego, procedieron a ventilar la vivienda para eliminar el humo acumulado. Los daños quedaron limitados al ámbito material.",
+   "pueblo": "Estella-Lizarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/extinguido-un-incendio-en-una-habitacion-de-una-vivienda-de-estella-sin-heridos/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/declarado-incendio-piso-estella-845704-19.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "c35299df7d8e",
    "pub": "2026-12-13T15:05Z",
    "titulo": "Falsa alarma por maletín sospechoso en un portal de Huarte",
@@ -2012,5 +2031,5 @@
    ]
   }
  ],
- "t": "2026-12-13T15:05Z"
+ "t": "2026-12-13T17:05Z"
 }
