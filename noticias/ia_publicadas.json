@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e8682036a125",
+   "pub": "2026-12-13T09:04Z",
+   "titulo": "Camión articulado causa corte parcial en la N-121-A en Olave",
+   "texto": "Un vehículo pesado ha colisionado en la N-121-A a la altura de Olave este domingo, provocando una reducción del tráfico en sentido norte. Según la Policía Foral, no hay personas heridas en el suceso.\n\nEl incidente se localizó en el kilómetro 9,700 de la carretera Pamplona-Behobia. Desde entonces, la circulación se canaliza por el arcén mientras operarios despejan la vía. Las autoridades han establecido desvíos alternativos para facilitar el flujo de vehículos, aunque se prevén posibles atascos en la zona durante las labores de recuperación.\n\nAgentes de Tráfico y trabajadores de grúa permanecen en el lugar atendiendo la retirada del vehículo accidentado. Se recomienda a los conductores que transiten por este tramo mantener especial atención a las señalizaciones instaladas y obedecer las indicaciones del personal presente.",
+   "pueblo": "Olave",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/un-accidente-de-un-camion-articulado-obliga-a-estrechar-la-n-121-a-en-olave/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/accidente-camion-articulado-provoca-estrechamiento-calzada-n-121-olave-845682-25.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "78c16036296b",
    "pub": "2026-12-13T05:00Z",
    "titulo": "Fangoria cierra 2026 con concierto electropop en Navarra Arena",
@@ -1955,5 +1974,5 @@
    ]
   }
  ],
- "t": "2026-12-13T05:00Z"
+ "t": "2026-12-13T09:04Z"
 }
