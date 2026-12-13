@@ -7,6 +7,14 @@
    ===================================================================== */
 window.I18N = {
   eu: {
+    "¿Con qué app quieres ir?": "Zein aplikaziorekin joan nahi duzu?",
+    "Recordar mi elección": "Gogoratu nire aukera",
+    "Ir con otra app": "Joan beste aplikazio batekin",
+    "Navegas con": "Honekin nabigatzen duzu:",
+    "Cambiar": "Aldatu",
+    "El GPS BasatiNA sale siempre desde donde estás ahora.": "BasatiNA GPSa beti zauden lekutik abiatzen da.",
+    "Waze y el GPS BasatiNA salen siempre desde donde estás; solo Google Maps usa el «Desde».": "Waze eta BasatiNA GPSa beti zauden lekutik abiatzen dira; Google Mapsek bakarrik erabiltzen du «Nondik».",
+    "Desde: donde estás ahora": "Nondik: orain zauden lekutik",
     "Femenino": "Emakumezkoak",
     "Masculino": "Gizonezkoak",
     "Categoría": "Kategoria",
@@ -250,6 +258,14 @@ window.I18N = {
     "heladas": "izozteak"
   },
   en: {
+    "¿Con qué app quieres ir?": "Which app do you want to use?",
+    "Recordar mi elección": "Remember my choice",
+    "Ir con otra app": "Use another app",
+    "Navegas con": "You navigate with",
+    "Cambiar": "Change",
+    "El GPS BasatiNA sale siempre desde donde estás ahora.": "BasatiNA GPS always starts from where you are now.",
+    "Waze y el GPS BasatiNA salen siempre desde donde estás; solo Google Maps usa el «Desde».": "Waze and BasatiNA GPS always start from where you are; only Google Maps uses «From».",
+    "Desde: donde estás ahora": "From: where you are now",
     "Femenino": "Women",
     "Masculino": "Men",
     "Categoría": "Category",
@@ -1082,6 +1098,14 @@ window.I18N = {
     "Domingo": "Sunday"
   },
   fr: {
+    "¿Con qué app quieres ir?": "Avec quelle appli veux-tu y aller ?",
+    "Recordar mi elección": "Se souvenir de mon choix",
+    "Ir con otra app": "Y aller avec une autre appli",
+    "Navegas con": "Tu navigues avec",
+    "Cambiar": "Changer",
+    "El GPS BasatiNA sale siempre desde donde estás ahora.": "Le GPS BasatiNA part toujours de là où tu es.",
+    "Waze y el GPS BasatiNA salen siempre desde donde estás; solo Google Maps usa el «Desde».": "Waze et le GPS BasatiNA partent toujours de là où tu es ; seul Google Maps utilise « Depuis ».",
+    "Desde: donde estás ahora": "Depuis : là où tu es",
     "Femenino": "Féminin",
     "Masculino": "Masculin",
     "Categoría": "Catégorie",

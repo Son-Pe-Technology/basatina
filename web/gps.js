@@ -148,6 +148,9 @@ const css=document.createElement('style');css.textContent=`
 #t-gps .gpsSeg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 #t-gps .gpsSeg button{padding:12px 6px;border-radius:12px;border:1px solid var(--line,#ccc);background:#fff;color:#111;font-weight:700;font-size:15px}
 #t-gps .gpsSeg button.on{background:#3d6b35;color:#fff;border-color:#3d6b35}
+#t-gps .gpsApps{display:grid;gap:8px;margin:10px 0}#t-gps .gpsApps button{padding:14px;border-radius:12px;border:1px solid var(--line,#ccc);background:#fff;color:#111;font-weight:700;font-size:16px;text-align:left}
+#t-gps .gpsRecu{display:flex;align-items:center;gap:8px;font-size:14px;margin:4px 0}#t-gps .gpsRecu input{width:20px;height:20px}
+#t-gps .gpsPref{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;margin-top:8px}#t-gps .gpsPref button{padding:8px 12px;border-radius:10px;border:1px solid var(--line,#ccc);background:#fff;color:#111;font-weight:700}
 #t-gps .gpsBig{width:100%;padding:15px;border-radius:14px;border:0;background:#2e7d32;color:#fff;font-weight:800;font-size:17px;margin-top:8px}
 #t-gps .gpsBig:disabled{opacity:.45}
 #t-gps .gpsBig.gris{background:#fff;color:#111;border:1px solid var(--line,#ccc);font-weight:700;font-size:15px}
@@ -203,10 +206,14 @@ const css=document.createElement('style');css.textContent=`
 document.head.appendChild(css);
 svSec('gps',`<div class="noFB">
 <div class="card"><b>🧭 ¿A dónde vas?</b>
+ <div class="gpsBus" id="gpsDesdeB" style="margin-top:8px"><input type="search" id="gpsDesde" placeholder="Desde: donde estás ahora" autocomplete="off" enterkeyhint="search"></div>
+ <div id="gpsDesdeSug"></div>
  <div class="gpsBus" style="margin-top:8px"><input type="search" id="gpsQ" placeholder="Pueblo, dirección o sitio…" autocomplete="off" enterkeyhint="search"></div>
  <div id="gpsSug"></div>
  <div class="gpsSeg" id="gpsModo">${Object.entries(MODOS).map(([k,[,n]])=>`<button type="button" data-m="${k}">${n}</button>`).join('')}</div>
  <div id="gpsDest"></div>
+ <div id="gpsApp"></div>
+ <div id="gpsAppPref"></div>
 </div>
 <div class="card" id="gpsRuta" style="display:none"><b>🛣️ La ruta más rápida</b>
  <div class="gpsRes" id="gpsRes"></div>
@@ -265,12 +272,12 @@ async function busca(q){if(q.length<3)return;const n=++qN,base=await casa();
     const E=(j.features||[]).map(x=>({n:x.properties.name,pt:[x.geometry.coordinates[1],x.geometry.coordinates[0]],sub:[x.properties.locality||x.properties.county,x.properties.region].filter(Boolean).join(', ')}));
     cargaPueblos(()=>sugiere(q,E));}catch(e){}}
 function elige(p){DEST={n:p.n,pt:p.pt,sub:p.sub||''};$('gpsSug').innerHTML='';$('gpsQ').value=p.n;$('gpsQ').blur();
-  const rec=ls.get('bnaGpsRec',[]).filter(x=>x.n!==p.n);rec.unshift(DEST);ls.set('bnaGpsRec',rec.slice(0,6));recientes();calcula();}
+  const rec=ls.get('bnaGpsRec',[]).filter(x=>x.n!==p.n);rec.unshift(DEST);ls.set('bnaGpsRec',rec.slice(0,6));recientes();decide();}
 function recientes(){const rec=ls.get('bnaGpsRec',[]),el=$('gpsRec');
   el.innerHTML='<b>🕘 Últimos destinos</b>'+(rec.length?rec.map((p,i)=>`<button type="button" class="gpsS" data-r="${i}">📍 ${X(p.n)}${p.sub?`<small>${X(p.sub)}</small>`:''}</button>`).join(''):'<div class="note">Aquí saldrán los sitios a los que vayas.</div>');
   el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>elige(rec[+b.dataset.r]));}
 $('gpsModo').querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.m===MODO);b.onclick=()=>{MODO=b.dataset.m;ls.set('bnaGpsModo',MODO);
-  $('gpsModo').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(DEST)calcula();};});
+  $('gpsModo').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));if(DEST&&CON==='bna')calcula();else if(DEST&&!CON)pregunta();};});
 /* 8 dic. 2026: para «Mi ruta al trabajo» (ruta-trabajo.js), el buscador y el cálculo de rutas del GPS, sin abrir el GPS */
 window.gpsBuscar=async q=>{q=String(q||'').trim();if(q.length<2)return [];await new Promise(r=>cargaPueblos(r));
   const k=norm(q),L=pueblos().filter(p=>p.k.includes(k)).sort((a,b)=>(b.k.startsWith(k)-a.k.startsWith(k))||a.n.length-b.n.length).slice(0,5);let E=[];
@@ -503,8 +510,53 @@ function puntoEn(m){const C=R.C,P=R.P;let i=0;while(i<C.length-2&&C[i+1]<m)i++;c
   return [P[i][0]+(P[i+1]?P[i+1][0]-P[i][0]:0)*t,P[i][1]+(P[i+1]?P[i+1][1]-P[i][1]:0)*t];}
 function dibuja(){if(!MAP){MAP=NavMap('gpsMap',(x,P)=>{pintaRuta(x,P,0);punto(x,P);},()=>{});fondo();}
   let s=90,n=-90,w=180,e=-180;R.P.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});setTimeout(()=>MAP.fit(s,n,w,e),30);}
-$('gpsGm').onclick=()=>{if(!DEST)return;const m={coche:'driving',bici:'bicycling',pie:'walking'}[MODO];
-  const u=`https://www.google.com/maps/dir/?api=1&destination=${DEST.pt[0]},${DEST.pt[1]}&travelmode=${m}`;try{if(typeof foOpenUrl==='function')return foOpenUrl(u);}catch(e){}window.open(u,'_blank');};
+$('gpsGm').onclick=()=>{if(DEST)abreFuera(urlApp('gmaps'));};
+
+/* 📲 ¿CON QUÉ APP VAS? (13 dic. 2026, Pedro: «que te pregunte si quieres con Maps o con Waze, y según las
+   preferencias de la persona, que se cree la ruta en una u otra app»).
+   - Al elegir el destino sale la pregunta: Google Maps, Waze (solo en coche) o el GPS BasatiNA, con la casilla
+     «Recordar mi elección» (localStorage bnaGpsApp: 'gmaps', 'waze', 'bna'; vacío = preguntar siempre).
+   - Con una app recordada se abre directamente. Se cambia con el botón «Cambiar» de debajo.
+   - Google Maps: enlace oficial https://www.google.com/maps/dir/?api=1 (destino, origen si se ha puesto, modo y
+     dir_action=navigate para arrancar la navegación). Si el móvil no tiene la app, se abre en el navegador.
+   - Waze: https://waze.com/ul?ll=lat,lon&navigate=yes. Waze NO admite origen: sale siempre desde donde está
+     el móvil, por eso con Waze recordado no se enseña el campo «Desde».
+   - El GPS BasatiNA también sale siempre desde donde estás (es navegación en directo).
+   - Mientras no se elige el GPS BasatiNA, no se pide ninguna ruta al servidor de casa (ahorra consultas).
+   Los enlaces https salen de la app por MainActivity.abrirFuera() → Android los da a Maps o Waze: sin APK nueva. */
+let CON='',DESDE=null,tDes=null,dN=0;
+const APPS={gmaps:'Google Maps',waze:'Waze',bna:'GPS BasatiNA'};
+const appPref=()=>{const v=ls.get('bnaGpsApp','');return APPS[v]?v:'';};
+function urlApp(a){const d=DEST.pt;
+  if(a==='waze')return `https://waze.com/ul?ll=${d[0]},${d[1]}&navigate=yes`;
+  const m={coche:'driving',bici:'bicycling',pie:'walking'}[MODO]||'driving';
+  return `https://www.google.com/maps/dir/?api=1&destination=${d[0]},${d[1]}&travelmode=${m}&dir_action=navigate`+(DESDE?`&origin=${DESDE.pt[0]},${DESDE.pt[1]}`:'');}
+function abreFuera(u){try{if(typeof foOpenUrl==='function')return foOpenUrl(u);}catch(e){}window.open(u,'_blank');}
+function vaCon(a){CON=a;const box=$('gpsApp');
+  if(a==='bna'){box.innerHTML=DESDE?'<div class="note">El GPS BasatiNA sale siempre desde donde estás ahora.</div>':'';return calcula();}
+  $('gpsRuta').style.display='none';R=null;apunta(a==='waze'?'gpsWaze':'gpsGmaps');abreFuera(urlApp(a));
+  box.innerHTML=`<div class="note">Abriendo <b>${APPS[a]}</b>… Si no tienes la app, se abre en el navegador.</div>`+
+    `<div class="gpsApps"><button type="button" id="gpsOtra">Ir con otra app</button></div>`;
+  $('gpsOtra').onclick=pregunta;}
+function pregunta(){CON='';if(!DEST)return;$('gpsRuta').style.display='none';
+  const L=Object.keys(APPS).filter(a=>a!=='waze'||MODO==='coche');
+  $('gpsApp').innerHTML=`<b>¿Con qué app quieres ir?</b>`+(DESDE?'<div class="note">Waze y el GPS BasatiNA salen siempre desde donde estás; solo Google Maps usa el «Desde».</div>':'')+
+    `<div class="gpsApps">${L.map(a=>`<button type="button" data-a="${a}">${a==='gmaps'?'🗺️':a==='waze'?'🚙':'🧭'} ${APPS[a]}</button>`).join('')}</div>`+
+    `<label class="gpsRecu"><input type="checkbox" id="gpsRecu"> <span>Recordar mi elección</span></label>`;
+  $('gpsApp').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if($('gpsRecu').checked){ls.set('bnaGpsApp',b.dataset.a);prefLinea();}vaCon(b.dataset.a);});}
+function decide(){const p=appPref();if(p&&(p!=='waze'||MODO==='coche'))vaCon(p);else pregunta();}
+function prefLinea(){const p=appPref(),el=$('gpsAppPref');
+  $('gpsDesdeB').style.display=p==='waze'||p==='bna'?'none':'';if($('gpsDesdeB').style.display==='none'){DESDE=null;$('gpsDesde').value='';$('gpsDesdeSug').innerHTML='';}
+  el.innerHTML=p?`<div class="gpsPref"><span>Navegas con <b>${APPS[p]}</b></span><button type="button" id="gpsCambia">Cambiar</button></div>`:'';
+  if(p)$('gpsCambia').onclick=()=>{ls.set('bnaGpsApp','');prefLinea();if(DEST)pregunta();};}
+/* campo «Desde» (opcional; vacío = donde estás). Usa el mismo buscador que el destino */
+$('gpsDesde').addEventListener('input',()=>{clearTimeout(tDes);const q=$('gpsDesde').value.trim();DESDE=null;
+  if(q.length<2){$('gpsDesdeSug').innerHTML='';return;}
+  tDes=setTimeout(async()=>{const n=++dN,L=await window.gpsBuscar(q);if(n!==dN)return;
+    $('gpsDesdeSug').innerHTML=L.map((p,i)=>`<button type="button" class="gpsS" data-i="${i}">📍 ${X(p.n)}<small>${X(p.sub||'')}</small></button>`).join('');
+    $('gpsDesdeSug').querySelectorAll('.gpsS').forEach(b=>b.onclick=()=>{const p=L[+b.dataset.i];DESDE={n:p.n,pt:p.pt};$('gpsDesde').value=p.n;$('gpsDesdeSug').innerHTML='';$('gpsDesde').blur();
+      if(DEST&&!CON)pregunta();});},450);});
+prefLinea();
 
 /* ---------- avisos: voz, pitido y vibración ---------- */
 const voz=()=>ls.get('bnaGpsVoz',1)!==0;
