@@ -1,6 +1,13 @@
 {
-"t": "2026-12-13T12:20Z",
+"t": "2026-12-13T12:50Z",
 "items": [
+{
+"t": "La Guardia Civil descarta la peligrosidad de un maletín en el interior de un portal en Huarte",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/guardia-civil-descarta-peligrosidad-maletin-interior-portal-huarte-845698-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T12:43Z",
+"c": "Sucesos"
+},
 {
 "t": "La Plataforma 0-3 acusa a Gimeno de manipulación y sigue con la huelga del lunes",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/la-plataforma-0-3-carga-contra-gimeno-al-que-acusa-de-manipular-y-mantiene-la-huelga-de-este-lunes/",
@@ -394,13 +401,6 @@
 "c": "Cultura"
 },
 {
-"t": "Bomberos forestales reclaman su contratación durante todo el año para no \"jugar a la ruleta rusa\" con los montes",
-"u": "https://www.europapress.es/navarra/noticia-bomberos-forestales-reclaman-contratacion-todo-ano-no-jugar-ruleta-rusa-montes-20261212130719.html",
-"f": "Europa Press",
-"d": "2026-12-12T12:07Z",
-"c": "Navarra"
-},
-{
 "t": "Eba Blanco asegura que el partido queda saneado y sin cargas",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/eba-blanco-dejamos-el-partido-saneado-ordenado-encaminado-y-sin-cargas/",
 "f": "Pamplona Actual",
@@ -468,13 +468,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/murillo-el-cuende-vota-este-domingo-sobre-las-plantas-de-biometano/",
 "f": "Pamplona Actual",
 "d": "2026-12-12T09:42Z",
-"c": "Navarra"
-},
-{
-"t": "Una protesta de 200 camiones, taxis y tractores corta el centro de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/sigue-directo-manifestacion-tractores-camiones-taxis-pamplona-845596-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T08:48Z",
 "c": "Navarra"
 },
 {
@@ -651,34 +644,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-11T12:53Z",
 "c": "Economía"
-},
-{
-"t": "Burlada da la bienvenida a las personas llegadas al municipio durante el último año",
-"u": "https://cadenaser.com/navarra/2026/12/11/burlada-da-la-bienvenida-a-las-personas-llegadas-al-municipio-durante-el-ultimo-ano-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-11T12:45Z",
-"c": "Navarra"
-},
-{
-"t": "'La Mesa de la SER': Vivimos más, ¿vivimos mejor?",
-"u": "https://cadenaser.com/navarra/2026/12/11/la-mesa-de-la-ser-vivimos-mas-vivimos-mejor-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-11T12:39Z",
-"c": "Navarra"
-},
-{
-"t": "Aprobado el dictamen en relación al proyecto de medidas fiscales de Navarra para 2027",
-"u": "https://cadenaser.com/navarra/2026/12/11/aprobado-el-dictamen-en-relacion-al-proyecto-de-medidas-fiscales-de-navarra-para-2027-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-11T12:25Z",
-"c": "Navarra"
-},
-{
-"t": "Los hoteles de Pamplona celebran el 'boom' de los CrossFit Games y cierran el puente con un 72% de ocupación: \"Este fenómeno se debe al perfil del cliente internacional, principalmente estadounidense\"",
-"u": "https://www.cope.es/emisoras/navarra/noticias/hoteles-pamplona-celebran-boom-crossfit-games-cierran-puente-72-ocupacion-fenomeno-debe-perfil-cliente-internacional-principalmente-estadounidense-20261211_3492285.html",
-"f": "COPE",
-"d": "2026-12-11T12:25Z",
-"c": "Navarra"
 }
 ]
 }
