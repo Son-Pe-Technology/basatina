@@ -1,8 +1,29 @@
 {
-"t": "2026-12-13T21:50Z",
+"t": "2026-12-13T22:20Z",
 "items": [
 {
-"t": "Zizur Mayor volverá a Septiembre para celebrar sus fiestas patronales",
+"t": "Raúl Moro admite que su equipo fue dominado casi todo el partido tras la goleada",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/raul-moro-tras-la-goleada-nos-han-sometido-durante-casi-todo-el-partido/",
+"f": "Pamplona Actual",
+"d": "2026-12-13T22:16Z",
+"c": "Navarra"
+},
+{
+"t": "Osasuna sufre dura derrota frente al Real Madrid en el Bernabéu con un 5-0",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cae-goleado-en-el-bernabeu-ante-el-real-madrid-5-0/",
+"f": "Pamplona Actual",
+"d": "2026-12-13T22:04Z",
+"c": "Deportes"
+},
+{
+"t": "Así está la clasificación tras la derrota de Osasuna contra el Real Madrid",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/asi-clasificacion-derrota-osasuna-real-madrid-845738-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T21:59Z",
+"c": "Deportes"
+},
+{
+"t": "Zizur Mayor volverá a septiembre para celebrar sus fiestas patronales",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/zizur-mayor-volvera-septiembre-celebrar-fiestas-patronales-845735-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T21:36Z",
@@ -51,7 +72,7 @@
 "c": "Deportes"
 },
 {
-"t": "Real Madrid - Osasuna, en directo: Vinicius ahonda en la herida",
+"t": "Un penalti tonto y los errores al tirar el fuera de juego condenan a Osasuna en el Bernabéu",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/real-madrid-osasuna-directo-osasuna-desafia-bernabeu-busca-noche-historica-845724-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T18:21Z",
@@ -112,13 +133,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-13T16:38Z",
 "c": "Navarra"
-},
-{
-"t": "Extinguido un incendio en una vivienda de Estella",
-"u": "https://www.europapress.es/navarra/noticia-extinguido-incendio-vivienda-estella-20261213173546.html",
-"f": "Europa Press",
-"d": "2026-12-13T16:35Z",
-"c": "Sucesos"
 },
 {
 "t": "Fallece a los 87 años Lee Majors, icono de 'El hombre de los seis millones de dólares'",
@@ -513,13 +527,6 @@
 "c": "Economía"
 },
 {
-"t": "Fotos de la protesta de camiones, taxis y tractores por las calles de Pamplona este 12 de diciembre",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2026/12/12/fotos-protesta-camiones-taxis-tractores-calles-pamplona-12-diciembre.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T12:46Z",
-"c": "Navarra"
-},
-{
 "t": "El filme ‘Un hombre gris’ triunfa en el festival Navarra, Tierra de Cine con su rodaje en Allo",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/un-hombre-gris-rodado-en-allo-conquista-el-certamen-navarra-tierra-de-cine/",
 "f": "Pamplona Actual",
@@ -532,20 +539,6 @@
 "f": "Europa Press",
 "d": "2026-12-12T12:07Z",
 "c": "Navarra"
-},
-{
-"t": "Eba Blanco asegura que el partido queda saneado y sin cargas",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/eba-blanco-dejamos-el-partido-saneado-ordenado-encaminado-y-sin-cargas/",
-"f": "Pamplona Actual",
-"d": "2026-12-12T11:44Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra planea imponer un recargo del 150% a viviendas turísticas en áreas tensionadas",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/navarra-avanza-hacia-un-recargo-de-hasta-el-150-a-las-viviendas-turisticas-en-zonas-tensionadas/",
-"f": "Pamplona Actual",
-"d": "2026-12-12T11:35Z",
-"c": "Economía"
 },
 {
 "t": "Tractores, camiones y taxis se manifiestan en Pamplona en protesta por la \"elevada presión fiscal\" en sus sectores",
