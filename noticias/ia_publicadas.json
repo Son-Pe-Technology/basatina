@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "c35299df7d8e",
+   "pub": "2026-12-13T15:05Z",
+   "titulo": "Falsa alarma por maletín sospechoso en un portal de Huarte",
+   "texto": "La Guardia Civil activó un dispositivo de seguridad durante la madrugada de hoy en Huarte tras el hallazgo de un maletín en el interior de un portal. Un vecino alertó sobre el objeto, y la intervención concluyó sin incidentes después de que los especialistas confirmaran que no representaba peligro.\n\nSegún la Guardia Civil, la alerta se recibió poco después de las 00:00 horas a través de la Policía Foral. Efectivos del Puesto Principal de Pamplona se desplazaron al lugar para asegurar la zona, con apoyo de la Unidad de Seguridad Ciudadana de Comandancia. También se activó el Grupo Especialista en Desactivación de Explosivos, cuyos miembros abrieron el maletín a distancia utilizando medios especializados.\n\nAlrededor de las 01:30 horas, los agentes confirmaron la naturaleza inofensiva del objeto y dieron por finalizado el dispositivo de seguridad.",
+   "pueblo": "Huarte",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/la-guardia-civil-descarta-peligro-tras-hallar-un-maletin-sospechoso-en-un-portal-de-huarte-y-confirma-una-falsa-alarma-de-madrugada/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/guardia-civil-descarta-peligrosidad-maletin-interior-portal-huarte-845698-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "f37bb82b0d39",
    "pub": "2026-12-13T11:05Z",
    "titulo": "Dos personas atendidas por humo en un incendio en Badostáin",
@@ -1993,5 +2012,5 @@
    ]
   }
  ],
- "t": "2026-12-13T11:05Z"
+ "t": "2026-12-13T15:05Z"
 }
