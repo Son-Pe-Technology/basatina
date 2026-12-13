@@ -1,14 +1,7 @@
 {
-"t": "2026-12-12T22:27Z",
-"turno": "2026-12-12-n",
+"t": "2026-12-13T05:00Z",
+"turno": "2026-12-13-m",
 "dest": [
-{
-"k": "2026-12-09-m",
-"t": "Mario Vaquerizo cuenta una divertida anécdota sobre su boda con Alaska",
-"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9jVHNuZWp6XzBocmoxM3NUd0Q4R3hvQ1JlNlRydFRMUFNwM3ktZGpxbXYydUtlUVJ4cUJvUG5ZVlVjR0cyVVE?oc=5",
-"f": "RTVE.es",
-"d": "2026-12-07T23:02Z"
-},
 {
 "k": "2026-12-09-t",
 "t": "El mago que conquistó El Hormiguero y tiene un récord Guinness visita Zaragoza: cuándo es el espectáculo y dónde conseguir entradas",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVYzaUZMWnlkRmpvRXZzYlczSTUzOEx6dWxucm1wZFdIV1dWa0xBOU5DRzNKWE5YOTNCLW15Wi1DamNuMV81N2VnOHlZZUMyTlB2VVI0SWt3ZW5WbFF1alU2Z29aSW1Jc0hTSlpKT1pfS29lV2tVbWhhMjFBeVhYOUQ3NzFDUmZ1NzFITE9oRjRGMWhMQlZSRVdR0gGfAUFVX3lxTE5Zb2s2OVp6QXVkaEREdmh2TURnbXdlWmYzUkY1ZUN5SlpQcmFKWE5wbDc0YXVYbTkzUUxvck40SC1zdkk2U1Nwd2F1NkdIbWotSDhhbmpRc2xScWhkd1ZUV1ZBS2gtbjk0NzR6RGowOHphQmM2UGxQMVljTWt1S0hzTFdXaHNOV1dxZDNNc1dBVFRzNkxXdVdMOFBiQXRzSQ?oc=5",
 "f": "Levante-EMV",
 "d": "2026-12-11T05:01Z"
+},
+{
+"k": "2026-12-13-m",
+"t": "Filadelfia reúne a casi 1.600 personas vestidas de pepinillo y bate un insólito récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT1lYMmc1S05UQVlkWkxYVGdweWRYdGh4LWNtNFV4V3ZPNExuaDVnRnYtalRMMzltWm1RaGVjdFdiek13UGdBX2pRYlpHcDlWREd3VXJXaGYtX1hhZXZtbWlPc19aVGpVbDFMZWE2MExvM05JZmo1aW5WQjZheU1rTWY3ajMwS2NyeEVZMXlyOVNCV19UZnhYR09mOHl0MS15dVdhRmFfYlhSZkJoeTkybGNWQ29XUW4xWFU5cXdYRGlyYU0xNXhRV1hPWTFCY1pNVzFuUjRtd1BVZjFtdWJFdjFHRnB2SVVkem5iSG9hSnpiUDdSWU9oMlJRRk3SAYICQVVfeXFMUEszUjhweENpTzJJUWpwSEtSOWNwa09wTHZKaVlWYlo3YjhBU3gta1VPWVIxZmZoblUyWWNsbm5iRkRfQll5TGR4Mjg4aE9qaDRYZml2aU50QzJBYWd1LUtJQkFYZ1FfODJtRUJGMG03LXRLSC1ueV9vejQxRXN0NF93X2x2U1BEdnJWRktrS2Y1dFhrQ1ZkbjYxak5CTUgySndackNpR0RoYmVPb19UcUIyQWRqeVg1bEl4MWlyYk4zd3ZoUVVLQWtkeUhVQUhLV3NSS19ZTkt0TTAxdGJzaFR4TkFaN1BuUGdmZk1KR2RIaVpROUE4UmFiVDFsQUYwakFn?oc=5",
+"f": "Cadena 100",
+"d": "2026-12-11T10:10Z"
 }
 ],
 "items": [
@@ -143,6 +143,13 @@
 "f": "RTVE.es",
 "d": "2026-12-11T11:26Z",
 "p": 4
+},
+{
+"t": "El Jaén insólito que se esconde entre olivos",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGtmYXVQdEJ6YlpOdlFXNGpjOFJHbnl5TXF5VGdieV8yaExZR1h3V1hENzI5LUZCWGpUTjBoWnh2UXV5YjlmUFlFVHNwM0R6UzVXbkFLX3M3c1dud3BnZTRlaFpqbmxxMjU1Ukp0d2E1WXFVWUNSYkhkOXFzb2dkanJwTU9IRUJaU0dHVm4tUnZ4czlEY0MtWFFUcGFtTDBOaEZTNEFBY9IBrAFBVV95cUxOZ2NuVkYxNkhDS004d3FSQVhXUXhHZTdjWDRzYWxBZWt2Qi1feUtMZDVUVU1KQ3RhRkZlNTdrQzA4dXFRRS1oa3ZJc2tDMnpZRE1ISHU3TzJTSTljVFhGMjNHNHJBWGZpUlBEcUIwNmJFX2FfRGZWeDNoRmhTdHlWMTd0N3FST1J3TjJiMl9JcjdEWTc5bjVPTVhDZzF5TXV4MEpEQ1VuX0RHcTdG?oc=5",
+"f": "La Opinión de Málaga",
+"d": "2026-12-12T22:59Z",
+"p": 3
 },
 {
 "t": "Raphinha y Fermín hacen olvidar las ausencias de Lamine Yamal y Pedri en el Barça a base de récords",
@@ -222,13 +229,6 @@
 "p": 3
 },
 {
-"t": "Rasal, el pequeño pueblo aragonés cuya fuente centenaria esconde una curiosa tradición meteorológica",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQlVPeXdEUHNNWWdGMFR6Z0ZtbFJpbkd1ZXZ2N3E1bHZDUGtDaVZIUWhIT0hNWllQRmxUY1JKWnBkekVaU2kyZkRQWU1mMFNOVHd0R0RadFBhVTdqVXc2Q2RYQkJxVlV4S2lCSnhtQnd3ZFdUcFVHWnctVkpSVTFRcDdDMHZSTXd1Wkd6RlR5Z2QzRTJENm5wNEVNeFdicG0weHVEYzB4SHpEZEtxd2NvX2JZZ0tFeTA?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-11T02:00Z",
-"p": 3
-},
-{
 "t": "Un robot de Mitsubishi destroza el récord mundial y resuelve el cubo de Rubik en solo 0,081 segundos (vídeo)",
 "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWWlDUE9kMFV3TW1xYnVkWF9Id293N1hCU0hKeFlfcXp6YzBGNDNsMDJUNEI4MEp6S0RFaVVhaWROLVB3QjBHdmY4cnZicHl6bkVUcDFjOUIyVFVCbTFxVFg3cUx5MlYySWVDd0NCX2RoaHBIc2JxTldUWnhhMVY4ZVZEd1BFYjVFam1IR1ZfR3k3QnE4M3pva3ltVjAtSUkzWXp1bFY5RWJUcDh4Z19SWXFSUDczV0NlWmFyeFFGYkxMdlZrUU1yTjVJY1B1VFdLU2x4ajNrMlppdXp3bGl4ZURR?oc=5",
 "f": "Computer Hoy",
@@ -240,13 +240,6 @@
 "u": "https://www.telecinco.es/noticias/curioso/20261210/por-que-hunden-barcos-mar-crear-arrecifes-importancia-forma_18_020817878.html",
 "f": "Telecinco",
 "d": "2026-12-10T11:00Z",
-"p": 3
-},
-{
-"t": "Del cuco en piel de liebre a los trucos virales: la obsesión por dormir bien no la crean las apps ni las redes sociales",
-"u": "https://www.lavanguardia.com/vivo/20261210/11703289/cuco-piel-liebre-trucos-virales-obsesion-dormir-crean-apps-redes-sociales.html",
-"f": "La Vanguardia",
-"d": "2026-12-10T05:00Z",
 "p": 3
 },
 {
@@ -320,6 +313,13 @@
 "p": 2
 },
 {
+"t": "El flamenco más emotivo, el swing más navideño de la Big Band Torrejón y la divertida aventura de Los Hermanos Aragón, este fin de semana en el Teatro José María Rodero",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkFfMU1HNE5oTUZFUEJtMjRzd29WN1p6VnI4XzVmN0VuU0hVd2J6eE9FRlZjRGt0ZkNBVTk0YXRSSmZubVVkTTRGbi1TLTBmeDljUUFQTXRPU1R5WUl4WjFZZzBSSFhqNnFHSm4tYnB3LVR0UzNlbWJqaDIxbzUxVXZCeVNnMXhHM1VYcnVHUEg1dVEzMTh2SjdOeEhCWThIZk1HVUg5X1Yxc2VzNXdfczc4NW1SSEVFTDVramNIZnBOYU8t?oc=5",
+"f": "Ayuntamiento de Torrejon",
+"d": "2026-12-11T08:00Z",
+"p": 2
+},
+{
 "t": "Surrealista llamada en directo en 'El Hormiguero' durante la visita de Karlos Arguiñano: «Con la p*lla en la mano»",
 "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSXh4UHBlc2FrbnhsU2x0WWJmbFkyV2NfSFRrc2p5QkRWVGZlMEN3cDdMWXQ5MC1jd09WVDRZX0VtWEtyUjZ3UnF2RE1mUGdfTWxBTUdiM21RdHVIaW00dFdRT1dHLTVhYm1iUjJsVS1JSllYY0VCTVB6ZHUwTHAyeGZPVDFvUzU3c1ptN0l6bUI3aS1tenpMa0NjVzJCbGdaOVdCWi1lSU1FZFVGY2FyWGZyVGktcEtrZEhuaE5nWmwxdC1kNTdEQkhDQnlhU0NPLXlZMXB5bEdRNnM?oc=5",
 "f": "El Periódico de Ceuta",
@@ -338,13 +338,6 @@
 "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ056czZKTEE3QW5EM0FGaHRsUVZsa2tKWW9oVmhCajVRZXlNTTdoWWJucUt3WUxKTHUzdDVJMHRHTFpUaXB1Z3hUV0dMalhXNFZhMF9aYlUzLUl5dTdEQ3RvYmlwaGduUWRwYXBCYjRRSU5fWWxwT2xEdloxQUJRc0VhWEhSblRiMEhv0gGQAUFVX3lxTFBQeXJKYUl1aDRSekVZQW9uUG55OXpjbThpY05Oei01bGJBbjNURU9hQVRjT0hxYmY5aV9VY09BYkFGVjZXVHE0dnVudHpBcXZRMV9hbnFqakJNVWliVERVLTFRYkJzc1ZOZGNaRWtaRWwyZ2QyN0V0dkFsbVZKWGF4OTJmMl9VMy1odl9scWRVRg?oc=5",
 "f": "La Opinión de Málaga",
 "d": "2026-12-11T06:00Z",
-"p": 2
-},
-{
-"t": "‘Matar a un oso’, un excelente thriller para un insólito caso real",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTWVMcURibmlpODZaMHp3ZWc5c0FxMmN0T2JoYzVhck96bDd1alY3TXRmMjFseDlZREhDRFFieWFBa1pGN204N0ZXakNVendKTHU3bWF4NTYyOWNQeUFhMFRfdGhtVkRrM3Z2VEFNek92YjZROUwtblN4d0w4ci10dHo3MnVydzNQcGhmOV9UancyMi00OXFocjFNdkUwZHd1a25FRURNMnc5MVhqcGZOYV84S1pha2vSAcsBQVVfeXFMUGp0U040YWo0My0tTmJ3MFcxc1BRZ0czTm5DNDR2ZWxlbWU3WkU2eHE0b0hISWwzTlVLdlQwcTRpYldGV0drRlNLYWkyTFFTaVE0c1J5dW9sMnBHTG1MbnJ4MEtMbl9BUDcwYksyT3N1ZnlheW14R20xM3pjVWRVVGNlV2h4NzFYMmRjR0FGZVdDYkpBbkVzWFRSWUh3Z0twVE1YT3kzLVBuWmoxU2lzSThlOU5mMDNZRGZYMVVneGs2RzFlZ2YxQ1ZsMjQ?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-11T04:30Z",
 "p": 2
 },
 {
