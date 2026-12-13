@@ -1,5 +1,5 @@
 {
- "version": 979,
+ "version": 980,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -18,6 +18,7 @@
   "avisos-cinta.js": "1b9080042bb742aaaaaa35a9ec53751502329223",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
   "bici.js": "4e066607e67ce512d15e3ae010c2bea5da149477",
+  "bienvenida.js": "5cd14996cfc75fb5aaca6d6a2653cf1c4c4c0052",
   "bna-lato-400.woff2": "fcd4136085f2a03481d9958cc6793a5ed98e714c",
   "bna-lato-700.woff2": "2ac78601179c3a63ba3f3f3081556b12ddcaf655",
   "bna-lato-900.woff2": "898d9808304dc157f5dcb18ca169ec6e2b96b3d7",
@@ -264,7 +265,7 @@
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "39899fceb442bcf51370dbdc1f8d696f18d26671",
   "idiomas.js": "c8d63453399b8c51440b6c676b3620596aea0c6f",
-  "index.html": "dd842c3e4d26bf9c880135833f335026ec0ef482",
+  "index.html": "de9f6b2db54f271cda5ec5980a67cd89f7a7fc3b",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
