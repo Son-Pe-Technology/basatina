@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "f37bb82b0d39",
+   "pub": "2026-12-13T11:05Z",
+   "titulo": "Dos personas atendidas por humo en un incendio en Badostáin",
+   "texto": "Un fuego en una vivienda de Badostáin, en el Valle de Egüés, afectó en la madrugada del domingo a dos personas que inhalaron humo. El incidente ocurrió alrededor de las 03:33 horas y generó una considerable cantidad de humo en la zona.\n\nAmbos ocupantes del inmueble consiguieron abandonar la casa por su cuenta antes de que llegaran los servicios de emergencia. Recibieron asistencia en el mismo lugar por los síntomas leves que presentaban, pero no necesitaron ser trasladados a un hospital.\n\nLos Bomberos de Navarra, con efectivos del parque de Cordovilla, controlaron y extinguieron el fuego, además de ventilar la vivienda. La Policía Local y una ambulancia de Soporte Vital Básico también participaron en la intervención, esta última movilizada como medida preventiva.\n\nTras el suceso, los Bomberos han insistido en la importancia del mantenimiento adecuado de las chimeneas, que pueden originar problemas graves si no se cuidan y se instalan correctamente. También han destacado el valor de disponer de detectores de incendios bien colocados en casa, ya que permiten detectar el fuego desde sus primeras fases y contribuyen a proteger a los habitantes.",
+   "pueblo": "Badostáin",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/dos-atendidos-inhalacion-humo-incendio-vivienda-badostain-845685-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/dos-personas-atendidas-por-inhalar-humo-en-el-incendio-de-una-vivienda-en-badostain/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e8682036a125",
    "pub": "2026-12-13T09:04Z",
    "titulo": "Camión articulado causa corte parcial en la N-121-A en Olave",
@@ -1974,5 +1993,5 @@
    ]
   }
  ],
- "t": "2026-12-13T09:04Z"
+ "t": "2026-12-13T11:05Z"
 }
