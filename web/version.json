@@ -1,5 +1,5 @@
 {
- "version": 976,
+ "version": 977,
  "apk": 44,
  "files": {
   "abiertos.js": "39be72a7d69169372a6fbe3df90f9fe5a6ed3345",
@@ -258,7 +258,7 @@
   "fotos-admin.js": "7dac9da70ff93e98a5227010a9ee47f28c8dbe8e",
   "fotos-propias.js": "90281991d0c783b0c16ddb9f3c5ad2a8559a577d",
   "fotos-secciones.js": "f05ab3201a2e6a143690d63de7dda3a43d6bef69",
-  "fotosjuego.js": "32f8d49639af316606643a773157ed3d2f0cb030",
+  "fotosjuego.js": "d5c2dd6da2729f1c63155255f8a1f7bdfada676a",
   "furgo.js": "06ef708d7045d49ea3d4c8630b9f8a76a65bbd2d",
   "gps.js": "306af0504f68baa563789514e1deb938020aeae7",
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
