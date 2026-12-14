@@ -1,6 +1,27 @@
 {
-"t": "2026-12-14T10:20Z",
+"t": "2026-12-14T10:50Z",
 "items": [
+{
+"t": "Sale a licitación por 1.089.000 euros la conexión aérea entre Pamplona y Málaga",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/sale-licitacion-1-089-000-euros-conexion-aerea-pamplona-malaga-845780-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T10:44Z",
+"c": "Economía"
+},
+{
+"t": "Cuatro policías municipales heridos en dos actuaciones en 24 horas en la gasolinera de la avenida de Guipúzcoa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/14/cuatro-policias-municipales-heridos-dos-actuaciones-24-horas-gasolinera-avenida-guipuzcoa-845778-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T10:39Z",
+"c": "Sucesos"
+},
+{
+"t": "La San Silvestre de Tudela se renueva con una carrera inclusiva y un recorrido modificado",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/san-silvestre-tudela-renueva-carrera-inclusiva-recorrido-modificado-20261214_3493239.html",
+"f": "COPE",
+"d": "2026-12-14T10:38Z",
+"c": "Deportes"
+},
 {
 "t": "A prisión tras agredir a una mujer e intentar golpear y morder a los policías que lo detuvieron en la Txantrea",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/14/prision-agredir-mujer-e-intentar-golpear-morder-policias-detuvieron-txantrea-845777-16.html",
@@ -9,18 +30,25 @@
 "c": "Sucesos"
 },
 {
+"t": "Educadoras infantiles acuden a la huelga en Navarra para reivindicar mejoras y critican la posición de Gimeno",
+"u": "https://www.europapress.es/navarra/noticia-educadoras-infantiles-acuden-huelga-navarra-reivindicar-mejoras-critican-posicion-gimeno-20261214111859.html",
+"f": "Europa Press",
+"d": "2026-12-14T10:18Z",
+"c": "Navarra"
+},
+{
+"t": "El Gobierno de Navarra publica una nueva licitación aérea para conectar directamente Pamplona y Málaga",
+"u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-publica-nueva-licitacion-aerea-conectar-directamente-pamplona-malaga-20261214111557.html",
+"f": "Europa Press",
+"d": "2026-12-14T10:15Z",
+"c": "Navarra"
+},
+{
 "t": "Baluarte acoge, del 16 de diciembre al 8 de enero, 19 espectáculos y conciertos y dos exposiciones",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/14/baluarte-acoge-16-diciembre-8-enero-19-espectaculos-conciertos-dos-exposiciones-845771-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-14T09:57Z",
 "c": "Cultura"
-},
-{
-"t": "El Gobierno de Navarra publica una nueva licitación aérea para conectar directamente Pamplona y Málaga",
-"u": "https://cadenaser.com/navarra/2026/12/14/el-gobierno-de-navarra-publica-una-nueva-licitacion-aerea-para-conectar-directamente-pamplona-y-malaga-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-14T09:50Z",
-"c": "Navarra"
 },
 {
 "t": "El Ayuntamiento de Pamplona organiza más de 220 actuaciones y actividades para la infancia y para jóvenes para esta Navidad",
@@ -51,6 +79,13 @@
 "c": "Navarra"
 },
 {
+"t": "Detenido en Talavera por contratar a un sicario para asesinar a su hermano tras una disputa por la herencia",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/14/detenido-talavera-contratar-sicario-asesinar-hermano-disputa-herencia-845764-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T08:47Z",
+"c": "Sucesos"
+},
+{
 "t": "La hucha se agota",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/hucha-agota.html",
 "f": "Diario de Navarra",
@@ -70,13 +105,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-14T04:00Z",
 "c": "Economía"
-},
-{
-"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "La Picota: Cinco goles; siete ceros",
@@ -100,8 +128,8 @@
 "c": "Navarra"
 },
 {
-"t": "El derribo parcial de la presa de Artikutza: un hito en Europa",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/14/derribo-parcial-presa-artikutza-hito-europa-845405-25.html",
+"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-14T04:00Z",
 "c": "Navarra"
@@ -123,6 +151,13 @@
 {
 "t": "Arrasate: \"Estoy disgustado con el partido que hemos hecho\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/14/arrasate-disgustado-partido-hemos-hecho-845751-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El derribo parcial de la presa de Artikutza: un hito en Europa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/14/derribo-parcial-presa-artikutza-hito-europa-845405-25.html",
 "f": "Diario de Navarra",
 "d": "2026-12-14T04:00Z",
 "c": "Navarra"
@@ -254,6 +289,13 @@
 "c": "Navarra"
 },
 {
+"t": "Extinguido un incendio en una vivienda de Estella",
+"u": "https://www.europapress.es/navarra/noticia-extinguido-incendio-vivienda-estella-20261213173546.html",
+"f": "Europa Press",
+"d": "2026-12-13T16:35Z",
+"c": "Sucesos"
+},
+{
 "t": "El 'Dedal de Plata', para Mari Carmen Martiarena",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/dedal-plata-mari-carmen-martiarena-845702-25.html",
 "f": "Diario de Navarra",
@@ -380,13 +422,6 @@
 "c": "Navarra"
 },
 {
-"t": "Familias de la zona de Lekunberri exigen en Pamplona tener pediatra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/familias-zona-lekunberri-exigen-pamplona-pediatra-845655-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "La Cadena, el bar restaurante de Lerín donde los nietos continúan lo que empezaron sus abuelos",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/cadena-bar-restaurante-lerin-nietos-continuan-empezaron-abuelos-845381-19.html",
 "f": "Diario de Navarra",
@@ -408,24 +443,10 @@
 "c": "Navarra"
 },
 {
-"t": "Fotos de la colocación de la primera piedra de las nuevas viviendas colaborativas de Ermitagaña",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/12/fotos-colocacion-primera-piedra-nuevas-viviendas-colaborativas-ermitagana.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T16:57Z",
-"c": "Economía"
-},
-{
 "t": "Familias exigen que se restablezca la atención pediátrica presencial en Lekunberri",
 "u": "https://www.europapress.es/navarra/noticia-familias-exigen-restablezca-atencion-pediatrica-presencial-lekunberri-20261212175336.html",
 "f": "Europa Press",
 "d": "2026-12-12T16:53Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos del XXXIV Cross popular de la Txantrea celebrado con 800 corredores adultos en un recorrido de 8 km",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/12/fotos-xxxiv-cross-popular-txantrea-celebrado-800-corredores-adultos-recorrido-8-km.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T15:57Z",
 "c": "Navarra"
 },
 {
@@ -441,20 +462,6 @@
 "f": "Cadena SER",
 "d": "2026-12-12T13:55Z",
 "c": "Economía"
-},
-{
-"t": "Bomberos forestales reclaman su contratación durante todo el año para no \"jugar a la ruleta rusa\" con los montes",
-"u": "https://www.europapress.es/navarra/noticia-bomberos-forestales-reclaman-contratacion-todo-ano-no-jugar-ruleta-rusa-montes-20261212130719.html",
-"f": "Europa Press",
-"d": "2026-12-12T12:07Z",
-"c": "Navarra"
-},
-{
-"t": "Tractores, camiones y taxis se manifiestan en Pamplona en protesta por la \"elevada presión fiscal\" en sus sectores",
-"u": "https://www.europapress.es/navarra/noticia-tractores-camiones-taxis-manifiestan-pamplona-protesta-elevada-presion-fiscal-sectores-20261212112909.html",
-"f": "Europa Press",
-"d": "2026-12-12T10:29Z",
-"c": "Cultura"
 }
 ]
 }
