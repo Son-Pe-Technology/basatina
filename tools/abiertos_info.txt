@@ -8,7 +8,7 @@ hotel  establecimientos-hoteleros-en-activo-del-registro-de-turismo-de-navarra
 ================================================================================
 rural  casas-rurales-en-activo-del-registro-de-turismo-de-navarra
   - Casas rurales en activo del Registro de Turismo de Navarra | CSV | datastore=True | 74e164d1-a0a4-485f-993c-15befc3b04b7 | https://datosabiertos.navarra.es/dataset/8a55f63b-f425-4c04-aa96-1f73d47e9f3c/resource/74e164d1-a0a4-485f-993c-15befc3b04b7/download/downloadfile.aspxcodigoaccesoopendataficheroturismoopendata_resultados_dd_establecimientos_casar.csv
-    filas: 704
+    filas: 703
     {"_id": 1, "COD_INSCRIPCION": "UCR01205", "NOMBRE": "Galain", "MODALIDAD": "Casa rural vivienda", "CATEGORIA": "CRV 3 Estrellas", "DIRECCION": "San Martín 33 A", "CODIGO_POSTAL": "31797", "LOCALIDAD": "Iraizotz", "MUNICIPIO": "Ultzama", "SUB_ZONA": "Plazaola-Sakana-Ultzama", "PLAZAS": "7", "SUPLETORIAS": "2", "FECHA_DE_INSCRIPCION": "08/05/2023", "EMAIL": "No se consiente la publicación", "WEB": "No se consiente la publicación", "TELEFONO_RESERVAS_1": "No se consiente la publicación"}
     {"_id": 2, "COD_INSCRIPCION": "UCR01207", "NOMBRE": "Casa Moli", "MODALIDAD": "Casa rural vivienda", "CATEGORIA": "CRV 3 Estrellas", "DIRECCION": "Luna 3", "CODIGO_POSTAL": "31395", "LOCALIDAD": "Mendívil", "MUNICIPIO": "Olóriz / Oloritz", "SUB_ZONA": "Zona Media", "PLAZAS": "8", "SUPLETORIAS": "2", "FECHA_DE_INSCRIPCION": "07/06/2023", "EMAIL": "No se consiente la publicación", "WEB": "No se consiente la publicación", "TELEFONO_RESERVAS_1": "No se consiente la publicación"}
   - Casas rurales en activo del Registro de Turismo de Navarra | XSD | datastore=False | d01be34f-09da-47ed-85fd-6b6ee8fa14f9 | https://datosabiertos.navarra.es/dataset/8a55f63b-f425-4c04-aa96-1f73d47e9f3c/resource/d01be34f-09da-47ed-85fd-6b6ee8fa14f9/download/downloadfile.aspxcodigoaccesoopendataficheroturismoopendata_resultados_dd_establecimientos_casar.xsd
@@ -75,5 +75,5 @@ recetas  productos-t-picos-y-recetas
 
 ================================================================================
 RESUMEN
-alojamientos 2851 · restaurantes 551 · museos 10 · arte 95 · festivos {'2026': 655, '2025': 655} · recetas 43
+alojamientos 2850 · restaurantes 551 · museos 10 · arte 95 · festivos {'2026': 655, '2025': 655} · recetas 43
 Sin situar (0): 
