@@ -1,6 +1,97 @@
 {
-"t": "2026-12-14T03:50Z",
+"t": "2026-12-14T04:20Z",
 "items": [
+{
+"t": "Alegure intentó comprar un convento en Getxo para hacer pisos de lujo",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-intento-comprar-convento-getxo-pisos-lujo-845731-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Cancelan una deuda de más de un millón de euros a una madre y un hijo",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/14/cancelan-deuda-millon-euros-madre-hijo-845701-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Economía"
+},
+{
+"t": "La Picota: Cinco goles; siete ceros",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/14/picota-cinco-goles-siete-ceros-845750-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Grupo Reybesa celebra los 25 años de su delegación en Tudela con una jornada de puertas abiertas",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/grupo-reybesa-celebra-25-anos-delegacion-tudela-jornada-puertas-abiertas-845390-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El derribo parcial de la presa de Artikutza: un hito en Europa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/14/derribo-parcial-presa-artikutza-hito-europa-845405-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "¿Cuánto pagó San Sebastián por Artikutza?",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/14/pago-san-sebastian-artikutza-845406-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Príncipe de Viana, esta Navidad brindamos por nuestra tierra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/principe-viana-navidad-brindamos-nuestra-tierra-845465-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Degustaciones, talleres infantiles y mercados al aire libre en la jornada del cardo rojo de Corella",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/degustaciones-talleres-infantiles-mercados-aire-libre-jornada-cardo-rojo-corella-845493-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Un polvorón convertido en helado: la apuesta navarra de Postres Ultzama",
+"u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/14/polvoron-convertido-helado-apuesta-navarra-postres-ultzama-845492-109.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Arrasate: \"Estoy disgustado con el partido que hemos hecho\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/14/arrasate-disgustado-partido-hemos-hecho-845751-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Una exposición marcada por el susurro de una búsqueda constante",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/14/exposicion-marcada-susurro-busqueda-constante-845568-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Cultura"
+},
+{
+"t": "La huella de la infancia en Navarra: muerte y recuerdo en Andelo",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/14/huella-infancia-navarra-muerte-recuerdo-andelo-845727-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
+},
 {
 "t": "Testia Sport, de Cascante, lleva sus nuevas estaciones de entrenamiento a varias empresas navarras",
 "u": "https://navarracapital.es/testia-sport-de-cascante-lleva-sus-nuevas-estaciones-de-entrenamiento-a-varias-empresas-navarras/",
@@ -72,14 +163,7 @@
 "c": "Deportes"
 },
 {
-"t": "Así está la clasificación tras la derrota de Osasuna contra el Real Madrid",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/13/asi-clasificacion-derrota-osasuna-real-madrid-845738-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T21:59Z",
-"c": "Deportes"
-},
-{
-"t": "Zizur Mayor volverá a septiembre para celebrar sus fiestas patronales",
+"t": "Zizur Mayor volverá a Septiembre para celebrar sus fiestas patronales",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/zizur-mayor-volvera-septiembre-celebrar-fiestas-patronales-845735-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T21:36Z",
@@ -132,6 +216,20 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/salud-defiende-que-la-derivacion-a-san-juan-de-dios-de-un-paciente-marroqui-residente-en-soria-respondio-a-criterios-clinicos/",
 "f": "Pamplona Actual",
 "d": "2026-12-13T18:03Z",
+"c": "Navarra"
+},
+{
+"t": "Una pamplonesa ‘au pair’ en Wilton (Connecticut)",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/personas/2026/12/13/pamplonesa-au-pair-wilton-connecticut-dnexclusivo-845457-98.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T18:00Z",
+"c": "Navarra"
+},
+{
+"t": "Un médico indio, sobre la sanidad pública navarra: \"Me ha impresionado la dedicación del personal de enfermería en hospitalización\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/medico-indio-sobre-sanidad-publica-navarra-me-impresionado-dedicacion-personal-enfermeria-hospitalizacion-dnexclusivo-843486-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T18:00Z",
 "c": "Navarra"
 },
 {
@@ -212,18 +310,18 @@
 "c": "Navarra"
 },
 {
-"t": "Fotos de la jornada festiva de Santa Lucía en Santesteban",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/13/fotos-jornada-festiva-santa-lucia-santesteban.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T14:05Z",
-"c": "Navarra"
-},
-{
 "t": "Markel Ciriza y Alicia Carrera, campeones navarros de cross en Alsasua",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/13/markel-ciriza-alicia-carrera-campeones-navarros-cross-alsasua-845696-51.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T14:03Z",
 "c": "Deportes"
+},
+{
+"t": "Extinguido un incendio en un piso de Estella",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/declarado-incendio-piso-estella-845704-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T13:58Z",
+"c": "Sucesos"
 },
 {
 "t": "El juicio del 'caso Pelicot' vasco comienza en Gipuzkoa con duras penas en juego",
@@ -325,9 +423,9 @@
 },
 {
 "t": "El accidente de un camión articulado provoca un estrechamiento en la calzada de la N-121-A en Olave",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/accidente-camion-articulado-provoca-estrechamiento-calzada-n-121-olave-845682-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T08:19Z",
+"u": "https://www.europapress.es/navarra/noticia-accidente-camion-articulado-provoca-estrechamiento-calzada-121-olave-20261213091044.html",
+"f": "Europa Press",
+"d": "2026-12-13T08:10Z",
 "c": "Sucesos"
 },
 {
@@ -359,13 +457,6 @@
 "c": "Navarra"
 },
 {
-"t": "Fuku Cards llega a Pamplona el 19 de diciembre",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fuku-cards-llega-pamplona-19-diciembre-845510-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Mikel, la llama de toda una vida: \"Si hubiera más personas como mi hijo, con síndrome de Down, viviríamos en un mundo mejor\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/mikel-llama-toda-vida-hubiera-personas-mi-hijo-sindrome-down-viviriamos-mundo-mejor-844878-16.html",
 "f": "Diario de Navarra",
@@ -373,8 +464,15 @@
 "c": "Navarra"
 },
 {
-"t": "Embutidos Arrieta, el sabor que une en torno a una mesa",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/embutidos-arrieta-sabor-une-torno-mesa-845501-15.html",
+"t": "El baile con el que Mikel Sola Ayesa, pamplonés con síndrome de Down, despidió a su madre para siempre",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/baile-mikel-sola-ayesa-pamplones-sindrome-down-despidio-madre-siempre-845040-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Fuku Cards llega a Pamplona el 19 de diciembre",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/fuku-cards-llega-pamplona-19-diciembre-845510-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
@@ -387,29 +485,22 @@
 "c": "Navarra"
 },
 {
-"t": "Javier Díaz Murillo, editor: \"La humildad también es abrirse a escuchar al otro\"",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/13/javier-diaz-murillo-editor-humildad-abrirse-escuchar-845651-104.html",
+"t": "Embutidos Arrieta, el sabor que une en torno a una mesa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/embutidos-arrieta-sabor-une-torno-mesa-845501-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Tratamiento mecánico, reducción de emisiones y producción de biogás",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/tratamiento-mecanico-reduccion-emisiones-produccion-biogas-845649-16.html",
+"t": "Diez años sin Mario Zunzarren, el policía de raza y poesía serena: \"Era un policía foral de los pies a la cabeza\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/diez-anos-mario-zunzarren-policia-raza-poesia-serena-policia-foral-pies-cabeza-845653-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
-"c": "Navarra"
+"c": "Sucesos"
 },
 {
 "t": "Arlet Castro será la Reina de la Faba 2027",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/13/arlet-castro-sera-reina-faba-2027-845662-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Un nuevo punto limpio móvil facilitará el reciclaje en los pueblos pequeños",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/13/nuevo-punto-limpio-movil-facilitara-reciclaje-pueblos-pequenos-845637-19.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T04:00Z",
 "c": "Navarra"
@@ -436,20 +527,6 @@
 "c": "Navarra"
 },
 {
-"t": "La naturaleza, eje de la nueva exposición de ArteA2 en Zizur Mayor",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/13/naturaleza-eje-nueva-exposicion-artea2-zizur-mayor-845659-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Cultura"
-},
-{
-"t": "Supersubmarina: \"Tenemos once o doce canciones nuevas que esperamos grabar en algún momento\"",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/13/supersubmarina-once-doce-canciones-nuevas-esperamos-grabar-momento-845646-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Fangoria transforma Navarra Arena con su vibrante fiesta electropop de fin de año",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-fangoria-convierte-el-navarra-arena-en-una-fiesta-electropop-en-su-ultimo-concierto-del-ano/",
 "f": "Pamplona Actual",
@@ -471,20 +548,6 @@
 "c": "Cultura"
 },
 {
-"t": "Heridos un matrimonio y su hijo en un atropello en la calle Amaya de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/heridos-matrimonio-hijo-atropello-calle-amaya-pamplona-845648-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T18:08Z",
-"c": "Sucesos"
-},
-{
-"t": "La huella del oso se alarga en Roncal",
-"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/12/huella-oso-alarga-roncal-dnexclusivo-845621-26.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T18:00Z",
-"c": "Navarra"
-},
-{
 "t": "El café con encanto de Pamplona recomendado por Marta García Aller en la Brújula de Onda Cero",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/cafe-encanto-pamplona-recomendado-marta-garcia-aller-brujula-onda-cero-845619-16.html",
 "f": "Diario de Navarra",
@@ -499,45 +562,10 @@
 "c": "Navarra"
 },
 {
-"t": "¿A quiénes votaron los barrios más jóvenes en Navarra en las generales del 29-N? La respuesta esconde una sorpresa",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/12/quienes-votaron-barrios-jovenes-navarra-generales-29-n-respuesta-esconde-sorpresa-845639-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T17:07Z",
-"c": "Navarra"
-},
-{
-"t": "Etxekonak Bat tiende la mano a sus vecinos de Ermitagaña",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/etxekonak-bat-tiende-mano-vecinos-ermitagana-845631-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T16:59Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos de la colocación de la primera piedra de las nuevas viviendas colaborativas de Ermitagaña",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/12/fotos-colocacion-primera-piedra-nuevas-viviendas-colaborativas-ermitagana.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T16:57Z",
-"c": "Economía"
-},
-{
 "t": "Familias exigen que se restablezca la atención pediátrica presencial en Lekunberri",
 "u": "https://www.europapress.es/navarra/noticia-familias-exigen-restablezca-atencion-pediatrica-presencial-lekunberri-20261212175336.html",
 "f": "Europa Press",
 "d": "2026-12-12T16:53Z",
-"c": "Navarra"
-},
-{
-"t": "'Un hombre gris', de Teresa Ruiz Velasco, gana el 14º certamen de cortometrajes 'Navarra, Tierra de Cine'",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/12/hombre-gris-teresa-ruiz-velasco-gana-14o-certamen-cortometrajes-navarra-tierra-cine-845624-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T16:00Z",
-"c": "Cultura"
-},
-{
-"t": "Fotos del XXXIV Cross popular de la Txantrea celebrado con 800 corredores adultos en un recorrido de 8 km",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/12/fotos-xxxiv-cross-popular-txantrea-celebrado-800-corredores-adultos-recorrido-8-km.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T15:57Z",
 "c": "Navarra"
 },
 {
@@ -553,13 +581,6 @@
 "f": "Cadena SER",
 "d": "2026-12-12T13:55Z",
 "c": "Economía"
-},
-{
-"t": "Fotos de la protesta de camiones, taxis y tractores por las calles de Pamplona este 12 de diciembre",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2026/12/12/fotos-protesta-camiones-taxis-tractores-calles-pamplona-12-diciembre.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T12:46Z",
-"c": "Navarra"
 },
 {
 "t": "Bomberos forestales reclaman su contratación durante todo el año para no \"jugar a la ruleta rusa\" con los montes",
@@ -588,20 +609,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-12T07:19Z",
 "c": "Cultura"
-},
-{
-"t": "De Loewe a crear su propio taller artesano en Egüés",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/emprendedores/2026/12/12/loewe-crear-propio-taller-artesano-eguees-845089-91.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "La tienda que hace \"la vida más sencilla\" en el mundo de la informática",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/12/tienda-vida-sencilla-mundo-informatica-845473-24.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T04:00Z",
-"c": "Navarra"
 }
 ]
 }
