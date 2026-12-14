@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "5aeba574086a",
+   "pub": "2026-12-14T00:48Z",
+   "titulo": "Zizur Mayor recupera sus fiestas patronales en septiembre",
+   "texto": "Los vecinos de Zizur Mayor han votado este domingo para decidir cuándo celebrar sus fiestas populares. La consulta, abierta a residentes mayores de 16 años, ha optado por mantener la celebración en su momento histórico: alrededor del 14 de septiembre, junto con el fin de semana más cercano a esa fecha.\n\nLa opción ganadora ha recabado 1.600 votos, que suponen el 50,4 % del total. Dos alternativas competían en la consulta: trasladar la festividad a finales de agosto (donde se había adelantado este año) obtuvo 1.269 apoyos, el 39,9 %, mientras que celebrarlas en los primeros días de septiembre consiguió 272 votos, equivalentes al 8,6 %. En total participaron 3.141 personas válidas de las 3.177 papeletas contadas (3 en blanco y 33 nulas), lo que representa una participación del 22,5 %.\n\nLa estructura de las fiestas comprende cinco días de duración. Según el calendario establecido, el próximo ciclo será del 10 al 14 de septiembre de 2027. Posteriormente, las fechas variarán ligeramente cada año para mantener la cercanía al 14 de septiembre: del 13 al 17 en 2028, del 12 al 16 en 2029, del 11 al 15 en 2030 y de nuevo del 10 al 14 en 2031.\n\nEl Ayuntamiento ha organizado la consulta con la participación de múltiples actores locales: representantes políticos, el colectivo que impulsó la recogida de firmas para convocar la votación y grupos culturales del municipio reunidos en el Consejo de Cultura.",
+   "pueblo": "Zizur Mayor",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/13/zizur-mayor-volvera-septiembre-celebrar-fiestas-patronales-845735-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-decide-mantener-sus-fiestas-en-la-fecha-tradicional-de-septiembre/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "a6931d257f97",
    "pub": "2026-12-13T17:05Z",
    "titulo": "Sofocado un incendio en una vivienda de Estella sin heridos",
@@ -2031,5 +2050,5 @@
    ]
   }
  ],
- "t": "2026-12-13T17:05Z"
+ "t": "2026-12-14T00:48Z"
 }
