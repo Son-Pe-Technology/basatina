@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "f18de0840bf3",
+   "pub": "2026-12-14T13:05Z",
+   "titulo": "Geltoki Iruña amplía su gestión de la estación de autobuses un año más",
+   "texto": "La Junta de Gobierno de Pamplona ha aprobado que la Asociación Geltoki Iruña continúe al frente del espacio de economía social ubicado en la antigua terminal de autobuses durante doce meses adicionales. Se trata de la tercera y última prórroga anual permitida por los pliegos de concesión, que vencerá el 31 de diciembre de 2027. El canon por esta gestión asciende a 2.000 euros.\n\nEl proyecto, que arrancó en 2018, ocupa 900 metros cuadrados de la planta baja e integra tres zonas diferenciadas. Una de ellas funciona como área de promoción cultural y sensibilización sobre economía responsable. Otra se dedica al mercado social, con exposición y venta de productos y servicios de proximidad. La tercera alberga una propuesta de restauración centrada en alimentos ecológicos, hortalizas de la huerta navarra y artículos de producción local y de temporada.\n\nLa concesión original data de 2018 con una duración inicial de siete años, ampliable mediante prórrogas anuales hasta un máximo de tres años. La segunda prórroga finaliza el 31 de diciembre de este mes, por lo que la Asociación solicitó continuar con la actividad. Tras recibir valoraciones positivas de los departamentos municipales competentes, se procedió a formalizar esta extensión adicional, que constituirá el cierre del periodo de prórroga contemplado en los términos de adjudicación.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/14/geltoki-iruna-gestionara-ano-planta-baja-antigua-estacion-autobuses-845788-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-asociacion-geltoki-iruna-gestionara-un-ano-mas-la-planta-baja-de-la-antigua"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "5cade75e8e6e",
+   "pub": "2026-12-14T13:05Z",
+   "titulo": "Pamplona y Navarra firman un pacto para impulsar el voluntariado",
+   "texto": "El Ayuntamiento de Pamplona y el Gobierno de Navarra han rubricado este lunes un protocolo para coordinar políticas de voluntariado en la capital durante los próximos dos años, con posibilidad de prórroga por otros dos más. La firma corrió a cargo de la concejala delegada de Educación, Participación Ciudadana y Euskera, y el director general de Presidencia, Gobierno Abierto y Relaciones con el Parlamento navarro. El texto no implica desembolsos económicos adicionales.\n\nEl protocolo vincula la Red Municipal de Voluntariado Plaza On, que gestiona la corporación local, con la plataforma Navarra + Voluntaria impulsada por el ejecutivo foral. Entre sus prioridades están organizar la instrucción de personas voluntarias a través de la Escuela de Acción Voluntaria, así como preparar encuentros, actos de reconocimiento y celebraciones que visibilicen la labor de quienes se dedican al voluntariado. Ambas instituciones difundirán información sobre estas iniciativas mediante sus propios canales.\n\nEl municipio se compromete a fortalecer su estructura de voluntariado con recursos económicos y técnicos para actividades conjuntas y acciones formativas. El Gobierno de Navarra, por su parte, coordinará la estrategia general de voluntariado, potenciará la formación de personas y organizaciones, y aportará apoyo técnico, logístico y económico. Ambos participarán de forma activa en los eventos diseñados en común.\n\nUn órgano de seguimiento se reunirá al menos dos veces al año para supervisar el desarrollo del acuerdo, buscar nuevos campos de colaboración y preparar informes anuales con un análisis de lo realizado y sugerencias de mejora.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-gobierno-navarra-suscriben-protocolo-fomentar-voluntariado-ciudad-20261214123817.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-y-el-gobierno-de-navarra-suscriben-un-protocolo-de"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "5aeba574086a",
    "pub": "2026-12-14T00:48Z",
    "titulo": "Zizur Mayor recupera sus fiestas patronales en septiembre",
@@ -2050,5 +2088,5 @@
    ]
   }
  ],
- "t": "2026-12-14T00:48Z"
+ "t": "2026-12-14T13:05Z"
 }
