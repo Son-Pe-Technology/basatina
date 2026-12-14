@@ -1,18 +1,18 @@
 {
-"t": "2026-12-14T06:20Z",
+"t": "2026-12-14T06:48Z",
 "items": [
 {
-"t": "Alegure intentó comprar un convento en Getxo para hacer pisos de lujo",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-intento-comprar-convento-getxo-pisos-lujo-845731-15.html",
+"t": "La hucha se agota",
+"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/hucha-agota.html",
 "f": "Diario de Navarra",
-"d": "2026-12-14T04:00Z",
+"d": "2026-12-14T06:33Z",
 "c": "Navarra"
 },
 {
-"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
+"t": "¡Gimeno, escucha, (el 0-3 en lucha)!",
+"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/gimeno-escucha-0-3-lucha.html",
 "f": "Diario de Navarra",
-"d": "2026-12-14T04:00Z",
+"d": "2026-12-14T06:32Z",
 "c": "Navarra"
 },
 {
@@ -21,6 +21,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-14T04:00Z",
 "c": "Economía"
+},
+{
+"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "La Picota: Cinco goles; siete ceros",
@@ -282,13 +289,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Fallece a los 87 años Lee Majors, icono de 'El hombre de los seis millones de dólares'",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/13/fallece-87-anos-lee-majors-icono-hombre-seis-millones-dolares-845707-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T16:08Z",
-"c": "Sucesos"
-},
-{
 "t": "Incendio en vivienda de Estella deja solo daños materiales sin heridos",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/extinguido-un-incendio-en-una-habitacion-de-una-vivienda-de-estella-sin-heridos/",
 "f": "Pamplona Actual",
@@ -307,6 +307,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/dedal-plata-mari-carmen-martiarena-845702-25.html",
 "f": "Diario de Navarra",
 "d": "2026-12-13T14:06Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos de la jornada festiva de Santa Lucía en Santesteban",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/13/fotos-jornada-festiva-santa-lucia-santesteban.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T14:05Z",
 "c": "Navarra"
 },
 {
@@ -443,13 +450,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Ardor guerrero",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/13/ardor-guerrero.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T07:41Z",
-"c": "Navarra"
-},
-{
 "t": "La experiencia que nadie ofrece",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/13/experiencia-nadie-ofrece.html",
 "f": "Diario de Navarra",
@@ -562,6 +562,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fotos de la colocación de la primera piedra de las nuevas viviendas colaborativas de Ermitagaña",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/12/fotos-colocacion-primera-piedra-nuevas-viviendas-colaborativas-ermitagana.html",
+"f": "Diario de Navarra",
+"d": "2026-12-12T16:57Z",
+"c": "Economía"
+},
+{
 "t": "Familias exigen que se restablezca la atención pediátrica presencial en Lekunberri",
 "u": "https://www.europapress.es/navarra/noticia-familias-exigen-restablezca-atencion-pediatrica-presencial-lekunberri-20261212175336.html",
 "f": "Europa Press",
@@ -602,13 +609,6 @@
 "f": "COPE",
 "d": "2026-12-12T08:00Z",
 "c": "Navarra"
-},
-{
-"t": "Cuando la perfección estropea la fiesta",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/12/perfeccion-estropea-fiesta.html",
-"f": "Diario de Navarra",
-"d": "2026-12-12T07:19Z",
-"c": "Cultura"
 }
 ]
 }
