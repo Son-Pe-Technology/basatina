@@ -1,14 +1,7 @@
 {
-"t": "2026-12-13T21:55Z",
-"turno": "2026-12-13-n",
+"t": "2026-12-14T05:00Z",
+"turno": "2026-12-14-m",
 "dest": [
-{
-"k": "2026-12-10-m",
-"t": "La divertida anécdota de la boda de Mario Vaquerizo y Alaska: \"Mi madre se enteró por la tele\"",
-"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUUpPbmFZTjBlNjFsZ0YzOEVjRFlQQ2JBcDExT3hVQUxLc1FGa0NPZkx3MjZqd2J0bTFYSzRqUndlejBLclA2M3JZOU1vZkhueGRNZFZzYURMa0FWSE1rWS1QLVpncmR0Wi1qRVZVSkZmVDJWc0k1MTlFTjc0Y2VtNmFUVFhqaG54V1N2dy1XU1dleFFJbFE5OENtWUxYaGI2ZmdnYlhHdjlGcWtlQUw4WTVnZGtKZ2dRVnpWUzRrVUdLUk9TNGY4NVlRRzRHM3lLNTNMXzNrOEZIUG9LWWZWRERMeWoyRmhaZUlVQ3Ayc1U?oc=5",
-"f": "Diez Minutos ES",
-"d": "2026-12-09T23:18Z"
-},
 {
 "k": "2026-12-10-t",
 "t": "La curiosa anécdota de Guillermo Hermoso de Mendoza en Caxuxi: del ruedo al supermercado",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbTlPc0xuNlZxLWZMQ21VaWM4b1MxcUZpOUhid3JmaE9KelpjWkZWYU1fOS1CZFJ2Wl9fbXJNSWtWV240SUdhTXZrenVyUnpVZ0FNQjlLZk5Pd2JJSVNtR3BvcmVfekJ0NTNNRUtnd29zOUNvZ3JmS1JhaTZYbUpiNE0wLXljeHFDa05YR2N3azZ3Wmh4bG1ob3RHazRseG5BTUNGM1R2c9IBrAFBVV95cUxPODFMdDF2SjJCWUJvZ3VmN0NFaFQzYTI0cEF4dmlRNlhwckdEYnl2c0NTX2NzeFZQbGptS3lWcU9CZmoybjdlVzl2dW5qcE5zT0lEVDJFWlVVRlpSZUZGeFlzdWowdWxwMnZvSUFmTWV3cENEVjQwemlKZ2s0d3VtTUhRU0ZLN3dOak1qaGxXRFpDQTBsc0NsZnJFTmwtVnMyR1hfdUxsYVhmZUVU?oc=5",
 "f": "ABC",
 "d": "2026-12-13T18:51Z"
+},
+{
+"k": "2026-12-14-m",
+"t": "La Gala MICHELIN de Huesca bate el récord mundial de visualizaciones de la historia de la Guía",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekxJZlNBUkRYTW9lRTdPZ3l4QUJsc1JKNWVvTW5HQzN5WHlVRlNiQ2pXaW92azhQRnpETWhFeEFmdFdvb3NTRlE5MGR6aC13TWhKZ1hHZHJTdnVyNEJuR01OLXRCZWJMSjlwV3M4UDNNSTVLcThkczR3VWNOTUJwd1h1S0V6TTc4UkJkMzFfQ25EM1ptU1liLVZNencyNFV3bW15aFdBTWVIeDFvcFdTcWdfSGNxWlBJNVJEdzF0Wnp2UDFlYUN2b2dkTzg?oc=5",
+"f": "Europa Press",
+"d": "2026-12-13T12:50Z"
 }
 ],
 "items": [
@@ -152,6 +152,20 @@
 "p": 4
 },
 {
+"t": "El curioso caso del señor Lisnard",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNNTGsydFg0OXlwX2hCME4wTmM0c0VSTUM0NXluOFEzYi12bnN2eVh3SUU0N05LV1AxeDZ4MU9LeHc0XzNpYzEtMGhYb3VjVVlKLXdfakZacXVObHY1QnVabmwtZkcyZU1HN0pTcGlHZlFjVU9NMFA2Wk4ybTR0bXJ30gGWAUFVX3lxTE9mdFZ6TV9CMmdBZ1RLVW5RcHZZWHowQnFIRnR6WmR4aEtjQ3BTQXlRYlJfbzk2bDVMNElUZGpNcUc4QktSd2h5dG5BMlZXMXZ6TURpYnhzcHExTTBlV0pOUHU1TlFpSFFvR1Y0X3h1TmpJbnNjYWdkRVU3aUktQ3NHRkFTaUtTSFBDZExkVkU4SUVBUnVpQQ?oc=5",
+"f": "EL PAÍS",
+"d": "2026-12-14T04:30Z",
+"p": 3
+},
+{
+"t": "Al habla con los protagonistas de lo insólito - Encuentros con lo desconocido - La rosa de los vientos",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVVVuZTEwXzIzOGVqTVpRd2FfVEU0eTNweGNfZjEzSzhWT2k3bzZidXAtbU1yUzc2dVNLei1wNldIVDRiQmZPTFlfblpXeGg1UldOWXFCVG9Qdnh4WVh6RjBxZXRtSVFWbmFZVDJ5c0R0eDdXT1VGVmgyYkg2VjlfUXFaMEU3Wnk5TWh2QmpRNF9rQjN6MkExVGJxX05Ia2pva2JqX1ZCdDd4VUhrOFVXSjVFMWRKcTAzV21wRDlQSGtRS3F1OGxnajFqUWNEOFVHSzhpTDBtb3cyYldf?oc=5",
+"f": "Onda Cero",
+"d": "2026-12-14T04:26Z",
+"p": 3
+},
+{
 "t": "El surrealista encuentro entre Georgina Rodríguez y Cristóbal Soria: \"Con el andaluz el 'C' se lo ha comido\"",
 "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlN5NU8xeExhN3dJZ2VjZ0RwRG1MQTVKR2JMaU1hSmJFMTR1SzgtNjhIcVBSSVFDTkJQYnJNUHZWVHdNRVlhbTVST3A5YXhWNGFiMUNHTGxaTFFKbnZSVk1pNnlGVUtqVnEwM2JkM2plTGgxYnJnV2hqY2Q0MEg4cVFHZUt5bjVLenhQMXdrRFdZNkpBZ2daVlNsLUcteDNxTEpMZUM1TVdTUm5udjlF0gG0AUFVX3lxTE9oUnFhYXJBcVRUNjBIeUxBRm9URENHZzZoNWc1OWRWcVVrN09teUkwbmtPOTlPRmxFQkRHUnpiQjhFRl9vY0h2Z0JCRDhrNmxmbFpqQ2pDVTIwQUc1RDRDXzVpSjVBUGJVVTZ3YjBaOXY0UW9kWjZBZngtUVhndHRodEhXV1pQcjY5bU1ERk41Q1QzWF91bVhLNWkxVklOMTVrTEE3MkZ4YzFYQ05NYW45bktyTQ?oc=5",
 "f": "Diario de Sevilla",
@@ -215,13 +229,6 @@
 "p": 3
 },
 {
-"t": "El Jaén insólito que se esconde entre olivos",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGtmYXVQdEJ6YlpOdlFXNGpjOFJHbnl5TXF5VGdieV8yaExZR1h3V1hENzI5LUZCWGpUTjBoWnh2UXV5YjlmUFlFVHNwM0R6UzVXbkFLX3M3c1dud3BnZTRlaFpqbmxxMjU1Ukp0d2E1WXFVWUNSYkhkOXFzb2dkanJwTU9IRUJaU0dHVm4tUnZ4czlEY0MtWFFUcGFtTDBOaEZTNEFBY9IBrAFBVV95cUxOZ2NuVkYxNkhDS004d3FSQVhXUXhHZTdjWDRzYWxBZWt2Qi1feUtMZDVUVU1KQ3RhRkZlNTdrQzA4dXFRRS1oa3ZJc2tDMnpZRE1ISHU3TzJTSTljVFhGMjNHNHJBWGZpUlBEcUIwNmJFX2FfRGZWeDNoRmhTdHlWMTd0N3FST1J3TjJiMl9JcjdEWTc5bjVPTVhDZzF5TXV4MEpEQ1VuX0RHcTdG?oc=5",
-"f": "La Opinión de Málaga",
-"d": "2026-12-12T22:59Z",
-"p": 3
-},
-{
 "t": "Las comidas de empresa de Navidad y sus anécdotas más sorprendentes",
 "u": "https://www.antena3.com/noticias/sociedad/comidas-empresa-navidad-sus-anecdotas-mas-sorprendentes_202612126b1db489086add055fea17f7.html",
 "f": "Antena 3",
@@ -236,11 +243,11 @@
 "p": 3
 },
 {
-"t": "Por qué la flor de Pascua se convirtió en uno de los símbolos de la Navidad: su historia y origen",
-"u": "https://www.telecinco.es/noticias/curioso/20261211/historia-flor-pascua-simbolo-navidad-origenes_18_020762020.html",
-"f": "Telecinco",
-"d": "2026-12-11T04:00Z",
-"p": 3
+"t": "El Jaén insólito que se esconde entre olivos",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGtmYXVQdEJ6YlpOdlFXNGpjOFJHbnl5TXF5VGdieV8yaExZR1h3V1hENzI5LUZCWGpUTjBoWnh2UXV5YjlmUFlFVHNwM0R6UzVXbkFLX3M3c1dud3BnZTRlaFpqbmxxMjU1Ukp0d2E1WXFVWUNSYkhkOXFzb2dkanJwTU9IRUJaU0dHVm4tUnZ4czlEY0MtWFFUcGFtTDBOaEZTNEFBY9IBrAFBVV95cUxOZ2NuVkYxNkhDS004d3FSQVhXUXhHZTdjWDRzYWxBZWt2Qi1feUtMZDVUVU1KQ3RhRkZlNTdrQzA4dXFRRS1oa3ZJc2tDMnpZRE1ISHU3TzJTSTljVFhGMjNHNHJBWGZpUlBEcUIwNmJFX2FfRGZWeDNoRmhTdHlWMTd0N3FST1J3TjJiMl9JcjdEWTc5bjVPTVhDZzF5TXV4MEpEQ1VuX0RHcTdG?oc=5",
+"f": "La Opinión de Málaga",
+"d": "2026-12-12T22:59Z",
+"p": 2
 },
 {
 "t": "La mahonesa \"curiosa\" de Karlos Arguiñano con miel, mostaza y barbacoa: \"Esta salsa tiene embrujo\"",
