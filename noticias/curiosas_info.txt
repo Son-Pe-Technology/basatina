@@ -1,4 +1,4 @@
-Noticias curiosas 2026-12-14T06:00 (turno 2026-12-14-m)
+Noticias curiosas 2026-12-14T06:25 (turno 2026-12-14-m)
 Telecinco           30 leídos ·   2 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
 Telecinco           30 leídos ·   0 curiosas · https://www.telecinco.es/noticias/rss.xml
 Cuatro              30 leídos ·   0 curiosas · https://www.cuatro.com/noticias/rss.xml
@@ -9,11 +9,11 @@ El Español          30 leídos ·   0 curiosas · https://www.elespanol.com/rss
 COPE                50 leídos ·   0 curiosas · https://www.cope.es/rss/actualidad/sociedad.xml
 ABC                 25 leídos ·   0 curiosas · https://www.abc.es/rss/2.0/sociedad/
 La Vanguardia      100 leídos ·   0 curiosas · https://www.lavanguardia.com/rss/vida.xml
-HuffPost            50 leídos ·   0 curiosas · https://www.huffingtonpost.es/feeds/index.xml
-elDiario.es        114 leídos ·   1 curiosas · https://www.eldiario.es/rss/
+HuffPost            53 leídos ·   0 curiosas · https://www.huffingtonpost.es/feeds/index.xml
+elDiario.es        101 leídos ·   1 curiosas · https://www.eldiario.es/rss/
 Cadena SER         100 leídos ·   1 curiosas · https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
 El Correo          100 leídos ·   0 curiosas · https://www.elcorreo.com/rss/2.0/?section=
 Diario de Navarra  114 leídos ·   1 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
-Google Noticias    285 leídos ·  20 curiosas · 5 búsquedas (18 medios)
-Total: 28
+Google Noticias    284 leídos ·  19 curiosas · 5 búsquedas (17 medios)
+Total: 27
 Noticia del turno: Europa Press · La Gala MICHELIN de Huesca bate el récord mundial de visualizaciones de la historia de la Guía
