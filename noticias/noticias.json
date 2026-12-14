@@ -1,5 +1,5 @@
 {
-"t": "2026-12-14T13:50Z",
+"t": "2026-12-14T14:20Z",
 "items": [
 {
 "t": "Tertulia 'Hala Rojillos' tras la derrota de Osasuna ante el Real Madrid",
@@ -49,6 +49,13 @@
 "f": "COPE",
 "d": "2026-12-14T13:23Z",
 "c": "Economía"
+},
+{
+"t": "Dos proyectos navarros que transforman los cuidados, premiados a nivel nacional",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/dos-proyectos-navarros-transforman-cuidados-premiados-nivel-nacional-845801-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T13:17Z",
+"c": "Navarra"
 },
 {
 "t": "Reyes Carmona desgrana las claves del presupuesto récord de Tudela: Más inversión y congelación de impuestos",
@@ -359,13 +366,6 @@
 "c": "Navarra"
 },
 {
-"t": "Alegure, la otra sociedad de Antxon, buscó obras en Sarriguren, Zizur y Roncal",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/alegure-sociedad-antxon-busco-obras-sarriguren-zizur-roncal-845728-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El derribo parcial de la presa de Artikutza: un hito en Europa",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/14/derribo-parcial-presa-artikutza-hito-europa-845405-25.html",
 "f": "Diario de Navarra",
@@ -553,20 +553,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-12T15:57Z",
 "c": "Navarra"
-},
-{
-"t": "Sector primario, transportistas y taxistas piden un cambio de las políticas fiscales en Navarra porque \"limitan\" su competencia ante otras comunidades",
-"u": "https://cadenaser.com/navarra/2026/12/12/sector-primario-transportistas-y-taxistas-piden-un-cambio-de-las-politicas-fiscales-en-navarra-porque-limitan-su-competencia-frente-a-otras-comunidades-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-12T13:57Z",
-"c": "Navarra"
-},
-{
-"t": "Comienza la construcción de la segunda vivienda colaborativa sénior de Pamplona",
-"u": "https://cadenaser.com/navarra/2026/12/12/la-primera-piedra-de-etxekonak-bat-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-12T13:55Z",
-"c": "Economía"
 }
 ]
 }
