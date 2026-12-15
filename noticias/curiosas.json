@@ -1,14 +1,7 @@
 {
-"t": "2026-12-15T11:25Z",
-"turno": "2026-12-15-m",
+"t": "2026-12-15T17:25Z",
+"turno": "2026-12-15-t",
 "dest": [
-{
-"k": "2026-12-11-t",
-"t": "El pueblo de Lleida ideal para visitar en Navidad y con el caganer más grande del mundo: una figura del belén de 6,3 metros, un matadero modernista y un récord Guinness",
-"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa1Z6S0NobENlLTMxUWhHOGtaWEdQa21yYkJHcGhOMF9pSHNLalB0TDVsVXMxVVhhazFCNjc4VEZJMTktV3NzcTd1SXctN1NNM09rOHhkNVI0VkdEdmRyYVQyZDBBNUVONndvT0JoWEVGd0o1UThkZTZTbDNUYV80U0NBVnhKc0xfTVZJeUp2X05FOExwazF5YXQwOUlOLVRxMk96eTIxeFBtbFhoLUxfTEJqSDg5R05NUmhnTDFHMWNmblc5LXd5R2s2N0NXSG9aMnZGRWJYUEpuQ1I4UTF0MU11eDY0cVo4cXUtaURzYXhPaEZ1TEJMdl8wcml5QdIBgwJBVV95cUxQU2dQSnlwT25NUXpUWjI2X3VkY0dpcnkyZHh0Ynp0TS14TnhqNmNINWhqd1hCeTJCdTAyRU9DOS1yaWhSRzVTdXZQMmczNzk0QnRjTTRDWFlXNUQ2MGpWVkR4MVB3VE4yVjZkRHVKY0xvcVRXYUg4ZDRqNFJTRlQ3ZUM1emcycHd4ZUtjd0lGMXg1azN5TkdwaTUzUy1KR0lSLXhla3ptWjZaWUJrc2NrVVE1ZjF4U2dwLWlvbHd2X0hkNFkwQS1kcU04V0E4aVRvN0VDNzhDaTdwTXY3SFdSMWlYSXAxQXN5S0RfWGg5Q3VqNEJRY2czeDQzTXp4MTNoT2Zj?oc=5",
-"f": "Crónica Global",
-"d": "2026-12-11T16:00Z"
-},
 {
 "k": "2026-12-11-n",
 "t": "El mayor mercado de abastos de Europa está en Bilbao: récord Guinness y el mejor pescado para Nochebuena",
@@ -85,9 +78,30 @@
 "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZTA4S1RHTnF0Nl82ZjZac0xKdXRiM09yQU8xUzhNLXRtOTFjNjNqNVpqNC1MT21neXRhYy1CWlVyMnVhUm9YQm15SkN2STNISjJFbVA5OU9NMnI5NzZfd1phRUxKQVotb3dRRU9oNkI4bzdpczJIeUd4aFFWQ2Y1OURrS3ZxSmpINGg5Z1VZZUVFZGtLTFpFY0dBNU5YUUVZUzg2eEJqOTlCaWhWQVlOX00tOEtmZ3U4QkR1S2xkbHBCX2c3a1p4YWdhaUh2NnAwQXROY3Y0dkx5YWJBbEdFVm1hUkk2OVhxQllhRUcwTzTSAfYBQVVfeXFMTzZ5SHFZTWFvUFVCSl9pTVJ3SkN6Ui1qWVhPN1J4bmRQcGotYUU4aEVVejkyWUFCMVRDVE9xRG80WV9obEc3OTZsZDRuZFM3Ylc2VkljQUhpa19JeXNTaUJWWWZQQjV1RGtkY2RrbFd2ZFExUzRRSkZaVzVKS1pRYW1RcUgxVk4zR096NlpKMWctUWVrQUZSUm1jM2JKM0FtcGVjSUVNbmJjWThic2RXREJQd0o0eVNvcGFqcUR5NE1kUTNsQjJLYm9feFdGaW44b2V2aDZ1QTBTSVo0d3FKTXhLQ0Jodkd1bXhOVzVTd2s1NDFRb1RR?oc=5",
 "f": "Noticias de Gipuzkoa",
 "d": "2026-12-14T15:40Z"
+},
+{
+"k": "2026-12-15-t",
+"t": "Un coleccionista lleva desde 1997 comprando la misma carta Magic para influir en su precio y ya tiene 159.156 copias y un récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0FBU0JwSkFicFIzWFpfeUFlZkk1NEh5ODVTNDRrUHNMRXc2RnVPNThhZ2s4T0FVX3hnM05neHRjVUF6Z1VJQ096a1EzeFloX09aZ1RaU29xYjhNTzgzMm9XSUd6MFpTem5RaDFqX1hOSTNwSWY3bmxrY05HUFhpNVRLZzViQjRJSTRySm5CWTh5UEZ4RWNRbUJxREhxN2dXOTB5OC1BbHByVDlDX0NRa1d3Z0poTXZlY2ZXRTBUVWcxUnpQdFVNRF9KUUMxV1hVQ2dlTzFsRTVkUzgzYlVXUXpDOWE5SkxPVFJPdDYwYW5LTXFHeTNLdjlNeHRtTDA3R2x0S3BSY1pPWFA2VGRMdkNYV3NERURLZ1F2WmFlYlFDanN4RS1LVnFsNkVvbVA3dW8xTtIBnwJBVV95cUxNakZSeEhHbEdKLUtiVG9lTFlkdTkxRHVuVEphcDRJU29UbUQ1VXRKbXRBem4zTUVIbWVPZTEyVjNTWENGMkk0Q3F1VGY3aWVLWFhoSTJjRkN1ZWNvcHhTcktGNFVPT1R5dVRwN2hXSnRWYjl1cmphVmQxM1NBWEozRVBGamE4Zm1hV0tyczVhSTBCM1dUb2lGNmp6cWRLM0tFQ0NTTTVOeVF0TVFrVG5oR080X2FOTmV1Z0ZkSjRWSlhLYlk4YWQ4bVk2czFmN3V2X2lhOU1WV3N0Um96WVYxeTNwZzdyUjRsTzhrbkhObW5jcWpCb29TRjZpRTJpLTdXd2tTU3VTUDk2b3M1ZUl5RE41RThUVEd4TEpxdFpBQQ?oc=5",
+"f": "El Economista",
+"d": "2026-12-15T17:02Z"
 }
 ],
 "items": [
+{
+"t": "Un coleccionista lleva desde 1997 comprando la misma carta Magic para influir en su precio y ya tiene 159.156 copias y un récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0FBU0JwSkFicFIzWFpfeUFlZkk1NEh5ODVTNDRrUHNMRXc2RnVPNThhZ2s4T0FVX3hnM05neHRjVUF6Z1VJQ096a1EzeFloX09aZ1RaU29xYjhNTzgzMm9XSUd6MFpTem5RaDFqX1hOSTNwSWY3bmxrY05HUFhpNVRLZzViQjRJSTRySm5CWTh5UEZ4RWNRbUJxREhxN2dXOTB5OC1BbHByVDlDX0NRa1d3Z0poTXZlY2ZXRTBUVWcxUnpQdFVNRF9KUUMxV1hVQ2dlTzFsRTVkUzgzYlVXUXpDOWE5SkxPVFJPdDYwYW5LTXFHeTNLdjlNeHRtTDA3R2x0S3BSY1pPWFA2VGRMdkNYV3NERURLZ1F2WmFlYlFDanN4RS1LVnFsNkVvbVA3dW8xTtIBnwJBVV95cUxNakZSeEhHbEdKLUtiVG9lTFlkdTkxRHVuVEphcDRJU29UbUQ1VXRKbXRBem4zTUVIbWVPZTEyVjNTWENGMkk0Q3F1VGY3aWVLWFhoSTJjRkN1ZWNvcHhTcktGNFVPT1R5dVRwN2hXSnRWYjl1cmphVmQxM1NBWEozRVBGamE4Zm1hV0tyczVhSTBCM1dUb2lGNmp6cWRLM0tFQ0NTTTVOeVF0TVFrVG5oR080X2FOTmV1Z0ZkSjRWSlhLYlk4YWQ4bVk2czFmN3V2X2lhOU1WV3N0Um96WVYxeTNwZzdyUjRsTzhrbkhObW5jcWpCb29TRjZpRTJpLTdXd2tTU3VTUDk2b3M1ZUl5RE41RThUVEd4TEpxdFpBQQ?oc=5",
+"f": "El Economista",
+"d": "2026-12-15T17:02Z",
+"p": 6
+},
+{
+"t": "Tiene 98 años, hace 40 flexiones al día y acaba de conseguir un récord Guinness: \"Me ha parecido fácil\"",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWF9UOEVvQmF3N1pvLW9UeFUzYkhVZE8zLVAxSXVCUDF1WTNYVWl4ckdpRjN0ZmlWdmUwYWlvT0R4YUdjaW5zSUJ5bzVyMnlfSVdtS2JRVDByRWRjVlhXWjhSY05rSHlsbFJRQTU1RGZ0X3U0TmdMV3d4X2VfWElPM2IzbEh5YmhFU0VkaHpqYmZxWHNGRktWc0ZpX2Y2dXPSAZ8BQVVfeXFMUDlwTUJzNHhOblgzVEpCcE01ZXFZeGRnb0dmcWhyX2JIbk9PMVFRMXEyQ0JScXo3cUdJUllXdEg4dnM4MUtOOFAteWV1YmVPbkM3TGJ4S2dMdldwZDY3a05WemVLRTFpRGdvN1BVTXJya0FadUJ2XzAxU2I2enRKdnd3a2NxM1JEaE11OHJoTFRrR0xfbnJmQ05nTDhDb2FB?oc=5",
+"f": "El Periódico de España",
+"d": "2026-12-15T13:12Z",
+"p": 6
+},
 {
 "t": "Un árbol de Navidad hecho con un millón de tapones bate un récord Guinness en Líbano",
 "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEs0alUxc2E5VTNSQ0lCbHk2QTg5a09DbG53N2ExUXFHWmY1NVM3MzE5UWxfMDhxdkprTzdtZHNUSlV1b2dNcFBzdm5yYVNKakNKY2xscHVhWnhlYUlKOXMyd1c2dTN0MVRvdDNJSWxMZXBEWHBPZDFmbXVEcVBWVko4QmY1VjBCX0FpeF8ycVdQbDh3aWhtenBiQ0FDRFNlWGhVN1Jad1FySjJPbk9pVlZCNU1YLXdNdmJuUDhkancyVjBIWGJj0gHMAUFVX3lxTE9zZW1tN0lnVWY2MkxwUUxyclJuTmhieWp5WkRxMl9RTUppUmI4TkNQNHdGdnJFdVB2WHI1LWl0bGhRUmptNjZ5WS1wMndqRGdta2ZocjRmWm5qM3dJMUlCNVEtbmUzZDRlNGxidmxRMG5HVHRpbkFJXzhILW9BTWtLMmdQZ0lKZ2lfa1dmMVdDeUZwa1pyQmZDSzJHNUhmZERHLVNlUmJUOEFVT2tTNVpLVjNqYWFKeEZOQ0g1d0VldFBVUW1CR0Z3Vm5iQQ?oc=5",
@@ -110,13 +124,6 @@
 "p": 6
 },
 {
-"t": "Recorre 755,6 kilómetros con un consumo medio de solo 4,11 l/100 km y entra en el libro Guinness de los récords al registrar el menor consumo de combustible en el National Three con un SUV PHEV de pro",
-"u": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUGpYWFEtaWVUQnZQdC1tYkl3S0kwcUI5V2hLLXBuRFFVLXZqSVZrcHRXSXRWVlNrb1VQb0tIUWZTbnhqNmNoMXpKU1pJOVdmUTBjZEswUWdVMVQ2WGpaSV9VOTFuYlY1Umc0X2piUHFBbUVXM2tydXNGREcwRkN5a2p1Rkt0dGdDMk1TLUFiN1RienZoejdaR2oxc0NzRXp1WnF4aGdheVl0N29BSlJXcXlVUWx4ZWJhRzhuRXJLbkNEY2tFRndLYVJreDlMSUVaS1hQNkxZbDUtZzN2eFNLVFRjTU1vZHUzb3FRQ21WSzV4b3k2SE9FV1Z1RllHZHhiR3dxcHU0OGpad1c5VllwRk1ySEpTRkVrcmc1SEZSNHVvbmxrbGFKUFk1WEZTcXZjMFk4UlRfNmxMN2xYaUdxX3l3?oc=5",
-"f": "Autobild",
-"d": "2026-12-14T13:45Z",
-"p": 5
-},
-{
 "t": "Un árbol de Navidad elaborado con tapones de plástico logra un récord Guinness en Líbano",
 "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbTlPc0xuNlZxLWZMQ21VaWM4b1MxcUZpOUhid3JmaE9KelpjWkZWYU1fOS1CZFJ2Wl9fbXJNSWtWV240SUdhTXZrenVyUnpVZ0FNQjlLZk5Pd2JJSVNtR3BvcmVfekJ0NTNNRUtnd29zOUNvZ3JmS1JhaTZYbUpiNE0wLXljeHFDa05YR2N3azZ3Wmh4bG1ob3RHazRseG5BTUNGM1R2c9IBrAFBVV95cUxPODFMdDF2SjJCWUJvZ3VmN0NFaFQzYTI0cEF4dmlRNlhwckdEYnl2c0NTX2NzeFZQbGptS3lWcU9CZmoybjdlVzl2dW5qcE5zT0lEVDJFWlVVRlpSZUZGeFlzdWowdWxwMnZvSUFmTWV3cENEVjQwemlKZ2s0d3VtTUhRU0ZLN3dOak1qaGxXRFpDQTBsc0NsZnJFTmwtVnMyR1hfdUxsYVhmZUVU?oc=5",
 "f": "ABC",
@@ -124,18 +131,60 @@
 "p": 5
 },
 {
-"t": "Mick Jagger se disfraza de madre de la Virgen María y protagoniza un surrealista sketch con Robert De Niro",
-"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZTA4S1RHTnF0Nl82ZjZac0xKdXRiM09yQU8xUzhNLXRtOTFjNjNqNVpqNC1MT21neXRhYy1CWlVyMnVhUm9YQm15SkN2STNISjJFbVA5OU9NMnI5NzZfd1phRUxKQVotb3dRRU9oNkI4bzdpczJIeUd4aFFWQ2Y1OURrS3ZxSmpINGg5Z1VZZUVFZGtLTFpFY0dBNU5YUUVZUzg2eEJqOTlCaWhWQVlOX00tOEtmZ3U4QkR1S2xkbHBCX2c3a1p4YWdhaUh2NnAwQXROY3Y0dkx5YWJBbEdFVm1hUkk2OVhxQllhRUcwTzTSAfYBQVVfeXFMTzZ5SHFZTWFvUFVCSl9pTVJ3SkN6Ui1qWVhPN1J4bmRQcGotYUU4aEVVejkyWUFCMVRDVE9xRG80WV9obEc3OTZsZDRuZFM3Ylc2VkljQUhpa19JeXNTaUJWWWZQQjV1RGtkY2RrbFd2ZFExUzRRSkZaVzVKS1pRYW1RcUgxVk4zR096NlpKMWctUWVrQUZSUm1jM2JKM0FtcGVjSUVNbmJjWThic2RXREJQd0o0eVNvcGFqcUR5NE1kUTNsQjJLYm9feFdGaW44b2V2aDZ1QTBTSVo0d3FKTXhLQ0Jodkd1bXhOVzVTd2s1NDFRb1RR?oc=5",
-"f": "Noticias de Gipuzkoa",
-"d": "2026-12-14T15:40Z",
+"t": "A subasta una colección privada de autógrafos de celebridades, desde Marilyn a Hitler",
+"u": "https://www.telecinco.es/noticias/curioso/20261215/subasta-coleccion-privada-autografos-celebridades-marilyn-hitler_18_020974747.html",
+"f": "Telecinco",
+"d": "2026-12-15T16:39Z",
 "p": 4
 },
 {
-"t": "Más de 52 horas de pie, sin dormir ni poder ir al baño para llevarse un coche: tres finalistas se reparten el premio final",
-"u": "https://www.telecinco.es/noticias/curioso/20261214/criticas-concurso-ganas-coche-apoyando-mano-sin-poder-ir-bano-dormir_18_020960793.html",
-"f": "Telecinco",
-"d": "2026-12-14T13:18Z",
+"t": "Recorre 755,6 kilómetros con un consumo medio de solo 4,11 l/100 km y entra en el libro Guinness de los récords al registrar el menor consumo de combustible en el National Three con un SUV PHEV de pro",
+"u": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUGpYWFEtaWVUQnZQdC1tYkl3S0kwcUI5V2hLLXBuRFFVLXZqSVZrcHRXSXRWVlNrb1VQb0tIUWZTbnhqNmNoMXpKU1pJOVdmUTBjZEswUWdVMVQ2WGpaSV9VOTFuYlY1Umc0X2piUHFBbUVXM2tydXNGREcwRkN5a2p1Rkt0dGdDMk1TLUFiN1RienZoejdaR2oxc0NzRXp1WnF4aGdheVl0N29BSlJXcXlVUWx4ZWJhRzhuRXJLbkNEY2tFRndLYVJreDlMSUVaS1hQNkxZbDUtZzN2eFNLVFRjTU1vZHUzb3FRQ21WSzV4b3k2SE9FV1Z1RllHZHhiR3dxcHU0OGpad1c5VllwRk1ySEpTRkVrcmc1SEZSNHVvbmxrbGFKUFk1WEZTcXZjMFk4UlRfNmxMN2xYaUdxX3l3?oc=5",
+"f": "Autobild",
+"d": "2026-12-14T13:45Z",
 "p": 4
+},
+{
+"t": "El curioso lago rosa en uno de los destinos españoles más turísticos y que llama la atención de 'The Mirror'",
+"u": "https://www.20minutos.es/viajes/destinos/curioso-lago-rosa-torrevieja-esta-destinos-mas-turisticos-espana-llamado-atencion-the-mirror_7058431_0.html",
+"f": "20minutos",
+"d": "2026-12-15T17:00Z",
+"p": 3
+},
+{
+"t": "El curioso lago rosa que está en uno de los destinos más turísticos de España y que ha llamado la atención de 'The Mirror'",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUElkbkRUZHY2WmY1R3RfQWFNd05PRW1hQU90N2hhRnl6YUN0WHcwTjF3V2FWeTQ3ckc5M2NoX1NIOVA3ci1VajQ0SVdsYmg2a09jLWR1UE5uSFBHdmhIaUxHX0xaa3dCQUZRYWdKM05UMmI5aWZrNHBKanRpdVB4emNGZ0oyakdYeGtMbkNGRWFvT3ExaWUzR3BCY2dHUkpBVUZaeFJfbmU4UkJWeVcwLXVPcVBqVU1fUFZ2V0ktV25RdVdxOVdzZ2s1b280YXNSLTR6OXFaa2dEdWYyY1ZrRVVn?oc=5",
+"f": "20 Minutos",
+"d": "2026-12-15T17:00Z",
+"p": 3
+},
+{
+"t": "Quién es Yenesi: de hacerse viral en redes con unas patatas tres salsas a convertirse en nominada a los Goya",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWl90SmxRaEloYlo5Z2htYVpDSVNldlJmaE53OTE2VVJmUG5fNGxPWDhUSnhIRXE2MDRHNWZ5NWZocjFFbElNQmYtVFdNdThXUy1OZkNrVkVnLVpiTm9NaU9TU2xNd3NITF84WUNndnBpWDM4V2dnT3JNNnQ3Y3ZYZU5idVlNcllDM3I3VEkzSEdRUEFScTVVWEdNeTVQRm1MWVpVQnhjZDAyTVU5RUJ3UzlGTGpBZU8tdGk3VnFEc3dMSE9EM2R0UnFB0gHPAUFVX3lxTE1lbnV6bHIzSk50WFRuUEZwTndtdmJGY24wQ2RyT0RvdF94a2N1RzVBRnk0VGp3b2VfZUxDX0VDUTBxeS0xZFpHLVJPR295ajg4VEpKSHFDZHJXSURaaW5ZSHQyTFg4OV9LOUFDRGV2M0Yzbkd6cWZGZmVISnRPOUxwam5KMUVOTHBXZTFYd0pOWVIwcXhHS0pBUDh2U0NQc3RCMFhwTjhnMDlkLWRjU25WanQ2eUh2cWNfYmI1MFV6TnJoVVI0SUZiX1ZWa0RDQQ?oc=5",
+"f": "Noticias de Navarra",
+"d": "2026-12-15T15:06Z",
+"p": 3
+},
+{
+"t": "HTC se adentra en el mundo de la IA con un curioso colgante Bluetooth: podrá traducir conversaciones en tiempo real e incluso clonar tu voz",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVNNREFzY0NvNTRjaTRkalJwbGxxNFRZQ3kyRzlhcEt4U3k1TkFINlZmLWVwNFlIdDBLUm9ZYXpTd2h4cVI0bEtjY1NuWWkzdy10R1NQUzNGdTI4ak5zeGlfTGU1NzVaUlpGeUxtYW5IeWdJbzhTT3ZCZEpwMEczd1FJTy1ycXlBNVU4aEoxRzlCNElXNUhmakwzUUV2SnZqZ2VlQkc5V1JkamlqdGhGRm9QOHpCVWl2aGQxekJwMFBLVWtnVjNxdzRvVXBMYi05c3JZOHh5ZTZ1STVHREZJOXBLWThCa0U?oc=5",
+"f": "La Razón",
+"d": "2026-12-15T15:00Z",
+"p": 3
+},
+{
+"t": "El curioso dato que unirá para siempre a Antonio Barragán con el Cádiz CF",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbmc2T196TXlId3NiQTd2NlFXTGRKOWpLSFNTNzFmYlhOUHkzakJEcDU5NUdQMHd2azJpZ0YwS3JyYmYtRXZXbVpLaGlTdVJtU0RZZHZ1NVM5X0NTUl9pRjFmOEJibTFEdXhVakJueXRTNjB6ck5ycTBkaGVYMlV1R1loWjA4Q2stWllaN19QU1RvdVl0T3FyYTFPbmo2Y1IyckpJNHlsYXJSZkotcjc4R1V1UjhpTjNLdDA2UnhPNUl1SVBweG04RkpSSjZTV2k5SUdYSjNHU1fSAd4BQVVfeXFMUGY4b3RpR3JQY0wtVThQdXdWZ2Q2SUZIT29kTUJOMjA5b1RLRUVudTFrb2V4R2RGY3JJbURqVHlPYnEtVGIwMUhmNzB3d1JjNFJRWTV4MVVwM3h3VGpySEdJSnFiUzVXOUU5WG03MDNRMi1qUndYbjNPM2FEdHJQQm5lSVl5SmVWd2wyTUpCaVpaMDRJWHhEcGZpbXhVSk5kM04zMVdnNndJN0Q3ZklnSmt5MGpyMWNUVUZnbjZZWkxpYXp0VzdXYkgtY2l3c1RRd21sdGtuZGJSaXFnZUlB?oc=5",
+"f": "Andalucía Información",
+"d": "2026-12-15T14:52Z",
+"p": 3
+},
+{
+"t": "Francisco Boira (Kreios Space): \"El ser humano es curioso y quiere llegar donde no ha llegado, y eso es lo que hacemos\"",
+"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSDNSZlhwZXFTWEhaZWRwdEVPUXAxQjQ0ajFGNmNUNHpiZllpR0VQNnhsYW4tMDV5a3J6aHRQcVQ0ZzQ5NzBCeXlCMUJibkxPbWd1TEhib3JMOHl1cVNvVTJ1YTI5NDRqU2NDSGdDdTRZZDdmTW1sYmJvVXdFcU5UaDdsYTF4bHg0bTFuU1puNkR3UFZzaFp5ZWluZTA0Z3VrUzZfWXdaYVJfTVdYTTFvNl8ta3I2SkVoMGJuMndlYjRZZW5RR1BXallqYlpwZUZpZU5SYmt1UG5WcUJ0SmdlbGtNT2pYMU15dUliRE01cnpXaFQ2eGlZNA?oc=5",
+"f": "Business Insider España",
+"d": "2026-12-15T13:05Z",
+"p": 3
 },
 {
 "t": "La curiosa reflexión de Óscar Cano, técnico del Zamora, avisando del clima al Betis: \"Está acostumbrado a jugar casi todos los miércoles en Europa, no van a Mali ni a Miami\"",
@@ -187,15 +236,15 @@
 "p": 3
 },
 {
-"t": "Cómo integrar, desde ya, el jersey navideño en los looks urbanos más divertidos",
-"u": "https://www.20minutos.es/mujer/moda/como-integrar-desde-ya-jersey-navideno-los-looks-urbanos-mas-divertidos_7071327_0.html",
+"t": "Con sabor a palomitas y disponible en Alcampo por 4,84 euros: así es este curioso turrón de Navidad",
+"u": "https://www.20minutos.es/gastronomia/productos/sabor-palomitas-disponible-alcampo-4-84-euros-curioso-turron-serviras-mesa-navidad_7061976_0.html",
 "f": "20minutos",
 "d": "2026-12-15T04:00Z",
 "p": 3
 },
 {
-"t": "Con sabor a palomitas y disponible en Alcampo por 4,84 euros: así es este curioso turrón de Navidad",
-"u": "https://www.20minutos.es/gastronomia/productos/sabor-palomitas-disponible-alcampo-4-84-euros-curioso-turron-serviras-mesa-navidad_7061976_0.html",
+"t": "Cómo integrar, desde ya, el jersey navideño en los 'looks' urbanos más divertidos que verás en estas fiestas",
+"u": "https://www.20minutos.es/mujer/moda/como-integrar-desde-ya-jersey-navideno-los-looks-urbanos-mas-divertidos_7071327_0.html",
 "f": "20minutos",
 "d": "2026-12-15T04:00Z",
 "p": 3
@@ -208,52 +257,17 @@
 "p": 3
 },
 {
-"t": "«Alguien se ha dejado una urna funeraria a las puertas del cielo»: el surrealista hallazgo de unos excursionistas en Ibiza",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVJxVTNpV2NzU1BfLUs5X2hDX0pNNENHdUJGaVVacjlUVTN1UTZPZEFPS2JJQnpfdGptTFZsampzQ0RTaFpBQjlzcW1RUlZYSWFvY2hDNGFucEZUV2hRLVVpOHpkdS1rUk5HVGh0azJnaS1tX295bml1NzR1dEJsc1ZLeXQwTzFHY0VlWVR4WlNId0RBUGZZdXA3amQ1aWI2NVV1X2JBd192d9IBrwFBVV95cUxObnNqR1JpNHR5ZFhlcjRZX05SZmZENHJIdmxEMi1JUFpxclFnZmRneFh5NnRiekRCeFV0Rnl1R2dQMVFsWkVKUVM3d09EUGM5cW50ZnItMmNWbWt1UGdLRXBYSjVOQ21pSGJ2SlMyQ0VKWWVOWHpqSGdxdXU1ZFIxQi0wZkhNSkhzdTRycHF4VFRVWnJFYkRXRTM4N0tVQU02dmQzLTZkVTM0WElUYW9n?oc=5",
-"f": "Diario de Ibiza",
-"d": "2026-12-14T16:56Z",
+"t": "Mick Jagger se disfraza de madre de la Virgen María y protagoniza un surrealista sketch con Robert De Niro",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZTA4S1RHTnF0Nl82ZjZac0xKdXRiM09yQU8xUzhNLXRtOTFjNjNqNVpqNC1MT21neXRhYy1CWlVyMnVhUm9YQm15SkN2STNISjJFbVA5OU9NMnI5NzZfd1phRUxKQVotb3dRRU9oNkI4bzdpczJIeUd4aFFWQ2Y1OURrS3ZxSmpINGg5Z1VZZUVFZGtLTFpFY0dBNU5YUUVZUzg2eEJqOTlCaWhWQVlOX00tOEtmZ3U4QkR1S2xkbHBCX2c3a1p4YWdhaUh2NnAwQXROY3Y0dkx5YWJBbEdFVm1hUkk2OVhxQllhRUcwTzTSAfYBQVVfeXFMTzZ5SHFZTWFvUFVCSl9pTVJ3SkN6Ui1qWVhPN1J4bmRQcGotYUU4aEVVejkyWUFCMVRDVE9xRG80WV9obEc3OTZsZDRuZFM3Ylc2VkljQUhpa19JeXNTaUJWWWZQQjV1RGtkY2RrbFd2ZFExUzRRSkZaVzVKS1pRYW1RcUgxVk4zR096NlpKMWctUWVrQUZSUm1jM2JKM0FtcGVjSUVNbmJjWThic2RXREJQd0o0eVNvcGFqcUR5NE1kUTNsQjJLYm9feFdGaW44b2V2aDZ1QTBTSVo0d3FKTXhLQ0Jodkd1bXhOVzVTd2s1NDFRb1RR?oc=5",
+"f": "Noticias de Gipuzkoa",
+"d": "2026-12-14T15:40Z",
 "p": 3
 },
 {
-"t": "Salamanca con niños en diciembre: pistas ocultas, historia divertida y planes en familia",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjVvRV9zNy1FNTB4QUgyVE5JdG9mRlJ0QlJEVlFHWHptM1VjaU1FR05wSkRpY0phTnZWLXNWbzRyaktNR01nMjljTTlza1JJdVFPdVdTN0c0cGJXdkRWR2dFUGRVVmZscEdWUE9sSm4zb19hanE3Rk1CSzBGaFV4VFdWaFJqOXplZWQ5UkhTQlNRc1BBdHhDR0k4aw?oc=5",
-"f": "Palacio de Congresos de Salamanca",
-"d": "2026-12-14T16:47Z",
-"p": 3
-},
-{
-"t": "El insólito renacer de una aldea del siglo XIX en Sanxenxo: de ruina rural a refugio 'slow' con neuroarquitectura",
-"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnFyYjRWbWJ2MzRGNFdOWGxGUVRwTXFoRkpQQmEyaWNTUm1HLXhMMGs1ZGFFSjF2Uk91ZDBHTXh5MEgzaXRjZEZZXzFtN2tidmhxRDE3VHd1TExqYTlaYS1QcFczcjZHTk0yRGFZRzJ2eWxKWjBtOUFkUTlrMWtNcTZoTHVwZzZTcGg0UEVGTzhuMTJ1ZkNxZlFFN1lhdG1RWm9weHNOZU1nWE9fOGJlbmd5U0ZZNDJTYjVVVVZwOHVzRjd4ODJ1cjJPVUNtWnN3X1I2dnFlV0RnT0ZSSGFDZHFvLW9wR0pOYmpDWkg1aVjSAfABQVVfeXFMTUJxcmI0Vm1idjM0RjRXTlhsRlFUcE1xaEZKUEJhMmljU1JtRy14TDBrNWRhRUoxdlJPdWQwR014eTBIM2l0Y2RGWV8xbTdrYnZocUQxN1R3dUxMamE5WmEtUHBXM3I2R05NMkRhWUcydnlsSlowbTlBZFE5azFrTXE2aEx1cGc2U3BoNFBFRk84bjEydWZDcWZRRTdZYXRtUVpvcHhzTmVNZ1hPXzhiZW5neVNGWTQyU2I1VVVWcDh1c0Y3eDgydXIyT1VDbVpzd19SNnZxZVdEZ09GUkhhQ2Rxby1vcEdKTmJqQ1pINWlY?oc=5",
-"f": "El Economista",
-"d": "2026-12-14T15:58Z",
-"p": 3
-},
-{
-"t": "El insólito intento de un ladrón de entrar en una casa por la chimenea al estilo Papá Noel :“Las cosas se torcieron”",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdU1UNlRWU0pTNjBHOWlQNmU5dHF3V3ZwbFB4TkU0Mzk3SUVXT2dwOUEzekNoMzdRaTh0Zkc4Mzlaa09teGZscTl6QTZIWUdNWVh3UkVwWHVHOVd3U0J0eDhHb01HSUtaQkdIaHZjSnRyLVV3N2VUNjZDYmZwLW1BNTExRFpWLXpycjZoaFRVYjNBb1RqdVlnNEQtTzYtaGNLbEQ1U0EtMFFDanpZUGdOQ1E3MXBzRWJzWWc5UXZsUkQxWGM2WHBidS04VGU1UEFuSUJsbWxXTThGWlkwbnE4TtIB5gFBVV95cUxOWlRQWVhlVGZfRzlFNUN6WjFkd3pYbkd6OVplVzhmN21fUFloR2JnODVxMkhvcTdmd0ZNWV9OWURxdUlCcC13R01qd21XZk1lZ1FYcWVZUkxzTXgzN1ZJb1NiWFNnQVE5YkQ0dDQwTEI0RzgzakFJTXRqaXhLUWNIOEdON2NRNW5rM0NyY3V0TDhINlVjLUJDSjFybFZ0MU9FVTZacDZRakxMb1FRWTdTMkpqSDBYMWpPX3NNX2V3TExwTVBmS1V3bTBRLXNiUl9qTldYLWlmSjBpR3lFR2k5WU94U2JmQQ?oc=5",
-"f": "Cadena 100",
-"d": "2026-12-14T12:57Z",
-"p": 3
-},
-{
-"t": "Un avión comercial convertido en restaurante: la curiosa hamburguesería que podría aterrizar en Madrid",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX3JsUEtfSVdxdk1VdjFXMjhvTHhUZUhKSG9zRXJNVHZiOGk4WmE3TzFId1NRdlZTQ1NqVUtPelRUaE9kcy0xY2pITm8wZm9xRWxHMUZjYXNubGNDZF9DSzRudGlxUC1uRnc0dmJVaTFLMDlCS3MwNldSeE1waXJnS1QwUmJJR20tZ1NpNXdhV256WkpTYWE0OE1xSnNzTVJoRnBFZ3B0RW5pRnVCS1JNVm1qSmNaNXhRbU1lcWVZc2JZNjBGeGM3MFp6c0JTazBKS0JSSUxLSmw1V01EcHZucjk3bzA?oc=5",
-"f": "20 Minutos",
-"d": "2026-12-14T12:35Z",
-"p": 3
-},
-{
-"t": "Una línea de autobús de Sevilla se desvía por Taiwán y los comentarios lo hacen viral en redes",
-"u": "https://www.20minutos.es/gonzoo/una-linea-bus-sevilla-se-desvia-por-taiwan-los-comentarios-hacen-viral_7073149_0.html",
-"f": "20minutos",
-"d": "2026-12-14T12:26Z",
-"p": 3
-},
-{
-"t": "La expulsión de Robe Moreno ante el Córdoba B se hace viral y llega hasta Pável Fernández",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejhjeVc1T19FeDFTVWxvVVc4NDByOXh4YkJsUEp2bGlqdG1DRmd4azItY2E4ajJnMEtCYW44ZnZiVEFTNmhQMkhRMVd2QUw2ZWo3TWxuYWYzanNHMTVXczVYVzQ3aUExWmxuMktGdTR5MkdYNnJGZDZvYUlNMEJnSE5lcWxpTjd2Y1J4MzBScmxmWnpud09sY1A5eEdTaTE4R3MwZm83djUySFN1bVozZGFCd0o3dm5VbGZZ?oc=5",
-"f": "Diario de Jerez",
-"d": "2026-12-14T11:55Z",
+"t": "Más de 52 horas de pie, sin dormir ni poder ir al baño para llevarse un coche: tres finalistas se reparten el premio final",
+"u": "https://www.telecinco.es/noticias/curioso/20261214/criticas-concurso-ganas-coche-apoyando-mano-sin-poder-ir-bano-dormir_18_020960793.html",
+"f": "Telecinco",
+"d": "2026-12-14T13:18Z",
 "p": 3
 },
 {
@@ -269,6 +283,55 @@
 "f": "Europa Press",
 "d": "2026-12-13T12:50Z",
 "p": 3
+},
+{
+"t": "«Alguien se ha dejado una urna funeraria a las puertas del cielo»: el surrealista hallazgo de unos excursionistas en Ibiza",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVJxVTNpV2NzU1BfLUs5X2hDX0pNNENHdUJGaVVacjlUVTN1UTZPZEFPS2JJQnpfdGptTFZsampzQ0RTaFpBQjlzcW1RUlZYSWFvY2hDNGFucEZUV2hRLVVpOHpkdS1rUk5HVGh0azJnaS1tX295bml1NzR1dEJsc1ZLeXQwTzFHY0VlWVR4WlNId0RBUGZZdXA3amQ1aWI2NVV1X2JBd192d9IBrwFBVV95cUxObnNqR1JpNHR5ZFhlcjRZX05SZmZENHJIdmxEMi1JUFpxclFnZmRneFh5NnRiekRCeFV0Rnl1R2dQMVFsWkVKUVM3d09EUGM5cW50ZnItMmNWbWt1UGdLRXBYSjVOQ21pSGJ2SlMyQ0VKWWVOWHpqSGdxdXU1ZFIxQi0wZkhNSkhzdTRycHF4VFRVWnJFYkRXRTM4N0tVQU02dmQzLTZkVTM0WElUYW9n?oc=5",
+"f": "Diario de Ibiza",
+"d": "2026-12-14T16:56Z",
+"p": 2
+},
+{
+"t": "Salamanca con niños en diciembre: pistas ocultas, historia divertida y planes en familia",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjVvRV9zNy1FNTB4QUgyVE5JdG9mRlJ0QlJEVlFHWHptM1VjaU1FR05wSkRpY0phTnZWLXNWbzRyaktNR01nMjljTTlza1JJdVFPdVdTN0c0cGJXdkRWR2dFUGRVVmZscEdWUE9sSm4zb19hanE3Rk1CSzBGaFV4VFdWaFJqOXplZWQ5UkhTQlNRc1BBdHhDR0k4aw?oc=5",
+"f": "Palacio de Congresos de Salamanca",
+"d": "2026-12-14T16:47Z",
+"p": 2
+},
+{
+"t": "El insólito renacer de una aldea del siglo XIX en Sanxenxo: de ruina rural a refugio 'slow' con neuroarquitectura",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnFyYjRWbWJ2MzRGNFdOWGxGUVRwTXFoRkpQQmEyaWNTUm1HLXhMMGs1ZGFFSjF2Uk91ZDBHTXh5MEgzaXRjZEZZXzFtN2tidmhxRDE3VHd1TExqYTlaYS1QcFczcjZHTk0yRGFZRzJ2eWxKWjBtOUFkUTlrMWtNcTZoTHVwZzZTcGg0UEVGTzhuMTJ1ZkNxZlFFN1lhdG1RWm9weHNOZU1nWE9fOGJlbmd5U0ZZNDJTYjVVVVZwOHVzRjd4ODJ1cjJPVUNtWnN3X1I2dnFlV0RnT0ZSSGFDZHFvLW9wR0pOYmpDWkg1aVjSAfABQVVfeXFMTUJxcmI0Vm1idjM0RjRXTlhsRlFUcE1xaEZKUEJhMmljU1JtRy14TDBrNWRhRUoxdlJPdWQwR014eTBIM2l0Y2RGWV8xbTdrYnZocUQxN1R3dUxMamE5WmEtUHBXM3I2R05NMkRhWUcydnlsSlowbTlBZFE5azFrTXE2aEx1cGc2U3BoNFBFRk84bjEydWZDcWZRRTdZYXRtUVpvcHhzTmVNZ1hPXzhiZW5neVNGWTQyU2I1VVVWcDh1c0Y3eDgydXIyT1VDbVpzd19SNnZxZVdEZ09GUkhhQ2Rxby1vcEdKTmJqQ1pINWlY?oc=5",
+"f": "El Economista",
+"d": "2026-12-14T15:58Z",
+"p": 2
+},
+{
+"t": "El insólito intento de un ladrón de entrar en una casa por la chimenea al estilo Papá Noel :“Las cosas se torcieron”",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdU1UNlRWU0pTNjBHOWlQNmU5dHF3V3ZwbFB4TkU0Mzk3SUVXT2dwOUEzekNoMzdRaTh0Zkc4Mzlaa09teGZscTl6QTZIWUdNWVh3UkVwWHVHOVd3U0J0eDhHb01HSUtaQkdIaHZjSnRyLVV3N2VUNjZDYmZwLW1BNTExRFpWLXpycjZoaFRVYjNBb1RqdVlnNEQtTzYtaGNLbEQ1U0EtMFFDanpZUGdOQ1E3MXBzRWJzWWc5UXZsUkQxWGM2WHBidS04VGU1UEFuSUJsbWxXTThGWlkwbnE4TtIB5gFBVV95cUxOWlRQWVhlVGZfRzlFNUN6WjFkd3pYbkd6OVplVzhmN21fUFloR2JnODVxMkhvcTdmd0ZNWV9OWURxdUlCcC13R01qd21XZk1lZ1FYcWVZUkxzTXgzN1ZJb1NiWFNnQVE5YkQ0dDQwTEI0RzgzakFJTXRqaXhLUWNIOEdON2NRNW5rM0NyY3V0TDhINlVjLUJDSjFybFZ0MU9FVTZacDZRakxMb1FRWTdTMkpqSDBYMWpPX3NNX2V3TExwTVBmS1V3bTBRLXNiUl9qTldYLWlmSjBpR3lFR2k5WU94U2JmQQ?oc=5",
+"f": "Cadena 100",
+"d": "2026-12-14T12:57Z",
+"p": 2
+},
+{
+"t": "Un avión comercial convertido en restaurante: la curiosa hamburguesería que podría aterrizar en Madrid",
+"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX3JsUEtfSVdxdk1VdjFXMjhvTHhUZUhKSG9zRXJNVHZiOGk4WmE3TzFId1NRdlZTQ1NqVUtPelRUaE9kcy0xY2pITm8wZm9xRWxHMUZjYXNubGNDZF9DSzRudGlxUC1uRnc0dmJVaTFLMDlCS3MwNldSeE1waXJnS1QwUmJJR20tZ1NpNXdhV256WkpTYWE0OE1xSnNzTVJoRnBFZ3B0RW5pRnVCS1JNVm1qSmNaNXhRbU1lcWVZc2JZNjBGeGM3MFp6c0JTazBKS0JSSUxLSmw1V01EcHZucjk3bzA?oc=5",
+"f": "20 Minutos",
+"d": "2026-12-14T12:35Z",
+"p": 2
+},
+{
+"t": "Una línea de autobús de Sevilla se desvía por Taiwán y los comentarios lo hacen viral en redes",
+"u": "https://www.20minutos.es/gonzoo/una-linea-bus-sevilla-se-desvia-por-taiwan-los-comentarios-hacen-viral_7073149_0.html",
+"f": "20minutos",
+"d": "2026-12-14T12:26Z",
+"p": 2
+},
+{
+"t": "La expulsión de Robe Moreno ante el Córdoba B se hace viral y llega hasta Pável Fernández",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejhjeVc1T19FeDFTVWxvVVc4NDByOXh4YkJsUEp2bGlqdG1DRmd4azItY2E4ajJnMEtCYW44ZnZiVEFTNmhQMkhRMVd2QUw2ZWo3TWxuYWYzanNHMTVXczVYVzQ3aUExWmxuMktGdTR5MkdYNnJGZDZvYUlNMEJnSE5lcWxpTjd2Y1J4MzBScmxmWnpud09sY1A5eEdTaTE4R3MwZm83djUySFN1bVozZGFCd0o3dm5VbGZZ?oc=5",
+"f": "Diario de Jerez",
+"d": "2026-12-14T11:55Z",
+"p": 2
 },
 {
 "t": "¿Por qué Toyota se llama Toyota y no Toyoda? La curiosa historia detrás de una letra que cambió el automóvil",
@@ -306,24 +369,10 @@
 "p": 2
 },
 {
-"t": "La curiosa felicitación de los GEAS de Ceuta por Navidad",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkhETmpMdE9uRFZtUEM5YW1fU25GZVNuRnFmMnVLd1QxUGdlVWJ0YTEtTXNNUk9teElnb216SmNLajR5OWt2M2Vsb0NQc0R3X3ZuT0RSd0tGRFJid2VLSFoxVzdJM1hiNGczWVA5aXNiaU5GQVBQSGg4TWh4bGpBaTF3?oc=5",
-"f": "El Faro de Ceuta",
-"d": "2026-12-13T14:45Z",
-"p": 2
-},
-{
 "t": "Una joven tiende una trampa a su novio al enseñarle sus antiguos ligues de Tinder: el vídeo viral que ya han visto millones",
 "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmpra1JEMUd1T0ZIdUtjNFJ5WlBkSFp6RFNYa3hlUllZYk5rQkVNUmVjbnF0a2Y2aGpFM0k5SHQydlYtNW91eHRmYURSb0lJWnBzU0hGMDFWaGlaRkZFVWdld2JpMlNSNHFyQ29sRnNmMTJ2U1VsRFUzbXBwbHZKR3BURlVYdXhSLWVFY1VIZmNnaXBBVWFLTHBNcUwwdkZoQWFEVThNeW1jemFKdkNxdjJkdkJWRTVkMUZYUi03WVV4WVRnZ29NcDVRTGM5YzNGcFHSAdcBQVVfeXFMTzdsWUl4T09paHQ2cVpGNWJVSzhaRkFQeWxsNnViYTlsQl9MSFRpWWNQWW9DczFaU1Y1VkxUa3FnMzRhZHBpeEIzQjdTWV9uYnJUMFkxRzI0T2VzNjNWRG9HcTBSSjVLTU9XOVhzenF3akRpek5ZeHh4OTNPT043d0EwSV9WMXhuLWxRUGhnMms1R2YwNzFYR0Jnb2xwdzZBU0VDaFFFRXpOSHh5MjM5UFlSeENMdVhkV2NsUi0teDZwMVFPLVBpLUFUTzdsRXpiVEtrekNRWXc?oc=5",
 "f": "Noticias de Navarra",
 "d": "2026-12-13T13:30Z",
-"p": 2
-},
-{
-"t": "En este curioso castillo malagueño pueden verse representadas las tres naves que Colón utilizó y hasta una pagoda china",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2toTFJUOERUS19TTHdPTlNscF9LZXVTMUp0aHQwaWwxaTVyeGNUd0FPVlJzYVdNcWJ3cjdobEZHbHNDM1FZeFE2d3RBaTlIeklOcTROakxzM2wyODJ6SVR4ZmdNNDE3VnlxT042eUFlZ29JWnNUaWUyS195dktCZjNxNVp1dnZiWFJ4eVdJc19CelJZUWgwUTFYTmNNZm1SR2oyMVVCZUdCeW1QMGVmRWlyY0Y2TjR6VGxidVoxYnVSbE9vTk1PYkZ5NEk?oc=5",
-"f": "elDiario.es",
-"d": "2026-12-13T11:49Z",
 "p": 2
 },
 {
