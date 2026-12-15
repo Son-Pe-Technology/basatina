@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "ffd3edad18fe",
+   "pub": "2026-12-15T11:05Z",
+   "titulo": "Pamplona coloca una placa en homenaje a mujeres pioneras junto a la fuente de la Teja",
+   "texto": "El Ayuntamiento de Pamplona ha instalado este martes una placa en la fuente de la Teja, dentro del parque de las Pioneras, para reconocer la labor de mujeres que contribuyeron al avance social en diferentes áreas. La iniciativa, llevada a cabo junto con la Asociación Hermanas Úriz Pi, lleva el lema «Rincón con historias de mujer» y busca destacar el trabajo silencioso de estas figuras en la reivindicación de su papel en la sociedad.\n\nEl espacio rinde especial homenaje a las hermanas Josefa y Elisa Úriz Pi, nacidas en Badostáin en 1883 y 1893 respectivamente. Ambas fueron reconocidas internacionalmente por su compromiso social y defensa de valores democráticos. Entre sus principales aportaciones figura el impulso que dieron a la declaración por parte de la ONU del Día Internacional de la Infancia en 1954, así como su apuesta por introducir en la educación española metodologías pedagógicas innovadoras desarrolladas en Europa.\n\nLa placa no pretende limitarse únicamente a estas dos hermanas. El proyecto amplía el reconocimiento a otras mujeres pioneras en diversos sectores. Se menciona el caso de una empresaria que fundó a mediados del siglo XX una fábrica de gomas para la automoción en este mismo emplazamiento. El espacio también está vinculado a la cineasta Musidora, quien se inspiró en la zona en 1921 para rodar una película sobre el asedio carlista a Pamplona en 1874.\n\nEl panel informativo que acompaña a la placa documenta estas trayectorias y pone en valor un lugar que, pese a ser actualmente un espacio de ocio, fue testigo a principios del siglo XX del esfuerzo de numerosas mujeres en la industria, la educación y la vida social de la ciudad. Esta instalación complementa un tótem existente en el mismo entorno que ya recogía información sobre las hermanas Úriz Pi.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/15/placa-fuente-teja-senala-rincon-historias-mujer-recuerdo-hermanas-uriz-pi-845912-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-coloca-placa-parque-pioneras-recuerdo-mujeres-pioneras-20261215101437.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-coloca-una-placa-en-la-fuente-de-la-teja-en-el-parque-de-las"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "f18de0840bf3",
    "pub": "2026-12-14T13:05Z",
    "titulo": "Geltoki Iruña amplía su gestión de la estación de autobuses un año más",
@@ -2088,5 +2111,5 @@
    ]
   }
  ],
- "t": "2026-12-14T13:05Z"
+ "t": "2026-12-15T11:05Z"
 }
