@@ -51,7 +51,7 @@ MAX_AUTO = int(os.environ.get("IA_MAX_AUTO", "10"))         # pasadas de arreglo
 # 5 dic. 2026: «abus» saltaba con «procedimientos que eviten abusos» (Medalla de Oro de Innerarity). Ahora solo
 # cuentan los abusos contra alguien (sexuales, a menores, «abusó de una…»), no el sustantivo en general.
 GRAVES = re.compile(r"\b(fallec|muere|muri|muert|cadaver|suicid|homicid|asesin|violaci|violad|sexual|abuso[s]? (sexual|de menor)|abuso[s]? a menor|abuso[s]? infantil|abuso[s]? contra|abuso[s]? de un|abuso[s]? de una|abuso[s]? a un|abuso[s]? a una|abuso[s]? a su|abuso de su|abusaba|abuso o |pederast|"
-                    r"apunal|acuchill|arma blanca|arma de fuego|dispar|secuestr|maltrat)", re.I)
+                    r"apunal|acuchill|arma blanca|arma de fuego|dispar|tirote|herid[oa]s? de bala|secuestr|maltrat)", re.I)
 # menores: solo cuenta si además es un suceso («la Virgen con el Niño» no es un suceso)
 # (se mira con mayúsculas y tildes: «Niño» con mayúscula es el Niño Jesús de una talla, no un niño)
 NINOS = re.compile(r"\b([Mm]enor(es)?|niñ[oa]s?|bebés?|[Aa]dolescentes?)\b")
@@ -189,11 +189,27 @@ def personales(t):
     return f
 
 
+# 15 dic. 2026 (Sonia): falsos «sucesos graves». «dispar» saltaba con el disparo de un futbolista (Osasuna 5-0
+# Real Madrid), con «disparidad» y con «salarios dispares»; y «Menor» con Cizur Menor. Ahora:
+#  · «disparidad», «dispar», «dispares» (adjetivo) no cuentan;
+#  · en una crónica deportiva, el disparo (a puerta, al palo…) no cuenta, salvo que hable de armas o tiroteos;
+#  · las frases hechas del deporte («balón muerto», «tiempo muerto», «murió en las manos del portero») no cuentan;
+#  · «Menor» detrás de otro nombre propio es un lugar (Cizur Menor, Mar Menor), no un niño.
+NO_GRAVE = re.compile(r"\b(disparidad(es)?|dispar(es)?)\b|\b(balon|pelota) muert[oa]\b|\btiempos? muertos?\b|"
+                      r"\bmuri[oa]? en (las manos|los guantes|la orilla|el palo|el larguero|la red|la barrera)", re.I)
+DEPORTE = re.compile(r"\b(gol(es)?|goleador|penalti|portero|porteria|larguero|a puerta|delantero|centrocampista|futbol|"
+                     r"baloncesto|balonmano|laliga|liga)\b", re.I)
+ARMAS = re.compile(r"\b(arma|armas|tiroteo|tirote|escopeta|pistola|rifle|fusil|bala|balazo|tiros?|caza|cazador|cazadores|batida)\b", re.I)
+LUGAR_MENOR = re.compile(r"\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+ Menor\b")
+
+
 def grave(t):
-    n = nrm(t)
+    t = LUGAR_MENOR.sub(" ", t or "")
+    n = NO_GRAVE.sub(" ", nrm(t))
+    if DEPORTE.search(n) and not ARMAS.search(n): n = re.sub(r"\bdispar\w*", " ", n)
     # concentraciones y campañas contra la violencia (sin un caso concreto) no son un suceso grave
     if PROTESTA.search(n) and not CASO.search(n): return False
-    return bool(GRAVES.search(n) or (VIOGEN.search(n) and CASO.search(n)) or (NINOS.search(t or "") and SUCESOS.search(n)))
+    return bool(GRAVES.search(n) or (VIOGEN.search(n) and CASO.search(n)) or (NINOS.search(t) and SUCESOS.search(n)))
 
 
 def palabras(t):
