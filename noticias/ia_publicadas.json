@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "066792349aff",
+   "pub": "2026-12-15T13:23Z",
+   "titulo": "Navarra licita vuelos directos Pamplona-Málaga por 1,089 millones de euros",
+   "texto": "El Gobierno de Navarra ha puesto en marcha este lunes un procedimiento de contratación pública para establecer una conexión aérea directa entre Pamplona y Málaga. La licitación, publicada en el Portal de Contratación de la Unión Europea, tiene un presupuesto de 1.089.000 euros e incluye la operación de al menos 328 servicios a lo largo de dos años, repartidos en un mínimo de 164 por cada período anual. Los aviones deberán transportar como mínimo 100 pasajeros en cada trayecto.\n\nLa iniciativa forma parte de la estrategia para mejorar la conectividad del Aeropuerto de Pamplona/Noáin y fortalecer la proyección de Navarra en mercados estratégicos. Según los análisis de la Mesa de Conectividad Aérea —un espacio de colaboración entre organismos públicos, empresariales y universidades navarras—, Málaga destacó desde el inicio como uno de los destinos nacionales más prioritarios, junto a Barcelona y Sevilla, con las que ya existen conexiones.\n\nDesde el sector empresarial y turístico se considera esta ruta fundamental. La zona malagueña funciona como puerta de acceso a redes internacionales hacia Europa y América del Norte, lo que permitiría a Navarra conectarse no solo con el tejido económico andaluz sino con una red mucho más amplia de destinos. Desde la perspectiva turística, Málaga complementaría la actual línea a Sevilla, cubriendo el este de Andalucía —incluyendo Granada y Córdoba— con un mercado potencial cercano a los 3,5 millones de desplazamientos anuales.\n\nLa compañía adjudicataria deberá ejecutar un plan de promoción que genere al menos 5,56 millones de impactos publicitarios en este periodo, mediante campañas digitales, presencia de la marca Visit Navarra en plataformas online y acciones en redes sociales. El plazo para presentar ofertas será de 30 días naturales desde la publicación en el Diario Oficial de la Unión Europea.\n\nEsta licitación se suma a las nuevas rutas recientemente operativas desde Pamplona hacia Barcelona y Sevilla, que han registrado una respuesta positiva. El vuelo a Sevilla vuela a ocupación máxima con 189 pasajeros, mientras que Barcelona permite conexiones con destinos como Doha, Miami, Nueva York o Buenos Aires, además de prácticamente todas las capitales europeas.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/navarra-lanza-una-licitacion-para-fletar-vuelos-directos-de-pamplona-a-malaga/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/sale-licitacion-1-089-000-euros-conexion-aerea-pamplona-malaga-845780-15.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-publica-nueva-licitacion-aerea-conectar-directamente-pamplona-malaga-20261214111557.html"
+    }
+   ]
+  },
+  {
    "id": "0b4c763881a4",
    "pub": "2026-12-15T13:18Z",
    "titulo": "La Plataforma 0-3 rechaza las explicaciones de Gimeno sobre educación infantil",
