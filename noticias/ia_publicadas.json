@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "2931501a4de6",
+   "pub": "2026-12-15T13:15Z",
+   "titulo": "Osasuna cae 5-0 ante el Real Madrid en el Santiago Bernabéu",
+   "texto": "Osasuna perdió este domingo por 5-0 contra el Real Madrid en el Santiago Bernabéu en un partido donde los navarros resistieron hasta el descanso con solo un gol de desventaja, pero se derrumbaron en la segunda mitad.\n\nEl encuentro se decidió en torno al minuto 20, cuando el árbitro señaló penalti por una falta sobre Mbappé que el VAR confirmó. El delantero francés transformó la pena máxima para el 1-0, aunque el portero Sergio Herrera llegó a tocar el balón. Osasuna buscó responder al contragolpe, pero no encontró fortuna.\n\nEl Real Madrid aceleró después del descanso. Bernardo Silva marcó el 2-0 en el minuto 51 y los blancos no aflojaron la presión. Güler amplió la ventaja en el 68, seguido de Vinícius en el 76. En los minutos finales, Espí cerró la goleada con el 5-0, en una jugada que el árbitro anuló inicialmente por fuera de juego pero que el VAR validó tras la revisión.\n\nOsasuna tuvo opciones limitadas para atacar. Aimar estuvo cerca de marcar en el 61 después de una asistencia de Raúl Moro, pero su disparo se fue fuera. El entrenador Jagoba Arrasate realizó cambios en el descanso, dando entrada a Arguibide por Rosier, que ya estaba amonestado. Tras el primer tiempo, el capitán rojillo mostró su frustración ante lo que considera un trato desigual en las decisiones arbitrales.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/13/osasuna-sale-goleado-del-bernabeu-radio-pamplona/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cae-goleado-en-el-bernabeu-ante-el-real-madrid-5-0/"
+    }
+   ]
+  },
+  {
    "id": "32294dc48268",
    "pub": "2026-12-15T13:05Z",
    "titulo": "Enhol asegura 243,5 millones para financiar diez parques eólicos y dos plantas solares",
