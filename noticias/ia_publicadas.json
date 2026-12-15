@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "ef6353a1f369",
+   "pub": "2026-12-15T13:28Z",
+   "titulo": "Tres establecimientos reciben los primeros Premios Vinos DO Navarra en Hostelería",
+   "texto": "El Consejo Regulador de la Denominación de Origen Navarra entregó ayer los galardones inaugurales de esta categoría en un acto celebrado en el Colegio Oficial de Médicos de Pamplona. Los reconocimientos buscan distinguir a bares, restaurantes, tiendas y profesionales que apuestan por los vinos navarros y los promocionan en sus establecimientos.\n\nEn la categoría de restaurante, el Asador Casa Tomás se llevó el premio Embajador de la Mesa DO Navarra. El jurado valoró que su carta de vinos presenta una presencia casi exclusiva de referencias de la denominación, con especial atención a las bodegas cercanas, además de un rigor en la identificación de cada producto. Entre los finalistas estaban el Hotel Xabier y Casa Zanito. En la categoría de bar, Akari Gastroteka obtuvo el premio Embajador de la Barra DO Navarra. Según los organizadores, hace aproximadamente dos años el local ofrece únicamente vinos de Navarra, tanto en copas como en botellas, integrados en su oferta de pinchos. También optaban al galardón el Bar Gatza y El Retrogusto es Mío. Reyna de Copas, vinoteca y espacio gourmet de Olite, ganó el premio Comercio Especializado DO Navarra por su labor en experiencias enoturísticas, catas y divulgación en redes sociales.\n\nAdemás de estos tres premios, el Consejo Regulador concedió cuatro menciones especiales. La Manduca de Azagra, restaurante en Madrid que difunde la gastronomía navarra, recibió el galardón Sin Fronteras. Un profesional de sala del Molino de Urdániz obtuvo la mención Alma de la Sala DO Navarra por su conocimiento y recomendación de los vinos del territorio a clientela nacional e internacional. Un bartender y fundador de Catering Cock recibió la mención Legado DO Navarra por llevar los vinos navarros a eventos en ciudades y países como Londres, Las Vegas, Lisboa y Praga.\n\nDavid Palacios, presidente del Consejo Regulador, señaló durante el acto que Navarra produce actualmente vinos de alta calidad capaces de compararse con referencias de otras regiones españolas e internacionales. Pidió a la hostelería y la sociedad navarra cambiar su forma de ofrecer y recomendar estos productos, argumentando que en otras zonas es habitual que los establecimientos prioricen los vinos locales desde el primer momento. Rubén Goñi, director general de Desarrollo Rural del Gobierno de Navarra, destacó el apoyo institucional al sector vitivinícola y la relevancia de reconocer a quienes contribuyen a dar valor a los productos agroalimentarios de la región.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/14/vino-navarra-premia-casa-tomas-akari-gastroteka-reyna-copas-845819-84.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/asador-casa-tomas-akari-gastroteka-y-reyna-de-copas-ganan-los-i-premios-vinos-do-navarra-en-hosteleria/"
+    }
+   ]
+  },
+  {
    "id": "066792349aff",
    "pub": "2026-12-15T13:23Z",
    "titulo": "Navarra licita vuelos directos Pamplona-Málaga por 1,089 millones de euros",
