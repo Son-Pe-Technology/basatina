@@ -1,6 +1,20 @@
 {
-"t": "2026-12-15T05:50Z",
+"t": "2026-12-15T06:20Z",
 "items": [
+{
+"t": "Agradecimiento desde ANPHEB",
+"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/15/agradecimiento-anpheb.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T06:18Z",
+"c": "Navarra"
+},
+{
+"t": "El almanaque",
+"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/15/almanaque.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T06:18Z",
+"c": "Navarra"
+},
 {
 "t": "Juan José Gascón, ganador beca MIR: \"La cirugía robótica permite movimientos al milímetro\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/juan-jose-gascon-ganador-beca-mir-cirugia-robotica-permite-movimientos-milimetro-845849-15.html",
@@ -541,20 +555,6 @@
 "c": "Navarra"
 },
 {
-"t": "La hucha se agota",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/hucha-agota.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T06:33Z",
-"c": "Navarra"
-},
-{
-"t": "¡Gimeno, escucha, (el 0-3 en lucha)!",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/gimeno-escucha-0-3-lucha.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T06:32Z",
-"c": "Navarra"
-},
-{
 "t": "Príncipe de Viana, esta Navidad brindamos por nuestra tierra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/14/principe-viana-navidad-brindamos-nuestra-tierra-845465-15.html",
 "f": "Diario de Navarra",
@@ -604,6 +604,13 @@
 "c": "Deportes"
 },
 {
+"t": "Fotos de la jornada festiva de Santa Lucía en Santesteban",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/13/fotos-jornada-festiva-santa-lucia-santesteban.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T14:05Z",
+"c": "Navarra"
+},
+{
 "t": "UGT Navarra reclama la apertura cero del comercio de cara a los festivos de 2027",
 "u": "https://cadenaser.com/navarra/2026/12/13/ugt-navarra-reclama-la-apertura-cero-del-comercio-de-cara-a-los-festivos-de-2027-radio-pamplona/",
 "f": "Cadena SER",
@@ -615,13 +622,6 @@
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-presenta-nuevo-modelo-piscinas-gestion-directa-narangel-abonos-baratos-20261213_3492309.html",
 "f": "COPE",
 "d": "2026-12-13T08:00Z",
-"c": "Navarra"
-},
-{
-"t": "La experiencia que nadie ofrece",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/13/experiencia-nadie-ofrece.html",
-"f": "Diario de Navarra",
-"d": "2026-12-13T07:41Z",
 "c": "Navarra"
 }
 ]
