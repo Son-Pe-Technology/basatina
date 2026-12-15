@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "32294dc48268",
+   "pub": "2026-12-15T13:05Z",
+   "titulo": "Enhol asegura 243,5 millones para financiar diez parques eólicos y dos plantas solares",
+   "texto": "Grupo Enhol ha logrado cerrar una operación de financiación por 243,5 millones de euros destinada a sus activos renovables repartidos por España. La iniciativa, llamada Santa Ana y estructurada como project finance, respalda una cartera compuesta por diez instalaciones eólicas y dos complejos fotovoltaicos que cuentan con una potencia conjunta de 405,3 megavatios.\n\nRabobank, Banco Santander y Caja Rural de Navarra han participado como entidades cofinanciadoras en esta operación. Los tres bancos también han proporcionado coberturas financieras, mientras que Santander desempeña funciones adicionales de banco agente, supervisor de garantías y custodio de las cuentas del proyecto.\n\nSegún el grupo tudelano, esta estructura permite integrar la deuda dispersa entre los diversos activos bajo un único marco, lo que simplifica su administración y mejora la disposición del capital invertido en el negocio energético español. Roberto Aguado, responsable financiero de Enhol, destacó que la operación facilita \"optimizar costes operativos, gestionar la energía del conjunto de instalaciones de manera integrada y extraer mayor rentabilidad por cada unidad de energía producida\".\n\nLa transacción ha contado con la intervención de múltiples asesores especializados: Herbert Smith Freehills Kramer en materia legal por parte de Enhol; Watson Farley & Williams asesorando a los bancos; DNV en aspectos técnicos; EY en auditoría financiera; Baringa evaluando escenarios de mercado; Marsh en gestión de riesgos, y Kenta en la coordinación general.",
+   "pueblo": "Tudela",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "COPE",
+     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/grupo-enhol-impulsa-cartera-renovables-espana-financiacion-243-5-millones-euros-20261215_3494072.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/grupo-enhol-cierra-una-financiacion-de-2435-millones-para-su-cartera-renovable-en-espana/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ffd3edad18fe",
    "pub": "2026-12-15T11:05Z",
    "titulo": "Pamplona coloca una placa en homenaje a mujeres pioneras junto a la fuente de la Teja",
@@ -2111,5 +2130,5 @@
    ]
   }
  ],
- "t": "2026-12-15T11:05Z"
+ "t": "2026-12-15T13:05Z"
 }
