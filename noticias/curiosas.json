@@ -1,14 +1,7 @@
 {
-"t": "2026-12-15T02:08Z",
-"turno": "2026-12-14-n",
+"t": "2026-12-15T05:00Z",
+"turno": "2026-12-15-m",
 "dest": [
-{
-"k": "2026-12-11-m",
-"t": "Dulces El Toro busca un Récord Guinness en Valladolid: el mayor número de personas comiendo polvorones a la vez",
-"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMGd1cW9ESWdmTlh3QXFrZlVVMDdvaGV4R2syalRrUmxER1pfRHNlTmpyN1U2N0NJTDk1dTl6WHJGWkxBWEw1dUNkTHd5NHI1clRPUFhudDZoZ1ZNcHRiSFlOaVJwQjFPMG1aOHh4TmRxZ1k1Ry1oWkxHV3dETVVxcUFGeFlTVGNxckJmY21JaFlaOXJnWkk2Tmh0Q1NOTjZFNGJoNkZYLWcwZ2UyQTk5Z2otd3phT01XckN4b3ZvOEFackc0QmhQOE1kdTEyajJDYkhBb2NibkpvNVVHSWlJT202ZDUxNHJGN2dTeEFDb9IB9AFBVV95cUxOVmhFbmVvbnNGRWRhNnBoY0pXYk5aNEpLUXI3UWNBU3RqN3VaLUJ4cTdCQ1VteGNvVlZNN0xrTnFoV3hVS25IMVk1RzdKX19pTVdnckwwckRtSmpOeWZzVlAzdzdkakw5ZGRtYzFGaDVtdnBoSGNLOG16bGxvYng3dkNFdmFIdHNDTlBQbjZLM1UtMFFTSGFfSVBjNU5XY0k3elhnSEc2dFJvY3RSVzdoREJEczBtZzRlTWd0TVo4MGRJeUgyWXFwWHFLa0F6MGtleTdzWGJYQVh4NFI3WUxEZEg4NWlMaHllcW4xOF9qaXVOdThT?oc=5",
-"f": "Diario de Valladolid",
-"d": "2026-12-09T12:22Z"
-},
 {
 "k": "2026-12-11-t",
 "t": "El pueblo de Lleida ideal para visitar en Navidad y con el caganer más grande del mundo: una figura del belén de 6,3 metros, un matadero modernista y un récord Guinness",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1picFFQam5zVWY4UjFXV3RLbkhIamlRcEJiNkNuYnZGcTlzN1hRc3A0Y05ib2stSF9Zd3BvR1JNS2RsODBMSzJBS21FTkZheTRlNDR3SnhvUGhFb1p2Zy1NZHVBSUYteF9sY0RFSjlodzlLalJ1RC1wNVBBMmdYa0dmOVktRTk2WkFRRWpScUVqWTV2dTFVNEZsQ3ctUGZob2JEOV9iMHdLRVdYTnlESnE0MTd1NnPSAbcBQVVfeXFMT3o4UjN5RVFCcWo0MVBrOXA2R2FCeUZrbjZpeHRUQVJ1anNTcENHTkt2a2M5ODc1VFh2ek9jOXpXU1hESl8wNHFNSUlISzVmekc3ZXB0Qkc3UVNHYjByMnY1TGwtSGVRd0ZYTXVFM3czLWc5ZmMwUm81aEw1WTMzV05SVTk1R2JKWXlJNkpaNWhaTGhFNkRUUXpEcWFsY3hxQWNIRjRqU1RSSGc2SHpXZXhjbTdqSGgw?oc=5",
 "f": "El Periódico",
 "d": "2026-12-14T20:29Z"
+},
+{
+"k": "2026-12-15-m",
+"t": "Mick Jagger se disfraza de madre de la Virgen María y protagoniza un surrealista sketch con Robert De Niro",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZTA4S1RHTnF0Nl82ZjZac0xKdXRiM09yQU8xUzhNLXRtOTFjNjNqNVpqNC1MT21neXRhYy1CWlVyMnVhUm9YQm15SkN2STNISjJFbVA5OU9NMnI5NzZfd1phRUxKQVotb3dRRU9oNkI4bzdpczJIeUd4aFFWQ2Y1OURrS3ZxSmpINGg5Z1VZZUVFZGtLTFpFY0dBNU5YUUVZUzg2eEJqOTlCaWhWQVlOX00tOEtmZ3U4QkR1S2xkbHBCX2c3a1p4YWdhaUh2NnAwQXROY3Y0dkx5YWJBbEdFVm1hUkk2OVhxQllhRUcwTzTSAfYBQVVfeXFMTzZ5SHFZTWFvUFVCSl9pTVJ3SkN6Ui1qWVhPN1J4bmRQcGotYUU4aEVVejkyWUFCMVRDVE9xRG80WV9obEc3OTZsZDRuZFM3Ylc2VkljQUhpa19JeXNTaUJWWWZQQjV1RGtkY2RrbFd2ZFExUzRRSkZaVzVKS1pRYW1RcUgxVk4zR096NlpKMWctUWVrQUZSUm1jM2JKM0FtcGVjSUVNbmJjWThic2RXREJQd0o0eVNvcGFqcUR5NE1kUTNsQjJLYm9feFdGaW44b2V2aDZ1QTBTSVo0d3FKTXhLQ0Jodkd1bXhOVzVTd2s1NDFRb1RR?oc=5",
+"f": "Noticias de Gipuzkoa",
+"d": "2026-12-14T15:40Z"
 }
 ],
 "items": [
@@ -197,7 +197,7 @@
 "t": "¿Por qué Toyota se llama Toyota y no Toyoda? La curiosa historia detrás de una letra que cambió el automóvil",
 "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1l4MENoVHdObWpidzNpYmMwdm85RmcydWluNi1TdDQ0UlpvdXhOVTRZLXlrNXN5cm95Rzdxd1lKTlJMVy1pS1lQQkdfeEF1aGRtY050Qk9qTm5GcjBFNS1acVFwbHRnM0ZGd1doSWVYVDhhMTM3VW1iYjJrOGZ1a0VxTkpEdjJWYUkwbEhQblVuYm5pczRXdHJPWC1CaWM1NWdqYk93RUswOVpaQXFpczF3R2xpbGhBMW9BY0FRTjgxc1lkSUl5UnE4Sk5sQ1EzQ1JJeXNyRm7SAd4BQVVfeXFMT25nWEhzanNqbDVERHcxQmk3NEFVTHphdW5obXJJdHZEekIxdmR2NWd2VGVCeTlUT05Qel9OaXQzdVB0bXBRWkppMUxfVm5XUU92VHJpTl9PYnNOT2tYWExHVlNzaWxXeUs4Q0lhdU9VYTVnRDN2UmROblY1dmNQVXdkSzBYUmhrQlZVVktjZ1lpQXpqSkpxOFhidzNma1UyZ2wwVGNlNk52Y29rY20yZ2tkdkZUcWptVFAyT0d4cUJSNWlJbXNvaTNIUTFCSmxiRmNzb2VEMkdFend0ZzhB?oc=5",
 "f": "Motor EL PAÍS",
-"d": "2026-12-14T07:52Z",
+"d": "2026-12-14T07:56Z",
 "p": 3
 },
 {
@@ -205,20 +205,6 @@
 "u": "https://www.20minutos.es/animaleros/un-nuevo-miembro-familia-por-navidad-como-facilitar-adaptacion-perros-gatos_7068558_0.html",
 "f": "20minutos",
 "d": "2026-12-14T06:25Z",
-"p": 3
-},
-{
-"t": "El curioso caso del señor Lisnard",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNNTGsydFg0OXlwX2hCME4wTmM0c0VSTUM0NXluOFEzYi12bnN2eVh3SUU0N05LV1AxeDZ4MU9LeHc0XzNpYzEtMGhYb3VjVVlKLXdfakZacXVObHY1QnVabmwtZkcyZU1HN0pTcGlHZlFjVU9NMFA2Wk4ybTR0bXJ30gGWAUFVX3lxTE9mdFZ6TV9CMmdBZ1RLVW5RcHZZWHowQnFIRnR6WmR4aEtjQ3BTQXlRYlJfbzk2bDVMNElUZGpNcUc4QktSd2h5dG5BMlZXMXZ6TURpYnhzcHExTTBlV0pOUHU1TlFpSFFvR1Y0X3h1TmpJbnNjYWdkRVU3aUktQ3NHRkFTaUtTSFBDZExkVkU4SUVBUnVpQQ?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-14T04:30Z",
-"p": 3
-},
-{
-"t": "Al habla con los protagonistas de lo insólito - Encuentros con lo desconocido - La rosa de los vientos",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVVVuZTEwXzIzOGVqTVpRd2FfVEU0eTNweGNfZjEzSzhWT2k3bzZidXAtbU1yUzc2dVNLei1wNldIVDRiQmZPTFlfblpXeGg1UldOWXFCVG9Qdnh4WVh6RjBxZXRtSVFWbmFZVDJ5c0R0eDdXT1VGVmgyYkg2VjlfUXFaMEU3Wnk5TWh2QmpRNF9rQjN6MkExVGJxX05Ia2pva2JqX1ZCdDd4VUhrOFVXSjVFMWRKcTAzV21wRDlQSGtRS3F1OGxnajFqUWNEOFVHSzhpTDBtb3cyYldf?oc=5",
-"f": "Onda Cero",
-"d": "2026-12-14T04:26Z",
 "p": 3
 },
 {
@@ -234,6 +220,20 @@
 "f": "Europa Press",
 "d": "2026-12-13T12:50Z",
 "p": 3
+},
+{
+"t": "El curioso caso del señor Lisnard",
+"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNNTGsydFg0OXlwX2hCME4wTmM0c0VSTUM0NXluOFEzYi12bnN2eVh3SUU0N05LV1AxeDZ4MU9LeHc0XzNpYzEtMGhYb3VjVVlKLXdfakZacXVObHY1QnVabmwtZkcyZU1HN0pTcGlHZlFjVU9NMFA2Wk4ybTR0bXJ30gGWAUFVX3lxTE9mdFZ6TV9CMmdBZ1RLVW5RcHZZWHowQnFIRnR6WmR4aEtjQ3BTQXlRYlJfbzk2bDVMNElUZGpNcUc4QktSd2h5dG5BMlZXMXZ6TURpYnhzcHExTTBlV0pOUHU1TlFpSFFvR1Y0X3h1TmpJbnNjYWdkRVU3aUktQ3NHRkFTaUtTSFBDZExkVkU4SUVBUnVpQQ?oc=5",
+"f": "EL PAÍS",
+"d": "2026-12-14T04:30Z",
+"p": 2
+},
+{
+"t": "Al habla con los protagonistas de lo insólito - Encuentros con lo desconocido - La rosa de los vientos",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVVVuZTEwXzIzOGVqTVpRd2FfVEU0eTNweGNfZjEzSzhWT2k3bzZidXAtbU1yUzc2dVNLei1wNldIVDRiQmZPTFlfblpXeGg1UldOWXFCVG9Qdnh4WVh6RjBxZXRtSVFWbmFZVDJ5c0R0eDdXT1VGVmgyYkg2VjlfUXFaMEU3Wnk5TWh2QmpRNF9rQjN6MkExVGJxX05Ia2pva2JqX1ZCdDd4VUhrOFVXSjVFMWRKcTAzV21wRDlQSGtRS3F1OGxnajFqUWNEOFVHSzhpTDBtb3cyYldf?oc=5",
+"f": "Onda Cero",
+"d": "2026-12-14T04:26Z",
+"p": 2
 },
 {
 "t": "El surrealista encuentro entre Georgina Rodríguez y Cristóbal Soria: \"Con el andaluz el 'C' se lo ha comido\"",
