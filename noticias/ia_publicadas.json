@@ -1,6 +1,52 @@
 {
  "items": [
   {
+   "id": "9861dbde6f1e",
+   "pub": "2026-12-15T14:55Z",
+   "titulo": "Comptos critica la gestión del túnel de Belate por generar inseguridad jurídica",
+   "texto": "La Cámara de Comptos ha denunciado en su informe sobre las cuentas de Navarra de 2025 que las obras de ampliación del túnel de Belate se han llevado a cabo de forma \"incoherente\", generando consecuencias tanto legales como económicas para la Hacienda Foral.\n\nLa institución de control ha señalado que el proyecto no cumplió con el rigor esperado para una obra de esta envergadura. Según Comptos, surgieron desavenencias entre los organismos y entidades implicadas que no se resolvieron adecuadamente, afectando tanto al avance de los trabajos como a su tramitación administrativa. Además, la gestión provocó lo que la Cámara denomina \"inseguridad jurídica\".\n\nEl informe destaca una contradicción en las decisiones del Ejecutivo navarro: en noviembre de 2025, la Intervención General formuló un reparo suspensivo, pero el Gobierno ordenó continuar las obras con un proyecto modificado. No obstante, diez meses después el Ejecutivo cambió de criterio, paralizó la obra, rescindió el contrato con la UTE Acciona-Osés y convocó una nueva licitación. Comptos considera que esta secuencia de decisiones fue contradictoria: si el Gobierno pretendía seguir adelante, debería haber levantado el reparo suspensivo.\n\nLa recepción de la obra se efectuó el 12 de noviembre de este año con un 56 % de ejecución. A pesar de que Navarra cierra el ejercicio con un ahorro superior a 700 millones de euros y una reducción de la deuda del 4 %, Comptos advierte de los efectos relevantes que este proyecto ha tenido para las arcas forales.",
+   "pueblo": "Belate",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-comptos-senala-gestion-incoherente-obras-tunel-belate-generado-inseguridad-juridica-20261215152819.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/comptos-advierte-de-las-importantes-consecuencias-economicas-de-la-gestion-incoherente-de-belate/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/camara-comptos-concluye-gestion-incoherente-obras-belate-importantes-consecuencias-juridicas-economicas-845917-15.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/15/comptos-califica-de-incoherente-la-gestion-de-las-obras-de-belate-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "a489e9bb00d2",
+   "pub": "2026-12-15T14:55Z",
+   "titulo": "Inauguran el nuevo Centro Ambiental de la Comarca de Pamplona",
+   "texto": "La Comarca de Pamplona ha puesto en marcha este martes las instalaciones del Centro Ambiental ubicado en el valle de Elorz, dentro de la Ciudad del Transporte. A partir de 2027, y de manera gradual, aquí se procesarán los residuos municipales que hasta ahora gestiona el centro de Góngora, en funcionamiento desde 1992. La inversión ha alcanzado 94 millones de euros sin IVA, de los que 55 millones provienen de subvenciones europeas y del Gobierno de Navarra.\n\nDesde octubre se realizan ensayos de los equipos e instalaciones. El centro cuenta con naves de recepción y tratamiento mecánico, dieciocho túneles de digestión anaerobia y otras áreas de compostaje. La zona de Pamplona genera unos 150.000 toneladas anuales de residuos: materia orgánica, envases, papel, vidrio, ropa y voluminosos. Con estos nuevos procesos, se prevé recuperar el 70 % de los residuos cuando el centro funcione a máxima capacidad, frente a ningún aprovechamiento de la fracción resto en el modelo anterior.\n\nUna de las principales novedades es el tratamiento de la materia orgánica en instalaciones propias. Los residuos del contenedor marrón se transformarán en compost destinado a agricultura, horticultura y jardinería. También se procesará la fracción resto, residuo heterogéneo que antes se destinaba directamente al vertedero: de ella se recuperará entre un 40 y un 50 %. El proyecto estima que extraerá compost del 90 % de materia orgánica presente en esa fracción.\n\nLa digestión de residuos orgánicos generará biogás que se convertirá en biometano renovable. Según las estimaciones, la planta producirá unos 39 gigavatios-hora al año de esta energía: una cantidad equivalente a suministrar electricidad a 12.000 hogares durante un año. Las obras comenzaron en septiembre de 2023 y finalizaron en junio de este año. El terreno ocupa 100.000 metros cuadrados en el límite sureste de la Ciudad del Transporte.",
+   "pueblo": "Pamplona",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-nuevo-centro-ambiental-de-la-comarca-de-pamplona-arrancara-en-2027/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/15/la-nueva-planta-de-residuos-de-la-comarca-de-pamplona-empezara-a-funcionar-progresivamente-en-2027-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ef6353a1f369",
    "pub": "2026-12-15T13:28Z",
    "titulo": "Tres establecimientos reciben los primeros Premios Vinos DO Navarra en Hostelería",
@@ -2210,5 +2256,5 @@
    ]
   }
  ],
- "t": "2026-12-15T13:05Z"
+ "t": "2026-12-15T14:55Z"
 }
