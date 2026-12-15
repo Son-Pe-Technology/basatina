@@ -1,6 +1,6 @@
-Pistas de pádel 2026-11-23
-Sitios: 34 (municipales 15, clubes 19)
-Pistas: 40 (cubiertas 15)
+Pistas de pádel 2026-12-15
+Sitios: 35 (municipales 15, clubes 20)
+Pistas: 41 (cubiertas 16)
 Clubes de pádel sin pistas dibujadas en OSM: 6
 Sitios privados quitados: 1
 
