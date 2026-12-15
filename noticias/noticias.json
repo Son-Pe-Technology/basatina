@@ -1,6 +1,48 @@
 {
-"t": "2026-12-15T12:20Z",
+"t": "2026-12-15T12:50Z",
 "items": [
+{
+"t": "Declaraciones aprobadas en la Comisión de Asuntos Ciudadanos del martes 15 de diciembre de 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-asuntos-ciudadanos-del-martes-15-de-3",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T12:42Z",
+"c": "Navarra"
+},
+{
+"t": "La nueva planta de residuos de la Comarca de Pamplona empezará a funcionar progresivamente en 2027",
+"u": "https://cadenaser.com/navarra/2026/12/15/la-nueva-planta-de-residuos-de-la-comarca-de-pamplona-empezara-a-funcionar-progresivamente-en-2027-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-15T12:37Z",
+"c": "Navarra"
+},
+{
+"t": "Bruselas recoge las demandas de Navarra para reforzar la cadena de valor local",
+"u": "https://navarracapital.es/bruselas-recoge-las-demandas-de-navarra-para-reforzar-la-cadena-de-valor-local/",
+"f": "Navarra Capital",
+"d": "2026-12-15T12:31Z",
+"c": "Navarra"
+},
+{
+"t": "Tudela culmina con éxito la limpieza y acondicionamiento de las márgenes del río Queiles",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-culmina-exito-limpieza-acondicionamiento-margenes-rio-queiles-20261215_3494161.html",
+"f": "COPE",
+"d": "2026-12-15T12:29Z",
+"c": "Navarra"
+},
+{
+"t": "Félix, agente de policía foral, alerta por la estafa del WhatsApp: \"Nos lo roban por la cantidad de fotos que acumulamos\"",
+"u": "https://www.cope.es/emisoras/navarra/noticias/felix-agente-policia-foral-alerta-estafa-whatsapp-roban-cantidad-fotos-acumulamos-20261215_3493950.html",
+"f": "COPE",
+"d": "2026-12-15T12:26Z",
+"c": "Sucesos"
+},
+{
+"t": "Juan Carlos Tejedor, Murprotec: \"Vivir en un hogar saludable no debería ser un privilegio\"",
+"u": "https://www.cope.es/emisoras/navarra/noticias/juan-carlos-tejedor-murprotec-vivir-hogar-saludable-no-deberia-privilegio-20261215_3494151.html",
+"f": "COPE",
+"d": "2026-12-15T12:22Z",
+"c": "Navarra"
+},
 {
 "t": "Arrasate no se fía del Rayo Majadahonda y avisa para la Copa: \"No tenemos margen de error\"",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-no-fia-rayo-majadahonda-avisa-copa-no-margen-error-20261215_3494135.html",
@@ -380,6 +422,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fotos del acto de celebración del 45º aniversario de la Confederación Empresarial Navarra",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/negocios/dn-management/2026/12/14/fotos-acto-celebracion-45o-aniversario-confederacion-empresarial-navarra.html",
+"f": "Diario de Navarra",
+"d": "2026-12-14T22:04Z",
+"c": "Economía"
+},
+{
 "t": "Antonio Garamendi: “Los empresarios también somos responsables de mantener la paz social”",
 "u": "https://navarracapital.es/antonio-garamendi-los-empresarios-tambien-somos-responsables-de-mantener-la-paz-social/",
 "f": "Navarra Capital",
@@ -443,13 +492,6 @@
 "c": "Navarra"
 },
 {
-"t": "La despedida al Reta de Pamplona: \"Se cierra toda una institución; el sótano de nuestra adolescencia\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/14/despedida-reta-pamplona-cierra-toda-institucion-sotano-nuestra-adolescencia-845834-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T17:32Z",
-"c": "Navarra"
-},
-{
 "t": "Conoce el once ideal de la jornada 15 y elige a los MVP de la Tercera RFEF",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/14/conoce-once-ideal-jornada-15-elige-mvp-tercera-rfef-845830-37.html",
 "f": "Diario de Navarra",
@@ -485,13 +527,6 @@
 "c": "Navarra"
 },
 {
-"t": "Amaia Montero reaparece \"dispuesta a dar la batalla\": \"Las críticas no son iguales hacia los hombres\"",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/14/amaia-montero-reaparece-dispuesta-dar-batalla-criticas-no-son-iguales-hombres-845810-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-14T14:59Z",
-"c": "Navarra"
-},
-{
 "t": "Las educadoras del ciclo 0-3 en Navarra mantienen la huelga por sus condiciones laborales",
 "u": "https://www.cope.es/emisoras/navarra/noticias/educadoras-ciclo-0-3-navarra-mantienen-huelga-condiciones-laborales-20261214_3493248.html",
 "f": "COPE",
@@ -506,24 +541,10 @@
 "c": "Deportes"
 },
 {
-"t": "Las 56 empresas navarras reconocidas por implantar el sistema InnovaRSE",
-"u": "https://navarracapital.es/las-56-empresas-navarras-reconocidas-por-implantar-el-sistema-innovarse/",
-"f": "Navarra Capital",
-"d": "2026-12-14T13:47Z",
-"c": "Economía"
-},
-{
 "t": "La escritora Itxaro Borda y el músico Joseba Irazoki presentan este martes el espectáculo ‘Itzalen Tektonika’ a las 19.30 horas en el Palacio del Condestable",
 "u": "https://www.pamplona.es/actualidad/noticias/la-escritora-itxaro-borda-y-el-musico-joseba-irazoki-presentan-este-martes-el",
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-14T13:47Z",
-"c": "Navarra"
-},
-{
-"t": "Las obras de reurbanización del entorno de Monasterio de Urdax y Vuelta del Castillo se prolongarán hasta mayo para ampliar el carril bici e incorporar peticiones vecinales",
-"u": "https://www.pamplona.es/actualidad/noticias/las-obras-de-reurbanizacion-del-entorno-de-monasterio-de-urdax-y-vuelta-del",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-14T13:44Z",
 "c": "Navarra"
 },
 {
@@ -618,17 +639,17 @@
 "c": "Navarra"
 },
 {
-"t": "El Ayuntamiento de Pamplona lanza una nueva edición de la campaña Navidades de Cine, con 1.500 entradas a un euro para jóvenes de entre 14 y 30 años",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-lanza-una-nueva-edicion-de-la-campana-navidades-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-14T10:15Z",
-"c": "Cultura"
-},
-{
 "t": "El Gobierno de Navarra publica una nueva licitación aérea para conectar directamente Pamplona y Málaga",
 "u": "https://cadenaser.com/navarra/2026/12/14/el-gobierno-de-navarra-publica-una-nueva-licitacion-aerea-para-conectar-directamente-pamplona-y-malaga-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-14T09:50Z",
+"c": "Navarra"
+},
+{
+"t": "El Ayuntamiento de Pamplona organiza más de 220 actuaciones y actividades para la infancia y para jóvenes para esta Navidad",
+"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-organiza-mas-de-220-actuaciones-y-actividades-para",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-14T09:39Z",
 "c": "Navarra"
 },
 {
@@ -672,6 +693,13 @@
 "f": "Cadena SER",
 "d": "2026-12-13T22:38Z",
 "c": "Deportes"
+},
+{
+"t": "Fotos de la jornada festiva de Santa Lucía en Santesteban",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/13/fotos-jornada-festiva-santa-lucia-santesteban.html",
+"f": "Diario de Navarra",
+"d": "2026-12-13T14:05Z",
+"c": "Navarra"
 }
 ]
 }
