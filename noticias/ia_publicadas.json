@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "09af5842993f",
+   "pub": "2026-12-15T19:05Z",
+   "titulo": "Navascués acoge un encuentro sobre emprendimiento y retorno rural",
+   "texto": "El municipio de Navascués reunió el martes a una decena de emprendedores que han apostado por desarrollar sus proyectos en pueblos navarros. La jornada, organizada por el Departamento de Cohesión Territorial con apoyo de Nasuvinsa-Lursarea, formó parte de la iniciativa 'Martes de Re_Población – Bir_populazio Astearteak' y se centró en reflexionar sobre el significado de regresar al territorio rural y elegirlo como lugar para construir una actividad profesional o empresarial.\n\nLa jornada contó con la presencia de Jesús María Rodríguez, director general de Administración Local y Despoblación; Cruz Moriones, alcalde de Navascués; y Gustavo Goiena, presidente de la Junta del Valle de Salazar. Rodríguez subrayó que los pueblos navarros albergan espacios con potencial para crear empresas e innovar, y que los testimonios compartidos evidenciaban una realidad cada vez más diversa de personas que regresan, permanecen o eligen el medio rural para comenzar una nueva etapa.\n\nLa primera mesa de debate reunió a cuatro participantes con trayectorias distintas: una artista y técnica de comunicación, una doctora en Comunicación Audiovisual que desarrolla proyectos en la Ribera, una educadora y terapeuta familiar y un guarda forestal en el valle de Roncal. Después, la jornada dio cabida a otras experiencias más breves de emprendimiento: un proyecto de turismo cultural vinculado al patrimonio, una iniciativa artesanal en la zona norte, y una propuesta de turismo experiencial en Tierra Estella.\n\nEl programa incluyó además actividades participativas, una dinámica visual de conclusiones y un espacio abierto con música, chocolate, aperitivos y talleres. Se habilitó un árbol de los deseos donde los asistentes dejaron propuestas para el futuro de los pueblos navarros.",
+   "pueblo": "Navascués",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/cuando-volver-al-pueblo-es-una-oportunidad-para-emprender/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/15/retorno-medio-rural-espacio-lleno-oportunidades-debate-navascues-845977-26.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "9861dbde6f1e",
    "pub": "2026-12-15T14:55Z",
    "titulo": "Comptos critica la gestión del túnel de Belate por generar inseguridad jurídica",
@@ -2256,5 +2275,5 @@
    ]
   }
  ],
- "t": "2026-12-15T14:55Z"
+ "t": "2026-12-15T19:05Z"
 }
