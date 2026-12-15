@@ -1,6 +1,27 @@
 {
-"t": "2026-12-15T07:50Z",
+"t": "2026-12-15T08:20Z",
 "items": [
+{
+"t": "En liquidación por cierre una tienda de antigüedades del Casco Antiguo: \"Todo son gastos e impuestos y nos sancionan por poner una maceta\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/15/liquidacion-cierre-tienda-antigueedades-casco-antiguo-son-gastos-e-impuestos-sancionan-poner-maceta-845900-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T08:00Z",
+"c": "Navarra"
+},
+{
+"t": "Rafa Fernández, aclamado tras debutar con Osasuna en el colegio donde fue alumno y ahora es profesor",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/15/rafa-fernandez-aclamado-debutar-osasuna-colegio-alumno-profesor-845901-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T07:55Z",
+"c": "Deportes"
+},
+{
+"t": "Bordalás recibió una oferta de Osasuna superior a la que aceptó para seguir en el Getafe",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/15/bordalas-recibio-oferta-osasuna-superior-acepto-seguir-getafe-845898-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T07:51Z",
+"c": "Deportes"
+},
 {
 "t": "Agradecimiento desde ANPHEB",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/15/agradecimiento-anpheb.html",
@@ -16,18 +37,18 @@
 "c": "Navarra"
 },
 {
-"t": "Hiere a un agente en Beriáin en la tercera detención en dos semanas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/15/hiere-agente-beriain-tercera-detencion-dos-semanas-845869-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-15T04:00Z",
-"c": "Sucesos"
-},
-{
 "t": "Buscan un bolso robado en Iturrama",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/pamplona/2026/12/15/buscan-bolso-robado-iturrama-845804-17.html",
 "f": "Diario de Navarra",
 "d": "2026-12-15T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Hiere a un agente en Beriáin en la tercera detención en dos semanas",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/15/hiere-agente-beriain-tercera-detencion-dos-semanas-845869-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T04:00Z",
+"c": "Sucesos"
 },
 {
 "t": "El vecindario de la Rochapea ve un error construir bloques de 10 pisos: \"¿Merece la pena hacer otro Salesianos aquí?\"",
@@ -49,20 +70,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-15T04:00Z",
 "c": "Navarra"
-},
-{
-"t": "David Huarte, ganador beca MIR: \"El trabajo en la UCI es de los más gratificantes\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/david-huarte-ganador-beca-mir-trabajo-uci-gratificantes-845854-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-15T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Juan José Gascón, ganador beca MIR: \"La cirugía robótica permite movimientos al milímetro\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/juan-jose-gascon-ganador-beca-mir-cirugia-robotica-permite-movimientos-milimetro-845849-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-15T04:00Z",
-"c": "Sucesos"
 },
 {
 "t": "Onfitness, el gimnasio más completo de Pamplona con actividades para todos los gustos y objetivos",
@@ -121,11 +128,18 @@
 "c": "Deportes"
 },
 {
-"t": "Ayegui, abierto a la igualdad",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/15/ayegui-abierto-igualdad-845829-19.html",
+"t": "David Huarte, ganador beca MIR: \"El trabajo en la UCI es de los más gratificantes\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/david-huarte-ganador-beca-mir-trabajo-uci-gratificantes-845854-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-15T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Juan José Gascón, ganador beca MIR: \"La cirugía robótica permite movimientos al milímetro\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/juan-jose-gascon-ganador-beca-mir-cirugia-robotica-permite-movimientos-milimetro-845849-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T04:00Z",
+"c": "Sucesos"
 },
 {
 "t": "Murchante se abre al fútbol andando con jugadores mayores de 65 años",
@@ -602,13 +616,6 @@
 "f": "Cadena SER",
 "d": "2026-12-13T11:14Z",
 "c": "Economía"
-},
-{
-"t": "Tudela presenta el nuevo modelo para sus piscinas con la gestión directa de Narangel y abonos más baratos",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-presenta-nuevo-modelo-piscinas-gestion-directa-narangel-abonos-baratos-20261213_3492309.html",
-"f": "COPE",
-"d": "2026-12-13T08:00Z",
-"c": "Navarra"
 }
 ]
 }
