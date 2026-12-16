@@ -1,5 +1,5 @@
 {
- "version": 1002,
+ "version": 1003,
  "apk": 44,
  "files": {
   "abiertos.js": "b12f56430cfbe1edaa5d7f9f0e96df972c6ff4a4",
@@ -18,7 +18,7 @@
   "avisos-cinta.js": "1b9080042bb742aaaaaa35a9ec53751502329223",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
   "batidas.js": "1791f76931475e180649c43b30e5e6664996ec2a",
-  "bici.js": "4e066607e67ce512d15e3ae010c2bea5da149477",
+  "bici.js": "d52ed73a281ab4ff0bfdb1a1a287489a977d8c99",
   "bienvenida.js": "5cd14996cfc75fb5aaca6d6a2653cf1c4c4c0052",
   "bna-lato-400.woff2": "fcd4136085f2a03481d9958cc6793a5ed98e714c",
   "bna-lato-700.woff2": "2ac78601179c3a63ba3f3f3081556b12ddcaf655",
