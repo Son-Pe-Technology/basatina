@@ -1,5 +1,5 @@
 {
-"t": "2026-12-16T14:20Z",
+"t": "2026-12-16T14:50Z",
 "items": [
 {
 "t": "Muere José María Montes Andía, antiguo director de la Escuela de Ingeniería Técnica Industrial de El Sario",
@@ -331,15 +331,15 @@
 "c": "Navarra"
 },
 {
-"t": "Destreza con 5.000 kilos de ambulancia",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/destreza-5-000-kilos-ambulancia-845990-15.html",
+"t": "Martiko presenta «Martiko a la Carta», su nueva gama de platos de 5ª gama elaborados con pato",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/martiko-presenta-martiko-carta-nueva-gama-platos-5a-gama-elaborados-pato-845775-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Martiko presenta «Martiko a la Carta», su nueva gama de platos de 5ª gama elaborados con pato",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/martiko-presenta-martiko-carta-nueva-gama-platos-5a-gama-elaborados-pato-845775-15.html",
+"t": "Destreza con 5.000 kilos de ambulancia",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/destreza-5-000-kilos-ambulancia-845990-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Navarra"
@@ -499,13 +499,6 @@
 "c": "Navarra"
 },
 {
-"t": "Previstos cortes puntuales de tráfico en la calle Monasterio de Urdax desde este miércoles y hasta el viernes por las obras en el carril bici y en varios pasos de peatones",
-"u": "https://www.pamplona.es/actualidad/noticias/previstos-cortes-puntuales-de-trafico-en-la-calle-monasterio-de-urdax-desde",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T14:00Z",
-"c": "Navarra"
-},
-{
 "t": "Agentes navarros de la innovación social buscan fórmulas para reforzar su impacto",
 "u": "https://navarracapital.es/agentes-navarros-de-la-innovacion-social-buscan-formulas-para-reforzar-su-impacto/",
 "f": "Navarra Capital",
@@ -541,10 +534,10 @@
 "c": "Navarra"
 },
 {
-"t": "El Foro de la Diversidad Cultural se reúne este martes para hacer balance de las actuaciones realizadas durante el año",
-"u": "https://www.pamplona.es/actualidad/noticias/el-foro-de-la-diversidad-cultural-se-reune-este-martes-para-hacer-balance-de",
+"t": "Pamplona convierte sus escenarios en refugio frente a la censura cultural",
+"u": "https://www.pamplona.es/actualidad/noticias/pamplona-convierte-sus-escenarios-en-refugio-frente-la-censura-cultural",
 "f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T13:11Z",
+"d": "2026-12-15T13:04Z",
 "c": "Navarra"
 },
 {
@@ -559,6 +552,13 @@
 "u": "https://cadenaser.com/navarra/2026/12/15/emprender-sin-fronteras-pone-en-valor-la-iniciativa-emprendedora-de-las-personas-migrantes-en-navarra-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-15T12:52Z",
+"c": "Navarra"
+},
+{
+"t": "Declaraciones aprobadas en la Comisión de Asuntos Ciudadanos del martes 15 de diciembre de 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-asuntos-ciudadanos-del-martes-15-de-3",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T12:42Z",
 "c": "Navarra"
 },
 {
@@ -632,13 +632,6 @@
 "c": "Navarra"
 },
 {
-"t": "El Museo de Educación Ambiental acoge una nueva edición del mercadillo de intercambio sin dinero como alternativa al consumo excesivo en estas fechas",
-"u": "https://www.pamplona.es/actualidad/noticias/el-museo-de-educacion-ambiental-acoge-una-nueva-edicion-del-mercadillo-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T10:46Z",
-"c": "Cultura"
-},
-{
 "t": "El actor navarro Carlos González, nominado a los Goya por 'La bola negra'",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/15/carlos-gonzalez-nominado-goya-bola-negra-845922-104.html",
 "f": "Diario de Navarra",
@@ -650,6 +643,20 @@
 "u": "https://cadenaser.com/navarra/2026/12/15/comptos-califica-de-incoherente-la-gestion-de-las-obras-de-belate-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-15T10:12Z",
+"c": "Navarra"
+},
+{
+"t": "Declaraciones aprobadas en la Comisión de Presidencia del martes 15 de diciembre de 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-presidencia-del-martes-15-de-1",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T09:53Z",
+"c": "Navarra"
+},
+{
+"t": "La Casa de la Juventud renueva los ‘Clubs de Información’ a partir de este mes de diciembre para difundir actividades y datos de interés sobre voluntariado, agenda y ayudas",
+"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-la-juventud-renueva-los-clubs-de-informacion-partir-de-este-mes-de",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T09:52Z",
 "c": "Navarra"
 },
 {
@@ -665,13 +672,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-15T08:53Z",
 "c": "Navarra"
-},
-{
-"t": "Pamplona registra hasta septiembre 2.295 accidentes de tráfico, un 9,1% menos que un año antes",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-registra-hasta-septiembre-2295-accidentes-de-trafico-un-91-menos-que",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T08:17Z",
-"c": "Sucesos"
 },
 {
 "t": "Rafa Fernández, aclamado tras debutar con Osasuna en el colegio donde fue alumno y ahora es profesor",
@@ -734,20 +734,6 @@
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/tertulion-rojillo-osasuna-estrella-bernabeu-enciende-debate-sobre-juego-20261214_3493660.html",
 "f": "COPE",
 "d": "2026-12-14T15:58Z",
-"c": "Deportes"
-},
-{
-"t": "Las educadoras del ciclo 0-3 en Navarra mantienen la huelga por sus condiciones laborales",
-"u": "https://www.cope.es/emisoras/navarra/noticias/educadoras-ciclo-0-3-navarra-mantienen-huelga-condiciones-laborales-20261214_3493248.html",
-"f": "COPE",
-"d": "2026-12-14T14:47Z",
-"c": "Navarra"
-},
-{
-"t": "\"Osasuna sale a este tipo de escenarios empequeñecido\"",
-"u": "https://cadenaser.com/navarra/2026/12/14/tertulia-hala-rojillos-tras-la-derrota-de-osasuna-ante-el-real-madrid-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-14T14:39Z",
 "c": "Deportes"
 }
 ]
