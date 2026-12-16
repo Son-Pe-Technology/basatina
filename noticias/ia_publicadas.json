@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "2f7c5b6b9b20",
+   "pub": "2026-12-16T17:48Z",
+   "titulo": "Navarra aprueba la ley de vivienda colaborativa con tres modelos distintos",
+   "texto": "El Gobierno navarro ha dado luz verde este miércoles al proyecto de Ley Foral de Vivienda Colaborativa, un nuevo marco normativo destinado a impulsar un modelo residencial cooperativo, sin fines lucrativos y con espacios de convivencia compartida. La iniciativa responde a transformaciones demográficas profundas que enfrenta Navarra: las proyecciones del Observatorio de la Realidad Social prevén que en 2037 habrá más de 70.000 personas con más de 80 años (frente a 41.000 en la actualidad) y una cuarta parte de la población superará los 65 años.\n\nLa ley contempla tres modalidades específicas. La vivienda colaborativa asequible busca ampliar la oferta de residencias protegidas a través de cooperativas sin ánimo de lucro, que podrán acceder a subvenciones y desarrollarse en suelo público. La destinada a personas mayores incluirá servicios asistenciales, sanitarios y espacios comunes como comedores y zonas de actividades; los socios fundadores tendrán entre 50 y 70 años, y al menos el 50 % de las plazas las ocuparán mayores de 65. La tercera modalidad se enfoca en rehabilitar edificios singulares como caseríos, molinos o conventos para darles nuevo uso residencial.\n\nEl modelo se sustenta en que las cooperativas son propietarias de los inmuebles, mientras que cada socio dispone de derecho de uso exclusivo sobre su vivienda. Esta estructura representa un término medio entre la propiedad tradicional y el alquiler, basado en la compra al valor de coste sin especulación en el acceso ni en las transferencias de derechos. Las cooperativas funcionarán con gestión democrática y asamblearia, sometidas a auditoría en casos como promociones de más de 50 viviendas o con gestoras profesionales, cuyos honorarios quedarán limitados al 10 % del valor total del proyecto.\n\nLos conjuntos residenciales obligatoriamente incluirán espacios comunes, con reserva mínima del 10 % de la superficie útil total. Estos espacios albergarán servicios compartidos como cocinas comunitarias, bibliotecas, huertos, gimnasios, lavanderías y zonas de trabajo. Tras completar su proceso de consulta pública y obtener el dictamen del Consejo de Navarra, la norma será remitida al Parlamento foral para su debate y votación en pleno. Según indicó la vicepresidenta tercera y consejera de Vivienda, Begoña Alfaro, la iniciativa busca garantizar vivienda digna y asequible mientras refuerza la vida comunitaria y los cuidados compartidos entre residentes.",
+   "pueblo": "Navarra",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/16/navarra-prepara-un-blindaje-juridico-para-mantener-el-tope-al-precio-del-alquiler-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/las-tres-modalidades-de-vivienda-colaborativa-que-recoge-la-nueva-ley-navarra/"
+    }
+   ]
+  },
+  {
    "id": "29eade9e1244",
    "pub": "2026-12-16T13:21Z",
    "titulo": "Navarra refuerza vínculos comerciales con industrias chinas de tecnología",
@@ -2333,20 +2351,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "0357a50dac4e",
-   "pub": "2026-12-02T22:02Z",
-   "titulo": "Daniel Innerarity recibe la Medalla de Oro de Navarra",
-   "texto": "El filósofo Daniel Innerarity recibirá este jueves la Medalla de Oro de Navarra en una ceremonia presidida por María Chivite Navascués. El acto, que tendrá lugar a las 12:00 horas en el Patio Isabelino del Departamento de Cultura, Deporte y Turismo en Pamplona, forma parte de los actos de conmemoración del 3 de diciembre, festividad de la Comunidad Foral. Asistirán las principales autoridades de Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/en-directo-entrega-de-la-medalla-de-oro-de-navarra-al-filosofo-daniel-innerarity/"
-    }
-   ]
   }
  ],
  "t": "2026-12-16T11:05Z"
