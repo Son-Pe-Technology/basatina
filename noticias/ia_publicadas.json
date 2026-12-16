@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "d568036055de",
+   "pub": "2026-12-16T06:15Z",
+   "titulo": "Navarra impulsa dos proyectos de innovación: impresión 3D de tumores y expansión de Reduce",
+   "texto": "El Centro de Investigación Médica Aplicada (CIMA) y la Asociación de la Industria Navarra (AIN) trabajan en TumorPrint3D, una iniciativa financiada por el Gobierno de Navarra para desarrollar modelos tumorales mediante bioimpresión que permitan probar tratamientos contra el cáncer de mama y pulmón. Ambas entidades forman parte del Sistema Navarro de I+D+i, coordinado por ADItech.\n\nSegún datos del Registro de Cáncer del Instituto de Salud Pública y Laboral de Navarra, en 2025 se diagnosticaron más de mil nuevos casos de estos dos tumores: 520 de pulmón y 497 de mama, lo que subraya la importancia de avanzar en investigación oncológica. El proyecto busca reproducir en laboratorio la estructura real de estos tumores con mayor fidelidad que los métodos actuales. Iván Cortés, investigador principal en el CIMA, explica que hasta ahora se utilizaban cultivos celulares bidimensionales —útiles pero que no capturan la arquitectura tridimensional— o modelos animales, que presentan limitaciones éticas y científicas al no trasladar directamente los resultados a humanos.\n\nEl reto principal consiste en replicar el microentorno tumoral, que no solo contiene células cancerosas sino también células del sistema inmunitario, vasos sanguíneos, y otros elementos. Para ello, TumorPrint3D utiliza biotintas —materiales compuestos por células e hidrogeles naturales o sintéticos— que AIN desarrolla. Mariola Calle, investigadora de la asociación, detalla que estas tintas deben ser imprimibles (con viscosidad controlada), mantener viabilidad celular sin ser tóxicas, y simular las propiedades mecánicas y composición de los tejidos tumorales reales.\n\nEn otro ámbito de la innovación navarra, la empresa Reduce celebra dos décadas en el sector trasladándose desde Orkoien a Beriain. La compañía, especializada en destrucción confidencial de documentos, ha ampliado sus instalaciones de forma significativa: la nueva nave tiene 800 metros cuadrados, casi el triple que la anterior. Elena Mateo, gerente de Reduce, señala que el cambio responde a la necesidad de expandir capacidad operativa y mejorar procesos.\n\nReduce ha registrado un crecimiento de facturación entre el 15 y el 20 por ciento anual en los últimos tres años y actualmente cuenta con seis empleados, aunque prevé contratar uno más próximamente. La empresa opera en cinco regiones españolas: Navarra, País Vasco, Aragón, La Rioja y Castilla y León. Las nuevas instalaciones incluyen sistemas de control y trazabilidad para garantizar la seguridad de la información durante todo el proceso de recogida, destrucción y reciclaje, reforzando el cumplimiento normativo en protección de datos y avanzando en economía circular.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/navarra-imprime-modelos-tumorales-en-3d-para-probar-farmacos-contra-el-cancer/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-navarra-reduce-celebra-20-anos-mudandose-a-una-nave-casi-tres-veces-mayor-en-beriain/"
+    }
+   ]
+  },
+  {
    "id": "09af5842993f",
    "pub": "2026-12-15T19:05Z",
    "titulo": "Navascués acoge un encuentro sobre emprendimiento y retorno rural",
