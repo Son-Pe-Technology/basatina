@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "13fba932321b",
+   "pub": "2026-12-16T11:05Z",
+   "titulo": "Etxezuria reabre como centro de formación en agricultura ecológica",
+   "texto": "El edificio conocido como Casa Soto, ubicado en el parque de Arantzadi de Pamplona, ha concluido su rehabilitación tras un año de obras y se convierte a partir de ahora en un centro de experiencias y formación dedicado a la agricultura ecológica y la educación ambiental. La inversión en esta restauración ha alcanzado 861.180,75 euros, con la obra entregada el pasado 2 de diciembre.\n\nEl inmueble, que históricamente ha estado vinculado a las huertas que lo rodean, mantiene su conexión con esa tradición agrícola. Dispone de 445,5 metros cuadrados distribuidos en planta baja y dos pisos. La planta inferior, de 180 metros cuadrados, albergará actividades de divulgación sobre productos ecológicos y trabajos agrícolas sostenibles. Contará con zona de recepción, talleres, sala para eventos y conferencias, y servicios. Los pisos superiores funcionarán como apartamentos para jóvenes que estudien agricultura ecológica o medio ambiente, con cuatro dormitorios en la primera planta y espacios comunes —cocina, comedor, sala de estar y estudio— en la segunda.\n\nLa rehabilitación ha respetado en gran medida la estructura original del edificio: se mantuvieron los huecos de ventanas y balcones, así como la posición de las escaleras, aunque estas fueron adaptadas a la normativa actual. Se reforzó la seguridad sustituyendo elementos estructurales dañados y se aplicaron tratamientos contra plagas de madera. Además, se construyó una nueva dependencia independiente en la zona donde antes estaban el gallinero y el almacén, que servirá como vestuario para las personas que trabajen en las huertas adyacentes.\n\nLa Asociación Navarra de Asuntos Relacionados con la Ecología (LANDARE) ha recibido una concesión de 25 años para gestionar tanto los 11.600 metros cuadrados de huertas ecológicas contiguas como la programación de la planta baja. El Ayuntamiento tramitará posteriormente un convenio para regular el alojamiento de los participantes en los programas formativos, de modo que puedan realizar prácticas en la finca agrícola durante su estancia.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/casa-soto-pamplona-siembra-futuro-agricultura-ecologica-846041-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/concluye-la-rehabilitacion-de-etxezuria-casa-soto-en-el-parque-de-arantzadi"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "5ba730555168",
    "pub": "2026-12-16T09:05Z",
    "titulo": "Pamplona reparte 25.000 calendarios municipales 2027 desde este jueves",
@@ -2312,5 +2331,5 @@
    ]
   }
  ],
- "t": "2026-12-16T09:05Z"
+ "t": "2026-12-16T11:05Z"
 }
