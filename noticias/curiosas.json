@@ -1,14 +1,7 @@
 {
-"t": "2026-12-16T02:28Z",
-"turno": "2026-12-15-n",
+"t": "2026-12-16T05:00Z",
+"turno": "2026-12-16-m",
 "dest": [
-{
-"k": "2026-12-12-m",
-"t": "El mayor mercado de abastos cubierto de Europa tiene récord Guinness y está junto a una ría del norte de España: vidrieras art déco y el mejor pescado de la costa para la cena de Nochebuena",
-"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2daaXVyb2w1TWd4OVRmREgydEV2R2taNF80TmM0c25JQVlFcU1DazB4bzJ4UVZ4eTg4TFdQVUVwblpZeWJiNTNXZXdORVZWekFaODM4RGFNUXJOS1dGUldERWlDaEJfbU9lLVJ2NW95UEhPR3VJLXViQ0hFcjBBQzFYa3pPTng1NHhoam1Fa2dFcE5ocDZmZ0hoLTfSAaIBQVVfeXFMTmVrSWdEbUZBLVNBRUNLWnNWTVQzdkduRFpDMGxHclBPcl9maXBYQ25mRlBNRGtubEQtVl9YYkE1aWdrNmYxTEY2RlJGLXV5WFJWWFZNRGxoWmwwQ1drMEFWZEY4MHZTaWxvNmVDVFZndW94VERleHE1RmhhMWJ1clRudlVILTB1Uk14V0c5c2p6UEdva2VrbTc5X3E4OG85ZHBR?oc=5",
-"f": "Viajar",
-"d": "2026-12-11T13:15Z"
-},
 {
 "k": "2026-12-12-t",
 "t": "Eneko Aruabarrena, el juguetero vasco que ha dado un \"petardazo\" con este peculiar regalo: una cabeza con granos y puntos negros para reventar",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWF9UOEVvQmF3N1pvLW9UeFUzYkhVZE8zLVAxSXVCUDF1WTNYVWl4ckdpRjN0ZmlWdmUwYWlvT0R4YUdjaW5zSUJ5bzVyMnlfSVdtS2JRVDByRWRjVlhXWjhSY05rSHlsbFJRQTU1RGZ0X3U0TmdMV3d4X2VfWElPM2IzbEh5YmhFU0VkaHpqYmZxWHNGRktWc0ZpX2Y2dXPSAZ8BQVVfeXFMUDlwTUJzNHhOblgzVEpCcE01ZXFZeGRnb0dmcWhyX2JIbk9PMVFRMXEyQ0JScXo3cUdJUllXdEg4dnM4MUtOOFAteWV1YmVPbkM3TGJ4S2dMdldwZDY3a05WemVLRTFpRGdvN1BVTXJya0FadUJ2XzAxU2I2enRKdnd3a2NxM1JEaE11OHJoTFRrR0xfbnJmQ05nTDhDb2FB?oc=5",
 "f": "El Periódico de España",
 "d": "2026-12-15T13:12Z"
+},
+{
+"k": "2026-12-16-m",
+"t": "Un árbol de Navidad hecho con un millón de tapones bate un récord Guinness en Líbano",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEs0alUxc2E5VTNSQ0lCbHk2QTg5a09DbG53N2ExUXFHWmY1NVM3MzE5UWxfMDhxdkprTzdtZHNUSlV1b2dNcFBzdm5yYVNKakNKY2xscHVhWnhlYUlKOXMyd1c2dTN0MVRvdDNJSWxMZXBEWHBPZDFmbXVEcVBWVko4QmY1VjBCX0FpeF8ycVdQbDh3aWhtenBiQ0FDRFNlWGhVN1Jad1FySjJPbk9pVlZCNU1YLXdNdmJuUDhkancyVjBIWGJj0gHMAUFVX3lxTE9zZW1tN0lnVWY2MkxwUUxyclJuTmhieWp5WkRxMl9RTUppUmI4TkNQNHdGdnJFdVB2WHI1LWl0bGhRUmptNjZ5WS1wMndqRGdta2ZocjRmWm5qM3dJMUlCNVEtbmUzZDRlNGxidmxRMG5HVHRpbkFJXzhILW9BTWtLMmdQZ0lKZ2lfa1dmMVdDeUZwa1pyQmZDSzJHNUhmZERHLVNlUmJUOEFVT2tTNVpLVjNqYWFKeEZOQ0g1d0VldFBVUW1CR0Z3Vm5iQQ?oc=5",
+"f": "La Vanguardia",
+"d": "2026-12-15T07:35Z"
 }
 ],
 "items": [
@@ -143,6 +143,20 @@
 "f": "Autobild",
 "d": "2026-12-14T13:45Z",
 "p": 4
+},
+{
+"t": "El curioso efecto de los polos de hielo después de una operación de anginas",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmZMYlBIdU55bVQtZ0pvX1NESkwzeHFHUkF6eUQ0NzFMSXlpTXlTMGpvTFlLQVp0VUxmSVExWlBLbUlFTnp3djRnZ0daZlQydmhHa0tGdlJneWNxdFcwNEZOUmVFbkdZTlNiQk81NHhyOTg4TnZYVUVzVEFjRmpFVGVaempMOWcxRENEeFR4ZzQxRS1MOFhZcmJ1bFlpVkNoWGp2OXplaEFCb1lfNWNGVzZMekdWNDhvNzRjbnRoNNIBxAFBVV95cUxOQ1JaZUlRQUxNYmFSdlhVLXNuTHhMejRTRTZIcndyd3VOaFVNVWxhVEpHX3lhV1VMZXVBSzE3b0tGQ1BIbUtGRUp0YVRzMGM4TkJCUjBXd0Rva2pPb0RHSUpLczFrekU3WHBna2JSNzhWX1Q3WmZxMXNqQ19FOW5GQm1OQjZpdWhVRFVLQk1nZDB6bHlSUWxoTWZxSjZ1RUdFZjVhOFR6ZFBJMU9aZWM4dWpKQmF5UUd1VEU5NDd3djBOSEdB?oc=5",
+"f": "El Debate",
+"d": "2026-12-16T03:30Z",
+"p": 3
+},
+{
+"t": "El jersey navideño británico solidario llega a Pola de Siero: seis academias de inglés recaudan fondos para fines benéficos con una divertida iniciativa",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYy1KaEp5UTl3SzFiY1BmVjNzZVBZM2xKY1A4d3RmdFJHa0w4bk0tYms2MlhmT0FicFJSWWRfYjZpdGJmNVdtOU91U2hjX2k3VFUybEh0VjluQWdtVUVLYUxjV0szTnRQWS1fV3FTMzFKSExqN0Zfei14SWE3RTBjX1RoMDJLb0IwWmVLVFBhQ095clVIU1pN0gGcAUFVX3lxTE83RnZhc3VvbFF5amVpTjUyQ1ZmeTl0LV9TTlkwVWV3MU1naUJPUnd3eE1kYVY2d29ldDJ6ZHludDE5LTJ0dFhmZHlSYXpINUFVUDFSQlZNYWpfemc5cVNWMWJ0Qm9vVG9uQ0gyZEVzSW5aNWRENTQ0N2ZZV210b3RYVEE3c0I1X1hfVFl1UHlsQXdDOFNITjVKRUcxbg?oc=5",
+"f": "La Nueva España",
+"d": "2026-12-16T03:00Z",
+"p": 3
 },
 {
 "t": "Insólito comunicado del Fenerbahçe contra un periodista para desmentir que exista \"brujería en nuestro estadio\"",
@@ -250,6 +264,13 @@
 "p": 3
 },
 {
+"t": "El insólito patrimonio de la hija pequeña de Bono: un piso en Toledo, un hotel en Albacete, un ático en...",
+"u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQbDhHbEV6QUVkZHNrSzhVbllEeGhVYlo4WFBvT3o3YzJIbUtoWFU1ODg4QXZqZHY0elZGdHJ6VGd3MTJRVUJfcE9lMkdUOGozVVBUVDI2WnhTTmc1UXdqclBYVHVWNWhfTU04SjJqNEhhQVJVSUozd3JnTExlcklJaXhlMDlqa3k4MWEzeTREVGtwQnYxRWZDc0dUQjQydklQVGtfbF9VUUc3Vnc0WjU4Skd2ZDFWVjN0N1hYMTA4bm1qTkRPLTZaVFg0eVJGRGxEUUhBUTZYVXkwdkgzTzlzRlhURWNpaWpodV9mN0VCaFhqRVBERjVScGV5SU04Y01taHRBcVVWT2tYcTVGTjY5Z0NlaHYzeXgzLUpSX250SkdtZFBJMEotTVlkYU9rYVRaSjcyQXM2WdIBvAJBVV95cUxQS1A0b2N3SHJFcVpycTE2Zi1uU0hST1lGZlM4dW80S2ljZUthRllMbW5RX2g0cjZUOTkwOElIbGVuM1pqR0ZTNFY1LW03Vk1GdVVDUmVWeDJmTnpxTEgwUEY3XzdrcTBZUlZpazVWRjFjTmtBaF90OGVXMTRTZlNmaG1vbHNPdnpyaktrS3ktM1lQcXVDajg3UXo3RFJJMXpZcmhBTklTdlExalRIZXZldWpLeUZ2N0pSaXpHdEVQZVVHQlRiRndKS3lnT28ySG44UXBadmdSMHd2Uno1d3pQb0JiekJ5UUJJbk5zaHpLckloRWI3SVB0eU5aNzNiV1MzNkFpYWl4TXNmeUxILWJZN25XQk95RU1TVGlXcl9ZUnhRakl6eDdsVS1xR2JHQTdCRlRHODNCNTBKa3d2?oc=5",
+"f": "La Gaceta de la Iberosfera",
+"d": "2026-12-15T09:17Z",
+"p": 3
+},
+{
 "t": "Divertida sesión navideña de ‘Fami – judo’, este jueves 17 en el Pabellón Cubierto",
 "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclNXRnltZjZjSDB5eUlHcEVtVkY4elFyUkJ6TXE1Y0NXaThyeURnLXh4cjFyaVVYNXZSVExid1laN1JwdmM1RmsxdjdzR3VhUTBGWkRacUhzeVJLdXVxT2VuTVJQSmJTdTQyN2gtSG1Uam1YUWlMZXVYWW1LY2pmbWdrOXAxaEN1UnI2eDZTMTV5Y09IZndXd0JHTUwxZjB5el9iMnNnSVQzZG9NWHdEQ05DcUFMUm90cUJvcw?oc=5",
 "f": "Ayuntamiento de Gines",
@@ -268,20 +289,6 @@
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1NkdzFVbWwteE5JaUo3Ti1iZmhyNnQza3dvbDJITU1SVWtVTzNmemxyTlNvOVFkOTBWYWhMRVZzRVljS2taYmhmVkt3UnlPSGtpRUhrM3FYZkNXYV9KaFV3LS1IZDF3em5LQTZ0WU05ZGZNdFBiaDFmY3VYMnM3ME5wUl96T0dYeWNQa2ZQbVpoWW5UeFBpUXNJZU5OUdIBowFBVV95cUxPOHNZNHVkbDQyZ3o4Z3JrNFRtZjBHX2lDSm1jNEF2b2xpcWQ0cG4xYnMtdWFGbXJkODVRVmVkckozMEk3UEJqc044R3NaWGgzREw3Uml2UUlZWDFtbEhkb1dzdDZHZFctT2JtSEY2MzhGMDdHOUYwQ2pMMGtHUkl5MWtlMkN4QnlaeWZXVmtyOFgyR2JDenV6RjFpTm1LTEJQVWxv?oc=5",
 "f": "Diario de Jerez",
 "d": "2026-12-15T05:57Z",
-"p": 3
-},
-{
-"t": "Con sabor a palomitas y disponible en Alcampo por 4,84 euros: así es este curioso turrón de Navidad",
-"u": "https://www.20minutos.es/gastronomia/productos/sabor-palomitas-disponible-alcampo-4-84-euros-curioso-turron-serviras-mesa-navidad_7061976_0.html",
-"f": "20minutos",
-"d": "2026-12-15T04:00Z",
-"p": 3
-},
-{
-"t": "Cómo integrar, desde ya, el jersey navideño en los 'looks' urbanos más divertidos que verás en estas fiestas",
-"u": "https://www.20minutos.es/mujer/moda/como-integrar-desde-ya-jersey-navideno-los-looks-urbanos-mas-divertidos_7071327_0.html",
-"f": "20minutos",
-"d": "2026-12-15T04:00Z",
 "p": 3
 },
 {
@@ -311,6 +318,20 @@
 "f": "Europa Press",
 "d": "2026-12-13T12:50Z",
 "p": 3
+},
+{
+"t": "Con sabor a palomitas y disponible en Alcampo por 4,84 euros: así es este curioso turrón de Navidad",
+"u": "https://www.20minutos.es/gastronomia/productos/sabor-palomitas-disponible-alcampo-4-84-euros-curioso-turron-serviras-mesa-navidad_7061976_0.html",
+"f": "20minutos",
+"d": "2026-12-15T04:00Z",
+"p": 2
+},
+{
+"t": "Cómo integrar, desde ya, el jersey navideño en los 'looks' urbanos más divertidos que verás en estas fiestas",
+"u": "https://www.20minutos.es/mujer/moda/como-integrar-desde-ya-jersey-navideno-los-looks-urbanos-mas-divertidos_7071327_0.html",
+"f": "20minutos",
+"d": "2026-12-15T04:00Z",
+"p": 2
 },
 {
 "t": "Un porrazo, un maletín y un outfit curioso. ¿Quién no recuerda el concurso \"Rompecabezotas\"?",
@@ -366,20 +387,6 @@
 "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1l4MENoVHdObWpidzNpYmMwdm85RmcydWluNi1TdDQ0UlpvdXhOVTRZLXlrNXN5cm95Rzdxd1lKTlJMVy1pS1lQQkdfeEF1aGRtY050Qk9qTm5GcjBFNS1acVFwbHRnM0ZGd1doSWVYVDhhMTM3VW1iYjJrOGZ1a0VxTkpEdjJWYUkwbEhQblVuYm5pczRXdHJPWC1CaWM1NWdqYk93RUswOVpaQXFpczF3R2xpbGhBMW9BY0FRTjgxc1lkSUl5UnE4Sk5sQ1EzQ1JJeXNyRm7SAd4BQVVfeXFMT25nWEhzanNqbDVERHcxQmk3NEFVTHphdW5obXJJdHZEekIxdmR2NWd2VGVCeTlUT05Qel9OaXQzdVB0bXBRWkppMUxfVm5XUU92VHJpTl9PYnNOT2tYWExHVlNzaWxXeUs4Q0lhdU9VYTVnRDN2UmROblY1dmNQVXdkSzBYUmhrQlZVVktjZ1lpQXpqSkpxOFhidzNma1UyZ2wwVGNlNk52Y29rY20yZ2tkdkZUcWptVFAyT0d4cUJSNWlJbXNvaTNIUTFCSmxiRmNzb2VEMkdFend0ZzhB?oc=5",
 "f": "Motor EL PAÍS",
 "d": "2026-12-14T07:56Z",
-"p": 2
-},
-{
-"t": "El curioso caso del señor Lisnard",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVNNTGsydFg0OXlwX2hCME4wTmM0c0VSTUM0NXluOFEzYi12bnN2eVh3SUU0N05LV1AxeDZ4MU9LeHc0XzNpYzEtMGhYb3VjVVlKLXdfakZacXVObHY1QnVabmwtZkcyZU1HN0pTcGlHZlFjVU9NMFA2Wk4ybTR0bXJ30gGWAUFVX3lxTE9mdFZ6TV9CMmdBZ1RLVW5RcHZZWHowQnFIRnR6WmR4aEtjQ3BTQXlRYlJfbzk2bDVMNElUZGpNcUc4QktSd2h5dG5BMlZXMXZ6TURpYnhzcHExTTBlV0pOUHU1TlFpSFFvR1Y0X3h1TmpJbnNjYWdkRVU3aUktQ3NHRkFTaUtTSFBDZExkVkU4SUVBUnVpQQ?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-14T04:30Z",
-"p": 2
-},
-{
-"t": "Al habla con los protagonistas de lo insólito - Encuentros con lo desconocido - La rosa de los vientos",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVVVuZTEwXzIzOGVqTVpRd2FfVEU0eTNweGNfZjEzSzhWT2k3bzZidXAtbU1yUzc2dVNLei1wNldIVDRiQmZPTFlfblpXeGg1UldOWXFCVG9Qdnh4WVh6RjBxZXRtSVFWbmFZVDJ5c0R0eDdXT1VGVmgyYkg2VjlfUXFaMEU3Wnk5TWh2QmpRNF9rQjN6MkExVGJxX05Ia2pva2JqX1ZCdDd4VUhrOFVXSjVFMWRKcTAzV21wRDlQSGtRS3F1OGxnajFqUWNEOFVHSzhpTDBtb3cyYldf?oc=5",
-"f": "Onda Cero",
-"d": "2026-12-14T04:26Z",
 "p": 2
 },
 {
