@@ -1,6 +1,20 @@
 {
-"t": "2026-12-16T10:50Z",
+"t": "2026-12-16T11:20Z",
 "items": [
+{
+"t": "La Torre Chapitel de Artica acogerá un nuevo ‘business center’ de 1.000 metros cuadrados",
+"u": "https://navarracapital.es/la-torre-chapitel-de-artica-acogera-un-nuevo-business-center-de-1-000-metros-cuadrados/",
+"f": "Navarra Capital",
+"d": "2026-12-16T11:12Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra estrecha lazos con empresas chinas de energía, electrificación industrial y movilidad eléctrica",
+"u": "https://navarracapital.es/navarra-estrecha-lazos-con-empresas-chinas-de-energia-electrificacion-industrial-y-movilidad-electrica/",
+"f": "Navarra Capital",
+"d": "2026-12-16T11:06Z",
+"c": "Economía"
+},
 {
 "t": "Bertín Osborne y Gabriela Guillén se reconcilian por Navidad: \"Va a sorprender\"",
 "u": "https://www.diariodenavarra.es/noticias/magazine/2026/12/16/bertin-osborne-gabriela-guillen-reconcilian-tres-anos-sorprender-846046-105.html",
@@ -184,13 +198,6 @@
 "c": "Navarra"
 },
 {
-"t": "La reserva de agua de Navarra vuelve a aumentar: así están los embalses de Yesa, Alloz, Eugi e Itoiz",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/reserva-agua-navarra-vuelve-aumentar-asi-embalses-yesa-alloz-eugi-e-itoiz-845951-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Clínica Dental Mendebaldea amplía a Pamplona la experiencia de su centro de Estella",
 "u": "https://www.diariodenavarra.es/noticias/vivir/vida-sana/2026/12/16/clinica-dental-mendebaldea-amplia-pamplona-experiencia-centro-estella-845931-115.html",
 "f": "Diario de Navarra",
@@ -233,13 +240,6 @@
 "c": "Navarra"
 },
 {
-"t": "La atmósfera navideña impregna ya las carreras",
-"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/16/atmosfera-navidena-impregna-carreras-845992-51.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Llega el Tourmalet del Parejas",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/16/llega-tourmalet-parejas-846006-47.html",
 "f": "Diario de Navarra",
@@ -254,8 +254,8 @@
 "c": "Navarra"
 },
 {
-"t": "Tres víctimas cada día en 2025",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/tres-victimas-dia-2025-846010-15.html",
+"t": "La reserva de agua de Navarra vuelve a aumentar: así están los embalses de Yesa, Alloz, Eugi e Itoiz",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/reserva-agua-navarra-vuelve-aumentar-asi-embalses-yesa-alloz-eugi-e-itoiz-845951-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Navarra"
@@ -305,6 +305,13 @@
 {
 "t": "Fotos del XXXIX Certamen de Villancicos organizado por la Orden del Volatín en Tudela",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/16/fotos-xxxix-certamen-villancicos-organizado-orden-volatin-tudela.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos del nuevo centro de simulación para el entrenamiento de profesionales de Bidean",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2026/12/16/fotos-nuevo-centro-simulacion-entrenamiento-profesionales-bidean.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Navarra"
@@ -429,10 +436,10 @@
 "c": "Navarra"
 },
 {
-"t": "Pamplona convierte sus escenarios en refugio frente a la censura cultural",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-convierte-sus-escenarios-en-refugio-frente-la-censura-cultural",
+"t": "El Foro de la Diversidad Cultural se reúne este martes para hacer balance de las actuaciones realizadas durante el año",
+"u": "https://www.pamplona.es/actualidad/noticias/el-foro-de-la-diversidad-cultural-se-reune-este-martes-para-hacer-balance-de",
 "f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T13:04Z",
+"d": "2026-12-15T13:11Z",
 "c": "Navarra"
 },
 {
@@ -499,20 +506,6 @@
 "c": "Navarra"
 },
 {
-"t": "Nacho Gómara e Iñaki Pla liderarán Despacio Gastro, el proyecto gastrocultural de Civican",
-"u": "https://navarracapital.es/nacho-gomara-e-inaki-pla-lideraran-despacio-gastro-un-proyecto-gastrocultural-en-civican/",
-"f": "Navarra Capital",
-"d": "2026-12-15T12:05Z",
-"c": "Navarra"
-},
-{
-"t": "Comptos advierte de “importantes consecuencias económicas” por la “gestión incoherente” de Belate",
-"u": "https://navarracapital.es/comptos-advierte-de-las-importantes-consecuencias-economicas-de-la-gestion-incoherente-de-belate/",
-"f": "Navarra Capital",
-"d": "2026-12-15T12:02Z",
-"c": "Navarra"
-},
-{
 "t": "Grupo Enhol impulsa su cartera de renovables en España con una financiación de 243,5 millones de euros",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/grupo-enhol-impulsa-cartera-renovables-espana-financiacion-243-5-millones-euros-20261215_3494072.html",
 "f": "COPE",
@@ -562,13 +555,6 @@
 "c": "Navarra"
 },
 {
-"t": "La Casa de la Juventud renueva los ‘Clubs de Información’ a partir de este mes de diciembre para difundir actividades y datos de interés sobre voluntariado, agenda y ayudas",
-"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-la-juventud-renueva-los-clubs-de-informacion-partir-de-este-mes-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T09:52Z",
-"c": "Navarra"
-},
-{
 "t": "Fallece una mujer de 75 años atropellada el domingo en Barañáin",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/15/muere-mujer-76-anos-atropellada-domingo-baranain-845913-16.html",
 "f": "Diario de Navarra",
@@ -602,6 +588,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-15T08:53Z",
 "c": "Navarra"
+},
+{
+"t": "Pamplona registra hasta septiembre 2.295 accidentes de tráfico, un 9,1% menos que un año antes",
+"u": "https://www.pamplona.es/actualidad/noticias/pamplona-registra-hasta-septiembre-2295-accidentes-de-trafico-un-91-menos-que",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T08:17Z",
+"c": "Sucesos"
 },
 {
 "t": "En liquidación por cierre una tienda de antigüedades del Casco Antiguo",
@@ -641,6 +634,13 @@
 {
 "t": "El Gobierno, con sus socios, gasta 47 millones por el 18,45% de Azkoyen",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/15/gobierno-socios-gasta-47-millones-18-45-azkoyen-845862-97.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T04:00Z",
+"c": "Economía"
+},
+{
+"t": "Tengo una vivienda vacía en Pamplona, ¿me interesa venderla?",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/15/vivienda-vacia-pamplona-me-interesa-venderla-845468-101.html",
 "f": "Diario de Navarra",
 "d": "2026-12-15T04:00Z",
 "c": "Economía"
@@ -727,13 +727,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/14/el-ayuntamiento-de-pamplona-organiza-224-actividades-para-esta-navidad-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-14T11:53Z",
-"c": "Navarra"
-},
-{
-"t": "Huelga en las escuelas infantiles navarras: \"Nos sobran ganas, nos faltan medios\"",
-"u": "https://cadenaser.com/navarra/2026/12/14/huelga-en-las-escuelas-infantiles-navarras-nos-sobran-ganas-nos-faltan-medios-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-14T11:00Z",
 "c": "Navarra"
 }
 ]
