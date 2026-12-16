@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "29eade9e1244",
+   "pub": "2026-12-16T13:21Z",
+   "titulo": "Navarra refuerza vínculos comerciales con industrias chinas de tecnología",
+   "texto": "El Gobierno de Navarra ha organizado esta semana una misión institucional y empresarial en China para fortalecer relaciones con compañías del sector industrial y tecnológico. La delegación, encabezada por el consejero de Industria y de Transición Ecológica y Digital Empresarial Mikel Irujo, se ha centrado en sectores considerados clave para el futuro económico navarro: vehículos eléctricos, almacenamiento de energía, renovables y procesos de producción más sostenibles.\n\nLa agenda de trabajo, que se desarrolla entre el 12 y el 17 de diciembre, incluye visitas a varias compañías chinas. Una de ellas es Kunlun New Materials, dedicada a investigar y producir componentes químicos para baterías de ion-litio e ion-sodio, materiales fundamentales tanto para automóviles con propulsión eléctrica como para instalaciones que almacenan electricidad. La delegación ha tenido acceso a las plantas de Yichang para conocer en profundidad los procedimientos de fabricación.\n\nEl viaje también contempla encuentros con Anhui Heli, una de las grandes empresas chinas en el sector de máquinas de elevación e izado para almacenes y fábricas. Esta compañía trabaja en soluciones tecnológicas para adaptar esos equipos a sistemas de energía limpia, además de en automatización de procesos y mejora del rendimiento energético en operaciones de manufactura y distribución.\n\nLa misión incluye además reuniones con representantes del Consejo Chino para la Promoción del Comercio Internacional (CCPIT) en la provincia de Anhui. Durante estos encuentros se ha dado seguimiento al acuerdo de entendimiento firmado este año y se ha dialogado sobre cómo acercar posibles alianzas empresariales, especialmente en innovación tecnológica y descarbonización de la industria. Sodena participa mediante Invest in Navarra, su área de captación de inversión internacional.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/16/el-gobierno-de-navarra-refuerza-sus-relaciones-con-empresas-industriales-chinas-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/navarra-estrecha-lazos-con-empresas-chinas-de-energia-electrificacion-industrial-y-movilidad-electrica/"
+    }
+   ]
+  },
+  {
    "id": "13fba932321b",
    "pub": "2026-12-16T11:05Z",
    "titulo": "Etxezuria reabre como centro de formación en agricultura ecológica",
