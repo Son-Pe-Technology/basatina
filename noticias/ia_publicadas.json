@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "358e0504a519",
+   "pub": "2026-12-16T19:05Z",
+   "titulo": "Catorce bodegas cooperativas navarras buscan estrategias frente al cambio climático",
+   "texto": "Las cooperativas vinícolas de Navarra reunidas en La Unánime celebraron ayer en Muruzábal una jornada dedicada a la adaptación de los viñedos ante los efectos del cambio climático. El encuentro, que cerró un ciclo de tres eventos iniciado en Cintruénigo y continuado en Olite, abordó cómo los productores pueden mantener la calidad y la identidad de sus territorios frente a nuevos desafíos ambientales.\n\nLa gerente de UCAN, Eva Aoiz, inauguró la sesión recordando que el cambio climático dejó de ser una preocupación lejana para convertirse en un problema inmediato que las cooperativas deben resolver. Durante la jornada, especialistas como el master of Wine Pedro Ballesteros y profesionales de la Estación de Viticultura y Enología de Navarra (EVENA) analizaron fenómenos como el adelanto de las fases del cultivo y debatieron sobre qué variedades plantar o cómo gestionar los viñedos en este nuevo contexto. Los investigadores Fernando Martínez de Toda y Gonzaga Santesteban también participaron en el programa, junto con el enólogo Juan Carlos Sancha.\n\nUn panel práctico trasladó estas reflexiones al día a día de las bodegas. Enólogos y gerentes de cooperativas explicaron cómo las plantaciones antiguas y las variedades locales pueden ser una ventaja competitiva para sus socios, especialmente cuando se transmite la historia y el origen del producto. Según Viticultura Viva, la suma de esfuerzos resulta más efectiva que la adaptación individual de cada bodega.\n\nEl consejero de Desarrollo Rural del Gobierno de Navarra, José María Aierdi, cerró el acto destacando que el trabajo coordinado y la defensa del viñedo constituyen pilares para el futuro del sector. La Unánime agrupa a catorce bodegas cooperativas ubicadas en municipios como Sada, Mañeru, Cascante, Artajona y Azagra, entre otros. El proyecto, impulsado por UCAN y financiado por la administración foral, lleva por lema «Un siglo respondiendo» y subraya su trayectoria histórica protegiendo los viñedos locales.",
+   "pueblo": "Muruzábal",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/16/vina-origen-futuro-vino-protagoniza-jornada-14-bodegas-cooperativas-navarras-unidas-unanime-846090-84.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/unidad-y-el-conocimiento-compartido-para-adaptar-los-vinedos-navarros-al-cambio-climatico/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "2f7c5b6b9b20",
    "pub": "2026-12-16T17:48Z",
    "titulo": "Navarra aprueba la ley de vivienda colaborativa con tres modelos distintos",
@@ -2332,26 +2351,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/jaione-echarri-de-molino-de-urdaniz-recibe-el-premio-michelin-al-servicio-de-sala/"
     }
    ]
-  },
-  {
-   "id": "56fac0a9895b",
-   "pub": "2026-12-03T11:21Z",
-   "titulo": "Catorce conciertos corales en Navarra por el Día de Comunidad",
-   "texto": "La Federación de Coros de Navarra ha organizado hoy catorce actuaciones en distintas localidades de la Comunidad Foral coincidiendo con el Día de Navarra, la festividad de San Francisco Javier y el Día Internacional del Euskera. Los conciertos, desarrollados con apoyo de ayuntamientos y coros federados, se distribuyen por Burgui, Tafalla, Los Arcos, Cascante, Doneztebe, Cintruenigo y Pamplona. Las formaciones corales presentan repertorio musical en castellano, euskera y otros idiomas, con especial relevancia del Himno de Navarra. Según la Federación, el evento demuestra la fortaleza y capacidad colaborativa del movimiento coral navarro.",
-   "pueblo": "Navarra",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-federacion-de-coros-de-navarra-celebra-el-dia-de-navarra-con-14-conciertos-en-toda-la-comunidad-foral/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/navarra-celebra-dia-comunidad-14-conciertos-corales-mantener-tradicion-musical-20261202_3486744.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-16T11:05Z"
+ "t": "2026-12-16T19:05Z"
 }
