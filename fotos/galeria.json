@@ -51,10 +51,21 @@
    "reto": 1,
    "ok": "v1 · noviembre 2026",
    "ts": "2026-11-28T17:06:57.086Z"
+  },
+  {
+   "id": "uem5qibw18dkje6sr9du",
+   "url": "https://res.cloudinary.com/ylu8eqgl/image/upload/v1797399314/uem5qibw18dkje6sr9du.jpg",
+   "pub": "2026-12-16T06:06:41.160Z",
+   "lugar": "",
+   "alias": "Josal",
+   "desc": "",
+   "d": "2026-12-16",
+   "ok": "v1 · noviembre 2026",
+   "ts": "2026-12-16T05:35:13.660Z"
   }
  ],
  "descartadas": [
   "g2sxrvsgublbnnqfbmxp"
  ],
- "v": 1795886621910
+ "v": 1797401201160
 }
