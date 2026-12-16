@@ -1,6 +1,13 @@
 {
-"t": "2026-12-16T10:20Z",
+"t": "2026-12-16T10:50Z",
 "items": [
+{
+"t": "Bertín Osborne y Gabriela Guillén se reconcilian por Navidad: \"Va a sorprender\"",
+"u": "https://www.diariodenavarra.es/noticias/magazine/2026/12/16/bertin-osborne-gabriela-guillen-reconcilian-tres-anos-sorprender-846046-105.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T10:19Z",
+"c": "Navarra"
+},
 {
 "t": "La Navidad llega a Buñuel",
 "u": "https://cadenaser.com/navarra/2026/12/16/la-navidad-llega-a-bunuel-radio-pamplona/",
@@ -184,20 +191,6 @@
 "c": "Navarra"
 },
 {
-"t": "La planta de residuos estará en pruebas durante todo el año 2027",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/planta-residuos-estara-pruebas-ano-2027-846008-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Tres víctimas cada día en 2025",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/tres-victimas-dia-2025-846010-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Clínica Dental Mendebaldea amplía a Pamplona la experiencia de su centro de Estella",
 "u": "https://www.diariodenavarra.es/noticias/vivir/vida-sana/2026/12/16/clinica-dental-mendebaldea-amplia-pamplona-experiencia-centro-estella-845931-115.html",
 "f": "Diario de Navarra",
@@ -254,11 +247,18 @@
 "c": "Navarra"
 },
 {
-"t": "El Gobierno foral gastó el año pasado 231 millones de euros en prestaciones sin un contrato en vigor",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/gobierno-foral-gasto-ano-pasado-231-millones-euros-prestaciones-contrato-vigor-845984-15.html",
+"t": "La planta de residuos estará en pruebas durante todo el año 2027",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/planta-residuos-estara-pruebas-ano-2027-846008-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
-"c": "Economía"
+"c": "Navarra"
+},
+{
+"t": "Tres víctimas cada día en 2025",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/tres-victimas-dia-2025-846010-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Las melodías navideñas ya suenan en Tudela",
@@ -301,6 +301,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Cultura"
+},
+{
+"t": "Fotos del XXXIX Certamen de Villancicos organizado por la Orden del Volatín en Tudela",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/16/fotos-xxxix-certamen-villancicos-organizado-orden-volatin-tudela.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Navarra imprime modelos tumorales en 3D para probar fármacos contra el cáncer",
@@ -422,10 +429,10 @@
 "c": "Navarra"
 },
 {
-"t": "El Foro de la Diversidad Cultural se reúne este martes para hacer balance de las actuaciones realizadas durante el año",
-"u": "https://www.pamplona.es/actualidad/noticias/el-foro-de-la-diversidad-cultural-se-reune-este-martes-para-hacer-balance-de",
+"t": "Pamplona convierte sus escenarios en refugio frente a la censura cultural",
+"u": "https://www.pamplona.es/actualidad/noticias/pamplona-convierte-sus-escenarios-en-refugio-frente-la-censura-cultural",
 "f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T13:11Z",
+"d": "2026-12-15T13:04Z",
 "c": "Navarra"
 },
 {
@@ -548,17 +555,17 @@
 "c": "Navarra"
 },
 {
-"t": "Comptos avisa de la repercusión jurídica y económica de la mala gestión en Belate",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/camara-comptos-concluye-gestion-incoherente-obras-belate-importantes-consecuencias-juridicas-economicas-845917-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-15T10:15Z",
-"c": "Navarra"
-},
-{
 "t": "Comptos califica de \"incoherente\" la gestión de las obras de Belate",
 "u": "https://cadenaser.com/navarra/2026/12/15/comptos-califica-de-incoherente-la-gestion-de-las-obras-de-belate-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-15T10:12Z",
+"c": "Navarra"
+},
+{
+"t": "La Casa de la Juventud renueva los ‘Clubs de Información’ a partir de este mes de diciembre para difundir actividades y datos de interés sobre voluntariado, agenda y ayudas",
+"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-la-juventud-renueva-los-clubs-de-informacion-partir-de-este-mes-de",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T09:52Z",
 "c": "Navarra"
 },
 {
@@ -595,13 +602,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-15T08:53Z",
 "c": "Navarra"
-},
-{
-"t": "Pamplona registra hasta septiembre 2.295 accidentes de tráfico, un 9,1% menos que un año antes",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-registra-hasta-septiembre-2295-accidentes-de-trafico-un-91-menos-que",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T08:17Z",
-"c": "Sucesos"
 },
 {
 "t": "En liquidación por cierre una tienda de antigüedades del Casco Antiguo",
@@ -735,13 +735,6 @@
 "f": "Cadena SER",
 "d": "2026-12-14T11:00Z",
 "c": "Navarra"
-},
-{
-"t": "La San Silvestre de Tudela se renueva con una carrera inclusiva y un recorrido modificado",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/san-silvestre-tudela-renueva-carrera-inclusiva-recorrido-modificado-20261214_3493239.html",
-"f": "COPE",
-"d": "2026-12-14T10:38Z",
-"c": "Deportes"
 }
 ]
 }
