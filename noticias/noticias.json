@@ -1,6 +1,34 @@
 {
-"t": "2026-12-16T09:50Z",
+"t": "2026-12-16T10:20Z",
 "items": [
+{
+"t": "La Navidad llega a Buñuel",
+"u": "https://cadenaser.com/navarra/2026/12/16/la-navidad-llega-a-bunuel-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-16T09:57Z",
+"c": "Navarra"
+},
+{
+"t": "La Universidad de Navarra, galardonada en los premios nacionales BeActive del Consejo Superior de Deportes",
+"u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/16/universidad-navarra-galardonada-premios-nacionales-beactive-consejo-superior-deportes-846044-30.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T09:55Z",
+"c": "Navarra"
+},
+{
+"t": "La llegada de tres examinadores del carné de conducir a Navarra alivia las listas de espera",
+"u": "https://cadenaser.com/navarra/2026/12/16/la-llegada-de-tres-examinadores-del-carne-de-conducir-a-navarra-alivia-las-listas-de-espera-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-16T09:53Z",
+"c": "Navarra"
+},
+{
+"t": "La Growlería recibe la Txapela como Mejor Bar Rojillo de Navarra 2026 gracias a las hamburguesas de Moncayola y Barja",
+"u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/16/growleria-recibe-txapela-mejor-bar-rojillo-navarra-2026-gracias-hamburguesas-moncayola-barja-846043-109.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T09:51Z",
+"c": "Navarra"
+},
 {
 "t": "Casa Soto, donde Pamplona siembra el futuro de la agricultura ecológica",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/casa-soto-pamplona-siembra-futuro-agricultura-ecologica-846041-16.html",
@@ -14,6 +42,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-16T09:32Z",
 "c": "Sucesos"
+},
+{
+"t": "Las demandas de divorcios y separaciones descienden un 10,3% en el tercer trimestre en Navarra",
+"u": "https://www.europapress.es/navarra/noticia-demandas-divorcios-separaciones-descienden-103-tercer-trimestre-navarra-20261216103132.html",
+"f": "Europa Press",
+"d": "2026-12-16T09:31Z",
+"c": "Navarra"
 },
 {
 "t": "Un motorista herido en una salida de vía en Gazolaz",
@@ -205,13 +240,6 @@
 "c": "Navarra"
 },
 {
-"t": "Llega el Tourmalet del Parejas",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/16/llega-tourmalet-parejas-846006-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "La atmósfera navideña impregna ya las carreras",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/16/atmosfera-navidena-impregna-carreras-845992-51.html",
 "f": "Diario de Navarra",
@@ -219,18 +247,18 @@
 "c": "Deportes"
 },
 {
+"t": "Llega el Tourmalet del Parejas",
+"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/16/llega-tourmalet-parejas-846006-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T04:00Z",
+"c": "Navarra"
+},
+{
 "t": "El Gobierno foral gastó el año pasado 231 millones de euros en prestaciones sin un contrato en vigor",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/gobierno-foral-gasto-ano-pasado-231-millones-euros-prestaciones-contrato-vigor-845984-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
 "c": "Economía"
-},
-{
-"t": "Mariano Marín Betrán, voluntario del Teléfono de la Esperanza",
-"u": "https://www.diariodenavarra.es/contenidos/navarra/2026/12/16/mariano-marin-betran-voluntario-telefono-esperanza.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "Las melodías navideñas ya suenan en Tudela",
@@ -408,6 +436,13 @@
 "c": "Navarra"
 },
 {
+"t": "Declaraciones aprobadas en la Comisión de Asuntos Ciudadanos del martes 15 de diciembre de 2026",
+"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-asuntos-ciudadanos-del-martes-15-de-3",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-15T12:42Z",
+"c": "Navarra"
+},
+{
 "t": "La nueva planta de residuos de la Comarca de Pamplona empezará a funcionar progresivamente en 2027",
 "u": "https://cadenaser.com/navarra/2026/12/15/la-nueva-planta-de-residuos-de-la-comarca-de-pamplona-empezara-a-funcionar-progresivamente-en-2027-radio-pamplona/",
 "f": "Cadena SER",
@@ -485,13 +520,6 @@
 "c": "Navarra"
 },
 {
-"t": "Investigan una trama de estafas para regularización de extranjeros con más de 300 posibles víctimas",
-"u": "https://www.europapress.es/navarra/noticia-investigan-trama-estafas-regularizacion-extranjeros-mas-300-posibles-victimas-20261215122944.html",
-"f": "Europa Press",
-"d": "2026-12-15T11:29Z",
-"c": "Navarra"
-},
-{
 "t": "Huelga de riders estas navidades en Navarra",
 "u": "https://cadenaser.com/navarra/2026/12/15/huelga-de-riders-estas-navidades-en-navarra-radio-pamplona/",
 "f": "Cadena SER",
@@ -531,20 +559,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/15/comptos-califica-de-incoherente-la-gestion-de-las-obras-de-belate-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-15T10:12Z",
-"c": "Navarra"
-},
-{
-"t": "Comer en La Tagliatella para ayudar a reparar corazones dañados: así es el proyecto del Cima Universidad de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/vivir/vida-sana/2026/12/15/comer-tagliatella-ayudar-reparar-corazones-danados-asi-proyecto-cima-universidad-navarra-845916-115.html",
-"f": "Diario de Navarra",
-"d": "2026-12-15T10:09Z",
-"c": "Navarra"
-},
-{
-"t": "Declaraciones aprobadas en la Comisión de Presidencia del martes 15 de diciembre de 2026",
-"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-presidencia-del-martes-15-de-1",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T09:53Z",
 "c": "Navarra"
 },
 {
@@ -588,13 +602,6 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-15T08:17Z",
 "c": "Sucesos"
-},
-{
-"t": "El IPC baja 6 décimas en noviembre en Navarra y la tasa interanual se sitúa en el 3,9%",
-"u": "https://www.europapress.es/navarra/noticia-ipc-baja-decimas-noviembre-navarra-tasa-interanual-situa-39-20261215091647.html",
-"f": "Europa Press",
-"d": "2026-12-15T08:16Z",
-"c": "Navarra"
 },
 {
 "t": "En liquidación por cierre una tienda de antigüedades del Casco Antiguo",
@@ -735,13 +742,6 @@
 "f": "COPE",
 "d": "2026-12-14T10:38Z",
 "c": "Deportes"
-},
-{
-"t": "El Gobierno de Navarra publica una nueva licitación aérea para conectar directamente Pamplona y Málaga",
-"u": "https://cadenaser.com/navarra/2026/12/14/el-gobierno-de-navarra-publica-una-nueva-licitacion-aerea-para-conectar-directamente-pamplona-y-malaga-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-14T09:50Z",
-"c": "Navarra"
 }
 ]
 }
