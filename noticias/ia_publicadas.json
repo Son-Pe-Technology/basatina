@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "5ba730555168",
+   "pub": "2026-12-16T09:05Z",
+   "titulo": "Pamplona reparte 25.000 calendarios municipales 2027 desde este jueves",
+   "texto": "El Ayuntamiento de Pamplona distribuirá mañana, jueves 18 de diciembre, un total de 25.000 ejemplares del calendario municipal 2027 en trece puntos habilitados por toda la ciudad. La entrega será gratuita y cada persona podrá llevarse un máximo de dos unidades.\n\nLa distribución se realizará en dos franjas horarias: de 10 a 14 horas en todos los puntos, y de 17 a 20 horas únicamente en los civivox. Los lugares de recogida incluyen la trasera de la Casa Consistorial, el área de Cultura y la Casa de la Juventud en el centro, además de los centros comunitarios de Salesianas, Etxabakoitz, Ermitagaña y Buztingune, y los civivox de Mendillorri, Iturrama, Jus la Rocha, San Jorge, Milagrosa y Pompelo repartidos por los distintos barrios.\n\nEl calendario de 2027 tiene como protagonista el río Arga. Las imágenes de cada mes proceden de los fondos del Archivo Municipal y muestran el cauce en diferentes momentos históricos, estableciendo una conexión entre el pasado y el presente de Pamplona. La edición digital está disponible en la web municipal, donde también se pueden visualizar fotografías con comparativas del antes y después de los lugares retratados.\n\nEl Ayuntamiento informará a través de su canal de WhatsApp sobre el estado del reparto, dónde se agoten los ejemplares y de posibles incidencias. Además, los mercados municipales de Santo Domingo, Ensanche y Ermitagaña han editado 8.000 unidades adicionales que repartirán entre sus clientes a partir del viernes.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-reparte-jueves-25000-ejemplares-calendario-municipal-2027-20261216094426.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/los-25000-calendarios-municipales-se-repartiran-este-jueves-partir-de-las-10"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "d568036055de",
    "pub": "2026-12-16T06:15Z",
    "titulo": "Navarra impulsa dos proyectos de innovación: impresión 3D de tumores y expansión de Reduce",
@@ -2293,5 +2312,5 @@
    ]
   }
  ],
- "t": "2026-12-15T19:05Z"
+ "t": "2026-12-16T09:05Z"
 }
