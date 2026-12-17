@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "30d085010de3",
+   "pub": "2026-12-17T15:16Z",
+   "titulo": "La criminalidad baja un 6,2% en Pamplona en los nueve primeros meses de 2026",
+   "texto": "Pamplona registró 11.677 infracciones penales entre enero y septiembre de 2026, frente a las 12.446 del mismo período de 2025, lo que supone un descenso del 6,2% según el informe trimestral del Ministerio del Interior publicado esta semana. Los datos engloban actuaciones de Policía Nacional, Guardia Civil, Ertzaintza, Mossos d'Esquadra, Policía Foral de Navarra y Policía Municipal de Pamplona.\n\nLa criminalidad convencional cayó un 7,6%, mientras que la cibercriminalidad aumentó un 2,4%. Dentro de los delitos convencionales destaca la reducción del 25% en homicidios dolosos y asesinatos consumados, el descenso del 24% en robos con fuerza en domicilios y el 16,4% en hurtos. También bajó un 8,6% el tráfico de drogas. En sentido contrario, aumentaron los homicidios en grado de tentativa (de 7 a 15 casos) y las sustracciones de vehículos (20,4% más). En cibercriminalidad se registraron 1.844 infracciones frente a 1.801 del año anterior, con aumentos en estafas informáticas del 4,6%.\n\nPamplona es la única localidad navarra de más de 20.000 habitantes donde descendió la criminalidad en este período, según el informe que también analiza Tudela, Burlada y Valle de Egüés. A nivel nacional, la criminalidad total creció un 0,6%, situándose la tasa de delitos convencionales en 40,5 por mil habitantes en España.\n\nLa Policía Municipal de Pamplona tramitó 4.588 infracciones en estos nueve meses, el 39,37% del total, aumentando su peso en dos puntos porcentuales respecto a 2025. Este cuerpo registró bajadas notables en delitos contra la salud pública (46% menos), hurtos (12% menos) y robos con fuerza en cosas (6% menos). Sin embargo, aumentaron los hurtos en el interior de vehículos y los robos con violencia e intimidación.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-criminalidad-descendio-62-pamplona-enero-septiembre-datos-ministerio-interior-20261217132907.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-criminalidad-descendio-en-pamplona-en-los-nueve-primeros-meses-del-ano-en-un"
+    }
+   ]
+  },
+  {
    "id": "3a7a17ed261a",
    "pub": "2026-12-17T13:05Z",
    "titulo": "Ohmnia completa su compra de Azkoyen con el 59,63% de las acciones",
@@ -2346,25 +2364,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-extinguido-incendio-tractor-caparroso-heridos-20261203170148.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "947d5ba4d91c",
-   "pub": "2026-12-03T14:10Z",
-   "titulo": "La Oreja de Van Gogh aplaza concierto en Bilbao al 27 de diciembre",
-   "texto": "La banda ha reprogramado su actuación prevista para el 5 de diciembre en Bilbao. La vocalista Amaia Montero se recupera de un principio de neumonía siguiendo prescripción médica de reposo en su domicilio. El concierto tendrá lugar el 27 de diciembre a las 20:30 horas, y todas las entradas compradas para la fecha original seguirán siendo válidas sin necesidad de gestiones adicionales.",
-   "pueblo": "Bilbao",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/03/ingreso-amaia-montero-oreja-gogh-obliga-aplazar-concierto-bilbao-844646-104.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-oreja-de-van-gogh-aplaza-su-concierto-en-bilbao-al-27-de-diciembre-por-una-neumonia-de-amaia-montero/"
     }
    ],
    "auto": true
