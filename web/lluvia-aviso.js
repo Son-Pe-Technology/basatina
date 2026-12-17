@@ -25,7 +25,9 @@ window.bnSonar=function(f,btn){try{if(SND){SND.pause();const ya=SND._f===f;SND=n
   SND=new Audio('sonido-'+f+'.mp3');SND._f=f;if(btn)btn.textContent='■ Parar';
   SND.onended=()=>{if(btn)btn.textContent='▶ Probar';SND=null;};SND.play().catch(()=>{if(btn)btn.textContent='▶ Probar';toast&&toast('No se ha podido reproducir el sonido');});}catch(e){}};
 const son=(nombre,f,extra)=>`<div style="display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:6px"><div>🔊 <span>Sonido</span>: <b>${nombre}</b>${extra?` <span class="note">${extra}</span>`:''}</div><button class="btn bnSnd" onclick="bnSonar('${f}',this)">▶ Probar</button></div>`;
-const L=()=>Object.assign({on:false,prob:60,r:10,sil:[23,7],silOn:true,pos:null,radar:true,prev:true},CFG.lluvia||{});
+const L=()=>Object.assign({on:false,prob:60,r:10,sil:[23,7],silOn:true,pos:null,radar:true,prev:true,ant:30,min:1},CFG.lluvia||{});
+// ⏱️ APK 6.5 (código 45, 17 dic. 2026): el servidor de casa manda «llueve en X minutos» por push (LluviaPush.java)
+const SRV=()=>NAT()&&VER()>=45;
 
 // el pueblo más cercano, para que el aviso diga «al norte de Burlada» y no unas coordenadas
 function cercano(la,lo){let b=null,bd=1e9;try{TOWNS.forEach(t=>{const d=km(la,lo,t[1],t[2]);if(d<bd){bd=d;b=t;}});}catch(e){}return b?b[0]:'tu zona';}
@@ -41,7 +43,7 @@ function posGuardar(){const l=L();if(!l.on&&!V().on&&!tAlg())return;
 if(typeof cfgApply==='function'){const _ca=cfgApply;window.cfgApply=cfgApply=function(){_ca.apply(this,arguments);
   try{if(NAT()){const l=L();window.AndroidNet.setAlerts(JSON.stringify({on:CFG.avisos,qAma:CFG.qAma,qRoj:CFG.qRoj,subida:CFG.subida,roads:CFG.roads||[],snow:CFG.snow||[],
     finde:CFG.finde?[TOWNS[TOWN][0],TOWNS[TOWN][1],TOWNS[TOWN][2]]:null,dato:!!CFG.dato,datoH:CFG.datoH||9,sismo:CFG.sismo!==false,sismoM:+CFG.sismoM||2.5,curiosa:!!CFG.curiosa,
-    lluvia:{on:!!l.on,prob:+l.prob,r:+l.r,sil:l.silOn?l.sil:null,pos:l.pos,radar:l.radar!==false,prev:l.prev!==false},
+    lluvia:{on:!!l.on,prob:+l.prob,r:+l.r,sil:l.silOn?l.sil:null,pos:l.pos,radar:l.radar!==false,prev:l.prev!==false,ant:+l.ant||30,min:+l.min||1},
     viento:(v=>({on:!!v.on,kmh:+v.kmh,r:+v.r,sil:v.silOn?v.sil:null,pos:l.pos}))(V()),
     tiempo:Object.assign(T(),{alguno:tAlg(),pos:l.pos})}));}}catch(e){}};
   if(L().on||V().on||tAlg())cfgApply();}
@@ -50,15 +52,21 @@ if(typeof cfgApply==='function'){const _ca=cfgApply;window.cfgApply=cfgApply=fun
 const hrs=sel=>Array.from({length:24},(_,h)=>`<option value="${h}"${h===sel?' selected':''}>${String(h).padStart(2,'0')}:00</option>`).join('');
 const pTxt=p=>p==0?'cualquier lluvia':p+' % o más';
 const rTxt=r=>r==0?'solo donde estoy':r+' km a mi alrededor';
+const aTxt=a=>'hasta '+a+' minutos antes';
 if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRender=ajustesRender=function(){_aj.apply(this,arguments);
   const el=$('ajBody');if(!el)return;const l=L(),ok=NAT()&&VER()>=29;
   el.insertAdjacentHTML('beforeend',`<div class="card" id="ajLl"><b>🌧️ Aviso de lluvia</b>
-   <div class="note">Te avisa en el móvil cuando va a llover en la próxima media hora en la zona que elijas, con la intensidad, la probabilidad y a qué distancia está.</div>
+   <div class="note">${SRV()?'Te avisa en el móvil <b>cuántos minutos faltan</b> para que llueva donde estás, con la hora, la fuerza y de dónde viene, y te hace la cuenta atrás. Lo vigila el servidor de BasatiNA con el radar cada 5 minutos y te llega al momento, aunque tengas el móvil bloqueado.':'Te avisa en el móvil cuando va a llover en la próxima media hora en la zona que elijas, con la intensidad, la probabilidad y a qué distancia está.'}</div>
    ${ok?`<label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="llOn" ${l.on?'checked':''}> <span>Avisarme de la lluvia</span></label>
    <div id="llOpc" style="${l.on?'':'display:none'}">
     ${VER()>=30?`<div style="margin-top:8px"><span>Avisar con</span>:</div>
     <label style="display:flex;gap:8px;align-items:flex-start;margin-top:4px"><input type="checkbox" id="llRad" ${l.radar!==false?'checked':''} style="margin-top:4px"> <div><span>📡 Radar en directo</span><div class="note">La lluvia que ya está cayendo y se acerca</div></div></label>
     <label style="display:flex;gap:8px;align-items:flex-start;margin-top:4px"><input type="checkbox" id="llPre" ${l.prev!==false?'checked':''} style="margin-top:4px"> <div><span>🔮 Previsión</span><div class="note">La que se va a formar en la próxima media hora</div></div></label>`:''}
+    ${SRV()?`<div style="margin-top:10px"><span>Avisarme con</span>: <b id="llAv">${aTxt(l.ant)}</b>
+     <input type="range" id="llA" min="10" max="60" step="5" value="${l.ant}" style="width:100%"></div>
+    <div style="margin-top:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span>Desde</span> <select id="llM">${[[1,'cualquier lluvia'],[2,'lluvia moderada'],[3,'lluvia fuerte']].map(([v,t])=>`<option value="${v}"${v==l.min?' selected':''}>${t}</option>`).join('')}</select></div>
+    <div id="llBat"></div>
+    <div class="note" style="margin-top:10px">${'Si el servidor no respondiera, el móvil lo vigila él solo con estos ajustes:'}</div>`:''}
     <div style="margin-top:10px"><span>Probabilidad mínima</span> <span class="note">(previsión)</span>: <b id="llPv">${pTxt(l.prob)}</b>
      <input type="range" id="llP" min="0" max="100" step="5" value="${l.prob}" style="width:100%"></div>
     <div style="margin-top:6px"><span>Zona que vigilo</span>: <b id="llRv">${rTxt(l.r)}</b>
@@ -67,7 +75,7 @@ if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRend
     <div id="llSh" style="display:${l.silOn?'flex':'none'};gap:8px;align-items:center;margin-top:4px"><span>de</span> <select id="llS0">${hrs(l.sil[0])}</select> <span>a</span> <select id="llS1">${hrs(l.sil[1])}</select></div>
     <div class="note" style="margin-top:8px">📍 <span id="llPos">${l.pos?'Vigilando alrededor de '+esc(l.pos[2]):'Buscando dónde estás…'}</span>. Se actualiza cada vez que abres la app. Si no das permiso de ubicación, se usa el pueblo de El tiempo.</div>
     ${VER()>=31?son('Lluvia','lluvia')+son('Lluvia con truenos','tormenta','(si va a llover fuerte)'):''}
-    <div class="note">Android comprueba más o menos cada 15 minutos (puede retrasarlo un poco para ahorrar batería).</div>
+    ${SRV()?'':'<div class="note">Android comprueba más o menos cada 15 minutos (puede retrasarlo un poco para ahorrar batería).</div>'}
    </div>`:'<div class="note" style="margin-top:6px">📲 Llega con la app de Android 4.9 o más nueva. Actualízala desde «Buscar nueva versión de la app» o Google Play.</div>'}</div>`);
   const v=V(),okV=NAT()&&VER()>=31,kTxt=k=>'rachas de '+k+' km/h o más';
   el.insertAdjacentHTML('beforeend',`<div class="card" id="ajVi"><b>💨 Aviso de viento</b>
@@ -113,7 +121,13 @@ if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRend
     ['tiHe','tiCa','tiNi'].forEach(id=>{$(id+'On').onchange=()=>{$(id+'Opc').style.display=$(id+'On').checked?'':'none';gt();if($(id+'On').checked)posGuardar();};});
     ['tiHeT','tiHeH','tiCaT','tiCaH','tiCaU','tiNiM','tiNiH'].forEach(id=>$(id).onchange=gt);}
   if(!ok)return;
-  const g=()=>{CFG.lluvia=Object.assign(L(),{on:$('llOn').checked,prob:+$('llP').value,r:+$('llR').value,silOn:$('llS').checked,sil:[+$('llS0').value,+$('llS1').value]},$('llRad')?{radar:$('llRad').checked,prev:$('llPre').checked}:{});cfgSave();};
+  const g=()=>{CFG.lluvia=Object.assign(L(),{on:$('llOn').checked,prob:+$('llP').value,r:+$('llR').value,silOn:$('llS').checked,sil:[+$('llS0').value,+$('llS1').value]},$('llRad')?{radar:$('llRad').checked,prev:$('llPre').checked}:{},$('llA')?{ant:+$('llA').value,min:+$('llM').value}:{});cfgSave();};
+  if($('llA')){$('llA').oninput=()=>{$('llAv').textContent=aTxt(+$('llA').value);};$('llA').onchange=g;$('llM').onchange=g;}
+  // 🔋 si Android tiene la batería de BasatiNA restringida, se explica cómo quitarlo (no hace falta para el push, pero ayuda al resto de avisos)
+  const bat=()=>{const b=$('llBat');if(!b)return;let libre=true;try{libre=window.AndroidNet.bateriaLibre();}catch(e){}
+    b.innerHTML=libre?'':`<div class="note" style="margin-top:8px;padding:8px;border-radius:10px;background:rgba(255,190,0,.15)">🔋 <span>Para que ningún aviso se retrase, pon la batería de BasatiNA en «Sin restricciones»</span>: <span>Batería</span> → <b>Sin restricciones</b>. <button class="btn" id="llBatB" style="margin-top:6px">Abrir ajustes de BasatiNA</button></div>`;
+    const bb=$('llBatB');if(bb)bb.onclick=()=>{try{window.AndroidNet.abreBateria();}catch(e){}};};
+  bat();window._llBat=bat;if(!window._llBatV){window._llBatV=1;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&window._llBat)window._llBat();});}
   $('llOn').onchange=()=>{$('llOpc').style.display=$('llOn').checked?'':'none';g();if($('llOn').checked)posGuardar();};
   $('llP').oninput=()=>{$('llPv').textContent=pTxt(+$('llP').value);};$('llP').onchange=g;
   $('llR').oninput=()=>{$('llRv').textContent=rTxt(+$('llR').value);};$('llR').onchange=g;
@@ -132,6 +146,8 @@ try{const T={"Aviso de lluvia":["Euri abisua","Rain alert","Alerte pluie"],"Avis
   "Si baja de":["Hemendik behera jaisten bada","If it drops below","S’il descend sous"],"Si llega a":["Hona iristen bada","If it reaches","S’il atteint"],"Si se ve a menos de":["Ikuspena hau baino txikiagoa bada","If visibility is under","Si la visibilité est inférieure à"],
   "· avisar a las":["· abisatu ordu honetan","· alert at","· alerter à"],"Avisar también si el índice UV es muy alto (8 o más)":["Abisatu UV indizea oso altua bada ere (8 edo gehiago)","Also alert if the UV index is very high (8+)","Alerter aussi si l’indice UV est très élevé (8 ou plus)"],"Avisarme del viento":["Haizeaz abisatu","Alert me about wind","M’alerter du vent"],
   "Suena a viento.":["Haize soinua du.","Sounds like wind.","Son de vent."],"Usa tu ubicación, igual que el aviso de lluvia.":["Zure kokapena erabiltzen du, euri abisuak bezala.","Uses your location, like the rain alert.","Utilise ta position, comme l’alerte pluie."],
+  "Avisarme con":["Abisatu","Alert me","M’alerter"],"Desde":["Hemendik aurrera","From","À partir de"],
+  "Para que ningún aviso se retrase, pon la batería de BasatiNA en «Sin restricciones»":["Abisurik atzera ez dadin, jarri BasatiNAren bateria «Murrizketarik gabe»","So no alert is delayed, set BasatiNA’s battery to “Unrestricted”","Pour qu’aucune alerte ne soit retardée, mets la batterie de BasatiNA sur « Non restreinte »"],
   "Suena a lluvia; si va a llover fuerte, a lluvia con truenos.":["Euri soinua du; euri handia bada, trumoiekin.","Sounds like rain; with thunder if it will rain hard.","Son de pluie ; avec du tonnerre s’il va pleuvoir fort."]};
   Object.entries(T).forEach(([k,[eu,en,fr]])=>{I18N.eu[k]=eu;I18N.en[k]=en;I18N.fr[k]=fr;});}catch(e){}
 })();

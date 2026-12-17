@@ -1,0 +1,501 @@
+#!/usr/bin/env python3
+"""
+🌧️⏱️ «LLUEVE EN X MINUTOS» — vigilante de lluvia del servidor de casa (mini PC HP), 17 dic. 2026.
+
+POR QUÉ EXISTE: hasta ahora el aviso de lluvia lo calculaba cada móvil con una tarea en segundo plano cada ~15 min.
+Android (y sobre todo Samsung) retrasa o duerme esas tareas cuando el móvil está quieto o con la pantalla apagada,
+y el aviso llegaba tarde o solo al abrir la app. Ahora lo calcula ESTE programa, en el servidor, y lo manda como
+aviso push de prioridad alta (Firebase), que despierta el móvil aunque esté en reposo.
+
+QUÉ HACE (lo lanza lluvia-llega.timer cada 5 minutos):
+ 1. Baja los 3 últimos fotogramas del radar de RainViewer (cada 10 min; 3 × 3 teselas de nivel 7 alrededor de
+    Navarra, unos 690 km de lado). Los guarda descodificados en /datos/radar/rainviewer para no pedirlos dos veces.
+ 2. Calcula HACIA DÓNDE Y A QUÉ VELOCIDAD se mueve la lluvia: compara el fotograma de ahora con el de hace 20 min
+    y busca el desplazamiento que mejor los hace coincidir, en 9 zonas (así una tormenta del sur y un frente del
+    oeste pueden ir distinto). Es la misma idea que usan Rain Alarm o Meteoalarm: «extrapolar el radar».
+ 3. Mueve la lluvia de ahora hacia delante, de 5 en 5 minutos, hasta 90 minutos, y mira en cada CELDA de
+    0,1° × 0,1° (unos 8 × 11 km; 15 filas × 20 columnas de 41,9 N a 43,4 N y de 2,6 W a 0,6 W) a qué hora llega
+    la lluvia y con qué fuerza.
+ 4. Manda un aviso push al TEMA de esa celda («lluvia_<fila>_<columna>»). Cada móvil está apuntado solo al tema
+    de su celda: Firebase entrega el aviso y nosotros no sabemos quién es ni dónde está ninguno.
+    El aviso lleva la HORA DE LLEGADA (no «en 14 min»): así el móvil cuenta los minutos que faltan aunque el aviso
+    le llegue un poco tarde, y corrige unos minutos según en qué parte de la celda esté.
+ 5. Deja un resumen en /datos/radar/publico/lluvia_llega.json («rutas_casa»/radar/lluvia_llega.json): lo leen la
+    app (para no repetir el aviso con su tarea antigua) y la pantalla de Inicio.
+
+CUÁNDO AVISA (por celda), sin repetir:
+  · «llega»: la lluvia va a llegar en 60 minutos o menos. Se vuelve a mandar (para que el móvil actualice la cuenta
+    atrás) al pasar de 60 → 45 → 30 → 20 → 10 → 5 minutos, si la hora cambia más de 10 minutos o si va a llover
+    más fuerte. Cada móvil decide si suena según sus ajustes (con cuánta antelación, desde qué intensidad, horas de
+    silencio): solo suena una vez; lo demás actualiza el mismo aviso en silencio.
+  · «empieza»: ha empezado a llover sin que el radar lo viera venir (nubes que se forman encima).
+  · «masfuerte»: ya llueve y en la próxima media hora va a llover fuerte (10 mm/h o más).
+  · «fin»: la lluvia que se esperaba se ha deshecho → el móvil quita el aviso sin hacer ruido.
+  Después de llover, la celda no vuelve a avisar hasta que lleve 30 minutos sin lluvia ni lluvia a la vista.
+
+NECESITA (una sola vez, ver raspberry/radar/LEEME-lluvia.md):
+  · /etc/basatina/firebase-sa.json: la clave de la cuenta de servicio de Firebase (la misma que el secreto
+    FIREBASE_SA de GitHub). Permisos 640, dueño root, grupo basatina. Nunca va en el repositorio.
+  · Pillow y python3-jwt (ya están: los usan lluvia_caida.py y kapildui.py).
+
+PROBAR:
+  python3 lluvia_llega.py --sin-enviar            calcula y enseña lo que mandaría, sin mandar nada
+  python3 lluvia_llega.py --prueba 42.82 -1.53 14  manda un aviso de PRUEBA a la celda de ese punto: «llega en 14 min»
+
+Radar: RainViewer (uso gratuito citando la fuente; límite 100 peticiones por minuto: aquí ~9 cada 10 minutos).
+"""
+import argparse, concurrent.futures, datetime, glob, io, json, math, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+from PIL import Image, ImageChops, ImageStat
+
+# ---------------------------------------------------------------- ajustes
+Z = 7                                  # nivel de las teselas (RainViewer gratis no da más)
+TX, TY = (62, 63, 64), (46, 47, 48)    # 3 × 3 teselas: Navarra cae en la del medio (63, 47)
+OX, OY = TX[0] * 256, TY[0] * 256      # esquina del mosaico en píxeles del mundo
+RED = 2                                # el mosaico se reduce a la mitad (máximo de cada 2 × 2): ~1,8 km por punto
+W = H = 3 * 256 // RED                 # 384 × 384
+LAT0, LON0, PASO, FILAS, COLS = 41.9, -2.6, 0.1, 15, 20   # celdas (igual que PushService.lluviaTema en Java)
+UMBRAL = 18                            # dBZ: unos 0,5 mm/h, lluvia de verdad (por debajo suele ser llovizna o ruido)
+UMBRAL_EMPIEZA = 21                    # para «empieza» un poco más, así no salta por cuatro gotas
+PASOS, MIN_PASO = 18, 5                # previsión: 18 pasos de 5 minutos = 90 minutos
+AVISA_MIN = 60                         # se avisa cuando faltan 60 minutos o menos
+CUBOS = (5, 10, 20, 30, 45, 60)        # se actualiza el aviso al cruzar cada uno de estos minutos
+RADIO = 2                              # alrededor del centro de la celda: ± 2 puntos ≈ ± 3,6 km
+SECA_MIN = 30                          # minutos sin lluvia para dar por acabado un episodio
+
+DATOS = "/datos/radar"
+CACHE = os.path.join(DATOS, "rainviewer")
+PUBLICO = os.path.join(DATOS, "publico", "lluvia_llega.json")
+REGISTRO = os.path.join(DATOS, "registro.log")
+ESTADO = os.path.expanduser("~/radar/lluvia_llega_estado.json")
+TOKEN = os.path.expanduser("~/radar/.fcm_token.json")
+SA = "/etc/basatina/firebase-sa.json"
+PROYECTO = "basatina-9a8b5"
+UA = {"User-Agent": "BasatiNA-lluvia/1.0 (+https://basatina.es)"}
+
+# Colores «Universal Blue» de RainViewer → dBZ (los mismos que RiverJob.java)
+RV_LLUVIA = [(15, 0x88ddee), (16, 0x6cd1eb), (17, 0x51c5e8), (18, 0x36bae5), (19, 0x1baee2), (20, 0x00a3e0), (21, 0x009ad5),
+             (22, 0x0091ca), (23, 0x0088bf), (24, 0x007fb4), (25, 0x0077aa), (26, 0x0070a3), (27, 0x00699c), (28, 0x006295),
+             (29, 0x005b8e), (30, 0x005588), (31, 0x005180), (32, 0x004e78), (33, 0x004a70), (34, 0x004768), (35, 0xffee00),
+             (36, 0xffe000), (37, 0xffd200), (38, 0xffc500), (39, 0xffb700), (40, 0xffaa00), (41, 0xff9f00), (42, 0xff9500),
+             (43, 0xff8b00), (44, 0xff8100), (45, 0xff4400), (46, 0xf23600), (47, 0xe62800), (48, 0xd91b00), (49, 0xcd0d00),
+             (50, 0xc10000), (51, 0xa80000), (52, 0x8f0000), (53, 0x760000), (54, 0x5d0000), (55, 0xffaaff), (58, 0xff8bff),
+             (61, 0xff6cff), (64, 0xff4eff), (65, 0xffffff)]
+RV_NIEVE = [(10, 0xbfffff), (15, 0x9fdfff), (20, 0x7fbfff), (25, 0x5f9fff), (30, 0x4f8fff), (35, 0x3f7fff), (40, 0x2f6fff),
+            (45, 0x1f5fff), (50, 0x0f4fff), (55, 0x003fff), (65, 0x001fff), (75, 0x0000ff)]
+_COLOR = {}
+
+
+def apunta(texto):
+    linea = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S") + "  lluvia_llega: " + texto
+    print(linea)
+    try:
+        with open(REGISTRO, "a", encoding="utf-8") as f:
+            f.write(linea + "\n")
+    except OSError:
+        pass
+
+
+def pide(url, intentos=3, datos=None, cabeceras=None):
+    for n in range(intentos):
+        try:
+            req = urllib.request.Request(url, data=datos, headers=dict(UA, **(cabeceras or {})))
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and n < intentos - 1:
+                time.sleep(5 * (n + 1)); continue
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            if n < intentos - 1:
+                time.sleep(5 * (n + 1)); continue
+            raise
+
+
+# ---------------------------------------------------------------- radar → dBZ
+def dbz(r, g, b, a):
+    """(dBZ, 1 si es nieve) del color de un píxel, o (0, 0) si no hay nada."""
+    if a < 200:
+        return (0, 0)
+    k = (r << 16) | (g << 8) | b
+    v = _COLOR.get(k)
+    if v is None:
+        best, bd, sn = 0, 1 << 30, 0
+        for nieve, tabla in ((0, RV_LLUVIA), (1, RV_NIEVE)):
+            for d, c in tabla:
+                dd = (r - (c >> 16)) ** 2 + (g - ((c >> 8) & 255)) ** 2 + (b - (c & 255)) ** 2
+                if dd < bd:
+                    best, bd, sn = d, dd, nieve
+        v = (best, sn) if bd <= 2500 else (0, 0)
+        _COLOR[k] = v
+    return v
+
+
+def tesela_a_dbz(png):
+    """PNG de RainViewer → (imagen L con los dBZ, imagen L con 255 donde es nieve)."""
+    im = Image.open(io.BytesIO(png)).convert("RGBA")
+    datos = im.getdata()
+    z = bytearray(len(datos)); n = bytearray(len(datos))
+    for i, (r, g, b, a) in enumerate(datos):
+        if a >= 200:
+            d, s = dbz(r, g, b, a)
+            z[i] = d
+            if s:
+                n[i] = 255
+    return Image.frombytes("L", im.size, bytes(z)), Image.frombytes("L", im.size, bytes(n))
+
+
+def mosaico(host, path, t):
+    """Fotograma entero (384 × 384, ~1,8 km por punto), de la caché o bajándolo. Devuelve (dBZ, nieve)."""
+    fz, fn = os.path.join(CACHE, "%d_z.png" % t), os.path.join(CACHE, "%d_n.png" % t)
+    if os.path.exists(fz) and os.path.exists(fn):
+        return Image.open(fz).convert("L"), Image.open(fn).convert("L")
+    gz, gn = Image.new("L", (768, 768)), Image.new("L", (768, 768))
+    for i, x in enumerate(TX):
+        for j, y in enumerate(TY):
+            z, n = tesela_a_dbz(pide("%s%s/256/%d/%d/%d/2/0_1.png" % (host, path, Z, x, y)))
+            gz.paste(z.resize((256, 256)), (i * 256, j * 256)); gn.paste(n.resize((256, 256)), (i * 256, j * 256))
+            time.sleep(0.3)
+    # reducir a la mitad quedándose con el valor más alto de cada 2 × 2 (no se pierde un chubasco pequeño)
+    gz = _max_reduce(gz)
+    gn = _max_reduce(gn)
+    os.makedirs(CACHE, exist_ok=True)
+    gz.save(fz + ".tmp", "PNG"); os.replace(fz + ".tmp", fz)
+    gn.save(fn + ".tmp", "PNG"); os.replace(fn + ".tmp", fn)
+    return gz, gn
+
+
+def _max_reduce(im):
+    from PIL import ImageFilter
+    return im.filter(ImageFilter.MaxFilter(3)).resize((W, H), Image.NEAREST)
+
+
+def limpia_cache():
+    for f in glob.glob(os.path.join(CACHE, "*.png")):
+        try:
+            if time.time() - os.path.getmtime(f) > 3 * 3600:
+                os.remove(f)
+        except OSError:
+            pass
+
+
+# ---------------------------------------------------------------- geometría
+def a_punto(lat, lon):
+    """(x, y) en el mosaico reducido."""
+    n = 256 * 2 ** Z
+    s = math.sin(math.radians(lat))
+    x = (lon + 180) / 360 * n
+    y = (0.5 - math.log((1 + s) / (1 - s)) / (4 * math.pi)) * n
+    return (x - OX) / RED, (y - OY) / RED
+
+
+def km_por_punto(lat):
+    return 156543.03 / 2 ** Z * math.cos(math.radians(lat)) / 1000 * RED   # ≈ 1,8 km en Navarra
+
+
+def celda_de(lat, lon):
+    i, j = int((lat - LAT0) // PASO), int((lon - LON0) // PASO)
+    return (i, j) if 0 <= i < FILAS and 0 <= j < COLS else None
+
+
+def centro(i, j):
+    return LAT0 + (i + 0.5) * PASO, LON0 + (j + 0.5) * PASO
+
+
+# ---------------------------------------------------------------- movimiento de la lluvia
+def _lluvia(im):
+    return im.point(lambda v: 255 if v >= UMBRAL else 0)
+
+
+def vector(a, b, caja, R):
+    """Desplazamiento (dx, dy) en puntos que mejor lleva la lluvia de «a» (antes) a «b» (ahora) dentro de «caja».
+    Devuelve (dx, dy, fiable). Busca primero de 2 en 2 y luego afina."""
+    x0, y0, x1, y1 = caja
+    bc = b.crop(caja)
+    frac = ImageStat.Stat(_lluvia(bc)).mean[0] / 255
+    fa = ImageStat.Stat(_lluvia(a.crop(caja))).mean[0] / 255
+    if frac < 0.004 or fa < 0.004:          # casi no llueve aquí: no se puede saber hacia dónde va
+        return 0.0, 0.0, False
+
+    def err(dx, dy):
+        ac = a.crop((x0 - dx, y0 - dy, x1 - dx, y1 - dy))
+        return ImageStat.Stat(ImageChops.difference(ac, bc)).sum2[0]
+
+    cache = {}
+    def e(dx, dy):
+        if (dx, dy) not in cache:
+            cache[(dx, dy)] = err(dx, dy)
+        return cache[(dx, dy)]
+
+    best = min(((dx, dy) for dx in range(-R, R + 1, 2) for dy in range(-R, R + 1, 2)), key=lambda p: e(*p))
+    best = min(((best[0] + i, best[1] + j) for i in (-1, 0, 1) for j in (-1, 0, 1)
+                if abs(best[0] + i) <= R and abs(best[1] + j) <= R), key=lambda p: e(*p))
+    bx, by = best
+    # que el mejor desplazamiento mejore de verdad al «no moverse» (si no, la lluvia está quieta o cambia de forma)
+    fiable = e(bx, by) < 0.9 * e(0, 0) or (bx, by) == (0, 0)
+
+    def parabola(m, c, p):       # afinar a menos de un punto
+        d = m - 2 * c + p
+        return 0.0 if d <= 0 else max(-0.5, min(0.5, (m - p) / (2 * d)))
+    fx = parabola(e(bx - 1, by), e(bx, by), e(bx + 1, by)) if abs(bx) < R else 0.0
+    fy = parabola(e(bx, by - 1), e(bx, by), e(bx, by + 1)) if abs(by) < R else 0.0
+    return bx + fx, by + fy, fiable
+
+
+def campo(a, b, minutos):
+    """Velocidad de la lluvia (puntos por minuto) en 3 × 3 zonas + la general. Devuelve una función v(x, y)."""
+    R = max(4, min(24, int(round(110 / 60 * minutos / km_por_punto(42.6)))))   # hasta ~110 km/h
+    gen = vector(a, b, (40, 40, W - 40, H - 40), R)
+    if not gen[2]:
+        gen = (0.0, 0.0, False)
+    paso = (W - 80) // 3
+    zonas = {}
+    for i in range(3):
+        for j in range(3):
+            caja = (40 + i * paso, 40 + j * paso, 40 + (i + 1) * paso, 40 + (j + 1) * paso)
+            dx, dy, ok = vector(a, b, caja, R)
+            # una zona que no sale fiable, o que va muy distinta a la general sin motivo, usa la general
+            if not ok or (gen[2] and math.hypot(dx - gen[0], dy - gen[1]) > R * 0.6):
+                dx, dy = gen[0], gen[1]
+            zonas[(i, j)] = (dx / minutos, dy / minutos)
+    centros = [40 + (k + 0.5) * paso for k in range(3)]
+
+    def v(x, y):     # interpolación entre los centros de las zonas
+        fx = min(max((x - centros[0]) / paso, 0), 2 - 1e-9); fy = min(max((y - centros[0]) / paso, 0), 2 - 1e-9)
+        i, j, tx, ty = int(fx), int(fy), fx - int(fx), fy - int(fy)
+        r = []
+        for k in (0, 1):
+            a00, a10, a01, a11 = zonas[(i, j)][k], zonas[(i + 1, j)][k], zonas[(i, j + 1)][k], zonas[(i + 1, j + 1)][k]
+            r.append((a00 * (1 - tx) + a10 * tx) * (1 - ty) + (a01 * (1 - tx) + a11 * tx) * ty)
+        return r[0], r[1]
+    return v, (gen[0] / minutos, gen[1] / minutos), gen[2]
+
+
+# ---------------------------------------------------------------- previsión por celdas
+def mmh(d):
+    return (10 ** (d / 10) / 200) ** (1 / 1.6) if d > 0 else 0.0
+
+
+def nivel(d):
+    m = mmh(d)
+    return 0 if d < UMBRAL else 1 if m < 2 else 2 if m < 10 else 3 if m < 30 else 4
+
+
+def prevision(z, n, v):
+    """Para cada celda: lista de (dBZ máx., nieve) en los pasos 0..PASOS, moviendo la lluvia de ahora."""
+    zb, nb = z.tobytes(), n.tobytes()
+
+    def muestra(x, y, r):
+        xi, yi, m, s = int(round(x)), int(round(y)), 0, 0
+        for yy in range(yi - r, yi + r + 1):
+            if 0 <= yy < H:
+                fila = yy * W
+                for xx in range(xi - r, xi + r + 1):
+                    if 0 <= xx < W:
+                        d = zb[fila + xx]
+                        if d > m:
+                            m, s = d, nb[fila + xx]
+        return m, s
+
+    res = {}
+    for i in range(FILAS):
+        for j in range(COLS):
+            la, lo = centro(i, j)
+            x, y = a_punto(la, lo)
+            serie = []
+            for k in range(PASOS + 1):
+                t = k * MIN_PASO
+                # de dónde viene la lluvia que estará aquí dentro de t minutos (dos vueltas para seguir la curva)
+                vx, vy = v(x, y)
+                sx, sy = x - vx * t, y - vy * t
+                vx, vy = v((x + sx) / 2, (y + sy) / 2)
+                serie.append(muestra(x - vx * t, y - vy * t, RADIO))
+            res[(i, j)] = serie
+    return res
+
+
+# ---------------------------------------------------------------- avisos push (Firebase)
+def token_fcm():
+    try:
+        t = json.load(open(TOKEN))
+        if t["exp"] > time.time() + 120:
+            return t["token"]
+    except Exception:
+        pass
+    import jwt   # python3-jwt
+    sa = json.load(open(SA))
+    ahora = int(time.time())
+    firma = jwt.encode({"iss": sa["client_email"], "scope": "https://www.googleapis.com/auth/firebase.messaging",
+                        "aud": sa["token_uri"], "iat": ahora, "exp": ahora + 3600}, sa["private_key"], algorithm="RS256")
+    r = json.loads(pide(sa["token_uri"], datos=urllib.parse.urlencode(
+        {"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer", "assertion": firma}).encode(),
+        cabeceras={"Content-Type": "application/x-www-form-urlencoded"}))
+    fd = os.open(TOKEN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        json.dump({"token": r["access_token"], "exp": ahora + int(r.get("expires_in", 3600))}, f)
+    return r["access_token"]
+
+
+def envia(tok, tema, datos, alta=True, ttl=1800):
+    msg = {"message": {"topic": tema, "data": {k: str(v) for k, v in datos.items()},
+                       "android": {"priority": "high" if alta else "normal", "ttl": "%ds" % ttl}}}
+    try:
+        pide("https://fcm.googleapis.com/v1/projects/%s/messages:send" % PROYECTO, intentos=2,
+             datos=json.dumps(msg).encode(), cabeceras={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+        return True
+    except Exception as e:
+        apunta("no se pudo mandar a %s: %s" % (tema, e))
+        return False
+
+
+def rumbo_de(vx, vy):
+    """De dónde VIENE la lluvia (0 = norte … 7 = noroeste), con la velocidad en puntos/min del mosaico (y hacia abajo)."""
+    ang = (math.degrees(math.atan2(-vx, vy)) + 360) % 360    # al revés del movimiento; norte = −y
+    return int(round(ang / 45)) % 8
+
+
+def cubo(eta):
+    for c in CUBOS:
+        if eta <= c:
+            return c
+    return 999
+
+
+# ---------------------------------------------------------------- vuelta principal
+def vuelta(sin_enviar=False):
+    if not os.path.isdir(DATOS):
+        apunta("no está montado /datos"); return 1
+    j = json.loads(pide("https://api.rainviewer.com/public/weather-maps.json"))
+    host, past = j["host"], j["radar"]["past"]
+    if len(past) < 2:
+        apunta("RainViewer sin fotogramas"); return 1
+    ahora = time.time()
+    f1 = past[-1]
+    f0 = past[-3] if len(past) >= 3 else past[-2]
+    edad = (ahora - f1["time"]) / 60
+    z1, n1 = mosaico(host, f1["path"], f1["time"])
+    z0, _ = mosaico(host, f0["path"], f0["time"])
+    limpia_cache()
+    v, vg, ok = campo(z0, z1, (f1["time"] - f0["time"]) / 60)
+    kp = km_por_punto(42.6)
+    kmh = math.hypot(*vg) * kp * 60
+    serie = prevision(z1, n1, v)
+
+    try:
+        estado = json.load(open(ESTADO))
+        primera = False
+    except Exception:
+        estado, primera = {}, True
+    viejo = edad > 30           # RainViewer va con retraso: no se avisa con datos viejos
+    envios, celdas = [], {}
+    for (i, jj), s in serie.items():
+        clave = "%d_%d" % (i, jj)
+        st = estado.get(clave, {"f": "seco"})
+        la, lo = centro(i, jj)
+        x, y = a_punto(la, lo)
+        vx, vy = v(x, y)
+        vel = math.hypot(vx, vy) * kp            # km por minuto
+        base = {"tema": "lluvia", "c": clave, "la": "%.2f" % la, "lo": "%.2f" % lo,
+                "ve": "%.3f" % (vx * kp), "vn": "%.3f" % (-vy * kp), "rb": rumbo_de(vx, vy),
+                "kmh": int(round(vel * 60)), "fr": int(f1["time"])}
+        llueve = s[0][0] >= UMBRAL
+        llega = next((k for k in range(1, PASOS + 1) if s[k][0] >= UMBRAL), None)
+        if llueve:
+            celdas[clave] = [0, nivel(s[0][0]), 1 if s[0][1] else 0]
+        elif llega is not None:
+            ll = f1["time"] + llega * MIN_PASO * 60
+            celdas[clave] = [int(ll), max(nivel(d) for d, _ in s[llega:llega + 4]), 1 if s[llega][1] else 0]
+
+        if llueve:
+            nv = max(nivel(d) for d, _ in s[0:7])            # lo más fuerte de la próxima media hora
+            if st["f"] == "seco" and not primera and not viejo and s[0][0] >= UMBRAL_EMPIEZA:
+                envios.append(("lluvia_" + clave, dict(base, tipo="empieza", ll=int(ahora), n=nivel(s[0][0]),
+                                                      nv=1 if s[0][1] else 0, mmh="%.1f" % mmh(s[0][0])), True, 1200))
+                st["n"] = nivel(s[0][0])
+            elif nv >= 3 and nv > st.get("n", 0) and not viejo and not primera:
+                kf = next(k for k in range(0, 7) if nivel(s[k][0]) >= nv)
+                envios.append(("lluvia_" + clave, dict(base, tipo="masfuerte", ll=int(max(ahora, f1["time"] + kf * 300)),
+                                                      n=nv, nv=1 if s[kf][1] else 0, mmh="%.1f" % mmh(s[kf][0])), True, 1800))
+                st["n"] = nv
+            if primera or st["f"] == "seco":
+                st["n"] = max(st.get("n", 0), nv if primera else nivel(s[0][0]))
+            st.update(f="lloviendo", seca=None)
+        elif llega is not None and (f1["time"] + llega * 300 - ahora) / 60 <= AVISA_MIN:
+            ll = int(f1["time"] + llega * MIN_PASO * 60)
+            eta = (ll - ahora) / 60
+            nv = max(nivel(d) for d, _ in s[llega:llega + 4])
+            nieve = 1 if s[llega][1] else 0
+            if st["f"] == "lloviendo":
+                st["seca"] = None            # chubascos seguidos: es el mismo episodio, no se vuelve a avisar
+            elif not viejo and (st["f"] == "seco" or cubo(eta) < st.get("b", 999) or abs(ll - st.get("ll", 0)) > 600
+                                or nv > st.get("n", 0)):
+                envios.append(("lluvia_" + clave, dict(base, tipo="llega", ll=ll, n=nv, nv=nieve,
+                                                      mmh="%.1f" % mmh(max(d for d, _ in s[llega:llega + 4]))),
+                               True, int(max(300, min(3600, eta * 60 + 900)))))
+                st.update(f="aviso", b=cubo(eta), ll=ll, n=max(nv, st.get("n", 0)) if st["f"] == "aviso" else nv, falla=0)
+        elif llega is not None and st["f"] == "aviso":
+            pass                             # se ha alejado un poco (más de 60 min): se espera, sin dar el aviso por acabado
+        else:
+            if st["f"] == "aviso":
+                st["falla"] = st.get("falla", 0) + 1
+                if st["falla"] >= 2 and ahora < st.get("ll", 0) + 600:
+                    envios.append(("lluvia_" + clave, dict(base, tipo="fin"), False, 900))
+                if st["falla"] >= 2:
+                    st = {"f": "seco"}
+            elif st["f"] == "lloviendo":
+                st["seca"] = st.get("seca") or ahora
+                if ahora - st["seca"] >= SECA_MIN * 60:
+                    st = {"f": "seco"}
+        estado[clave] = st
+
+    resumen = {"gen": int(ahora), "fr": int(f1["time"]), "edad": round(edad, 1),
+               "v": [round(vg[0] * kp, 3), round(-vg[1] * kp, 3)], "kmh": round(kmh), "fiable": bool(ok),
+               "celda": {"lat0": LAT0, "lon0": LON0, "paso": PASO, "filas": FILAS, "cols": COLS},
+               "c": celdas, "fuente": "RainViewer · previsión BasatiNA"}
+    os.makedirs(os.path.dirname(PUBLICO), exist_ok=True)
+    with open(PUBLICO + ".tmp", "w") as f:
+        json.dump(resumen, f, separators=(",", ":"))
+    os.replace(PUBLICO + ".tmp", PUBLICO)
+
+    mandados = 0
+    if envios and not sin_enviar:
+        tok = token_fcm()
+        with concurrent.futures.ThreadPoolExecutor(8) as ex:
+            mandados = sum(ex.map(lambda e: envia(tok, e[0], e[1], e[2], e[3]), envios))
+    if sin_enviar:
+        for tema, d, _, _ in envios:
+            print("  (no se manda)", tema, d["tipo"], "llega:", datetime.datetime.fromtimestamp(int(d.get("ll", ahora))).strftime("%H:%M"),
+                  "nivel", d.get("n", "-"))
+    os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
+    with open(ESTADO + ".tmp", "w") as f:
+        json.dump(estado, f, separators=(",", ":"))
+    os.replace(ESTADO + ".tmp", ESTADO)
+    if envios or len(celdas):
+        apunta("radar de hace %.0f min · se mueve a %.0f km/h%s · celdas con lluvia o a la vista: %d · avisos: %d/%d"
+               % (edad, kmh, "" if ok else " (poco fiable)", len(celdas), mandados, len(envios)))
+    return 0
+
+
+def prueba(lat, lon, minutos):
+    c = celda_de(lat, lon)
+    if not c:
+        print("Ese punto queda fuera de la zona vigilada (41,9–43,4 N y 2,6–0,6 W)."); return 1
+    la, lo = centro(*c)
+    ll = int(time.time() + minutos * 60)
+    d = {"tema": "lluvia", "tipo": "llega", "c": "%d_%d" % c, "la": "%.2f" % la, "lo": "%.2f" % lo, "ve": "0.6",
+         "vn": "0.1", "rb": 6, "kmh": 37, "fr": int(time.time()), "ll": ll, "n": 2, "nv": 0, "mmh": "4.0", "prueba": 1}
+    ok = envia(token_fcm(), "lluvia_%d_%d" % c, d, True, 900)
+    print("Aviso de prueba a la celda %d_%d: %s" % (c[0], c[1], "mandado" if ok else "NO se ha podido mandar"))
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser(description="Vigilante de lluvia de BasatiNA")
+    a.add_argument("--sin-enviar", action="store_true", help="calcula y enseña los avisos, sin mandarlos")
+    a.add_argument("--prueba", nargs=3, type=float, metavar=("LAT", "LON", "MIN"), help="aviso de prueba a una celda")
+    o = a.parse_args()
+    try:
+        sys.exit(prueba(*o.prueba) if o.prueba else vuelta(o.sin_enviar))
+    except Exception as e:
+        apunta("error %s: %s" % (type(e).__name__, e))
+        sys.exit(1)

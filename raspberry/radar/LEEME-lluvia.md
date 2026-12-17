@@ -1,0 +1,39 @@
+# ⏱️ Vigilante de lluvia «llueve en X minutos» (17 dic. 2026)
+
+## Qué es
+`lluvia_llega.py` corre en el mini PC HP cada 5 minutos (`lluvia-llega.timer`). Mira el radar de RainViewer,
+calcula hacia dónde y a qué velocidad se mueve la lluvia y manda un **aviso push de prioridad alta** a cada celda
+de Navarra (0,1° × 0,1°, temas `lluvia_<fila>_<columna>`) a la que va a llegar en 60 minutos o menos, con la hora
+de llegada. La app (APK 6.5 / código 45, `LluviaPush.java`) lo enseña con **cuenta atrás en directo**.
+
+Por qué así: la tarea de cada 15 minutos del móvil (`RiverJob.checkLluvia`) la duermen Android y Samsung cuando el
+móvil está en reposo, y el aviso llegaba tarde o solo al abrir la app. El push de prioridad alta despierta el móvil.
+La tarea antigua sigue de reserva: solo trabaja si `lluvia_llega.json` tiene más de 20 minutos (servidor caído).
+
+## Instalar en el HP (una sola vez)
+1. Programa y servicio:
+   ```
+   sudo -u basatina curl -fsSL -o /home/basatina/radar/lluvia_llega.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia_llega.py
+   sudo curl -fsSL -o /etc/systemd/system/lluvia-llega.service https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia-llega.service
+   sudo curl -fsSL -o /etc/systemd/system/lluvia-llega.timer https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia-llega.timer
+   sudo install -d -o basatina -g basatina /datos/radar/rainviewer
+   ```
+2. Clave de Firebase (Consola de Firebase → ⚙️ Configuración del proyecto → Cuentas de servicio → Generar nueva
+   clave privada). Copiarla al HP y dejarla en `/etc/basatina/firebase-sa.json`:
+   ```
+   sudo install -m 640 -o root -g basatina /tmp/firebase-sa.json /etc/basatina/firebase-sa.json
+   rm /tmp/firebase-sa.json
+   ```
+3. Probar sin mandar nada y arrancar:
+   ```
+   sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py --sin-enviar
+   sudo systemctl daemon-reload
+   sudo systemctl enable --now lluvia-llega.timer
+   ```
+4. Aviso de prueba a una celda (con la APK 6.5 y el aviso de lluvia activado):
+   `sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py --prueba 42.82 -1.64 14`
+
+## Dónde mirar
+- Registro: `/datos/radar/registro.log` (líneas «lluvia_llega:»).
+- Resumen público: `<rutas_casa>/radar/lluvia_llega.json` (lo lee el Inicio: tarjeta `web/lluvia-llega.js`).
+- Estado de cada celda (para no repetir avisos): `/home/basatina/radar/lluvia_llega_estado.json`.

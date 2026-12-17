@@ -473,6 +473,7 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void setAlerts(final String json) {
             getSharedPreferences("rio", MODE_PRIVATE).edit().putString("alerts", json).apply();
+            new Thread(() -> LluviaPush.aplicar(MainActivity.this)).start();   // 🌧️⏱️ tema de la celda (17 dic. 2026)
             try {
                 JSONObject jj = new JSONObject(json);
                 JSONObject ll = jj.optJSONObject("lluvia"), vv = jj.optJSONObject("viento"), ti = jj.optJSONObject("tiempo");
@@ -492,6 +493,28 @@ public class MainActivity extends Activity {
             if (k == null || k.length() > 40 || (v != null && v.length() > 200000)) return;
             getSharedPreferences("web_copia", MODE_PRIVATE).edit().putString(k, v == null ? "" : v).apply();
         }
+        /** 🔋 17 dic. 2026: ¿tiene BasatiNA la batería «sin restricciones»? (si no, Android puede retrasar los avisos) */
+        @JavascriptInterface
+        public boolean bateriaLibre() {
+            try {
+                android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+                return pm.isIgnoringBatteryOptimizations(getPackageName());
+            } catch (Exception e) { return true; }
+        }
+        /** Abre la ficha de BasatiNA en los Ajustes de Android (Batería → Sin restricciones). No pide ningún permiso especial. */
+        @JavascriptInterface
+        public void abreBateria() {
+            runOnUiThread(() -> {
+                try {
+                    startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                            android.net.Uri.parse("package:" + getPackageName())).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                } catch (Exception ignored) {}
+            });
+        }
+        /** ¿Está el móvil apuntado al aviso de lluvia del servidor? Devuelve el tema («lluvia_8_9») o "". */
+        @JavascriptInterface
+        public String lluviaTema() { return getSharedPreferences("rio", MODE_PRIVATE).getString("llTema", ""); }
+
         /** ¿Deja Android a BasatiNA mandar notificaciones? (en Android 13+ hace falta el permiso) */
         @JavascriptInterface
         public boolean notifOk() {

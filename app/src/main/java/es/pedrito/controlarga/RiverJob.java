@@ -67,6 +67,7 @@ public class RiverJob extends JobService {
             try { checkDato(this); } catch (Exception ignored) {}
             try { checkSismo(this); } catch (Exception ignored) {}
             try { checkCuriosa(this); } catch (Exception ignored) {}
+            try { LluviaPush.aplicar(this); } catch (Exception ignored) {}
             try { checkLluvia(this); } catch (Exception ignored) {}
             try { checkViento(this); } catch (Exception ignored) {}
             try { checkTiempo(this); } catch (Exception ignored) {}
@@ -611,6 +612,9 @@ public class RiverJob extends JobService {
         org.json.JSONArray pos = l.optJSONArray("pos");
         if (pos == null || pos.length() < 2) return;
         double la0 = pos.optDouble(0), lo0 = pos.optDouble(1);
+        // 🌧️⏱️ 17 dic. 2026: si el servidor de casa está vigilando la lluvia (aviso push con los minutos que faltan),
+        // esta tarea no hace nada, para no avisar dos veces. Solo trabaja si el servidor no responde o se ha quedado atrás.
+        if (servidorVigila(c, la0, lo0)) return;
         String sitio = pos.optString(2, "tu zona");
         int prob = l.optInt("prob", 60), r = Math.max(0, Math.min(50, l.optInt("r", 10)));
         SharedPreferences sp = c.getSharedPreferences("rio", MODE_PRIVATE);
@@ -676,6 +680,18 @@ public class RiverJob extends JobService {
             notifySonido(c, CH_TORMENTA, "Aviso de lluvia fuerte", "Lluvia fuerte o muy fuerte en la zona que eliges (suena a tormenta)", tit, txt, 600, es.pedrito.controlarga.R.raw.tormenta);
         else
             notifySonido(c, CH_LLUVIA_S, "Aviso de lluvia", "Cuando va a llover en la zona que eliges (suena a lluvia)", tit, txt, 600, es.pedrito.controlarga.R.raw.lluvia);
+    }
+
+    /** ¿El servidor de casa está mandando los avisos de lluvia de esta zona? (lluvia_llega.json de hace menos de 20 min) */
+    static boolean servidorVigila(Context c, double la, double lo) {
+        try {
+            if (!LluviaPush.apuntado(c) || LluviaPush.tema(la, lo) == null) return false;
+            String base = c.getSharedPreferences("web_copia", MODE_PRIVATE).getString("rutas_casa", "").trim().replaceAll("/+$", "");
+            if (!base.startsWith("https://")) return false;
+            JSONObject j = new JSONObject(get(base + "/radar/lluvia_llega.json"));
+            long t = System.currentTimeMillis() / 1000;
+            return t - j.optLong("gen", 0) < 20 * 60 && j.optDouble("edad", 99) < 35;
+        } catch (Exception e) { return false; }
     }
 
     /* Radar de RainViewer (gratis citando la fuente; se actualiza cada 10 minutos). Se pide una tesela de 256 px a
