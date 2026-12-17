@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BasatiNA</title>
+<!-- 17 dic. 2026 (Pedro): BasatiNA instalable en iPhone (y en cualquier navegador) como icono en la pantalla de inicio -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BasatiNA">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff">
 <style>
 :root{--bg:#0d151d;--panel:#16212c;--line:#283848;--txt:#e9f1f7;--mut:#93a4b5;--acc:#29c6f2;--acc2:#ff8a3d;--acc3:#2f7de1;--warn:#ffb020;--bad:#ff4d4d;--ok:#3ccf7a}
 *{box-sizing:border-box}
@@ -1504,10 +1513,16 @@ if(!APP){
  };
  window.__WEB=true;
  // versión web: franja arriba, bajo «BasatiNA», para descargar la app en el móvil (se puede cerrar hasta la próxima visita)
- document.addEventListener('DOMContentLoaded',()=>{try{if(sessionStorage.getItem('webDlOff'))return;}catch(e){}
+ // 17 dic. 2026 (Pedro): si ya se ha abierto desde el icono de la pantalla de inicio (iPhone u otro), no se enseña la franja
+ const UAw=navigator.userAgent||'',IOSw=/iPhone|iPad|iPod/i.test(UAw)||(/Macintosh/.test(UAw)&&navigator.maxTouchPoints>1);
+ const INSTALADA=(()=>{try{return navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;}catch(e){return false;}})();
+ window.__IOS=IOSw;window.__INSTALADA=INSTALADA;
+ document.addEventListener('DOMContentLoaded',()=>{if(INSTALADA)return;try{if(sessionStorage.getItem('webDlOff'))return;}catch(e){}
   const d=document.createElement('div');d.id='webDl';
   d.style.cssText='display:flex;gap:10px;align-items:center;margin:8px 12px 0;padding:9px 10px 9px 12px;background:#fff;border:1px solid #d9e6d3;border-radius:14px;box-shadow:0 2px 8px rgba(29,45,35,.06);font-size:13.5px;color:#1d2d23';
-  d.innerHTML='<span style="font-size:22px">📲</span><div style="flex:1;line-height:1.3"><b>BasatiNA en tu móvil</b><br><span style="color:#5c6b61">Gratis para Android, con los ríos al minuto y avisos.</span></div><button id="webDlB" style="background:linear-gradient(150deg,#79b866,#3D7031);color:#fff;border:0;border-radius:10px;padding:8px 12px;font-weight:700;font-size:13.5px">Descargar</button><button id="webDlX" aria-label="Cerrar" style="background:none;border:0;color:#8a978e;font-size:18px;padding:2px 4px">✕</button>';
+  d.innerHTML=IOSw
+   ?'<img src="icono-180.png" alt="" style="width:34px;height:34px;border-radius:8px;border:1px solid #e3ebe0;flex:none"><div style="flex:1;line-height:1.3"><b>BasatiNA en tu iPhone</b><br><span style="color:#5c6b61">Ponla en la pantalla de inicio, como una app.</span></div><button id="webDlB" style="background:linear-gradient(150deg,#79b866,#3D7031);color:#fff;border:0;border-radius:10px;padding:8px 12px;font-weight:700;font-size:13.5px">Añadir</button><button id="webDlX" aria-label="Cerrar" style="background:none;border:0;color:#8a978e;font-size:18px;padding:2px 4px">✕</button>'
+   :'<span style="font-size:22px">📲</span><div style="flex:1;line-height:1.3"><b>BasatiNA en tu móvil</b><br><span style="color:#5c6b61">Gratis para Android, con los ríos al minuto y avisos.</span></div><button id="webDlB" style="background:linear-gradient(150deg,#79b866,#3D7031);color:#fff;border:0;border-radius:10px;padding:8px 12px;font-weight:700;font-size:13.5px">Descargar</button><button id="webDlX" aria-label="Cerrar" style="background:none;border:0;color:#8a978e;font-size:18px;padding:2px 4px">✕</button>';
   d.querySelector('#webDlB').onclick=()=>{if(typeof window.nvDescargar==='function')window.nvDescargar();};
   d.querySelector('#webDlX').onclick=()=>{d.remove();try{sessionStorage.setItem('webDlOff','1')}catch(e){}};
   const h=document.querySelector('header');if(h&&h.parentNode)h.parentNode.insertBefore(d,h.nextSibling);else document.body.prepend(d);});
