@@ -1,6 +1,48 @@
 {
-"t": "2026-12-17T10:50Z",
+"t": "2026-12-17T11:20Z",
 "items": [
+{
+"t": "Osasuna se despide de la Copa ante un Primera Rfef",
+"u": "https://cadenaser.com/navarra/2026/12/16/osasuna-se-despide-de-la-copa-ante-un-primera-rfef-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-17T11:13Z",
+"c": "Deportes"
+},
+{
+"t": "Detenidos 3 menores por golpear en Carlos III a otro de 15 años, que perdió varios dientes, sólo por \"quedarse mirando\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/detenidos-3-menores-golpear-carlos-iii-15-anos-perdio-dientes-quedarse-mirando-846209-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T11:07Z",
+"c": "Sucesos"
+},
+{
+"t": "Gvtarra vuelve a ser el patrocinador principal de Xota veinte años después",
+"u": "https://cadenaser.com/navarra/2026/12/17/gvtarra-vuelve-a-ser-el-patrocinador-principal-de-xota-veinte-anos-despues-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-17T11:04Z",
+"c": "Navarra"
+},
+{
+"t": "Cáritas ha destinado en 2026 más de 1,5 millones de euros en ayudas directas a vivienda, el 51,6% del total",
+"u": "https://www.europapress.es/navarra/noticia-caritas-destinado-2026-mas-15-millones-euros-ayudas-directas-vivienda-516-total-20261217115817.html",
+"f": "Europa Press",
+"d": "2026-12-17T10:58Z",
+"c": "Economía"
+},
+{
+"t": "La renovación de Aimar Iraurgui, nueva noticia positiva del día para el Xota",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol-sala/2026/12/17/renovacion-aimar-iraurgui-nueva-noticia-positiva-dia-xota-846203-41.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T10:55Z",
+"c": "Navarra"
+},
+{
+"t": "La Policía Foral incorpora de manera gradual las pistolas táser a su armamento reglamentario",
+"u": "https://cadenaser.com/navarra/2026/12/17/la-policia-foral-incorpora-de-manera-gradual-las-pistolas-taser-a-su-armamento-reglamentario-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-17T10:55Z",
+"c": "Sucesos"
+},
 {
 "t": "El 51,6% de las ayudas económicas de Cáritas en Navarra se destina a vivienda",
 "u": "https://cadenaser.com/navarra/2026/12/17/el-516-de-las-ayudas-economicas-de-caritas-en-navarra-se-destina-a-vivienda-radio-pamplona/",
@@ -30,13 +72,6 @@
 "c": "Navarra"
 },
 {
-"t": "Navarra avanza para convertirse en el centro europeo de I+D de Hithium, referente del almacenamiento energético",
-"u": "https://cadenaser.com/navarra/2026/12/17/navarra-avanza-para-convertirse-en-el-centro-europeo-de-id-de-hithium-referente-del-almacenamiento-energetico-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-17T10:21Z",
-"c": "Navarra"
-},
-{
 "t": "Herida una mujer de 51 años al ser atropellada por un coche en Tudela",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/17/herida-mujer-51-anos-atropellada-coche-tudela-846196-22.html",
 "f": "Diario de Navarra",
@@ -62,6 +97,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/17-medicos-clinica-universidad-navarra-reputados-espana-15-especialidades-merco-salud-846195-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-17T10:04Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra avanza para convertirse en el centro europeo de I+D de Hithium, referente del almacenamiento energético",
+"u": "https://www.europapress.es/navarra/noticia-navarra-avanza-convertirse-centro-europeo-id-hithium-referente-almacenamiento-energetico-20261217110330.html",
+"f": "Europa Press",
+"d": "2026-12-17T10:03Z",
 "c": "Navarra"
 },
 {
@@ -147,6 +189,13 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-17T09:19Z",
 "c": "Navarra"
+},
+{
+"t": "El Orfeón Pamplonés protagonizará este viernes el tradicional pregón navideño, que dará inicio a las fiestas en la ciudad",
+"u": "https://www.pamplona.es/actualidad/noticias/el-orfeon-pamplones-protagonizara-este-viernes-el-tradicional-pregon-navideno",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-17T09:18Z",
+"c": "Cultura"
 },
 {
 "t": "Una muerte detiene 'La Partida' en Tudela y destapa los secretos que todos ocultan",
@@ -247,20 +296,6 @@
 "c": "Navarra"
 },
 {
-"t": "El ciberataque a Redsys llega a Navarra con el bloqueo preventivo de tarjetas potencialmente comprometidas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/ciberataque-redsys-llega-navarra-bloqueo-preventivo-tarjetas-potencialmente-comprometidas-846108-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Un desastre que no se daba desde hace 25 años",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/desastre-no-daba-25-anos-846156-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Salesianos conmemora sus 100 años de vinculación con Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/salesianos-conmemora-100-anos-vinculacion-navarra-846142-16.html",
 "f": "Diario de Navarra",
@@ -268,29 +303,8 @@
 "c": "Navarra"
 },
 {
-"t": "El altavoz de una sociedad civil que \"dé un paso al frente\" por el futuro de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/altavoz-sociedad-civil-paso-frente-futuro-navarra-846125-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos del acto de Marca Navarra 2026",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2026/12/17/fotos-acto-marca-navarra-2026.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Alfonso Bañón, presidente del Grupo La Información: \"Fiscalizar al poder no es atacar a las instituciones, sino la base de una democracia sana y nuestro deber\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/alfonso-banon-presidente-grupo-informacion-fiscalizar-no-atacar-instituciones-base-democracia-sana-nuestro-deber-846138-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Miguel Ángel Riezu, director de Diario de Navarra: \"Necesitamos una Navarra emprendedora, con ganas de sudar la camiseta y que no se esconda a la hora de afrontar los retos\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/miguel-angel-riezu-director-diario-navarra-necesitamos-navarra-emprendedora-ganas-sudar-camiseta-no-esconda-hora-afrontar-retos-846145-15.html",
+"t": "Un desastre que no se daba desde hace 25 años",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/desastre-no-daba-25-anos-846156-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-17T04:00Z",
 "c": "Navarra"
@@ -387,25 +401,39 @@
 "c": "Navarra"
 },
 {
+"t": "El altavoz de una sociedad civil que \"dé un paso al frente\" por el futuro de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/altavoz-sociedad-civil-paso-frente-futuro-navarra-846125-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos del acto de Marca Navarra 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2026/12/17/fotos-acto-marca-navarra-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Alfonso Bañón, presidente del Grupo La Información: \"Fiscalizar al poder no es atacar a las instituciones, sino la base de una democracia sana y nuestro deber\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/alfonso-banon-presidente-grupo-informacion-fiscalizar-no-atacar-instituciones-base-democracia-sana-nuestro-deber-846138-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Miguel Ángel Riezu, director de Diario de Navarra: \"Necesitamos una Navarra emprendedora, con ganas de sudar la camiseta y que no se esconda a la hora de afrontar los retos\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/miguel-angel-riezu-director-diario-navarra-necesitamos-navarra-emprendedora-ganas-sudar-camiseta-no-esconda-hora-afrontar-retos-846145-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Navarra"
+},
+{
 "t": "La guipuzcoana Vicuña Logistics adquiere las instalaciones de Sunsundegui por 4,48 millones",
 "u": "https://navarracapital.es/la-guipuzcoana-vicuna-logistics-adquiere-las-instalaciones-de-sunsundegui-por-448-millones/",
 "f": "Navarra Capital",
 "d": "2026-12-16T23:10Z",
 "c": "Economía"
-},
-{
-"t": "El Rayo Majadahonda elimina a Osasuna; Real Sociedad, Valencia y Deportivo remontan para avanzar a octavos",
-"u": "https://www.cope.es/programas/tiempo-de-juego/cronica/minuto-minuto-dieciseisavos-final-copa-rey-16-20261216_3495260.html",
-"f": "COPE",
-"d": "2026-12-16T23:06Z",
-"c": "Deportes"
-},
-{
-"t": "Osasuna se despide de la Copa ante un Primera Rfef",
-"u": "https://cadenaser.com/navarra/2026/12/16/osasuna-se-despide-de-la-copa-ante-un-primera-rfef-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-16T23:04Z",
-"c": "Deportes"
 },
 {
 "t": "Vergüencita",
@@ -527,13 +555,6 @@
 "c": "Navarra"
 },
 {
-"t": "Llega a Navarra una iniciativa que busca mejorar la atención a mujeres con adicciones que sufren violencia de género",
-"u": "https://www.europapress.es/navarra/noticia-llega-navarra-iniciativa-busca-mejorar-atencion-mujeres-adicciones-sufren-violencia-genero-20261216130015.html",
-"f": "Europa Press",
-"d": "2026-12-16T12:00Z",
-"c": "Navarra"
-},
-{
 "t": "La Brigada Asistencial de la Policía Foral quiere llegar a toda Navarra: “Cada minuto es vital”",
 "u": "https://cadenaser.com/navarra/2026/12/16/la-brigada-asistencial-de-la-policia-foral-quiere-llegar-a-toda-navarra-cada-minuto-es-vital-radio-pamplona/",
 "f": "Cadena SER",
@@ -625,13 +646,6 @@
 "c": "Navarra"
 },
 {
-"t": "Pena, penita, pena",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/16/pena-penita-pena.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T06:19Z",
-"c": "Navarra"
-},
-{
 "t": "Martiko presenta «Martiko a la Carta», su nueva gama de platos de 5ª gama elaborados con pato",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/16/martiko-presenta-martiko-carta-nueva-gama-platos-5a-gama-elaborados-pato-845775-15.html",
 "f": "Diario de Navarra",
@@ -695,13 +709,6 @@
 "c": "Navarra"
 },
 {
-"t": "Declaraciones aprobadas en la Comisión de Asuntos Ciudadanos del martes 15 de diciembre de 2026",
-"u": "https://www.pamplona.es/actualidad/noticias/declaraciones-aprobadas-en-la-comision-de-asuntos-ciudadanos-del-martes-15-de-3",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-15T12:42Z",
-"c": "Navarra"
-},
-{
 "t": "La nueva planta de residuos de la Comarca de Pamplona empezará a funcionar progresivamente en 2027",
 "u": "https://cadenaser.com/navarra/2026/12/15/la-nueva-planta-de-residuos-de-la-comarca-de-pamplona-empezara-a-funcionar-progresivamente-en-2027-radio-pamplona/",
 "f": "Cadena SER",
@@ -755,13 +762,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/15/huelga-de-riders-estas-navidades-en-navarra-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-15T11:25Z",
-"c": "Navarra"
-},
-{
-"t": "Así operaba la trama que clonaba la voz y el rostro de un abogado con IA para engañar a inmigrantes: más de 300 posibles afectados",
-"u": "https://www.cope.es/emisoras/navarra/noticias/asi-operaba-trama-clonaba-voz-rostro-abogado-ia-enganar-inmigrantes-300-posibles-afectados-20261215_3494026.html",
-"f": "COPE",
-"d": "2026-12-15T11:13Z",
 "c": "Navarra"
 }
 ]
