@@ -84,6 +84,7 @@ RV_LLUVIA = [(15, 0x88ddee), (16, 0x6cd1eb), (17, 0x51c5e8), (18, 0x36bae5), (19
 RV_NIEVE = [(10, 0xbfffff), (15, 0x9fdfff), (20, 0x7fbfff), (25, 0x5f9fff), (30, 0x4f8fff), (35, 0x3f7fff), (40, 0x2f6fff),
             (45, 0x1f5fff), (50, 0x0f4fff), (55, 0x003fff), (65, 0x001fff), (75, 0x0000ff)]
 _COLOR = {}
+DIAG = []          # detalle del cálculo del movimiento (se enseña con --diagnostico)
 
 
 def apunta(texto):
@@ -134,11 +135,11 @@ def dbz(r, g, b, a):
 def tesela_a_dbz(png):
     """PNG de RainViewer → (imagen L con los dBZ, imagen L con 255 donde es nieve)."""
     im = Image.open(io.BytesIO(png)).convert("RGBA")
-    datos = im.getdata()
-    z = bytearray(len(datos)); n = bytearray(len(datos))
-    for i, (r, g, b, a) in enumerate(datos):
-        if a >= 200:
-            d, s = dbz(r, g, b, a)
+    px = im.tobytes()                       # r, g, b, a, r, g, b, a… (getdata desaparece en Pillow 14)
+    z = bytearray(len(px) // 4); n = bytearray(len(px) // 4)
+    for i in range(len(z)):
+        if px[4 * i + 3] >= 200:
+            d, s = dbz(px[4 * i], px[4 * i + 1], px[4 * i + 2], 255)
             z[i] = d
             if s:
                 n[i] = 255
@@ -231,8 +232,12 @@ def vector(a, b, caja, R):
     best = min(((best[0] + i, best[1] + j) for i in (-1, 0, 1) for j in (-1, 0, 1)
                 if abs(best[0] + i) <= R and abs(best[1] + j) <= R), key=lambda p: e(*p))
     bx, by = best
-    # que el mejor desplazamiento mejore de verdad al «no moverse» (si no, la lluvia está quieta o cambia de forma)
-    fiable = e(bx, by) < 0.9 * e(0, 0) or (bx, by) == (0, 0)
+    # que el mejor desplazamiento mejore de verdad al «no moverse» (si no, la lluvia está quieta o cambia de forma).
+    # Con lluvia extensa (un frente que lo cubre todo) la mejora es pequeña aunque se mueva: basta con un 3 %.
+    mejora = 1 - e(bx, by) / max(1, e(0, 0))
+    fiable = mejora >= 0.03 or (bx, by) == (0, 0)
+    DIAG.append("  zona %s: %+d,%+d puntos · lluvia %.0f %% · mejora %.1f %% · %s"
+                % (caja, bx, by, frac * 100, mejora * 100, "fiable" if fiable else "NO fiable"))
 
     def parabola(m, c, p):       # afinar a menos de un punto
         d = m - 2 * c + p
@@ -249,11 +254,19 @@ def campo(a, b, minutos):
     if not gen[2]:
         gen = (0.0, 0.0, False)
     paso = (W - 80) // 3
-    zonas = {}
+    zonas, crudas = {}, {}
     for i in range(3):
         for j in range(3):
             caja = (40 + i * paso, 40 + j * paso, 40 + (i + 1) * paso, 40 + (j + 1) * paso)
-            dx, dy, ok = vector(a, b, caja, R)
+            crudas[(i, j)] = vector(a, b, caja, R)
+    if not gen[2]:
+        # la general no sale clara: se usa la media de las zonas que sí lo están (así un frente grande no se queda «quieto»)
+        buenas = [c for c in crudas.values() if c[2] and (c[0] or c[1])]
+        if buenas:
+            gen = (sum(c[0] for c in buenas) / len(buenas), sum(c[1] for c in buenas) / len(buenas), True)
+    for i in range(3):
+        for j in range(3):
+            dx, dy, ok = crudas[(i, j)]
             # una zona que no sale fiable, o que va muy distinta a la general sin motivo, usa la general
             if not ok or (gen[2] and math.hypot(dx - gen[0], dy - gen[1]) > R * 0.6):
                 dx, dy = gen[0], gen[1]
@@ -492,10 +505,17 @@ def prueba(lat, lon, minutos):
 if __name__ == "__main__":
     a = argparse.ArgumentParser(description="Vigilante de lluvia de BasatiNA")
     a.add_argument("--sin-enviar", action="store_true", help="calcula y enseña los avisos, sin mandarlos")
+    a.add_argument("--diagnostico", action="store_true", help="como --sin-enviar, y enseña el movimiento de cada zona")
     a.add_argument("--prueba", nargs=3, type=float, metavar=("LAT", "LON", "MIN"), help="aviso de prueba a una celda")
     o = a.parse_args()
     try:
-        sys.exit(prueba(*o.prueba) if o.prueba else vuelta(o.sin_enviar))
+        if o.prueba:
+            sys.exit(prueba(*o.prueba))
+        r = vuelta(o.sin_enviar or o.diagnostico)
+        if o.diagnostico:
+            print("Movimiento por zonas (la primera línea es la general; + es hacia el este / hacia el sur):")
+            print("\n".join(DIAG))
+        sys.exit(r)
     except Exception as e:
         apunta("error %s: %s" % (type(e).__name__, e))
         sys.exit(1)
