@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "3a7a17ed261a",
+   "pub": "2026-12-17T13:05Z",
+   "titulo": "Ohmnia completa su compra de Azkoyen con el 59,63% de las acciones",
+   "texto": "La operación de adquisición de Grupo Azkoyen por parte de Ohmnia ha concluido este jueves tras confirmarlo la CNMV. El consorcio vasco ha alcanzado una participación del 59,63% del capital social, cifra que supera el umbral mínimo del 50,01% necesario para ejecutar la compra. Ohmnia ha desembolsado 145,8 millones de euros para hacerse con 14.580.541 títulos a razón de 10 euros cada uno.\n\nNavarra conservará presencia en el accionariado a través del Instituto Navarro de Inversiones (INI) y la sociedad Cenit, que en conjunto poseen el 18,45% de la compañía y tendrán derecho a un consejero en el órgano de administración. La operación fue liderada por Clerbil (vehículo del empresario José Antonio Jainaga), Carmen Lequerica Holding y el Instituto Vasco de Finanzas, sumándose después la Fundación BBK e Indar Kartera, brazo inversor de Kutxabank.\n\nOhmnia, grupo especializado en tecnologías electrónicas y transformación de metales, ha anunciado que Azkoyen pasará a integrar su cartera de diecisiete empresas dedicadas al sector electromecánico. La compañía vasca trabaja para constructores de equipos originales en ámbitos como sanidad, energías renovables, defensa, sistemas de control y ferrocarril. Azkoyen registró ingresos de más de 211 millones de euros en 2025 y un beneficio neto de 17,5 millones.\n\nSegún Ohmnia, la operación permitirá \"obtener sinergias muy importantes\" al combinar productos y bases de clientes. La compañía ha reafirmado su intención de mantener los centros productivos y sus diferentes líneas de negocio. Asimismo, se ha confirmado una fusión inversa entre ambas entidades antes del 31 de diciembre de 2027, tras la cual el grupo resultante continuará cotizado en Bolsa. No obstante, Ohmnia ha anunciado planes de trasladar la sede del holding a Bizkaia, decisión que ha generado rechazo en el Ejecutivo foral navarro.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/17/sale-adelante-la-opa-sobre-azkoyen-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-opa-vasca-sobre-azkoyen-se-consuma-ohmnia-se-hace-con-el-5963-de-las-acciones/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/17/grupo-liderado-jainaga-gobierno-vasco-59-63-azkoyen-846226-97.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-opa-azkoyen-obtiene-resultado-positivo-alcanzar-aceptacion-5963-acciones-20261217131029.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "a426f23329c6",
    "pub": "2026-12-17T11:05Z",
    "titulo": "Hithium abre centro europeo de I+D de baterías en Navarra",
@@ -2341,26 +2368,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "fa00692c2fe4",
-   "pub": "2026-12-03T14:10Z",
-   "titulo": "Cuatro nuevos Soletes de Navidad de Guía Repsol en Navarra",
-   "texto": "Guía Repsol ha reconocido cuatro establecimientos navarros con sus Soletes de Navidad 2026, una pegatina amarilla que destaca locales de hostelería por su buena relación calidad-precio y ambiente festivo. Los premiados son Arkupe en Elizondo, y en Pamplona Café Niza, Chuleteros Lezkairu y Haziaberri. Con estos nuevos reconocimientos, Navarra alcanza ya 104 Soletes. La presentación tuvo lugar hoy en Badajoz, dentro de una selección nacional de 280 locales repartidos por toda España.",
-   "pueblo": "Pamplona, Elizondo",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/03/cafe-historico-asador-dos-clasicos-locales-nuevos-soletes-guia-repsol-navarra-844634-15.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/cuatro-nuevos-soletes-de-navidad-en-navarra-tres-en-pamplona-iruna-y-uno-en-elizondo/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-17T11:05Z"
+ "t": "2026-12-17T13:05Z"
 }
