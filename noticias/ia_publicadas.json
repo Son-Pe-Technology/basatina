@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "a426f23329c6",
+   "pub": "2026-12-17T11:05Z",
+   "titulo": "Hithium abre centro europeo de I+D de baterías en Navarra",
+   "texto": "Hithium Energy Storage ha avanzado en sus planes para establecer un centro de investigación y desarrollo en Navarra, según confirmó este jueves el Gobierno foral. El consejero de Industria, Mikel Irujo, se reunió recientemente en Xiamen con Jeff Wu, máximo ejecutivo de la compañía, para impulsar la iniciativa. En la reunión participaron también representantes de Sodena, el organismo navarro de captación de inversiones.\n\nEl futuro centro se especializará en baterías y tecnologías de almacenamiento energético. Constituye un proyecto diferenciado pero vinculado a la planta de fabricación que Hithium tiene previsto construir en Navarra, probablemente en las antiguas instalaciones de BSH Esquíroz. De momento, aún no está definida la ubicación de ambas sedes.\n\nEl Gobierno navarro ha mantenido diferentes encuentros con Hithium en los últimos meses para perfilar la estructura del centro, sus líneas de trabajo y posibles colaboraciones con instituciones científicas navarras, entre ellas el Centro Nacional de Energías Renovables (CENER). La compañía, que emplea alrededor de 13.000 personas, ha planteado investigar nuevas generaciones de baterías, materiales innovadores, sistemas de almacenamiento de largo plazo, eficiencia de las celdas y soluciones avanzadas para integrar el almacenamiento en las redes eléctricas.\n\nDesde el Ejecutivo foral destacan que esta iniciativa refuerza su estrategia de impulsar la competitividad a través de la innovación y la transición energética y digital. El Gobierno considera que atraer proyectos tecnológicos internacionales conectados con las capacidades científicas e industriales navarras puede generar nuevas oportunidades de empleo y desarrollo económico.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/17/hithium-estudia-instalar-navarra-centro-europeo-i-d-baterias-846200-84.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/17/navarra-avanza-para-convertirse-en-el-centro-europeo-de-id-de-hithium-referente-del-almacenamiento-energetico-radio-pamplona/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/hithium-ya-trabaja-para-abrir-su-centro-europeo-de-id-en-navarra/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "358e0504a519",
    "pub": "2026-12-16T19:05Z",
    "titulo": "Catorce bodegas cooperativas navarras buscan estrategias frente al cambio climático",
@@ -2337,21 +2360,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "31f7304cd84d",
-   "pub": "2026-12-03T11:54Z",
-   "titulo": "Jaione Echarri gana el Premio Michelin al Servicio de Sala",
-   "texto": "La jefa de sala del restaurante Molino de Urdániz ha recibido este galardón de la Guía Michelin por su trayectoria profesional, basada en el conocimiento de la propuesta gastronómica, la sensibilidad y la hospitalidad. El reconocimiento también valida la filosofía del establecimiento, ubicado en el valle de Esteribar junto a Urdániz, donde la sala y la cocina trabajan juntas para ofrecer una experiencia coherente y cuidada. Echarri entiende el servicio como una mezcla de cercanía y elegancia, anticipándose a las necesidades de los comensales sin resultar invasiva. Para ella, el objetivo es que los visitantes recuerden no solo la comida, sino cómo se sintieron durante su visita.",
-   "pueblo": "Urdániz",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/jaione-echarri-de-molino-de-urdaniz-recibe-el-premio-michelin-al-servicio-de-sala/"
-    }
-   ]
   }
  ],
- "t": "2026-12-16T19:05Z"
+ "t": "2026-12-17T11:05Z"
 }
