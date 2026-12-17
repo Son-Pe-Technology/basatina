@@ -34,10 +34,11 @@ function cercano(la,lo){let b=null,bd=1e9;try{TOWNS.forEach(t=>{const d=km(la,lo
 function posGuardar(){const l=L();if(!l.on&&!V().on&&!tAlg())return;
   const pueblo=()=>{try{const t=TOWNS[TOWN];if(!l.pos){l.pos=[t[1],t[2],t[0]];CFG.lluvia=l;cfgSave();}}catch(e){}};
   if(!navigator.geolocation){pueblo();return;}
-  navigator.geolocation.getCurrentPosition(p=>{const la=+p.coords.latitude.toFixed(4),lo=+p.coords.longitude.toFixed(4),o=l.pos;
+  navigator.geolocation.getCurrentPosition(p=>{if(p.coords.accuracy>5000)return;   // 17 dic. 2026: una posición muy imprecisa no cambia la zona del aviso
+      const la=+p.coords.latitude.toFixed(4),lo=+p.coords.longitude.toFixed(4),o=l.pos;
       if(o&&Math.abs(o[0]-la)<0.005&&Math.abs(o[1]-lo)<0.005)return;   // casi en el mismo sitio: no hace falta guardar
       l.pos=[la,lo,cercano(la,lo)];CFG.lluvia=l;cfgSave();},
-    pueblo,{enableHighAccuracy:false,timeout:15000,maximumAge:10*60e3});}
+    pueblo,{enableHighAccuracy:false,timeout:15000,maximumAge:2*60e3});}
 
 // manda a Android la lista completa (la misma que curiosas.js) + lluvia
 if(typeof cfgApply==='function'){const _ca=cfgApply;window.cfgApply=cfgApply=function(){_ca.apply(this,arguments);
