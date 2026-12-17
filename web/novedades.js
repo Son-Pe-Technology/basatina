@@ -605,17 +605,27 @@ window.NOVEDADES={anLoad,saCalc,naScan,RZ,rzDraw,rzRios};
    El enlace se lee de version.json (apkUrl); si un día está en Google Play, se cambia ahí.
    ===================================================================== */
 (function(){if(typeof APP!=='undefined'&&APP)return;
-  const UA=navigator.userAgent||'',AND=/Android/i.test(UA),IOS=/iPhone|iPad|iPod/i.test(UA);
+  const UA=navigator.userAgent||'',AND=/Android/i.test(UA),IOS=/iPhone|iPad|iPod/i.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
+  /* 17 dic. 2026 (Pedro): en iPhone/iPad, los pasos para poner BasatiNA en la pantalla de inicio (Apple no deja hacerlo con un botón) */
+  const INST=(()=>{try{return navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;}catch(e){return false;}})();
+  const SAFARI=IOS&&!/CriOS|FxiOS|EdgiOS|Instagram|FBAN|FBAV|GSA\//.test(UA);
+  const icoCompartir='<svg viewBox="0 0 24 24" width="20" height="20" style="vertical-align:-4px" fill="none" stroke="#1d7cf2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+  const icoMas='<svg viewBox="0 0 24 24" width="20" height="20" style="vertical-align:-4px" fill="none" stroke="#1d2d23" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
+  function iosPasos(){
+    if(INST)return `<b style="font-size:17px">✅ Ya tienes BasatiNA en tu iPhone</b><div class="note" style="margin-top:8px">La estás usando desde el icono de la pantalla de inicio. Se actualiza sola.</div><div class="row" style="margin-top:10px"><button class="btn" data-x="1">Cerrar</button></div>`;
+    return `<div style="display:flex;gap:10px;align-items:center"><img src="icono-180.png" alt="" style="width:48px;height:48px;border-radius:11px;border:1px solid #e3ebe0"><div><b style="font-size:17px">BasatiNA en tu iPhone</b><div class="note">Gratis, sin anuncios y sin pasar por la App Store.</div></div></div>`
+     +(SAFARI?'':`<div class="note" style="margin-top:10px;padding:8px 10px;background:#fff6e0;border-radius:10px;color:#6b4e00">Si estás dentro de otra app (Instagram, WhatsApp…), primero abre <b>basatina.es</b> en <b>Safari</b>.</div>`)
+     +`<ol><li>Toca el botón <b>Compartir</b> ${icoCompartir} (abajo en el iPhone, arriba en el iPad). Si no lo ves, toca primero los <b>tres puntos ···</b>.</li><li>Baja un poco y toca <b>Añadir a pantalla de inicio</b> ${icoMas}.</li><li>Deja el nombre <b>BasatiNA</b> y toca <b>Añadir</b>.</li></ol><div class="note">Te aparecerá el icono de BasatiNA con los demás. Al abrirla desde ahí se ve a pantalla completa, como una app, y siempre con la última versión.</div><div class="note" style="margin-top:6px">El reloj, los pasos y el widget solo existen en la app de Android.</div><div class="row" style="margin-top:10px"><button class="btn pri" data-x="1">Entendido</button></div>`;}
   let URL_APK='https://github.com/Son-Pe-Technology/basatina/releases/latest/download/BasatiNA.apk';
   fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{if(v&&v.apkUrl)URL_APK=v.apkUrl;}).catch(()=>{});
   document.head.insertAdjacentHTML('beforeend','<style>#nvDl{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px}#nvDl>div{background:var(--panel,#fff);color:var(--txt);border-radius:18px;padding:16px;width:min(92vw,380px);max-height:86vh;overflow-y:auto;box-shadow:0 10px 40px rgba(0,0,0,.35)}#nvDl ol{padding-left:20px;margin:8px 0;line-height:1.5;font-size:14.5px}</style>');
   function abrir(){if(typeof menu==='function')menu(false);const o=document.createElement('div');o.id='nvDl';
-    o.innerHTML=`<div><b style="font-size:17px">📲 BasatiNA en tu móvil</b>`+(IOS?`<div class="note" style="margin-top:8px">De momento la app solo existe para <b>Android</b>. En iPhone puedes seguir usando esta web: en Safari toca <b>Compartir → Añadir a pantalla de inicio</b> y tendrás un icono como si fuera una app.</div><div class="row" style="margin-top:10px"><button class="btn" data-x="1">Cerrar</button></div>`:
+    o.innerHTML=(IOS?`<div>`+iosPasos():`<div><b style="font-size:17px">📲 BasatiNA en tu móvil</b>`)+(IOS?``:
     `<div class="note" style="margin-top:6px">Gratis y sin anuncios. Para móviles <b>Android</b>.</div><ol><li>Toca <b>Descargar</b>. Chrome puede avisar de que «el archivo puede ser dañino»: toca <b>Descargar de todas formas</b>.</li><li>Abre el archivo <b>BasatiNA.apk</b> (en la notificación o en Descargas).</li><li>Si te pide permiso para <b>instalar apps desconocidas</b>, actívalo para Chrome y vuelve atrás.</li><li>Si sale <b>Play Protect</b>, toca <b>Más detalles → Instalar de todas formas</b>.</li></ol><div class="note">Después se actualiza sola.</div>`+(AND?'':`<div class="note" style="margin-top:6px">💻 Estás en un ordenador: abre esta página desde el móvil Android para descargarla.</div>`)+
     `<div class="row" style="margin-top:10px"><button class="btn pri" data-d="1">⬇️ Descargar</button><button class="btn" data-x="1">Cerrar</button></div>`)+`</div>`;
     document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))o.remove();else if(e.target.closest('[data-d]'))location.href=URL_APK;};}
   window.nvDescargar=abrir;
-  const L=document.getElementById('dLang');if(L&&!document.getElementById('dDl')){const b=document.createElement('button');b.id='dDl';b.textContent='📲 Descargar la app';b.onclick=abrir;L.parentNode.insertBefore(b,L);}
+  const L=document.getElementById('dLang');if(L&&!document.getElementById('dDl')){const b=document.createElement('button');b.id='dDl';b.textContent=IOS?'📲 Añadir a tu iPhone':'📲 Descargar la app';b.onclick=abrir;L.parentNode.insertBefore(b,L);}
 })();
 
 /* 4 dic. 2026 (Pedro): fuera la pestaña (carrusel) de «Ahora en Navarra» en el Inicio */
