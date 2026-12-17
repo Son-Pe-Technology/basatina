@@ -1,5 +1,5 @@
 {
-"t": "2026-12-17T07:20Z",
+"t": "2026-12-17T07:50Z",
 "items": [
 {
 "t": "José Daniel Múgica Goñi, microbiólogo y 'bon vivant'",
@@ -114,13 +114,6 @@
 "c": "Navarra"
 },
 {
-"t": "De aprendices a chefs navideños en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/aprendices-chefs-navidenos-pamplona-845903-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Adriana Pueyo, dirigir con los pies en el suelo y las personas en el corazón",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/adriana-pueyo-dirigir-pies-suelo-personas-corazon-845920-15.html",
 "f": "Diario de Navarra",
@@ -165,6 +158,13 @@
 {
 "t": "Premios Menina 2026: todos los reconocimientos por su lucha contra la violencia machista en Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/premios-menina-2026-todos-reconocimientos-lucha-violencia-machista-navarra-846127-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "De aprendices a chefs navideños en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/aprendices-chefs-navidenos-pamplona-845903-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-17T04:00Z",
 "c": "Navarra"
@@ -485,13 +485,6 @@
 "c": "Navarra"
 },
 {
-"t": "Casa Soto, donde Pamplona siembra el futuro de la agricultura ecológica",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/casa-soto-pamplona-siembra-futuro-agricultura-ecologica-846041-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T09:42Z",
-"c": "Economía"
-},
-{
 "t": "Las demandas de divorcios y separaciones descienden un 10,3% en el tercer trimestre en Navarra",
 "u": "https://www.europapress.es/navarra/noticia-demandas-divorcios-separaciones-descienden-103-tercer-trimestre-navarra-20261216103132.html",
 "f": "Europa Press",
@@ -749,6 +742,13 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-15T08:17Z",
 "c": "Sucesos"
+},
+{
+"t": "Rafa Fernández, aclamado tras debutar con Osasuna en el colegio donde fue alumno y ahora es profesor",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/15/rafa-fernandez-aclamado-debutar-osasuna-colegio-alumno-profesor-845901-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-15T07:55Z",
+"c": "Deportes"
 }
 ]
 }
