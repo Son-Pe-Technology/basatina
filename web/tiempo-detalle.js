@@ -75,19 +75,45 @@ window.bnaPonPueblo=ponPueblo;
     const L=lista(),a=[],b=[];for(const p of L){const n=norm(p.n);if(n.startsWith(q)||n.split(' / ').some(x=>x.startsWith(q)))a.push(p);else if(n.includes(q))b.push(p);if(a.length>=8)break;}
     const r=a.concat(b).slice(0,8);
     res.innerHTML=r.length?r.map((p,k)=>`<button data-k="${k}"><span>${E(p.n)}</span><small>${p.alt!=null?Math.round(p.alt)+' m':''}</small></button>`).join(''):`<div class="note" style="padding:10px 14px">No hay ningún pueblo con ese nombre</div>`;
-    res.style.display='block';res.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const p=r[+bt.dataset.k];inp.value='';res.style.display='none';inp.blur();ponPueblo(p);});};
+    res.style.display='block';res.querySelectorAll('button').forEach(bt=>bt.onclick=()=>{const p=r[+bt.dataset.k];inp.value='';res.style.display='none';inp.blur();aMano();ponPueblo(p);});};
   inp.addEventListener('focus',()=>cargaPueblos(pinta));inp.addEventListener('input',()=>cargaPueblos(pinta));
   document.addEventListener('click',e=>{if(!w.contains(e.target))res.style.display='none';});})();
 
 /* ---------- 2 · «Cerca»: el pueblo más cercano de los 1.217 ---------- */
+/* 17 dic. 2026 (Pedro: «que coja la ubicación en la que estás»): El tiempo SIGUE TU UBICACIÓN.
+   · Al abrir la app y al volver a ella (como mucho cada 3 min) mira dónde estás y pone el pueblo o concejo más cercano.
+     Solo si ya diste permiso de ubicación (no lo pide), y solo con una posición precisa (±3 km o mejor).
+   · Si eliges un pueblo a mano (lista, buscador o municipio), se queda fijo y deja de seguirte.
+   · Al pulsar «Cerca» vuelve a seguirte. Pide una posición NUEVA y precisa (antes valía una guardada de hasta 5 min:
+     Pedro estaba en Pamplona y salía Caparroso). Se guarda en el móvil «townAuto» ('0' = fijo a mano). */
+function aMano(){try{localStorage.setItem('townAuto','0');}catch(e){}}
 (function(){const b=$('tNear');if(!b||typeof myPos!=='function')return;
+  const fresca=typeof myPosFresca==='function'?myPosFresca:myPos;
+  const sigo=()=>{try{return localStorage.getItem('townAuto')!=='0';}catch(e){return true;}};
+  async function masCerca(la,lo){await new Promise(r=>cargaPueblos(r));let best=null,bd=1e9;
+    for(const q of lista()){const dx=(q.pt[1]-lo)*Math.cos(la*Math.PI/180)*111,dy=(q.pt[0]-la)*111,d=Math.hypot(dx,dy);if(d<bd){bd=d;best=q;}}
+    return [best,bd];}
+  const yaEs=q=>{const t=TOWNS[TOWN];return t&&Math.abs(t[1]-q.pt[0])<0.004&&Math.abs(t[2]-q.pt[1])<0.005;};
   b.onclick=async()=>{b.disabled=true;
-    try{const p=await myPos();await new Promise(r=>cargaPueblos(r));let best=null,bd=1e9;
-      for(const q of lista()){const dx=(q.pt[1]-p.lo)*Math.cos(p.la*Math.PI/180)*111,dy=(q.pt[0]-p.la)*111,d=Math.hypot(dx,dy);if(d<bd){bd=d;best=q;}}
+    try{toast('📍 Buscando dónde estás…');const p=await fresca();const [best,bd]=await masCerca(p.la,p.lo);
       if(!best||bd>25)toast('📍 Estás fuera de Navarra: busca el pueblo a mano');
-      else{ponPueblo(best);toast('📍 '+best.n+(bd>=1?' (a '+Math.round(bd)+' km)':''));}}
+      else{try{localStorage.setItem('townAuto','1');}catch(e){}ponPueblo(best);
+        toast('📍 '+best.n+(bd>=1?' (a '+Math.round(bd)+' km)':'')+(p.acc>3000?' · ubicación poco precisa (±'+Math.round(p.acc/1000)+' km)':' · te sigue donde vayas'));}}
     catch(e){toast('📍 '+(e&&e.message||'No se pudo saber dónde estás'));}
-    b.disabled=false;};})();
+    b.disabled=false;};
+  const sel=$('tTown');if(sel)sel.addEventListener('change',aMano);
+  // ¿ya hay permiso? (no se pide aquí: solo se usa si la persona ya lo dio alguna vez)
+  async function permiso(){try{const s=JSON.parse(localStorage.getItem('bnBienv')||'{}');if(s.ok)return true;}catch(e){}
+    try{if(navigator.permissions){const r=await navigator.permissions.query({name:'geolocation'});return r.state==='granted';}}catch(e){}return false;}
+  let ult=0;
+  async function sigue(){if(!sigo()||document.hidden||!navigator.geolocation||Date.now()-ult<3*60e3)return;
+    if(!(await permiso()))return;ult=Date.now();
+    navigator.geolocation.getCurrentPosition(async p=>{const c=p.coords;if(c.accuracy>3000)return;
+      MYPOS={la:c.latitude,lo:c.longitude,acc:c.accuracy,t:Date.now()};
+      const [best,bd]=await masCerca(c.latitude,c.longitude);if(!best||bd>25||yaEs(best)||!sigo())return;
+      ponPueblo(best);toast('📍 El tiempo de '+best.n+', donde estás');},()=>{},{enableHighAccuracy:true,timeout:20000,maximumAge:60000});}
+  setTimeout(sigue,3000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(sigue,1500);});
+})();
 
 /* ---------- 3 · la consulta a Open‑Meteo, con viento, presión, nubes y visibilidad ---------- */
 // AROME de Météo‑France (30 nov. 2026, lo pidió Pedro): el modelo más fino que llega a Navarra (1,5 km), unas 36‑42 horas.
@@ -205,7 +231,7 @@ function llenaMun(){const s=$('tTown');if(!s)return;const t=TOWNS[TOWN]||TOWNS[0
   s.innerHTML=(sel?'':`<option value="x">${E(t[0])}</option>`)+MUNI.map(x=>`<option value="${MK(x)}">${E(x[0])}</option>`).join('');
   s.value=sel?MK(sel):'x';}
 (function(){const s=$('tTown');if(!s)return;
-  s.onchange=e=>{const v=e.target.value;if(v==='x')return;const x=MUNI.find(m=>MK(m)===v);if(x)ponPueblo({n:x[0],pt:[x[1],x[2]],m:x[3]});};
+  s.onchange=e=>{const v=e.target.value;if(v==='x')return;const x=MUNI.find(m=>MK(m)===v);if(x){aMano();ponPueblo({n:x[0],pt:[x[1],x[2]],m:x[3]});}};
   const _st=setTown;setTown=function(i){_st(i);try{llenaMun();}catch(e){}};llenaMun();})();
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{pinta();}catch(e){}return r;};
 // si la pantalla ya tenía datos de antes (consulta vieja, sin viento), se vuelve a pedir con todo
