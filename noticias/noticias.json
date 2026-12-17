@@ -1,5 +1,5 @@
 {
-"t": "2026-12-17T18:50Z",
+"t": "2026-12-17T19:20Z",
 "items": [
 {
 "t": "El Ayuntamiento de Pamplona aprueba los Presupuestos de 2027 con la cifra más alta de la historia, 299,6 millones",
@@ -93,6 +93,13 @@
 "c": "Navarra"
 },
 {
+"t": "La Coral de Cámara de Pamplona pone el broche de oro a su 80 aniversario con el Concierto de Navidad de la Fundación Diario de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/17/coral-camara-pamplona-pone-broche-oro-80-aniversario-concierto-navidad-fundacion-diario-navarra-846228-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T12:28Z",
+"c": "Cultura"
+},
+{
 "t": "Sale adelante la OPA sobre Azkoyen",
 "u": "https://cadenaser.com/navarra/2026/12/17/sale-adelante-la-opa-sobre-azkoyen-radio-pamplona/",
 "f": "Cadena SER",
@@ -114,11 +121,11 @@
 "c": "Navarra"
 },
 {
-"t": "La opa sobre Azkoyen termina con la compra del 59,63% de la empresa por parte de José Antonio Jainaga y el Gobierno vasco",
+"t": "Gobierno vasco y Jainaga compran con la opa el 59,63% de Azkoyen",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/17/grupo-liderado-jainaga-gobierno-vasco-59-63-azkoyen-846226-97.html",
 "f": "Diario de Navarra",
 "d": "2026-12-17T12:13Z",
-"c": "Economía"
+"c": "Navarra"
 },
 {
 "t": "La OPA sobre Azkoyen obtiene resultado positivo al alcanzar una aceptación del 59,63% de las acciones",
@@ -506,13 +513,6 @@
 "c": "Economía"
 },
 {
-"t": "Vergüencita",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/vergueencita-846147-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T22:18Z",
-"c": "Navarra"
-},
-{
 "t": "El broche a un siglo de pelota en Navarra",
 "u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/16/broche-siglo-pelota-navarra-846140-47.html",
 "f": "Diario de Navarra",
@@ -692,13 +692,6 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/16/nueva-etapa-bar-restaurante-athika-21-olloki-abrimos-5-30-manana-local-llena-845927-26.html",
 "f": "Diario de Navarra",
 "d": "2026-12-16T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "SER Navarra da inicio a la Navidad con la gala de villancicos 'Ningún peque sin juguete'",
-"u": "https://cadenaser.com/navarra/2026/12/09/ser-navarra-da-inicio-a-la-navidad-con-la-gala-de-villancicos-ningun-peque-sin-juguete-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-15T18:56Z",
 "c": "Navarra"
 }
 ]
