@@ -33,6 +33,8 @@ public class PushService extends FirebaseMessagingService {
     public void onMessageReceived(RemoteMessage m) {
         Map<String, String> d = m.getData();
         String tema = d.containsKey("tema") ? d.get("tema") : "avisos";
+        // 🌧️⏱️ 17 dic. 2026: «llueve en X minutos» desde el servidor de casa (LluviaPush)
+        if ("lluvia".equals(tema)) { try { LluviaPush.recibe(this, d); } catch (Exception ignored) {} return; }
         // si el usuario lo quitó en Ajustes pero aún no se había dado de baja del tema, no se enseña
         try {
             JSONObject cfg = new JSONObject(getSharedPreferences("rio", MODE_PRIVATE).getString("push", "{}"));
@@ -48,6 +50,8 @@ public class PushService extends FirebaseMessagingService {
     public void onNewToken(String token) {
         // No guardamos el token en ningún sitio. Al cambiar, se vuelve a apuntar a los temas elegidos.
         aplicar(this);
+        getSharedPreferences("rio", MODE_PRIVATE).edit().putLong("llTemaT", 0).apply();   // y al de la lluvia
+        LluviaPush.aplicar(this);
     }
 
     /** Apunta o da de baja el móvil de cada tema según lo guardado en Ajustes (prefs «push») */
