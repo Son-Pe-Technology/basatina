@@ -1886,9 +1886,16 @@ function tiempoRender(){if(!TW)return;const {j,town}=TW,c=j.current,h=j.hourly,d
 function chGrid(x,L,R,top,bot,n){x.save();x.setLineDash([2,4]);x.strokeStyle='#b0bec5';x.lineWidth=1;for(let i=0;i<=n;i++){const y=top+(bot-top)*i/n;x.beginPath();x.moveTo(L,y);x.lineTo(R,y);x.stroke();}x.restore();}
 document.getElementById('tTown').onchange=e=>{setTown(e.target.value);tiempoFetch();};
 // elige el pueblo de la lista más cercano a donde estás (la ubicación solo se usa en el móvil, no se guarda)
+// 17 dic. 2026: al pulsar «Cerca» se pide una posición NUEVA y precisa (antes valía una guardada de hasta 5 min, y el móvil
+// podía dar la de otro sitio: Pedro en Pamplona y salía Caparroso)
+function myPosFresca(){return new Promise((res,rej)=>{if(!navigator.geolocation)return rej(new Error('Este móvil no deja usar la ubicación'));
+  navigator.geolocation.getCurrentPosition(p=>{MYPOS={la:p.coords.latitude,lo:p.coords.longitude,acc:p.coords.accuracy,t:Date.now()};res(MYPOS);},
+    e=>{if(e.code===1)return rej(new Error('No has dado permiso de ubicación a la app'));
+      myPos().then(res,rej);},                           // si no hay señal buena, la normal
+    {enableHighAccuracy:true,timeout:20000,maximumAge:30000});});}
 document.getElementById('tNear').onclick=async()=>{const b=document.getElementById('tNear');b.disabled=true;
-  try{const p=await myPos();let best=-1,bd=1e9;TOWNS.forEach((t,i)=>{const dx=(t[2]-p.lo)*Math.cos(p.la*Math.PI/180)*111,dy=(t[1]-p.la)*111,d=Math.hypot(dx,dy);if(d<bd){bd=d;best=i;}});
-    if(best<0||bd>40){toast('📍 Estás lejos de los pueblos de la lista: elige uno a mano');}else{setTown(best);tiempoFetch();toast('📍 '+TOWNS[best][0]+(bd>=1?' (a '+Math.round(bd)+' km)':''));}}
+  try{toast('📍 Buscando dónde estás…');const p=await myPosFresca();let best=-1,bd=1e9;TOWNS.forEach((t,i)=>{const dx=(t[2]-p.lo)*Math.cos(p.la*Math.PI/180)*111,dy=(t[1]-p.la)*111,d=Math.hypot(dx,dy);if(d<bd){bd=d;best=i;}});
+    if(best<0||bd>40){toast('📍 Estás lejos de los pueblos de la lista: elige uno a mano');}else{setTown(best);tiempoFetch();toast('📍 '+TOWNS[best][0]+(bd>=1?' (a '+Math.round(bd)+' km)':'')+(p.acc>3000?' · ubicación poco precisa (±'+Math.round(p.acc/1000)+' km): mira que la app tenga «Ubicación precisa»':''));}}
   catch(e){toast('📍 '+e.message);}b.disabled=false;};
 
 
@@ -5186,7 +5193,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="juegos2.js?v=a6391aac"></script>
 <script src="juegos-peques.js?v=906c0843"></script>
 <script src="curiosas.js?v=4a16e0be"></script>
-<script src="lluvia-aviso.js?v=109959f7"></script>
+<script src="lluvia-aviso.js?v=f9768150"></script>
 <script src="lluvia-llega.js?v=0a3ae1f4"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
 <script src="padel-ui.js?v=d2dd507f"></script>
