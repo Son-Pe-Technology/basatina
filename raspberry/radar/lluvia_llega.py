@@ -378,6 +378,9 @@ def cubo(eta):
 def vuelta(sin_enviar=False):
     if not os.path.isdir(DATOS):
         apunta("no está montado /datos"); return 1
+    if not sin_enviar and not os.path.exists(SA):
+        # sin la llave no se puede avisar: tampoco se publica el resumen, para que los móviles sigan vigilando ellos solos
+        apunta("falta la llave de Firebase (%s): no se hace nada" % SA); return 1
     j = json.loads(pide("https://api.rainviewer.com/public/weather-maps.json"))
     host, past = j["host"], j["radar"]["past"]
     if len(past) < 2:
@@ -433,6 +436,9 @@ def vuelta(sin_enviar=False):
             if primera or st["f"] == "seco":
                 st["n"] = max(st.get("n", 0), nv if primera else nivel(s[0][0]))
             st.update(f="lloviendo", seca=None)
+        elif llega is not None and st["f"] == "seco" and (f1["time"] + llega * 300 - ahora) / 60 < 3:
+            pass       # según el radar (que va con ~10 min de retraso) ya debería estar llegando: se espera al fotograma
+                       # siguiente; si de verdad llueve saldrá «empieza» (así no se avisa de lluvias que ya han pasado)
         elif llega is not None and (f1["time"] + llega * 300 - ahora) / 60 <= AVISA_MIN:
             ll = int(f1["time"] + llega * MIN_PASO * 60)
             eta = (ll - ahora) / 60
