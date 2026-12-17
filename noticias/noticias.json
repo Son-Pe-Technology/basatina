@@ -1,5 +1,5 @@
 {
-"t": "2026-12-17T08:20Z",
+"t": "2026-12-17T08:32Z",
 "items": [
 {
 "t": "Cizur Menor ya tiene su ginebra: un bar-restaurante celebra su 20º aniversario con la presentación de Gin 460",
@@ -86,13 +86,6 @@
 "c": "Navarra"
 },
 {
-"t": "Rockson y Dubasin costaron 7 millones y no terminan de convencer",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/rockson-dubasin-costaron-7-millones-no-terminan-convencer-846159-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T04:00Z",
-"c": "Economía"
-},
-{
 "t": "El altavoz de una sociedad civil que \"dé un paso al frente\" por el futuro de Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/altavoz-sociedad-civil-paso-frente-futuro-navarra-846125-15.html",
 "f": "Diario de Navarra",
@@ -168,6 +161,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-17T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Rockson y Dubasin costaron 7 millones y no terminan de convencer",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/rockson-dubasin-costaron-7-millones-no-terminan-convencer-846159-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T04:00Z",
+"c": "Economía"
 },
 {
 "t": "Orkoien-Leyre, etapa navarra para la Vuelta 2027",
@@ -252,13 +252,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-16T23:10Z",
 "c": "Economía"
-},
-{
-"t": "Arrasate: \"Sé lo que significa la Copa para Osasuna, pedimos perdón y tenemos que actuar el sábado\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/arrasate-pido-disculpas-rojillos-hoy-sido-chasco-grande-846157-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-16T23:09Z",
-"c": "Deportes"
 },
 {
 "t": "El Rayo Majadahonda elimina a Osasuna; Real Sociedad, Valencia y Deportivo remontan para avanzar a octavos",
@@ -350,6 +343,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-16T16:15Z",
 "c": "Deportes"
+},
+{
+"t": "Los Tigres del Norte regresarán a Pamplona con la gira 'Los Tigres del Mundo' en junio de 2027",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/16/tigres-norte-regresaran-pamplona-gira-tigres-mundo-junio-2027-846080-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-16T15:44Z",
+"c": "Navarra"
 },
 {
 "t": "UAGN participa este jueves en Bruselas en el encuentro sobre la PAC entre ASAJA y el comisario europeo de Agricultura",
