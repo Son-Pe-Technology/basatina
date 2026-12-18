@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "5384562472fe",
+   "pub": "2026-12-18T18:03Z",
+   "titulo": "Casa Abaigar abrirá como hotel boutique en otoño de 2027",
+   "texto": "Tres Reyes Hoteles inicia la rehabilitación del emblemático edificio neomudéjar Casa Abaigar, en Pamplona, para convertirlo en su cuarto establecimiento hotelero. La apertura está prevista para otoño de 2027, con un alojamiento de cuatro estrellas que dispondrá de 41 habitaciones y suites de diseño clásico y elegante.\n\nEl inmueble, construido en 1899 por el arquitecto pamplonés Ángel Goicoechea Lizarraga, albergó hasta 2023 la sede de la Mancomunidad de la Comarca de Pamplona. Ahora se transformará en el Hotel Boutique Casa Abaigar by Tres Reyes Hoteles, conservando sus elementos más singulares: la fachada neomudéjar, carpinterías originales y escaleras históricas. El proyecto también mejorará la eficiencia energética del edificio e incorporará instalaciones modernas para satisfacer las exigencias del huésped contemporáneo.\n\nLa cadena hotelera, con presencia en Pamplona desde 1963 con el Hotel Tres Reyes Pamplona, gestiona también los Antique Pamplona Tres Reyes Apartments en el Casco Viejo y el Hotel Tres Reyes San Sebastián, inaugurado en diciembre de 2021. Casa Abaigar se ubicará en el centro histórico, frente a Baluarte y El Corte Inglés. El nuevo hotel ofrecerá servicio de desayuno, bar, terraza y room service. El estudio Ilmio Design dirige el proyecto, que busca devolver la vida a un edificio con más de 125 años de historia mientras respeta su valor patrimonial.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/comienza-rehabilitacion-casa-abaigar-nuevo-hotel-boutique-pamplona-fecha-apertura-846424-16.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/tres-reyes-hoteles-preve-abrir-casa-abaigar-en-otono-de-2027/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "82d14f5727ac",
    "pub": "2026-12-18T14:15Z",
    "titulo": "Anasinf cumple 30 años con 150 clientes y apuesta por la inteligencia artificial",
@@ -2342,26 +2361,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "a15a6d08408f",
-   "pub": "2026-12-04T20:41Z",
-   "titulo": "Osasuna cierra 2025-26 con su mayor beneficio en ocho años",
-   "texto": "El club rojillo logró ganancias de 5,6 millones de euros al terminar la temporada, impulsadas por los traspasos de Jesús Areso y Víctor Muñoz, que generaron 26,7 millones en plusvalías. Los ingresos totales superaron los 100 millones, con televisión como principal fuente con 53,9 millones. La deuda neta se sitúa en 62,7 millones, casi 1,3 millones menos que hace un año. Las cuentas y el presupuesto 2026-2027, que prevé 88,2 millones de ingresos, se votarán en la Asamblea del 19 de diciembre.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cierra-2025-26-con-56-millones-de-beneficio-el-mayor-desde-2017-18-gracias-a-los-traspasos/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/osasuna-cierra-temporada-beneficio-record-5-6-millones-contando-ventas-areso-victor-munoz-deuda-neta-queda-62-7-millones-euros-20261204_3488772.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-18T13:05Z"
+ "t": "2026-12-18T18:03Z"
 }
