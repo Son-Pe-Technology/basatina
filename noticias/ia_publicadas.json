@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "a998c3aeac8c",
+   "pub": "2026-12-18T13:05Z",
+   "titulo": "Gobierno y sector agrario pactan estrategia común ante la futura PAC",
+   "texto": "El Ejecutivo foral, organizaciones agrarias e industria agroalimentaria navarra han suscrito este viernes un acuerdo para fijar una posición compartida en las negociaciones sobre la próxima Política Agrícola Común (PAC) y el Marco Financiero Plurianual europeo para 2028-2034. El consejero de Desarrollo Rural y Medio Ambiente, José María Aierdi, firmó el documento junto a los presidentes de UAGN, EHNE y UCAN, así como al director general de Alinar.\n\nEl texto recoge ocho puntos de consenso que Navarra presentará ante el Gobierno de España e instituciones europeas. Entre las demandas principales figura mantener una financiación suficiente para las ayudas agrarias, rechazando los recortes presupuestarios del 20 % que propone la Comisión Europea. Los firmantes advierten que una reducción de fondos comprometería la producción europea y el abastecimiento alimentario, especialmente dado el incremento de costes, conflictos geopolíticos y efectos del cambio climático.\n\nOtro eje central es que sean las regiones quienes diseñen y gestionen sus políticas rurales según sus características territoriales. Aierdi subrayó que \"es fundamental que Navarra se presente con una única voz\" y defendió un modelo de agricultura familiar y producción local sostenible. El acuerdo también reclama mantener un presupuesto específico para desarrollo rural, evitando que se diluya en otros planes nacionales.\n\nNavarra defiende actuaciones estratégicas como la modernización de regadíos, inversiones en industria agroalimentaria y el programa Leader. Además, el documento apuesta por mantener herramientas sectoriales propias: intervenciones en vino, apoyo a organizaciones de productores de frutas y hortalizas, e intervención apícola. Los firmantes también solicitan protección frente a importaciones desleales y mecanismos que garanticen precios justos a productores, canales de comercialización cortos y relevo generacional en el sector.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-gobierno-foral-el-sector-primario-y-la-industria-agroalimentaria-se-unen-ante-la-nueva-pac/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/18/campo-agroindustria-gobierno-navarra-frente-comun-nueva-pac-846352-84.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-foral-organizaciones-agrarias-acuerdan-posicion-comun-futura-pac-20261218095059.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "d3214ed8989c",
    "pub": "2026-12-18T11:05Z",
    "titulo": "Se reparten los últimos 600 calendarios de 2027 el lunes en Pamplona",
@@ -2348,26 +2371,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "869b9d039ce5",
-   "pub": "2026-12-04T10:36Z",
-   "titulo": "Volcadura de camión en la NA-134 de Viana con un herido",
-   "texto": "Un camión se salió de la calzada y volcó el jueves por la mañana en la NA-134 a su paso por Viana. La persona herida fue trasladada al Hospital San Pedro de Logroño en ambulancia. En el suceso intervinieron bomberos del parque de Lodosa y la Guardia Civil, que levantó atestado según informaron.",
-   "pueblo": "Viana",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/un-herido-tras-el-vuelco-de-un-camion-en-la-na-134-en-viana/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-herido-camionero-54-anos-salirse-via-volcar-viana-20261203160709.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-18T11:05Z"
+ "t": "2026-12-18T13:05Z"
 }
