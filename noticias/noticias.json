@@ -1,6 +1,20 @@
 {
-"t": "2026-12-18T07:50Z",
+"t": "2026-12-18T08:20Z",
 "items": [
+{
+"t": "Jorge Drexler, músico: \"En su momento se rieron de los Beatles y hoy se ríen de Bad Bunny\"",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/18/jorge-drexler-musico-momento-rieron-beatles-hoy-rien-bad-bunny-846322-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T08:05Z",
+"c": "Navarra"
+},
+{
+"t": "Ceses y nombramientos en varios departamentos del Gobierno de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/18/ceses-nombramientos-departamentos-gobierno-navarra-846320-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T07:49Z",
+"c": "Navarra"
+},
 {
 "t": "La excelencia sanitaria del hospital de Burgos",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/18/excelencia-sanitaria-hospital-burgos.html",
@@ -37,13 +51,6 @@
 "c": "Deportes"
 },
 {
-"t": "Prórroga a los descuentos en las villavesas a la espera de Madrid",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/prorroga-descuentos-villavesas-espera-madrid-846296-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "En venta un acogedor apartamento en el Casco Antiguo de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/18/venta-acogedor-apartamento-casco-antiguo-pamplona-846225-101.html",
 "f": "Diario de Navarra",
@@ -60,13 +67,6 @@
 {
 "t": "Conocer Navarra a través de sus valles: la ruta que propone la revista National Geographic",
 "u": "https://www.diariodenavarra.es/noticias/vivir/turismo/2026/12/18/conocer-navarra-traves-valles-ruta-propone-revista-national-geographic-846217-111.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "La odisea de viajar en autobús urbano sin poder ver",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/odisea-viajar-autobus-urbano-ver-846298-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-18T04:00Z",
 "c": "Navarra"
@@ -91,6 +91,20 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T04:00Z",
 "c": "Deportes"
+},
+{
+"t": "Prórroga a los descuentos en las villavesas a la espera de Madrid",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/prorroga-descuentos-villavesas-espera-madrid-846296-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "La odisea de viajar en autobús urbano sin poder ver",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/odisea-viajar-autobus-urbano-ver-846298-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "La cantera de Bearin, en el valle de Yerri, podría volver a explotarse tras 22 años sin actividad",
@@ -135,13 +149,6 @@
 "c": "Navarra"
 },
 {
-"t": "Herido grave un hombre de 46 años tras una salida de vía en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/herido-grave-hombre-46-anos-salida-pamplona-846297-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T21:52Z",
-"c": "Sucesos"
-},
-{
 "t": "El futbolista navarro que hizo historia en el Espanyol y al que ahora rinden un emotivo homenaje",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/17/futbolista-navarro-hizo-historia-espanyol-rinden-emotivo-homenaje-846295-31.html",
 "f": "Diario de Navarra",
@@ -154,13 +161,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-17T20:48Z",
 "c": "Deportes"
-},
-{
-"t": "La empresa VDR retira las lonas con mensaje que habían causado polémica en una obra en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/17/empresa-vdr-retira-lonas-mensaje-habian-causado-polemica-obra-pamplona-846276-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T19:31Z",
-"c": "Economía"
 },
 {
 "t": "Las novedades fiscales que trae 2027",
@@ -252,13 +252,6 @@
 "f": "COPE",
 "d": "2026-12-17T12:56Z",
 "c": "Economía"
-},
-{
-"t": "Muere un militar de 21 años y otros cuatro resultan heridos tras el vuelco de un vehículo en unas maniobras en Valladolid",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/17/muere-militar-21-anos-otros-cuatro-resultan-heridos-vuelco-vehiculo-maniobras-valladolid-846231-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T12:46Z",
-"c": "Sucesos"
 },
 {
 "t": "La criminalidad descendió un 6,2% en Pamplona entre enero y septiembre, según datos del Ministerio del Interior",
@@ -639,6 +632,13 @@
 "c": "Economía"
 },
 {
+"t": "Un total de 163 personas completan este 2026 los programas de Empleo Social Protegido del Ayuntamiento de Pamplona",
+"u": "https://www.pamplona.es/actualidad/noticias/un-total-de-163-personas-completan-este-2026-los-programas-de-empleo-social",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-16T10:36Z",
+"c": "Economía"
+},
+{
 "t": "La Navidad llega a Buñuel",
 "u": "https://cadenaser.com/navarra/2026/12/16/la-navidad-llega-a-bunuel-radio-pamplona/",
 "f": "Cadena SER",
@@ -667,24 +667,10 @@
 "c": "Economía"
 },
 {
-"t": "Pamplona ha ejecutado el 100% de los 5,5 millones de fondos europeos Next Generation EU recibidos para el Plan de Sostenibilidad Turística en Destino (PSTD SF365)",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-ha-ejecutado-el-100-de-los-55-millones-de-fondos-europeos-next",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-16T09:14Z",
-"c": "Economía"
-},
-{
 "t": "Los 25.000 calendarios municipales se repartirán este jueves, a partir de las 10 horas, en los trece puntos de entrega habilitados en la ciudad",
 "u": "https://www.pamplona.es/actualidad/noticias/los-25000-calendarios-municipales-se-repartiran-este-jueves-partir-de-las-10",
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-16T08:39Z",
-"c": "Navarra"
-},
-{
-"t": "La Mancomunidad de la Ribera culmina la revisión de la tasa de basuras y devuelve el importe de 4.120 recibos",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/mancomunidad-ribera-culmina-revision-tasa-basuras-devuelve-importe-4-120-recibos-20261216_3494665.html",
-"f": "COPE",
-"d": "2026-12-16T07:51Z",
 "c": "Navarra"
 }
 ]
