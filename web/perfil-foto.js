@@ -2,15 +2,17 @@
    🖼️ IMAGEN DE PERFIL (24 nov. 2026) · se carga después de superadmin.js
    La «figura» de arriba a la derecha (botón «Lo mío», #m6Mio) y la cabecera de «Mi cuenta»
    enseñan la imagen de cada uno:
-   - Pedro y Sonia (súper administradores, bnSuper()): pueden poner una FOTO suya.
-   - Todos los demás: eligen un AVATAR de BasatiNA (dibujos de Navarra). No hay fotos de usuarios:
-     así no hay datos personales nuevos ni nada que moderar.
-   La imagen solo se ve en el propio móvil (no sale en avisos ni en ningún sitio público).
+   - Cualquiera puede poner una FOTO suya o elegir un AVATAR de BasatiNA (dibujos de Navarra).
+     (Hasta el 18 dic. 2026 la foto era solo para Pedro y Sonia; ese día se abrió a todos.)
+   La imagen solo se ve en el propio móvil (y en sus otros móviles, si tiene cuenta): NO sale en los
+   avisos ni en ningún sitio público. Por eso no hace falta revisarla ni moderarla.
+   ⚠️ Si algún día se quiere enseñar la foto a los demás (p. ej. junto al apodo en las alertas), antes
+   hay que montar revisión (IA + cola de Administrador), botón de denunciar y cambiar la privacidad.
    Se guarda en localStorage: «bnaAvatar» (id del avatar) y «bnaFoto» (foto pequeña, JPEG de 192 px
    en texto base64, unos 15 kB). Las dos claves están en CU_K de cuenta.js: con cuenta, viajan en
    Mi Espacio (Firestore espacio/{uid}, solo la lee su dueño).
-   La foto solo se enseña si quien está dentro es súper administrador; al salir de la cuenta,
-   vuelve el avatar (o la figura de siempre).
+   Al salir de la cuenta, vuelve la figura de siempre. La foto se recorta y se redibuja a 192 px, así
+   que no lleva dentro la ubicación ni otros datos de la foto original.
    ➕ Avatares dibujados a mano (p. ej. fotos de Pedro pasadas a dibujo): imagen cuadrada de unos
    256 px, en .webp, SUELTA en web/ (el actualizador no entra en carpetas) con nombre avatar-*.webp,
    y una línea en AV_IMG.
@@ -44,7 +46,7 @@ const ls={g:k=>{try{const v=localStorage.getItem(k);return v==null?null:JSON.par
           s:k=>v=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}};
 const setAv=ls.s('bnaAvatar'),setFoto=ls.s('bnaFoto');
 const esSuper=()=>{try{return !!(window.bnSuper&&window.bnSuper());}catch(e){return false;}};
-const foto=()=>{const f=ls.g('bnaFoto');return esSuper()&&typeof f==='string'&&f.startsWith('data:image/')?f:null;};
+const foto=()=>{const f=ls.g('bnaFoto');return typeof f==='string'&&f.startsWith('data:image/')?f:null;};
 
 // HTML de una imagen redonda de tamaño s (foto, avatar o null si no hay nada elegido)
 function avHTML(id,s){const a=AV.find(x=>x[0]===id);
@@ -70,9 +72,9 @@ setInterval(figura,3000);[300,1500,4000].forEach(d=>setTimeout(figura,d));
 function tarjeta(){const sec=$('t-lomio');if(!sec)return;let c=$('pfCard');
   if(!c){c=document.createElement('div');c.id='pfCard';c.className='card';c.style.cssText='border-radius:20px;margin-bottom:12px';
     const L=$('m6MioL');L?sec.insertBefore(c,L):sec.prepend(c);}
-  const sup=esSuper(),f=foto(),av=ls.g('bnaAvatar');
-  c.innerHTML=`<div class="row" style="align-items:center;gap:12px">${window.bnPerfilImg(56)}<div style="flex:1"><b>Tu imagen</b><div class="note" style="margin-top:2px;line-height:1.4">${sup?'Pon una foto tuya o elige un avatar.':'Elige un avatar de Navarra.'} Solo se ve en tu móvil (y en los tuyos, si tienes cuenta).</div></div></div>
-    <div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px"><button class="btn" id="pfAvB">Elegir avatar</button>${sup?`<button class="btn" id="pfFoB">${f?'Cambiar foto':'Poner foto'}</button>${f?'<button class="btn" id="pfFoX">Quitar foto</button>':''}`:''}${av&&!f?'<button class="btn" id="pfAvX">Quitar avatar</button>':''}</div>
+  const f=foto(),av=ls.g('bnaAvatar');
+  c.innerHTML=`<div class="row" style="align-items:center;gap:12px">${window.bnPerfilImg(56)}<div style="flex:1"><b>Tu imagen</b><div class="note" style="margin-top:2px;line-height:1.4">Pon una foto tuya o elige un avatar de Navarra. Solo la ves tú (en tu móvil y, si tienes cuenta, en tus otros móviles): no sale en las alertas ni en ningún sitio público.</div></div></div>
+    <div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px"><button class="btn" id="pfAvB">Elegir avatar</button><button class="btn" id="pfFoB">${f?'Cambiar foto':'Poner foto'}</button>${f?'<button class="btn" id="pfFoX">Quitar foto</button>':''}${av&&!f?'<button class="btn" id="pfAvX">Quitar avatar</button>':''}</div>
     <div id="pfGr" style="display:none;margin-top:10px"></div><div class="note" id="pfM"></div>`;
   $('pfAvB').onclick=()=>{const gr=$('pfGr');if(gr.style.display==='block'){gr.style.display='none';return;}
     gr.style.display='block';
@@ -85,7 +87,6 @@ function tarjeta(){const sec=$('t-lomio');if(!sec)return;let c=$('pfCard');
   if($('pfFoX'))$('pfFoX').onclick=()=>{if(!confirm('¿Quitar tu foto?'))return;setFoto(null);todo();};
   if($('pfFoB'))$('pfFoB').onclick=()=>{const i=document.createElement('input');i.type='file';i.accept='image/*';
     i.onchange=()=>{const fl=i.files&&i.files[0];if(!fl)return;$('pfM').textContent='Preparando la foto…';reduce(fl).then(d=>{
-        if(!esSuper())return $('pfM').textContent='❌ Solo los administradores pueden poner foto.';
         if(!setFoto(d))return $('pfM').textContent='❌ No queda espacio en el móvil para guardarla.';
         toast('✅ Foto guardada');todo();})
       .catch(()=>{$('pfM').textContent='❌ No se ha podido abrir esa imagen. Prueba con otra (JPG o PNG).';});};

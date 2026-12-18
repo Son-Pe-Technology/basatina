@@ -30,7 +30,7 @@
 <p><b>En resumen:</b> BasatiNA no tiene publicidad ni herramientas de seguimiento. Puedes usarla sin cuenta, y lo que guardas (diario, fotos, calendario, notas, ajustes…) <b>se queda en tu móvil</b>.</p>
 <ul>
 <li><b>Responsable:</b> Pedro Iglesias Goñi · ${mail}.</li>
-<li><b>Solo nos llega lo que tú envías:</b> tu cuenta (correo, apodo y Mi Espacio), tus alertas ciudadanas, las fotos, sugerencias y refranes que nos mandes.</li>
+<li><b>Solo nos llega lo que tú envías:</b> tu cuenta (correo, apodo y Mi Espacio, con tu foto de perfil si pones una: solo la ves tú), tus alertas ciudadanas, las fotos, sugerencias y refranes que nos mandes.</li>
 <li><b>Ubicación, cámara y fotos:</b> solo cuando tú las usas, y no las guardamos. Para calcular una ruta, el GPS envía la salida y el destino a nuestro servidor en Navarra (o, si falla, a OpenRouteService, en Alemania); no guardamos las rutas.</li>
 <li><b>Reloj:</b> las pulsaciones y los pasos se quedan solo en el reloj.</li>
 <li><b>Noticias de BasatiNA:</b> se redactan con inteligencia artificial a partir de los medios, sin usar datos de nadie de la app; cada una dice si la ha revisado una persona.</li>
