@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "d3214ed8989c",
+   "pub": "2026-12-18T11:05Z",
+   "titulo": "Se reparten los últimos 600 calendarios de 2027 el lunes en Pamplona",
+   "texto": "El Ayuntamiento de Pamplona entregará este lunes 21 de diciembre, desde las 10 de la mañana, los 600 últimos ejemplares que quedan del calendario municipal de 2027. El punto de recogida será exclusivamente el Área de Cultura, en Descalzos, 72.\n\nLa respuesta ciudadana ha sido importante desde que comenzó la distribución. De los 25.000 calendarios producidos, prácticamente todos se agotaron el primer día en los 13 centros civivox. El reparto contó con el apoyo de voluntarios y entidades sociales como Tasubinsa, ANFAS y FRIDA.\n\nAdemás, desde este viernes existen 8.000 ejemplares adicionales en los tres mercados municipales: Santo Domingo, Ensanche y Ermitagaña. Se entregarán entre quienes realicen compras en estos espacios.\n\nQuien prefiera una copia digital puede descargarla en la web municipal (https://www.pamplona.es/calendario2027), donde también están disponibles las fotografías, sus textos descriptivos y una herramienta interactiva que compara las imágenes en su evolución temporal.\n\nEl calendario centra su atención en el río Arga. Las doce imágenes mensuales, extraídas del Archivo Municipal de Pamplona, recorren el curso fluvial en distintos períodos históricos, estableciendo un puente entre la Pamplona de otras épocas y la actual.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/ultimos-ejemplares-calendario-municipal-2027-repartiran-lunes-descalzos-72-846362-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/los-ultimos-ejemplares-del-calendario-municipal-de-2027-se-repartiran-el-lunes"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "30d085010de3",
    "pub": "2026-12-17T15:16Z",
    "titulo": "La criminalidad baja un 6,2% en Pamplona en los nueve primeros meses de 2026",
@@ -2348,26 +2367,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "95fec9238e5e",
-   "pub": "2026-12-03T19:55Z",
-   "titulo": "Un tractor arde en Caparroso sin causar heridos",
-   "texto": "Un tractor se incendió este jueves en el campo de Caparroso, en la zona de Costanal próxima a la NA-128. Los Bomberos de Peralta y la Guardia Civil acudieron al aviso, registrado a las 13:53 horas, y consiguieron extinguir el fuego. No hubo afectados ni necesidad de trasladar a ninguna persona.",
-   "pueblo": "Caparroso",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/extinguido-el-incendio-de-un-tractor-en-el-campo-de-caparroso-cerca-de-la-na-128/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-extinguido-incendio-tractor-caparroso-heridos-20261203170148.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-17T13:05Z"
+ "t": "2026-12-18T11:05Z"
 }
