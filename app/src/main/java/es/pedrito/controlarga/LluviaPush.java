@@ -69,6 +69,24 @@ public class LluviaPush {
         return !c.getSharedPreferences("rio", Context.MODE_PRIVATE).getString("llTema", "").isEmpty();
     }
 
+    /** ⏳ «Durará entre 20 y 40 min; lo fuerte, unos 10 min.» (18 dic. 2026). Lo calcula el servidor HP
+     *  (lluvia_llega.py, duracion()): d1–d2 es el margen en minutos (d2 = 999: más de 3 horas) y df los minutos de
+     *  lluvia fuerte. Si el aviso no lo trae (servidor viejo o lluvia casi quieta), no se dice nada. */
+    static String duracion(Map<String, String> d, boolean yaLlueve) {
+        int d1 = (int) num(d, "d1", -1), d2 = (int) num(d, "d2", -1), df = (int) num(d, "df", 0);
+        if (d1 <= 0 || d2 <= 0) return "";
+        StringBuilder t = new StringBuilder();
+        if (d2 >= 999) t.append(yaLlueve ? "Para rato: seguirá más de 3 horas" : "Para rato: durará más de 3 horas");
+        else t.append(yaLlueve ? "Seguirá entre " : "Durará entre ").append(d2 < 60 ? d1 + " y " + d2 + " min" : tiempo(d1) + " y " + tiempo(d2));
+        if (df >= 5) t.append("; lo fuerte, unos ").append(tiempo(df));
+        return t.append(". ").toString();
+    }
+
+    static String tiempo(int m) {
+        if (m < 60) return m + " min";
+        return (m / 60) + " h" + (m % 60 > 0 ? " " + (m % 60) + " min" : "");
+    }
+
     static double num(Map<String, String> d, String k, double def) {
         try { return Double.parseDouble(d.get(k)); } catch (Exception e) { return def; }
     }
@@ -144,6 +162,7 @@ public class LluviaPush {
         else if (!"empieza".equals(tipo) && mins >= 1) tx.append("En ").append(sitio).append(". ");
         if (kmh >= 5 && rb >= 0 && rb < 8) tx.append("Viene del ").append(RUMBO[rb]).append(" a unos ").append(kmh).append(" km/h. ");
         else if ("empieza".equals(tipo)) tx.append("Se ha formado encima, sin venir de otro sitio. ");
+        tx.append(duracion(d, !"llega".equals(tipo) || mins < 1));
         tx.append("Radar en directo (RainViewer) · previsión de BasatiNA.");
 
         // aviso
