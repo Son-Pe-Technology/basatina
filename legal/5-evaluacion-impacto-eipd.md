@@ -67,7 +67,7 @@ App gratuita, sin publicidad y sin ánimo de lucro, con información de Navarra 
 | Perfil | Apodo, fecha de alta, fecha del último cambio de apodo, versión de normas aceptada, apodo retirado por moderación (si lo hay) | Firestore `usuarios`, `apodos` (Madrid) |
 | Avisos | Tipo, texto (máx. 300 caracteres), punto del suceso (redondeado a ~10 m), fecha, apodo, votos; en la ficha privada, el identificador del autor | Firestore `avisos`, `avisos_priv`, `votos` |
 | Moderación | Denuncias (motivo y código de quien denuncia), bloqueos, límite antispam, registro de acciones de moderación (acción, aviso, administrador, fecha) | Firestore `denuncias`, `bloqueados`, `limites`, `moderacion` |
-| Mi Espacio | Sitios secretos, diario de salidas **sin fotos**, notas, calendario, equipos y calendario deportivo, Mis carreteras, lista de avisos propios, votos, colaboradores ocultos | Firestore `espacio` |
+| Mi Espacio | Sitios secretos, diario de salidas **sin fotos**, notas, calendario, equipos y calendario deportivo, Mis carreteras, lista de avisos propios, votos, colaboradores ocultos, imagen de perfil (avatar o foto propia de 192 px, sin ubicación; solo la ve su dueño) | Firestore `espacio` |
 | **No se tratan** | Nombre y apellidos, teléfono, fecha de nacimiento, ubicación de la persona, fotos de personas, **diario de dolores (salud, se queda en el móvil)** | — |
 
 ### 2.4 Ciclo de vida de los datos
