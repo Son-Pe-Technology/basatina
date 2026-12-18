@@ -32,7 +32,11 @@ function calcula(d,s){if(!d||!s||Date.now()/1000-d.gen>20*60||d.edad>35)return n
   if(v>0.05){const la0=c.lat0+(i+.5)*c.paso,lo0=c.lon0+(j+.5)*c.paso,de=(s.lo-lo0)*111.32*Math.cos(la0*Math.PI/180),dn=(s.la-la0)*111.32;
     ll+=Math.max(-8,Math.min(8,(de*d.v[0]+dn*d.v[1])/v))/v*60e3;}
   const rb=v>0.08?Math.round(((Math.atan2(-d.v[0],-d.v[1])*180/Math.PI+360)%360)/45)%8:-1;
-  return {ll,n:Math.max(1,Math.min(4,x[1])),nv:x[2]?1:0,rb,kmh:d.kmh};}
+  return {ll,n:Math.max(1,Math.min(4,x[1])),nv:x[2]?1:0,rb,kmh:d.kmh,d1:x[3]||0,d2:x[4]||0,df:x[5]||0};}
+// ⏳ cuánto va a durar (18 dic. 2026): el servidor lo deja en x[3] (desde), x[4] (hasta; 999 = más de 3 h) y x[5] (lo fuerte)
+function tmp(m){return m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+(m%60)+' min':'');}
+function dura(r){if(!(r.d1>0&&r.d2>0))return '';let t=r.d2>=999?'Para rato: más de 3 horas':'Durará entre '+(r.d2<60?r.d1+' y '+r.d2+' min':tmp(r.d1)+' y '+tmp(r.d2));
+  if(r.df>=5)t+='; lo fuerte, unos '+tmp(r.df);return t+' · ';}
 
 async function pinta(){const H=$('bnaHome'),now=H&&H.querySelector('.bnaNow');let el=$('llLlega');
   const s=sitio(),r=calcula(await carga(),s);const min=r?Math.round((r.ll-Date.now())/60e3):-1;
@@ -42,7 +46,7 @@ async function pinta(){const H=$('bnaHome'),now=H&&H.querySelector('.bnaNow');le
   el.className=r.nv?'nieve':r.n>=3?'fuerte':'';
   const h=new Date(r.ll),hs=String(h.getHours()).padStart(2,'0')+':'+String(h.getMinutes()).padStart(2,'0');
   el.innerHTML=`<div class="llMin">${min}<small>min</small></div><div><div class="llT">${r.nv?'🌨️':r.n>=3?'⛈️':'🌧️'} ${NOM[r.nv][r.n]} en ${esc(s.n)} hacia las ${hs}</div>
-    <div class="llS">${r.rb>=0&&r.kmh>=5?'Viene del '+RB[r.rb]+' a unos '+r.kmh+' km/h · ':''}Radar en directo (RainViewer) · previsión BasatiNA</div></div>`;}
+    <div class="llS">${r.rb>=0&&r.kmh>=5?'Viene del '+RB[r.rb]+' a unos '+r.kmh+' km/h · ':''}${dura(r)}Radar en directo (RainViewer) · previsión BasatiNA</div></div>`;}
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
 setTimeout(pinta,2500);setInterval(()=>{if(!document.hidden)pinta();},30e3);

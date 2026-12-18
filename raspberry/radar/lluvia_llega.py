@@ -23,6 +23,10 @@ QUÉ HACE (lo lanza lluvia-llega.timer cada 5 minutos):
  5. Deja un resumen en /datos/radar/publico/lluvia_llega.json («rutas_casa»/radar/lluvia_llega.json): lo leen la
     app (para no repetir el aviso con su tarea antigua) y la pantalla de Inicio.
 
+⏳ CUÁNTO DURA (18 dic. 2026): cada aviso lleva también cuánto va a durar la lluvia, como un margen («entre 20 y
+40 min») y los minutos de lluvia fuerte. Se calcula mirando cuántos km de lluvia vienen detrás del frente y
+dividiendo por la velocidad (ver duracion()). Va en d1, d2 y df del aviso y en las celdas de lluvia_llega.json.
+
 CUÁNDO AVISA (por celda), sin repetir:
   · «llega»: la lluvia va a llegar en 60 minutos o menos. Se vuelve a mandar (para que el móvil actualice la cuenta
     atrás) al pasar de 60 → 45 → 30 → 20 → 10 → 5 minutos, si la hora cambia más de 10 minutos o si va a llover
@@ -74,6 +78,8 @@ AVISA_MIN = 60                         # se avisa cuando faltan 60 minutos o men
 CUBOS = (5, 10, 20, 30, 45, 60)        # se actualiza el aviso al cruzar cada uno de estos minutos
 RADIO = 2                              # alrededor del centro de la celda: ± 2 puntos ≈ ± 3,6 km
 SECA_MIN = 30                          # minutos sin lluvia para dar por acabado un episodio
+DUR_MAX = 180                          # ⏳ duración: se mira hasta 3 horas por detrás del frente de lluvia
+DUR_HUECO = 2                          # ⏳ huecos secos de hasta 2 pasos (10 min) cuentan como la misma lluvia
 
 DATOS = "/datos/radar"
 CACHE = os.path.join(DATOS, "rainviewer")
@@ -310,8 +316,8 @@ def nivel(d):
     return 0 if d < UMBRAL else 1 if m < 2 else 2 if m < 10 else 3 if m < 30 else 4
 
 
-def prevision(z, n, v):
-    """Para cada celda: lista de (dBZ máx., nieve) en los pasos 0..PASOS, moviendo la lluvia de ahora."""
+def muestreador(z, n):
+    """Devuelve muestra(x, y, r): (dBZ máx., nieve) en un cuadrado de ± r puntos alrededor de (x, y)."""
     zb, nb = z.tobytes(), n.tobytes()
 
     def muestra(x, y, r):
@@ -325,6 +331,20 @@ def prevision(z, n, v):
                         if d > m:
                             m, s = d, nb[fila + xx]
         return m, s
+    return muestra
+
+
+def origen(v, x, y, t):
+    """Punto del radar de AHORA cuya lluvia estará en (x, y) dentro de t minutos (dos vueltas para seguir la curva)."""
+    vx, vy = v(x, y)
+    sx, sy = x - vx * t, y - vy * t
+    vx, vy = v((x + sx) / 2, (y + sy) / 2)
+    return x - vx * t, y - vy * t
+
+
+def prevision(z, n, v):
+    """Para cada celda: lista de (dBZ máx., nieve) en los pasos 0..PASOS, moviendo la lluvia de ahora."""
+    muestra = muestreador(z, n)
 
     res = {}
     for i in range(FILAS):
@@ -333,14 +353,61 @@ def prevision(z, n, v):
             x, y = a_punto(la, lo)
             serie = []
             for k in range(PASOS + 1):
-                t = k * MIN_PASO
-                # de dónde viene la lluvia que estará aquí dentro de t minutos (dos vueltas para seguir la curva)
-                vx, vy = v(x, y)
-                sx, sy = x - vx * t, y - vy * t
-                vx, vy = v((x + sx) / 2, (y + sy) / 2)
-                serie.append(muestra(x - vx * t, y - vy * t, RADIO))
+                serie.append(muestra(*origen(v, x, y, k * MIN_PASO), RADIO))
             res[(i, j)] = serie
     return res
+
+
+# ---------------------------------------------------------------- ⏳ cuánto va a durar (18 dic. 2026)
+def _r5(m):
+    return int(5 * round(m / 5))
+
+
+def duracion(muestra, v, x, y, k0, kmh, fiable):
+    """⏳ CUÁNTO VA A DURAR la lluvia en el punto (x, y), empezando en el paso k0 (0 si ya llueve).
+
+    LA IDEA: la lluvia pasa por encima como un tren, y dura lo que tarda en pasar entera. Así que se mira «hacia
+    atrás» en el radar de ahora, por la línea por la que viene la lluvia, cuántos km de lluvia hay detrás del frente,
+    y se divide por la velocidad. En la práctica se hace igual que la previsión: paso a paso de 5 en 5 minutos, pero
+    hasta 3 horas en vez de 90 minutos, y hasta que deja de llover (se perdonan huecos secos de 10 min).
+    Se mira el punto justo (sin el margen de ± 3,6 km de la previsión), porque ese margen alargaría la lluvia.
+
+    Devuelve (d1, d2, fuerte): la duración como un margen «entre d1 y d2 minutos» y los minutos de lluvia fuerte
+    (10 mm/h o más). d2 = 999 si sigue lloviendo más de 3 horas. None si no se puede saber.
+
+    POR QUÉ UN MARGEN Y NO UN NÚMERO: el radar supone que la lluvia no cambia de forma mientras se mueve. En un frente
+    (invierno) es casi verdad; una tormenta de verano nace, crece y se deshace en 20-40 minutos. Por eso el margen es
+    de ± 30 % normalmente y de ± 50 % si hay núcleos de tormenta (40 dBZ o más) o si el movimiento no salía claro."""
+    if kmh < 5:
+        return None                     # lluvia casi quieta: no «pasa», así que no se puede calcular cuánto dura
+    fin, fuerte, seco, dmax, largo = k0, 0, 0, 0, True
+    for k in range(k0, k0 + DUR_MAX // MIN_PASO + 1):
+        sx, sy = origen(v, x, y, k * MIN_PASO)
+        if not (0 <= sx < W and 0 <= sy < H):
+            break                       # se sale del radar: sigue lloviendo más allá de lo que se ve
+        d, _ = muestra(sx, sy, 0)
+        if d >= UMBRAL:
+            fin, seco, dmax = k, 0, max(dmax, d)
+            if nivel(d) >= 3:
+                fuerte += 1
+        else:
+            seco += 1
+            if seco > DUR_HUECO:
+                largo = False
+                break
+    # contando pasos se pasa de largo un paso (el primero y el último solo mojan a medias): se quita uno
+    fuerte = max(fuerte - 1, 1 if fuerte else 0) * MIN_PASO
+    if largo:
+        return (DUR_MAX, 999, fuerte)
+    dur = max(MIN_PASO, (fin - k0) * MIN_PASO)
+    m = 0.5 if (dmax >= 40 or not fiable) else 0.3
+    d1 = max(5, _r5(dur * (1 - m)))
+    d2 = max(d1 + 5, _r5(dur * (1 + m)))
+    return (d1, d2, fuerte)
+
+
+def campos_dur(du):
+    return {} if du is None else {"d1": du[0], "d2": du[1], "df": du[2]}
 
 
 # ---------------------------------------------------------------- avisos push (Firebase)
@@ -551,6 +618,8 @@ def avisa_iphones(tok, cand, estado, ahora, prueba=False):
                 continue
         datos = {"tipo": d["tipo"], "ll": int(ll), "n": n, "nv": int(d.get("nv", 0)), "rb": int(d.get("rb", -1)),
                  "kmh": int(d.get("kmh", 0)), "s": b.get("s") or "tu zona", "p": 1 if prueba else 0}
+        if d.get("d2") is not None:
+            datos.update(d1=int(d["d1"]), d2=int(d["d2"]), df=int(d.get("df", 0)))
         tareas.append((b, datos, int(max(300, min(3600, eta * 60 + 900)))))
     if not tareas:
         return 0, 0
@@ -603,6 +672,7 @@ def vuelta(sin_enviar=False):
     kp = km_por_punto(42.6)
     kmh = math.hypot(*vg) * kp * 60
     serie = prevision(z1, n1, v)
+    muestra = muestreador(z1, n1)
 
     try:
         estado = json.load(open(ESTADO))
@@ -624,11 +694,15 @@ def vuelta(sin_enviar=False):
         bases[clave] = base
         llueve = s[0][0] >= UMBRAL
         llega = next((k for k in range(1, PASOS + 1) if s[k][0] >= UMBRAL), None)
+        # ⏳ cuánto va a durar (desde ahora si ya llueve, desde que llegue si no). Va en todos los avisos de la celda.
+        du = duracion(muestra, v, x, y, 0 if llueve else llega, vel * 60, ok) if (llueve or llega is not None) else None
+        base.update(campos_dur(du))
+        extra = [du[0], du[1], du[2]] if du else []
         if llueve:
-            celdas[clave] = [0, nivel(s[0][0]), 1 if s[0][1] else 0]
+            celdas[clave] = [0, nivel(s[0][0]), 1 if s[0][1] else 0] + extra
         elif llega is not None:
             ll = f1["time"] + llega * MIN_PASO * 60
-            celdas[clave] = [int(ll), max(nivel(d) for d, _ in s[llega:llega + 4]), 1 if s[llega][1] else 0]
+            celdas[clave] = [int(ll), max(nivel(d) for d, _ in s[llega:llega + 4]), 1 if s[llega][1] else 0] + extra
 
         if llueve:
             nv = max(nivel(d) for d, _ in s[0:7])            # lo más fuerte de la próxima media hora
@@ -714,7 +788,8 @@ def vuelta(sin_enviar=False):
     if sin_enviar:
         for tema, d, _, _ in envios:
             print("  (no se manda)", tema, d["tipo"], "llega:", datetime.datetime.fromtimestamp(int(d.get("ll", ahora))).strftime("%H:%M"),
-                  "nivel", d.get("n", "-"))
+                  "nivel", d.get("n", "-"),
+                  "durará: %s-%s min (fuerte %s min)" % (d["d1"], d["d2"], d.get("df", 0)) if "d2" in d else "durará: no se sabe")
     os.makedirs(os.path.dirname(ESTADO), exist_ok=True)
     with open(ESTADO + ".tmp", "w") as f:
         json.dump(estado, f, separators=(",", ":"))
@@ -732,7 +807,8 @@ def prueba(lat, lon, minutos):
     la, lo = centro(*c)
     ll = int(time.time() + minutos * 60)
     d = {"tema": "lluvia", "tipo": "llega", "c": "%d_%d" % c, "la": "%.2f" % la, "lo": "%.2f" % lo, "ve": "0.6",
-         "vn": "0.1", "rb": 6, "kmh": 37, "fr": int(time.time()), "ll": ll, "n": 2, "nv": 0, "mmh": "4.0", "prueba": 1}
+         "vn": "0.1", "rb": 6, "kmh": 37, "fr": int(time.time()), "ll": ll, "n": 2, "nv": 0, "mmh": "4.0", "prueba": 1,
+         "d1": 25, "d2": 45, "df": 10}
     ok = envia(token_fcm(), "lluvia_%d_%d" % c, d, True, 900)
     print("Aviso de prueba a la celda %d_%d: %s" % (c[0], c[1], "mandado" if ok else "NO se ha podido mandar"))
     # 📱 y a los iPhone de esa celda

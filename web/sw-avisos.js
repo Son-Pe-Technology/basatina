@@ -23,6 +23,17 @@ function hora(ms) {
   catch (e) { const d = new Date(ms); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
 }
 
+// ⏳ cuánto va a durar (18 dic. 2026): igual que LluviaPush.duracion() en Android
+function tiempo(m) { return m < 60 ? m + ' min' : Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + (m % 60) + ' min' : ''); }
+function duracion(d, yaLlueve) {
+  const d1 = +d.d1 || 0, d2 = +d.d2 || 0, df = +d.df || 0;
+  if (d1 <= 0 || d2 <= 0) return '';
+  let t = d2 >= 999 ? (yaLlueve ? 'Para rato: seguirá más de 3 horas' : 'Para rato: durará más de 3 horas')
+                    : (yaLlueve ? 'Seguirá entre ' : 'Durará entre ') + (d2 < 60 ? d1 + ' y ' + d2 + ' min' : tiempo(d1) + ' y ' + tiempo(d2));
+  if (df >= 5) t += '; lo fuerte, unos ' + tiempo(df);
+  return t + '. ';
+}
+
 function textos(d) {
   // aviso genérico (por si más adelante el servidor manda otros avisos): {t: título, b: texto}
   if (d.t) return {tit: d.t, txt: d.b || ''};
@@ -39,6 +50,7 @@ function textos(d) {
   const rb = +d.rb, kmh = +d.kmh || 0;
   if (kmh >= 5 && rb >= 0 && rb < 8) txt += 'Viene del ' + RB[rb] + ' a unos ' + kmh + ' km/h. ';
   else if (d.tipo === 'empieza') txt += 'Se ha formado encima, sin venir de otro sitio. ';
+  txt += duracion(d, d.tipo !== 'llega' || mins < 1);
   txt += 'Radar en directo (RainViewer) · previsión de BasatiNA.';
   return {tit, txt};
 }

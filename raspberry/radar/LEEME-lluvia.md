@@ -62,3 +62,18 @@ Con un iPhone apuntado (avisos activados en Ajustes), el mismo aviso de prueba d
 `sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py --prueba 42.82 -1.64 14`
 Al final dice cuántos iPhone hay en esa celda y a cuántos se les ha entregado. En el registro salen líneas
 «avisos a iPhone: N/M».
+
+## ⏳ Cuánto va a durar (18 dic. 2026)
+Cada aviso dice también cuánto va a durar la lluvia: «Durará entre 20 y 40 min; lo fuerte, unos 10 min» (o «Para
+rato: más de 3 horas»). Lo calcula `duracion()` en `lluvia_llega.py`: mira en el radar cuántos km de lluvia vienen
+detrás del frente y los divide por la velocidad. Se da como margen (± 30 %, o ± 50 % con tormentas o movimiento poco
+claro) porque las tormentas cambian de forma mientras se mueven. Si la lluvia está casi quieta, no se dice nada.
+Va en los campos `d1`, `d2` (999 = más de 3 h) y `df` del aviso y en las celdas de `lluvia_llega.json`.
+- Android: lo enseña la APK 6.6 (versión 46) o más nueva; las anteriores siguen igual, sin la duración.
+- iPhone y tarjeta del Inicio: sale solo, sin instalar nada.
+
+### Actualizar el HP
+```
+sudo -u basatina curl -fsSL -o /home/basatina/radar/lluvia_llega.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia_llega.py
+sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py --sin-enviar
+```
