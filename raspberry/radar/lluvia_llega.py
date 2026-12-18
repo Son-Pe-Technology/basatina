@@ -38,13 +38,25 @@ NECESITA (una sola vez, ver raspberry/radar/LEEME-lluvia.md):
     FIREBASE_SA de GitHub). Permisos 640, dueño root, grupo basatina. Nunca va en el repositorio.
   · Pillow y python3-jwt (ya están: los usan lluvia_caida.py y kapildui.py).
 
+📱 iPHONE Y NAVEGADORES (18 dic. 2026): la web basatina.es puesta en la pantalla de inicio del iPhone no tiene la
+app de Android, así que no le sirven los temas de Firebase. Se avisa con «Web Push», el sistema estándar de avisos
+para webs (en el iPhone, desde iOS 16.4 y solo con BasatiNA añadida a la pantalla de inicio):
+  · Cada iPhone que activa el aviso guarda en Firestore (colección «pushweb») su «buzón» de avisos (la dirección que
+    le da Apple), su celda, el pueblo y sus ajustes (antelación, intensidad mínima, horas de silencio).
+  · Este programa, cuando hay lluvia llegando a una celda, busca en «pushweb» los buzones de esa celda y decide
+    para CADA UNO si toca avisar (el iPhone no puede decidir él solo: Apple obliga a enseñar todo aviso que llega).
+    Así a cada iPhone le llega un solo aviso por episodio (y otro si va a ir a más), cuando faltan los minutos que eligió.
+  · Los avisos van firmados con una llave propia («VAPID»): se crea sola la primera vez en ~/radar/.vapid.pem y su
+    parte pública se deja en «rutas_casa»/radar/vapid.json, que es de donde la lee la web. No hay que copiar nada.
+  · Si Apple dice que un buzón ya no existe (la persona quitó BasatiNA o los permisos), se borra de «pushweb».
+
 PROBAR:
   python3 lluvia_llega.py --sin-enviar            calcula y enseña lo que mandaría, sin mandar nada
   python3 lluvia_llega.py --prueba 42.82 -1.53 14  manda un aviso de PRUEBA a la celda de ese punto: «llega en 14 min»
 
 Radar: RainViewer (uso gratuito citando la fuente; límite 100 peticiones por minuto: aquí ~9 cada 10 minutos).
 """
-import argparse, concurrent.futures, datetime, glob, io, json, math, os, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, base64, concurrent.futures, datetime, glob, io, json, math, os, struct, sys, time, urllib.error, urllib.parse, urllib.request
 
 from PIL import Image, ImageChops, ImageStat
 
@@ -68,7 +80,11 @@ CACHE = os.path.join(DATOS, "rainviewer")
 PUBLICO = os.path.join(DATOS, "publico", "lluvia_llega.json")
 REGISTRO = os.path.join(DATOS, "registro.log")
 ESTADO = os.path.expanduser("~/radar/lluvia_llega_estado.json")
-TOKEN = os.path.expanduser("~/radar/.fcm_token.json")
+TOKEN = os.path.expanduser("~/radar/.google_token.json")   # 18 dic.: nombre nuevo porque ahora vale también para Firestore
+VAPID = os.path.expanduser("~/radar/.vapid.pem")            # llave para firmar los avisos de los iPhone (se crea sola)
+VAPID_PUB = os.path.join(DATOS, "publico", "vapid.json")    # su parte pública, para la web
+VAPID_SUB = "mailto:pedro@sonpe-technology.es"              # Apple exige un contacto en la firma
+FS = "https://firestore.googleapis.com/v1/projects/%s/databases/(default)/documents" % "basatina-9a8b5"
 SA = "/etc/basatina/firebase-sa.json"
 PROYECTO = "basatina-9a8b5"
 UA = {"User-Agent": "BasatiNA-lluvia/1.0 (+https://basatina.es)"}
@@ -338,7 +354,7 @@ def token_fcm():
     import jwt   # python3-jwt
     sa = json.load(open(SA))
     ahora = int(time.time())
-    firma = jwt.encode({"iss": sa["client_email"], "scope": "https://www.googleapis.com/auth/firebase.messaging",
+    firma = jwt.encode({"iss": sa["client_email"], "scope": "https://www.googleapis.com/auth/firebase.messaging https://www.googleapis.com/auth/datastore",
                         "aud": sa["token_uri"], "iat": ahora, "exp": ahora + 3600}, sa["private_key"], algorithm="RS256")
     r = json.loads(pide(sa["token_uri"], datos=urllib.parse.urlencode(
         {"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer", "assertion": firma}).encode(),
@@ -359,6 +375,197 @@ def envia(tok, tema, datos, alta=True, ttl=1800):
     except Exception as e:
         apunta("no se pudo mandar a %s: %s" % (tema, e))
         return False
+
+
+# ---------------------------------------------------------------- 📱 avisos a los iPhone (Web Push), 18 dic. 2026
+def b64u(b):
+    return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+
+
+def b64d(t):
+    return base64.urlsafe_b64decode(t + "=" * (-len(t) % 4))
+
+
+def vapid_clave():
+    """La llave que firma los avisos. Si no existe, se crea (una sola vez) y se publica su parte pública."""
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import ec
+    if os.path.exists(VAPID):
+        priv = serialization.load_pem_private_key(open(VAPID, "rb").read(), None)
+    else:
+        priv = ec.generate_private_key(ec.SECP256R1())
+        fd = os.open(VAPID, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "wb") as f:
+            f.write(priv.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8,
+                                       serialization.NoEncryption()))
+        apunta("creada la llave de los avisos de iPhone (%s)" % VAPID)
+    pub = b64u(priv.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint))
+    try:
+        if json.load(open(VAPID_PUB)).get("k") != pub:
+            raise ValueError
+    except Exception:
+        os.makedirs(os.path.dirname(VAPID_PUB), exist_ok=True)
+        with open(VAPID_PUB + ".tmp", "w") as f:
+            json.dump({"k": pub}, f)
+        os.replace(VAPID_PUB + ".tmp", VAPID_PUB)
+    return priv, pub
+
+
+def wp_cifra(p256dh, auth, texto):
+    """Cifra el aviso para ese iPhone (norma RFC 8291, «aes128gcm»): solo él puede leerlo, ni Apple."""
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    ua_pub, secreto = b64d(p256dh), b64d(auth)
+    mia = ec.generate_private_key(ec.SECP256R1())
+    as_pub = mia.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
+    comun = mia.exchange(ec.ECDH(), ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), ua_pub))
+    ikm = HKDF(hashes.SHA256(), 32, secreto, b"WebPush: info\x00" + ua_pub + as_pub).derive(comun)
+    sal = os.urandom(16)
+    cek = HKDF(hashes.SHA256(), 16, sal, b"Content-Encoding: aes128gcm\x00").derive(ikm)
+    nonce = HKDF(hashes.SHA256(), 12, sal, b"Content-Encoding: nonce\x00").derive(ikm)
+    return sal + struct.pack(">I", 4096) + bytes([len(as_pub)]) + as_pub + AESGCM(cek).encrypt(nonce, texto + b"\x02", None)
+
+
+def wp_envia(llave, pub, sub, datos, ttl):
+    """Manda un aviso a un iPhone. Devuelve el código HTTP (201 = entregado a Apple; 404/410 = ese buzón ya no existe)."""
+    import jwt
+    ep = sub["ep"]
+    u = urllib.parse.urlsplit(ep)
+    firma = jwt.encode({"aud": "%s://%s" % (u.scheme, u.netloc), "exp": int(time.time()) + 12 * 3600, "sub": VAPID_SUB},
+                       llave, algorithm="ES256")
+    cuerpo = wp_cifra(sub["k"], sub["a"], json.dumps(datos, separators=(",", ":"), ensure_ascii=False).encode())
+    req = urllib.request.Request(ep, data=cuerpo, method="POST", headers=dict(UA, **{
+        "Authorization": "vapid t=%s, k=%s" % (firma, pub), "Content-Encoding": "aes128gcm",
+        "Content-Type": "application/octet-stream", "TTL": str(int(ttl)), "Urgency": "high"}))
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:
+        return 0
+
+
+def _fs_valor(v):
+    for k, x in v.items():
+        if k == "integerValue":
+            return int(x)
+        if k == "doubleValue":
+            return float(x)
+        if k == "arrayValue":
+            return [_fs_valor(y) for y in x.get("values", [])]
+        if k == "nullValue":
+            return None
+        return x
+
+
+def fs_buzones(tok, claves):
+    """Los iPhone apuntados en esas celdas (colección «pushweb» de Firestore)."""
+    res, claves = [], sorted(claves)
+    for n in range(0, len(claves), 30):          # Firestore deja buscar 30 valores de una vez
+        q = {"structuredQuery": {"from": [{"collectionId": "pushweb"}], "where": {"fieldFilter": {
+            "field": {"fieldPath": "c"}, "op": "IN",
+            "value": {"arrayValue": {"values": [{"stringValue": c} for c in claves[n:n + 30]]}}}}}}
+        r = json.loads(pide(FS + ":runQuery", intentos=2, datos=json.dumps(q).encode(),
+                            cabeceras={"Authorization": "Bearer " + tok, "Content-Type": "application/json"}))
+        for x in r:
+            d = x.get("document")
+            if d:
+                b = {k: _fs_valor(v) for k, v in d.get("fields", {}).items()}
+                b["id"] = d["name"].rsplit("/", 1)[1]
+                if b.get("ep") and b.get("k") and b.get("a") and b.get("on", True):
+                    res.append(b)
+    return res
+
+
+def fs_borra(tok, id_):
+    try:
+        req = urllib.request.Request(FS + "/pushweb/" + urllib.parse.quote(id_), method="DELETE",
+                                     headers=dict(UA, Authorization="Bearer " + tok))
+        urllib.request.urlopen(req, timeout=20).read()
+    except Exception as e:
+        apunta("no se pudo borrar el buzón %s: %s" % (id_[:6], e))
+
+
+def en_silencio(sil):
+    try:
+        a, b = int(sil[0]), int(sil[1])
+    except Exception:
+        return False
+    h = time.localtime().tm_hour
+    return a != b and ((a <= h < b) if a < b else (h >= a or h < b))
+
+
+def hora_corregida(d, b):
+    """Igual que LluviaPush.java: corrige la hora de llegada según en qué parte de la celda está ese iPhone."""
+    ll = float(d["ll"])
+    try:
+        ve, vn = float(d["ve"]), float(d["vn"])
+        v = math.hypot(ve, vn)
+        if v > 0.05 and d["tipo"] != "empieza" and b.get("la") is not None:
+            la0, lo0 = float(d["la"]), float(d["lo"])
+            de = (float(b["lo"]) - lo0) * 111.32 * math.cos(math.radians(la0))
+            dn = (float(b["la"]) - la0) * 111.32
+            s = max(-8, min(8, (de * ve + dn * vn) / v))
+            ll += s / v * 60
+    except Exception:
+        pass
+    return ll
+
+
+def avisa_iphones(tok, cand, estado, ahora, prueba=False):
+    """cand: {celda: datos del aviso}. Decide para cada iPhone si toca avisar y se lo manda."""
+    if not cand:
+        return 0, 0
+    try:
+        buzones = fs_buzones(tok, cand.keys())
+    except Exception as e:
+        apunta("no se pudo leer la lista de iPhones: %s" % e); return 0, 0
+    if not buzones:
+        return 0, 0
+    llave, pub = vapid_clave()
+    tareas = []
+    for b in buzones:
+        d = cand.get(b.get("c"))
+        if not d:
+            continue
+        st = estado.setdefault(d["c"], {"f": "seco"})
+        w = st.setdefault("w", {})
+        ya = int(w.get(b["id"], 0))
+        n = int(d.get("n", 1))
+        ll = hora_corregida(d, b)
+        eta = (ll - ahora) / 60
+        if not prueba:
+            if n < int(b.get("min") or 1):
+                continue
+            if d["tipo"] == "llega" and (eta > int(b.get("ant") or 30) or ya):
+                continue                       # aún falta más de lo que pidió, o ya se le avisó de esta lluvia
+            if d["tipo"] == "empieza" and ya:
+                continue
+            if d["tipo"] == "masfuerte" and (ya >= n or n < 3):
+                continue
+            w[b["id"]] = max(ya, n)            # en horas de silencio también se apunta: así no le llega luego
+            if en_silencio(b.get("sil")):
+                continue
+        datos = {"tipo": d["tipo"], "ll": int(ll), "n": n, "nv": int(d.get("nv", 0)), "rb": int(d.get("rb", -1)),
+                 "kmh": int(d.get("kmh", 0)), "s": b.get("s") or "tu zona", "p": 1 if prueba else 0}
+        tareas.append((b, datos, int(max(300, min(3600, eta * 60 + 900)))))
+    if not tareas:
+        return 0, 0
+    with concurrent.futures.ThreadPoolExecutor(8) as ex:
+        codigos = list(ex.map(lambda t: wp_envia(llave, pub, t[0], t[1], t[2]), tareas))
+    ok = 0
+    for (b, _, _), c in zip(tareas, codigos):
+        if 200 <= c < 300:
+            ok += 1
+        elif c in (404, 410):
+            fs_borra(tok, b["id"])
+            apunta("buzón de iPhone caducado, borrado (%s…)" % b["id"][:6])
+        else:
+            apunta("aviso a iPhone no entregado (código %s, %s)" % (c, urllib.parse.urlsplit(b["ep"]).netloc))
+    return ok, len(tareas)
 
 
 def rumbo_de(vx, vy):
@@ -403,7 +610,7 @@ def vuelta(sin_enviar=False):
     except Exception:
         estado, primera = {}, True
     viejo = edad > 30           # RainViewer va con retraso: no se avisa con datos viejos
-    envios, celdas = [], {}
+    envios, celdas, bases = [], {}, {}
     for (i, jj), s in serie.items():
         clave = "%d_%d" % (i, jj)
         st = estado.get(clave, {"f": "seco"})
@@ -414,6 +621,7 @@ def vuelta(sin_enviar=False):
         base = {"tema": "lluvia", "c": clave, "la": "%.2f" % la, "lo": "%.2f" % lo,
                 "ve": "%.3f" % (vx * kp), "vn": "%.3f" % (-vy * kp), "rb": rumbo_de(vx, vy),
                 "kmh": int(round(vel * 60)), "fr": int(f1["time"])}
+        bases[clave] = base
         llueve = s[0][0] >= UMBRAL
         llega = next((k for k in range(1, PASOS + 1) if s[k][0] >= UMBRAL), None)
         if llueve:
@@ -481,6 +689,28 @@ def vuelta(sin_enviar=False):
         tok = token_fcm()
         with concurrent.futures.ThreadPoolExecutor(8) as ex:
             mandados = sum(ex.map(lambda e: envia(tok, e[0], e[1], e[2], e[3]), envios))
+
+    # 📱 iPhone (Web Push): las celdas con lluvia en camino (a 60 min o menos) o que empiezan / van a más ahora
+    cand = {}
+    if not viejo and not primera:
+        for clave, st in estado.items():
+            c = celdas.get(clave)
+            if st.get("f") == "aviso" and c and c[0] > 0 and (c[0] - ahora) / 60 <= AVISA_MIN and clave in bases:
+                cand[clave] = dict(bases[clave], tipo="llega", ll=c[0], n=c[1], nv=c[2])
+        for _, d, _, _ in envios:
+            if d["tipo"] in ("empieza", "masfuerte"):
+                cand[d["c"]] = d
+    try:
+        if not sin_enviar:
+            vapid_clave()                       # crea la llave la primera vez y publica su parte pública
+            if cand:
+                wok, wtot = avisa_iphones(token_fcm(), cand, estado, ahora)
+                if wtot:
+                    apunta("avisos a iPhone: %d/%d" % (wok, wtot))
+        elif cand:
+            print("  (no se manda) celdas que mirarían los iPhone:", ", ".join(sorted(cand)))
+    except Exception as e:
+        apunta("avisos a iPhone: error %s: %s" % (type(e).__name__, e))
     if sin_enviar:
         for tema, d, _, _ in envios:
             print("  (no se manda)", tema, d["tipo"], "llega:", datetime.datetime.fromtimestamp(int(d.get("ll", ahora))).strftime("%H:%M"),
@@ -505,6 +735,9 @@ def prueba(lat, lon, minutos):
          "vn": "0.1", "rb": 6, "kmh": 37, "fr": int(time.time()), "ll": ll, "n": 2, "nv": 0, "mmh": "4.0", "prueba": 1}
     ok = envia(token_fcm(), "lluvia_%d_%d" % c, d, True, 900)
     print("Aviso de prueba a la celda %d_%d: %s" % (c[0], c[1], "mandado" if ok else "NO se ha podido mandar"))
+    # 📱 y a los iPhone de esa celda
+    wok, wtot = avisa_iphones(token_fcm(), {d["c"]: d}, {}, time.time(), prueba=True)
+    print("iPhones apuntados en esa celda: %d · avisos entregados: %d" % (wtot, wok))
     return 0 if ok else 1
 
 

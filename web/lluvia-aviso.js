@@ -77,7 +77,7 @@ if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRend
     <div class="note" style="margin-top:8px">📍 <span id="llPos">${l.pos?'Vigilando alrededor de '+esc(l.pos[2]):'Buscando dónde estás…'}</span>. Se actualiza cada vez que abres la app. Si no das permiso de ubicación, se usa el pueblo de El tiempo.</div>
     ${VER()>=31?son('Lluvia','lluvia')+son('Lluvia con truenos','tormenta','(si va a llover fuerte)'):''}
     ${SRV()?'':'<div class="note">Android comprueba más o menos cada 15 minutos (puede retrasarlo un poco para ahorrar batería).</div>'}
-   </div>`:'<div class="note" style="margin-top:6px">📲 Llega con la app de Android 4.9 o más nueva. Actualízala desde «Buscar nueva versión de la app» o Google Play.</div>'}</div>`);
+   </div>`:(NAT()?'<div class="note" style="margin-top:6px">📲 Llega con la app de Android 4.9 o más nueva. Actualízala desde «Buscar nueva versión de la app» o Google Play.</div>':'<div id="llWeb"></div>')}</div>`);   // 📱 18 dic. 2026: en la web (iPhone) lo rellena lluvia-web.js
   const v=V(),okV=NAT()&&VER()>=31,kTxt=k=>'rachas de '+k+' km/h o más';
   el.insertAdjacentHTML('beforeend',`<div class="card" id="ajVi"><b>💨 Aviso de viento</b>
    <div class="note">Te avisa en el móvil cuando en la próxima hora va a haber rachas de viento fuertes en la zona que elijas, con la fuerza, de dónde viene y dónde.</div>
