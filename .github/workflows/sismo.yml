@@ -24,7 +24,7 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add web/sismo.js tools/sismo_info.txt
           git commit -m "Terremotos y fallas actualizados" || exit 0
-          git pull --rebase
+          git pull --rebase -X theirs
           python3 tools/make_version.py
           git add web/version.json
           git commit -m "Nueva versión de la pantalla" || true

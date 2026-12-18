@@ -27,7 +27,7 @@ jobs:
           git add tools/abiertos_info.txt
           [ -f web/abiertos.js ] && git add web/abiertos.js
           git commit -m "Datos abiertos de Navarra actualizados" || exit 0
-          git pull --rebase
+          git pull --rebase -X theirs
           python3 tools/make_version.py
           git add web/version.json
           git commit -m "Nueva versión de la pantalla" || true
