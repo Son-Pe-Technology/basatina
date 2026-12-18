@@ -37,3 +37,28 @@ La tarea antigua sigue de reserva: solo trabaja si `lluvia_llega.json` tiene má
 - Registro: `/datos/radar/registro.log` (líneas «lluvia_llega:»).
 - Resumen público: `<rutas_casa>/radar/lluvia_llega.json` (lo lee el Inicio: tarjeta `web/lluvia-llega.js`).
 - Estado de cada celda (para no repetir avisos): `/home/basatina/radar/lluvia_llega_estado.json`.
+
+## 📱 Avisos también a los iPhone (18 dic. 2026)
+El mismo programa avisa ahora a los iPhone que tienen BasatiNA en la pantalla de inicio y han tocado
+«🔔 Activar avisos de lluvia» en Ajustes (web: `web/lluvia-web.js` y `web/sw-avisos.js`). Va por «Web Push», el
+sistema estándar de avisos para webs, no por los temas de Firebase (eso es solo de la app Android).
+- Cada iPhone apuntado es un documento de Firestore `pushweb/<código al azar>` con su buzón de Apple, la celda, el
+  pueblo y sus ajustes. El programa los busca solo cuando hay lluvia llegando a alguna celda (pocas lecturas).
+- La llave que firma los avisos se crea sola la primera vez (`/home/basatina/radar/.vapid.pem`, entra en la copia de
+  seguridad) y su parte pública queda en `<rutas_casa>/radar/vapid.json`. **Si se borra la llave, los iPhone tienen
+  que volver a abrir BasatiNA para apuntarse con la nueva** (lo hacen solos al abrirla).
+- No hace falta instalar nada: usa python3-jwt y python3-cryptography, que ya están.
+
+### Actualizar el HP (una vez)
+```
+sudo -u basatina curl -fsSL -o /home/basatina/radar/lluvia_llega.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia_llega.py
+sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py
+ls /datos/radar/publico/vapid.json
+```
+Y publicar las reglas de Firestore (bloque «pushweb» de `firestore.rules`): Firebase → Firestore → Reglas → pegar → Publicar.
+
+### Probar
+Con un iPhone apuntado (avisos activados en Ajustes), el mismo aviso de prueba de siempre le llega también:
+`sudo -u basatina python3 /home/basatina/radar/lluvia_llega.py --prueba 42.82 -1.64 14`
+Al final dice cuántos iPhone hay en esa celda y a cuántos se les ha entregado. En el registro salen líneas
+«avisos a iPhone: N/M».

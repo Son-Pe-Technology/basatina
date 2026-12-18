@@ -302,6 +302,31 @@ service cloud.firestore {
         && request.time > resource.data.ultimo + duration.value(1, 'm');
     }
 
+    // ---------- 📱 avisos de lluvia en el iPhone (18 dic. 2026, web/lluvia-web.js) ----------
+    // pushweb/{código}: el «buzón» de avisos de un iPhone (la dirección que le da Apple), su celda y sus ajustes.
+    // El código es al azar (32 letras) y solo lo sabe ese iPhone: con él crea, cambia o borra su documento.
+    // Nadie puede leerlos desde la web: solo el servidor de casa (raspberry/radar/lluvia_llega.py, con la cuenta
+    // de servicio) y los administradores (regla de arriba). Sin nombre, correo ni cuenta.
+    function pwOk(d) {
+      return d.keys().hasAll(['ep', 'k', 'a', 'c', 'ant', 'min', 'on', 't', 'v'])
+        && d.keys().hasOnly(['ep', 'k', 'a', 'c', 'la', 'lo', 's', 'ant', 'min', 'sil', 'on', 't', 'v'])
+        && d.ep is string && d.ep.size() < 800
+        && d.ep.matches('https://([a-z0-9.-]+[.])?(push[.]apple[.]com|googleapis[.]com|mozilla[.]com|notify[.]windows[.]com)/.*')
+        && d.k is string && d.k.size() < 200 && d.a is string && d.a.size() < 100
+        && d.c is string && d.c.matches('[0-9]{1,2}_[0-9]{1,2}|fuera')
+        && (!('la' in d) || (d.la is number && d.la > 40 && d.la < 45))
+        && (!('lo' in d) || (d.lo is number && d.lo > -4 && d.lo < 1))
+        && (!('s' in d) || (d.s is string && d.s.size() <= 40))
+        && d.ant is int && d.ant >= 5 && d.ant <= 90
+        && d.min is int && d.min >= 1 && d.min <= 4
+        && (!('sil' in d) || (d.sil is list && d.sil.size() == 2))
+        && d.on is bool && d.t is int && d.v is int;
+    }
+    match /pushweb/{id} {
+      allow create, update: if id.matches('[A-Za-z0-9]{32}') && pwOk(request.resource.data);
+      allow delete: if id.matches('[A-Za-z0-9]{32}');
+    }
+
     // ---------- bloqueados: solo administradores (regla de arriba) ----------
   }
 }
