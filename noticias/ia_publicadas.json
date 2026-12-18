@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "82d14f5727ac",
+   "pub": "2026-12-18T14:15Z",
+   "titulo": "Anasinf cumple 30 años con 150 clientes y apuesta por la inteligencia artificial",
+   "texto": "La cooperativa navarra Anasinf alcanza su tercer decenio de actividad en diciembre de este año con una trayectoria marcada por el crecimiento sostenido. Desde que iniciara operaciones en 1996 con apenas una docena de clientes, la compañía ha multiplicado por diez su cartera de empresas, que ahora supera los 150 negocios activos repartidos principalmente entre Navarra y País Vasco. Su plantilla también se ha expandido: de las cuatro personas con las que comenzó, ha pasado a contar con catorce trabajadores.\n\nAinhoa Castellano dirige la empresa desde 2010 y destaca cómo la firma ha sabido adaptarse a las necesidades cambiantes del tejido empresarial. \"Hemos acompañado a las organizaciones en sus transformaciones digitales manteniendo una relación cercana\", explica. Entre sus clientes figuran nombres como Cinfa, Talleres Roiri, Navarban y Artain25. La compañía, con sede en Villava, también ha desarrollado proyectos con valor social para entidades como la Asociación de Personas Sordas de Navarra y colectivos de personas con discapacidad.\n\nLa actividad de Anasinf se organiza en cuatro áreas principales. La primera abarca sistemas, infraestructuras y ciberseguridad, con certificación ISO27001. La segunda se centra en implantación de sistemas ERP, particularmente Odoo. El desarrollo de software personalizado constituye la tercera línea, mientras que la cuarta, más reciente, se dedica a soluciones de inteligencia artificial para empresas que buscan automatizar procesos como la elaboración de presupuestos.\n\nDesde su fundación, Anasinf ha optado por un modelo de economía social que permite que sus empleados participen en el proyecto empresarial. Los fundadores fueron Rafael Castellano, su hija Ainhoa, José Luis Jiménez y Eusebio Baños. Rafael llegó a Navarra después de trabajar décadas en puestos directivos de la multinacional Olivetti con la intención de impulsar un negocio más cercano a los clientes. La facturación ha crecido aproximadamente un diez por ciento en años recientes, según Castellano, quien subraya que persiguen \"un crecimiento equilibrado guiado por los valores de la economía social\".",
+   "pueblo": "Villava",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-navarra-anasinf-celebra-su-30-aniversario-cuadruplicando-la-cartera-de-clientes-y-operando-en-tres-regiones/"
+    }
+   ]
+  },
+  {
    "id": "9a2031cc1fea",
    "pub": "2026-12-18T14:12Z",
    "titulo": "Reybesa abre sus puertas en Tudela para conmemorar su primer cuarto de siglo",
@@ -2344,29 +2358,6 @@
     {
      "f": "COPE",
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/osasuna-cierra-temporada-beneficio-record-5-6-millones-contando-ventas-areso-victor-munoz-deuda-neta-queda-62-7-millones-euros-20261204_3488772.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "560aee5fcd5b",
-   "pub": "2026-12-04T20:41Z",
-   "titulo": "Tudela aprueba presupuestos de 57,5 millones para 2027 sin subir impuestos",
-   "texto": "El Ayuntamiento de Tudela presentó este viernes el proyecto de presupuestos para 2027, que alcanza 57.558.784 euros, un 5,62% más que 2026. Las cuentas mantienen congelados los tributos municipales e incrementan la inversión en servicios sociales, infraestructuras y cultura. El pleno votará el proyecto el 22 de diciembre. Destaca la asignación de un millón de euros para la primera fase de la Casa de Cultura en el antiguo convento de San Francisco, 350.000 euros para equipamiento de las nuevas piscinas de Narangel y un 48% más para parques y jardines. En lo social, se redistribuirán 160.000 euros de cooperación internacional hacia entidades locales, con aumentos en atención a personas sin hogar y comedores escolares.",
-   "pueblo": "Tudela",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/tudela-presenta-un-presupuesto-record-de-575-millones-para-2027-con-los-impuestos-municipales-congelados/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/noticias/tudela-presenta-presupuesto-record-57-5-millones-2027-impuestos-congelados-20261204_3488486.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-tudela-contara-2027-nuevo-presupuesto-record-575-millones-euros-562-mas-2026-20261204132030.html"
     }
    ],
    "auto": true
