@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "9a2031cc1fea",
+   "pub": "2026-12-18T14:12Z",
+   "titulo": "Reybesa abre sus puertas en Tudela para conmemorar su primer cuarto de siglo",
+   "texto": "Grupo Reybesa organizó una jornada de puertas abiertas este viernes en su sede del polígono Las Labradas para celebrar veinticinco años de presencia en Tudela. Durante el acto reunió a representantes de empresas de la zona, proveedores e instituciones locales para mostrar su evolución y las nuevas soluciones tecnológicas que ofrece al mercado.\n\nEl alcalde Alejandro Toquero inauguró el evento y subrayó la importancia de que empresas familiares como Reybesa «mantengan valores como el esfuerzo y la responsabilidad sin renunciar a la modernización e innovación». También destacó que la compañía recibió en noviembre el X Premio Empresa Familiar Navarra de ADEFAN. Toquero tuvo, además, palabras de cariño en recuerdo de Telesforo Redín, fundador de la empresa, que falleció recientemente.\n\nLa delegación tudelana nació en 2001 con el propósito de acercar servicios técnicos y comerciales a negocios del sur de Navarra. Según Fernando Redín, director comercial, «la proximidad con las empresas de la Ribera es lo que sigue identificándonos después de estos veinticinco años». Los visitantes pudieron recorrer dos naves donde conocieron equipos de las marcas Linde, Hikrobot y Pudu: carretillas eléctricas, vehículos de guiado automático, robots de limpieza y sistemas de alquiler a corto plazo, además de soluciones Nilfisk de limpieza profesional.\n\nRedín explicó que la exhibición de tecnología responde a su apuesta por la automatización, con el objetivo de que las empresas de la zona aumenten su seguridad y rapidez operativa. «Estas soluciones permiten que los equipos se concentren en labores que aportan mayor valor», precisó. Durante la jornada también intervino Jordi Ríos, responsable de producto de Pudu Robotics, con una charla sobre automatización en limpieza industrial.",
+   "pueblo": "Tudela",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/18/reybesa-celebra-25-anos-arraigo-tudela-mirada-puesta-automatizacion-846373-84.html"
+    }
+   ]
+  },
+  {
    "id": "a998c3aeac8c",
    "pub": "2026-12-18T13:05Z",
    "titulo": "Gobierno y sector agrario pactan estrategia común ante la futura PAC",
@@ -2349,25 +2367,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-tudela-contara-2027-nuevo-presupuesto-record-575-millones-euros-562-mas-2026-20261204132030.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "3fef5277d4a6",
-   "pub": "2026-12-04T10:36Z",
-   "titulo": "Carlos Vives llena el Navarra Arena en el Día de Navarra",
-   "texto": "El artista actuó anoche en Pamplona en su única fecha europea, con un concierto que formó parte de los actos del Día de Navarra. Según Diario de Navarra, cerca de 9.000 personas asistieron al espectáculo. Vives, ganador de dos Grammy y 18 Latin Grammy, presentó temas de su carrera junto a canciones de su último álbum de 2026, que incluye colaboraciones con Juan Luis Guerra y Niña Pastori. El evento contó con el apoyo del Gobierno de Navarra y Marca Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/03/gota-fria-carlos-vives-desata-baile-cerca-9-000-personas-navarra-arena-844705-104.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-grandioso-espectaculo-de-carlos-vives-en-el-dia-de-navarra/"
     }
    ],
    "auto": true
