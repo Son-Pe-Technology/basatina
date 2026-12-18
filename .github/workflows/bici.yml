@@ -26,7 +26,7 @@ jobs:
           git add tools/bici_info.txt
           [ -f web/bici.js ] && git add web/bici.js
           git commit -m "Rutas en bici actualizadas" || exit 0
-          git pull --rebase
+          git pull --rebase -X theirs
           python3 tools/make_version.py
           git add web/version.json
           git commit -m "Nueva versión de la pantalla" || true
