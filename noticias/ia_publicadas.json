@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "2710044946ca",
+   "pub": "2026-12-18T19:00Z",
+   "titulo": "Una decoradora navarra dirige el balneario con el agua más salada de Europa",
+   "texto": "Cristina Guelbenzu, ganadora del Premio Empresaria de Navarra 2026, es la gerente del Balneario Elgorriaga desde 2020. El establecimiento, ubicado en Elgorriaga, posee un manantial cuyas aguas tienen una concentración de sal que las convierte en las más elevadas del continente. Visitantes de distintas regiones acuden al lugar, algunos recorriendo cientos de kilómetros, atraídos por las propiedades de este recurso natural.\n\nLa historia del balneario comienza mucho antes de que se convirtiera en un centro de turismo. En los terrenos donde hoy funciona, existía una venta que ofrecía hospedaje y comida a viajeros y gentes de pueblos cercanos. Sus antiguos propietarios observaron un patrón curioso: los animales de la zona regresaban constantemente a un mismo punto para beber. Aquella conducta animal fue la clave que llevó al descubrimiento de un manantial subterráneo con características extraordinarias. La fama de estas aguas se extendió rápidamente, incluso más allá de Navarra.\n\nGuelbenzu se incorporó al proyecto en sus inicios. Tras trabajar como decoradora durante una década, se sumó como socia cuando el balneario aún estaba en fase de desarrollo. Contribuyó al diseño de las instalaciones del establecimiento, que finalmente abrió en 2009. Su primer rol fue como camarera, trabajo que le permitió conocer el funcionamiento del negocio desde la perspectiva del cliente. A lo largo de los años ocupó distintas posiciones: Compras, Recursos Humanos, hasta que en 2020 asumió la dirección general.\n\nActualmente, la plantilla del balneario alcanza las 70 personas en temporada alta, cuando en sus comienzos apenas llegaba a veinticinco empleados. Los visitantes provienen fundamentalmente de Navarra y País Vasco, aunque también llegan de Cataluña, Madrid, Andalucía y Francia. Muchos acuden buscando beneficios para su salud, ya que estas aguas se asocian con el tratamiento de dolencias específicas.\n\nEl galardón que recibió recientemente la reconoce por su trayectoria empresarial. Lo otorgó la Asociación de Mujeres Empresarias y Directivas de Navarra (AMEDNA-NEEZE), valorando su gestión del establecimiento y su contribución al sector turístico navarro.",
+   "pueblo": "Elgorriaga",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-decoradora-navarra-que-dirige-el-balneario-con-el-agua-mineral-mas-salada-de-europa/"
+    }
+   ]
+  },
+  {
    "id": "5384562472fe",
    "pub": "2026-12-18T18:03Z",
    "titulo": "Casa Abaigar abrirá como hotel boutique en otoño de 2027",
@@ -2339,25 +2353,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-duplicara-debido-la-demanda-existente-el-numero-de-bodas"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "27837784b738",
-   "pub": "2026-12-05T02:51Z",
-   "titulo": "Pamplona derriba dos edificios en Jarauta para construir siete viviendas protegidas",
-   "texto": "El Ayuntamiento de Pamplona ha iniciado los trámites para demoler los inmuebles situados en la calle Jarauta 84 y 86, en el Casco Antiguo, y levantar en su lugar un nuevo edificio con siete viviendas protegidas y un local comercial en planta baja. El proyecto, integrado en el Plan de Vivienda del Casco Antiguo 2025-2035, tiene un presupuesto de 221.607 euros y un plazo de ejecución de cinco meses. Los dos edificios se encuentran en mal estado de conservación, especialmente el situado en Jarauta 86, que está en ruina. Las nuevas viviendas se destinarán prioritariamente a personas realojadas por el plan de vivienda y el resto se adjudicará a través del censo de solicitantes de viviendas protegidas de Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-inicia-tramites-derribo-edificios-calle-jarauta-84-86-20261204111253.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-inicia-los-tramites-para-el-derribo-de-los-edificios-de-la-0"
     }
    ],
    "auto": true
