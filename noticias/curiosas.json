@@ -1,14 +1,7 @@
 {
-"t": "2026-12-18T11:25Z",
-"turno": "2026-12-18-m",
+"t": "2026-12-18T12:58Z",
+"turno": "2026-12-18-t",
 "dest": [
-{
-"k": "2026-12-14-t",
-"t": "Recorre 755,6 kilómetros con un consumo medio de solo 4,11 l/100 km y entra en el libro Guinness de los récords al registrar el menor consumo de combustible en el National Three con un SUV PHEV de pro",
-"u": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUGpYWFEtaWVUQnZQdC1tYkl3S0kwcUI5V2hLLXBuRFFVLXZqSVZrcHRXSXRWVlNrb1VQb0tIUWZTbnhqNmNoMXpKU1pJOVdmUTBjZEswUWdVMVQ2WGpaSV9VOTFuYlY1Umc0X2piUHFBbUVXM2tydXNGREcwRkN5a2p1Rkt0dGdDMk1TLUFiN1RienZoejdaR2oxc0NzRXp1WnF4aGdheVl0N29BSlJXcXlVUWx4ZWJhRzhuRXJLbkNEY2tFRndLYVJreDlMSUVaS1hQNkxZbDUtZzN2eFNLVFRjTU1vZHUzb3FRQ21WSzV4b3k2SE9FV1Z1RllHZHhiR3dxcHU0OGpad1c5VllwRk1ySEpTRkVrcmc1SEZSNHVvbmxrbGFKUFk1WEZTcXZjMFk4UlRfNmxMN2xYaUdxX3l3?oc=5",
-"f": "Autobild",
-"d": "2026-12-14T13:45Z"
-},
 {
 "k": "2026-12-14-n",
 "t": "El Jaecoo 7 híbrido enchufable consigue un récord Guinness de consumo",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkJmbW1mbXphV0kteDNMc1lNMU5ad0NOMnNIVDc5YTZQVjVyMDV3TmlUZ3EzY0VIV3RJVG5za2hGaU91ZGNXbFZYLWZLWm94QzJVeUF6VHBHR3NwNkowM1VmYjViSzJ0Y3RjUkowNTZpSGxYdWQ4eVU2RjFhVUJqdTFNNU5TZVAtOHdzS0xBTWNBdFRrS3hQNGJzSXNQVi05Y2E4Y1lzRmpOQTRVQnRUXzlieEJfVEE?oc=5",
 "f": "Vanitatis",
 "d": "2026-12-17T09:55Z"
+},
+{
+"k": "2026-12-18-t",
+"t": "En 1830 guardaba vino y almendras: hoy es el hotel más pequeño del mundo, tiene una llave Michelin y un récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVWl4NDNPdExXSDRZMGpUQVlQS2ZVNEJ1c1JadUZYaU1vUU5TamVhTGNZVXN0MTRuVWJhQkdCRXNwMFVBbWtCeThVTVYyYkNLcmc4OGozSVZpeDY0ZmkyR3BPYUhxdERHd0R2V0NpYzZoRi0telJ0T3psb2w3SFBtNWc5djJkT1g5OUJNeEFxbTNleW9ZWkc4V3NUTlVVOFEtOTY2UVEwLXI5NlpkeDNMbjFFcGZOc1l5S0h0amtadGdnWlhUU2g2YU5meV9hZGxOOWE0UFdVRTBIQ0lMMFRHZ3pHODlvWk5XQmZSbmVXeVZwYm5HZXfSAYoCQVVfeXFMTVdPeXQ3YUdmTXVENlhwWWNfNkpRWWFaT3dCVXZ5dGxld2hmQmVEYXk2T3R0QXV0c20xMmRBSUxZb2h3Q1M1MHRReHcxcTFDcy13eks2QlZUZDd5ejN3WHhrbWJhMGRQZ01sTTByVndHdmNXTzRETTFPSDdKaGcxSjlQSkw3MDl1V2hSTGZ1N0JHSHlnNmxMTTlyZ0RuT19CMGc0Q2ZPUGdDaVRoZnhXUWlFWnJmb2JQWVpBMFpJQkI4bG52R1JsVkN0Y2ZOajdaTkNlcDhEWWZUOW9kVWx4d2JJZ1h5ZWZyWFVoaXczWkNBcE41OWRLU0Y5dmRIOWsxbTZGWDAzTVpSd0E?oc=5",
+"f": "La Razón",
+"d": "2026-12-18T06:00Z"
 }
 ],
 "items": [
@@ -100,7 +100,14 @@
 "u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdlJqSk9POFg1OVF4czd4eDdKSnl3LS1mSkl1N0xpOUtvUHRxNGh1VUxYZVo1OS1ITkRkM3NCZlRPRkNpZE5OU3ozMk13SmJOY3dXNDc1NTdicndHOE9WRWhmSzdyM2c3eFFwR3Y3dG5EZ0FiY29ISTFIU2JkNl9paElUUlJOSW83ZkhEcmtWeld0a0Z3dlY3RXdpSTA5ay1pVGNTVUhmZnhxTk9uTUxqQ1doZXFnQmNEV2VrUkRIOGVHYkN2ZlVzb2s2eEx5Y0tIRUVxNTVNWHhVdy12czBtc1FKZnFtZGNHLUg3YWJRVWczWG95QVJVYzl4UU9jYlc5MlhOd3lKWmJ6c3Q1RDBXc2Jwd3RMa1FWVEZSM2RfSHBhVW5YY0xBU3QwYjV6cU1XTGg0UVJnamlodU3SAc8CQVVfeXFMUE9xbWE4VzR6Mm5ZbWo1UjQ2dXpMVVdVLTBXX3d0ZHRJczhsNEN6d1BINjNCcURUcjVrbk91RHpLOHdlQWtScDZWYlNiZzI3emsxQ1pxUVdnTUtVS1JFYXdrNUN5OHN0MEVRMUNYWG5YaGl5TGp3eTA1QXpZMUdTSGFJYm42SEZSMDNRY1pxYV9QOE5yNE9LLWFXalJQU3RobExsd0Fpdmp4Q1RQUjYyekRZNjhGT2pobUcwbFJxci1vUUhTYkJSSkJqcG5TQzFVUlNRRW1hYVh1a2g5cXZhTFQ5bVR2Y1AxbjlpZVFwVW5veDBvZ1dfU2VUUEVaN09KZFpSX2pEdDBzRkFZem13VTBBdnRCOUtERFVtSnlUMTQ4bGVQQUptNWdDNmJXc3ppSTlNdzBRT3BOQjJwal9CSUIzdlFEYU0tZEplR2RXQlU?oc=5",
 "f": "La Razón",
 "d": "2026-12-17T12:33Z",
-"p": 6
+"p": 5
+},
+{
+"t": "Bill Kober bate un récord Guinness al completar 25 flexiones consecutivas con 98 años: \"Estoy bendecido con buenos genes, me pareció fácil\"",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdXMHZ1TTJleHZWekZybHNLZjRkSnQxU0d0R1lTWVo4MnhHdmUyTHh6NjU5Z2thZkwtVEwzc3E4b0tIOU0wYjU2c2NkcjNyeTVmekNKUnVvaERrMTlFMmFIS01TMGtKem9Lb3FXMGtGa0JvVXVWMkhsSWxMVV91MnNRakZ5RzE4WGphS0hCMHdzb2dfWVo0c1ZXbk5EQdIBngFBVV95cUxNWTZNdW1mTlBiM1FpMFhyZEQtZmtUd1hvdjhDZGFfMXhZay1Oc2hRUlJ2bERQVE91NFJuWV83UGQxaEtjN0N3eEVwSENjRHEzLWE2cTFhU3ZOcnpVbkg2eHAxc05kN0VzY1RwU2dkQVlmUi1td3B4d1o4YkFHajBLTW9sbzFybVZWYU5EOHZIeFJzQWVXTkhBTzBIa3BOQQ?oc=5",
+"f": "El Periódico",
+"d": "2026-12-17T09:30Z",
+"p": 5
 },
 {
 "t": "Más de 97.000 llaveros y un récord mundial en un garaje de Sevilla Este: la insólita hazaña de Ángel Álvarez",
@@ -166,6 +173,20 @@
 "p": 4
 },
 {
+"t": "Las luces navideñas de Roquetas de Mar, Almería, se viralizan en las redes por sus rápidos destellos: \"Una Navidad epiléptica\"",
+"u": "https://www.telecinco.es/noticias/andalucia/20261218/luces-navidad-roquetas-almeria-polemica-redes_18_021002223.html",
+"f": "Telecinco",
+"d": "2026-12-18T12:34Z",
+"p": 3
+},
+{
+"t": "El exagerado parpadeo del alumbrado navideño en Roquetas de Mar, Almería, se hace viral \"Navidad epiléptica\"",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlh4YlZ5dGEybTBYdklnMFkzMFF5dld0eWJjMTkyMS1JaGxGdmpjck9FMlFRRmZ4Q3NrdTE4aVJXX05YWHE0Vk1RY2sydHRJaWZiNjRGSVRHTFhGczdhZjVycXltY1FRUGttdmxiM3d0ZURxZW9iYUdmOEVVV09scDE2ejZSQ01LelZ5R2VvY213N3NETk5zSXRDdnlacmRYMHQ4NGxLcFlJY1VoT3FxOWhxSk4tbFE?oc=5",
+"f": "Telecinco",
+"d": "2026-12-18T12:34Z",
+"p": 3
+},
+{
 "t": "GPT-6.3 Astra se hace viral por deducir lo que alguien escribe y, supuestamente, adivinar contraseñas",
 "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYlR1WkdOM3JNcUFrSmxqNDVIVkY1WEhTR0I2bVh5emt4RmZMWkI3Qkw1TkMxelA5MXNSQm4ycHoxQzl0TWxGSHQxeXpEZk04c01kamZmVFRWdEZ4UjBtODQwWjZsRFI3T1dLWHMwTEpJVmpBS2ZGdjVpVnpJS05hZ0RrYi1WcXN5NHlaV3BDSEs4V3BPc3NfVkdjZzd4cVNIaWYzMGJCemVGMlBhUFQ4M3Y1Nm9VcjEySW1wdnFMSEZCME9WZVJwRVNGcGM4dHpnS1ZFMTQwMDg4MlhydjlBeF9VZHBkWms5dzU0cDQ4b0ZpeVBU?oc=5",
 "f": "Europa Press",
@@ -215,7 +236,7 @@
 "p": 3
 },
 {
-"t": "Cristales en la orina de perros y gatos: encontrarlos no significa necesariamente que haya cálculos",
+"t": "Cristales en la orina de perros y gatos: encontrarlos no significa necesariamente que haya cálculos renales",
 "u": "https://www.20minutos.es/animaleros/cristales-orina-perros-gatos-encontrarlos-no-significa-necesariamente-que-haya-calculos_7028525_0.html",
 "f": "20minutos",
 "d": "2026-12-18T05:58Z",
@@ -285,27 +306,6 @@
 "p": 3
 },
 {
-"t": "¿Qué hace un Charizard gigante volando sobre Murcia? El surrealista traslado de la escultura hasta la casa de Joaquín Ganga",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbW1XNWFsU3pJTmRoZFhiVTVhZmVMWVlOMmJDVDZtZFFBaEJIVjBLbVlOOFBDbDM2SG1nVnJJTGJJS2g3MDNUQUNORzV3dVRMVGxScG1qLWVEMEE2S2lVREJJa2xKcTMzb1NBUU1wVzhKZjJKRDVVS2lNRnkzeXpCeUVmWHBRWXktMlpxNFhwdTdxZFQ1bVhGQm16Tlp3a1FZSl96Z2N6SGE1Mk5qd1ZhR3V0dlF6WlVILUpMbG1WRVFDY05W?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-17T12:27Z",
-"p": 3
-},
-{
-"t": "Un banquete surrealista y un baile de máscaras: así celebra la Navidad uno de los hoteles más singulares de Madrid",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVV9EMFNpQ0U5VVR3NlRtOU1PM19sNmlSQ2tlcGZmaG5HaDZxem5Bckd6Q3M0amdqbWRMTEUyVDFhT3NWMG9yUWJJZzJ2ekZ4MnVaNDlBMDVXYlFoTEJNQ3hKYVJ5MmNvbllnMUtRd3lfQzJ2ZE11SlNKOEVWNzF3RU53TGhQV1piTVh0WWtDQkFQak1IeW41LW05ZncxVEttUGszUm4waXc2dlphUXlJTGtFVFEwS09i?oc=5",
-"f": "Time Out",
-"d": "2026-12-17T12:08Z",
-"p": 3
-},
-{
-"t": "El jersey navideño británico solidario llega a Pola de Siero: seis academias de inglés recaudan fondos para fines benéficos con una divertida iniciativa",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYy1KaEp5UTl3SzFiY1BmVjNzZVBZM2xKY1A4d3RmdFJHa0w4bk0tYms2MlhmT0FicFJSWWRfYjZpdGJmNVdtOU91U2hjX2k3VFUybEh0VjluQWdtVUVLYUxjV0szTnRQWS1fV3FTMzFKSExqN0Zfei14SWE3RTBjX1RoMDJLb0IwWmVLVFBhQ095clVIU1pN0gGcAUFVX3lxTE83RnZhc3VvbFF5amVpTjUyQ1ZmeTl0LV9TTlkwVWV3MU1naUJPUnd3eE1kYVY2d29ldDJ6ZHludDE5LTJ0dFhmZHlSYXpINUFVUDFSQlZNYWpfemc5cVNWMWJ0Qm9vVG9uQ0gyZEVzSW5aNWRENTQ0N2ZZV210b3RYVEE3c0I1X1hfVFl1UHlsQXdDOFNITjVKRUcxbg?oc=5",
-"f": "La Nueva España",
-"d": "2026-12-17T11:43Z",
-"p": 3
-},
-{
 "t": "El pequeño pueblo de Huelva que decora sus calles por Navidad con figuras de ganchillo hechas a mano y se puede visitar a cualquier hora",
 "u": "https://www.telecinco.es/noticias/andalucia/20261217/pequeno-pueblo-huelva-decora-navidad-ganchillo-mano_18_020942952.html",
 "f": "Telecinco",
@@ -325,6 +325,27 @@
 "f": "Telecinco",
 "d": "2026-12-15T16:39Z",
 "p": 3
+},
+{
+"t": "¿Qué hace un Charizard gigante volando sobre Murcia? El surrealista traslado de la escultura hasta la casa de Joaquín Ganga",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbW1XNWFsU3pJTmRoZFhiVTVhZmVMWVlOMmJDVDZtZFFBaEJIVjBLbVlOOFBDbDM2SG1nVnJJTGJJS2g3MDNUQUNORzV3dVRMVGxScG1qLWVEMEE2S2lVREJJa2xKcTMzb1NBUU1wVzhKZjJKRDVVS2lNRnkzeXpCeUVmWHBRWXktMlpxNFhwdTdxZFQ1bVhGQm16Tlp3a1FZSl96Z2N6SGE1Mk5qd1ZhR3V0dlF6WlVILUpMbG1WRVFDY05W?oc=5",
+"f": "El Confidencial",
+"d": "2026-12-17T12:27Z",
+"p": 2
+},
+{
+"t": "Un banquete surrealista y un baile de máscaras: así celebra la Navidad uno de los hoteles más singulares de Madrid",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVV9EMFNpQ0U5VVR3NlRtOU1PM19sNmlSQ2tlcGZmaG5HaDZxem5Bckd6Q3M0amdqbWRMTEUyVDFhT3NWMG9yUWJJZzJ2ekZ4MnVaNDlBMDVXYlFoTEJNQ3hKYVJ5MmNvbllnMUtRd3lfQzJ2ZE11SlNKOEVWNzF3RU53TGhQV1piTVh0WWtDQkFQak1IeW41LW05ZncxVEttUGszUm4waXc2dlphUXlJTGtFVFEwS09i?oc=5",
+"f": "Time Out",
+"d": "2026-12-17T12:08Z",
+"p": 2
+},
+{
+"t": "El jersey navideño británico solidario llega a Pola de Siero: seis academias de inglés recaudan fondos para fines benéficos con una divertida iniciativa",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYy1KaEp5UTl3SzFiY1BmVjNzZVBZM2xKY1A4d3RmdFJHa0w4bk0tYms2MlhmT0FicFJSWWRfYjZpdGJmNVdtOU91U2hjX2k3VFUybEh0VjluQWdtVUVLYUxjV0szTnRQWS1fV3FTMzFKSExqN0Zfei14SWE3RTBjX1RoMDJLb0IwWmVLVFBhQ095clVIU1pN0gGcAUFVX3lxTE83RnZhc3VvbFF5amVpTjUyQ1ZmeTl0LV9TTlkwVWV3MU1naUJPUnd3eE1kYVY2d29ldDJ6ZHludDE5LTJ0dFhmZHlSYXpINUFVUDFSQlZNYWpfemc5cVNWMWJ0Qm9vVG9uQ0gyZEVzSW5aNWRENTQ0N2ZZV210b3RYVEE3c0I1X1hfVFl1UHlsQXdDOFNITjVKRUcxbg?oc=5",
+"f": "La Nueva España",
+"d": "2026-12-17T11:43Z",
+"p": 2
 },
 {
 "t": "Tesh Sidi destaca que Buxadé puede terminar \"como Le Pen\": \"Es curioso, porque ellos mismos, con menos indicios, son los que han pedido dimisiones\"",
@@ -387,13 +408,6 @@
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHBSZTZaUEdaUmwwVFlTZFJ5LTRCYjhsT2tyLWNGY1VSa2hFYnh1U05FWjl1MWZ1RHR1RWZvMzNDc0wxNHBlYnBMV2VBQVYwaWQzMjh6dlRfQXZIbGFsdl9CQV85UVRRYkV3clFMN2w3akJ1N1l4NDctQXNTNnFSN25rVFo4NmtyaU1WSUVqeUxabnRkOTdBOHNBYzl4MS1LRldLTEtRczlrOUQ1enJ2QXZaVVZVV1g5?oc=5",
 "f": "El Confidencial",
 "d": "2026-12-16T13:00Z",
-"p": 2
-},
-{
-"t": "Amicos celebra este jueves en Noia (A Coruña) su gran Festival de Nadal: así será la divertida fiesta",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTllRVk5JSHVvbkVVcm9fZHJzQkViLUV2X1hwYS1JMkEtTnlYTnh6OW8teWxKaHlFQ2Z0SnI2RFFxS01rSExIdUk5OVFURXEzS0Z5ejlUcE9pU2dMNlhXcktURnh3MHVwVUNtOTlfTjhFdi1yYlA0c2Q0dnJ3cGZTZjk4U25oZDA4cVhuNms4bTNQRmJ5QWg0MmVFd254WW41WGRmVXg3TkhCY3pfd2NxOWMxek1xZGpZWEhfSHlrdGZDa2I5V3dXYTY2azZhZV80blRLX0RhaUZ4d9IB3wFBVV95cUxQSHZRc0xmR3ZvV1Njcld4RW0yamxUV2R5ejFQZHJRUTFiYTJhMTdzeFBzNDZKNE1fUFY5eV9LY3R4RTVsQ05LdWoxaHplMUg1bTRwQndsTjN3eFk0Tjhjd0FCQXVMb2pPdkdEZ05qSXFFZHlUX0FNbXlDenFIcnRBZzFCODFrOG50TzN5SzlST0FoeWg3Z1FrRkxOY1FIbDhfdDg3dWxKZnVRV2h3aEpqV0RJS0luelMyRE1WSFl4RnBKSmlCRm45bmg2aGpfMDRxUlhiYlhwZUpxdEp4Unhz?oc=5",
-"f": "El Español",
-"d": "2026-12-16T12:32Z",
 "p": 2
 },
 {
