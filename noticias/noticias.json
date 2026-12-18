@@ -1,6 +1,34 @@
 {
-"t": "2026-12-18T12:20Z",
+"t": "2026-12-18T12:50Z",
 "items": [
+{
+"t": "Jagoba Arrasate: \"Se tiene que notar esa familia de Osasuna. Hay que arroparse y hablar en el campo\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/18/jagoba-arrasate-notar-familia-osasuna-hay-arroparse-hablar-campo-846384-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T12:41Z",
+"c": "Deportes"
+},
+{
+"t": "Grupo Reybesa celebra 25 años de arraigo en Tudela con el foco en la automatización",
+"u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/",
+"f": "Navarra Capital",
+"d": "2026-12-18T12:28Z",
+"c": "Navarra"
+},
+{
+"t": "Mélida, el corazón bardenero que demuestra que la vida en el pueblo es posible",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/melida-corazon-bardenero-demuestra-vida-pueblo-posible-20261218_3496670.html",
+"f": "COPE",
+"d": "2026-12-18T12:22Z",
+"c": "Navarra"
+},
+{
+"t": "El Belén de Cascante, un viaje a la Navidad de ensueño que une a todo un pueblo",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/belen-cascante-viaje-navidad-ensueno-une-pueblo-20261218_3496693.html",
+"f": "COPE",
+"d": "2026-12-18T12:21Z",
+"c": "Navarra"
+},
 {
 "t": "El Gobierno foral, el sector primario y la industria agroalimentaria se unen ante la nueva PAC",
 "u": "https://navarracapital.es/el-gobierno-foral-el-sector-primario-y-la-industria-agroalimentaria-se-unen-ante-la-nueva-pac/",
@@ -14,13 +42,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T12:11Z",
 "c": "Sucesos"
-},
-{
-"t": "Mélida, el corazón bardenero que demuestra que la vida en el pueblo es posible",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/melida-corazon-bardenero-demuestra-vida-pueblo-posible-20261218_3496670.html",
-"f": "COPE",
-"d": "2026-12-18T12:08Z",
-"c": "Navarra"
 },
 {
 "t": "El navarro Asier Etxeberria cuelga la bicicleta tras dos temporadas en China",
@@ -138,6 +159,13 @@
 "t": "Navarra, la tercera comunidad con menor litigiosidad",
 "u": "https://cadenaser.com/navarra/2026/12/18/navarra-la-tercera-comunidad-con-menor-litigiosidad-radio-pamplona/",
 "f": "Cadena SER",
+"d": "2026-12-18T10:22Z",
+"c": "Navarra"
+},
+{
+"t": "El Ayuntamiento de Pamplona licita los servicios de atención y asistencia necesarios para la puesta en marcha del centro de día Tere Celaya Salcedo en la Rochapea",
+"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-licita-los-servicios-de-atencion-y-asistencia",
+"f": "Ayuntamiento de Pamplona",
 "d": "2026-12-18T10:22Z",
 "c": "Navarra"
 },
@@ -282,11 +310,11 @@
 "c": "Navarra"
 },
 {
-"t": "La papelería-juguetería de Pamplona que crece sin cambiar de barrio... ni de calle",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/papeleria-jugueteria-pamplona-crece-cambiar-barrio-calle-846240-16.html",
+"t": "\"Por suerte, estamos bien pero necesitamos una vivienda\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/18/familia-sufrio-incendio-casa-estella-suerte-necesitamos-vivienda-846288-19.html",
 "f": "Diario de Navarra",
 "d": "2026-12-18T04:00Z",
-"c": "Navarra"
+"c": "Economía"
 },
 {
 "t": "Arambarri, entre los objetivos de Osasuna",
@@ -294,13 +322,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T04:00Z",
 "c": "Deportes"
-},
-{
-"t": "\"Por suerte, estamos bien pero necesitamos una vivienda\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/18/familia-sufrio-incendio-casa-estella-suerte-necesitamos-vivienda-846288-19.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T04:00Z",
-"c": "Economía"
 },
 {
 "t": "En venta un acogedor apartamento en el Casco Antiguo de Pamplona",
@@ -380,13 +401,6 @@
 "c": "Deportes"
 },
 {
-"t": "Traspasos o pérdidas: la solvencia de Osasuna pasa por el mercado",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/17/traspasos-perdidas-solvencia-osasuna-pasa-mercado-846290-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T20:48Z",
-"c": "Deportes"
-},
-{
 "t": "Las novedades fiscales que trae 2027",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/17/novedades-fiscales-trae-dnexclusivo2027-846238-15.html",
 "f": "Diario de Navarra",
@@ -455,6 +469,13 @@
 "f": "COPE",
 "d": "2026-12-17T12:56Z",
 "c": "Economía"
+},
+{
+"t": "La Coral de Cámara de Pamplona pone el broche de oro a su 80 aniversario con el Concierto de Navidad de la Fundación Diario de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/17/coral-camara-pamplona-pone-broche-oro-80-aniversario-concierto-navidad-fundacion-diario-navarra-846228-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T12:28Z",
+"c": "Cultura"
 },
 {
 "t": "Sale adelante la OPA sobre Azkoyen",
@@ -590,20 +611,6 @@
 "c": "Economía"
 },
 {
-"t": "La Casa de la Juventud propone para este sábado un viaje por el mundo a través de juegos tradicionales en la última tarde de ocio de este año",
-"u": "https://www.pamplona.es/actualidad/noticias/la-casa-de-la-juventud-propone-para-este-sabado-un-viaje-por-el-mundo-traves-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-17T09:21Z",
-"c": "Navarra"
-},
-{
-"t": "Concha Osácar recibe el Pañuelico Rojo 2026 del Círculo de Navarra en Madrid",
-"u": "https://navarracapital.es/concha-osacar-recibe-el-panuelico-rojo-2026-del-circulo-de-navarra-en-madrid/",
-"f": "Navarra Capital",
-"d": "2026-12-17T09:19Z",
-"c": "Navarra"
-},
-{
 "t": "Los centros educativos Patxi Larrainzar y Sanduzelai se suman a los procesos de renaturalización de patios promovidos por el Ayuntamiento",
 "u": "https://www.pamplona.es/actualidad/noticias/los-centros-educativos-patxi-larrainzar-y-sanduzelai-se-suman-los-procesos-de",
 "f": "Ayuntamiento de Pamplona",
@@ -660,13 +667,6 @@
 "c": "Navarra"
 },
 {
-"t": "La guipuzcoana Vicuña Logistics adquiere las instalaciones de Sunsundegui por 4,48 millones",
-"u": "https://navarracapital.es/la-guipuzcoana-vicuna-logistics-adquiere-las-instalaciones-de-sunsundegui-por-448-millones/",
-"f": "Navarra Capital",
-"d": "2026-12-16T23:10Z",
-"c": "Economía"
-},
-{
 "t": "Navarra prepara un blindaje jurídico para mantener el tope al precio del alquiler",
 "u": "https://cadenaser.com/navarra/2026/12/16/navarra-prepara-un-blindaje-juridico-para-mantener-el-tope-al-precio-del-alquiler-radio-pamplona/",
 "f": "Cadena SER",
@@ -699,13 +699,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/16/meninas-2026-ies-marques-de-villena-jose-luis-garcia-afammer-navarra-y-la-oficina-de-atencion-a-victimas-de-delitos-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-16T12:59Z",
-"c": "Navarra"
-},
-{
-"t": "Prohibida la circulación por la N-121-A para vehículos pesados, que tendrán descuentos adicionales en la AP-15",
-"u": "https://cadenaser.com/navarra/2026/12/16/prohibida-la-circulacion-por-la-n-121-a-para-vehiculos-pesados-que-tendran-descuentos-adicionales-en-la-ap-15-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-16T12:20Z",
 "c": "Navarra"
 }
 ]
