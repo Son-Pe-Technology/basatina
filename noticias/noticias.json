@@ -1,6 +1,41 @@
 {
-"t": "2026-12-18T11:50Z",
+"t": "2026-12-18T12:20Z",
 "items": [
+{
+"t": "El Gobierno foral, el sector primario y la industria agroalimentaria se unen ante la nueva PAC",
+"u": "https://navarracapital.es/el-gobierno-foral-el-sector-primario-y-la-industria-agroalimentaria-se-unen-ante-la-nueva-pac/",
+"f": "Navarra Capital",
+"d": "2026-12-18T12:12Z",
+"c": "Economía"
+},
+{
+"t": "Dimite el jefe de policía del Valle de Elorz",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/dimite-jefe-policia-valle-elorz-846380-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T12:11Z",
+"c": "Sucesos"
+},
+{
+"t": "Mélida, el corazón bardenero que demuestra que la vida en el pueblo es posible",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/melida-corazon-bardenero-demuestra-vida-pueblo-posible-20261218_3496670.html",
+"f": "COPE",
+"d": "2026-12-18T12:08Z",
+"c": "Navarra"
+},
+{
+"t": "El navarro Asier Etxeberria cuelga la bicicleta tras dos temporadas en China",
+"u": "https://www.diariodenavarra.es/noticias/deportes/ciclismo/2026/12/18/navarro-asier-etxeberria-cuelga-bicicleta-dos-temporadas-china-846374-42.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T12:05Z",
+"c": "Navarra"
+},
+{
+"t": "La borrasca Diane trae nevadas muy copiosas a los Pirineos, donde podrían acumularse más de 20 cm de nieve en 24 horas en cotas superiores a los 1.000 metros",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/18/borrasca-diane-trae-nevadas-copiosas-pirineos-acumularse-20-cm-nieve-24-horas-cotas-superiores-1-000-metros-846375-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T11:54Z",
+"c": "El tiempo"
+},
 {
 "t": "Así es el plan con el que Navarra quiere convertir edificios municipales vacíos en viviendas de alquiler",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/18/asi-plan-navarra-quiere-convertir-edificios-municipales-vacios-viviendas-alquiler-846368-15.html",
@@ -79,10 +114,10 @@
 "c": "Navarra"
 },
 {
-"t": "La banda sueca Heat actuará en el Navarra Arena en 2027",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/18/banda-sueca-heat-actuara-navarra-arena-2027-846359-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T10:33Z",
+"t": "Una comitiva de 700 personas y 200 animales acompañarán a Olentzero en la 'kalejira' del 24 de diciembre en Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-comitiva-700-personas-200-animales-acompanaran-olentzero-kalejira-24-diciembre-pamplona-20261218112931.html",
+"f": "Europa Press",
+"d": "2026-12-18T10:29Z",
 "c": "Navarra"
 },
 {
@@ -146,13 +181,6 @@
 "u": "https://www.pamplona.es/actualidad/noticias/los-ultimos-ejemplares-del-calendario-municipal-de-2027-se-repartiran-el-lunes",
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-18T09:52Z",
-"c": "Navarra"
-},
-{
-"t": "Olentzero recorrerá Pamplona acompañado de 200 animales en el tradicional desfile de Nochebuena",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/olentzero-recorrera-pamplona-acompanado-200-animales-tradicional-desfile-nochebuena-846349-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T09:49Z",
 "c": "Navarra"
 },
 {
@@ -429,13 +457,6 @@
 "c": "Economía"
 },
 {
-"t": "La Coral de Cámara de Pamplona pone el broche de oro a su 80 aniversario con el Concierto de Navidad de la Fundación Diario de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/17/coral-camara-pamplona-pone-broche-oro-80-aniversario-concierto-navidad-fundacion-diario-navarra-846228-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T12:28Z",
-"c": "Cultura"
-},
-{
 "t": "Sale adelante la OPA sobre Azkoyen",
 "u": "https://cadenaser.com/navarra/2026/12/17/sale-adelante-la-opa-sobre-azkoyen-radio-pamplona/",
 "f": "Cadena SER",
@@ -646,13 +667,6 @@
 "c": "Economía"
 },
 {
-"t": "Unidad y conocimiento compartido para adaptar los viñedos navarros al cambio climático",
-"u": "https://navarracapital.es/unidad-y-el-conocimiento-compartido-para-adaptar-los-vinedos-navarros-al-cambio-climatico/",
-"f": "Navarra Capital",
-"d": "2026-12-16T16:24Z",
-"c": "Navarra"
-},
-{
 "t": "Navarra prepara un blindaje jurídico para mantener el tope al precio del alquiler",
 "u": "https://cadenaser.com/navarra/2026/12/16/navarra-prepara-un-blindaje-juridico-para-mantener-el-tope-al-precio-del-alquiler-radio-pamplona/",
 "f": "Cadena SER",
@@ -693,13 +707,6 @@
 "f": "Cadena SER",
 "d": "2026-12-16T12:20Z",
 "c": "Navarra"
-},
-{
-"t": "La Brigada Asistencial de la Policía Foral quiere llegar a toda Navarra: “Cada minuto es vital”",
-"u": "https://cadenaser.com/navarra/2026/12/16/la-brigada-asistencial-de-la-policia-foral-quiere-llegar-a-toda-navarra-cada-minuto-es-vital-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-16T11:59Z",
-"c": "Sucesos"
 }
 ]
 }
