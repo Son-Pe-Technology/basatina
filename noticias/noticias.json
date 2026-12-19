@@ -1,6 +1,13 @@
 {
-"t": "2026-12-19T11:50Z",
+"t": "2026-12-19T12:20Z",
 "items": [
+{
+"t": "El IES Basoko de Pamplona gana el XII Torneo interescolar de debate en inglés para Bachillerato",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/ies-basoko-pamplona-gana-xii-torneo-interescolar-debate-ingles-bachillerato-846494-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T12:08Z",
+"c": "Navarra"
+},
 {
 "t": "Autobuses de ciudadanos franceses: hasta 6 horas de viaje para comprar en Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/autobuses-ciudadanos-franceses-6-horas-viaje-comprar-navarra-846491-15.html",
@@ -72,7 +79,7 @@
 "c": "El tiempo"
 },
 {
-"t": "Fito Cabrales \"coge fuerzas\" en un céntrico restaurante antes de su primer concierto en Pamplona",
+"t": "Fito Cabrales \"coge fuerzas\" en un céntrico restaurante de Pamplona antes de su primer concierto en Baluarte",
 "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/19/fito-cabrales-coge-fuerzas-centrico-restaurante-pamplona-primer-concierto-baluarte-846481-109.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T08:30Z",
@@ -95,6 +102,13 @@
 {
 "t": "Éxito de la nueva ruta Pamplona-Sevilla, con una media de 175 pasajeros en cada vuelo en su primer mes",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/exito-nueva-ruta-pamplona-sevilla-media-175-pasajeros-vuelo-primer-mes-846077-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "La nueva abuela de Navarra tiene 108 años",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/19/nueva-abuela-navarra-108-anos-846453-22.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Navarra"
@@ -137,13 +151,6 @@
 {
 "t": "El negocio que explica con calma las facturas",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/19/negocio-explica-calma-facturas-846289-24.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Peña Batasuna, 50 años activos en Sangüesa",
-"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/19/pena-batasuna-50-anos-activos-sangueesa-846446-26.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Navarra"
@@ -296,13 +303,6 @@
 "c": "Navarra"
 },
 {
-"t": "El Atano III recupera la final del Manomanista más de una década después",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/18/atano-iii-recupera-final-manomanista-decada-846403-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T14:27Z",
-"c": "Navarra"
-},
-{
 "t": "La decoradora navarra que dirige el balneario con el agua mineral más salada de Europa",
 "u": "https://navarracapital.es/la-decoradora-navarra-que-dirige-el-balneario-con-el-agua-mineral-mas-salada-de-europa/",
 "f": "Navarra Capital",
@@ -419,13 +419,6 @@
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/18/banda-sueca-heat-actuara-navarra-arena-2027-846359-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-18T10:33Z",
-"c": "Navarra"
-},
-{
-"t": "Una comitiva de 700 personas y 200 animales acompañarán a Olentzero en la 'kalejira' del 24 de diciembre en Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-comitiva-700-personas-200-animales-acompanaran-olentzero-kalejira-24-diciembre-pamplona-20261218112931.html",
-"f": "Europa Press",
-"d": "2026-12-18T10:29Z",
 "c": "Navarra"
 },
 {
@@ -576,6 +569,13 @@
 "c": "Navarra"
 },
 {
+"t": "El futbolista navarro que hizo historia en el Espanyol y al que ahora rinden un emotivo homenaje",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/17/futbolista-navarro-hizo-historia-espanyol-rinden-emotivo-homenaje-846295-31.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T21:42Z",
+"c": "Deportes"
+},
+{
 "t": "¿Quién será el encargado del tradicional pregón navideño de Pamplona?",
 "u": "https://cadenaser.com/navarra/2026/12/17/quien-sera-el-encargado-del-tradicional-pregon-navideno-de-pamplona-radio-pamplona/",
 "f": "Cadena SER",
@@ -602,41 +602,6 @@
 "f": "COPE",
 "d": "2026-12-17T12:56Z",
 "c": "Economía"
-},
-{
-"t": "Sale adelante la OPA sobre Azkoyen",
-"u": "https://cadenaser.com/navarra/2026/12/17/sale-adelante-la-opa-sobre-azkoyen-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-17T12:16Z",
-"c": "Navarra"
-},
-{
-"t": "La criminalidad descendió en Pamplona en los nueve primeros meses del año en un 6,2%, según los datos del último informe trimestral del Ministerio del Interior",
-"u": "https://www.pamplona.es/actualidad/noticias/la-criminalidad-descendio-en-pamplona-en-los-nueve-primeros-meses-del-ano-en-un",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-17T12:15Z",
-"c": "Navarra"
-},
-{
-"t": "Gobierno vasco y Jainaga compran con la opa el 59,63% de Azkoyen",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/17/grupo-liderado-jainaga-gobierno-vasco-59-63-azkoyen-846226-97.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T12:13Z",
-"c": "Navarra"
-},
-{
-"t": "El 51,6% de las ayudas económicas de Cáritas en Navarra se destina a vivienda",
-"u": "https://cadenaser.com/navarra/2026/12/17/el-516-de-las-ayudas-economicas-de-caritas-en-navarra-se-destina-a-vivienda-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-17T12:06Z",
-"c": "Economía"
-},
-{
-"t": "Dos heridos al caer desde un andamio en una obra en el Castillo de Olite",
-"u": "https://cadenaser.com/navarra/2026/12/17/dos-heridos-al-caer-desde-un-andamio-en-una-obra-en-el-castillo-de-olite-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-17T11:53Z",
-"c": "Sucesos"
 }
 ]
 }
