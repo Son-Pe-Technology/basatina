@@ -2262,7 +2262,10 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
 (function(){const T={
  "Hoy":["Gaur","Today","Aujourd’hui"],"Noticias":["Albisteak","News","Actualités"],"Tiempo y ríos":["Eguraldia eta ibaiak","Weather and rivers","Météo et rivières"],
  "Naturaleza y salidas":["Natura eta irteerak","Nature and outings","Nature et sorties"],"Moverse":["Mugitu","Getting around","Se déplacer"],"Historia":["Historia","History","Histoire"],"Historia de nuestros mayores":["Gure nagusien historia","Our elders' stories","Histoires de nos aînés"],
- "Vivir en Navarra":["Nafarroan bizi","Living in Navarre","Vivre en Navarre"],"Ocio":["Aisia","Leisure","Loisirs"],
+ "Vivir en Navarra":["Nafarroan bizi","Living in Navarre","Vivre en Navarre"],
+ "Energías renovables":["Energia berriztagarriak","Renewable energy","Énergies renouvelables"],"Escapadas":["Irteerak","Getaways","Escapades"],"Naturaleza":["Natura","Nature","Nature"],
+ "Qué hacer":["Zer egin","What to do","Que faire"],"Para los más peques":["Txikientzat","For the little ones","Pour les petits"],"Guía día a día":["Eguneroko gida","Everyday guide","Guide du quotidien"],
+ "Agenda deportiva":["Kirol agenda","Sports calendar","Agenda sportif"],"Peludos":["Iletsuak","Furry friends","Nos poilus"],"Movilidad":["Mugikortasuna","Getting around","Mobilité"],"En cuadrilla":["Kuadrillan","With the crew","En bande"],"Ocio":["Aisia","Leisure","Loisirs"],
  "Inicio":["Hasiera","Home","Accueil"],"Lo de hoy en Navarra":["Gaurkoa Nafarroan","Today in Navarre","Aujourd’hui en Navarre"],
  "Qué hay cerca":["Zer dago gertu","What’s nearby","À proximité"],"Lo que tienes alrededor":["Inguruan duzuna","What’s around you","Ce qui t’entoure"],
  "Ahora, radar, nieve, cielo, energía e histórico":["Orain, radarra, elurra, zerua, energia eta historikoa","Now, radar, snow, sky, energy and history","Maintenant, radar, neige, ciel, énergie et historique"],
