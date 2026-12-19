@@ -13,19 +13,38 @@ if(typeof svSec!=='function')return;
 const $=id=>document.getElementById(id);
 const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const WMS='https://idena.navarra.es/ogc/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg&LAYERS=';
-// [capa de IDENA, nombre corto, explicación]
+// IGN (Instituto Geográfico Nacional), fotos aéreas históricas de toda España: se usa de repuesto cuando IDENA no da la foto.
+const IGN='https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg&LAYERS=';
+// [capa de IDENA, nombre corto, explicación, capa de repuesto del IGN (si la hay)]
 const ANOS=[
  ['ortofoto_2500_1929','1927–1934','Los primeros vuelos sobre Navarra, en blanco y negro'],
  ['ortofoto_10000_1945','1945–1946','Vuelo americano «serie A», en blanco y negro'],
- ['ortofoto_10000_1957','1956–1957','El «vuelo americano», en blanco y negro'],
+ ['ortofoto_10000_1957','1956–1957','El «vuelo americano», en blanco y negro','AMS_1956-1957'],
  ['ortofoto_5000_1966','1966–1971','Blanco y negro'],
  ['ortofoto_5000_1982_1984','1982–1984','Blanco y negro (no cubre toda Navarra)'],
  ['ortofoto_5000_1992_1996','1992–1996','Blanco y negro'],
- ['ortofoto_5000_98_00','1998–2000','Las primeras en color'],
- ['ortofoto_5000_2008','2008','Color'],
- ['ortofoto_5000_2014','2014','Color'],
+ ['ortofoto_5000_98_00','1998–2000','Las primeras en color','OLISTAT'],
+ ['ortofoto_5000_2008','2008','Color','PNOA2008'],
+ ['ortofoto_5000_2014','2014','Color','PNOA2014'],
  ['ortofoto_5000_2025','2025','La más reciente'],
 ];
+/* 19 dic. 2026 (Pedro: «se ven las de ahora pero las de otros años no»): el servidor de IDENA daba error interno
+   (HTTP 500 en su máquina de dentro) para casi todos los años antiguos; solo respondían 1982–1984 y 2025.
+   El fallo es de IDENA, no de la app. Ahora, antes de pintar un año, se prueba una foto pequeña de IDENA:
+   · si llega una imagen, se usa IDENA como siempre;
+   · si no, y el IGN tiene ese vuelo, se usa el del IGN (mismo vuelo o el más parecido) y se avisa debajo del mapa;
+   · si no hay repuesto, se avisa de que IDENA no la está dando ahora y que suele ser un fallo pasajero.
+   La prueba se repite cada 10 minutos, así que cuando IDENA se arregle se vuelve a usar sola. */
+const VIA={};// capa -> {v:'idena'|'ign'|'nada', t:momento}
+const fila=k=>ANOS.find(a=>a[0]===k)||[k,k,'',null];
+async function prueba(capa){const ya=VIA[capa];if(ya&&Date.now()-ya.t<600000)return ya.v;
+  const bb='-185000,5280000,-180000,5285000';// un trozo de Pamplona y alrededores
+  let v='idena';
+  try{const r=await fetch(WMS.replace('{bbox-epsg-3857}',bb)+capa,{cache:'no-store'});const ct=(r.headers.get('content-type')||'');
+    if(!r.ok||!ct.startsWith('image'))v=fila(capa)[3]?'ign':'nada';}
+  catch(e){v=fila(capa)[3]?'ign':'nada';}
+  VIA[capa]={v,t:Date.now()};return v;}
+const urlDe=capa=>{const x=VIA[capa];return x&&x.v==='ign'?IGN+fila(capa)[3]:WMS+capa;};
 const ANTES0='ortofoto_10000_1957',AHORA0='ortofoto_5000_2025';
 const NAV=[[-2.6,41.85],[-0.65,43.35]];
 let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false;
@@ -43,7 +62,7 @@ const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Ayer 
    <div class="aaEt aaEtA" id="aaEtA"></div><div class="aaEt aaEtB" id="aaEtB"></div>
    <div class="aaAviso" id="aaAviso" style="display:none"></div></div>
   <div class="note aaNota" id="aaNota"></div>
-  <div class="note aaPie">Fotos aéreas: © Gobierno de Navarra · IDENA (CC BY 4.0). Las más antiguas son «pseudo‑ortofotos»: pueden estar un poco desplazadas.</div>`);
+  <div class="note aaPie">Fotos aéreas: © Gobierno de Navarra · IDENA (CC BY 4.0); de repuesto, © Instituto Geográfico Nacional · PNOA histórico (CC BY 4.0). Las más antiguas son «pseudo‑ortofotos»: pueden estar un poco desplazadas.</div>`);
 try{Object.assign(TITLES,{antes:'Ayer y hoy'});}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-antes .aaCtl .town{margin:0}
@@ -72,13 +91,18 @@ function opciones(){const o=(sel)=>ANOS.map(([k,n])=>`<option value="${k}"${k===
 opciones();
 function etiquetas(){const n=k=>(ANOS.find(a=>a[0]===k)||['',k,''])[1],d=k=>(ANOS.find(a=>a[0]===k)||['','',''])[2];
   $('aaEtA').textContent=n(ANT);$('aaEtB').textContent=n(AHO);
-  $('aaNota').textContent=`Izquierda: ${n(ANT)} (${d(ANT).toLowerCase()}). Derecha: ${n(AHO)}.`;}
+  let t=`Izquierda: ${n(ANT)} (${d(ANT).toLowerCase()}). Derecha: ${n(AHO)}.`;
+  const av=k=>{const x=VIA[k];if(!x)return '';
+    if(x.v==='ign')return ` Las fotos de ${n(k)} salen ahora del IGN, porque el servidor de IDENA no las está dando.`;
+    if(x.v==='nada')return ` IDENA no está dando ahora las fotos de ${n(k)} (sale gris). Suele ser un fallo pasajero de su servidor: prueba más tarde.`;return '';};
+  t+=av(ANT)+(AHO!==ANT?av(AHO):'');
+  $('aaNota').textContent=t;}
 
 function carga(src,css){return new Promise((ok,ko)=>{const e=document.createElement(css?'link':'script');if(css){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
 const webgl=()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl2')||c.getContext('webgl');if(!g)return false;const l=g.getExtension('WEBGL_lose_context');if(l)l.loseContext();return true;}catch(e){return false;}};
-const estilo=capa=>({version:8,sources:{f:{type:'raster',tiles:[WMS+capa],tileSize:256,minzoom:8,maxzoom:19,attribution:'© Gobierno de Navarra · IDENA'}},
+const estilo=capa=>({version:8,sources:{f:{type:'raster',tiles:[urlDe(capa)],tileSize:256,minzoom:8,maxzoom:19,attribution:'© Gobierno de Navarra · IDENA'}},
   layers:[{id:'fondo',type:'background',paint:{'background-color':'#d9ddd6'}},{id:'f',type:'raster',source:'f'}]});
-function cambia(m,capa){if(!m)return;const s=m.getSource('f');if(s&&s.setTiles)s.setTiles([WMS+capa]);else m.setStyle(estilo(capa));}
+async function cambia(m,capa){if(!m)return;await prueba(capa);const s=m.getSource('f');if(s&&s.setTiles)s.setTiles([urlDe(capa)]);else m.setStyle(estilo(capa));etiquetas();}
 
 async function arranca(){if(listo){A&&A.resize();B&&B.resize();return;}
   const av=$('aaAviso');
@@ -86,7 +110,7 @@ async function arranca(){if(listo){A&&A.resize();B&&B.resize();return;}
   av.style.display='';av.textContent='Cargando las fotos…';
   try{if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}}catch(e){}
   if(!window.maplibregl){av.textContent='No se ha podido cargar el mapa. Prueba otra vez con cobertura.';return;}
-  listo=true;av.style.display='none';
+  listo=true;await Promise.all([prueba(ANT),prueba(AHO)]);av.style.display='none';
   const yo=(typeof MYPOS!=='undefined'&&MYPOS&&MYPOS.la)?MYPOS:null,c0=yo?[yo.lo,yo.la]:[-1.6432,42.8125],z0=yo?16:15;
   const op=(id,capa)=>({container:id,style:estilo(capa),center:c0,zoom:z0,minZoom:9,maxZoom:18.5,maxBounds:[[-3.2,41.5],[0,43.7]],
     attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,fadeDuration:0});
