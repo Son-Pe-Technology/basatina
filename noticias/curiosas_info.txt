@@ -1,19 +1,19 @@
-Noticias curiosas 2026-12-19T18:25 (turno 2026-12-19-t)
+Noticias curiosas 2026-12-19T18:41 (turno 2026-12-19-t)
 Telecinco           30 leídos ·   2 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
 Telecinco           30 leídos ·   0 curiosas · https://www.telecinco.es/noticias/rss.xml
 Cuatro              30 leídos ·   0 curiosas · https://www.cuatro.com/noticias/rss.xml
 Antena 3            20 leídos ·   0 curiosas · https://www.antena3.com/noticias/rss/4043815.xml
 laSexta             18 leídos ·   0 curiosas · https://www.lasexta.com/rss/351410.xml
 20minutos          190 leídos ·   5 curiosas · https://www.20minutos.es/rss/
-El Español          30 leídos ·   0 curiosas · https://www.elespanol.com/rss/curiosidades/
+El Español           0 leídos ·   0 curiosas · SIN RSS
 COPE                50 leídos ·   0 curiosas · https://www.cope.es/rss/actualidad/sociedad.xml
 ABC                 25 leídos ·   0 curiosas · https://www.abc.es/rss/2.0/sociedad/
 La Vanguardia      100 leídos ·   0 curiosas · https://www.lavanguardia.com/rss/vida.xml
-HuffPost            46 leídos ·   2 curiosas · https://www.huffingtonpost.es/feeds/index.xml
+HuffPost            45 leídos ·   2 curiosas · https://www.huffingtonpost.es/feeds/index.xml
 elDiario.es        107 leídos ·   0 curiosas · https://www.eldiario.es/rss/
 Cadena SER         100 leídos ·   0 curiosas · https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
 El Correo          100 leídos ·   0 curiosas · https://www.elcorreo.com/rss/2.0/?section=
-Diario de Navarra  112 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
+Diario de Navarra  113 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
 Google Noticias    375 leídos ·  35 curiosas · 5 búsquedas (29 medios)
 Total: 44
 Noticia del turno: HuffPost · Valladolid tiene una cita con la historia este sábado: convoca a 1.100 personas para comer polvorones a la vez y batir el récord Guinness
