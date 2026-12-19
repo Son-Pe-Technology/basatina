@@ -1,5 +1,5 @@
 {
-"t": "2026-12-19T09:20Z",
+"t": "2026-12-19T09:50Z",
 "items": [
 {
 "t": "Extinguido un incendio de chimenea en una vivienda en Zuriain (Esteribar)",
@@ -7,6 +7,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T09:03Z",
 "c": "Sucesos"
+},
+{
+"t": "Aviso naranja por nevadas este domingo en el Pirineo navarro",
+"u": "https://www.europapress.es/navarra/noticia-aviso-naranja-nevadas-domingo-pirineo-navarro-20261219093558.html",
+"f": "Europa Press",
+"d": "2026-12-19T08:35Z",
+"c": "El tiempo"
 },
 {
 "t": "Fito Cabrales \"coge fuerzas\" en un céntrico restaurante antes de su primer concierto en Pamplona",
@@ -189,6 +196,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T20:17Z",
 "c": "Navarra"
+},
+{
+"t": "Sinfonietta celebra su 35 aniversario con un viaje musical 'De otro planeta' en Baluarte",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/18/sinfonietta-celebra-35-aniversario-viaje-musical-planeta-baluarte-846452-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T19:59Z",
+"c": "Cultura"
 },
 {
 "t": "Un pregón navideño sin la cercanía del público",
@@ -657,13 +671,6 @@
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/personas/2026/12/17/concha-osacar-recibe-panuelico-rojo-2026-circulo-navarra-trayectoria-empresarial-apoyo-navarra-846192-98.html",
 "f": "Diario de Navarra",
 "d": "2026-12-17T09:55Z",
-"c": "Economía"
-},
-{
-"t": "Más de 200 personas se reúnen en Pamplona en una de las grandes citas navideñas de la empresa familiar navarra",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/17/200-personas-reunen-pamplona-grandes-citas-navidenas-empresa-familiar-navarra-846188-84.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T09:36Z",
 "c": "Economía"
 }
 ]
