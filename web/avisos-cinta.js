@@ -32,7 +32,16 @@ function pon(c,items,ok){if(!c)return;const el=c.querySelector('.nwTkC');c.class
   const h=items.map(x=>`<span>${x}</span>`).join('<i>•</i>');
   if(el._h===h)return;el._h=h;
   el.innerHTML=h+'<i>•</i>'+h+'<i>•</i>';   // dos veces seguidas: así da la vuelta sin saltos
-  requestAnimationFrame(()=>{const w=el.scrollWidth/2,d=Math.max(14,w/45)+'s';el.style.animation='none';void el.offsetWidth;el.style.animation='';el.style.animationDuration=d;});}
+  requestAnimationFrame(()=>ritmo(el,true));
+  if(!el._ro&&window.ResizeObserver){el._ro=new ResizeObserver(()=>ritmo(el,false));el._ro.observe(el);}}
+/* 19 dic. 2026 (Pedro: «los avisos del tiempo pasan a una velocidad de locos»): la velocidad se calculaba en el momento
+   de rellenar la cinta, y muchas veces la pantalla aún estaba escondida: medía 0 de ancho y ponía el mínimo (14 s)
+   aunque el texto fuera larguísimo, así que pasaba volando. Ahora se vuelve a calcular cuando la cinta se ve de verdad
+   (ResizeObserver avisa cuando cambia de tamaño), y va más despacio: 35 puntos por segundo, como la de «movimiento reducido». */
+function ritmo(el,reinicia){const w=el.scrollWidth/2;if(!w)return;const d=Math.max(20,w/35).toFixed(1)+'s';
+  if(!reinicia&&el.style.animationDuration===d)return;
+  if(reinicia){el.style.animation='none';void el.offsetWidth;el.style.animation='';}
+  el.style.animationDuration=d;}
 // los recuadros de detalle: escondidos; al tocar la cinta se abren y se cierran
 function alterna(L){const vis=L.some(e=>e&&!e.classList.contains('bnCOc'));L.forEach(e=>e&&e.classList.toggle('bnCOc',vis));if(L.includes($('inSum')))ABIERTO=!vis;
   const p=L.find(Boolean);if(!vis&&p)setTimeout(()=>p.scrollIntoView({behavior:'smooth',block:'nearest'}),50);}
