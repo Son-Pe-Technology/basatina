@@ -104,12 +104,15 @@ def main():
         print("datos abiertos: fallo", e); S = {}
     ahora = int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
     out = []
+    caidas = 0   # fichas seguidas sin respuesta: con 2, la web está caída y no se espera al resto
     for e in EST:
         d = dict(id=e["id"], n=e["n"], rio=e["rio"], mun=e["mun"], tipo=e["tipo"], pt=utm2ll(*e["utm"]), web=e["web"])
-        try:
-            f = ficha(e["web"])
-        except Exception as x:
-            print(e["id"], "ficha: fallo", x); f = {}
+        f = {}
+        if caidas < 2:
+            try:
+                f = ficha(e["web"]); caidas = 0
+            except Exception as x:
+                print(e["id"], "ficha: fallo", x); caidas += 1
         d["estado"] = f.get("estado", "")
         s = S.get(e["saih"] or "-", {})
         if s:
@@ -124,7 +127,16 @@ def main():
         print(e["id"], d.get("q"), d.get("nv"), d.get("estado"), len(d.get("s", [])), "puntos")
         out.append(d)
     if not any(x.get("q") is not None for x in out):
-        raise SystemExit("Sin datos: no se publica nada")
+        # La web del Gobierno de Navarra a veces no responde un rato. La app sigue con lo último publicado.
+        # Solo se marca como fallo (y llega correo) UNA vez: en la pasada en que lo publicado cumple 6 h.
+        try:
+            edad = ahora - json.load(open("prev/norte.json", encoding="utf-8"))["t"]
+        except Exception:
+            edad = 0
+        print("Sin datos del Gobierno de Navarra: se mantiene lo publicado (%.1f h)" % (edad / 3600e3))
+        if 6 * 3600e3 <= edad < 6 * 3600e3 + 10 * 60e3:
+            raise SystemExit("Los ríos del norte llevan 6 horas sin datos nuevos")
+        return
     J = dict(t=ahora, fuente="Gobierno de Navarra · El agua en Navarra / Datos abiertos (CC BY 4.0)", est=out)
     os.makedirs("pub", exist_ok=True)
     nuevo = json.dumps(J, ensure_ascii=False, separators=(",", ":"))

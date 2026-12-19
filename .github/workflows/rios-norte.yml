@@ -15,20 +15,37 @@ concurrency: rios-norte
 jobs:
   norte:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      # GitHub a veces no responde: un segundo intento y, si tampoco, se deja para la pasada siguiente (sin dar fallo)
+      - id: co1
+        uses: actions/checkout@v4
+        continue-on-error: true
+        timeout-minutes: 3
         with:
           sparse-checkout: tools
+      - id: co2
+        if: steps.co1.outcome != 'success'
+        uses: actions/checkout@v4
+        continue-on-error: true
+        timeout-minutes: 3
+        with:
+          sparse-checkout: tools
+      - id: ok
+        run: |
+          if [ -f tools/rios_norte.py ]; then echo "si=1" >> "$GITHUB_OUTPUT"; else echo "GitHub no responde: se intenta en la próxima pasada"; fi
       - name: Bajar lo publicado la última vez
+        if: steps.ok.outputs.si == '1'
         uses: actions/checkout@v4
         continue-on-error: true
         with:
           ref: rios-norte
           path: prev
       - name: Leer las estaciones
+        if: steps.ok.outputs.si == '1'
         run: python3 tools/rios_norte.py
       - name: Publicar en la rama «rios-norte»
+        if: steps.ok.outputs.si == '1'
         run: |
           [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
           cd pub
@@ -37,4 +54,9 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add -A
           git commit -qm "Ríos del norte (Gobierno de Navarra)"
-          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" rios-norte
+          # hasta 3 intentos; si GitHub sigue sin responder, lo publica la pasada siguiente
+          for i in 1 2 3; do
+            timeout 90 git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" rios-norte && exit 0
+            echo "Intento $i sin respuesta de GitHub"; sleep 20
+          done
+          echo "No se pudo publicar ahora: se intenta en la próxima pasada"
