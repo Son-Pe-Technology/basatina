@@ -1,6 +1,27 @@
 {
-"t": "2026-12-19T18:20Z",
+"t": "2026-12-19T18:50Z",
 "items": [
+{
+"t": "Fotos del Osasuna-Villarreal de la jornada 17",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/19/fotos-osasuna-villarreal-jornada-17.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T18:37Z",
+"c": "Deportes"
+},
+{
+"t": "El viento deja más de una docena de incidencias leves en Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/viento-deja-docena-incidencias-leves-navarra-846534-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T18:35Z",
+"c": "El tiempo"
+},
+{
+"t": "La ilusión por la Carrera Infantil de la Navidad, más fuerte que el viento, el frío y la lluvia",
+"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/19/ilusion-carrera-infantil-navidad-fuerte-viento-frio-lluvia-846531-51.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T18:22Z",
+"c": "Deportes"
+},
 {
 "t": "Socialistas de los gobiernos foral y vasco apuestan por una colaboración entre Navarra y Euskadi \"más ambiciosa, estable y estratégica\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/socialistas-gobiernos-foral-vasco-apuestan-colaboracion-navarra-euskadi-ambiciosa-estable-estrategica-846517-15.html",
@@ -23,6 +44,13 @@
 "c": "Navarra"
 },
 {
+"t": "Detenidos dos jóvenes en Pamplona, uno de ellos menor, por un delito de robo con fuerza en un establecimiento",
+"u": "https://www.europapress.es/navarra/noticia-detenidos-dos-jovenes-pamplona-ellos-menor-delito-robo-fuerza-establecimiento-20261219180923.html",
+"f": "Europa Press",
+"d": "2026-12-19T17:09Z",
+"c": "Sucesos"
+},
+{
 "t": "Una concentración en Pamplona reivindica la oficialidad del euskera en toda Navarra",
 "u": "https://www.europapress.es/navarra/noticia-concentracion-pamplona-reivindica-oficialidad-euskera-toda-navarra-20261219173824.html",
 "f": "Europa Press",
@@ -30,7 +58,7 @@
 "c": "Navarra"
 },
 {
-"t": "Osasuna - Villarreal, en directo: ¡Moncayola recorta distancias!",
+"t": "Osasuna - Villarreal, en directo: ¡gol anulado y expulsión en un minuto fatídico!",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/osasuna-villarreal-directo-recuperar-buenas-sensaciones-golpe-copero-846507-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T16:02Z",
@@ -121,24 +149,10 @@
 "c": "Navarra"
 },
 {
-"t": "Fotos de la Asamblea General del C.A. Osasuna, este sábado 19 de diciembre",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/19/fotos-asamblea-general-c-osasuna-sabado-19-diciembre.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T10:04Z",
-"c": "Deportes"
-},
-{
 "t": "Una foto del funeral de Van Gogh revela \"una perspectiva nueva\" de las circunstancias que rodearon la muerte del pintor",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/foto-funeral-gogh-revela-perspectiva-nueva-circunstancias-rodearon-muerte-pintor-846485-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T09:59Z",
-"c": "Navarra"
-},
-{
-"t": "La gripe supera el umbral epidémico en Navarra con 46 hospitalizados en la última semana",
-"u": "https://www.europapress.es/navarra/noticia-gripe-supera-umbral-epidemico-navarra-46-hospitalizados-ultima-semana-20261219102747.html",
-"f": "Europa Press",
-"d": "2026-12-19T09:27Z",
 "c": "Navarra"
 },
 {
@@ -233,18 +247,18 @@
 "c": "Navarra"
 },
 {
-"t": "Universos de fantasía y estrellas se hacen con las calles de la Txantrea",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/universos-fantasia-estrellas-calles-txantrea-846444-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El recreo de la Ikastola San Fermin que motivó 50 años de música",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/recreo-ikastola-san-fermin-motivo-50-anos-musica-846334-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Cultura"
+},
+{
+"t": "Universos de fantasía y estrellas se hacen con las calles de la Txantrea",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/universos-fantasia-estrellas-calles-txantrea-846444-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Imparables, cuatro de cuatro",
@@ -576,13 +590,6 @@
 "c": "Navarra"
 },
 {
-"t": "Miguel Olid, codirector de 'Landa': \"Alfredo Landa tenía mucho pique con sus hijos por su condición de navarro\"",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/18/miguel-olid-codirector-landa-alfredo-landa-tenia-pique-hijos-condicion-navarro-846269-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El hombre que pasea con 15 beagles por Pamplona y la emotiva historia que hay detrás",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/hombre-pasea-15-beagles-pamplona-emotiva-historia-hay-detras-846259-16.html",
 "f": "Diario de Navarra",
@@ -602,13 +609,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-17T23:10Z",
 "c": "Navarra"
-},
-{
-"t": "El futbolista navarro que hizo historia en el Espanyol y al que ahora rinden un emotivo homenaje",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/17/futbolista-navarro-hizo-historia-espanyol-rinden-emotivo-homenaje-846295-31.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T21:42Z",
-"c": "Deportes"
 }
 ]
 }
