@@ -1,6 +1,13 @@
 {
-"t": "2026-12-19T08:50Z",
+"t": "2026-12-19T09:20Z",
 "items": [
+{
+"t": "Extinguido un incendio de chimenea en una vivienda en Zuriain (Esteribar)",
+"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/19/extinguido-incendio-chimenea-vivienda-zuriain-esteribar-846483-26.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T09:03Z",
+"c": "Sucesos"
+},
 {
 "t": "Fito Cabrales \"coge fuerzas\" en un céntrico restaurante antes de su primer concierto en Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/19/fito-cabrales-coge-fuerzas-centrico-restaurante-pamplona-primer-concierto-baluarte-846481-109.html",
@@ -65,13 +72,6 @@
 "c": "Navarra"
 },
 {
-"t": "El negocio que explica con calma las facturas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/19/negocio-explica-calma-facturas-846289-24.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El recreo de la Ikastola San Fermin que motivó 50 años de música",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/recreo-ikastola-san-fermin-motivo-50-anos-musica-846334-104.html",
 "f": "Diario de Navarra",
@@ -102,6 +102,13 @@
 {
 "t": "Arranca el proyecto de rampas en Lizarra para sortear los ascensores",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/19/arranca-proyecto-rampas-lizarra-sortear-ascensores-846451-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El negocio que explica con calma las facturas",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/19/negocio-explica-calma-facturas-846289-24.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Navarra"
@@ -534,13 +541,6 @@
 "c": "Navarra"
 },
 {
-"t": "Herido grave un conductor de 50 años tras sufrir una salida de vía con vuelco en la N-121, en Caparroso",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/17/herido-grave-conductor-50-anos-sufrir-salida-vuelco-n-121-caparroso-846257-24.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T17:00Z",
-"c": "Sucesos"
-},
-{
 "t": "¿Quién será el encargado del tradicional pregón navideño de Pamplona?",
 "u": "https://cadenaser.com/navarra/2026/12/17/quien-sera-el-encargado-del-tradicional-pregon-navideno-de-pamplona-radio-pamplona/",
 "f": "Cadena SER",
@@ -665,34 +665,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-17T09:36Z",
 "c": "Economía"
-},
-{
-"t": "Los centros educativos Patxi Larrainzar y Sanduzelai se suman a los procesos de renaturalización de patios promovidos por el Ayuntamiento",
-"u": "https://www.pamplona.es/actualidad/noticias/los-centros-educativos-patxi-larrainzar-y-sanduzelai-se-suman-los-procesos-de",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-17T09:19Z",
-"c": "Navarra"
-},
-{
-"t": "El Orfeón Pamplonés protagonizará este viernes el tradicional pregón navideño, que dará inicio a las fiestas en la ciudad",
-"u": "https://www.pamplona.es/actualidad/noticias/el-orfeon-pamplones-protagonizara-este-viernes-el-tradicional-pregon-navideno",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-17T09:18Z",
-"c": "Cultura"
-},
-{
-"t": "Una muerte detiene 'La Partida' en Tudela y destapa los secretos que todos ocultan",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/muerte-detiene-partida-tudela-destapa-secretos-todos-ocultan-20261217_3495541.html",
-"f": "COPE",
-"d": "2026-12-17T09:14Z",
-"c": "Navarra"
-},
-{
-"t": "Alejandro Toquero impulsa la vertebración del nordeste de España con una llamada a la cooperación",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/alejandro-toquero-impulsa-vertebracion-nordeste-espana-llamada-cooperacion-20261217_3495525.html",
-"f": "COPE",
-"d": "2026-12-17T08:58Z",
-"c": "Navarra"
 }
 ]
 }
