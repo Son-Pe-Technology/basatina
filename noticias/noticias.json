@@ -1,5 +1,5 @@
 {
-"t": "2026-12-19T10:20Z",
+"t": "2026-12-19T10:50Z",
 "items": [
 {
 "t": "Los gastos ‘invisibles’ en fichajes y el ingreso neto de la operación Víctor Muñoz",
@@ -20,6 +20,20 @@
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/foto-funeral-gogh-revela-perspectiva-nueva-circunstancias-rodearon-muerte-pintor-846485-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T09:59Z",
+"c": "Navarra"
+},
+{
+"t": "La gripe supera el umbral epidémico en Navarra con 46 hospitalizados en la última semana",
+"u": "https://www.europapress.es/navarra/noticia-gripe-supera-umbral-epidemico-navarra-46-hospitalizados-ultima-semana-20261219102747.html",
+"f": "Europa Press",
+"d": "2026-12-19T09:27Z",
+"c": "Navarra"
+},
+{
+"t": "Los vicepresidentes de Euskadi y Navarra dicen que serán \"inflexibles\" para defender el autogobierno del nuevo Gobierno",
+"u": "https://www.europapress.es/euskadi/noticia-vicepresidentes-euskadi-navarra-dicen-seran-inflexibles-defender-autogobierno-nuevo-gobierno-20261219101413.html",
+"f": "Europa Press",
+"d": "2026-12-19T09:14Z",
 "c": "Navarra"
 },
 {
@@ -79,13 +93,6 @@
 "c": "Navarra"
 },
 {
-"t": "Alicia Lusarreta, directora de planta de Loxin y premio directiva de Amedna: \"El género importa cuando empiezas a tener cierto poder\"",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/personas/2026/12/19/alicia-lusarreta-directora-planta-loxin-premio-directiva-amedna-genero-importa-empiezas-845066-98.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El recreo de la Ikastola San Fermin que motivó 50 años de música",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/recreo-ikastola-san-fermin-motivo-50-anos-musica-846334-104.html",
 "f": "Diario de Navarra",
@@ -98,13 +105,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Deportes"
-},
-{
-"t": "Vuelve a la parroquia de Alkotz la imagen recuperada en un anticuario de Ávila",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/vuelve-parroquia-alkotz-imagen-recuperada-anticuario-avila-846448-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "La Mancomunidad de la Ribera vota en contra de modificar sus estatutos",
@@ -130,6 +130,13 @@
 {
 "t": "Peña Batasuna, 50 años activos en Sangüesa",
 "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/19/pena-batasuna-50-anos-activos-sangueesa-846446-26.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Alicia Lusarreta, directora de planta de Loxin y premio directiva de Amedna: \"El género importa cuando empiezas a tener cierto poder\"",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/personas/2026/12/19/alicia-lusarreta-directora-planta-loxin-premio-directiva-amedna-genero-importa-empiezas-845066-98.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T04:00Z",
 "c": "Navarra"
@@ -196,6 +203,20 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T21:24Z",
 "c": "Deportes"
+},
+{
+"t": "Presumiendo de Casco Viejo, gastronomía y El Sadar: así demuestra la organización de los CrossFit Games que Pamplona les ha conquistado",
+"u": "https://www.diariodenavarra.es/noticias/deportes/mas-deporte/2026/12/18/presumiendo-casco-viejo-gastronomia-sadar-asi-demuestra-organizacion-crossfit-games-pamplona-les-conquistado-846457-44.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T21:00Z",
+"c": "Deportes"
+},
+{
+"t": "Fotos del concierto de Fito & Fitipaldis en Pamplona",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/cultura-ocio/cultura/2026/12/18/fotos-concierto-fito-fitipaldis-pamplona.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T20:50Z",
+"c": "Cultura"
 },
 {
 "t": "Cuatro personas trasladadas tras una colisión entre dos vehículos en Pamplona",
@@ -303,13 +324,6 @@
 "c": "Navarra"
 },
 {
-"t": "UGT Navarra destaca el diálogo social como \"garante de avances sociales\" y dice que no aceptará retrocesos en derechos",
-"u": "https://www.europapress.es/navarra/noticia-ugt-navarra-destaca-dialogo-social-garante-avances-sociales-dice-no-aceptara-retrocesos-derechos-20261218134426.html",
-"f": "Europa Press",
-"d": "2026-12-18T12:44Z",
-"c": "Navarra"
-},
-{
 "t": "Grupo Reybesa celebra 25 años de arraigo en Tudela con el foco en la automatización",
 "u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/",
 "f": "Navarra Capital",
@@ -391,13 +405,6 @@
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/18/obras-modifican-sentido-recorrido-san-silvestre-pamplona-846358-51.html",
 "f": "Diario de Navarra",
 "d": "2026-12-18T10:45Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra ha vivido su segundo otoño más cálido y se espera también un invierno con temperaturas por encima de la media",
-"u": "https://www.europapress.es/navarra/noticia-navarra-vivido-segundo-otono-mas-calido-espera-tambien-invierno-temperaturas-encima-media-20261218113549.html",
-"f": "Europa Press",
-"d": "2026-12-18T10:35Z",
 "c": "Navarra"
 },
 {
@@ -562,6 +569,13 @@
 "c": "Navarra"
 },
 {
+"t": "El futbolista navarro que hizo historia en el Espanyol y al que ahora rinden un emotivo homenaje",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/17/futbolista-navarro-hizo-historia-espanyol-rinden-emotivo-homenaje-846295-31.html",
+"f": "Diario de Navarra",
+"d": "2026-12-17T21:42Z",
+"c": "Deportes"
+},
+{
 "t": "¿Quién será el encargado del tradicional pregón navideño de Pamplona?",
 "u": "https://cadenaser.com/navarra/2026/12/17/quien-sera-el-encargado-del-tradicional-pregon-navideno-de-pamplona-radio-pamplona/",
 "f": "Cadena SER",
@@ -573,13 +587,6 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/manuel-casado-rae-tradicionalmente-felicitacion-felices-pascuas-plural-tradicion-cristiana-existen-dos-grandes-pascuas-navidad-resurreccion-20261217_3495817.html",
 "f": "COPE",
 "d": "2026-12-17T13:15Z",
-"c": "Navarra"
-},
-{
-"t": "Los sindicatos anuncian movilizaciones por el bloqueo del convenio de Oficinas y Despachos de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/formacion/2026/12/17/sindicatos-anuncian-movilizaciones-bloqueo-convenio-oficinas-despachos-navarra-846232-93.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T12:59Z",
 "c": "Navarra"
 },
 {
@@ -651,20 +658,6 @@
 "f": "Cadena SER",
 "d": "2026-12-17T10:55Z",
 "c": "Sucesos"
-},
-{
-"t": "Hithium estudia instalar también en Navarra su centro europeo de I+D de baterías",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/17/hithium-estudia-instalar-navarra-centro-europeo-i-d-baterias-846200-84.html",
-"f": "Diario de Navarra",
-"d": "2026-12-17T10:22Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra avanza para convertirse en el centro europeo de I+D de Hithium, referente del almacenamiento energético",
-"u": "https://cadenaser.com/navarra/2026/12/17/navarra-avanza-para-convertirse-en-el-centro-europeo-de-id-de-hithium-referente-del-almacenamiento-energetico-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-17T10:21Z",
-"c": "Navarra"
 }
 ]
 }
