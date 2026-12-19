@@ -1,14 +1,7 @@
 {
-"t": "2026-12-19T17:41Z",
-"turno": "2026-12-19-t",
+"t": "2026-12-19T21:28Z",
+"turno": "2026-12-19-n",
 "dest": [
-{
-"k": "2026-12-15-n",
-"t": "Tiene 98 años, hace 40 flexiones al día y acaba de conseguir un récord Guinness: \"Me ha parecido fácil\"",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWF9UOEVvQmF3N1pvLW9UeFUzYkhVZE8zLVAxSXVCUDF1WTNYVWl4ckdpRjN0ZmlWdmUwYWlvT0R4YUdjaW5zSUJ5bzVyMnlfSVdtS2JRVDByRWRjVlhXWjhSY05rSHlsbFJRQTU1RGZ0X3U0TmdMV3d4X2VfWElPM2IzbEh5YmhFU0VkaHpqYmZxWHNGRktWc0ZpX2Y2dXPSAZ8BQVVfeXFMUDlwTUJzNHhOblgzVEpCcE01ZXFZeGRnb0dmcWhyX2JIbk9PMVFRMXEyQ0JScXo3cUdJUllXdEg4dnM4MUtOOFAteWV1YmVPbkM3TGJ4S2dMdldwZDY3a05WemVLRTFpRGdvN1BVTXJya0FadUJ2XzAxU2I2enRKdnd3a2NxM1JEaE11OHJoTFRrR0xfbnJmQ05nTDhDb2FB?oc=5",
-"f": "El Periódico de España",
-"d": "2026-12-15T13:12Z"
-},
 {
 "k": "2026-12-16-m",
 "t": "Un árbol de Navidad hecho con un millón de tapones bate un récord Guinness en Líbano",
@@ -85,6 +78,13 @@
 "u": "https://www.huffingtonpost.es/sociedad/valladolid-cita-historia-sabado-convoca-1100-personas-comer-polvorones-vez-batir-record-guinness-f202612.html",
 "f": "HuffPost",
 "d": "2026-12-19T09:56Z"
+},
+{
+"k": "2026-12-19-n",
+"t": "Donut, el gato sordo que ha batido un récord Guinness: su maullido es más potente que una aspiradora",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXhpSHFGZlFVZTlWUWdyZ2J0UFZUTGkzWlF5NUNBSTVfdy0tQ2sydVVIWEMyd3RVczBlT1pRUlFxWmk3LS1fcFZGMENBeUNxRGZueHV0ZHJCb2NyU1FMNFZGelFkOHRyZERWZDNCU19obWE4WWxiZkFiSDg5TkZCYVNUeXZGdHExUTRRYkpGM0ZQajBCVmg1aF82WHZpcFFwanRCWFVqSmhsMjFYRXNwREJRb3lXWEZiZzBwNXNfNNIBxAFBVV95cUxNVTBUWGtmbFFGN1h3R01TZGszRzAxWmpleG1qRW5mZ1ZaOVBGdnpVVjVOMzVzZEV6U0dtTGZzYmlYYnpvVlRmZXhDSFU1LXQ5YWF1em1yRXA3bWRxVGs1clJocEd6VVB3YmpVTDNxSThyaFZOWVJSaEtNRDl1WDRfRGl5OGczSEpnSUZyWGF0MTNSS0RIZm5yNEp2Y1NRYUFFQzk1S2lnT09hMUJENHVVcUt6djF2blFNdUxZRVJNdXdOTGhs?oc=5",
+"f": "El Debate",
+"d": "2026-12-19T16:14Z"
 }
 ],
 "items": [
@@ -103,11 +103,18 @@
 "p": 7
 },
 {
-"t": "El gato ‘Donut’ gana el récord Guinness por el maullido más ruidoso",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjc3WjJiU3Jvc21fRFN3MFgtSzgxZm9iazRDaHIyTnRfNExONjRWMGsxcnFCclJBamp5c1UxRFFjbzE1YVhDN29RT1pPYUljWnJiT2JWRzBMUkJUMjBtOUFXYWhWb2pmRWppQm9Zd2szUUpaWmJEVFhJa25teVBFS3g1LXB1SWxWUzhQdUp2blg3RHR0d3pwUXBkUnRFUDZ6a1VQaHBEal9iWXPSAb8BQVVfeXFMUGZqUktCSURNUm5lVG1PMEZnSm5uUTA4eUNCcldGM1hEem1rVFFZcHFaMTlXNXpwbzZJQ0k2QU5MVFZKWm5Ca3c4Z1lPZ1FTS1JSNWxGN3JPMERISDRjQ3FtYmpaem1sa294Rlp4ZGgxQ0JHdFhHT0g3aWdhVTgtWllzZVhpd0YtVElFLWJMdnRFRGZ0SWFDWVhKSWlKOVltYzhjSFgtTkN5bkJLNGR5OHpQcjJPM3NLOXkwelNPNzQ?oc=5",
-"f": "EL PAÍS",
-"d": "2026-12-18T17:54Z",
-"p": 7
+"t": "El récord Guinness de más personas comiendo polvorones, en imágenes",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGNWX2oyU2M3TUdTOXhjM29xb2kya2o1bjZHaXFKSkd2U2Njbm1MQ0VmUXNDQzRWRlhoeWFZeXgwMDFzYTFVSzVqR1p0VXV5Q25JZjRCV1JJa0k2MlkzRzA0UVlqckgwUXA2ZS1RT1FhUl9lRmRZaHdjaHVTQ0tjWmt0WGZGdE5SYU43d3ZnR2JocklYSV9XWmZVY3pDRFpRZHVqR3ZST3lZMXMyQlZBNTdUQklnNVl5a0FVM9IBwgFBVV95cUxNb1l2MUxsamtPdm1YRFRhUS05ajR3WmkzaENCa2RYc1dIUmdwQXFxOTJYMUc1eGgxQlNfeU1QU1JZMGlTZXBSWGNPa0l5VHl1OFV2RjRZWmtkc3pjS1E0bHVNektUbkt3WnR2M0pMMXNuTUZRdWUtUHR6a0RVcTBSUlhTVjllVmJVZzRxYkJmTjh6SkYzb2lhQlk2OWVyM1diUG00c0JhSlpFOFBiX0VNdEtvSENUTGdPNEgyTlRDOHRzQQ?oc=5",
+"f": "El Norte de Castilla",
+"d": "2026-12-19T21:21Z",
+"p": 6
+},
+{
+"t": "Valladolid bate el récord Guinness de personas comiendo un polvorón a la vez con 1.195 participantes",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRnBfSkpibGY1dTZjdG1HMXRxdDdJdndtUWg1OTRrX1gyaDYtZkFrOHRJZ01GTUdBU3BNWGdxMEhaYzdMUXNEUmcwZUgyUUJ5VEdyaFZBZDJuZ0g0aGpITnQzRFhaODd6ZWQzV21XbXJQVHpYR0g3WW9DYTJCMFNaaHZ1NC04R1dEdXZNU0NXMS1LR2FvdEY0ODZlaEg0ZkJYQk1KQmpndmEyZDZ6WTFOOWtiZC1ZSFdNYzhIUGlQa2d4V0Q4b1JaVEhkQlZCakhiVjkyc3lxOW9RbEhWdVBsLUZfMkxScWc?oc=5",
+"f": "Europa Press",
+"d": "2026-12-19T20:39Z",
+"p": 6
 },
 {
 "t": "Valladolid tiene una cita con la historia este sábado: convoca a 1.100 personas para comer polvorones a la vez y batir el récord Guinness",
@@ -117,11 +124,25 @@
 "p": 6
 },
 {
+"t": "El gato ‘Donut’ gana el récord Guinness por el maullido más ruidoso",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjc3WjJiU3Jvc21fRFN3MFgtSzgxZm9iazRDaHIyTnRfNExONjRWMGsxcnFCclJBamp5c1UxRFFjbzE1YVhDN29RT1pPYUljWnJiT2JWRzBMUkJUMjBtOUFXYWhWb2pmRWppQm9Zd2szUUpaWmJEVFhJa25teVBFS3g1LXB1SWxWUzhQdUp2blg3RHR0d3pwUXBkUnRFUDZ6a1VQaHBEal9iWXPSAb8BQVVfeXFMUGZqUktCSURNUm5lVG1PMEZnSm5uUTA4eUNCcldGM1hEem1rVFFZcHFaMTlXNXpwbzZJQ0k2QU5MVFZKWm5Ca3c4Z1lPZ1FTS1JSNWxGN3JPMERISDRjQ3FtYmpaem1sa294Rlp4ZGgxQ0JHdFhHT0g3aWdhVTgtWllzZVhpd0YtVElFLWJMdnRFRGZ0SWFDWVhKSWlKOVltYzhjSFgtTkN5bkJLNGR5OHpQcjJPM3NLOXkwelNPNzQ?oc=5",
+"f": "EL PAÍS",
+"d": "2026-12-18T17:54Z",
+"p": 6
+},
+{
+"t": "Valladolid escribe una nueva página en el libro Guinness de los récords con un festín de polvorones",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFpNN1FGdWkxS3J4SDNCOEUtdmlHZnBEVGxHdFAxTVRfRXAtXzhVOExETHo1UU5PRl9jb3lzZzJ2Wk5DWG1uTk5QSUw0d3F5TmJGOFVGQmUycjk5Uzl1R3lpWEFXaWx0RUstd0YzRnJvZ01xNGJfNVBQa2U3RnJTM214b3VxV3BVLTdfSC1fWXNXUGszMjJ0ZDhHRFFXQ2JqYUQ4QW5heGR4STFyenlhcno0UUE1Qm5fNTNtYjZB0gHDAUFVX3lxTE1fSFRWV0tGWFY5UkhNNnlUUzRoN2VVLUdPcFo1MGd4akJIUEVra21lSmFQVnl0S0NieHdOU1daUVMzdVZDOVEyR3hhd3hSTUtzYmJVbjRFN25EdXFoT3ZHMElEeDNUS0pYTk5relk4bEMyLVRpSV9CYUd5VGZKLUk2aEJLd1IyQTM5aGxKd1RwMDlxNVJmc0t2RFk2aV9Yb245MlZnRFRYOWZ3bUFLWDRhS1ZpR0FPblFnSHQxUlN4Y2VOdw?oc=5",
+"f": "El Norte de Castilla",
+"d": "2026-12-19T21:22Z",
+"p": 5
+},
+{
 "t": "Donut, la gata sorda, consigue un nuevo récord Guinness por el maullido más fuerte",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaUtMSVpQLXNjWlJhZFNrX0JuMkkxeG1nVC1zd3dURHdnZERYUXREVUw5WmdiaUE4SGVORVBvSGFwMDRuZlFhN2dHQ1pTUDNlRzhNXzFDd1BUcVNUTTNkRzVjd3VpdE1kMnN3UEZaVjM1aW9rZmVENVN3ZUFtQV9pWlF6X3ZfOTZiWUlhSW84RXlEUER4a2g0YVUtTllCSEZDdFpGM1BPd2pyR05zM2w2RkVna2ptMUZuazJHeXJzdVFBWUp5RHlpRlVDbDc1UXfSAeMBQVVfeXFMTk9nZ1hRa19Ed09mckhUWFhpZ011SVZSOFExVk84RE5WT3M1R19zTkEySmxMWkRVUmdualB0dUpCNHdGQmRQUWxxNC0yZzZ0cUc3N1d4TTVueUNJbmNHNDUyVGpLYV9HTDJYeExwMl9VTjY4Rm1rd0NnSnZvMlh2eWVHa3JmSTVCSFlMajh4UnpwZzF4cjdfS0I3Q0JrOUdGX1FUblNidWlnTGVTeHA0Z29VcnhjY0lrU0lQTl9VNzAwMFBGYklncktCVEZaX1R6ZDV4NVN6akdHdGpobUlNRDFudVU?oc=5",
 "f": "Cadena SER",
 "d": "2026-12-18T19:58Z",
-"p": 6
+"p": 5
 },
 {
 "t": "En 1830 guardaba vino y almendras: hoy es el hotel más pequeño del mundo, tiene una llave Michelin y un récord Guinness",
@@ -152,18 +173,18 @@
 "p": 5
 },
 {
-"t": "\"Cruzar los ojos puede hacer que se queden así\": la explicación médica detrás del viejo mito",
-"u": "https://www.telecinco.es/noticias/curioso/20261219/cruzar-ojos-puede-hacer-queden-asi-explicacion-medica-sobre-mito_18_020273652.html",
-"f": "Telecinco",
-"d": "2026-12-19T10:00Z",
-"p": 4
-},
-{
 "t": "Un gato sordo consigue dos récords Guinness tras convertirse en el más ruidoso del mundo: \"Ni siquiera es su maullido más fuerte\"",
 "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORkFIUEpDaUtLbUdxUkMzWjBtVXJ5MmMtRmV2UmsxZmUyWU5jeDRGTDdRd0dMejhjWDVvWEJpcjNjVDZBRm9paFVFVVVHOU5nTVJiZzdMQmVwVGhyb2duSUZVTmxJNWxrRXlJdXBmT3YycmRGMFdBT205T0puVExQRTltYTIxM1NhdW5uQXczTEhtWm13U3JKSVZrbmhxMTM1QTdSNV9SQzNkdlB6QkZjTm8wZVc2N0Y2OTZkVm40cHd5UlZLM1BUZWpLNnBIMy1ISmRib0JrNkNQcHpxc3BWV2lQdTBfd1Ztb1g3Q2VlaXVVY2o3dnZSMnJDVjFOaXNheWJNUmhoeGN6VGFJUFA1R9IBpAJBVV95cUxOdXVHNTRTYVRReC1ZTkR4YzRPaGZ3Wms1TnlSaUJjU1pqa0NFQjhfV19aS0FQYVU2U0NCMFBJNWJOZThHQ20ySnVhbjROSXZHaFJlWE1zNTNuZjJIZWhVbzFhSVVXTFBiWUhQNHpVNE5JUW1rNTdlSXpNcUVPRFVnckRtRXlyVy1jWm9XNFlabTFRUW9URy03dEtRMjZvVUtBRmtUQk00NDlhZGZlQUhZUVZ1Wk85X1hmT3h1Y2hyWUdxbXdpZnBrUEExb2hxdmZlZ1pvUUZmY09fVXd0b2ZOQkczYWtSbUxjV2JONUJUclZ0VUIybmpPclM0MHNCN0d6dkh0OXdYRWJDUEFxT2lvVHFtcG1vbk1OTlVNTVlVNDAwemlC?oc=5",
 "f": "La Razón",
 "d": "2026-12-18T15:44Z",
 "p": 4
+},
+{
+"t": "Divertida y solidaria ‘Papanoelada’ motera",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzViLXFpaEpqNG82dHFucDN5QmRZbjJmTmotUDdfNmJNUXlGTkQ5Uk1yeDlEX015dWd0ZEZGWVNwMlVaVm1DdDRNZWc1dzZwVVplLVNNU3k2Rzc3VnBiQUYxUzBWSW5QWWNzNDNNSXlWY2RPSWRva2lJR1lZM09fUGFMN190cGlFMENVYmx0cS1qelhYSGxLbmlzQ2x4b1B3QTU1TVBn?oc=5",
+"f": "Diario de Noticias de Álava",
+"d": "2026-12-19T19:54Z",
+"p": 3
 },
 {
 "t": "¡Que no se toquen! El juego viral de piedras magnéticas para las sobremesas de Navidad",
@@ -254,14 +275,7 @@
 "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3hLcEVtR0ZvcnNad3FQZ3VjdEpIQTctZ2Vrekg2RkxzdEp6cFhZNzBuTmJtNEc5ZVJHWHJUYkdhWWpSMDBSSmlaS2tyejFfU3VXOWk0WFlUYTJvQlltcWtZTlpOcEY4aGp5SzN0X1pVeG0yZGI3RGhUeEQzRFFlaE1VdHdaSmpUX2NkMDlmNTdmNlhvZTlkMklUcVZub01UZVBrNHEwRWhubFBjOXB2ejhvTnc1bmVldGFYOUdxT0pMUUlmZER1WEhnZm1SYi1UVk1JRUtpT0s?oc=5",
 "f": "Heraldo de Aragón",
 "d": "2026-12-18T17:58Z",
-"p": 3
-},
-{
-"t": "El pequeño pueblo de Huelva que decora sus calles por Navidad con figuras de ganchillo hechas a mano y se puede visitar a cualquier hora",
-"u": "https://www.telecinco.es/noticias/andalucia/20261217/pequeno-pueblo-huelva-decora-navidad-ganchillo-mano_18_020942952.html",
-"f": "Telecinco",
-"d": "2026-12-17T04:30Z",
-"p": 3
+"p": 2
 },
 {
 "t": "El zasca viral de un restaurante a una clienta que canceló la cena y exigió que dejaran su mesa vacía",
@@ -373,27 +387,6 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcmEwaW5tZHhOUVB5UUJXYU1wREhaSlpEeUxRclc3d1ZEdXhya1FqTW5mZUZaWGd0QnpaTnZ5YWpiMnBGT3RYTzlCU0YzMjZoZHZTQ2NmZHctNkJqaEl2b19XdEhEdHFvcTJWdTZzVFhsOUZqcC1weF83RVlKM2VPTHg3OFdhbmhXbS1JS3ZpZ2hRY1U5ZzFB0gGcAUFVX3lxTE9URU9YWEZWdl9YNTBqTnIxLW1DdjNVYkl0b3J3UGF4aDJxQ3RQTnFiNnFRd2kzRFlvVldsa3RuQllUV1pULUtacXdRM0g3MWl4RjRzSWlaSkNyUXg2NU5QMzdEOHlrTk1Ub2tWY2F2ZnRJa281THZMRnMxTUFVTjh4aFZLUE1wTUJnM0prZGFpR2x0QzRZOUFRbjRyMw?oc=5",
 "f": "El Correo",
 "d": "2026-12-17T22:20Z",
-"p": 2
-},
-{
-"t": "El tiktoker @speedjandro compara Mercadona y Carrefour y su vídeo se hace viral",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQN2FndmlWR0ZjRGFJMVpxTnhNRU10S3hmYkJMUk1DS3U4VmZPTFpjbUE5UUJSSzdQRmhLY05ic2laaDFqemoxRTlTSFZ5MlpFSTdTSVZ6WUxtSmFlNXpiTlhWX1pfMVFuaVdjeXpKMEpmWWlyUEhUUEI2WQ?oc=5",
-"f": "Qué.es",
-"d": "2026-12-17T20:17Z",
-"p": 2
-},
-{
-"t": "IU de Castrillón califica de \"absolutamente surrealista\" culparles del fracaso en la licitación del polideportivo",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXNqTkFvRDNreXNoRGtEbEU4dTFwb0dXN2kzN2FIb2NkeW15Y1NaMXBIOEM0QllQNWhoZUF2dFV4R3hoY05OalE0OTJVUnNXSUxXempYVGpOT3ptYXM0dnFWem84M2tyc0JjWGF3R0s2YXJ3RmxwSl95b090UzdJYW5GWE1sZkZuUXRrQWNRRm1NaVotdnZkSGMwTmh0Q1lZaW1jMDJVdlI5Z1l2TzR3aFVaclRBckN2QmNHUnBB0gHDAUFVX3lxTE8tcTNocFE0NWhya2h4YnF4eDlpc3NkYkZ1dWtKLTlGX3VQYnJydzFFMm5rT0ROdmxqcmdzUHR0RzF1VlNSRUJYM0JkaEFvOXAwLVNrWFRiWUJqcHFlNWIxSDgwdWF0b2ZDRVZoejdmVGRVZVlnajJENUkwQi1zVmpXY3l5akRzSDlGempiNnFPN3NaSzVtQTc2VVFqdW9GV2JmVEVpMXF0OUZSSFdhQjZGZmZOUmxnRGdDNXJVSEpTSkdHbw?oc=5",
-"f": "La Nueva España",
-"d": "2026-12-17T18:03Z",
-"p": 2
-},
-{
-"t": "Un Belén Monumental con 600 figuras a tamaño real, la escapada navideña más curiosa este fin de semana",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEtuOUZSWUtEUk5DdXo4V0FSZXlRVXQ5RGs5YUlFajhjbXltUDlSOXk3WEJ1SUJwQ01qZTA3Z25zbU9VSkMyci0tbzNuVklremVJZDMyRmZublVEQ0N2NElGZXlNVzl5VnZ4enhGWmVuNnY4Mkh3RDRXSkxqb0dBNTQ1Q3BMRTdVbGVWSDFuZjJ5Q1cyTkRRWjJDbw?oc=5",
-"f": "Time Out",
-"d": "2026-12-17T18:00Z",
 "p": 2
 }
 ]
