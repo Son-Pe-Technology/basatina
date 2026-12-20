@@ -21,8 +21,8 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 /* ---------- los 12 grupos: [nombre, foto, autor de la foto, apartados] ---------- */
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
- ['Noticias','foto-menu-noticias.webp','Pedrito',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir
- ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','nieve','astro','energia','clima','caudal','emb','prev','sismo'],'foto-full-clima.webp','Pedrito'],
+ ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
+ ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','astro','energia','clima','caudal','emb','sismo'],'foto-full-clima.webp','Pedrito'],
  ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas'],'foto-full-pueblos.webp','Sonia U.P.'],
  ['Naturaleza y salidas','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas','arte'],'foto-full-ident.webp','Sonia U.P.'],
  ['Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo'],'foto-full-monte.webp','Sonia U.P.'],
@@ -118,7 +118,6 @@ html body #mcRoot button.mcI.mcFuerte{background:rgba(255,255,255,.26)!important
 #mcRoot .mcPT .mcT{flex:1;min-width:0;font-size:38px;overflow-wrap:anywhere}
 html body #mcRoot .mcPT button.mcX{position:static!important;flex:none}
 html body #drawer #mcRoot .mcL.dsub{padding:0!important;margin:0!important;width:100%!important;max-width:none!important;overflow:visible!important}
-#mcRoot .mcP .mcPC{position:static;margin:6px 0 18px;font-size:12px;text-transform:none;letter-spacing:0}
 html body #drawer #mcRoot .mcL button.mcI{width:100%!important;max-width:none!important;margin:0!important}
 html body #mcRoot button.mcI{min-height:64px;padding:8px 14px!important;background:rgba(255,255,255,.18)!important}
 #mcRoot .mcI b{font-size:16px!important;font-weight:800;text-transform:uppercase;letter-spacing:.2px;line-height:1.1}
@@ -127,7 +126,7 @@ html body #mcRoot button.mcI{min-height:64px;padding:8px 14px!important;backgrou
 /* 20 dic. 2026 (Pedro): letra más pequeña en los menús */
 html body #mcRoot .mcT{font-size:32px!important}
 html body #mcRoot .mcPT .mcT{font-size:28px!important}
-html body #mcRoot .mcS{font-size:13px}
+html body #mcRoot .mcS{font-size:13px;text-transform:none!important;letter-spacing:0!important}
 html body #mcRoot .mcB b{font-size:14px!important}
 html body #mcRoot button.mcB,html body #mcRoot button.mcI{min-height:54px!important}
 html body #mcRoot .mcI b{font-size:13.5px!important}
@@ -135,6 +134,10 @@ html body #mcRoot .mcI small{font-size:11px!important}
 #mcRoot .mcG.mcUna{grid-template-columns:minmax(0,1fr)}
 #mcRoot .na{display:inline!important;white-space:nowrap}
 #mcRoot .mcI b,#mcRoot .mcB b{overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
+html body #mcRoot .mcIn{padding-bottom:calc(var(--mcNav,70px) + 24px)!important}
+html body #mcRoot .mcCr{bottom:calc(var(--mcNav,70px) + 8px)!important;z-index:2;text-transform:none}
+html body #mcRoot .mcP .mcCr{z-index:2}
+html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
 @media (prefers-reduced-motion:reduce){html body.mcOn #drawer{transition:none!important}}
 `;document.head.appendChild(st);
 
@@ -173,15 +176,16 @@ function panel(g){const [f,a]=fotoDe(g);
      la firma de la foto debajo y los botones sobre la foto */
   return `<div class="dgroup mcP" data-mcg="${X(g[0])}" data-m6="${X(g[0])}" role="dialog" aria-label="${X(g[0])}">
     <div class="mcPF" style="background-image:url('${X(f)}')"></div>
+    <em class="mcCr mcPC">${a?X(firma(a)):''}</em>
     <div class="mcIn"><div class="mcPT"><h2 class="mcT">${X(g[0])}</h2><button class="mcX" aria-label="Cerrar">${CRUZ}</button></div>
-    <p class="mcS mcPC">${a?X(firma(a)):''}</p>
+    <p class="mcS">Elige un apartado</p>
     <div class="mcL dsub" data-m6s="${X(g[0])}">${lista(g)}</div></div></div>`;}
 let grupos=GRUPOS;
 function pinta(){
   grupos=GRUPOS.slice();if(esAdmin())grupos.push(['Administrador','foto-menu-desplegable.webp','Pedrito',[]]);
   const abierto=(root.querySelector('.mcP.open')||{}).dataset;const ab=abierto&&abierto.mcg;
   root.innerHTML=`<div class="mcFondo" style="background-image:url('foto-menu-desplegable.webp')"></div><div class="mcVelo"></div><em class="mcCr">© Pedrito</em>
-   <div class="mcIn"><h1 class="mcT">Menú</h1><p class="mcS">Toca una sección</p><div class="mcG">`+
+   <div class="mcIn"><div class="mcPT"><h1 class="mcT">Menú</h1><button class="mcX mcXInicio" aria-label="Cerrar y volver al Inicio">${CRUZ}</button></div><p class="mcS">Toca una sección</p><div class="mcG">`+
    grupos.map((g,i)=>`<button class="mcB${(grupos.length%2&&i===grupos.length-1)?' mcAncho':''}" data-g="${i}"><b>${X(g[0])}</b>${FLECHA}</button>`).join('')+
    `</div></div>`+grupos.filter(g=>Array.isArray(g[3])||g[3]===DEP).map(panel).join('');
   if(ab)abre(ab);}
@@ -196,6 +200,7 @@ function ir(t){
     setTimeout(()=>{try{if(typeof dpRender==='function')dpRender();}catch(e){}},120);return;}
   showTab(t);try{menu(false);}catch(e){}}
 root.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||!root.contains(x))return;
+  if(x.classList.contains('mcXInicio')){try{menu(false);}catch(e){}try{showTab('mtiempo');}catch(e){}window.scrollTo(0,0);return;}
   if(x.classList.contains('mcX')){cierra();return;}
   if(x.dataset.g!=null){const g=grupos[+x.dataset.g];if(!g)return;
     if(typeof g[3]==='string'&&g[3].startsWith(SOLO)){ULT=null;ir(g[3].slice(SOLO.length));return;}
@@ -211,7 +216,7 @@ function medidas(){const n=$('bnaNav');
   const L=['wx','m6Mio'].map($).concat([document.querySelector('header .topbar img')]).filter(Boolean).map(e=>e.getBoundingClientRect()).filter(r=>r.height>0);
   const top=L.length?Math.max(0,Math.round(Math.max(...L.map(r=>r.bottom))+8)):0;
   const vis=n&&getComputedStyle(n).display!=='none'&&n.getBoundingClientRect().height>0;const bot=vis?Math.round(window.innerHeight-n.getBoundingClientRect().top):0;
-  document.body.style.setProperty('--mcTop',top+'px');document.body.style.setProperty('--mcBot',Math.max(0,bot)+'px');}
+  document.body.style.setProperty('--mcTop',top+'px');document.body.style.setProperty('--mcBot','0px');document.body.style.setProperty('--mcNav',Math.max(0,bot)+'px');}   // 20 dic. 2026 (Pedro): la foto llega hasta abajo del todo, por detrás de la barra
 document.body.classList.add('mcOn');
 pinta();
 // deportes con partidos

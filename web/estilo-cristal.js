@@ -46,14 +46,31 @@ html body section.ecOn .bnHm .bnHmT b{color:#fff!important}
 html body section.ecOn .bnHm .bnHmF{background:rgba(255,255,255,.16)!important;color:#fff!important}
 html body section.ecOn .bnHm.on>.bnHmB{background:#2e5a25!important}
 /* las listas que se despliegan: en oscuro */
-html body section.ecOn .m6Tabs.m6Hm>.m6HmL,html body section.ecOn .bnHm>.bnHmL{background:rgba(20,38,28,.97)!important;border:1px solid rgba(255,255,255,.3)!important;box-shadow:0 12px 30px rgba(0,0,0,.4)!important}
+html body section.ecOn .m6Tabs.m6Hm>.m6HmL,html body section.ecOn .bnHm>.bnHmL{opacity:1!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#183024!important;border:1px solid rgba(255,255,255,.3)!important;box-shadow:0 12px 30px rgba(0,0,0,.4)!important}
 html body section.ecOn .m6Tabs.m6Hm>.m6HmL>button,html body section.ecOn .bnHm>.bnHmL>button{color:#fff!important;background:transparent!important}
 html body section.ecOn .m6Tabs.m6Hm>.m6HmL>button.on,html body section.ecOn .bnHm>.bnHmL>button.on{background:rgba(255,255,255,.18)!important;color:#fff!important}
 html body section.ecOn .m6Tabs.m6Hm>.m6HmL>button b,html body section.ecOn .bnHm>.bnHmL>button b{color:#fff!important}
 html body section.ecOn .bnHm:has(>.bnHmL:empty){display:none!important}
 /* filas de botones fuera de las tarjetas (p. ej. Agenda cultural · Navarra en fiestas): cristal */
-html body section.ecOn>.seg>button,html body section.ecOn>div>.seg>button,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button:not(.bnHmB),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important}
-html body section.ecOn>.seg>button.on,html body section.ecOn>div>.seg>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button.on{background:rgba(255,255,255,.92)!important;color:#14261c!important;border-color:transparent!important}
+html body section.ecOn>.seg>button,html body section.ecOn>div:not(.card)>.seg>button,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button:not(.bnHmB),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important}
+html body section.ecOn>.seg>button.on,html body section.ecOn>div:not(.card)>.seg>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button.on{background:rgba(255,255,255,.92)!important;color:#14261c!important;border-color:transparent!important}
+/* 20 dic. 2026 (Pedro): sin el desplegable de pantallas (☰ «Ahora», «Caudal»…): esas pantallas ya están en el panel del menú */
+html body section.ecOn:not(#t-about):not(#t-fuentes):not(#t-creditos)>.m6Tabs{display:none!important}
+/* los desplegables abiertos, por encima de las tarjetas de debajo (antes se abrían pero quedaban tapados) */
+html body section.ecOn>*:focus-within,html body section.ecOn>*:has(.bnHm.abierto),html body section.ecOn>*:has(.m6Hm.abierto),html body section.ecOn>.bnHm.abierto{z-index:30!important}
+/* Noticias BasatiNA: la firma de la foto solo al ampliarla */
+html body #t-noticias.ecOn>#pvSec .cfFirma{display:none!important}
+/* El tiempo: solo el buscador de pueblos (sin la lista desplegable) */
+html body #t-tiempo select#tTown{display:none!important}
+/* Embalses: cada embalse abierto, con sus recuadros a la vista (como en Ríos) */
+html body #emList>.card.msPl .msMas,html body #emList>.card.msPl .msFl{display:none!important}
+/* Ríos: el acceso a la previsión de los próximos días */
+html body #t-caudal .card.ecSinEmb{display:none!important}
+html body #ecPrev{display:flex;align-items:center;gap:12px;cursor:pointer}
+html body #ecPrev .ecPrevT{flex:1;min-width:0}
+html body #ecPrev .ecPrevT b{display:block;font-size:17px}
+html body #ecPrev .ecPrevT small{display:block;font-size:13px;color:#5b6660;margin-top:3px;line-height:1.35}
+html body #ecPrev .ecPrevF{flex:none;width:36px;height:36px;border-radius:50%;background:#1f3a2a;color:#fff;display:flex;align-items:center;justify-content:center}
 /* Deporte: los desplegables */
 html body #t-deporte .ecDp{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:10px}
 html body #t-deporte .ecDp .bnHm{margin:0;min-width:0}
@@ -68,7 +85,8 @@ function prestada(s){const pv=$('pvSec');if(!pv)return;
   const f=window.mcFotoDe(s.id.slice(2));if(!f)return;
   pv.dataset.ecF=s.id;pv.classList.add('cfFoto');pv.style.backgroundImage=`url('${f[0]}')`;
   if(f[1]&&!pv.querySelector(':scope>.cfFirma')){const e=document.createElement('em');e.className='cfFirma ecF';e.textContent=/^Ilustración/.test(f[1])?f[1]:'© '+f[1];pv.appendChild(e);}}
-const FULL=new Set(["astro", "biodiversidad", "buzon", "camaras", "cerca", "cines", "clima", "comarcas", "cultura", "deporte", "emb", "energia", "gas", "ident", "mascotas", "monte", "nieve", "noticias", "pedalea", "peques", "prev", "pueblos", "radar", "setas", "sismo", "transp", "vias3", "vivienda"]);   // fotos grandes que hay en web/fotos-full
+const NITIDA=new Set(['noticias']);   // fotos de cabecera que ya son grandes (no hace falta difuminarlas)
+const FULL=new Set(["astro", "biodiversidad", "buzon", "camaras", "cerca", "cines", "clima", "comarcas", "cultura", "deporte", "emb", "energia", "gas", "ident", "mascotas", "monte", "nieve", "pedalea", "peques", "prev", "pueblos", "radar", "setas", "sismo", "transp", "vias3", "vivienda"]);   // fotos grandes que hay en web/fotos-full
 const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
 const GRANDE={};
 function fondo(s){const pv=$('pvSec');if(!pv)return;
@@ -77,6 +95,7 @@ function fondo(s){const pv=$('pvSec');if(!pv)return;
   let fd=s.querySelector(':scope>.ecFondo');if(!fd){fd=document.createElement('div');fd.className='ecFondo';s.prepend(fd);}
   const pon=(u,nitida)=>{s.style.setProperty('--ecFoto',`url('${u}')`);s.classList.toggle('ecBlur',!nitida);};
   if(GRANDE[t]){pon(GRANDE[t],true);return;}
+  if(NITIDA.has(t)){pon(peq,true);return;}
   pon(peq,false);
   if(FULL.has(t)){const u=RAW()+'web/fotos-full/foto-full-'+t+'.webp',i=new Image();i.onload=()=>{GRANDE[t]=u;if(s.classList.contains('on'))pon(u,true);};i.src=u;}}
 function marca(){try{prestada(document.querySelector('section.on'));}catch(e){}document.querySelectorAll('section.ecOn').forEach(s=>{if(!s.classList.contains('on')||!s.querySelector(':scope>#pvSec.cfFoto'))s.classList.remove('ecOn');});
@@ -97,14 +116,25 @@ function agenda(){const hm=window.bnHmFiltro,c=$('agCat');if(typeof hm!=='functi
 const todo=id=>{const b=document.querySelector('#'+id+'>button[data-v=""]');if(b&&b.style.display==='none')b.style.display='';};
 try{if(typeof agRender==='function'){const _a=agRender;agRender=async function(){const r=await _a.apply(this,arguments);todo('agCat');return r;};}}catch(e){}
 try{if(typeof dpRender==='function'){const _d=dpRender;dpRender=async function(){const r=await _d.apply(this,arguments);todo('dpDep');return r;};}}catch(e){}
-function repasa(){todo('agCat');todo('dpDep');try{marca();}catch(e){}try{deporte();}catch(e){}try{agenda();}catch(e){}}
-let tm=0;const pide=()=>{clearTimeout(tm);tm=setTimeout(repasa,50);};
+/* ---------- Embalses abiertos ---------- */
+function embalses(){document.querySelectorAll('#emList>.card.msPl:not(.abierto)').forEach(c=>c.classList.add('abierto'));}
+/* ---------- Ríos: sin los embalses (tienen su pestaña) y con la previsión de los próximos días ---------- */
+function rios(){const s=$('t-caudal');if(!s)return;
+  s.querySelectorAll('.card').forEach(c=>{if(c.id==='ecPrev')return;const b=c.querySelector(':scope>b,:scope>.msCab b');const t=(b&&b.textContent||'').trim();
+    if(/^🏔️/.test(t)||/^Embalse/i.test(t.replace(/^\W+/,'')))c.classList.add('ecSinEmb');});
+  if(!$('ecPrev')){const c=document.createElement('div');c.className='card';c.id='ecPrev';c.setAttribute('role','button');c.tabIndex=0;
+    c.innerHTML='<span class="ecPrevT"><b>🔮 Previsión de los próximos días</b><small>El Arga y sus afluentes, con la lluvia que se espera para los próximos 3 días</small></span><span class="ecPrevF" aria-hidden="true">›</span>';
+    c.onclick=()=>showTab('prev');c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showTab('prev');}};
+    const pv=s.querySelector(':scope>#pvSec');const ref=s.querySelector(':scope>.m6Tabs')||pv;if(ref)ref.after(c);else s.prepend(c);}
+  else{const pv=s.querySelector(':scope>#pvSec');const e=$('ecPrev');if(pv&&e.previousElementSibling!==pv&&!(e.previousElementSibling&&e.previousElementSibling.classList.contains('m6Tabs')))pv.after(e);}}
+function repasa(){try{embalses();}catch(e){}try{rios();}catch(e){}todo('agCat');todo('dpDep');try{marca();}catch(e){}try{deporte();}catch(e){}try{agenda();}catch(e){}}
+let tm=0;const pide=()=>{if(!tm)tm=setTimeout(()=>{tm=0;repasa();},60);};
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);pide();setTimeout(repasa,400);setTimeout(repasa,1200);return r;};}
 // la foto de cabecera se pone un poco después de abrir la sección
 const pv=$('pvSec');if(pv)new MutationObserver(pide).observe(pv,{attributes:true,attributeFilter:['class','style']});
 const wrap=document.querySelector('.wrap');if(wrap)new MutationObserver(pide).observe(wrap,{childList:true});
 document.querySelectorAll('section').forEach(s=>new MutationObserver(pide).observe(s,{attributes:true,attributeFilter:['class']}));
-['t-deporte','t-cultura'].forEach(k=>{const x=$(k);if(x)new MutationObserver(pide).observe(x,{childList:true,subtree:true});});
+['t-deporte','t-cultura','t-caudal','emList'].forEach(k=>{const x=$(k);if(x)new MutationObserver(pide).observe(x,{childList:true,subtree:true});});
 try{const I=window.I18N;if(I){Object.assign(I.eu||(I.eu={}),{'Deporte':'Kirola','Equipos':'Taldeak'});Object.assign(I.en||(I.en={}),{'Deporte':'Sport','Equipos':'Teams','Categoría':'Category'});Object.assign(I.fr||(I.fr={}),{'Deporte':'Sport','Equipos':'Équipes','Categoría':'Catégorie'});}}catch(e){}
 repasa();
 })();

@@ -23,7 +23,7 @@ const CF={
  biodiversidad:['foto-cab2-biodiversidad.webp','milano real en vuelo',P,PR,''],   // 3 dic. 2026 (Pedro)
  ident:['foto-cab2-ident.webp','araña cangrejo sobre flores amarillas',S,PR,''],
  // 25 nov. 2026: 10 cabeceras más, elegidas por Pedro
- noticias:['foto-cab2-noticias.webp','imprenta antigua (foto libre)','','',''],
+ noticias:['foto-menu-noticias.webp','máquina de escribir antigua',M,PR,''],   // 20 dic. 2026 (Pedro): la misma foto que el grupo Noticias del menú, de Miren
  cerca:['foto-cab2-cerca.webp','Casco Viejo de Pamplona con la torre de San Cernin (foto libre)','','',''],
  radar:['foto-cab2-radar.webp','nubes mammatus antes de la tormenta',M,PR,''],
  nieve:['foto-cab2-nieve.webp','parque nevado',P,PR,''],
@@ -108,7 +108,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BN
    se enseña la de la cabecera. Para añadir una: guárdala en web/fotos-full/ y pon la sección en CF_FULL.
    ===================================================================== */
 (function(){
-const CF_FULL=new Set(['comarcas','vias3','setas','vivienda','biodiversidad','monte','pedalea','noticias','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
+const CF_FULL=new Set(['comarcas','vias3','setas','vivienda','biodiversidad','monte','pedalea','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;
