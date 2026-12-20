@@ -80,6 +80,12 @@ html.mcFijo,html.mcFijo body{overflow:hidden!important;overscroll-behavior:none!
    Al fijar la pantalla de detrás, la cabecera dejaba de estar pegada arriba y, si se había bajado, desaparecía. --mcCab: su alto, para que lo de detrás no se mueva */
 html.mcFijo body.bna.bna.bna header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;box-sizing:border-box!important}
 html.mcFijo body.bna.bna.bna{padding-top:var(--mcCab,0px)!important}
+/* 20 dic. 2026 (Sonia y Pedro): con el menú abierto, la cabecera entera con la foto del Inicio (como en el Inicio, aunque se abra desde otra sección);
+   el menú y los paneles suben solo hasta donde empiezan sus esquinas redondeadas, para que se vea el suelo de hojas de la foto */
+html.mcFijo body.bna.bna.bna header{background:#dfe9ee var(--ifCab,url("foto-inicio-hayedo.webp")) center 62%/cover no-repeat!important;overflow:hidden!important}
+html.mcFijo body.bna.bna.bna header:before{content:""!important;display:block!important;position:absolute!important;inset:0!important;pointer-events:none!important;
+  background:linear-gradient(180deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.8) 34%,rgba(255,255,255,0) 66%)!important}
+html.mcFijo body.bna.bna.bna header .topbar{padding-bottom:64px!important;position:relative!important;z-index:1!important}
 #mcRoot .mcIn,#mcRoot .mcL{overscroll-behavior:contain}
 #mcRoot{border-radius:22px 22px 0 0;touch-action:pan-y}
 html body.mcOn #drawer>*:not(#mcRoot){display:none!important}
@@ -233,8 +239,10 @@ root.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||!roo
 /* ---------- encender ---------- */
 function medidas(){const n=$('bnaNav');
   /* 20 dic. 2026 (Pedro): el menú sube hasta justo debajo del logo y la temperatura (antes, hasta el final de la foto de arriba) */
+  /* 20 dic. 2026 (Sonia y Pedro): ahora hasta el final de la cabecera, menos el redondeo de sus esquinas (22 px), que lo tapa el panel */
+  const hd=document.querySelector('header'),hb=hd?hd.getBoundingClientRect():null;
   const L=['wx','m6Mio'].map($).concat([document.querySelector('header .topbar img')]).filter(Boolean).map(e=>e.getBoundingClientRect()).filter(r=>r.height>0);
-  const top=L.length?Math.max(0,Math.round(Math.max(...L.map(r=>r.bottom))+8)):0;
+  const top=hb&&hb.height>0?Math.max(0,Math.round(hb.bottom-22)):L.length?Math.max(0,Math.round(Math.max(...L.map(r=>r.bottom))+8)):0;
   const vis=n&&getComputedStyle(n).display!=='none'&&n.getBoundingClientRect().height>0;const bot=vis?Math.round(window.innerHeight-n.getBoundingClientRect().top):0;
   document.body.style.setProperty('--mcTop',top+'px');document.body.style.setProperty('--mcBot','0px');document.body.style.setProperty('--mcNav',Math.max(0,bot)+'px');}   // 20 dic. 2026 (Pedro): la foto llega hasta abajo del todo, por detrás de la barra
 document.body.classList.add('mcOn');
