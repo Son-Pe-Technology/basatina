@@ -4,6 +4,9 @@
 #  · Baloncesto: ligas sénior de la Federación Navarra de Baloncesto (2ª División, 1ª y 2ª Autonómica).
 #  · Baloncesto vasco-navarro: 1ª y 2ª División de la Federación Vasca, solo partidos con equipo navarro.
 #  · Balonmano: ligas sénior de la Federación Navarra de Balonmano (1ª Nacional fem., 2ª Nacional masc.).
+#  · Balonmano de cantera: juvenil, cadete, infantil y alevín (misma web), toda la temporada.
+#  · Metido a mano el 20 dic. 2026 (se mantiene): atletismo (ids «atl»), Osasuna en LaLiga («osa»)
+#    y Anaitasuna en División de Honor Plata («ana»).
 #  · El resto (lo metido a mano) se mantiene. Se guardan los partidos de los últimos 7 días (resultados).
 #  · Si una fuente falla, se conservan sus partidos de la vez anterior.
 #  Campo «o» = orden de la liga dentro de su deporte (1 = la más alta).
@@ -196,7 +199,7 @@ def traer_balonmano():
         comps = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"]).get("competiciones", [])
         for co in comps:
             n = co["nombre"].upper()
-            if "JUVENIL" in n or "LIGA" not in n:
+            if "LIGA" not in n or any(c in n.replace("Í", "I") for c in ("JUVENIL", "CADETE", "INFANTIL", "ALEVIN")):  # cantera: aparte
                 continue
             if "1ª" in n and "FEMEN" in n:
                 comp, o = "1ª Nacional femenina (fase navarra)", 5
@@ -220,6 +223,53 @@ def traer_balonmano():
                                 "res": res})
     return out
 
+# ---------------- BALONMANO de cantera (juvenil, cadete, infantil y alevín) ----------------
+# 20 dic. 2026: misma web que el balonmano sénior. Toda la temporada que queda (no solo 75 días), porque
+# al principio se metió a mano desde los calendarios de la federación (ids «can…»). Si no trae nada,
+# se conservan los de antes.
+CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11), ("ALEVIN", "Alevín", 12))
+def traer_cantera():
+    pag = get(BASE_BM + "maqueta/")
+    tok = re.search(r'name="client-token" content="([^"]+)"', pag).group(1)
+    def api(**p):
+        return json.loads(get(BASE_BM + "maqueta/json/beta.php", data=urllib.parse.urlencode(p).encode(),
+                              headers={"Content-Type": "application/x-www-form-urlencoded",
+                                       "Referer": BASE_BM + "maqueta/", "X-Client-Token": tok}))
+    fin = (HOY + datetime.timedelta(days=200)).isoformat()
+    out, vistos = [], set()
+    for cat in api(tipo="selectores", t=31, am=0, s=1, se=0).get("categorias", []):
+        for co in api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"]).get("competiciones", []):
+            n = co["nombre"].upper().replace("Í", "I")
+            if not n.startswith("LIGA") or "JDN" in n or "JUEGOS" in n:
+                continue
+            c = next((c for c in CANTERA if c[0] in n), None)
+            if not c:
+                continue
+            gen = "f" if "FEMEN" in n else "m"
+            tors = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"], comp=co["id"]).get("torneos", [])
+            for t in tors:
+                tn = t.get("nombre") or ""
+                m = re.search(r"DEL (\d+)\D+ AL (\d+)", tn.upper())
+                comp = "%s %s" % (c[1], "femenino" if gen == "f" else "masculino") + (
+                    " · puestos %d.º-%d.º" % (int(m.group(1)), int(m.group(2))) if m else
+                    (" · " + nombre(tn).lower() if len(tors) > 1 and tn else ""))
+                d = api(tipo="torneo", id=t["id"])
+                for p in d.get("partidos", []):
+                    f, h = (p.get("fecha") or " ").split(" ")[0], (p.get("fecha") or "  ").split(" ")[1][:5]
+                    if not (desde <= f <= fin) or not p["l"].get("n") or not p["v"].get("n") or p["id"] in vistos:
+                        continue
+                    vistos.add(p["id"])
+                    res = "%s-%s" % (p["gl"], p["gv"]) if f < hoy and p.get("gl") is not None and p.get("gv") is not None else ""
+                    out.append({"id": "can" + str(p["id"]), "dep": "balonm", "comp": comp, "o": c[2], "gen": gen,
+                                "loc": nombre(p["l"]["n"]), "vis": nombre(p["v"]["n"]), "f": f,
+                                "h": "" if (h == "00:00" or not p.get("confirmada")) else h,
+                                "lugar": nombre(p.get("campo") or ""),
+                                "url": BASE_BM + "competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=%s&id_categoria=%s&id_competicion=%s" % (t["id"], cat["id"], co["id"]),
+                                "res": res})
+    if not out:
+        raise ValueError("no ha salido ningún partido de cantera")
+    return out
+
 # ---------------- Mezclar ----------------
 G = {"partidos": []}
 if os.path.exists(PATH):
@@ -229,7 +279,8 @@ viejos = G.get("partidos", [])
 FUENTES = [("pelota", lambda x: x.get("dep") == "pelota", traer_pelota),
            ("baloncesto", lambda x: str(x.get("id", "")).startswith("fnb"), traer_baloncesto),
            ("baloncesto vasco-navarro", lambda x: str(x.get("id", "")).startswith("fbv"), traer_baloncesto_pv),
-           ("balonmano", lambda x: str(x.get("id", "")).startswith("bm"), traer_balonmano)]
+           ("balonmano", lambda x: str(x.get("id", "")).startswith("bm"), traer_balonmano),
+           ("balonmano cantera", lambda x: str(x.get("id", "")).startswith("can"), traer_cantera)]
 P = [x for x in viejos if not any(es(x) for _, es, _ in FUENTES)]
 for nom, es, traer in FUENTES:
     try:

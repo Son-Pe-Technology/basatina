@@ -372,11 +372,11 @@ const dpMios=()=>lsGet('dpMios',[]);
 // el Osasuna de LaLiga no meta también el femenino o el filial. Los favoritos antiguos (solo el nombre) siguen valiendo para todo.
 const dpEqK=(n,x)=>n+'@@'+x.dep+'|'+x.comp;
 const dpEqNom=k=>{const [n,c]=String(k).split('@@');return c?n+' · '+c.split('|')[1]:n;};
-const dpEsFav=x=>{const F=dpFav();return F.eq.includes(x.loc)||F.eq.includes(x.vis)||F.eq.includes(dpEqK(x.loc,x))||F.eq.includes(dpEqK(x.vis,x))||F.comp.includes(x.dep+'|'+x.comp);};
+const dpEsFav=x=>{const F=dpFav();return F.eq.includes(x.loc)||(x.vis&&F.eq.includes(x.vis))||F.eq.includes(dpEqK(x.loc,x))||F.eq.includes(dpEqK(x.vis,x))||F.comp.includes(x.dep+'|'+x.comp);};
 // botones de cada partido (los pinta dpRender de index.html)
 window.dpMineBtns=function(x){const mio=dpMios().some(m=>m.id===x.id),F=dpFav();
   const st=n=>`<button class="btn dpStar" data-eq="${esc(dpEqK(n,x))}" data-n="${esc(n)}" style="padding:3px 8px;font-size:12px">${F.eq.includes(n)||F.eq.includes(dpEqK(n,x))?'⭐':'☆'} ${esc(n.length>18?n.slice(0,17)+'…':n)}</button>`;
-  return `<div class="row dpMine" style="margin-top:4px;flex-wrap:wrap;gap:4px">${x.res?'':`<button class="btn" data-dpadd="${esc(x.id)}" style="padding:3px 8px;font-size:12px">${mio?'✅ En mi calendario':dpEsFav(x)?'⭐ En mi calendario':'➕ Mi calendario'}</button>`}${st(x.loc)}${st(x.vis)}</div>`;};
+  return `<div class="row dpMine" style="margin-top:4px;flex-wrap:wrap;gap:4px">${x.res?'':`<button class="btn" data-dpadd="${esc(x.id)}" style="padding:3px 8px;font-size:12px">${mio?'✅ En mi calendario':dpEsFav(x)?'⭐ En mi calendario':'➕ Mi calendario'}</button>`}${x.vis?st(x.loc)+st(x.vis):''}</div>`;};   // las pruebas (atletismo) no tienen equipos
 async function dpMineBind(){let G=null;try{G=await jsLoad(DP_PATH,DP_DEF);}catch(e){return;}const P=G.partidos||[];
   document.querySelectorAll('#t-deporte [data-dpadd]').forEach(b=>b.onclick=e=>{e.stopPropagation();const x=P.find(p=>p.id===b.dataset.dpadd);if(!x)return;let M=dpMios();
     if(M.some(m=>m.id===x.id)){M=M.filter(m=>m.id!==x.id);toast('Quitado de tu calendario deportivo');}else{M.push({id:x.id,dep:x.dep,comp:x.comp,loc:x.loc,vis:x.vis,f:x.f,h:x.h||'',lugar:x.lugar||''});toast('✅ Añadido a ⭐ Mi calendario deportivo (Mi Espacio)');}
@@ -400,7 +400,7 @@ async function mdLista(){let P=[];try{P=(await jsLoad(DP_PATH,DP_DEF)).partidos|
 function mdIcs(L){const p=n=>String(n).padStart(2,'0'),dt=(f,h)=>f.replace(/-/g,'')+(h?'T'+h.replace(':','')+'00':''),e=s=>String(s||'').replace(/([,;\\])/g,'\\$1');
   const ev=L.map(x=>{const fin=x.h?(()=>{const d=new Date(x.f+'T'+x.h);d.setHours(d.getHours()+2);return ymd(d).replace(/-/g,'')+'T'+p(d.getHours())+p(d.getMinutes())+'00';})():ymd(new Date(new Date(x.f+'T12:00').getTime()+864e5)).replace(/-/g,'');
     return ['BEGIN:VEVENT','UID:'+x.id+'@basatina.es','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',x.h?'DTSTART;TZID=Europe/Madrid:'+dt(x.f,x.h):'DTSTART;VALUE=DATE:'+dt(x.f),x.h?'DTEND;TZID=Europe/Madrid:'+fin:'DTEND;VALUE=DATE:'+fin,
-      'SUMMARY:'+e(x.loc+' - '+x.vis),'DESCRIPTION:'+e(x.comp),x.lugar?'LOCATION:'+e(x.lugar):'','END:VEVENT'].filter(Boolean).join('\r\n');}).join('\r\n');
+      'SUMMARY:'+e(x.loc+(x.vis?' - '+x.vis:'')),'DESCRIPTION:'+e(x.comp),x.lugar?'LOCATION:'+e(x.lugar):'','END:VEVENT'].filter(Boolean).join('\r\n');}).join('\r\n');
   return 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//BasatiNA//Deporte//ES\r\n'+ev+'\r\nEND:VCALENDAR\r\n';}
 function mdBajar(L,nom){const t=mdIcs(L);if(APP&&window.AndroidNet&&window.AndroidNet.shareFile){window.AndroidNet.shareFile(nom,btoa(unescape(encodeURIComponent(t))),'text/calendar');return;}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download=nom;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
@@ -410,7 +410,7 @@ async function mdRender(){const el=$('mdBody');if(!el)return;const hoy=hoyYmd();
   let g='';for(let i=0;i<off;i++)g+='<div></div>';
   for(let d=1;d<=nd;d++){const f=`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`,n=L.filter(x=>x.f===f).length;
     g+=`<button class="calD${f===hoy?' hoy':''}${f===MDS?' sel':''}" data-f="${f}">${d}<span>${n?'<i class="e"></i>':''}${n>1?'<i class="e"></i>':''}</span></button>`;}
-  const fila=x=>`<div class="st" style="align-items:flex-start"><div style="font-size:22px">${typeof dpIco==='function'?dpIco(x.dep):'🏆'}</div><div style="flex:1"><b>${esc(x.loc)} – ${esc(x.vis)}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
+  const fila=x=>`<div class="st" style="align-items:flex-start"><div style="font-size:22px">${typeof dpIco==='function'?dpIco(x.dep):'🏆'}</div><div style="flex:1"><b>${esc(x.loc)}${x.vis?' – '+esc(x.vis):''}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
      <div class="s">${esc(x.comp||'')}</div><div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':' · hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>
      <div class="s">${x.fav?'⭐ por tus favoritos':''}${x.fav&&x.mano?' · ':''}${x.mano?'➕ añadido por ti':''}</div>
      <div class="row" style="margin-top:4px"><button class="btn" data-ics="${esc(x.id)}" style="padding:3px 8px;font-size:12px">📲 Al calendario del móvil</button>${x.mano?`<button class="btn" data-mdx="${esc(x.id)}" style="padding:3px 8px;font-size:12px">🗑️ Quitar</button>`:''}</div></div></div>`;
@@ -428,7 +428,7 @@ async function mdRender(){const el=$('mdBody');if(!el)return;const hoy=hoyYmd();
   el.querySelectorAll('[data-ics]').forEach(b=>b.onclick=()=>{const x=L.find(p=>p.id===b.dataset.ics);if(!x)return;const f=x.f.replace(/-/g,'');
     let dates;if(x.h){const d=new Date(x.f+'T'+x.h),e=new Date(d.getTime()+2*36e5),hh=t=>ymd(t).replace(/-/g,'')+'T'+String(t.getHours()).padStart(2,'0')+String(t.getMinutes()).padStart(2,'0')+'00';dates=hh(d)+'/'+hh(e);}
     else dates=f+'/'+ymd(new Date(new Date(x.f+'T12:00').getTime()+864e5)).replace(/-/g,'');
-    const u='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.loc+' - '+x.vis)+'&dates='+dates+'&ctz=Europe/Madrid&details='+encodeURIComponent((x.comp||'')+' · BasatiNA')+(x.lugar?'&location='+encodeURIComponent(x.lugar):'');
+    const u='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.loc+(x.vis?' - '+x.vis:''))+'&dates='+dates+'&ctz=Europe/Madrid&details='+encodeURIComponent((x.comp||'')+' · BasatiNA')+(x.lugar?'&location='+encodeURIComponent(x.lugar):'');
     if(APP&&window.AndroidNet&&window.AndroidNet.openUrl)window.AndroidNet.openUrl(u);else window.open(u,'_blank');});
   el.querySelectorAll('[data-mdx]').forEach(b=>b.onclick=()=>{lsSet('dpMios',dpMios().filter(m=>m.id!==b.dataset.mdx));mdRender();});
   el.querySelectorAll('[data-fx]').forEach(b=>b.onclick=()=>{const F=dpFav();F[b.dataset.fx]=F[b.dataset.fx].filter(v=>v!==b.dataset.fv);lsSet('dpFav',F);mdRender();});
