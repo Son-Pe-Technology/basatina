@@ -41,11 +41,15 @@ async function sync(){const s=yo();
       // la llave de GitHub, de la nube, si este móvil no la tiene
       if(!ghTok()){try{const d=C.decD(await C.fs('/admin/llaves',{},t.it));if(d.gh&&/^(github_pat_|ghp_)/.test(d.gh)){localStorage.setItem('ghTok',d.gh);if(!localStorage.getItem('edName'))localStorage.setItem('edName',s.nombre);toast('🔑 Llave de GitHub traída de la nube');}}catch(e){}}
     }catch(e){console.log('superadmin',e);}
+    // 15 dic. 2026: si los avisos de lo pendiente se apagaron solos al perder la sesión, se vuelven a encender
+    try{if(localStorage.getItem('puAdminVolver')==='1'&&window.puAdmin&&puAdmin.puede()){localStorage.removeItem('puAdminVolver');if(!puAdmin.on()){puAdmin.pon(true);toast('🔔 Avisos de lo pendiente encendidos otra vez');}}}catch(e){}
     pendientes();
   }else if(TECH||ss.get('techSuper')==='1'){
     // sin cuenta de súper administrador no hay modo administrador (desde el 24 nov. 2026 ya no hay PIN)
     TECH=false;ss.set('tech',null);ss.set('techSuper',null);
-    try{if(window.puAdmin&&puAdmin.on())puAdmin.pon(false);}catch(e){}   // sin cuenta de administrador, fuera los avisos de lo pendiente
+    // sin cuenta de administrador, fuera los avisos de lo pendiente. 15 dic. 2026 (Sonia): se apuntaba que estaban
+    // encendidos (localStorage «puAdminVolver») para volver a encenderlos solos al entrar otra vez con la cuenta.
+    try{if(window.puAdmin&&puAdmin.on()){puAdmin.pon(false);localStorage.setItem('puAdminVolver','1');}}catch(e){}
     try{const ad=JSON.parse(ss.get('cmAdm')||'null');if(ad&&SA_MAILS[ad.email])ss.set('cmAdm',null);}catch(e){}
     try{techApply();}catch(e){}AVISADO=false;PEND=null;pinta();
   }}

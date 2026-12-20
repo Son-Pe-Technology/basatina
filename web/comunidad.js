@@ -50,7 +50,13 @@ async function refresca(rt){const j=await fbAuthPost('https://securetoken.google
 async function cmTok(){let a=lsGet('cmAuth',null);
   if(a&&a.it&&a.exp>Date.now())return a;
   // 26 nov. 2026: si mientras se renovaba la llave se cerró la sesión, no se vuelve a guardar (antes «resucitaba» la sesión)
-  try{if(a&&a.rt){const uid=a.uid;a=Object.assign(a,await refresca(a.rt));const ya=lsGet('cmAuth',null);if(ya&&ya.uid===uid)lsSet('cmAuth',a);return a;}}catch(e){}
+  try{if(a&&a.rt){const uid=a.uid;a=Object.assign(a,await refresca(a.rt));const ya=lsGet('cmAuth',null);if(ya&&ya.uid===uid)lsSet('cmAuth',a);return a;}}
+  catch(e){
+    // 15 dic. 2026 (Sonia): si falla la renovación de una sesión CON CUENTA (sin red, Google caído…) no se cambia por
+    // una anónima nueva: eso cerraba la sesión sin querer y, a Pedro y Sonia, les apagaba los avisos de administración.
+    // Solo se deja si Google dice que la llave ya no vale (sesión caducada o cuenta borrada).
+    let conCuenta=false;try{conCuenta=!!JSON.parse(decodeURIComponent(escape(atob(a.it.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))))).email;}catch(_){}
+    if(conCuenta&&!/TOKEN_EXPIRED|INVALID_REFRESH_TOKEN|USER_DISABLED|USER_NOT_FOUND|INVALID_GRANT_TYPE|MISSING_REFRESH_TOKEN/.test(e.message||''))throw e;}
   const j=await fbAuthPost('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+FB.key,{returnSecureToken:true});
   a={uid:j.localId,it:j.idToken,rt:j.refreshToken,exp:Date.now()+(+j.expiresIn-60)*1000};lsSet('cmAuth',a);return a;}
 // marca anónima del colaborador (para «ocultar sus avisos»): no permite saber quién es ni su código
