@@ -1,6 +1,20 @@
 {
-"t": "2026-12-20T11:20Z",
+"t": "2026-12-20T11:50Z",
 "items": [
+{
+"t": "Amaia cierra en el Palau Sant Jordi de Barcelona su primera gira por grandes recintos",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/amaia-cierra-palau-sant-jordi-barcelona-primera-gira-grandes-recintos-846577-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T11:29Z",
+"c": "Navarra"
+},
+{
+"t": "El 'Gordo' de la Lotería de Navidad ha caído en Navarra en ocho ocasiones, seis de ellas en Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-gordo-loteria-navidad-caido-navarra-ocho-ocasiones-seis-ellas-pamplona-20261220120952.html",
+"f": "Europa Press",
+"d": "2026-12-20T11:09Z",
+"c": "Navarra"
+},
 {
 "t": "Vecina del edificio donde se ha registrado el incendio en Pamplona: \"Me he despertado por el humo\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/vecina-edificio-registrado-incendio-pamplona-me-he-despertado-humo-846574-16.html",
@@ -16,25 +30,11 @@
 "c": "Navarra"
 },
 {
-"t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad, casi 18 euros menos que la media nacional",
-"u": "https://www.europapress.es/navarra/noticia-cada-navarro-gastara-media-5862-euros-loteria-navidad-casi-18-euros-menos-media-nacional-20261220112753.html",
-"f": "Europa Press",
-"d": "2026-12-20T10:27Z",
-"c": "Economía"
-},
-{
 "t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-incendio-fallecido-mujer-pamplona.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T09:59Z",
 "c": "Sucesos"
-},
-{
-"t": "Eneko Páez Oreja lleva el sonido de la nyckelharpa a “su” auditorio en Barañáin",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/eneko-paez-oreja-lleva-sonido-nyckelharpa-auditorio-baranain-846527-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T09:30Z",
-"c": "Navarra"
 },
 {
 "t": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona",
@@ -49,6 +49,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T09:14Z",
 "c": "Sucesos"
+},
+{
+"t": "'La bola negra' triunfa en los Premios Forqué",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/bola-negra-triunfa-premios-forque-846570-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T08:40Z",
+"c": "Navarra"
 },
 {
 "t": "Avisos por nevadas, lluvias y viento en la zona norte de Navarra",
@@ -203,13 +210,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T19:28Z",
 "c": "Navarra"
-},
-{
-"t": "Dos heridos, uno de ellos grave, tras una colisión entre dos vehículos en Sarasa",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/19/dos-heridos-grave-colision-dos-vehiculos-sarasa-846538-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T18:50Z",
-"c": "Sucesos"
 },
 {
 "t": "El viento deja más de una docena de incidencias leves en Navarra",
@@ -422,6 +422,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fito y Fitipaldis, a media luz y en total complicidad con el Baluarte",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/fito-fitipaldis-media-luz-total-complicidad-baluarte-846475-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T23:07Z",
+"c": "Cultura"
+},
+{
 "t": "De Bryan Adams a ‘The Book of Mormon’: los espectáculos para disfrutar de 2027 en Navarra",
 "u": "https://navarracapital.es/de-bryan-adams-a-the-book-of-mormon-los-espectaculos-para-disfrutar-de-2027-en-navarra/",
 "f": "Navarra Capital",
@@ -539,13 +546,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-18T12:12Z",
 "c": "Economía"
-},
-{
-"t": "Reybesa celebra 25 años de arraigo en Tudela con la mirada puesta en la automatización",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/18/reybesa-celebra-25-anos-arraigo-tudela-mirada-puesta-automatizacion-846373-84.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T11:45Z",
-"c": "Navarra"
 }
 ]
 }
