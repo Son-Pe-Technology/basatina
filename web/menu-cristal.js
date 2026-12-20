@@ -65,10 +65,14 @@ const FLECHA='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke
 const CRUZ='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 const st=document.createElement('style');st.textContent=`
 html body.mcOn #drawerBg{display:none!important}
-html body.mcOn #drawer{top:var(--mcTop,56px)!important;bottom:var(--mcBot,64px)!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;
+html body.mcOn #drawer{border-radius:22px 22px 0 0!important;top:var(--mcTop,56px)!important;bottom:var(--mcBot,64px)!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;
   padding:0!important;border:0!important;background:#14261c!important;overflow:hidden!important;transform:translateY(10px)!important;opacity:0;pointer-events:none;
   transition:opacity .18s,transform .18s!important;box-shadow:none!important}
 html body.mcOn #drawer.on{transform:none!important;opacity:1;pointer-events:auto}
+/* 20 dic. 2026 (Pedro): con el menú abierto, la pantalla de detrás no se mueve */
+html.mcFijo,html.mcFijo body{overflow:hidden!important;overscroll-behavior:none!important}
+#mcRoot .mcIn,#mcRoot .mcL{overscroll-behavior:contain}
+#mcRoot{border-radius:22px 22px 0 0;touch-action:pan-y}
 html body.mcOn #drawer>*:not(#mcRoot){display:none!important}
 #mcRoot{position:absolute;inset:0;overflow:hidden;color:#fff;font-family:inherit}
 #mcRoot .mcFondo{position:absolute;inset:0;background:#14261c center/cover no-repeat}
@@ -168,8 +172,10 @@ root.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||!roo
   if(x.dataset.mc)ir(x.dataset.mc);});
 
 /* ---------- encender ---------- */
-function medidas(){const h=document.querySelector('header');const n=$('bnaNav');
-  const top=h?Math.max(0,Math.round(h.getBoundingClientRect().bottom)):56;
+function medidas(){const n=$('bnaNav');
+  /* 20 dic. 2026 (Pedro): el menú sube hasta justo debajo del logo y la temperatura (antes, hasta el final de la foto de arriba) */
+  const L=['wx','m6Mio'].map($).concat([document.querySelector('header .topbar img')]).filter(Boolean).map(e=>e.getBoundingClientRect()).filter(r=>r.height>0);
+  const top=L.length?Math.max(0,Math.round(Math.max(...L.map(r=>r.bottom))+8)):0;
   const vis=n&&getComputedStyle(n).display!=='none'&&n.getBoundingClientRect().height>0;const bot=vis?Math.round(window.innerHeight-n.getBoundingClientRect().top):0;
   document.body.style.setProperty('--mcTop',top+'px');document.body.style.setProperty('--mcBot',Math.max(0,bot)+'px');}
 document.body.classList.add('mcOn');
@@ -179,7 +185,7 @@ pinta();
   const p=root.querySelector('.mcP[data-mcg="Deporte"] .mcL');if(p)p.innerHTML=listaDeporte();}}catch(e){}})();
 // al abrir el menú: medidas, fotos al día y el panel cerrado
 let estaba=dr.classList.contains('on');
-new MutationObserver(()=>{const on=dr.classList.contains('on');if(on&&!estaba){medidas();const ab=ULT;pinta();cierra();ULT=ab;}estaba=on;})
+new MutationObserver(()=>{const on=dr.classList.contains('on');document.documentElement.classList.toggle('mcFijo',on);if(on&&!estaba){medidas();const ab=ULT;pinta();cierra();ULT=ab;}estaba=on;})
   .observe(dr,{attributes:true,attributeFilter:['class']});
 window.addEventListener('resize',()=>{if(dr.classList.contains('on'))medidas();});
 // el «atrás» de atras.js vuelve a abrir la carpeta del menú de siempre: aquí se abre el panel del grupo de antes
