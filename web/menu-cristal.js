@@ -150,7 +150,7 @@ html body #mcRoot .mcI small{font-size:11px!important}
 #mcRoot .na{display:inline!important;white-space:nowrap}
 #mcRoot .mcI b,#mcRoot .mcB b{overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
 html body #mcRoot .mcIn{padding-bottom:calc(var(--mcNav,70px) + 24px)!important}
-html body #mcRoot .mcCr{bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;z-index:2;text-transform:none}   /* 20 dic. 2026 (Sonia): la firma abajo del todo (la barra de abajo queda tapada por el menú) */
+html body #mcRoot .mcCr{bottom:12px!important;z-index:2;text-transform:none}   /* 20 dic. 2026 (Sonia): la firma abajo del todo (la barra de abajo queda tapada por el menú). Sin env(safe-area-inset-bottom): en la app Android daba un hueco de más aunque la pantalla termina encima de la barra del sistema */
 html body #mcRoot .mcP .mcCr{z-index:2}
 html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
 /* 20 dic. 2026 (Pedro): Movilidad con la foto de la carretera en movimiento (acercamiento lento, niebla y lluvia) */
