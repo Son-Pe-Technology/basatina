@@ -48,10 +48,12 @@ def ymd(d, m, y):
 # ---------------- Cultura Navarra ----------------
 def traer_cn():
     ev = {}
+    ok = 0
     d = HOY
     while d <= HASTA:
         try:
             h = get("https://www.culturanavarra.es/es/agenda/" + d.isoformat(), enc="cp1252")
+            ok += 1
         except Exception as e:
             print("cn", d, e); d += datetime.timedelta(days=1); continue
         for b in h.split('<div class="agenda_evento')[1:]:
@@ -83,6 +85,10 @@ def traer_cn():
                        "lugar": lugar, "pueblo": pueblo, "url": url, "desc": (ent if ent.lower() != tipo.lower() else "")[:160], "src": "Cultura Navarra"}
         d += datetime.timedelta(days=1)
         time.sleep(0.4)
+    # 20 dic. 2026: si la web no ha contestado ningún día (desde el 7 dic. devuelve 403 a los servidores de GitHub),
+    # es un fallo de la fuente: así se conservan sus eventos anteriores en vez de borrarlos
+    if not ev and ok == 0:
+        raise RuntimeError("Cultura Navarra no ha contestado ningún día")
     # hora y entradilla de los de un solo día (en la ficha)
     for e in ev.values():
         if e["ff"]:
@@ -178,8 +184,11 @@ for e in todo:
         vis.add(k); uni.append(e)
 todo = uni
 # fuera los toros (corridas, ferias taurinas, vaquillas…) y lo demás que BasatiNA no publica nunca
-fuera = [e for e in todo if prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat")))]
-for e in fuera: print("  🚫", prohibida(" ".join(str(e.get(k) or "") for k in ("t", "d", "lugar", "cat"))), "·", e.get("t"))
+# 20 dic. 2026 (Sonia y Pedro): se mira de qué va el evento (título y descripción), NO el sitio: un concierto de Navidad
+# en una iglesia o una parroquia sí se publica. (Antes se miraba también el lugar y se quitaban esos conciertos.)
+de_que_va = lambda e: " ".join(str(e.get(k) or "") for k in ("t", "desc"))
+fuera = [e for e in todo if prohibida(de_que_va(e))]
+for e in fuera: print("  🚫", prohibida(de_que_va(e)), "·", e.get("t"))
 todo = [e for e in todo if e not in fuera]
 # 3 dic. 2026 (Pedro): lo que los administradores han movido desde la app (agenda/ajustes.json) manda
 try:
