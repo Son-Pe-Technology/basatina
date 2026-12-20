@@ -7,6 +7,11 @@
    ===================================================================== */
 window.I18N = {
   eu: {
+    "Comunicado del equipo": "Taldearen oharra",
+    "¡Gracias, Andrea!": "Eskerrik asko, Andrea!",
+    "Queremos dar las gracias a Andrea, de RNE Navarra, por dar voz a BasatiNA.": "Eskerrik asko eman nahi dizkiogu Andreari, RNE Nafarroakoari, BasatiNAri ahotsa emateagatik.",
+    "Por ser tan cercana y hacer que todo fuera tan cómodo.": "Hain hurbila izateagatik eta dena hain erosoa egiteagatik.",
+    "Equipo BasatiNA": "BasatiNA taldea",
     "¿Con qué app quieres ir?": "Zein aplikaziorekin joan nahi duzu?",
     "Recordar mi elección": "Gogoratu nire aukera",
     "Ir con otra app": "Joan beste aplikazio batekin",
@@ -258,6 +263,11 @@ window.I18N = {
     "heladas": "izozteak"
   },
   en: {
+    "Comunicado del equipo": "A note from the team",
+    "¡Gracias, Andrea!": "Thank you, Andrea!",
+    "Queremos dar las gracias a Andrea, de RNE Navarra, por dar voz a BasatiNA.": "We want to thank Andrea, from RNE Navarra, for giving BasatiNA a voice.",
+    "Por ser tan cercana y hacer que todo fuera tan cómodo.": "For being so warm and making everything so easy.",
+    "Equipo BasatiNA": "The BasatiNA team",
     "¿Con qué app quieres ir?": "Which app do you want to use?",
     "Recordar mi elección": "Remember my choice",
     "Ir con otra app": "Use another app",
@@ -1098,6 +1108,11 @@ window.I18N = {
     "Domingo": "Sunday"
   },
   fr: {
+    "Comunicado del equipo": "Un mot de l'équipe",
+    "¡Gracias, Andrea!": "Merci, Andrea !",
+    "Queremos dar las gracias a Andrea, de RNE Navarra, por dar voz a BasatiNA.": "Nous voulons remercier Andrea, de RNE Navarra, d'avoir donné une voix à BasatiNA.",
+    "Por ser tan cercana y hacer que todo fuera tan cómodo.": "Pour sa proximité et pour avoir rendu tout si facile.",
+    "Equipo BasatiNA": "L'équipe BasatiNA",
     "¿Con qué app quieres ir?": "Avec quelle appli veux-tu y aller ?",
     "Recordar mi elección": "Se souvenir de mon choix",
     "Ir con otra app": "Y aller avec une autre appli",
