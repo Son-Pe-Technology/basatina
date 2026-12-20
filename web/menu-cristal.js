@@ -124,6 +124,14 @@ html body #mcRoot button.mcI{min-height:64px;padding:8px 14px!important;backgrou
 #mcRoot .mcI b{font-size:16px!important;font-weight:800;text-transform:uppercase;letter-spacing:.2px;line-height:1.1}
 #mcRoot .mcI small{font-size:12px!important;margin-top:3px}
 #mcRoot .mcL .mcG{gap:10px}
+/* 20 dic. 2026 (Pedro): letra más pequeña en los menús */
+html body #mcRoot .mcT{font-size:32px!important}
+html body #mcRoot .mcPT .mcT{font-size:28px!important}
+html body #mcRoot .mcS{font-size:13px}
+html body #mcRoot .mcB b{font-size:14px!important}
+html body #mcRoot button.mcB,html body #mcRoot button.mcI{min-height:54px!important}
+html body #mcRoot .mcI b{font-size:13.5px!important}
+html body #mcRoot .mcI small{font-size:11px!important}
 @media (prefers-reduced-motion:reduce){html body.mcOn #drawer{transition:none!important}}
 `;document.head.appendChild(st);
 
