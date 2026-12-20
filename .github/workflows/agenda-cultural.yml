@@ -1,0 +1,33 @@
+# 🎭 Agenda cultural (tools/agenda_cultural.py → agenda/cultura.json). No confundir con cultura.yml, que es «Cultura y arte».
+name: Agenda cultural
+on:
+  push:
+    branches: [main]
+    paths: ['tools/agenda_cultural.py']
+  schedule:
+    - cron: '30 5 * * *'   # cada día a las 06:30 (España)
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: agenda-cultural
+jobs:
+  agenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/agenda_cultural.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 3 dic. 2026: la IA pone cada evento en su sitio
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add agenda/cultura.json agenda/ia_cats.json noticias/ia_gasto.json
+          git commit -m "Agenda cultural actualizada (Cultura Navarra y Ayuntamiento de Pamplona)" || exit 0
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -X theirs || true
+            git push && break
+            sleep $((i*15))
+          done
