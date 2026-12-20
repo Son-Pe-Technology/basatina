@@ -1,6 +1,13 @@
 {
-"t": "2026-12-20T10:50Z",
+"t": "2026-12-20T11:20Z",
 "items": [
+{
+"t": "Vecina del edificio donde se ha registrado el incendio en Pamplona: \"Me he despertado por el humo\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/vecina-edificio-registrado-incendio-pamplona-me-he-despertado-humo-846574-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T11:07Z",
+"c": "Sucesos"
+},
 {
 "t": "Vídeo del edificio incendiado en San Juan",
 "u": "https://www.diariodenavarra.es/multimedia/videos/navarra/pamplona-comarca/2026/12/20/video-edificio-incendiado-san-juan.html",
@@ -65,13 +72,6 @@
 "c": "Navarra"
 },
 {
-"t": "Indemnizada con 12.460 euros tras caer y lesionarse cuando huía de un perro suelto",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/indemnizada-12-460-euros-caer-lesionarse-huia-perro-suelto-846543-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Economía"
-},
-{
 "t": "El bar con nombre de baile que siguió adelante en la plaza de los Fueros",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/20/bar-nombre-baile-siguio-adelante-plaza-fueros-846532-19.html",
 "f": "Diario de Navarra",
@@ -93,11 +93,11 @@
 "c": "El tiempo"
 },
 {
-"t": "¿Por qué unos semáforos tardan más que otros en ponerse en verde?",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/semaforos-tardan-otros-ponerse-verde-844638-16.html",
+"t": "Indemnizada con 12.460 euros tras caer y lesionarse cuando huía de un perro suelto",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/indemnizada-12-460-euros-caer-lesionarse-huia-perro-suelto-846543-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T04:00Z",
-"c": "Navarra"
+"c": "Economía"
 },
 {
 "t": "Osasuna despide el 2026 con sabor amargo",
@@ -546,27 +546,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T11:45Z",
 "c": "Navarra"
-},
-{
-"t": "Nuevas ayudas a la rehabilitación de edificios de entidades locales para destinarlos al alquiler en Navarra",
-"u": "https://cadenaser.com/navarra/2026/12/18/nuevas-ayudas-a-la-rehabilitacion-de-edificios-de-entidades-locales-para-destinarlos-al-alquiler-en-navarra-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-18T11:13Z",
-"c": "Navarra"
-},
-{
-"t": "Unas 700 personas y 200 animales acompañarán a Olentzero en la 'kalejira' del 24 de diciembre en Pamplona",
-"u": "https://cadenaser.com/navarra/2026/12/18/unas-700-personas-y-200-animales-acompanaran-a-olentzero-en-la-kalejira-del-24-de-diciembre-en-pamplona-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-18T11:02Z",
-"c": "Navarra"
-},
-{
-"t": "El exterior del Mercado de Santo Domingo acoge la exposición ‘La ruta del Bidasoa’, que reúne once imágenes de personas migrantes en su tránsito por la frontera",
-"u": "https://www.pamplona.es/actualidad/noticias/el-exterior-del-mercado-de-santo-domingo-acoge-la-exposicion-la-ruta-del-0",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-18T10:55Z",
-"c": "Cultura"
 }
 ]
 }
