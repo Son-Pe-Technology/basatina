@@ -43,7 +43,13 @@ const css=document.createElement('style');css.textContent=`
 #btCard .btPill{display:inline-block;border-radius:999px;padding:3px 9px;font-size:12.5px;font-weight:700;color:#fff;margin-top:4px}
 #btCard .btLey{display:inline-flex;align-items:center;gap:5px;margin:2px 10px 2px 0}
 #btCard .btLey i{display:inline-block;width:12px;height:12px;border-radius:3px}
-#btCard .btConsejos li{margin:3px 0}`;
+#btCard .btConsejos li{margin:3px 0}
+#btCard>summary{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;list-style:none;cursor:pointer}
+#btCard>summary::-webkit-details-marker{display:none}
+#btCard>summary>b{flex:1;min-width:0}
+#btCard>summary>.note{margin-left:auto;font-size:18px;transition:transform .2s}
+#btCard[open]>summary>.note{transform:rotate(180deg)}
+#btCard>summary>#btEst{flex-basis:100%}`;   // 20 dic. 2026 (Pedro): la flecha del desplegable, al final del botón
 document.head.appendChild(css);
 const card=document.createElement('details');card.className='card';card.id='btCard';card.style.borderLeft='5px solid #d32f2f';
 card.innerHTML=`<summary><b>🐗 Zonas de caza y batidas</b> <span class="note">▾</span><div id="btEst"></div></summary>

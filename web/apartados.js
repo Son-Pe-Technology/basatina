@@ -123,7 +123,8 @@ function peludos(){const S=$('t-mascotas'),maT=$('maT');if(!S||!maT||S.dataset.a
     if(!b){b=document.createElement('div');b.className='row apVer';b.innerHTML='<button class="btn" type="button" style="flex:1;padding:12px"></button>';L.appendChild(b);b.onclick=()=>{abierto=true;plegar();};}
     const t=`📋 Ver los ${F.length} sitios ▾`;if(b.firstChild.textContent!==t)b.firstChild.textContent=t;};
   if(L){new MutationObserver(plegar).observe(L,{childList:true});plegar();}
-  new MutationObserver(()=>{abierto=false;plegar();}).observe(maT,{subtree:true,attributes:true,attributeFilter:['class']});
+  // 20 dic. 2026: solo se vuelve a plegar al cambiar de apartado (antes, cualquier cambio de clase en los botones la plegaba y «Ver los sitios» no llegaba a abrirse)
+  let ult=actual();new MutationObserver(()=>{const a=actual();if(a===ult)return;ult=a;abierto=false;plegar();}).observe(maT,{subtree:true,attributes:true,attributeFilter:['class']});
   const mb=$('maBus');if(mb)mb.addEventListener('click',e=>{if(e.target.closest('button')){abierto=true;setTimeout(plegar,50);}});new MutationObserver(()=>{oc(maT,true);f._pinta();}).observe(maT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});}
 
 /* ---------- 📸 Radares (9 dic. 2026, Pedro): en el desplegable ☰ de arriba (Incidencias · Radares · Cámaras…) ----------

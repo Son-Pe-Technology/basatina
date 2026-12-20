@@ -71,6 +71,10 @@ html body #ecPrev .ecPrevT{flex:1;min-width:0}
 html body #ecPrev .ecPrevT b{display:block;font-size:17px}
 html body #ecPrev .ecPrevT small{display:block;font-size:13px;color:#5b6660;margin-top:3px;line-height:1.35}
 html body #ecPrev .ecPrevF{flex:none;width:36px;height:36px;border-radius:50%;background:#1f3a2a;color:#fff;display:flex;align-items:center;justify-content:center}
+/* 20 dic. 2026 (Pedro): las tarjetas blancas, un poco transparentes para que se integren con la foto (los mapas no cambian) */
+html body section.ecOn>.card,html body section.ecOn>details.card,html body section.ecOn #tExtra .taC,html body section.ecOn #tNow~* .taC{background:rgba(255,255,255,.9)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+/* Carreteras: los radares, siempre a la vista debajo de la lista de incidencias */
+html body #t-incid #radCard{display:block!important}
 /* Deporte: los desplegables */
 html body #t-deporte .ecDp{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:10px}
 html body #t-deporte .ecDp .bnHm{margin:0;min-width:0}
