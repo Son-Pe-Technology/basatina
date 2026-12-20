@@ -32,7 +32,7 @@ const GRUPOS=[
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
- ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros','agcalendario'],'foto-panel-ocio.webp','Sonia U.P.'],
+ ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
  ['Historia','foto-patrimonio-roncesvalles.webp','Pedrito',['reyno','voces','antes']],
@@ -52,7 +52,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  farmacia:['Farmacias'],centros:['Centros de salud'],salud:['Tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],
  empleo:['Empleo','Ofertas en Navarra'],voluntariado:['Voluntariado','Echa una mano'],mascotas:['Peludos','Veterinarios y sitios'],
  cultura:['Agenda cultural','Qué hacer estos días'],cines:['Cine','La cartelera de hoy'],agteatro:['Teatro'],agconciertos:['Conciertos','Música y coros'],agexpo:['Exposiciones y charlas'],agtalleres:['Talleres'],agdanza:['Danzas'],
- agfiestas:['Navarra en fiestas'],agotros:['Otros'],agcalendario:['Calendario','Todo, día a día'],juegos:['Juegos','Aitaball, trivial y más'],
+ agfiestas:['Navarra en fiestas'],agotros:['Otros'],agcalendario:['Calendario','Todos los eventos juntos'],juegos:['Juegos','Aitaball, trivial y más'],
  reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],voces:['Historia de nuestra gente','Sabios y aprendices'],antes:['Ayer y hoy','Fotos aéreas de 1927 a hoy'],
  comunidad:['Alertas ciudadanas','Avisos de la gente'],fotos:['Fotos de la Cuadrilla'],buzon:['Buzón de sugerencias'],refranes:['Refranes de tu pueblo'],enviar:['Envía tu foto','Solo administradores']};
 /* deportes con pantalla propia (van después de los de partidos) */
@@ -183,7 +183,7 @@ function listaAdmin(){const g=$('dgApp'),sub=g&&g.nextElementSibling;if(!sub)ret
 function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
-  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
+  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1],t==='agcalendario'?' mcFuerte mcAncho':'')).join('')+'</div>';}
 function panel(g){const [f,a]=fotoDe(g,true);
   /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
      la firma de la foto debajo y los botones sobre la foto */
