@@ -28,14 +28,15 @@ const GRUPOS=[
  ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
  ['Localidades','foto-panel-localidades.webp','Sonia U.P.',['pueblos','comarcas']],
  ['Naturaleza','foto-panel-naturaleza.webp','Sonia U.P.',['biodiversidad','ident','enp','medic','setas']],
- ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-naturaleza.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas de Drive); de momento, la misma que Naturaleza
+ ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
- ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos'],'foto-panel-ocio.webp','Sonia U.P.'],
+ /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
+ ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
  ['Historia','foto-patrimonio-roncesvalles.webp','Pedrito',['reyno','voces','antes']],
- ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
+ ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','juegos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
  tiempo:['El tiempo','Ahora y previsión, pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Astronomía','El cielo y las estrellas'],
@@ -50,7 +51,8 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Supermercados y mercadillos'],temporada:['Productos de temporada'],
  farmacia:['Farmacias'],centros:['Centros de salud'],salud:['Tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],
  empleo:['Empleo','Ofertas en Navarra'],voluntariado:['Voluntariado','Echa una mano'],mascotas:['Peludos','Veterinarios y sitios'],
- cultura:['Agenda cultural','Qué hacer estos días'],cines:['Cine'],juegos:['Juegos','Aitaball, trivial y más'],
+ cultura:['Agenda cultural','Qué hacer estos días'],cines:['Cine','La cartelera de hoy'],agteatro:['Teatro'],agconciertos:['Conciertos','Música y coros'],agexpo:['Exposiciones y charlas'],agtalleres:['Talleres'],agdanza:['Danzas'],
+ agfiestas:['Navarra en fiestas'],agotros:['Otros'],agcalendario:['Calendario','Todos los eventos juntos'],juegos:['Juegos','Aitaball, trivial y más'],
  reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],voces:['Historia de nuestra gente','Sabios y aprendices'],antes:['Ayer y hoy','Fotos aéreas de 1927 a hoy'],
  comunidad:['Alertas ciudadanas','Avisos de la gente'],fotos:['Fotos de la Cuadrilla'],buzon:['Buzón de sugerencias'],refranes:['Refranes de tu pueblo'],enviar:['Envía tu foto','Solo administradores']};
 /* deportes con pantalla propia (van después de los de partidos) */
@@ -74,6 +76,10 @@ html body.mcOn #drawer{border-radius:22px 22px 0 0!important;top:var(--mcTop,56p
 html body.mcOn #drawer.on{transform:none!important;opacity:1;pointer-events:auto}
 /* 20 dic. 2026 (Pedro): con el menú abierto, la pantalla de detrás no se mueve */
 html.mcFijo,html.mcFijo body{overflow:hidden!important;overscroll-behavior:none!important}
+/* 20 dic. 2026 (Sonia): la cabecera (logo, tiempo, hora y foto de perfil) siempre a la vista con el menú abierto.
+   Al fijar la pantalla de detrás, la cabecera dejaba de estar pegada arriba y, si se había bajado, desaparecía. --mcCab: su alto, para que lo de detrás no se mueva */
+html.mcFijo body.bna.bna.bna header{position:fixed!important;top:0!important;left:0!important;right:0!important;width:100%!important;box-sizing:border-box!important}
+html.mcFijo body.bna.bna.bna{padding-top:var(--mcCab,0px)!important}
 #mcRoot .mcIn,#mcRoot .mcL{overscroll-behavior:contain}
 #mcRoot{border-radius:22px 22px 0 0;touch-action:pan-y}
 html body.mcOn #drawer>*:not(#mcRoot){display:none!important}
@@ -157,12 +163,12 @@ html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
 /* ---------- pintar ---------- */
 const root=document.createElement('div');root.id='mcRoot';dr.appendChild(root);
 /* 20 dic. 2026: grupos con nombre nuevo; las fotos puestas desde Administrador siguen con el nombre de antes */
-const ANTES={'Naturaleza':'Naturaleza y salidas','Rutas y Escapadas':'Escapadas','Movilidad':'Moverse','Día a día en Navarra':'Vivir en Navarra'};
+const ANTES={'Naturaleza':'Naturaleza y salidas','Rutas y Escapadas':'Escapadas','Movilidad':'Moverse','Día a día en Navarra':'Vivir en Navarra','Agenda cultural':'Ocio'};
 const fotoDe=(g,panel)=>{try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[g[0]]||M[ANTES[g[0]]]);if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return panel&&g[4]?[g[4],g[5]]:[g[1],g[2]];};
 const firma=a=>/^Ilustración/.test(a)?a:'© '+a;
 const btnViejo=t=>{const L=[...dr.querySelectorAll(`button[data-t="${t}"]`)].filter(b=>!b.closest('#mcRoot')&&!b.classList.contains('m6Tab'));
   return L.find(b=>b.closest('.dsub[data-m6s]'))||L[0]||null;};
-const existe=t=>!!$('t-'+t)||!!btnViejo(t)||['comarcas','radares'].includes(t);
+const existe=t=>!!$('t-'+t)||!!btnViejo(t)||['comarcas','radares'].includes(t)||/^ag(teatro|conciertos|expo|talleres|danza|fiestas|otros|calendario)$/.test(t);
 const esAdmin=()=>{const g=$('dgApp');return !!(g&&g.style.display!=='none');};
 function item(t,n,l,extra){const dep=t.startsWith('dep:');return `<button class="mcI${extra||''}" data-mc="${X(t)}" data-t="${dep?'deporte':X(t)}"><span><b>${X(n)}</b>${l?`<small>${X(l)}</small>`:''}</span>${FLECHA}</button>`;}
 function listaDeporte(){
@@ -177,7 +183,7 @@ function listaAdmin(){const g=$('dgApp'),sub=g&&g.nextElementSibling;if(!sub)ret
 function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
-  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
+  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1],t==='agcalendario'?' mcFuerte mcAncho':'')).join('')+'</div>';}
 function panel(g){const [f,a]=fotoDe(g,true);
   /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
      la firma de la foto debajo y los botones sobre la foto */
@@ -229,7 +235,9 @@ pinta();
   const p=root.querySelector('.mcP[data-mcg="Deporte"] .mcL');if(p)p.innerHTML=listaDeporte();}}catch(e){}})();
 // al abrir el menú: medidas, fotos al día y el panel cerrado
 let estaba=dr.classList.contains('on');
-new MutationObserver(()=>{const on=dr.classList.contains('on');document.documentElement.classList.toggle('mcFijo',on);if(on&&!estaba){medidas();const ab=ULT;pinta();cierra();ULT=ab;}estaba=on;})
+new MutationObserver(()=>{const on=dr.classList.contains('on');
+  if(on&&!estaba){const h=document.querySelector('header');if(h)document.body.style.setProperty('--mcCab',h.offsetHeight+'px');}
+  document.documentElement.classList.toggle('mcFijo',on);if(on&&!estaba){medidas();const ab=ULT;pinta();cierra();ULT=ab;}estaba=on;})
   .observe(dr,{attributes:true,attributeFilter:['class']});
 window.addEventListener('resize',()=>{if(dr.classList.contains('on'))medidas();});
 // el «atrás» de atras.js vuelve a abrir la carpeta del menú de siempre: aquí se abre el panel del grupo de antes
