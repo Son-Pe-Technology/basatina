@@ -20,7 +20,7 @@ const $=id=>document.getElementById(id);
 const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const REPO='https://api.github.com/repos/Son-Pe-Technology/basatina';
 const DATOS='web/fotos-propias.js';
-const MENU=(window.M6_GRUPOS||[]).map(g=>g[0]).concat([]).filter(Boolean);if(!MENU.length)MENU.push('Historia','Noticias','Localidades','Cuadrilla BasatiNA');   // 20 dic. 2026: los 15 grupos del menú nuevo
+const MENU=['Historia','Noticias','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'];
 const AUTORES=['Sonia','Pedrito','Miren I.G.','Txus','Foto libre'];
 const TAM={cab:[900,375],menu:[1000,434]};
 const tok=()=>{try{return typeof ghTok==='function'?ghTok():'';}catch(e){return '';}};
