@@ -698,5 +698,25 @@
 "pafestivalsantaspascuas2026conciertoninaco20270103": {
 "cat": "concierto",
 "pq": 0
+},
+"panavidadconciertocoralsanfermin20261221": {
+"cat": "coro",
+"pq": 0
+},
+"panavidadconciertovocesahotsakgaztelu20261227": {
+"cat": "coro",
+"pq": 0
+},
+"panavidadconciertocuartetonexos20261228": {
+"cat": "concierto",
+"pq": 0
+},
+"panavidadconciertotemporecoroensemble20261229": {
+"cat": "coro",
+"pq": 0
+},
+"panavidadenlacalleactuaciondelaasociacionb20270102": {
+"cat": "otros",
+"pq": 1
 }
 }

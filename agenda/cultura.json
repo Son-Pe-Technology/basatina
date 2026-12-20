@@ -629,6 +629,20 @@
    "pq": 1
   },
   {
+   "id": "panavidadconciertocoralsanfermin20261221",
+   "t": "Navidad. Concierto Coral San Fermín",
+   "cat": "coro",
+   "f": "2026-12-21",
+   "ff": "",
+   "h": "",
+   "lugar": "Iglesia San Antonio (PP Capuchinos)",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-coral-san-fermin",
+   "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026conciertovocesporlapaz22122620261222",
    "t": "Concierto - Voces por la paz",
    "cat": "concierto",
@@ -1525,6 +1539,20 @@
    "pq": 1
   },
   {
+   "id": "panavidadconciertovocesahotsakgaztelu20261227",
+   "t": "Navidad. Concierto Voces Ahotsak Gaztelu",
+   "cat": "coro",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "",
+   "lugar": "Iglesia PP Carmelitas",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-voces-ahotsak-gaztelu",
+   "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026conciertovocesporlapaz28122620261228",
    "t": "Concierto - Voces por la paz",
    "cat": "concierto",
@@ -1733,6 +1761,20 @@
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 1
+  },
+  {
+   "id": "panavidadconciertocuartetonexos20261228",
+   "t": "Navidad. Concierto Cuarteto Nexos",
+   "cat": "concierto",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Iglesia La Milagrosa (PP Paúles)",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-cuarteto-nexos",
+   "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadtallerdeartesanialossimbolosperdi20261228",
@@ -1999,6 +2041,20 @@
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 1
+  },
+  {
+   "id": "panavidadconciertotemporecoroensemble20261229",
+   "t": "Navidad. Concierto In tempore coro & ensemble",
+   "cat": "coro",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "",
+   "lugar": "Iglesia Santo Domingo",
+   "pueblo": "Pamplona",
+   "url": "https://www.pamplona.es/actualidad/eventos/navidad-concierto-tempore-coro-ensemble",
+   "desc": "",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidadcuentacuentosdenavidad020261229",
@@ -2459,7 +2515,8 @@
    "pueblo": "Pamplona",
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-en-la-calle-actuacion-de-la-asociacion-buztin-gaiteroak-0",
    "desc": "",
-   "src": "Ayuntamiento de Pamplona"
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondelaasociaciond20270102",
@@ -2574,5 +2631,5 @@
    "pq": 0
   }
  ],
- "act": "2026-12-20 19:50"
+ "act": "2026-12-20 20:35"
 }
