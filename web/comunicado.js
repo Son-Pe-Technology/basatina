@@ -10,7 +10,7 @@
 const CM_LISTA=[
   {id:'gracias-andrea-rne',desde:'2026-12-20',hasta:'2026-12-27',ic:'📻',ti:'¡Gracias, Andrea!',
    tx:['Queremos dar las gracias a Andrea, de RNE Navarra, por dar voz a BasatiNA.',
-       'Por ser tan cercana y hacer que todo fuera tan cómodo.',
+       'Por tu cercanía y por convertir unos nervios en una charla entre amigos.',
        'Eskerrik asko!']}
 ];
 const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');})();
