@@ -38,7 +38,7 @@ const M6_GRUPOS=[
  ['Qué hacer','foto-menu-ocio.webp',['cultura','cines','juegos'],null,'Pedrito'],
  ['Para los más peques','foto-cab2-peques.webp',['peques'],null,'Sonia'],
  ['Guía día a día','foto-menu-vivir.webp',['comer','super','salud','vivienda','empleo'],null,'Pedrito'],
- ['Agenda deportiva','foto-cab2-deporte.webp',['deporte','adaptado','rural'],null,'Pedrito'],
+ ['Agenda deportiva','foto-cab2-deporte.webp',['deporte','montana','adaptado','rural'],null,'Pedrito'],
  ['Peludos','foto-cab2-mascotas.webp',['mascotas'],null,'Sonia'],
  ['Movilidad','foto-moverse-tren.webp',['incid','gas','gps','bus'],null,'Pedrito'],
  ['Cuadrilla BasatiNA',null,['comunidad','voluntariado','fotos','refranes','enviar','buzon'],'En cuadrilla']];
@@ -55,7 +55,7 @@ const M6_FAM={
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
  salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
  cultura:[['cultura','Cultura'],['cines','Cine'],['peques','Peques']],
- deporte:[['deporte','Partidos'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
+ deporte:[['deporte','Partidos'],['montana','Montaña y escalada'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
@@ -80,7 +80,7 @@ Object.assign(M6_SUB,{
  cultura:['Agenda cultural','Teatro, conciertos, charlas, exposiciones, coros, danza y fiestas'],cines:['Cine','La cartelera de Navarra'],juegos:['Juegos','Todos los juegos y la clasificación'],
  peques:['Para los más peques','Agenda, sitios, parques, paseos y juegos'],
  comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],super:['Compras','Supermercados, mercadillos y temporada'],
- deporte:['Partidos','Fútbol, baloncesto, ciclismo, pelota y más'],adaptado:['Deporte adaptado','Equipos y pruebas'],rural:['Deporte rural','Aizkolaris, harrijasotzailes y más'],
+ deporte:['Partidos','Fútbol, baloncesto, ciclismo, pelota y más'],montana:['Montaña y escalada','Carreras, marchas, escalada, orientación y clubes'],adaptado:['Deporte adaptado','Equipos y pruebas'],rural:['Deporte rural','Aizkolaris, harrijasotzailes y más'],
  mascotas:['Peludos','Veterinarios, zonas para perros, protectoras y tiendas'],
  incid:['Carreteras','Incidencias, radares, cámaras y tiempo en carretera'],gas:['Gasolineras','Precios y puntos de recarga'],
  comunidad:['Alertas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos','Las fotos de Navarra que manda la gente'],enviar:['Comparte tu foto','Solo administradores, de momento'],buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías']});
