@@ -88,18 +88,18 @@ html body #mcRoot button.mcB:active,html body #mcRoot button.mcI:active{backgrou
 /* el panel que sube */
 html body #drawer #mcRoot .mcP{display:none!important;position:absolute!important;inset:0!important;margin:0!important;padding:0!important;border:0!important;background:none!important;z-index:3;flex-direction:column}
 html body #drawer #mcRoot .mcP.open{display:flex!important}
-#mcRoot .mcPF{position:absolute;left:0;right:0;top:0;height:200px;background:#2a3a30 center/cover no-repeat}
-#mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.55) 100%)}
+#mcRoot .mcPF{position:absolute;inset:0;background:#2a3a30 center/cover no-repeat}   /* 20 dic. 2026 (Pedro): la foto del grupo, de fondo en todo el panel */
+#mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0px,rgba(0,0,0,.45) 200px,rgba(0,0,0,.35) 100%)}
 #mcRoot .mcPN{position:absolute;left:16px;right:70px;top:62px;z-index:1;margin:0;font-weight:900;font-size:36px;line-height:1;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #mcRoot .mcPC{text-transform:none;letter-spacing:0;position:absolute;left:16px;top:104px;z-index:1;font-size:10px;font-style:normal;color:#fff;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 html body #mcRoot button.mcX{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;display:flex!important;align-items:center;justify-content:center;padding:0!important;margin:0!important;
   border-radius:12px!important;background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.4)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer}
-#mcRoot .mcH{position:absolute;left:0;right:0;top:124px;bottom:0;z-index:2;border-radius:24px 24px 0 0;background:rgba(20,38,28,.9);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+#mcRoot .mcH{position:absolute;left:0;right:0;top:124px;bottom:0;z-index:2;border-radius:24px 24px 0 0;background:rgba(20,38,28,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   border-top:1px solid rgba(255,255,255,.35);display:flex;flex-direction:column}
 #mcRoot .mcAsa{flex:none;width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.6);margin:10px auto 6px}
 #mcRoot .mcL{flex:1;overflow-y:auto;padding:6px 16px 24px;-webkit-overflow-scrolling:touch}
 #mcRoot .mcL .mcG{gap:8px}
-html body #mcRoot button.mcI{min-height:58px;padding:8px 12px!important;background:rgba(255,255,255,.12)!important}
+html body #mcRoot button.mcI{min-height:58px;padding:8px 12px!important;background:rgba(255,255,255,.16)!important;text-shadow:0 1px 3px rgba(0,0,0,.45)}
 html body #drawer #mcRoot .mcI>span{display:block!important;flex:1;min-width:0;text-align:left}
 html body #drawer #mcRoot .mcI>span>b,html body #drawer #mcRoot .mcI>span>small{display:block!important}
 html body #drawer #mcRoot .mcI>:not(span):not(svg),html body #drawer #mcRoot .mcB>:not(b):not(svg){display:none!important}
