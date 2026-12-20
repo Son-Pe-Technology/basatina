@@ -21,28 +21,17 @@ const dr=$('drawer'),grid=$('bnaDGrid');if(!dr||!grid)return;
 const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- los 6 grupos: [clave, foto del grupo, apartados (data-t)] ---------- */
-/* 20 dic. 2026 (Pedro): el menú pasa de 8 a 15 grupos, con la lista que escribió él en el chat, colocando además lo que
-   se quedaba fuera (Cielo y Luna, Histórico, Camino de Santiago, Espacios protegidos, Deporte adaptado y rural, Buzón…).
-   Terremotos va en El tiempo y Cultura y arte en Localidades. Un grupo con un solo apartado va directo, sin desplegable.
-   [clave, foto del grupo, apartados (data-t), nombre que se ve (si no, la clave), autor de la foto]
-   OJO: la clave «Cuadrilla BasatiNA» no se cambia (cuadrilla.js la usa para pedir la cuenta); se ve como «En cuadrilla». */
 const M6_GRUPOS=[
- ['Historia',null,['reyno','voces','antes']],
- ['Noticias',null,['titulares','noticias']],
- ['Localidades','foto-menu-loc.webp',['pueblos','comarcas','arte'],null,'Pedrito'],
- ['El tiempo','foto-cab2-radar.webp',['tiempo','radar','nieve','astro','clima','sismo'],null,'Miren I.G.'],
- ['Ríos','foto-menu-rios.webp',['caudal','emb','prev'],null,'Pedrito'],
- ['Energías renovables','foto-cab2-energia.webp',['energia'],null,'Miren I.G.'],
- ['Escapadas','foto-cab2-monte.webp',['monte','pedalea','moto','furgo','picnic','camino'],null,'Sonia'],
- ['Naturaleza','foto-menu-nat.webp',['biodiversidad','ident','setas','medic','enp'],null,'Sonia'],
- ['Qué hacer','foto-menu-ocio.webp',['cultura','cines','juegos'],null,'Pedrito'],
- ['Para los más peques','foto-cab2-peques.webp',['peques'],null,'Sonia'],
- ['Guía día a día','foto-menu-vivir.webp',['comer','super','salud','vivienda','empleo'],null,'Pedrito'],
- ['Agenda deportiva','foto-cab2-deporte.webp',['deporte','montana','adaptado','rural'],null,'Pedrito'],
- ['Peludos','foto-cab2-mascotas.webp',['mascotas'],null,'Sonia'],
- ['Movilidad','foto-moverse-tren.webp',['incid','gas','gps','bus'],null,'Pedrito'],
- ['Cuadrilla BasatiNA',null,['comunidad','voluntariado','fotos','refranes','enviar','buzon'],'En cuadrilla']];
-window.M6_GRUPOS=M6_GRUPOS;
+ /* 5 dic. 2026 (Pedro): «Historia» se despliega como las demás, con Historia de un Reyno e Historia de nuestros mayores */
+ ['Historia','foto-patrimonio-roncesvalles.webp',['reyno','voces','antes']],   /* 8 dic. 2026: + Navarra antes y ahora (antes-ahora.js) */
+ ['Noticias','foto-inicio-acc-cerca.webp',['noticias','titulares']],   /* 8 dic. 2026 (Pedro): la carpeta «Hoy» pasa a «Noticias»; fuera Inicio y Qué hay cerca (están abajo); + Titulares de otros medios (noticias-hoy.js) */
+ ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
+ ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte','arte']],   /* 9 dic. 2026 (Sonia): + Cultura y arte (cultura-arte.js), que sustituye a Museos */
+ ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
+ ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
+ ['Ocio','foto-agenda-cabecera.webp',['cultura','deporte','juegos']],   /* 10 dic. 2026 (Pedro): Deporte sale de la Agenda y va aparte, con deporte adaptado, rural y pádel */
+ /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
+ ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp',['comunidad','fotos','buzon','refranes','enviar']]];
 /* familias: la primera es la que sale en el menú; las demás, como pestañas dentro */
 const M6_FAM={
  tiempo:[['tiempo','Ahora'],['radar','Radar y satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
@@ -55,7 +44,7 @@ const M6_FAM={
  super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
  salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
  cultura:[['cultura','Cultura'],['cines','Cine'],['peques','Peques']],
- deporte:[['deporte','Partidos'],['montana','Montaña y escalada'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
+ deporte:[['deporte','Partidos'],['montana','Montaña y escalada'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // 20 dic. 2026: + Montaña y escalada (montana.js)   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
@@ -65,31 +54,15 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
- cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, deporte adaptado y deporte rural'],juegos:['Juegos','Todos los juegos y la clasificación'],
+ cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, montaña y escalada, deporte adaptado y rural'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
  buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],enviar:['Envía tu foto','Solo administradores'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};
-/* 20 dic. 2026: nombres y líneas cortas del menú nuevo (pisan a los de arriba) */
-Object.assign(M6_SUB,{
- pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Cada comarca y valle en el mapa'],arte:['Cultura y arte','Iglesias, castillos, dólmenes y museos en el mapa'],
- tiempo:['Ahora y por pueblos','El tiempo ahora y en cada pueblo de Navarra'],radar:['Radar y satélite','La lluvia que viene y las nubes desde arriba'],nieve:['Nieve','Cotas, espesores y pistas'],
- astro:['Cielo y Luna','Fases, salida y puesta del sol y la luna'],clima:['Histórico del clima','Lo que ha llovido y las temperaturas de otros años'],sismo:['Terremotos','Últimos terremotos y fallas'],
- caudal:['Caudal','Cómo bajan los ríos ahora'],emb:['Embalses','Cuánta agua tienen'],prev:['Previsión','Cómo bajarán los ríos los próximos días'],
- energia:['Energías renovables','Ahora en Navarra, producción real y mapa de parques'],
- monte:['A pie','Rutas, cuevas y baño'],pedalea:['En bici','Rutas en bici y BTT'],moto:['En moto','Rutas por carretera'],furgo:['En furgo','Áreas y sitios para dormir'],picnic:['Picnic','Merenderos y áreas recreativas'],camino:['Camino de Santiago','Las etapas por Navarra'],
- biodiversidad:['Flora y fauna','Plantas y animales de Navarra'],ident:['Identificador','Saca una foto y te dice qué es'],setas:['Índice setero','Cómo viene la temporada por comarcas'],medic:['Plantas medicinales','Para qué sirve cada una'],enp:['Espacios protegidos','Parques y reservas naturales'],
- cultura:['Agenda cultural','Teatro, conciertos, charlas, exposiciones, coros, danza y fiestas'],cines:['Cine','La cartelera de Navarra'],juegos:['Juegos','Todos los juegos y la clasificación'],
- peques:['Para los más peques','Agenda, sitios, parques, paseos y juegos'],
- comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],super:['Compras','Supermercados, mercadillos y temporada'],
- deporte:['Partidos','Fútbol, baloncesto, ciclismo, pelota y más'],montana:['Montaña y escalada','Carreras, marchas, escalada, orientación y clubes'],adaptado:['Deporte adaptado','Equipos y pruebas'],rural:['Deporte rural','Aizkolaris, harrijasotzailes y más'],
- mascotas:['Peludos','Veterinarios, zonas para perros, protectoras y tiendas'],
- incid:['Carreteras','Incidencias, radares, cámaras y tiempo en carretera'],gas:['Gasolineras','Precios y puntos de recarga'],
- comunidad:['Alertas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos','Las fotos de Navarra que manda la gente'],enviar:['Comparte tu foto','Solo administradores, de momento'],buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías']});
 /* 👤 Lo mío */
 const M6_MIO=[['Tu cuenta',['cuenta','diario','sitios','misdep','mivias']],['Ajustes',['ajustes','about']]];
 /* fuera del menú (las pantallas siguen existiendo) */
 const M6_MIOSUB={cuenta:'Tu cuenta de BasatiNA',diario:'Tus salidas al monte',sitios:'Tus rincones guardados',misdep:'Tus equipos y partidos',mivias:'Tus carreteras de siempre',
  comunidad:'Avisos de la gente',fotos:'Las fotos de la Cuadrilla',buzon:'Cuéntanos qué mejorarías',refranes:'Los dichos de cada pueblo',enviar:'Solo administradores',ajustes:'Avisos, letra e iconos',about:'Quiénes somos, fuentes y créditos'};
-const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','mercados','curiosas'];
+const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas'];
 /* juegos: todos en una pantalla */
 const M6_JUEGOS=['jlugar','jsopa','jcruci','jsudoku','jparejas','jsoli','jaita','psombras','pcontar','ptruchas','jclasif'];   // 4 dic. 2026: fuera Las Cadenas, ¿Dónde está?, Chinchón y La Nutria del Arga
 document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"],#drawer [data-t="jdonde"],#drawer [data-t="jchinchon"],#drawer [data-t="jnutria"],#bnaDGrid [data-t="jcadenas"],#bnaDGrid [data-t="jdonde"],#bnaDGrid [data-t="jchinchon"],#bnaDGrid [data-t="jnutria"]{display:none!important}</style>');
@@ -190,16 +163,6 @@ body.bna #m6Acc button .bt{display:none!important}
 .m6Jg button[data-j^="p"] .m6Ji{display:flex;flex:none;width:32px;height:32px;border-radius:10px;align-items:center;justify-content:center;font-size:20px}
 .m6Tm .st{cursor:default}.m6Tm .m6T{font-size:12.5px;color:#3d7031;font-weight:700;margin-top:2px}.m6Tm .m6Ya{color:#e65100}`;
 document.head.appendChild(st);
-/* 20 dic. 2026 (Pedro y Sonia, diseño «Menú con fotos»): franjas de foto más bajas; al abrir un grupo la foto se ve entera
-   y el autor sale abajo a la derecha (cerrado no se ve). Las fotos de cada grupo salen de M6_GRUPOS
-   (la que se pone desde Administrador › Fotos manda, porque fotos-admin.js usa una regla más fuerte). */
-{const st2=document.createElement('style');st2.textContent=M6_GRUPOS.filter(g=>g[1]).map(([k,f])=>`html body.bna #bnaDGrid>.dgroup.m6G[data-m6="${k}"]{background-image:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%),url('${f}') !important}`).join('\n')+`
-html body.bna #bnaDGrid>.dgroup.m6G.m6Ft{min-height:72px!important;transition:min-height .25s}
-html body.bna #bnaDGrid>.dgroup.m6G.m6Ft.open{min-height:0!important;aspect-ratio:4/3}
-html body.bna #bnaDGrid>.dgroup.m6G.m6G>.m6Cr{top:auto!important;bottom:8px!important;right:10px!important;display:none}
-html body.bna #bnaDGrid>.dgroup.m6G.m6G.open>.m6Cr{display:block}
-html body.bna #drawer #bnaDGrid .dsub[data-m6s]>button[data-t="comarcas"]{display:flex!important}`;document.head.appendChild(st2);}
-window.M6_CR=Object.fromEntries(M6_GRUPOS.filter(g=>g[4]).map(g=>[g[0],g[4]]));
 
 /* ---------- pantallas nuevas: Juegos y Lo mío ---------- */
 const svs=(id,h)=>(window.svSec?svSec:(i,x)=>{const s=document.createElement('section');s.id='t-'+i;s.innerHTML=x;(document.querySelector('.wrap')||document.body).appendChild(s);return s;})(id,h);
@@ -229,7 +192,7 @@ function subs(){grid.querySelectorAll('.dsub[data-m6s]>button[data-t]').forEach(
 
 /* ---------- colocar los botones ---------- */
 let viejo=null,hecho=false;
-function grupoHTML(k,f,L,n){const solo=L&&L.length===1;return `<div class="dgroup m6G${solo?' m6Solo':''}" data-m6="${X(k)}"${solo?` data-solo="${X(L[0])}"`:''}><span data-k="${X(n||k)}">${X(n||k)}</span><i>▸</i></div><div class="dsub mfLs" data-m6s="${X(k)}"></div>`;}
+function grupoHTML(k,f){return `<div class="dgroup m6G" data-m6="${X(k)}"><span data-k="${X(k)}">${X(k)}</span><i>▸</i></div><div class="dsub mfLs" data-m6s="${X(k)}"></div>`;}
 function texto(b,t){const s=M6_SUB[t];if(!s)return;b.dataset.txt=s[0];const bb=b.querySelector('.mfLt b'),sm=b.querySelector('.mfLt small');
   if(bb){bb.textContent=s[0];if(sm)sm.textContent=s[1];else bb.insertAdjacentHTML('afterend',`<small>${X(s[1])}</small>`);}
   else{const sp=[...b.querySelectorAll(':scope>span')].pop();if(sp&&!sp.classList.contains('bt'))sp.textContent=s[0];}
@@ -240,11 +203,12 @@ function coloca(){let nuevos=false;
     viejo=document.createElement('div');viejo.id='m6Viejo';
     [...grid.children].forEach(el=>{if(el.matches('.dgroup,.dsub')&&!el.classList.contains('m6G')&&!el.dataset.m6s&&el.id!=='dgApp'&&!(el.previousElementSibling&&el.previousElementSibling.id==='dgApp'))viejo.appendChild(el);});
     grid.appendChild(viejo);
-    grid.insertAdjacentHTML('afterbegin',M6_GRUPOS.map(([k,f,L,n])=>grupoHTML(k,f,L,n)).join(''));
-    // todos los grupos llevan foto; los de un solo apartado van directos (20 dic. 2026)
-    grid.querySelectorAll('.dgroup.m6G').forEach(g=>g.classList.add('m6Ft'));
+    grid.insertAdjacentHTML('afterbegin',M6_GRUPOS.map(([k,f])=>grupoHTML(k,f)).join(''));
+    // Localidades suelta en el menú (24 nov. 2026, Pedro): va directa, sin desplegable
+    (grid.querySelector('.dsub[data-m6s="Noticias"]')||grid.querySelector('.dsub[data-m6s]')).insertAdjacentHTML('afterend','<div class="dgroup m6G m6Solo" data-m6="Localidades"><span data-k="Localidades">Localidades</span><i>▸</i></div>');
+    ['Historia','Noticias','Localidades','Tiempo y ríos','Naturaleza y salidas','Moverse','Vivir en Navarra','Ocio','Cuadrilla BasatiNA'].forEach(k=>{const g=grid.querySelector(`.dgroup.m6G[data-m6="${k}"]`);if(g)g.classList.add('m6Ft');});
     iconos();
-    grid.querySelectorAll('.dgroup.m6Solo').forEach(l=>l.onclick=e=>{e.stopPropagation();showTab(l.dataset.solo);try{menu(false);}catch(x){}});
+    { const l=grid.querySelector('.m6Solo');l.onclick=e=>{e.stopPropagation();showTab('pueblos');try{menu(false);}catch(x){}};}
     // foto de arriba del menú
     { const h=dr.querySelector('.dhead');const m=new Date().getMonth()+1,est=m>=3&&m<=5?'primavera':m>=6&&m<=8?'verano':m>=9&&m<=11?'otono':'invierno';
       // 3 dic. 2026 (Pedro): foto fija de arriba del menú, la suya (foto-menu-desplegable), con su firma
