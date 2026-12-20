@@ -1,6 +1,34 @@
 {
-"t": "2026-12-20T12:20Z",
+"t": "2026-12-20T12:50Z",
 "items": [
+{
+"t": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona",
+"u": "https://cadenaser.com/navarra/2026/12/20/fallece-una-mujer-de-82-anos-en-un-incendio-en-una-vivienda-en-pamplona-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-20T12:37Z",
+"c": "Sucesos"
+},
+{
+"t": "La Universidad Pública de Navarra aprueba su primer Plan de Prevención de Acoso",
+"u": "https://cadenaser.com/navarra/2026/12/20/la-universidad-publica-de-navarra-aprueba-su-primer-plan-de-prevencion-de-acoso-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-20T12:32Z",
+"c": "Navarra"
+},
+{
+"t": "Se cancela la XVIII Jornada del Cardo Rojo de Corella",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/20/cancela-xviii-jornada-cardo-rojo-corella-846584-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T12:29Z",
+"c": "Navarra"
+},
+{
+"t": "Arden numerosos vehículos eléctricos chinos en el Puerto de El Musel (Gijón) a causa del temporal y el oleaje",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/20/arden-numerosos-vehiculos-electricos-chinos-puerto-musel-gijon-causa-temporal-oleaje-846583-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T12:26Z",
+"c": "El tiempo"
+},
 {
 "t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad",
 "u": "https://cadenaser.com/navarra/2026/12/20/cada-navarro-gastara-una-media-de-5862-euros-en-loteria-de-navidad-radio-pamplona/",
@@ -23,17 +51,17 @@
 "c": "Navarra"
 },
 {
+"t": "La Guardia Civil auxilia a dos hermanas cuyo vehículo se había quedado atrapado en el Valle de Yerri",
+"u": "https://www.europapress.es/navarra/noticia-guardia-civil-auxilia-dos-hermanas-cuyo-vehiculo-quedado-atrapado-valle-yerri-20261220125523.html",
+"f": "Europa Press",
+"d": "2026-12-20T11:55Z",
+"c": "Sucesos"
+},
+{
 "t": "Amaia cierra en el Palau Sant Jordi de Barcelona su primera gira por grandes recintos",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/amaia-cierra-palau-sant-jordi-barcelona-primera-gira-grandes-recintos-846577-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T11:29Z",
-"c": "Navarra"
-},
-{
-"t": "El 'Gordo' de la Lotería de Navidad ha caído en Navarra en ocho ocasiones, seis de ellas en Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-gordo-loteria-navidad-caido-navarra-ocho-ocasiones-seis-ellas-pamplona-20261220120952.html",
-"f": "Europa Press",
-"d": "2026-12-20T11:09Z",
 "c": "Navarra"
 },
 {
@@ -51,7 +79,7 @@
 "c": "Sucesos"
 },
 {
-"t": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona",
+"t": "Una mujer fallecida, un herido grave y siete atendidos en Urgencias tras el incendio de un piso en Pamplona",
 "u": "https://www.europapress.es/navarra/noticia-fallece-mujer-82-anos-incendio-vivienda-pamplona-20261220101828.html",
 "f": "Europa Press",
 "d": "2026-12-20T09:18Z",
@@ -107,13 +135,6 @@
 "c": "El tiempo"
 },
 {
-"t": "Indemnizada con 12.460 euros tras caer y lesionarse cuando huía de un perro suelto",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/indemnizada-12-460-euros-caer-lesionarse-huia-perro-suelto-846543-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Economía"
-},
-{
 "t": "Osasuna despide el 2026 con sabor amargo",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/20/osasuna-despide-2026-sabor-amargo-846551-32.html",
 "f": "Diario de Navarra",
@@ -147,6 +168,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Indemnizada con 12.460 euros tras caer y lesionarse cuando huía de un perro suelto",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/indemnizada-12-460-euros-caer-lesionarse-huia-perro-suelto-846543-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T04:00Z",
+"c": "Economía"
 },
 {
 "t": "El patrimonio que Navarra perdió",
@@ -224,13 +252,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T19:28Z",
 "c": "Navarra"
-},
-{
-"t": "El viento deja más de una docena de incidencias leves en Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/viento-deja-docena-incidencias-leves-navarra-846534-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T18:35Z",
-"c": "El tiempo"
 },
 {
 "t": "Dos heridos tras una colisión entre dos vehículos en Sarasa",
@@ -343,13 +364,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T11:38Z",
 "c": "Navarra"
-},
-{
-"t": "Dos detenidos de 15 y 18 años por robo con fuerza en un comercio del Ensanche",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/19/dos-detenidos-15-18-anos-robo-fuerza-comercio-ensanche-846372-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T11:26Z",
-"c": "Sucesos"
 },
 {
 "t": "El avituallamiento de un mítico ciclista en un céntrico restaurante de Pamplona",
@@ -524,27 +538,6 @@
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/trampa-navidad-experta-da-claves-sobrevivir-reuniones-familiares-20261218_3496776.html",
 "f": "COPE",
 "d": "2026-12-18T13:01Z",
-"c": "Navarra"
-},
-{
-"t": "Grupo Reybesa celebra 25 años de arraigo en Tudela con el foco en la automatización",
-"u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/",
-"f": "Navarra Capital",
-"d": "2026-12-18T12:28Z",
-"c": "Navarra"
-},
-{
-"t": "Mélida, el corazón bardenero que demuestra que la vida en el pueblo es posible",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/melida-corazon-bardenero-demuestra-vida-pueblo-posible-20261218_3496670.html",
-"f": "COPE",
-"d": "2026-12-18T12:22Z",
-"c": "Navarra"
-},
-{
-"t": "El Belén de Cascante, un viaje a la Navidad de ensueño que une a todo un pueblo",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/belen-cascante-viaje-navidad-ensueno-une-pueblo-20261218_3496693.html",
-"f": "COPE",
-"d": "2026-12-18T12:21Z",
 "c": "Navarra"
 }
 ]
