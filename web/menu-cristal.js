@@ -23,19 +23,19 @@ const SIN_SUB=new Set(['Naturaleza']);   // 20 dic. 2026 (Sonia): sin «Elige un
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
  ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
- /* 20 dic. 2026 (Sonia): Tiempo y ríos, Localidades y Naturaleza llevan UNA sola foto, ya grande y guardada en el móvil (foto-panel-*.webp):
-    antes salía primero la pequeña y luego otra distinta. Sin 5.º ni 6.º dato no se pide ninguna más. */
+ /* 20 dic. 2026 (Sonia): cada panel lleva UNA sola foto, ya grande y guardada en el móvil (foto-panel-*.webp); antes salía primero la pequeña y luego otra.
+    5.º y 6.º dato: foto del panel y su autor (si no están, la 2.ª y el 3.º). La 2.ª sigue siendo la de las secciones sin foto propia (mcFotoDe). */
  ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
  ['Localidades','foto-panel-localidades.webp','Sonia U.P.',['pueblos','comarcas']],
  ['Naturaleza','foto-panel-naturaleza.webp','Sonia U.P.',['biodiversidad','ident','enp','medic','setas']],
- ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-full-monte.webp','Sonia U.P.'],
- ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-full-vias3.webp','Sonia U.P.'],
- ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-full-vivienda.webp','Pedrito'],
- ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos'],'foto-full-cultura.webp','Sonia U.P.'],
- ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-full-deporte.webp','Pedrito'],
+ ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-naturaleza.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas de Drive); de momento, la misma que Naturaleza
+ ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
+ ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
+ ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos'],'foto-panel-ocio.webp','Sonia U.P.'],
+ ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
  ['Historia','foto-patrimonio-roncesvalles.webp','Pedrito',['reyno','voces','antes']],
- ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar'],'foto-full-buzon.webp','Miren I.G.']];
+ ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
  tiempo:['El tiempo','Ahora y previsión, pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Astronomía','El cielo y las estrellas'],
@@ -156,17 +156,9 @@ html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
 
 /* ---------- pintar ---------- */
 const root=document.createElement('div');root.id='mcRoot';dr.appendChild(root);
-/* 20 dic. 2026 (Pedro): las fotos del menú son franjas pequeñas y a toda la pantalla salían borrosas.
-   Cada grupo pone su foto grande (web/fotos-full, la misma que se ve al ampliar la cabecera de la sección).
-   Esas no van en el móvil: se piden a GitHub; hasta que llegan (o sin internet) se ve la pequeña. */
-const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
-const GRANDE={};   // foto grande ya cargada: nombre → dirección
-function grande(g,el,cr){if(!g[4])return;const pon=u=>{el.style.backgroundImage=`url('${u}')`;if(cr)cr.textContent=firma(g[5]);};
-  if(GRANDE[g[4]]){pon(GRANDE[g[4]]);return;}
-  const u=RAW()+'web/fotos-full/'+g[4],i=new Image();i.onload=()=>{GRANDE[g[4]]=u;if(el.isConnected)pon(u);};i.src=u;}
 /* 20 dic. 2026: grupos con nombre nuevo; las fotos puestas desde Administrador siguen con el nombre de antes */
 const ANTES={'Naturaleza':'Naturaleza y salidas','Rutas y Escapadas':'Escapadas','Movilidad':'Moverse','Día a día en Navarra':'Vivir en Navarra'};
-const fotoDe=g=>{try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[g[0]]||M[ANTES[g[0]]]);if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return[g[1],g[2]];};
+const fotoDe=(g,panel)=>{try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[g[0]]||M[ANTES[g[0]]]);if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return panel&&g[4]?[g[4],g[5]]:[g[1],g[2]];};
 const firma=a=>/^Ilustración/.test(a)?a:'© '+a;
 const btnViejo=t=>{const L=[...dr.querySelectorAll(`button[data-t="${t}"]`)].filter(b=>!b.closest('#mcRoot')&&!b.classList.contains('m6Tab'));
   return L.find(b=>b.closest('.dsub[data-m6s]'))||L[0]||null;};
@@ -186,7 +178,7 @@ function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
   return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
-function panel(g){const [f,a]=fotoDe(g);
+function panel(g){const [f,a]=fotoDe(g,true);
   /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
      la firma de la foto debajo y los botones sobre la foto */
   return `<div class="dgroup mcP" data-mcg="${X(g[0])}" data-m6="${X(g[0])}" role="dialog" aria-label="${X(g[0])}">
@@ -204,9 +196,7 @@ function pinta(){
    grupos.map((g,i)=>`<button class="mcB${(grupos.length%2&&i===grupos.length-1)?' mcAncho':''}" data-g="${i}"><b>${X(g[0])}</b>${FLECHA}</button>`).join('')+
    `</div></div>`+grupos.filter(g=>Array.isArray(g[3])||g[3]===DEP).map(panel).join('');
   if(ab)abre(ab);}
-function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;
-  const g=grupos.find(x=>x[0]===k),p=root.querySelector(`.mcP[data-mcg="${k}"]`);
-  try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[k]||M[ANTES[k]]);if(g&&p&&!(fp&&fp.f))grande(g,p.querySelector('.mcPF'),p.querySelector('.mcPC'));}catch(e){}}
+function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;}
 function cierra(){root.querySelectorAll('.mcP.open').forEach(p=>p.classList.remove('open'));}
 let ULT=null;
 function ir(t){
