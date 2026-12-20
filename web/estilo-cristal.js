@@ -103,6 +103,8 @@ PROPIA.camaras='foto-fondo-camaras2.webp';   // 20 dic. 2026 (Sonia): el poste m
 /* 20 dic. 2026 (Sonia): Astronomía salía primero con la foto pequeña difuminada y al rato cambiaba a la grande (parecía que se redimensionaba): ahora la grande va guardada en el móvil.
    Plantas medicinales: foto-subcarpeta-plantas-medicinales de Drive, entera */
 PROPIA.astro='foto-fondo-astro.webp';PROPIA.medic='foto-fondo-medic.webp';
+/* 20 dic. 2026 (Sonia): El tiempo (foto-subcarpeta-eltiempo-Pedrito.jpg) y Energía (foto-subcarpeta-energia-Miren-IG.jpg), enteras y guardadas en el móvil */
+PROPIA.tiempo='foto-fondo-tiempo.webp';PROPIA.energia='foto-fondo-energia.webp';
 PROPIA.cultura='foto-panel-ocio.webp';window.ecPropia=PROPIA;
 const fotoAdmin=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return !!(x&&x.f);};
 function fondo(s){const pv=$('pvSec');if(!pv)return;
