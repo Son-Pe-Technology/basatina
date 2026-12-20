@@ -1,6 +1,13 @@
 {
-"t": "2026-12-20T15:20Z",
+"t": "2026-12-20T15:50Z",
 "items": [
+{
+"t": "La Peña Sport despide el año con un empate de muy buen sabor",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/20/pena-sport-despide-ano-empate-buen-sabor-846599-37.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T15:23Z",
+"c": "Navarra"
+},
 {
 "t": "¿Cuándo dejará de llover en Pamplona? La AEMET anuncia un cambio de tiempo para Navidad",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/20/dejara-llover-pamplona-aemet-anuncia-cambio-navidad-846595-15.html",
@@ -20,6 +27,20 @@
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/sanguesa-merindad/2026/12/20/fotos-nevada-pirineo-navarra.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T13:18Z",
+"c": "Navarra"
+},
+{
+"t": "A prisión dos detenidos por asesinato tras presuntamente quemar la chabola de un hombre en Ibiza",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/20/prision-dos-detenidos-asesinato-presuntamente-quemar-chabola-hombre-ibiza-846589-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T12:56Z",
+"c": "Sucesos"
+},
+{
+"t": "Un cayuco con 43 migrantes llega a El Hierro tras ocho días de navegación desde Senegal",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/20/cayuco-43-migrantes-llega-hierro-ocho-dias-navegacion-senegal-846588-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T12:51Z",
 "c": "Navarra"
 },
 {
@@ -163,20 +184,6 @@
 "c": "Navarra"
 },
 {
-"t": "El patrimonio que Navarra perdió",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/patrimonio-navarra-perdio-846546-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "El gol de Aimar no fue suficiente",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/20/gol-aimar-no-suficiente-846554-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Dos suspensos claros en una defensa que concede mucho",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/20/dos-suspensos-claros-defensa-concede-846555-32.html",
 "f": "Diario de Navarra",
@@ -226,6 +233,13 @@
 "c": "Navarra"
 },
 {
+"t": "El patrimonio que Navarra perdió",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/patrimonio-navarra-perdio-846546-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T04:00Z",
+"c": "Navarra"
+},
+{
 "t": "Cuando la mirada hermana y conecta",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/mirada-hermana-conecta-846511-104.html",
 "f": "Diario de Navarra",
@@ -252,13 +266,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T20:13Z",
 "c": "Navarra"
-},
-{
-"t": "Sonrisas frente al mal tiempo en la SansilbesTrail de Zubiri",
-"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/19/sonrisas-frente-mal-sansilbestrail-zubiri-846541-51.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T19:58Z",
-"c": "El tiempo"
 },
 {
 "t": "Érase una vez un equipo...",
@@ -450,13 +457,6 @@
 "c": "Navarra"
 },
 {
-"t": "Fito y Fitipaldis, a media luz y en total complicidad con el Baluarte",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/19/fito-fitipaldis-media-luz-total-complicidad-baluarte-846475-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T23:07Z",
-"c": "Cultura"
-},
-{
 "t": "De Bryan Adams a ‘The Book of Mormon’: los espectáculos para disfrutar de 2027 en Navarra",
 "u": "https://navarracapital.es/de-bryan-adams-a-the-book-of-mormon-los-espectaculos-para-disfrutar-de-2027-en-navarra/",
 "f": "Navarra Capital",
@@ -497,20 +497,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T18:00Z",
 "c": "Navarra"
-},
-{
-"t": "Juancho Ferreira presenta 'La Trinchera del Entrenador' para combatir la soledad del banquillo: \"El entrenador también tiene un pequeño enemigo, que es el síndrome del impostor\"",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/juancho-ferreira-presenta-trinchera-entrenador-combatir-soledad-banquillo-entrenador-pequeno-enemigo-sindrome-impostor-20261218_3497052.html",
-"f": "COPE",
-"d": "2026-12-18T15:30Z",
-"c": "Navarra"
-},
-{
-"t": "El fútbol como motor de integración: un programa en Navarra une a migrantes a través del balón",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/futbol-motor-integracion-programa-navarra-une-migrantes-traves-balon-20261218_3497046.html",
-"f": "COPE",
-"d": "2026-12-18T15:25Z",
-"c": "Deportes"
 }
 ]
 }
