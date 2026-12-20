@@ -1,5 +1,5 @@
 {
-"t": "2026-12-20T19:23Z",
+"t": "2026-12-20T19:50Z",
 "items": [
 {
 "t": "El gol de Unai Santos salva la tarde al Promesas",
@@ -42,6 +42,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T17:20Z",
 "c": "Navarra"
+},
+{
+"t": "Las lluvias provocan caídas de arbolado, cascotes y elementos de cubiertas sin producir daños personales",
+"u": "https://www.europapress.es/navarra/noticia-lluvias-provocan-caidas-arbolado-cascotes-elementos-cubiertas-producir-danos-personales-20261220174310.html",
+"f": "Europa Press",
+"d": "2026-12-20T16:43Z",
+"c": "El tiempo"
 },
 {
 "t": "Extinguido sin afectados un incendio en un bar de Pamplona",
@@ -191,6 +198,13 @@
 "c": "Sucesos"
 },
 {
+"t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad, casi 18 euros menos que la media nacional",
+"u": "https://www.europapress.es/navarra/noticia-cada-navarro-gastara-media-5862-euros-loteria-navidad-casi-18-euros-menos-media-nacional-20261220112753.html",
+"f": "Europa Press",
+"d": "2026-12-20T10:27Z",
+"c": "Economía"
+},
+{
 "t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-incendio-fallecido-mujer-pamplona.html",
 "f": "Diario de Navarra",
@@ -242,13 +256,6 @@
 {
 "t": "Nerea Pinilla: \"Llevo ocho años con la CUME y para nuestra familia ha sido la salvación\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/20/nerea-pinilla-llevo-ocho-anos-cume-nuestra-familia-sido-salvacion-842668-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Sandra Dávila se reencuentra con sus excompañeras del Osés Construcción",
-"u": "https://www.diariodenavarra.es/noticias/deportes/baloncesto/2026/12/20/sandra-davila-reencuentra-excompaneras-oses-construccion-846549-46.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T04:00Z",
 "c": "Navarra"
@@ -310,13 +317,6 @@
 "c": "Navarra"
 },
 {
-"t": "Laso resuelve en el suelo brillante de Barcelona",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/19/laso-resuelve-suelo-brillante-barcelona-846550-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T21:58Z",
-"c": "Navarra"
-},
-{
 "t": "Osasuna despide 2026 con derrota en el Sadar",
 "u": "https://cadenaser.com/navarra/2026/12/19/osasuna-despide-2026-con-derrota-en-el-sadar-radio-pamplona/",
 "f": "Cadena SER",
@@ -352,13 +352,6 @@
 "c": "Navarra"
 },
 {
-"t": "Una concentración en Pamplona reivindica la oficialidad del euskera en toda Navarra",
-"u": "https://www.europapress.es/navarra/noticia-concentracion-pamplona-reivindica-oficialidad-euskera-toda-navarra-20261219173824.html",
-"f": "Europa Press",
-"d": "2026-12-19T16:38Z",
-"c": "Navarra"
-},
-{
 "t": "Una joven de Burlada con autismo publica su primer libro: \"Me inventé a mis propios amigos porque no los tenía; ahora, sí\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/joven-burlada-autismo-publica-primer-libro-trilogia-fantastica-e-inclusiva-dnexclusivo-845393-15.html",
 "f": "Diario de Navarra",
@@ -371,13 +364,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T16:15Z",
 "c": "El tiempo"
-},
-{
-"t": "Euskalgintzaren Kontseilua pone en marcha una recogida de firmas por la oficialidad del euskera en toda Navarra",
-"u": "https://www.europapress.es/navarra/noticia-euskalgintzaren-kontseilua-pone-marcha-recogida-firmas-oficialidad-euskera-toda-navarra-20261219161723.html",
-"f": "Europa Press",
-"d": "2026-12-19T15:17Z",
-"c": "Navarra"
 },
 {
 "t": "Los socios compromisarios de Osasuna tumban el presupuesto",
@@ -412,6 +398,13 @@
 "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/19/avituallamiento-mitico-ciclista-centrico-restaurante-pamplona-846489-109.html",
 "f": "Diario de Navarra",
 "d": "2026-12-19T11:18Z",
+"c": "Deportes"
+},
+{
+"t": "Fotos de la Asamblea General del C.A. Osasuna, este sábado 19 de diciembre",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/19/fotos-asamblea-general-c-osasuna-sabado-19-diciembre.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T10:04Z",
 "c": "Deportes"
 },
 {
@@ -504,6 +497,13 @@
 "f": "Navarra Capital",
 "d": "2026-12-18T22:57Z",
 "c": "Navarra"
+},
+{
+"t": "Fotos del concierto de Fito & Fitipaldis en Pamplona",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/cultura-ocio/cultura/2026/12/18/fotos-concierto-fito-fitipaldis-pamplona.html",
+"f": "Diario de Navarra",
+"d": "2026-12-18T20:50Z",
+"c": "Cultura"
 }
 ]
 }
