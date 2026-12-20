@@ -1,6 +1,20 @@
 {
-"t": "2026-12-20T10:20Z",
+"t": "2026-12-20T10:50Z",
 "items": [
+{
+"t": "Vídeo del edificio incendiado en San Juan",
+"u": "https://www.diariodenavarra.es/multimedia/videos/navarra/pamplona-comarca/2026/12/20/video-edificio-incendiado-san-juan.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T10:30Z",
+"c": "Navarra"
+},
+{
+"t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad, casi 18 euros menos que la media nacional",
+"u": "https://www.europapress.es/navarra/noticia-cada-navarro-gastara-media-5862-euros-loteria-navidad-casi-18-euros-menos-media-nacional-20261220112753.html",
+"f": "Europa Press",
+"d": "2026-12-20T10:27Z",
+"c": "Economía"
+},
 {
 "t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-incendio-fallecido-mujer-pamplona.html",
@@ -30,13 +44,6 @@
 "c": "Sucesos"
 },
 {
-"t": "'La bola negra' triunfa en los Premios Forqué",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/bola-negra-triunfa-premios-forque-846570-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T08:40Z",
-"c": "Navarra"
-},
-{
 "t": "Avisos por nevadas, lluvias y viento en la zona norte de Navarra",
 "u": "https://www.europapress.es/navarra/noticia-avisos-nevadas-lluvias-viento-zona-norte-navarra-20261220092442.html",
 "f": "Europa Press",
@@ -58,13 +65,6 @@
 "c": "Navarra"
 },
 {
-"t": "Los sueños que esconde un décimo de Navidad en Navarra: \"A mí me tocó la lotería en los años ochenta, ya ni me acuerdo\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/suenos-esconde-decimo-navidad-navarra-mi-me-toco-loteria-anos-ochenta-me-acuerdo-846197-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Indemnizada con 12.460 euros tras caer y lesionarse cuando huía de un perro suelto",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/indemnizada-12-460-euros-caer-lesionarse-huia-perro-suelto-846543-16.html",
 "f": "Diario de Navarra",
@@ -74,6 +74,13 @@
 {
 "t": "El bar con nombre de baile que siguió adelante en la plaza de los Fueros",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/20/bar-nombre-baile-siguio-adelante-plaza-fueros-846532-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Los sueños que esconde un décimo de Navidad en Navarra: \"A mí me tocó la lotería en los años ochenta, ya ni me acuerdo\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/suenos-esconde-decimo-navidad-navarra-mi-me-toco-loteria-anos-ochenta-me-acuerdo-846197-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T04:00Z",
 "c": "Navarra"
@@ -373,6 +380,13 @@
 "c": "Cultura"
 },
 {
+"t": "Seguridad vial en Barañáin: responsabilidad y compromiso",
+"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/19/seguridad-vial-baranain-responsabilidad-compromiso.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T07:52Z",
+"c": "Navarra"
+},
+{
 "t": "Éxito de la nueva ruta Pamplona-Sevilla, con una media de 175 pasajeros en cada vuelo en su primer mes",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/exito-nueva-ruta-pamplona-sevilla-media-175-pasajeros-vuelo-primer-mes-846077-15.html",
 "f": "Diario de Navarra",
@@ -499,13 +513,6 @@
 "c": "Navarra"
 },
 {
-"t": "La juez que investiga la obra en Sendaviva pide movimientos bancarios y declaraciones de la renta de Alzórriz",
-"u": "https://www.europapress.es/navarra/noticia-juez-investiga-obra-sendaviva-pide-movimientos-bancarios-declaraciones-renta-alzorriz-20261218134655.html",
-"f": "Europa Press",
-"d": "2026-12-18T12:46Z",
-"c": "Navarra"
-},
-{
 "t": "Grupo Reybesa celebra 25 años de arraigo en Tudela con el foco en la automatización",
 "u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/",
 "f": "Navarra Capital",
@@ -560,34 +567,6 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-18T10:55Z",
 "c": "Cultura"
-},
-{
-"t": "Un otoño cálido y muy seco da paso a un invierno más cálido de lo habitual en Navarra",
-"u": "https://cadenaser.com/navarra/2026/12/18/un-otono-calido-y-muy-seco-da-paso-a-un-invierno-mas-calido-de-lo-habitual-en-navarra-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-18T10:29Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra, la tercera comunidad con menor litigiosidad",
-"u": "https://cadenaser.com/navarra/2026/12/18/navarra-la-tercera-comunidad-con-menor-litigiosidad-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-18T10:22Z",
-"c": "Navarra"
-},
-{
-"t": "El Ayuntamiento de Pamplona licita los servicios de atención y asistencia necesarios para la puesta en marcha del centro de día Tere Celaya Salcedo en la Rochapea",
-"u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-licita-los-servicios-de-atencion-y-asistencia",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-18T10:22Z",
-"c": "Navarra"
-},
-{
-"t": "El campo, la agroindustria y el Gobierno de Navarra hacen frente común ante la nueva PAC",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/18/campo-agroindustria-gobierno-navarra-frente-comun-nueva-pac-846352-84.html",
-"f": "Diario de Navarra",
-"d": "2026-12-18T10:21Z",
-"c": "Economía"
 }
 ]
 }
