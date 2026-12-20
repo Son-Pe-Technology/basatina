@@ -1,14 +1,7 @@
 {
-"t": "2026-12-20T11:25Z",
-"turno": "2026-12-20-m",
+"t": "2026-12-20T12:35Z",
+"turno": "2026-12-20-t",
 "dest": [
-{
-"k": "2026-12-16-t",
-"t": "Dulces El Toro buscará un récord Guinness este sábado con el apoyo de Caja Rural de Zamora",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2N6bDZUNnhaZWJVUXFybDV4N2VtM1lrZUxxY1dOQ3dqYl8wTnFKV3FrdEZSSW1nNzBTbW9BZXlhYy1ocEJzNWpXVURtVkJOVlJUd3VDazRQWjR4S24wektfaER1VFlUQ2NjX21EdDB0dG16b0tRemptNmZXWlZWeEpNSVN1b3RmRmpJbk5DX2Fpa3JGVWtPb1BKUEZvT3J0YzMxUWRUNXBhUldZ0gGyAUFVX3lxTE96ZERKX3FVblFoYmZLai1BbEFyWUkxa0hiRnVsR2xYekdRbDZmMEhLSFVfcjdaNEZjV3dKejI0MWVOdU5nWlNGWUszLS0wUjBOa2ppM0FvWWRvZ2t2TC1Sc1R6X1dKYU1HMFJMeWsya0w3aUxtTEpRRnpPamR2eGVaYk9OTDc3d1dSQzg1dDVkdXZneGZ3YXJnWlNCMWdFWWNEdG04c3k5RG5jcDJRSThIOXc?oc=5",
-"f": "La Opinión de Zamora",
-"d": "2026-12-16T14:37Z"
-},
 {
 "k": "2026-12-16-n",
 "t": "El Toro busca un récord Guinness en Valladolid: esta es la cifra de personas comiendo polvorones para superarlo",
@@ -85,6 +78,13 @@
 "u": "https://www.telecinco.es/noticias/curioso/20261219/cruzar-ojos-puede-hacer-queden-asi-explicacion-medica-sobre-mito_18_020273652.html",
 "f": "Telecinco",
 "d": "2026-12-19T10:00Z"
+},
+{
+"k": "2026-12-20-t",
+"t": "Donut, el gato sordo que ha conseguido un récord Guinness por gritar sin darse cuenta",
+"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPakRmeERnekp3U3lmTWdWMVJPVkhiQXVfeXFfMlJ1SndRMTBYWWg5S0FXbzhVWjk5bHNGSGJQNEVialRZcGNxdkh2OERfWnNUQnFId2FuQ3V4UHdzMnNyeXNENDhCRno5bEtsXzlCYlhRQWlXa0h2SXhQUjNueC1ydmZfSUVqUXZUUFliRXdybldDa19YanQ4NXprTGhBbm9RSHloQlE0UW9WYm4wRzRYdUMzTk1PdnRJZ2JQWDZXQmNuS2lPN2l2VGJQSnBISkxMa3dMbHExNlRaU2JxX3hrTUpvM1lPbVNBSmhfdzdLTzkxOTlfYk9ETmFOeU1HTkxKNTJ0bWczb25mSHM1Mk9r0gGPAkFVX3lxTE1uLTY4WHhGdXN1M0J6MlFqbjZfRHpkTnRicWtUbXFuYVZ4eXczb2RXcndFX2RTLWhyOUluMEVtcmkyMC1zZUVuSTF5ZE1rY1VldmpLdkVkQU5VTzczWGRjUkhfX1lUN3RNSkhnOS1HYXE2QXNOdDJkQW90aTlCSldIaDA2UkNkS202OF9tNUFIQUtERF8zZjdxYzdWdHA2QTV6NUFEczBkemhiRmxSY2F2dnEwUVVWZnBmOTBFSE44azVzNTF2NUh3bHdZM3VaWXh2TC15MGNPMWVQU3VFTGU3cVpUNFlFYmh6WDZqTVRwOTN0ejExR2tkS1gyYmtXTTQ3WmI0VURFd0lvT0F2a1U?oc=5",
+"f": "Onda Cero",
+"d": "2026-12-19T16:10Z"
 }
 ],
 "items": [
@@ -118,7 +118,7 @@
 },
 {
 "t": "Valladolid bate el récord Guinness de personas comiendo un polvorón a la vez con 1.195 participantes",
-"u": "https://cadenaser.com/castillayleon/2026/12/20/valladolid-bate-el-record-guinness-de-personas-comiendo-un-polvoron-a-la-vez-con-1195-participantes-radio-valladolid/",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjNHQ3liV1N1Q2EwbF9vRmo1dzVJOUxtVmNRZnVzdzRqSm5EXzFTcFVaU3JzLV90ZGxDLW1JZlRxWm9zYk96Z2wtLWpFM0M1YlB2eFdhSW1PNC1DalZXYVpIclRfLXRtc3lJRjJHaW44UzJILVQxT3RLSUE4NzZ1QWJ4dW5WLXNGNS1DQmxQMFl2QjBFLUJhVER4eXJUTWFqU3VnSUMxR2hQbEh1cTBlX3hJZ1hWVXZLeUM4VzNFdU9neXRZM0o4aTNrd2x2Mi1pWFpmeHFTZE85c3dNU3YyRG14Vi1ZenhZNnZoNXJYTjlrVzV2VHR30gGLAkFVX3lxTE5pRjlOaUctRXBFMDVxRWt0bzVUaElqMUNMbFdDYUdSbFlrdUZ6UU0wZW55Q3V5R2c1bHhHa0VWbE50TWFRcnRfMHRjaGMzcHFmbF9QZGFTMmd2VWlTZ3F3THQtR1JSYnB4MkpXZ243NllvRjkwWU03MXQ0anlIdDNjRThHbjFPYzFzVHF4YTVHajBTTEVMY3RPYWx5WjZvNFA2TmpZQ1l1dEZBLUJhbldNQmE4bml0QnpVV3pMTUxOS1pwVWhzLVY4cFF2VzF5aFRvNGVOZlVIV0VnM0ctSTJGLW5GUEIyaXVvZEV3X2M5N1RRUmtVVzcxNnJjRF9jclQ5R28yVUlLMDR2Yw?oc=5",
 "f": "Cadena SER",
 "d": "2026-12-20T07:32Z",
 "p": 6
@@ -166,13 +166,6 @@
 "p": 5
 },
 {
-"t": "Así es Pumuckel, el caballo más pequeño del mundo, que con apenas 55,6 centímetros conquistó un récord Guinness y ahora participa en terapias con personas con discapacidad",
-"u": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdlJqSk9POFg1OVF4czd4eDdKSnl3LS1mSkl1N0xpOUtvUHRxNGh1VUxYZVo1OS1ITkRkM3NCZlRPRkNpZE5OU3ozMk13SmJOY3dXNDc1NTdicndHOE9WRWhmSzdyM2c3eFFwR3Y3dG5EZ0FiY29ISTFIU2JkNl9paElUUlJOSW83ZkhEcmtWeld0a0Z3dlY3RXdpSTA5ay1pVGNTVUhmZnhxTk9uTUxqQ1doZXFnQmNEV2VrUkRIOGVHYkN2ZlVzb2s2eEx5Y0tIRUVxNTVNWHhVdy12czBtc1FKZnFtZGNHLUg3YWJRVWczWG95QVJVYzl4UU9jYlc5MlhOd3lKWmJ6c3Q1RDBXc2Jwd3RMa1FWVEZSM2RfSHBhVW5YY0xBU3QwYjV6cU1XTGg0UVJnamlodU3SAc8CQVVfeXFMUE9xbWE4VzR6Mm5ZbWo1UjQ2dXpMVVdVLTBXX3d0ZHRJczhsNEN6d1BINjNCcURUcjVrbk91RHpLOHdlQWtScDZWYlNiZzI3emsxQ1pxUVdnTUtVS1JFYXdrNUN5OHN0MEVRMUNYWG5YaGl5TGp3eTA1QXpZMUdTSGFJYm42SEZSMDNRY1pxYV9QOE5yNE9LLWFXalJQU3RobExsd0Fpdmp4Q1RQUjYyekRZNjhGT2pobUcwbFJxci1vUUhTYkJSSkJqcG5TQzFVUlNRRW1hYVh1a2g5cXZhTFQ5bVR2Y1AxbjlpZVFwVW5veDBvZ1dfU2VUUEVaN09KZFpSX2pEdDBzRkFZem13VTBBdnRCOUtERFVtSnlUMTQ4bGVQQUptNWdDNmJXc3ppSTlNdzBRT3BOQjJwal9CSUIzdlFEYU0tZEplR2RXQlU?oc=5",
-"f": "La Razón",
-"d": "2026-12-17T12:33Z",
-"p": 5
-},
-{
 "t": "La curiosa tradición navideña de Málaga: rezarle a un jamón y a una caja de mantecados",
 "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMDlWNmxLUTJJQlU2MU9JdEFkRW5TZ3hsekZpajFsVFhQVTkyY1RRdzhFVW1aQ2puVWhWOTVrTGQteXlrdEFpaVJ4UHlzb0VrdUw3S1p1YnBEd0xVQ2xxOExNdzFiOENYb3VPUklHa2drZTI1OUhuaXliaE1uX3ZzeVdmaW0xaGppeGFLTkJEamYydnNURDJzTndlX0cyWjdfZDRLQTdsUU9ydnc3SS15c3NCWEtWRDVKT0RQQnBodVNPcmFOWVBWR25VcDExbVZKYnUwSi1qaGlkNVBodERTU2o5ekdaeWtablNoYW930gHzAUFVX3lxTE5Cdnp5NGlqb1VDa3JNVFhEMExvN1luV2ZhN21BMW1qYkhnNm55VzVlUFN0eGdRMXBhQUwzTVlqbUFGci01UDBtWWtQdWhHNGtZbkxPempFWTNzU1hvNXQ3Q3pCbGNpV0pvUEhsYm03Mlp3eloxbmpxeWN3X2V1dTJkd05sOFY1NzdwMGV2RXdHZmVrd0tzVTNGRlRLUlllemJMM1YzSjl2d3YwV0E3b2owd2JWc0oyZkRrd3FJZzloR2xpeGJJS1BaQXZEZ1ZTSnJYUTFhdkxmMjNwVHRUWmFQNkQ0SDJCWExXczMyOXhwVFZzVQ?oc=5",
 "f": "COPE",
@@ -194,10 +187,17 @@
 "p": 4
 },
 {
-"t": "La compañía extremeña 'La Escalera de Tijera' representa el miércoles en el MEIAC el espectáculo 'Qué curioso este museo'",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZGh1ekpieDFVM1RPaVlpbGt3UGV4SlpJRHRoT3FOYWNOR056SWVYTEtkaVpBVlBuOGkyQmxqckVfOFlKck1IWGdFdllIdl9uWnlTZF93VDVXSjFuVnhscTZTQmRDRC1vdWJJUjJMV0Z3NW1TYUhOeW9pNGVQTVphUGFtaWNHbXZFb1FRRGtnVkp0OTJvckt4VTRmeUVWRkNaZDUxN3g4ZnhaV01KdV9DSEY5WQ?oc=5",
-"f": "Junta de Extremadura",
-"d": "2026-12-20T09:23Z",
+"t": "Rosana bate dos récords mundiales de voces tras reunir a miles de personas para cantar al unísono el villancico 'En Navidad'",
+"u": "https://www.telecinco.es/noticias/cultura/20261220/rosana-bate-dos-records-mundiales-voces-cantar-villancico-navidad_18_021015405.html",
+"f": "Telecinco",
+"d": "2026-12-20T11:47Z",
+"p": 3
+},
+{
+"t": "La compañía extremeña La Escalera de Tijera representa el miércoles en el MEIAC el espectáculo 'Qué curioso este museo'",
+"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlFkajFGNU54LUo1Rms0SThPdTlkZEZFSVM5bkVONDVhelVxTU52ZFhUVDNqUkljZV9UQnNQaWEwcUlHc1FJY0RHemQ5ejNad0MwRFAwOFFqUEQ2NmFJVUl2aEFVd0ZVTVN4VjJsSFRXRU9mNzBJSXpLZU1uN0UzTGtmVTFYTy0tLTk4VGRjaHo3OV9RRmlKRHczcTZJMlYxcU9YZU4zdEJSYXZHQzVFdExGZlV1ckxEbjIxOEZEQWI2Q3VRRzgzdmo5ZU5TOUNPdndtYUd3UE40QzBHbE5mM3g2SVdIUDdwTEE?oc=5",
+"f": "Europa Press",
+"d": "2026-12-20T10:58Z",
 "p": 3
 },
 {
@@ -240,6 +240,13 @@
 "u": "https://www.telecinco.es/noticias/curioso/20261219/cruzar-ojos-puede-hacer-queden-asi-explicacion-medica-sobre-mito_18_020273652.html",
 "f": "Telecinco",
 "d": "2026-12-19T10:00Z",
+"p": 3
+},
+{
+"t": "Thomas de Wolf, informático que fabricó un coche dirigido por un pez: «¿Cómo le explico ahora a Blub que tiene un récord mundial?»",
+"u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQktSVEdCc0FSMnhGazJPSzB3WnJFUXc2a09ZNnR2cnNtWl9tR0c0azA5X2xWczdMX3VJR3ZXMG82b2NpcWx1RUpNZXhxaFFPRk9BbGo4Y1BpWFZEUThVM01XSk05dW93SURwMGtDanBXMko2R0dIcVFnMVhMNzBZM3B1cS1SS0d2SDg5WFFHMzFjMHRRb1RBLW1qc212UU5yRmNiNTR3Z0dkQnBmR29oS3FheUJRN1dhR1kwSnNDa0dRMXprUWdGQ0Y4UnlPMTk0MVdOVFVRcHY2SVV1QVczVU9Ua1hlbjlqQkVBcVFkWU8yNWlvbjF2Q09ia0lkTUlLbWl6ZDAydXp3dw?oc=5",
+"f": "La Razón",
+"d": "2026-12-17T13:25Z",
 "p": 3
 },
 {
@@ -324,34 +331,6 @@
 "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdW9wUFNKMFFhX011TlVLNllVTS0xdy1KT3ZPTnFCNVRPZnpuV1N3ZG9HNG9GTU0tUEpCX0wxQ0QtOFVUbE9nWVpwWXRxX2lNV3ZBb2hkS09BcHRNWHc3UDdKeXUyWTU0TjU3eEN2eGVMMUt0VGFLQ3hCUzhjWm5LUVVVVUNBN3N2aDhGUlF0ckhJZXZZOUFrTjV1V0pCWUI0cWtmSkZ0Q25Wb2c1dkIxZ3VORm0yWWh4TTE0cGQwZXIzN3lMWmRqTGFkUi1GM2ktR21F0gHYAUFVX3lxTE15ZmJsamhzdVNsZDNLSEU5RnRLa3ROU2hnandlUU05MC1xZGpHWE42NV9NY0ZRSTRYZ3E4YVlOVEMwZXNmSWMxZ3V1dGxKTEdRX0hjOTZtejhEX1pldTAyX3JSWGhieHJDNmdVWTFrSjl3QVliMDRia1pDcWZoYmFaNzZmUVRQTVN3cVdCWUVmQVZwX1NzNjZMVGx5UldkQklRcUd1ZVV5c0FMUHV3NktjQnRPeUphUzZKbVhqRTc0aDF5TFBWaEFKTHZLUngzaHFZbDBkeE43LQ?oc=5",
 "f": "Metropolitano.gal",
 "d": "2026-12-18T13:50Z",
-"p": 2
-},
-{
-"t": "El exagerado parpadeo del alumbrado navideño en Roquetas de Mar, Almería, se hace viral \"Navidad epiléptica\"",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlh4YlZ5dGEybTBYdklnMFkzMFF5dld0eWJjMTkyMS1JaGxGdmpjck9FMlFRRmZ4Q3NrdTE4aVJXX05YWHE0Vk1RY2sydHRJaWZiNjRGSVRHTFhGczdhZjVycXltY1FRUGttdmxiM3d0ZURxZW9iYUdmOEVVV09scDE2ejZSQ01LelZ5R2VvY213N3NETk5zSXRDdnlacmRYMHQ4NGxLcFlJY1VoT3FxOWhxSk4tbFE?oc=5",
-"f": "Telecinco",
-"d": "2026-12-18T12:34Z",
-"p": 2
-},
-{
-"t": "Ni renos ni nieve de verdad: la curiosa función de Tesla con la que sus conductores ya celebran la Navidad",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSkZOdE5fbE5jYXFHcm96cmk5SDRUS2NSSHdkN2d2VWdJNUpZTEwzZl9KcFBuZmkxcTJBUGNEa3M3MWhpYlFxUjVmRUVTNXB0WHlaOWdKZ3hsVVl6VDBvMU5PS3d4a0FCb2Q0VnUxSlpWblFrV2wtaXIxXy1JZWlyaVlGTmZWM2tGMHFFb05OY1hrb1ZDU2tjNU4wcjkySU15c3BaQVRxalNxdEY2VUhheVN4NmF0S1ppZFpmVnZ0M2s5RlJOZm81bkEtdDFDV3UwSFBEeXlnYjJQcmowclHSAeMBQVVfeXFMTXVrbHE5emRoTGhrdlQxcDcyQk9ZMEdTbUV5OWlwN3g4Umh6Q2hsbGp2dlNwcTlhXzd2VUFENjVLWHh3VEMyNDVqLXpZLUdJUUNqUWdPTnBfaVBncXg2V0RfWm5qTzFILTRXdVBpNHpsSHRERW9KVWhlWEx5UVExYXlUemVoTlRUUG1rc2tyUW0zMXRBWV92T1JvTU5QMGs0bVhBdi12SWpXNk1yRTFpOGZKNFI5RURiRTZ1UXh3RE4zeTBQbUtvNy1HdV80Q1hCMXE2SEdGZWx1czNnOS1HNFRGSkU?oc=5",
-"f": "Motor EL PAÍS",
-"d": "2026-12-18T12:33Z",
-"p": 2
-},
-{
-"t": "El curioso sistema de pesca de Chipiona que aprovecha las mareas desde hace siglos",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUZKTmp6UTV3YldyRjB5NndQb0lsWHhjX2JIMmNFY2xiLXhHUUZ4c3h4S1FRWVZMOG9nbE1JTGdMcFN3X0k1T1F2T1BRYkg4WGZNVWNpYmgxX29xRjFiNDg2QkxYX04yQkF1YXVlYjBzVXhzTDNnMHZ6T0xkSWZOZjFSSjc3bGJRaXJ6eE1scVhQQVNkZVNyM0JJYlkyOG1VQy1CNU96am1hOUoxT3lPMzN3UDhoRGd2YXFoN185dw?oc=5",
-"f": "Andaluciainforma.es",
-"d": "2026-12-18T12:23Z",
-"p": 2
-},
-{
-"t": "'Marsupilami': la divertida aventura familiar que llega a Movistar Plus",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95b3l2ZnpfNWRlc1N0QmkyNTFvOV9TLWdoa2ozS0hNYUxBMllER0JHYmNmOVVjb3RwR0lpMjhJcmJCSmlPczlObGxnQ2lZa3Y2OGR4M2Y0LTF1bGliX2NTWTVodEI1V0J5ZkdHUWxpdVhaaFpJX1E?oc=5",
-"f": "Movistar Plus",
-"d": "2026-12-18T12:13Z",
 "p": 2
 }
 ]
