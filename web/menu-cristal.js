@@ -188,4 +188,7 @@ if(grid)new MutationObserver(ms=>{if(!dr.classList.contains('on'))return;
   const g=grid.querySelector('.dgroup.m6G.open');if(!g)return;g.classList.remove('open');if(ULT)abre(ULT);})
   .observe(grid,{attributes:true,subtree:true,attributeFilter:['class']});
 window.mcRepinta=pinta;
+/* para estilo-cristal.js: la foto del grupo de cada apartado (la usan las secciones que no tienen foto propia) */
+window.mcFotoDe=t=>{for(const g of GRUPOS){const L=g[3]===DEP?DEP_PROPIOS.map(x=>x[0]).concat(['deporte']):typeof g[3]==='string'?[g[3].replace(SOLO,'')]:g[3];
+  if(L.includes(t))return fotoDe(g);}return null;};
 })();
