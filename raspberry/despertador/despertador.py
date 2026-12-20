@@ -15,7 +15,7 @@ La llave (token de GitHub con permiso SOLO para «Actions» del repositorio basa
 que solo puede leer el usuario basatina. No se imprime nunca.
 Lo que ha lanzado lo apunta en /datos/radar/registro.log. Recuerda en /home/basatina/.despertador.json la última vuelta de cada uno.
 """
-import json, os, time, urllib.request
+import json, os, re, time, urllib.request
 
 REPO = "Son-Pe-Technology/basatina"
 TOKEN = "/etc/basatina/despertador.token"
@@ -62,7 +62,10 @@ def lanza(tok, archivo, entradas):
 
 def main():
     try:
-        tok = open(TOKEN).read().strip()
+        # 7 dic. 2026: solo la llave, aunque el archivo lleve más cosas (saltos de línea, «TOKEN=», comentarios…);
+        # si no, urllib da ValueError por la cabecera y no se lanza nada
+        m = re.search(r"github_pat_[A-Za-z0-9_]+|gh[pousr]_[A-Za-z0-9]+", open(TOKEN).read())
+        tok = m.group(0) if m else open(TOKEN).read().strip()
     except Exception:
         apunta("no encuentro la llave en %s" % TOKEN); return
     try:
@@ -86,7 +89,7 @@ def main():
             est[clave] = turno
             lanzados.append(archivo + (" (%s)" % entradas["tarea"] if entradas else ""))
         except Exception as e:
-            fallos.append("%s: %s" % (archivo, getattr(e, "code", type(e).__name__)))
+            fallos.append("%s: %s" % (archivo, getattr(e, "code", None) or (type(e).__name__ + " " + str(e).replace(tok, "***")[:60])))
         time.sleep(1)
     with open(ESTADO + ".tmp", "w") as f:
         json.dump(est, f)
