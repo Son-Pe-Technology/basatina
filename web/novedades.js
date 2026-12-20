@@ -154,7 +154,7 @@ async function anLoad(){if(ANT.busy)return;ANT.busy=true;const D=anDias(),L=[];
     if(typeof DP_PATH!=='undefined'){const G=BNDP||await jsLoad(DP_PATH,DP_DEF).catch(()=>null);
       (G&&G.partidos||[]).forEach(x=>{const i=D.indexOf(x.f);if(i<0||/descanso/i.test((x.loc||'')+' '+(x.vis||'')))return;
         const dep=(typeof DP_DEPS!=='undefined'&&DP_DEPS.find(y=>y[0]===x.dep))||['','','🏆'];
-        L.push({d:i,f:x.f,h:x.h||'',ico:dep[2],t:(x.loc||'')+' – '+(x.vis||''),s:[x.comp,x.lugar].filter(Boolean).join(' · '),res:x.res||'',tab:'deporte',bd:['az','Deporte'],o:1});});}
+        L.push({d:i,f:x.f,h:x.h||'',ico:dep[2],t:(x.loc||'')+(x.vis?' – '+x.vis:''),s:[x.comp,x.lugar].filter(Boolean).join(' · '),res:x.res||'',tab:'deporte',bd:['az','Deporte'],o:1});});}
     // 🧺 mercados semanales
     if(typeof MK_PATH!=='undefined'){const G=await jsLoad(MK_PATH,MK_DEF).catch(()=>null);
       const M=(G&&G.mercados||[]).map(m=>Array.isArray(m)?{p:m[0],l:m[1],d:m[2],h:m[3]}:m);

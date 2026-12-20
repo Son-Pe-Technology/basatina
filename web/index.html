@@ -1069,7 +1069,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 </section>
 <!-- ============ 🏆 DEPORTE NAVARRO ============ -->
 <section id="t-deporte">
-<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos partidos de los equipos navarros (primeros equipos) ordenados por ligas: ligas nacionales y primera y segunda liga navarra de fútbol, fútbol sala, baloncesto, balonmano, pelota, pádel, voleibol… Se actualiza solo cada miércoles.</div>
+<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos partidos y pruebas de los equipos navarros, ordenados por ligas: Osasuna, ligas nacionales y navarras de fútbol, baloncesto, balonmano (también la cantera), pelota, atletismo… Se actualiza solo cada miércoles.</div>
  <div class="seg" id="dpDep" style="margin-top:8px"></div>
  <div class="seg" id="dpGen" style="margin-top:6px"></div>
  <div class="seg" id="dpComp" style="margin-top:6px"></div></div>
@@ -4431,12 +4431,12 @@ document.getElementById('agNext').onclick=()=>{const [y,m]=AGMES.split('-').map(
    deporte/partidos.json = {partidos:[{id,dep,comp,loc,vis,f,h,lugar,url,res,gen}]}  (gen: f = femenino, m = masculino, x = mixto)
    No hay una fuente gratuita que tenga todos los deportes, así que la lista la mantenéis vosotros. */
 const DP_PATH='deporte/partidos.json',DP_DEF={partidos:[]};
-const DP_DEPS=[['','Todos','🏆'],['futbol','Fútbol','⚽'],['sala','Fútbol sala','🥅'],['balonc','Baloncesto','🏀'],['balonm','Balonmano','🤾'],['pelota','Pelota','🔵'],['voley','Voleibol','🏐'],['natacion','Natación','🏊'],['rugby','Rugby','🏉'],['hockey','Hockey','🏑'],['otros','Otros','🏅']];
+const DP_DEPS=[['','Todos','🏆'],['futbol','Fútbol','⚽'],['sala','Fútbol sala','🥅'],['balonc','Baloncesto','🏀'],['balonm','Balonmano','🤾'],['pelota','Pelota','🔵'],['voley','Voleibol','🏐'],['natacion','Natación','🏊'],['rugby','Rugby','🏉'],['hockey','Hockey','🏑'],['atletismo','Atletismo','🏃'],['otros','Otros','🏅']];
 let DPDEP='',DPCOMP='',DPED=null,DPGEN='';try{DPGEN=localStorage.getItem('bnaDpGen')||'';}catch(e){}
 /* Femenino / masculino: campo «gen» del partido (f, m o x = mixto). Si no lo tiene, se deduce:
    «fem» en la competición o en un equipo = femenino; «mixt» = mixto; lo demás = masculino. */
 const dpGen=x=>x.gen||(/mixt/i.test(x.comp||'')?'x':/f[eé]m/i.test((x.comp||'')+' '+(x.loc||'')+' '+(x.vis||''))?'f':'m');
-const dpIco=d=>(DP_DEPS.find(x=>x[0]===d)||DP_DEPS[10])[2];
+const dpIco=d=>(DP_DEPS.find(x=>x[0]===d)||DP_DEPS.find(x=>x[0]==='otros'))[2];
 async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
   const ds=document.getElementById('dpDep');const BNS={futbol:'s-futbol',sala:'s-sala',balonc:'s-basket',balonm:'s-balonmano',pelota:'s-pelota',voley:'s-voley','':'i-trofeo'},dIc=d=>isBna()&&BNS[d]?bnSvg(BNS[d],18):dpIco(d);
   ds.innerHTML=DP_DEPS.map(c=>`<button class="btn${c[0]===DPDEP?' on':''}" data-v="${c[0]}">${dIc(c[0])} ${c[1]}</button>`).join('');
@@ -4462,10 +4462,10 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
   const eq=n=>`<div class="dpn"><span class="dpe" style="background:${col(n)}">${esc(ini(n))}</span><span>${esc(n)}</span></div>`;
   const nivel=(d,c,o)=>/vasco|país vasco/i.test(c)?['v','Vasco-navarra']:(d!=='pelota'&&!/fase navarra/i.test(c)&&o<=3)?['n','Nacional']:['','Navarra'];
   const filaB=x=>{const dt=new Date(x.f+'T12:00');return `<div class="dpm"><div class="dpd"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small></div>
-    <div class="dpt">${eq(x.loc)}${eq(x.vis)}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
+    <div class="dpt">${x.vis?eq(x.loc)+eq(x.vis):`<div class="dpn"><span class="dpe" style="background:${col(x.comp)}">${dpIco(x.dep)}</span><span><b>${esc(x.loc)}</b></span></div>`}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div>
     ${x.res?`<div class="dph res">${esc(x.res)}<small>Final</small></div>`:`<div class="dph">${x.h?esc(x.h):'--:--'}<small>${x.h?'hora':'pendiente'}</small></div>`}</div>`;};
-  const fila=(x,conComp)=>isBna()?filaB(x):`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${dpIco(x.dep)} ${esc(x.loc)} – ${esc(x.vis)}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
+  const fila=(x,conComp)=>isBna()?filaB(x):`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${dpIco(x.dep)} ${esc(x.loc)}${x.vis?' – '+esc(x.vis):''}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
     ${conComp?`<div class="s">${esc(x.comp||'')}</div>`:''}<div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':' · Hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>
     ${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">🔗 Más información / clasificación</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div></div>`;
@@ -4501,7 +4501,7 @@ function dpAdmin(){const el=document.getElementById('dpAdm'),x=DPED||{dep:DPDEP|
    <div class="row" style="margin-top:8px"><button class="btn pri" id="dpS" style="flex:1">💾 ${DPED?'Guardar cambios':'Publicar partido'}</button>${DPED?'<button class="btn" id="dpX">🗑️ Borrar</button><button class="btn" id="dpN">✖️</button>':''}</div><div class="note" id="dpMsg"></div>`;
   const v=id=>document.getElementById(id).value.trim(),msg=t=>document.getElementById('dpMsg').textContent=t;
   document.getElementById('dpS').onclick=async()=>{const p={id:DPED?DPED.id:'p'+Date.now().toString(36),dep:v('dpD'),comp:v('dpC'),loc:v('dpL'),vis:v('dpV'),f:v('dpF'),h:v('dpH'),lugar:v('dpLu'),url:v('dpU'),res:v('dpR'),gen:v('dpG')};if(DPED&&DPED.o!=null)p.o=DPED.o;
-    if(!p.comp||!p.loc||!p.vis||!p.f){msg('❌ Rellena competición, equipos y día.');return;}if(p.url&&!urlOk(p.url)){msg('❌ El enlace tiene que empezar por https://');return;}
+    if(!p.comp||!p.loc||(!p.vis&&p.dep!=='atletismo')||!p.f){msg('❌ Rellena competición, equipos y día.');return;}if(p.url&&!urlOk(p.url)){msg('❌ El enlace tiene que empezar por https://');return;}
     msg('💾 Guardando…');try{await jsEdit(DP_PATH,DP_DEF,G=>{G.partidos=(G.partidos||[]).filter(x=>x.id!==p.id&&x.f>=ymd(new Date(Date.now()-60*864e5)));G.partidos.push(p);},'Deporte: '+p.loc+' - '+p.vis);
       DPED=null;msg('✅ Publicado.');dpRender();}catch(e){msg('❌ '+e.message);}};
   if(DPED){document.getElementById('dpN').onclick=()=>{DPED=null;dpAdmin();};
@@ -4867,7 +4867,7 @@ function bnHome(){const H=document.getElementById('bnaHome');if(!H||!isBna())ret
   if(ref){const l=lvl(ref.v);now+=`<div onclick="showTab('caudal')">${bnTile('caudal',22,40)}<div><b>Río Arga en ${ref.where}</b><small>${fmtN(ref.v,1)} m³/s ahora</small></div><span class="bdg ${l[0]}">${l[1]}</span></div>`;}
   if(BNDP){const hoy=hoyYmd(),P=(BNDP.partidos||[]).filter(x=>(x.f>hoy||(x.f===hoy&&(x.h||'23:59')>new Date().toTimeString().slice(0,5)))&&!x.res&&!/descanso/i.test(x.loc+' '+x.vis)).sort((a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99')));
     const top=P.filter(x=>x.dep!=='pelota'&&(x.o==null?50:+x.o)<=3)[0]||P[0];
-    if(top)now+=`<div onclick="showTab('deporte')">${bnTile('deporte',22,40)}<div><b>${esc(top.loc)} – ${esc(top.vis)}</b><small>${esc(top.comp||'')} · ${fLarga(top.f)}${top.h?' · '+esc(top.h)+' h':''}</small></div><span class="bdg az">Deporte</span></div>`;}
+    if(top)now+=`<div onclick="showTab('deporte')">${bnTile('deporte',22,40)}<div><b>${esc(top.loc)}${top.vis?' – '+esc(top.vis):''}</b><small>${esc(top.comp||'')} · ${fLarga(top.f)}${top.h?' · '+esc(top.h)+' h':''}</small></div><span class="bdg az">Deporte</span></div>`;}
   const hoy=hoyYmd(),ev=lsGet('agendaMia',[]).filter(x=>x.f===hoy).sort((a,b)=>(a.h||'99').localeCompare(b.h||'99'));
   if(ev.length)now+=`<div onclick="bnDiGo('cal')">${bnTile('cultura',22,40)}<div><b>Hoy en tu calendario</b><small>${ev.slice(0,3).map(x=>(x.h?esc(x.h)+' ':'')+esc(x.t)).join(' · ')}</small></div><span class="bdg ok">${ev.length}</span></div>`;
   const A=bnAcc();
@@ -5174,11 +5174,11 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
 <script src="servicios-ui.js?v=fdf9c60f"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
-<script src="novedades.js?v=b9e8ca0b"></script>
+<script src="novedades.js?v=793e93c2"></script>
 <script src="efemerides.js?v=b4dea96e"></script>
 <script src="rutas-ui.js?v=fa6b6cb9"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=90396f52"></script>
+<script src="mejoras.js?v=91570540"></script>
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=4b46bdd9"></script>
 <script src="claves.js?v=223e9a46"></script>
@@ -5288,7 +5288,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="batidas.js?v=219b7db4"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
-<script src="menu-cristal.js?v=6d79b746"></script>
+<script src="menu-cristal.js?v=12d0f578"></script>
 <script src="estilo-cristal.js?v=bcf6b8bd"></script>
 <script src="agenda-cultural.js?v=d39be194"></script>
 <script src="comunicado.js?v=8ca910ed"></script>
