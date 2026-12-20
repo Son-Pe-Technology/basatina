@@ -205,9 +205,19 @@ function pinta(){
 function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;}
 function cierra(){root.querySelectorAll('.mcP.open').forEach(p=>p.classList.remove('open'));}
 let ULT=null;
+/* 20 dic. 2026: al entrar desde el botón de un deporte (p. ej. «Fútbol») solo sale ese deporte: sin el
+   desplegable «Deporte» ni el texto general, y con su nombre de título. Desde «Todos los partidos» o desde
+   cualquier otro sitio (Inicio, Novedades…) se ve todo como siempre. */
+let DP_DESDE_MENU=false;
+function dpSolo(v){const s=document.getElementById('t-deporte');if(!s)return;const c=document.getElementById('dpDep'),k=c&&c.closest('.card'),b=k&&k.querySelector(':scope>b'),n=k&&k.querySelector(':scope>.note');if(n)n.classList.add('dpIntro');
+  if(b&&!b.dataset.orig)b.dataset.orig=b.textContent;
+  const d=v&&(typeof DP_DEPS!=='undefined'?DP_DEPS.find(x=>x[0]===v):null);
+  s.classList.toggle('dpSolo',!!d);if(b)b.textContent=d?d[2]+' '+d[1]:b.dataset.orig;}
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(t==='deporte'&&!DP_DESDE_MENU)dpSolo('');return _st.apply(this,arguments);};}
+(()=>{const st=document.createElement('style');st.textContent='#t-deporte.dpSolo .ecDpDep,#t-deporte.dpSolo #dpDep,#t-deporte.dpSolo .dpIntro{display:none!important}';document.head.appendChild(st);})();
 function ir(t){
   if(t.startsWith('dep:')){const v=t.slice(4);try{DPDEP=v;DPCOMP='';}catch(e){}
-    showTab('deporte');try{menu(false);}catch(e){}
+    DP_DESDE_MENU=true;showTab('deporte');DP_DESDE_MENU=false;dpSolo(v);try{menu(false);}catch(e){}
     setTimeout(()=>{try{if(typeof dpRender==='function')dpRender();}catch(e){}},120);return;}
   showTab(t);try{menu(false);}catch(e){}}
 root.addEventListener('click',e=>{const x=e.target.closest('button');if(!x||!root.contains(x))return;

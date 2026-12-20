@@ -1,5 +1,5 @@
 {
- "version": 1080,
+ "version": 1081,
  "apk": 46,
  "files": {
   "abiertos.js": "b12f56430cfbe1edaa5d7f9f0e96df972c6ff4a4",
@@ -55,7 +55,7 @@
   "en-furgo.js": "f8318cde7406ded2c77c938ac15d415875da5390",
   "energia.js": "61d251439f213d3c82567e129d5c3fac58547f79",
   "especies.js": "b8e4a9ab402ae8a5bcfa2b5fe974dc9cfd0cbe61",
-  "estilo-cristal.js": "bcf6b8bdaa1eef1f7cd904117f2a37b9d6d13dee",
+  "estilo-cristal.js": "b7524b707a09686968d095c3537dd2ad4be68afb",
   "eu.js": "8e229a636cb951e1bd9586b969d6e0270e38e9a6",
   "filas-botones.js": "ef77c16c3d44fd2d137ae5d4ce27ab03fb422dd3",
   "filtros-chips.js": "e9124b1257314ebc5ad1923645fcb3c868bce1ce",
@@ -296,7 +296,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "f5b4d76e8cf9f0f585bcdea6b56fde40f2872ba6",
-  "index.html": "f04410726c295dbf288d1ceb9c40e972d9c82d97",
+  "index.html": "f2e30379010ac36354f274cdb46d8e0b8b679abb",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
@@ -327,7 +327,7 @@
   "mejoras-sonia.js": "2c7a18641e4dbc80d832efa62854929c5732f5c0",
   "mejoras.js": "9157054042431bc780262a5b70ffaa5e16d2c617",
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
-  "menu-cristal.js": "12d0f578c39d4f136b6950a3d95a229f27c4cc57",
+  "menu-cristal.js": "6d1c7970a724a2ad6bdaca879e63bc924ffb8f13",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "e70b24a30d748cce6ef8c10a5b4b01c58f3b7571",
   "menu6.js": "715bb0c2b44b236b0b56367017913a2cffc611e0",

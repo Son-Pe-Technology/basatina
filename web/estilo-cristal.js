@@ -123,7 +123,7 @@ function deporte(){const hm=window.bnHmFiltro;if(typeof hm!=='function')return;
   if(!d.querySelector('button'))return;   // aún sin pintar
   const box=document.createElement('div');box.className='ecDp';d.before(box);
   const f1=hm(d,'Deporte'),f2=hm(g,'Equipos'),f3=hm(c,'Categoría');
-  [f1,f2,f3].forEach(f=>{if(f)box.appendChild(f);});if(f3)f3.classList.add('ecAncho');}
+  if(f1)f1.classList.add('ecDpDep');[f1,f2,f3].forEach(f=>{if(f)box.appendChild(f);});if(f3)f3.classList.add('ecAncho');}
 
 /* ---------- Agenda cultural: el tipo (Conciertos, Teatro…) en un desplegable ---------- */
 function agenda(){const hm=window.bnHmFiltro,c=$('agCat');if(typeof hm!=='function'||!c||c.dataset.bnHm||c.querySelectorAll('button').length<5)return;hm(c,'Tipo');}
