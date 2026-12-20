@@ -1,6 +1,20 @@
 {
-"t": "2026-12-20T08:50Z",
+"t": "2026-12-20T09:20Z",
 "items": [
+{
+"t": "Fallece una mujer de 82 años en un incendio en una vivienda en Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-fallece-mujer-82-anos-incendio-vivienda-pamplona-20261220101828.html",
+"f": "Europa Press",
+"d": "2026-12-20T09:18Z",
+"c": "Sucesos"
+},
+{
+"t": "Una mujer de 82 años fallecida y 10 trasladados al hospital tras un incendio en una vivienda en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/fallece-mujer-82-anos-incendio-vivienda-pamplona-846571-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T09:14Z",
+"c": "Sucesos"
+},
 {
 "t": "'La bola negra' triunfa en los Premios Forqué",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/bola-negra-triunfa-premios-forque-846570-104.html",
@@ -20,13 +34,6 @@
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/20/inteligencia-artificial-trampantojo-evidente.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T07:47Z",
-"c": "Navarra"
-},
-{
-"t": "CUME: 331 familias navarras reciben la ayuda para reducir la jornada laboral y atender a sus hijos enfermos",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/20/cume-331-familias-navarras-reciben-ayuda-reducir-jornada-laboral-atender-hijos-enfermos-842667-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T04:00Z",
 "c": "Navarra"
 },
 {
@@ -58,7 +65,7 @@
 "c": "Navarra"
 },
 {
-"t": "El tiempo empeora desde este domingo en Navarra: aviso por lluvia, viento y nieve en el norte",
+"t": "La nieve sorprende a Ochagavía en una jornada de avisos por el mal tiempo en Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/20/empeora-domingo-navarra-aviso-lluvia-viento-nieve-norte-846542-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T04:00Z",
@@ -224,13 +231,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T17:18Z",
 "c": "Navarra"
-},
-{
-"t": "Detenidos dos jóvenes en Pamplona, uno de ellos menor, por un delito de robo con fuerza en un establecimiento",
-"u": "https://www.europapress.es/navarra/noticia-detenidos-dos-jovenes-pamplona-ellos-menor-delito-robo-fuerza-establecimiento-20261219180923.html",
-"f": "Europa Press",
-"d": "2026-12-19T17:09Z",
-"c": "Sucesos"
 },
 {
 "t": "Una concentración en Pamplona reivindica la oficialidad del euskera en toda Navarra",
