@@ -21,7 +21,9 @@ const st=document.createElement('style');st.textContent=`
 /* los cinco ríos siempre en una sola fila (el Ebro ya no baja a la fila de abajo) */
 .seg.msRios{flex-wrap:nowrap!important}.seg.msRios>.btn{flex:1 1 0!important;min-width:0!important;padding-left:3px!important;padding-right:3px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #drawer button[data-t="mercados"],#drawer button[data-t="curiosas"],#drawer button[data-t="comarcas"],
-#drawer button[data-t="padel"],#drawer button[data-t="rural"]{display:none!important}`;
+#drawer button[data-t="padel"],#drawer button[data-t="rural"]{display:none!important}
+/* 20 dic. 2026 (Sonia): Localidades y Comarcas y valles se eligen en el menú; las pestañas siguen ahí, escondidas, porque el código las usa */
+html body #t-pueblos #pbTabs#pbTabs#pbTabs#pbTabs#pbTabs{display:none!important}`;
 document.head.appendChild(st);
 
 /* ---------- traducciones de los textos nuevos ---------- */
@@ -56,7 +58,9 @@ const _st=showTab;
 showTab=function(t){
   if(t==='mercados'){_st('super');setTimeout(()=>msSuVista('semana'),80);return;}
   if(t==='curiosas'){_st('noticias');setTimeout(()=>{const c=$('msCur');if(c){c.classList.add('abierto');if(window.cuRender)cuRender(true);c.scrollIntoView({behavior:'smooth',block:'start'});}},120);return;}
-  if(t==='comarcas'){_st('pueblos');setTimeout(()=>{const b=document.querySelector('#pbTabs button[data-v="c"]');if(b)b.click();},60);return;}
+  if(t==='comarcas'){_st('pueblos');const b=document.querySelector('#pbTabs button[data-v="c"]');if(b)b.click();return;}
+  // 20 dic. 2026 (Sonia): sin las dos pestañas a la vista, Localidades se abre siempre en su lista (aunque antes se viera Comarcas)
+  if(t==='pueblos'){const b=document.querySelector('#pbTabs button.on[data-v="c"]'),l=document.querySelector('#pbTabs button[data-v="l"]');if(b&&l)l.click();}
   _st.apply(this,arguments);
   if(t==='noticias'){const c=$('msCur');if(c&&c.classList.contains('abierto')&&window.cuRender)setTimeout(()=>cuRender(true),40);}
   if(t==='emb')setTimeout(msEmb,60);};
@@ -112,7 +116,7 @@ esconde('mercados');
 renombra('noticias','Noticias BasatiNA','📰');esconde('curiosas');
 
 /* ---------- 4. Localidades y Comarcas ---------- */
-renombra('pueblos','Localidades y Comarcas','🗺️');esconde('comarcas');
+renombra('pueblos','Localidades','🏘️');esconde('comarcas');
 
 /* ---------- 5. Pádel y deporte rural, desde Deporte navarro ---------- */
 esconde('padel');esconde('rural');
