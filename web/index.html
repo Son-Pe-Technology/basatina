@@ -1122,7 +1122,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="plegables.js?v=b6359312"></script>
 <script>
 /* ---------- pestañas ---------- */
-const TITLES={buzon:'💬 Buzón de sugerencias',creditos:'📚 Fuentes y créditos',diario:'📖 Mi diario de salidas',sitios:'🔒 Mis sitios secretos',semana:'📊 La semana en Navarra',ident:'📸 Identificar plantas o aves',arboles:'🌳 Árboles y plantas singulares',editor:'✏️ Editar contenidos',gas:'⛽ Gasolineras y precios',puertos:'🏔️ Puertos de montaña',radar:'🌧️ Radar de lluvia',emb:'💧 Embalses de Navarra',cerca:'📍 Qué hay cerca de mí',agenda:'🎉 Agenda de fiestas',incid:'🚧 Incidencias en carreteras',natfau:'🦌 Fauna',natveg:'🌳 Vegetación',natarb:'🌲 Árboles por zonas',camaras:'📷 Cámaras en directo',energia:'⚡ Energía actual',pueblos:'🏘️ Localidades de Navarra',sismo:'🌍 Actividad sísmica y fallas',monte:'🥾 Escapadas',natura:'🍄 Recolección',caza:'🏹 Caza en Navarra',pesca:'🎣 Pesca en Navarra',ajustes:'⚙️ Ajustes y avisos',about:'ℹ️ Acerca de',tiempo:'🌦️ El tiempo',mtiempo:'🏠 Inicio · Navarra',clima:'📈 Histórico del clima',libre:'🎚️ Mapa de riadas',mapa:'🗺️ Mapa del Arga (ahora)',juego:'🎮 Esquema (juego)',ciencia:'🔬 Modo científico',hist:'📜 Datos históricos',prev:'🔮 Previsión de los próximos 3 días',sim:'▶️ Simulador de los próximos días',saih:'📡 Conexión SAIH Ebro',caudal:'📊 Caudal de los ríos'};
+const TITLES={buzon:'💬 Buzón de sugerencias',creditos:'📚 Fuentes y créditos',diario:'📖 Mi diario de salidas',sitios:'🔒 Mis sitios secretos',semana:'📊 La semana en Navarra',ident:'📸 Identificar plantas o aves',arboles:'🌳 Árboles y plantas singulares',editor:'✏️ Editar contenidos',gas:'⛽ Gasolineras y precios',puertos:'🏔️ Puertos de montaña',radar:'🌧️ Radar de lluvia',emb:'💧 Embalses de Navarra',cerca:'📍 Qué hay cerca de mí',agenda:'🎉 Agenda de fiestas',incid:'🚧 Incidencias en carreteras',natfau:'🦌 Fauna',natveg:'🌳 Vegetación',natarb:'🌲 Árboles por zonas',camaras:'📷 Cámaras en directo',energia:'⚡ Energía actual',pueblos:'🏘️ Localidades de Navarra',sismo:'🌍 Actividad sísmica y fallas',monte:'🥾 Escapadas',natura:'🍄 Recolección',caza:'🏹 Caza en Navarra',pesca:'🎣 Pesca en Navarra',ajustes:'⚙️ Ajustes y avisos',about:'ℹ️ Acerca de',tiempo:'🌦️ El tiempo',mtiempo:'🏠 Inicio · Navarra',clima:'📈 Histórico del clima',libre:'🎚️ Mapa de riadas',mapa:'🗺️ Mapa del Arga (ahora)',juego:'🎮 Esquema (juego)',ciencia:'🔬 Modo científico',hist:'📜 Datos históricos',prev:'🔮 Previsión de los próximos 3 días',sim:'▶️ Simulador de los próximos días',saih:'📡 Conexión SAIH Ebro',caudal:'📊 Ríos'};
 function menu(open){document.getElementById('drawer').classList.toggle('on',open);document.getElementById('drawerBg').classList.toggle('on',open);}
 function showTab(t){const sec=(t==='sim'||t==='libre')?'mapa':t;setMapMode(t);document.querySelectorAll('#drawer button[data-t]').forEach(x=>x.classList.toggle('on',x.dataset.t===t));
   document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='t-'+sec));document.getElementById('secTitle').textContent=TITLES[t]||'';
@@ -5235,7 +5235,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="superadmin.js?v=34a9857f"></script>
 <script src="perfil-foto.js?v=71e8c3d6"></script>
 <script src="fotos-propias.js?v=90281991"></script>
-<script src="cabeceras-fotos.js?v=da533151"></script>
+<script src="cabeceras-fotos.js?v=50f617d8"></script>
 <script src="atras.js?v=754b7d59"></script>
 <script src="cierre.js?v=88ceb10f"></script>
 <script src="ajustes-plegable.js?v=f28194ff"></script>
@@ -5286,7 +5286,8 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="batidas.js?v=1791f769"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
-<script src="menu-cristal.js?v=248b9a0f"></script>
-<script src="estilo-cristal.js?v=cf02c951"></script>
+<script src="menu-cristal.js?v=fd0d47ac"></script>
+<script src="estilo-cristal.js?v=1299233d"></script>
+<script src="tiempo-cuadros.js?v=485bdaa0"></script>
 </body>
 </html>
