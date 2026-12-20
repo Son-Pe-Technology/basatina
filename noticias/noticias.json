@@ -1,6 +1,13 @@
 {
-"t": "2026-12-20T09:50Z",
+"t": "2026-12-20T10:20Z",
 "items": [
+{
+"t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-incendio-fallecido-mujer-pamplona.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T09:59Z",
+"c": "Sucesos"
+},
 {
 "t": "Eneko Páez Oreja lleva el sonido de la nyckelharpa a “su” auditorio en Barañáin",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/eneko-paez-oreja-lleva-sonido-nyckelharpa-auditorio-baranain-846527-104.html",
@@ -366,13 +373,6 @@
 "c": "Cultura"
 },
 {
-"t": "Seguridad vial en Barañáin: responsabilidad y compromiso",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/19/seguridad-vial-baranain-responsabilidad-compromiso.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T07:52Z",
-"c": "Navarra"
-},
-{
 "t": "Éxito de la nueva ruta Pamplona-Sevilla, con una media de 175 pasajeros en cada vuelo en su primer mes",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/exito-nueva-ruta-pamplona-sevilla-media-175-pasajeros-vuelo-primer-mes-846077-15.html",
 "f": "Diario de Navarra",
@@ -588,20 +588,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-18T10:21Z",
 "c": "Economía"
-},
-{
-"t": "Detenido un matrimonio por el robo de más de 1,6 millones en dos salones de juego de Navarra",
-"u": "https://cadenaser.com/navarra/2026/12/18/detenido-un-matrimonio-por-el-robo-de-mas-de-16-millones-en-dos-salones-de-juego-de-navarra-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-18T10:13Z",
-"c": "Sucesos"
-},
-{
-"t": "Los últimos ejemplares del calendario municipal de 2027 se repartirán el lunes a las 10 de la mañana en Descalzos, 72",
-"u": "https://www.pamplona.es/actualidad/noticias/los-ultimos-ejemplares-del-calendario-municipal-de-2027-se-repartiran-el-lunes",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-18T09:52Z",
-"c": "Navarra"
 }
 ]
 }
