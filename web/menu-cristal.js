@@ -21,18 +21,18 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 /* ---------- los 12 grupos: [nombre, foto, autor de la foto, apartados] ---------- */
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
- ['Noticias','foto-menu-hoy.webp','Sonia',['noticias','titulares']],
- ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','nieve','astro','energia','clima','caudal','emb','prev','sismo']],
- ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas']],
- ['Naturaleza y salidas','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas','arte']],
- ['Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo']],
- ['Moverse','foto-moverse-tren.webp','Pedrito',['gps','incid','radares','camaras','vias3','gas','transp','bus']],
- ['Vivir en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas']],
- ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos']],
- ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP],
+ ['Noticias','foto-menu-hoy.webp','Sonia',['noticias','titulares'],'foto-full-noticias.webp','Foto libre'],
+ ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','nieve','astro','energia','clima','caudal','emb','prev','sismo'],'foto-full-clima.webp','Pedrito'],
+ ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas'],'foto-full-pueblos.webp','Sonia U.P.'],
+ ['Naturaleza y salidas','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas','arte'],'foto-full-ident.webp','Sonia U.P.'],
+ ['Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo'],'foto-full-monte.webp','Sonia U.P.'],
+ ['Moverse','foto-moverse-tren.webp','Pedrito',['gps','incid','radares','camaras','vias3','gas','transp','bus'],'foto-full-vias3.webp','Sonia U.P.'],
+ ['Vivir en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-full-vivienda.webp','Pedrito'],
+ ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos'],'foto-full-cultura.webp','Sonia U.P.'],
+ ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-full-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
  ['Historia','foto-patrimonio-roncesvalles.webp','Pedrito',['reyno','voces','antes']],
- ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar']]];
+ ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar'],'foto-full-buzon.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
  tiempo:['El tiempo','Ahora y pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Cielo y Luna','Sol, Luna y estrellas'],
@@ -93,7 +93,7 @@ html body #mcRoot button.mcB:active,html body #mcRoot button.mcI:active{backgrou
 html body #drawer #mcRoot .mcP{display:none!important;position:absolute!important;inset:0!important;margin:0!important;padding:0!important;border:0!important;background:none!important;z-index:3;flex-direction:column}
 html body #drawer #mcRoot .mcP.open{display:flex!important}
 #mcRoot .mcPF{position:absolute;inset:0;background:#2a3a30 center/cover no-repeat}   /* 20 dic. 2026 (Pedro): la foto del grupo, de fondo en todo el panel */
-#mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 0px,rgba(0,0,0,.42) 200px,rgba(0,0,0,.42) 100%)}
+#mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 0px,rgba(0,0,0,.32) 200px,rgba(0,0,0,.32) 100%)}
 #mcRoot .mcPN{position:absolute;left:16px;right:70px;top:62px;z-index:1;margin:0;font-weight:900;font-size:36px;line-height:1;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #mcRoot .mcPC{text-transform:none;letter-spacing:0;position:absolute;left:16px;top:104px;z-index:1;font-size:10px;font-style:normal;color:#fff;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 html body #mcRoot button.mcX{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;display:flex!important;align-items:center;justify-content:center;padding:0!important;margin:0!important;
@@ -118,6 +118,14 @@ html body #mcRoot button.mcI.mcFuerte{background:rgba(255,255,255,.26)!important
 
 /* ---------- pintar ---------- */
 const root=document.createElement('div');root.id='mcRoot';dr.appendChild(root);
+/* 20 dic. 2026 (Pedro): las fotos del menú son franjas pequeñas y a toda la pantalla salían borrosas.
+   Cada grupo pone su foto grande (web/fotos-full, la misma que se ve al ampliar la cabecera de la sección).
+   Esas no van en el móvil: se piden a GitHub; hasta que llegan (o sin internet) se ve la pequeña. */
+const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
+const GRANDE={};   // foto grande ya cargada: nombre → dirección
+function grande(g,el,cr){if(!g[4])return;const pon=u=>{el.style.backgroundImage=`url('${u}')`;if(cr)cr.textContent=firma(g[5]);};
+  if(GRANDE[g[4]]){pon(GRANDE[g[4]]);return;}
+  const u=RAW()+'web/fotos-full/'+g[4],i=new Image();i.onload=()=>{GRANDE[g[4]]=u;if(el.isConnected)pon(u);};i.src=u;}
 const fotoDe=g=>{try{const fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[g[0]];if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return[g[1],g[2]];};
 const firma=a=>/^Ilustración/.test(a)?a:'© '+a;
 const btnViejo=t=>{const L=[...dr.querySelectorAll(`button[data-t="${t}"]`)].filter(b=>!b.closest('#mcRoot')&&!b.classList.contains('m6Tab'));
@@ -153,7 +161,9 @@ function pinta(){
    grupos.map((g,i)=>`<button class="mcB${(grupos.length%2&&i===grupos.length-1)?' mcAncho':''}" data-g="${i}"><b>${X(g[0])}</b>${FLECHA}</button>`).join('')+
    `</div></div>`+grupos.filter(g=>Array.isArray(g[3])||g[3]===DEP).map(panel).join('');
   if(ab)abre(ab);}
-function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;}
+function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;
+  const g=grupos.find(x=>x[0]===k),p=root.querySelector(`.mcP[data-mcg="${k}"]`);
+  try{const fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[k];if(g&&p&&!(fp&&fp.f))grande(g,p.querySelector('.mcPF'),p.querySelector('.mcPC'));}catch(e){}}
 function cierra(){root.querySelectorAll('.mcP.open').forEach(p=>p.classList.remove('open'));}
 let ULT=null;
 function ir(t){
