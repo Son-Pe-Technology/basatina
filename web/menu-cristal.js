@@ -94,8 +94,6 @@ html body #drawer #mcRoot .mcP{display:none!important;position:absolute!importan
 html body #drawer #mcRoot .mcP.open{display:flex!important}
 #mcRoot .mcPF{position:absolute;inset:0;background:#2a3a30 center/cover no-repeat}   /* 20 dic. 2026 (Pedro): la foto del grupo, de fondo en todo el panel */
 #mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 0px,rgba(0,0,0,.32) 200px,rgba(0,0,0,.32) 100%)}
-#mcRoot .mcPN{position:absolute;left:16px;right:70px;top:62px;z-index:1;margin:0;font-weight:900;font-size:36px;line-height:1;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.45);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#mcRoot .mcPC{text-transform:none;letter-spacing:0;position:absolute;left:16px;top:104px;z-index:1;font-size:10px;font-style:normal;color:#fff;opacity:.9;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 html body #mcRoot button.mcX{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;display:flex!important;align-items:center;justify-content:center;padding:0!important;margin:0!important;
   border-radius:12px!important;background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.4)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer}
 #mcRoot .mcH{position:absolute;left:0;right:0;top:124px;bottom:0;z-index:2;border-radius:24px 24px 0 0;background:none;   /* 20 dic. 2026 (Pedro): sin fondo, los botones directamente sobre la foto */
@@ -113,6 +111,19 @@ html body #drawer #mcRoot .mcL.dsub{padding:14px 16px 24px!important;width:auto!
 html body #mcRoot button.mcI.mcFuerte{background:rgba(255,255,255,.26)!important}
 #mcRoot .mcSub{margin:14px 0 8px;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#fff;opacity:.85}
 #mcRoot .mcSub:first-child{margin-top:4px}
+
+/* 20 dic. 2026: panel como el menú */
+#mcRoot .mcP>.mcIn{z-index:1}
+#mcRoot .mcPT{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#mcRoot .mcPT .mcT{flex:1;min-width:0;font-size:38px;overflow-wrap:anywhere}
+html body #mcRoot .mcPT button.mcX{position:static!important;flex:none}
+html body #drawer #mcRoot .mcL.dsub{padding:0!important;margin:0!important;width:100%!important;max-width:none!important;overflow:visible!important}
+#mcRoot .mcP .mcPC{position:static;margin:6px 0 18px;font-size:12px;text-transform:none;letter-spacing:0}
+html body #drawer #mcRoot .mcL button.mcI{width:100%!important;max-width:none!important;margin:0!important}
+html body #mcRoot button.mcI{min-height:64px;padding:8px 14px!important;background:rgba(255,255,255,.18)!important}
+#mcRoot .mcI b{font-size:16px!important;font-weight:800;text-transform:uppercase;letter-spacing:.2px;line-height:1.1}
+#mcRoot .mcI small{font-size:12px!important;margin-top:3px}
+#mcRoot .mcL .mcG{gap:10px}
 @media (prefers-reduced-motion:reduce){html body.mcOn #drawer{transition:none!important}}
 `;document.head.appendChild(st);
 
@@ -147,11 +158,13 @@ function lista(g){if(g[3]===DEP)return listaDeporte();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
   return '<div class="mcG">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
 function panel(g){const [f,a]=fotoDe(g);
+  /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
+     la firma de la foto debajo y los botones sobre la foto */
   return `<div class="dgroup mcP" data-mcg="${X(g[0])}" data-m6="${X(g[0])}" role="dialog" aria-label="${X(g[0])}">
     <div class="mcPF" style="background-image:url('${X(f)}')"></div>
-    <h2 class="mcPN">${X(g[0])}</h2>${a?`<em class="mcPC">${X(firma(a))}</em>`:''}
-    <button class="mcX" aria-label="Cerrar">${CRUZ}</button>
-    <div class="mcH"><span class="mcAsa"></span><div class="mcL dsub" data-m6s="${X(g[0])}">${lista(g)}</div></div></div>`;}
+    <div class="mcIn"><div class="mcPT"><h2 class="mcT">${X(g[0])}</h2><button class="mcX" aria-label="Cerrar">${CRUZ}</button></div>
+    <p class="mcS mcPC">${a?X(firma(a)):''}</p>
+    <div class="mcL dsub" data-m6s="${X(g[0])}">${lista(g)}</div></div></div>`;}
 let grupos=GRUPOS;
 function pinta(){
   grupos=GRUPOS.slice();if(esAdmin())grupos.push(['Administrador','foto-menu-desplegable.webp','Pedrito',[]]);
