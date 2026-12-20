@@ -78,12 +78,12 @@ function moFicha(r){$('moF').innerHTML=`<div class="card"><div class="row" style
 svHook('moto',()=>svLoad('ocio.js','OCIO',moRender));
 
 /* ---------- 🚴 NA PEDALEA ---------- */
-svSec('pedalea',`<div class="card"><b>🚴 NA Pedalea</b><div class="note">Rutas en bici por Navarra: BTT señalizadas, carretera, gravel, vías verdes y EuroVelo.</div>
+svSec('pedalea',`<div class="card"><b>🚴 En bici</b><div class="note">Rutas en bici por Navarra: BTT señalizadas, carretera, gravel, vías verdes y EuroVelo.</div>
  <div class="seg amSeg" id="peT"><button class="btn on" data-v="">Todas</button><button class="btn" data-v="btt">🚵 BTT</button><button class="btn" data-v="carretera">🚴 Carretera</button><button class="btn" data-v="gravel">🪨 Gravel</button><button class="btn" data-v="vv">🛤️ Vías verdes</button></div>
  <div class="seg amSeg" id="peD"><button class="btn on" data-v="">Cualquier dificultad</button><button class="btn" data-v="f">Fácil</button><button class="btn" data-v="m">Media</button><button class="btn" data-v="d">Difícil</button></div>
  <input id="peQ" class="town" placeholder="🔎 Buscar ruta o pueblo…" style="width:100%;box-sizing:border-box;margin-top:6px"></div>
  <div id="peF"></div><div id="peL">${cargando}</div>`);
-nuevo('pedalea','Qué hacer','🚴 NA Pedalea','bosque','i-bici','g');
+nuevo('pedalea','Qué hacer','🚴 En bici','bosque','i-bici','g');
 let PET='',PED='',PESEL=null,PEM=null;
 const peDif=s=>{s=N(s);return /muy facil|facil|baja/.test(s)?'f':/media|moderad/.test(s)?'m':/dificil|alta|muy alta/.test(s)?'d':'';};
 const lineKm=R=>R.reduce((t,r)=>t+r.slice(1).reduce((s,p,i)=>s+km(r[i][0],r[i][1],p[0],p[1]),0),0);

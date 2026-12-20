@@ -24,10 +24,10 @@ const GRUPOS=[
  ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
  ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','astro','energia','clima','caudal','emb','sismo'],'foto-full-clima.webp','Pedrito'],
  ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas'],'foto-full-pueblos.webp','Sonia U.P.'],
- ['Naturaleza y salidas','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas','arte'],'foto-full-ident.webp','Sonia U.P.'],
- ['Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo'],'foto-full-monte.webp','Sonia U.P.'],
- ['Moverse','foto-moverse-tren.webp','Pedrito',['gps','incid','radares','camaras','vias3','gas','transp','bus'],'foto-full-vias3.webp','Sonia U.P.'],
- ['Vivir en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-full-vivienda.webp','Pedrito'],
+ ['Naturaleza','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas'],'foto-full-ident.webp','Sonia U.P.'],
+ ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-full-monte.webp','Sonia U.P.'],
+ ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-full-vias3.webp','Sonia U.P.'],
+ ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-full-vivienda.webp','Pedrito'],
  ['Ocio','foto-menu-ocio.webp','Pedrito',['cultura','cines','juegos'],'foto-full-cultura.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-full-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
@@ -41,7 +41,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Comarcas, valles y merindades'],
  biodiversidad:['Flora y fauna','Especies y temporada'],ident:['Identificar','Plantas y aves con una foto'],enp:['Espacios protegidos'],
  medic:['Plantas medicinales'],setas:['Índice setero','Cómo viene la temporada'],arte:['Cultura y arte','Iglesias, castillos, dólmenes y museos'],
- monte:['A pie','Rutas de monte'],camino:['Camino de Santiago'],pedalea:['En bici'],moto:['En moto'],picnic:['De picnic'],furgo:['En furgo'],
+ monte:['A pie'],camino:['Camino de Santiago'],pedalea:['En bici'],moto:['En moto'],picnic:['De picnic'],furgo:['En furgo'],
  gps:['GPS','La carretera más rápida'],incid:['Carreteras','Incidencias, obras y cortes'],radares:['Radares','Fijos y de tramo'],camaras:['Cámaras','En directo'],
  vias3:['Tiempo en carretera'],gas:['Gasolineras','Precios de hoy'],transp:['Recarga eléctrica'],bus:['Transporte público','Villavesas, autobuses y tren'],
  comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Supermercados y mercadillos'],temporada:['Productos de temporada'],
@@ -56,9 +56,9 @@ const DEP_PARTIDOS=[['futbol','Fútbol'],['sala','Fútbol sala'],['balonc','Balo
 let DEP_CON=null;   // deportes que tienen partidos (se mira en deporte/partidos.json)
 
 /* textos nuevos en los otros idiomas (eu.js traduce por el texto exacto) */
-try{const I=window.I18N;if(I){Object.assign(I.eu||(I.eu={}),{'Toca una sección':'Ukitu atal bat','Todos los partidos':'Partida guztiak','Deportes':'Kirolak','Cerrar':'Itxi'});
-  Object.assign(I.en||(I.en={}),{'Toca una sección':'Tap a section','Todos los partidos':'All matches','Deportes':'Sports','Cerrar':'Close'});
-  Object.assign(I.fr||(I.fr={}),{'Toca una sección':'Touchez une section','Todos los partidos':'Tous les matchs','Deportes':'Sports','Cerrar':'Fermer'});}}catch(e){}
+try{const I=window.I18N;if(I){Object.assign(I.eu||(I.eu={}),{'Naturaleza':'Natura','Rutas y Escapadas':'Ibilbideak eta ihesaldiak','Movilidad':'Mugikortasuna','Día a día en Navarra':'Egunez egun Nafarroan','Toca una sección':'Ukitu atal bat','Todos los partidos':'Partida guztiak','Deportes':'Kirolak','Cerrar':'Itxi'});
+  Object.assign(I.en||(I.en={}),{'Naturaleza':'Nature','Rutas y Escapadas':'Routes and getaways','Movilidad':'Getting around','Día a día en Navarra':'Everyday life in Navarre','Toca una sección':'Tap a section','Todos los partidos':'All matches','Deportes':'Sports','Cerrar':'Close'});
+  Object.assign(I.fr||(I.fr={}),{'Naturaleza':'Nature','Rutas y Escapadas':'Itinéraires et escapades','Movilidad':'Mobilité','Día a día en Navarra':'Au quotidien en Navarre','Toca una sección':'Touchez une section','Todos los partidos':'Tous les matchs','Deportes':'Sports','Cerrar':'Fermer'});}}catch(e){}
 
 /* ---------- estilos ---------- */
 const FLECHA='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
@@ -138,6 +138,16 @@ html body #mcRoot .mcIn{padding-bottom:calc(var(--mcNav,70px) + 24px)!important}
 html body #mcRoot .mcCr{bottom:calc(var(--mcNav,70px) + 8px)!important;z-index:2;text-transform:none}
 html body #mcRoot .mcP .mcCr{z-index:2}
 html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
+/* 20 dic. 2026 (Pedro): Movilidad con la foto de la carretera en movimiento (acercamiento lento, niebla y lluvia) */
+#mcRoot .mcP[data-mcg="Movilidad"] .mcPF{animation:mcZoom 22s ease-in-out infinite alternate;transform-origin:50% 60%}
+#mcRoot .mcP[data-mcg="Movilidad"] .mcPF:before{content:"";position:absolute;inset:-50% 0 0 0;z-index:1;pointer-events:none;opacity:.35;
+  background:repeating-linear-gradient(105deg,transparent 0 22px,rgba(255,255,255,.55) 22px 23px,transparent 23px 47px);background-size:100% 160px;animation:mcLluvia .9s linear infinite}
+#mcRoot .mcP[data-mcg="Movilidad"]:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 30% 70%,rgba(255,255,255,.18),transparent 60%),radial-gradient(ellipse at 80% 40%,rgba(255,255,255,.12),transparent 55%);animation:mcNiebla 14s ease-in-out infinite alternate}
+@keyframes mcZoom{from{transform:scale(1)}to{transform:scale(1.12) translateY(-2%)}}
+@keyframes mcLluvia{from{transform:translateY(0)}to{transform:translateY(160px)}}
+@keyframes mcNiebla{from{transform:translateX(-6%)}to{transform:translateX(6%)}}
+@media (prefers-reduced-motion:reduce){#mcRoot .mcP[data-mcg="Movilidad"] .mcPF,#mcRoot .mcP[data-mcg="Movilidad"] .mcPF:before,#mcRoot .mcP[data-mcg="Movilidad"]:before{animation:none}}
 @media (prefers-reduced-motion:reduce){html body.mcOn #drawer{transition:none!important}}
 `;document.head.appendChild(st);
 
@@ -151,7 +161,9 @@ const GRANDE={};   // foto grande ya cargada: nombre → dirección
 function grande(g,el,cr){if(!g[4])return;const pon=u=>{el.style.backgroundImage=`url('${u}')`;if(cr)cr.textContent=firma(g[5]);};
   if(GRANDE[g[4]]){pon(GRANDE[g[4]]);return;}
   const u=RAW()+'web/fotos-full/'+g[4],i=new Image();i.onload=()=>{GRANDE[g[4]]=u;if(el.isConnected)pon(u);};i.src=u;}
-const fotoDe=g=>{try{const fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[g[0]];if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return[g[1],g[2]];};
+/* 20 dic. 2026: grupos con nombre nuevo; las fotos puestas desde Administrador siguen con el nombre de antes */
+const ANTES={'Naturaleza':'Naturaleza y salidas','Rutas y Escapadas':'Escapadas','Movilidad':'Moverse','Día a día en Navarra':'Vivir en Navarra'};
+const fotoDe=g=>{try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[g[0]]||M[ANTES[g[0]]]);if(fp&&fp.f)return[fp.f,fp.a||'Foto libre'];}catch(e){}return[g[1],g[2]];};
 const firma=a=>/^Ilustración/.test(a)?a:'© '+a;
 const btnViejo=t=>{const L=[...dr.querySelectorAll(`button[data-t="${t}"]`)].filter(b=>!b.closest('#mcRoot')&&!b.classList.contains('m6Tab'));
   return L.find(b=>b.closest('.dsub[data-m6s]'))||L[0]||null;};
@@ -191,7 +203,7 @@ function pinta(){
   if(ab)abre(ab);}
 function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;
   const g=grupos.find(x=>x[0]===k),p=root.querySelector(`.mcP[data-mcg="${k}"]`);
-  try{const fp=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu&&FOTOS_PROPIAS.menu[k];if(g&&p&&!(fp&&fp.f))grande(g,p.querySelector('.mcPF'),p.querySelector('.mcPC'));}catch(e){}}
+  try{const M=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.menu;const fp=M&&(M[k]||M[ANTES[k]]);if(g&&p&&!(fp&&fp.f))grande(g,p.querySelector('.mcPF'),p.querySelector('.mcPC'));}catch(e){}}
 function cierra(){root.querySelectorAll('.mcP.open').forEach(p=>p.classList.remove('open'));}
 let ULT=null;
 function ir(t){
