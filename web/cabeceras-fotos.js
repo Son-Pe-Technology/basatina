@@ -54,7 +54,7 @@ const CF={
  peques:['foto-cab2-peques.webp','rayuela pintada en el suelo',S,PR,''],   // 5 dic. 2026 (foto de Sonia; antes, parque infantil de noche)
  // 28 nov. 2026 (Pedro): Localidades y Comarcas, foto de Txus
  mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta',S,PR,''],   // 3 dic. 2026: la foto es de Sonia
- pueblos:['foto-cab2-pueblos.webp','casas y tejados de un pueblo del Pirineo',S,PR,''],   // 3 dic. 2026 (Pedro): que se vean las casas · 9 dic. 2026: la foto es de Sonia, no de Pedrito
+ pueblos:['foto-cab2-localidades.webp','calle con balcones floridos',P,PR,''],   // 20 dic. 2026 (Sonia): foto-subcarpeta-localidades.jpg de Drive. Antes: 3 dic. 2026 (Pedro): que se vean las casas · 9 dic. 2026: la foto es de Sonia, no de Pedrito
  // 28 nov. 2026: Historia de un Reyno
  reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,''],
  // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero y Vivienda
@@ -89,6 +89,8 @@ const CF_SUB={mascotas:'Los de cuatro patas también son de casa'};   // subtít
 const CFK=t=>(t==='pueblos'&&document.querySelector('#pbTabs button.on[data-v="c"]'))?'comarcas':t;
 function cab(t){const el=$('pvSec');if(!el)return;const f=CFX(CFK(t));firma(el,f);
   if(CF_SUB[t]){const sm=el.querySelector('.pvsT small');if(sm)sm.textContent=CF_SUB[t];}
+  if(t==='pueblos'||t==='comarcas'){const b=el.querySelector('.pvsT b'),n=CFK(t)==='comarcas'?'Comarcas y valles':'Localidades';if(b&&b.dataset.cfN!==n){b.dataset.cfN=n;b.textContent=n;}}
+  if(f&&el.dataset.ecF){delete el.dataset.ecF;const e=el.querySelector(':scope>.cfFirma.ecF');if(e)e.classList.remove('ecF');}   // 20 dic. 2026: ya no es la foto prestada del grupo (salía la firma de otra persona)
   if(f){el.classList.add('cfFoto');el.style.backgroundImage=`url("${f[0]}")`;try{if(PVSraf){cancelAnimationFrame(PVSraf);PVSraf=0;}}catch(e){}}   // sin animación debajo: ahorra batería
   else if(el.classList.contains('cfFoto')){el.classList.remove('cfFoto');el.style.backgroundImage='';}}
 function cred(t){const f=CFX(CFK(t));if(!f)return;const sec=document.querySelector('section.on')||$('t-'+t);if(!sec)return;
@@ -119,7 +121,7 @@ function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.
   // web/fotos-full/ y se piden a GitHub solo cuando alguien toca la cabecera. Sin internet, se ve la cabecera.
   img.onerror=()=>{img.onerror=null;img.src=m[1];};
   const fx=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];
-  img.src=fx&&fx.full?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/${fx.full}`:CF_FULL.has(t)?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/fotos-full/foto-full-${t}.webp`:m[1];
+  img.src=t==='pueblos'&&!(fx&&fx.f)?'foto-fondo-localidades.webp':fx&&fx.full?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/${fx.full}`:CF_FULL.has(t)?`${typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/'}web/fotos-full/foto-full-${t}.webp`:m[1];
   const cr=document.querySelector('section.on>.cfCred');if(tx)tx.innerHTML=cr?`<div style="font-size:13px;opacity:.85">${cr.innerHTML}</div>`:'';
   box.style.display='flex';}
 function pon(){const el=document.getElementById('pvSec');if(!el||el.dataset.cfZ)return;el.dataset.cfZ=1;

@@ -157,7 +157,7 @@ let COG=null,COZ=null,COM=null,COMAP=null,COPTS=[];
 (function(){const sec=$('t-pueblos'),lv=$('pbListV');if(!sec||!lv)return;
   sec.insertAdjacentHTML('afterbegin',`<div class="seg amSeg" id="pbTabs"><button class="btn on" data-v="l">🔤 Localidades</button><button class="btn" data-v="c">🗺️ Comarcas y valles</button></div><div id="pbComV" style="display:none"></div>`);
   sec.querySelectorAll('#pbTabs button').forEach(b=>b.onclick=()=>{const c=b.dataset.v==='c';sec.querySelectorAll('#pbTabs button').forEach(x=>x.classList.toggle('on',x===b));
-    [...sec.children].forEach(x=>{if(x.id==='pbTabs'||x.id==='pbComV'||/^pv/.test(x.id))return;if(c){x.dataset.amD=x.style.display;x.style.display='none';}else if(x.dataset.amD!==undefined){x.style.display=x.dataset.amD;delete x.dataset.amD;}});
+    [...sec.children].forEach(x=>{if(x.id==='pbTabs'||x.id==='pbComV'||/^pv/.test(x.id)||x.classList.contains('ecFondo'))return;if(c){x.dataset.amD=x.style.display;x.style.display='none';}else if(x.dataset.amD!==undefined){x.style.display=x.dataset.amD;delete x.dataset.amD;}});
     $('pbComV').style.display=c?'':'none';if(c)coInit();});})();
 nuevo('comarcas','Localidades','🗺️ Comarcas, valles y merindades','pueblo','i-mapa','g');
 (function(){const b=document.querySelector('#drawer button[data-t="comarcas"]'),p=document.querySelector('#drawer button[data-t="pueblos"]');if(b&&p)p.after(b);})();

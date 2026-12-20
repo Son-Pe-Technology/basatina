@@ -19,12 +19,15 @@ const dr=$('drawer');if(!dr)return;
 const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- los 12 grupos: [nombre, foto, autor de la foto, apartados] ---------- */
+const SIN_SUB=new Set(['Naturaleza']);   // 20 dic. 2026 (Sonia): sin «Elige un apartado»
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
  ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
- ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','astro','energia','clima','caudal','emb','sismo'],'foto-full-clima.webp','Pedrito'],
- ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas'],'foto-full-pueblos.webp','Sonia U.P.'],
- ['Naturaleza','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas'],'foto-full-ident.webp','Sonia U.P.'],
+ /* 20 dic. 2026 (Sonia): Tiempo y ríos, Localidades y Naturaleza llevan UNA sola foto, ya grande y guardada en el móvil (foto-panel-*.webp):
+    antes salía primero la pequeña y luego otra distinta. Sin 5.º ni 6.º dato no se pide ninguna más. */
+ ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
+ ['Localidades','foto-panel-localidades.webp','Sonia U.P.',['pueblos','comarcas']],
+ ['Naturaleza','foto-panel-naturaleza.webp','Sonia U.P.',['biodiversidad','ident','enp','medic','setas']],
  ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-full-monte.webp','Sonia U.P.'],
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-full-vias3.webp','Sonia U.P.'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-full-vivienda.webp','Pedrito'],
@@ -35,9 +38,9 @@ const GRUPOS=[
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','buzon','refranes','enviar'],'foto-full-buzon.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
- tiempo:['El tiempo','Ahora y pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Cielo y Luna','Sol, Luna y estrellas'],
- energia:['Energía','Sol y viento de hoy'],clima:['Histórico del clima','Cómo fue otros años'],caudal:['Ríos','Caudal de los ríos'],emb:['Embalses'],
- prev:['Previsión de los ríos','Los próximos días'],sismo:['Terremotos','Últimos terremotos y fallas'],
+ tiempo:['El tiempo','Ahora y previsión, pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Astronomía','El cielo y las estrellas'],
+ energia:['Energía','El sol y el viento, hoy'],clima:['Histórico del clima','Cómo fue otros años'],caudal:['Ríos','Caudal y previsión'],emb:['Embalses','Entradas, salidas y niveles'],
+ prev:['Previsión de los ríos','Los próximos días'],sismo:['Actividad sísmica','Terremotos y fallas'],
  pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Comarcas, valles y merindades'],
  biodiversidad:['Flora y fauna','Especies y temporada'],ident:['Identificar','Plantas y aves con una foto'],enp:['Espacios protegidos'],
  medic:['Plantas medicinales'],setas:['Índice setero','Cómo viene la temporada'],arte:['Cultura y arte','Iglesias, castillos, dólmenes y museos'],
@@ -190,7 +193,7 @@ function panel(g){const [f,a]=fotoDe(g);
     <div class="mcPF" style="background-image:url('${X(f)}')"></div>
     <em class="mcCr mcPC">${a?X(firma(a)):''}</em>
     <div class="mcIn"><div class="mcPT"><h2 class="mcT">${X(g[0])}</h2><button class="mcX" aria-label="Cerrar">${CRUZ}</button></div>
-    <p class="mcS">Elige un apartado</p>
+    ${SIN_SUB.has(g[0])?'<p class="mcS" aria-hidden="true"></p>':'<p class="mcS">Elige un apartado</p>'}
     <div class="mcL dsub" data-m6s="${X(g[0])}">${lista(g)}</div></div></div>`;}
 let grupos=GRUPOS;
 function pinta(){

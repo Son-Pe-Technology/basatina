@@ -28,6 +28,9 @@ html body section.ecOn:before{content:"";position:fixed;left:0;right:0;top:0;bot
 html body section.ecOn.ecBlur:before{background:linear-gradient(180deg,rgba(0,0,0,.18) 0,rgba(0,0,0,.42) 240px,rgba(0,0,0,.46) 100%)}
 html body section.ecOn.ecBlur{background:#14261c}
 html body section.ecOn.ecBlur>.ecFondo{position:fixed;inset:-20px;z-index:0;pointer-events:none;background:var(--ecFoto,none) center/cover no-repeat;filter:blur(5px)}
+/* 20 dic. 2026 (Sonia): Comarcas y valles. La foto de Txus, más alejada y arriba, para que se vea el valle; por debajo sigue la misma foto difuminada */
+html body section.ecOn.ecValle:after{content:"";position:fixed;left:0;right:0;top:0;height:66vh;z-index:0;pointer-events:none;background:var(--ecFoto,none) 50% 0/cover no-repeat;
+  -webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 html body section.ecOn>#pvSec.cfFoto{background:none!important;z-index:2}
 html body section.ecOn>#pvSec.cfFoto:before,html body section.ecOn>#pvSec.cfFoto:after{display:none!important}
 html body section.ecOn>#pvSec.cfFoto .pvsT{bottom:22px!important}
@@ -93,18 +96,24 @@ const NITIDA=new Set(['noticias']);   // fotos de cabecera que ya son grandes (n
 const FULL=new Set(["astro", "biodiversidad", "buzon", "camaras", "cerca", "cines", "clima", "comarcas", "cultura", "deporte", "emb", "energia", "gas", "ident", "mascotas", "monte", "nieve", "pedalea", "peques", "prev", "pueblos", "radar", "setas", "sismo", "transp", "vias3", "vivienda"]);   // fotos grandes que hay en web/fotos-full
 const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
 const GRANDE={};
+/* 20 dic. 2026 (Sonia): Localidades y Comarcas y valles, con su foto grande guardada en el móvil (sin esperar a otra) */
+const PROPIA={pueblos:'foto-fondo-localidades.webp',comarcas:'foto-fondo-comarcas.webp'};
+const fotoAdmin=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return !!(x&&x.f);};
 function fondo(s){const pv=$('pvSec');if(!pv)return;
   const m=(pv.style.backgroundImage||getComputedStyle(pv).backgroundImage||'').match(/url\((['"]?)([^'")]+)\1\)(?!.*url\()/);
-  if(!m)return;const peq=m[2];const t=s.id.slice(2);
+  if(!m)return;const peq=m[2];let t=s.id.slice(2);if(t==='pueblos'&&document.querySelector('#pbTabs button.on[data-v="c"]'))t='comarcas';
+  const valle=t==='comarcas'&&!fotoAdmin(t);if(s.classList.contains('ecValle')!==valle)s.classList.toggle('ecValle',valle);
   let fd=s.querySelector(':scope>.ecFondo');if(!fd){fd=document.createElement('div');fd.className='ecFondo';s.prepend(fd);}
-  const pon=(u,nitida)=>{s.style.setProperty('--ecFoto',`url('${u}')`);s.classList.toggle('ecBlur',!nitida);};
+  /* 20 dic. 2026: solo se toca si cambia. Escribir la clase aunque sea la misma despertaba al vigilante de abajo, que volvía a llamar aquí, sin parar (Comarcas y valles no dejaba bajar) */
+  const pon=(u,nitida)=>{const v=`url('${u}')`;if(s.style.getPropertyValue('--ecFoto')!==v)s.style.setProperty('--ecFoto',v);if(s.classList.contains('ecBlur')===!!nitida)s.classList.toggle('ecBlur',!nitida);};
+  if(PROPIA[t]&&!fotoAdmin(t)){pon(PROPIA[t],t!=='comarcas');return;}
   if(GRANDE[t]){pon(GRANDE[t],true);return;}
   if(NITIDA.has(t)){pon(peq,true);return;}
   pon(peq,false);
-  if(FULL.has(t)){const u=RAW()+'web/fotos-full/foto-full-'+t+'.webp',i=new Image();i.onload=()=>{GRANDE[t]=u;if(s.classList.contains('on'))pon(u,true);};i.src=u;}}
+  if(FULL.has(t)){const u=RAW()+'web/fotos-full/foto-full-'+t+'.webp',i=new Image();i.onload=()=>{GRANDE[t]=u;if(s.classList.contains('on')&&s.id==='t-'+t)pon(u,true);};i.src=u;}}
 function marca(){try{prestada(document.querySelector('section.on'));}catch(e){}document.querySelectorAll('section.ecOn').forEach(s=>{if(!s.classList.contains('on')||!s.querySelector(':scope>#pvSec.cfFoto'))s.classList.remove('ecOn');});
   const s=document.querySelector('section.on');if(!s||FUERA.has(s.id))return;
-  if(s.querySelector(':scope>#pvSec.cfFoto')){s.classList.add('ecOn');try{fondo(s);}catch(e){}const c=getComputedStyle(s);s.style.setProperty('--ecPadL',c.paddingLeft);s.style.setProperty('--ecPadR',c.paddingRight);}}
+  if(s.querySelector(':scope>#pvSec.cfFoto')){if(!s.classList.contains('ecOn'))s.classList.add('ecOn');try{fondo(s);}catch(e){}const c=getComputedStyle(s);s.style.setProperty('--ecPadL',c.paddingLeft);s.style.setProperty('--ecPadR',c.paddingRight);}}
 
 /* ---------- Deporte: Deporte, Equipos y Categoría en desplegables ---------- */
 function deporte(){const hm=window.bnHmFiltro;if(typeof hm!=='function')return;

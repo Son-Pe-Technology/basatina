@@ -80,6 +80,10 @@ function filas0(){document.querySelectorAll('section.on').forEach(sec=>sec.query
   const K=[...r.children].filter(x=>getComputedStyle(x).display!=='none');
   if(K.length<2||K.some(x=>x.tagName!=='BUTTON'&&!(x.tagName==='LABEL'&&x.classList.contains('msChip'))))return;   // solo filas de botones (o de chips Zona/Dificultad…)
   quitaIconos(K);
+  // 20 dic. 2026: si la fila no ha cambiado no se vuelve a medir (medir encoge la página un momento y la pantalla daba un salto hacia arriba)
+  const fm=r.clientWidth+'|'+((document.fonts||{}).status||'')+'|'+K.map(x=>x.className+':'+x.textContent).join('|');
+  if(r._pfFm===fm&&r.classList.contains('pfGrid'))return;
+  r._pfFm=fm;const y0=window.scrollY;
   r.classList.add('pfGrid','pfMide');r.classList.remove('pfLargo');
   const L=Math.max(...K.map(x=>x.offsetWidth));const W=r.clientWidth;r.classList.remove('pfMide');
   if(!W||!L)return;
@@ -89,7 +93,7 @@ function filas0(){document.querySelectorAll('section.on').forEach(sec=>sec.query
   // si la última fila se queda coja (3 botones en 2 columnas → 2+1) y con una columna más quedan todas llenas, una más con el texto en dos renglones
   {const c0=Math.ceil(K.length/Math.ceil(K.length/max));if(K.length%c0&&K.length%(max+1)===0&&K.length<=8&&L<=cw(max+1)*1.8){max++;largo=true;}}
   const nf=Math.ceil(K.length/max),cols=Math.ceil(K.length/nf);   // filas equilibradas: 6 → 3+3, 5 → 3+2, 17 → 2 columnas
-  r.style.setProperty('--pfC',cols);r.classList.toggle('pfLargo',largo);}));}
+  r.style.setProperty('--pfC',cols);r.classList.toggle('pfLargo',largo);if(Math.abs(window.scrollY-y0)>1)window.scrollTo(0,y0);}));}
 let tf=0;const filasYa=()=>{clearTimeout(tf);tf=setTimeout(filas,60);};
 window.addEventListener('resize',filasYa);
 try{new MutationObserver(m=>{if(m.some(x=>x.target.nodeType===1&&x.target.matches&&x.target.matches(PF_SEL)))filasYa();}).observe(document.body,{childList:true,subtree:true});}catch(e){}
