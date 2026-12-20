@@ -99,6 +99,10 @@ const GRANDE={};
 /* 20 dic. 2026 (Sonia): Localidades y Comarcas y valles, con su foto grande guardada en el móvil (sin esperar a otra) */
 const PROPIA={pueblos:'foto-fondo-localidades.webp',comarcas:'foto-fondo-comarcas.webp'};
 ['setas','transp','ident','gas','moto','furgo','pedalea','emb','camino','camaras'].forEach(k=>{PROPIA[k]='foto-fondo-'+k+'.webp';});   // fotos «foto-subcarpeta-…» de Drive, ya con la forma del móvil
+PROPIA.camaras='foto-fondo-camaras2.webp';   // 20 dic. 2026 (Sonia): el poste más a la derecha, que no quede debajo del título
+/* 20 dic. 2026 (Sonia): Astronomía salía primero con la foto pequeña difuminada y al rato cambiaba a la grande (parecía que se redimensionaba): ahora la grande va guardada en el móvil.
+   Plantas medicinales: foto-subcarpeta-plantas-medicinales de Drive, entera */
+PROPIA.astro='foto-fondo-astro.webp';PROPIA.medic='foto-fondo-medic.webp';
 PROPIA.cultura='foto-panel-ocio.webp';window.ecPropia=PROPIA;
 const fotoAdmin=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return !!(x&&x.f);};
 function fondo(s){const pv=$('pvSec');if(!pv)return;

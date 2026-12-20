@@ -19,7 +19,7 @@ const dr=$('drawer');if(!dr)return;
 const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- los 12 grupos: [nombre, foto, autor de la foto, apartados] ---------- */
-const SIN_SUB=new Set(['Naturaleza']);   // 20 dic. 2026 (Sonia): sin «Elige un apartado»
+/* 20 dic. 2026 (Sonia): ni «Toca una sección» en el menú ni «Elige un apartado» en los grupos (se queda el hueco para que no se mueva nada) */
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
  ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
@@ -27,7 +27,7 @@ const GRUPOS=[
     5.º y 6.º dato: foto del panel y su autor (si no están, la 2.ª y el 3.º). La 2.ª sigue siendo la de las secciones sin foto propia (mcFotoDe). */
  ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
  ['Localidades','foto-panel-localidades.webp','Sonia U.P.',['pueblos','comarcas']],
- ['Naturaleza','foto-panel-naturaleza.webp','Sonia U.P.',['biodiversidad','ident','enp','medic','setas']],
+ ['Naturaleza','foto-panel-naturaleza2.webp','Pedrito',['biodiversidad','ident','enp','medic','setas']],   // 20 dic. 2026 (Sonia): la ardilla (foto-ppal-naturaleza.jpg de Drive)
  ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
@@ -144,13 +144,12 @@ html body #mcRoot .mcI small{font-size:11px!important}
 #mcRoot .na{display:inline!important;white-space:nowrap}
 #mcRoot .mcI b,#mcRoot .mcB b{overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
 html body #mcRoot .mcIn{padding-bottom:calc(var(--mcNav,70px) + 24px)!important}
-html body #mcRoot .mcCr{bottom:calc(var(--mcNav,70px) + 8px)!important;z-index:2;text-transform:none}
+html body #mcRoot .mcCr{bottom:calc(10px + env(safe-area-inset-bottom,0px))!important;z-index:2;text-transform:none}   /* 20 dic. 2026 (Sonia): la firma abajo del todo (la barra de abajo queda tapada por el menú) */
 html body #mcRoot .mcP .mcCr{z-index:2}
 html body.mcOn #drawer{border-radius:22px 22px 0 0!important}
 /* 20 dic. 2026 (Pedro): Movilidad con la foto de la carretera en movimiento (acercamiento lento, niebla y lluvia) */
 #mcRoot .mcP[data-mcg="Movilidad"] .mcPF{animation:mcZoom 22s ease-in-out infinite alternate;transform-origin:50% 60%}
-#mcRoot .mcP[data-mcg="Movilidad"] .mcPF:before{content:"";position:absolute;inset:-50% 0 0 0;z-index:1;pointer-events:none;opacity:.35;
-  background:repeating-linear-gradient(105deg,transparent 0 22px,rgba(255,255,255,.55) 22px 23px,transparent 23px 47px);background-size:100% 160px;animation:mcLluvia .9s linear infinite}
+/* 20 dic. 2026 (Sonia): fuera las rayas de lluvia, parecían un fallo de la pantalla; quedan el acercamiento lento y la niebla */
 #mcRoot .mcP[data-mcg="Movilidad"]:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
   background:radial-gradient(ellipse at 30% 70%,rgba(255,255,255,.18),transparent 60%),radial-gradient(ellipse at 80% 40%,rgba(255,255,255,.12),transparent 55%);animation:mcNiebla 14s ease-in-out infinite alternate}
 @keyframes mcZoom{from{transform:scale(1)}to{transform:scale(1.12) translateY(-2%)}}
@@ -191,14 +190,14 @@ function panel(g){const [f,a]=fotoDe(g,true);
     <div class="mcPF" style="background-image:url('${X(f)}')"></div>
     <em class="mcCr mcPC">${a?X(firma(a)):''}</em>
     <div class="mcIn"><div class="mcPT"><h2 class="mcT">${X(g[0])}</h2><button class="mcX" aria-label="Cerrar">${CRUZ}</button></div>
-    ${SIN_SUB.has(g[0])?'<p class="mcS" aria-hidden="true"></p>':'<p class="mcS">Elige un apartado</p>'}
+    <p class="mcS" aria-hidden="true"></p>
     <div class="mcL dsub" data-m6s="${X(g[0])}">${lista(g)}</div></div></div>`;}
 let grupos=GRUPOS;
 function pinta(){
   grupos=GRUPOS.slice();if(esAdmin())grupos.push(['Administrador','foto-menu-desplegable.webp','Pedrito',[]]);
   const abierto=(root.querySelector('.mcP.open')||{}).dataset;const ab=abierto&&abierto.mcg;
   root.innerHTML=`<div class="mcFondo" style="background-image:url('foto-menu-desplegable.webp')"></div><div class="mcVelo"></div><em class="mcCr">© Pedrito</em>
-   <div class="mcIn"><div class="mcPT"><h1 class="mcT">Menú</h1><button class="mcX mcXInicio" aria-label="Cerrar y volver al Inicio">${CRUZ}</button></div><p class="mcS">Toca una sección</p><div class="mcG">`+
+   <div class="mcIn"><div class="mcPT"><h1 class="mcT">Menú</h1><button class="mcX mcXInicio" aria-label="Cerrar y volver al Inicio">${CRUZ}</button></div><p class="mcS" aria-hidden="true"></p><div class="mcG">`+
    grupos.map((g,i)=>`<button class="mcB${(grupos.length%2&&i===grupos.length-1)?' mcAncho':''}" data-g="${i}"><b>${X(g[0])}</b>${FLECHA}</button>`).join('')+
    `</div></div>`+grupos.filter(g=>Array.isArray(g[3])||g[3]===DEP).map(panel).join('');
   if(ab)abre(ab);}
