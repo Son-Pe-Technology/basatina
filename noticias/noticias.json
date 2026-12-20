@@ -1,6 +1,13 @@
 {
-"t": "2026-12-20T16:20Z",
+"t": "2026-12-20T16:50Z",
 "items": [
+{
+"t": "Extinguido sin afectados un incendio en un bar de Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/20/extinguido-afectados-incendio-bar-pamplona-846609-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T16:25Z",
+"c": "Sucesos"
+},
 {
 "t": "La Peña Sport despide el año con un empate de muy buen sabor",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/20/pena-sport-despide-ano-empate-buen-sabor-846599-37.html",
@@ -13,6 +20,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/20/dejara-llover-pamplona-aemet-anuncia-cambio-navidad-846595-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-20T14:33Z",
+"c": "El tiempo"
+},
+{
+"t": "Fotos de la lluvia en Pamplona",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-lluvia-pamplona.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T14:31Z",
 "c": "El tiempo"
 },
 {
@@ -282,6 +296,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fotos del Osasuna-Villarreal de la jornada 17",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/19/fotos-osasuna-villarreal-jornada-17.html",
+"f": "Diario de Navarra",
+"d": "2026-12-19T18:37Z",
+"c": "Deportes"
+},
+{
 "t": "Dos heridos tras una colisión entre dos vehículos en Sarasa",
 "u": "https://www.europapress.es/navarra/noticia-dos-heridos-colision-dos-vehiculos-sarasa-20261219193151.html",
 "f": "Europa Press",
@@ -289,24 +310,17 @@
 "c": "Sucesos"
 },
 {
-"t": "La ilusión por la Carrera Infantil de la Navidad, más fuerte que el viento, el frío y la lluvia",
-"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/19/ilusion-carrera-infantil-navidad-fuerte-viento-frio-lluvia-846531-51.html",
+"t": "Fotos de la XV Carrera Infantil de la Navidad",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/19/fotos-xv-carrera-infantil-navidad.html",
 "f": "Diario de Navarra",
-"d": "2026-12-19T18:22Z",
+"d": "2026-12-19T17:20Z",
 "c": "Deportes"
 },
 {
-"t": "La siguiente fase del nuevo Tajonar costará 8,1 millones",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/siguiente-fase-nuevo-tajonar-costara-8-1-millones-846518-32.html",
+"t": "Fotos de la VII SansilbesTrail 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/19/fotos-vii-sansilbestrail-2026.html",
 "f": "Diario de Navarra",
-"d": "2026-12-19T17:20Z",
-"c": "Economía"
-},
-{
-"t": "Sabalza, resignado: \"Me fastidia\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/sabalza-resignado-me-fastidia-846516-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T17:18Z",
+"d": "2026-12-19T17:17Z",
 "c": "Navarra"
 },
 {
@@ -359,13 +373,6 @@
 "c": "El tiempo"
 },
 {
-"t": "La asamblea rechaza el presupuesto presentado por la Directiva de Osasuna",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/asamblea-rechaza-presupuesto-presentado-directiva-osasuna-846495-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T12:59Z",
-"c": "Deportes"
-},
-{
 "t": "Homenaje a la comunidad jotera navarra por \"contribuir a salvaguardar\" este Patrimonio Cultural Inmaterial de la Humanidad",
 "u": "https://cadenaser.com/navarra/2026/12/19/homenaje-a-la-comunidad-jotera-navarra-por-contribuir-a-salvaguardar-esta-manifestacion-cultural-radio-pamplona/",
 "f": "Cadena SER",
@@ -385,13 +392,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T11:18Z",
 "c": "Deportes"
-},
-{
-"t": "Los gastos ‘invisibles’ en fichajes y el ingreso neto de la operación Víctor Muñoz",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/19/gastos-invisibles-fichajes-ingreso-neto-operacion-victor-munoz-846487-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T10:15Z",
-"c": "Navarra"
 },
 {
 "t": "Los vicepresidentes de Euskadi y Navarra dicen que serán \"inflexibles\" para defender el autogobierno del nuevo Gobierno",
