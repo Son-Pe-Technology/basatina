@@ -21,7 +21,7 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 /* ---------- los 12 grupos: [nombre, foto, autor de la foto, apartados] ---------- */
 const DEP='__deporte__',SOLO='__solo__';
 const GRUPOS=[
- ['Noticias','foto-menu-hoy.webp','Sonia',['noticias','titulares'],'foto-full-noticias.webp','Foto libre'],
+ ['Noticias','foto-menu-noticias.webp','Pedrito',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir
  ['Tiempo y ríos','foto-menu-rios.webp','Pedrito',['tiempo','radar','nieve','astro','energia','clima','caudal','emb','prev','sismo'],'foto-full-clima.webp','Pedrito'],
  ['Localidades','foto-menu-loc.webp','Pedrito',['pueblos','comarcas'],'foto-full-pueblos.webp','Sonia U.P.'],
  ['Naturaleza y salidas','foto-menu-nat.webp','Sonia',['biodiversidad','ident','enp','medic','setas','arte'],'foto-full-ident.webp','Sonia U.P.'],
@@ -132,6 +132,9 @@ html body #mcRoot .mcB b{font-size:14px!important}
 html body #mcRoot button.mcB,html body #mcRoot button.mcI{min-height:54px!important}
 html body #mcRoot .mcI b{font-size:13.5px!important}
 html body #mcRoot .mcI small{font-size:11px!important}
+#mcRoot .mcG.mcUna{grid-template-columns:minmax(0,1fr)}
+#mcRoot .na{display:inline!important;white-space:nowrap}
+#mcRoot .mcI b,#mcRoot .mcB b{overflow-wrap:normal!important;word-break:normal!important;hyphens:none}
 @media (prefers-reduced-motion:reduce){html body.mcOn #drawer{transition:none!important}}
 `;document.head.appendChild(st);
 
@@ -164,7 +167,7 @@ function listaAdmin(){const g=$('dgApp'),sub=g&&g.nextElementSibling;if(!sub)ret
 function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
-  return '<div class="mcG">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
+  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1])).join('')+'</div>';}
 function panel(g){const [f,a]=fotoDe(g);
   /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
      la firma de la foto debajo y los botones sobre la foto */

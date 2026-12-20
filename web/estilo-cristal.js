@@ -20,10 +20,18 @@ html body section.ecOn>#pvSec.cfFoto .pvsT b{font-size:30px!important;font-weigh
 html body section.ecOn>#pvSec.cfFoto .pvsT small{font-size:12.5px!important;margin-top:4px!important;opacity:.95}
 html body section.ecOn>#pvSec .cfFirma{top:auto!important;bottom:32px!important;right:14px!important}
 html body section.ecOn>#pvSec .cfLupa{top:12px!important;right:12px!important;bottom:auto!important}
-html body section.ecOn:before{content:"";position:absolute;left:calc(-1 * var(--ecPadL,0px) + var(--ecPadL,0px));right:0;top:184px;bottom:0;z-index:1;background:linear-gradient(180deg,#183024 0,#14261c 220px);border-radius:24px 24px 0 0;border-top:1px solid rgba(255,255,255,.3);pointer-events:none}
-html body section.ecOn:after{content:"";position:absolute;left:50%;top:194px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:rgba(255,255,255,.55);z-index:2;pointer-events:none}
-html body section.ecOn>*:not(#pvSec){position:relative;z-index:2}
-html body section.ecOn>#pvSec+*{margin-top:22px!important}
+html body section.ecOn>*:not(#pvSec):not(.ecFondo){position:relative;z-index:2}
+html body section.ecOn>#pvSec+*{margin-top:8px!important}
+/* 20 dic. 2026 (Pedro): como los paneles del menú, la foto de la sección de fondo en toda la pantalla y el contenido encima */
+html body section.ecOn:before{content:"";position:fixed;left:0;right:0;top:0;bottom:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.12) 0,rgba(0,0,0,.38) 240px,rgba(0,0,0,.42) 100%),var(--ecFoto,none) center/cover no-repeat,#14261c}
+html body section.ecOn.ecBlur:before{background:linear-gradient(180deg,rgba(0,0,0,.18) 0,rgba(0,0,0,.42) 240px,rgba(0,0,0,.46) 100%)}
+html body section.ecOn.ecBlur{background:#14261c}
+html body section.ecOn.ecBlur>.ecFondo{position:fixed;inset:-20px;z-index:0;pointer-events:none;background:var(--ecFoto,none) center/cover no-repeat;filter:blur(5px)}
+html body section.ecOn>#pvSec.cfFoto{background:none!important;z-index:2}
+html body section.ecOn>#pvSec.cfFoto:before,html body section.ecOn>#pvSec.cfFoto:after{display:none!important}
+html body section.ecOn>#pvSec.cfFoto .pvsT{bottom:22px!important}
+html body section.ecOn>#pvSec .cfFirma{bottom:18px!important}
 html body section.ecOn>.note,html body section.ecOn>p,html body section.ecOn>h2,html body section.ecOn>h3,html body section.ecOn>.cfCred,html body section.ecOn>.cfCred a,html body section.ecOn>.fsCred{color:rgba(255,255,255,.82)!important}
 /* ☰ de cada pantalla y filtros fuera de las tarjetas: cristal */
 html body section.ecOn>.m6Tabs.m6Hm>.m6HmB,html body section.ecOn>.bnHm>.bnHmB,html body section.ecOn>.ruHm .bnHm>.bnHmB{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important;border-radius:14px!important;min-height:50px}
@@ -60,9 +68,20 @@ function prestada(s){const pv=$('pvSec');if(!pv)return;
   const f=window.mcFotoDe(s.id.slice(2));if(!f)return;
   pv.dataset.ecF=s.id;pv.classList.add('cfFoto');pv.style.backgroundImage=`url('${f[0]}')`;
   if(f[1]&&!pv.querySelector(':scope>.cfFirma')){const e=document.createElement('em');e.className='cfFirma ecF';e.textContent=/^Ilustración/.test(f[1])?f[1]:'© '+f[1];pv.appendChild(e);}}
+const FULL=new Set(["astro", "biodiversidad", "buzon", "camaras", "cerca", "cines", "clima", "comarcas", "cultura", "deporte", "emb", "energia", "gas", "ident", "mascotas", "monte", "nieve", "noticias", "pedalea", "peques", "prev", "pueblos", "radar", "setas", "sismo", "transp", "vias3", "vivienda"]);   // fotos grandes que hay en web/fotos-full
+const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
+const GRANDE={};
+function fondo(s){const pv=$('pvSec');if(!pv)return;
+  const m=(pv.style.backgroundImage||getComputedStyle(pv).backgroundImage||'').match(/url\((['"]?)([^'")]+)\1\)(?!.*url\()/);
+  if(!m)return;const peq=m[2];const t=s.id.slice(2);
+  let fd=s.querySelector(':scope>.ecFondo');if(!fd){fd=document.createElement('div');fd.className='ecFondo';s.prepend(fd);}
+  const pon=(u,nitida)=>{s.style.setProperty('--ecFoto',`url('${u}')`);s.classList.toggle('ecBlur',!nitida);};
+  if(GRANDE[t]){pon(GRANDE[t],true);return;}
+  pon(peq,false);
+  if(FULL.has(t)){const u=RAW()+'web/fotos-full/foto-full-'+t+'.webp',i=new Image();i.onload=()=>{GRANDE[t]=u;if(s.classList.contains('on'))pon(u,true);};i.src=u;}}
 function marca(){try{prestada(document.querySelector('section.on'));}catch(e){}document.querySelectorAll('section.ecOn').forEach(s=>{if(!s.classList.contains('on')||!s.querySelector(':scope>#pvSec.cfFoto'))s.classList.remove('ecOn');});
   const s=document.querySelector('section.on');if(!s||FUERA.has(s.id))return;
-  if(s.querySelector(':scope>#pvSec.cfFoto')){s.classList.add('ecOn');const c=getComputedStyle(s);s.style.setProperty('--ecPadL',c.paddingLeft);s.style.setProperty('--ecPadR',c.paddingRight);}}
+  if(s.querySelector(':scope>#pvSec.cfFoto')){s.classList.add('ecOn');try{fondo(s);}catch(e){}const c=getComputedStyle(s);s.style.setProperty('--ecPadL',c.paddingLeft);s.style.setProperty('--ecPadR',c.paddingRight);}}
 
 /* ---------- Deporte: Deporte, Equipos y Categoría en desplegables ---------- */
 function deporte(){const hm=window.bnHmFiltro;if(typeof hm!=='function')return;
