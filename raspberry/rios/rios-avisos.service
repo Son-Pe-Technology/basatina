@@ -1,0 +1,13 @@
+# Vigilante de los ríos: avisos push de crecidas (lo llama rios-avisos.timer cada 10 minutos)
+[Unit]
+Description=BasatiNA: vigilante de los ríos (avisos push de crecidas)
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/rios/rios_avisos.py
+TimeoutStartSec=300

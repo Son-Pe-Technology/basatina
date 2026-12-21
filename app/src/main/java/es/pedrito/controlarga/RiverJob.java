@@ -122,6 +122,9 @@ public class RiverJob extends JobService {
         JSONObject cfg;
         try { cfg = new JSONObject(sp.getString("alerts", "{}")); } catch (Exception ex) { cfg = new JSONObject(); }
         if (!cfg.optBoolean("on", false)) return;
+        // 🌊 21 dic. 2026: los avisos del Arga los manda ahora el servidor de casa con los umbrales oficiales
+        // (RiosPush). El móvil solo avisa por su cuenta si el servidor no responde y el Arga está marcado.
+        if (!RiosPush.marcado(c, "arga") || RiosPush.servidorVigilaArga(c)) { sp.edit().putInt("lastLevel", 0).apply(); return; }
         double qAma = cfg.optDouble("qAma", 150), qRoj = cfg.optDouble("qRoj", 300), qSub = cfg.optDouble("subida", 30);
         int level = q >= qRoj ? 2 : q >= qAma ? 1 : 0;
         int last = sp.getInt("lastLevel", 0);
