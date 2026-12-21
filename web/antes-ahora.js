@@ -35,7 +35,14 @@ const ANOS=[
    · si no, y el IGN tiene ese vuelo, se usa el del IGN (mismo vuelo o el más parecido) y se avisa debajo del mapa;
    · si no hay repuesto, se avisa de que IDENA no la está dando ahora y que suele ser un fallo pasajero.
    La prueba se repite cada 10 minutos, así que cuando IDENA se arregle se vuelve a usar sola. */
-const VIA={};// capa -> {v:'idena'|'ign'|'nada', t:momento}
+/* 21 dic. 2026 (Pedro: «que cuando la web falle no dependamos de ellos»): el HP guarda las fotos de IDENA
+   (raspberry/ortos: almacén de nginx + precarga nocturna). Orden: 1.º casa («rutas_casa»/radar/idena/…),
+   2.º IDENA directo, 3.º IGN. Si casa no contesta, todo sigue como antes. */
+let CASA=null;   // dirección del almacén de casa (o '' si no hay)
+async function casaWms(){if(CASA!==null)return CASA;let b='';
+  try{b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){}
+  CASA=b?b+'/radar'+WMS.slice(WMS.indexOf('/ogc/wms')).replace('/ogc/wms','/idena/ogc/wms'):'';return CASA;}
+const VIA={};// capa -> {v:'casa'|'idena'|'ign'|'nada', t:momento}
 const fila=k=>ANOS.find(a=>a[0]===k)||[k,k,'',null];
 /* 21 dic. 2026 (Sonia: «sigue sin estar disponible»):
    · cada prueba espera como mucho 6 segundos (antes, si IDENA se quedaba colgado, la pantalla no pasaba de «Cargando las fotos…»);
@@ -50,11 +57,13 @@ const EN_CURSO={};
 function prueba(capa){const ya=VIA[capa];if(ya&&Date.now()-ya.t<600000)return Promise.resolve(ya.v);
   return EN_CURSO[capa]||(EN_CURSO[capa]=(async()=>{
     const bb='-185000,5280000,-180000,5285000';// un trozo de Pamplona y alrededores
+    const cw=await casaWms();
+    if(cw&&await mira(cw.replace('{bbox-epsg-3857}',bb)+capa)===2){VIA[capa]={v:'casa',t:Date.now()};delete EN_CURSO[capa];opciones();return 'casa';}
     const a=await mira(WMS.replace('{bbox-epsg-3857}',bb)+capa);let v=a===2?'idena':'nada';
     if(a!==2&&fila(capa)[3]&&await mira(IGN.replace('{bbox-epsg-3857}',bb)+fila(capa)[3])===2)v='ign';
     if(v==='nada'&&a===1)v='idena';   // IDENA responde, pero ese año no tiene foto justo en Pamplona
     VIA[capa]={v,t:Date.now()};delete EN_CURSO[capa];opciones();return v;})());}
-const urlDe=capa=>{const x=VIA[capa];return x&&x.v==='ign'?IGN+fila(capa)[3]:WMS+capa;};
+const urlDe=capa=>{const x=VIA[capa];return x&&x.v==='ign'?IGN+fila(capa)[3]:x&&x.v==='casa'&&CASA?CASA+capa:WMS+capa;};
 const ANTES0='ortofoto_10000_1957',AHORA0='ortofoto_5000_2025';
 const NAV=[[-2.6,41.85],[-0.65,43.35]];
 let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false,CAMBIO='';   // CAMBIO: el año que se quería ver y ahora no está
