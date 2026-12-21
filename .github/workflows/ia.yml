@@ -3,6 +3,7 @@
 #                          las seguras las publica sola en noticias/ia_publicadas.json (público); el resto, desde la app
 #   (cada 2 h de 6 a 23 h, hora de Madrid en invierno; 8 dic. 2026, antes cada 3 h)
 #   tools/ia_cronicas.py → crónicas con NUESTROS datos (borrascas, embalses), siempre a revisión (21 dic. 2026)
+#   tools/ia_tiempo.py   → «El tiempo hoy en Navarra» comarca a comarca, a las 5:40, sola si cuadran las cifras (21 dic. 2026)
 #   tools/ia_hoy.py      → noticias/navarra_hoy.json   (a las 5:40 hora de Madrid, listo para el desayuno de las 6:30;
 #                          dos horarios en UTC para que valga en invierno y en verano: solo se hace una vez al día)
 # La clave va en el secreto ANTHROPIC_API_KEY. Si hay dudas, se acaba el saldo o falla la clave,
@@ -15,11 +16,11 @@ on:
     - cron: '40 4 * * *'        # Navarra hoy (5:40 en invierno)
   push:
     branches: [main]
-    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_cronicas.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
+    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_cronicas.py', 'tools/ia_tiempo.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
   workflow_dispatch:
     inputs:
       tarea:
-        description: 'noticias, hoy o las-dos'
+        description: 'noticias, hoy, tiempo o las-dos'
         default: 'las-dos'
 permissions:
   contents: write
@@ -65,6 +66,19 @@ jobs:
             if python3 -c "import json,sys;sys.exit(0 if json.load(open('noticias/navarra_hoy.json')).get('f')=='$HOY' else 1)" 2>/dev/null; then echo "Navarra hoy ya está hecho"; exit 0; fi
           fi
           python3 tools/ia_hoy.py
+      - name: El tiempo hoy en Navarra, comarca a comarca (21 dic. 2026)
+        if: github.event.schedule == '40 3 * * *' || github.event.schedule == '40 4 * * *' || github.event.inputs.tarea == 'tiempo' || github.event.inputs.tarea == 'las-dos'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Con horario: solo entre las 5 y las 9 de la mañana (hora de Madrid). El programa no la repite si ya está hecha.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            H=$(TZ=Europe/Madrid date +%-H)
+            if [ "$H" -lt 5 ] || [ "$H" -gt 9 ]; then echo "Fuera de hora ($H h): nada"; exit 0; fi
+          fi
+          python3 tools/ia_tiempo.py
       - name: Guardar los borradores (repositorio privado)
         run: |
           cd priv
