@@ -32,7 +32,7 @@ const haceT=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))r
 // 4 dic. 2026 (revisión legal): aviso de IA (Reglamento europeo de IA, art. 50.4).
 // 5 dic. 2026 (Pedro): ya no va en cada noticia; una sola línea pequeña al final del bloque, a la vista (ver «inRed»), si alguna la ha publicado la IA sola
 const meta=x=>[x.med?x.fuente:x.pueblo,haceT(x.pub)].filter(Boolean).map(t=>`<span>${X(t)}</span>`).join(' · ');
-const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id,x.cat):null;}catch(e){return null;}};
+const foto=x=>{try{return window.tfFoto?tfFoto(x.titulo_es||x.titulo,x.id,x.cat):null;}catch(e){return null;}};
 
 /* lauburu (decoración de la palabra en euskera) */
 const LAU=(()=>{const arm='<path d="M0 0A5 5 0 0 1 10 0A5 5 0 0 0 20 0A10 10 0 0 0 0 0Z"/>';
@@ -158,7 +158,7 @@ const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
    de los medios NO, porque su redacción no la controlamos. */
 const MAX_SUC=2,MAX_CAT=3;
 function lista(){
-  const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub));
+  const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub)).map(x=>window.iaEU?window.iaEU(x):x);   // en euskera si la tiene
   // 8 dic. 2026 (Pedro): la primera, la más importante = la que cuentan más medios (3 o más), y que no sea un Suceso
   {const nf=x=>(x.fuentes||[]).length,d=ia.filter(x=>x.cat!=='Sucesos'&&nf(x)>=3).sort((a,b)=>nf(b)-nf(a)||String(b.pub).localeCompare(String(a.pub)))[0];
    if(d){ia.splice(ia.indexOf(d),1);ia.unshift(d);d.dest=true;}}

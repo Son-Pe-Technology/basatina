@@ -13,6 +13,9 @@ import json, os, re, time, datetime, urllib.request, urllib.error
 
 MODELO = os.environ.get("IA_MODELO", "claude-haiku-4-5")
 PRECIO = {"in": 1.0, "out": 5.0}   # $ por millón de tokens (Haiku 4.5, nov. 2026). Solo para la cuenta aproximada.
+# 21 dic. 2026: el euskera va con un modelo mejor (Sonnet), que escribe mejor en euskera. Precio aproximado.
+MODELO_EU = os.environ.get("IA_MODELO_EU", "claude-sonnet-5-5")
+PRECIOS = {MODELO_EU: {"in": 3.0, "out": 15.0}}
 GASTO = "noticias/ia_gasto.json"
 
 
@@ -20,7 +23,7 @@ class IAError(Exception):
     pass
 
 
-def _apunta(uso):
+def _apunta(uso, modelo=None):
     try:
         g = json.load(open(GASTO, encoding="utf-8"))
     except Exception:
@@ -29,7 +32,8 @@ def _apunta(uso):
     m = g.setdefault(mes, {"llamadas": 0, "in": 0, "out": 0, "dolares": 0.0})
     i, o = uso.get("input_tokens", 0), uso.get("output_tokens", 0)
     m["llamadas"] += 1; m["in"] += i; m["out"] += o
-    m["dolares"] = round(m["in"] / 1e6 * PRECIO["in"] + m["out"] / 1e6 * PRECIO["out"], 4)
+    pr = PRECIOS.get(modelo, PRECIO)
+    m["dolares"] = round(m.get("dolares", 0) + i / 1e6 * pr["in"] + o / 1e6 * pr["out"], 4)
     os.makedirs(os.path.dirname(GASTO), exist_ok=True)
     json.dump(g, open(GASTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -50,14 +54,14 @@ def fecha_de_hoy():
             "Usa esta fecha para «hoy», «ayer», «el viernes»… y no supongas nunca otro año.")
 
 
-def llamar(sistema, texto, max_tokens=1200, reintentos=3):
+def llamar(sistema, texto, max_tokens=1200, reintentos=3, modelo=None):
     clave = os.environ.get("ANTHROPIC_API_KEY")
     if not clave:
         raise IAError("sin_clave")
     # 27 nov. 2026: la IA no sabe qué día es (cree que sigue en el año en que la entrenaron y marcaba como
     # «error» noticias con fechas de 2026). Le decimos siempre la fecha de hoy, en hora de Madrid.
     sistema = fecha_de_hoy() + "\n\n" + sistema
-    cuerpo = json.dumps({"model": MODELO, "max_tokens": max_tokens, "system": sistema,
+    cuerpo = json.dumps({"model": modelo or MODELO, "max_tokens": max_tokens, "system": sistema,
                          "messages": [{"role": "user", "content": texto}]}).encode()
     for n in range(reintentos):
         req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=cuerpo, headers={
@@ -65,7 +69,7 @@ def llamar(sistema, texto, max_tokens=1200, reintentos=3):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 j = json.load(r)
-            _apunta(j.get("usage", {}))
+            _apunta(j.get("usage", {}), modelo)
             return "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text")
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:500]
