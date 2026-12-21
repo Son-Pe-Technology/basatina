@@ -1,6 +1,20 @@
 {
-"t": "2026-12-21T16:20Z",
+"t": "2026-12-21T16:50Z",
 "items": [
+{
+"t": "El festival de música a 15 minutos de Navarra que comienza el año con los mejores artistas españoles",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/festival-musica-15-minutos-navarra-comienza-ano-mejores-artistas-espanoles-846723-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T16:30Z",
+"c": "Cultura"
+},
+{
+"t": "Campeones del mundo en el Palacio de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/deportes/mas-deporte/2026/12/21/campeones-mundo-palacio-navarra-846724-44.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T16:21Z",
+"c": "Navarra"
+},
 {
 "t": "El Consorcio del PSIS de Etxabakoitz aprueba someter a exposición pública los proyectos de urbanización y reparcelación",
 "u": "https://www.europapress.es/navarra/noticia-consorcio-psis-etxabakoitz-aprueba-someter-exposicion-publica-proyectos-urbanizacion-reparcelacion-20261221163909.html",
@@ -415,6 +429,13 @@
 "c": "Economía"
 },
 {
+"t": "¿Adiós a las lentejuelas esta Navidad?",
+"u": "https://www.diariodenavarra.es/noticias/vivir/moda/2026/12/21/adios-lentejuelas-navidad-846656-116.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T08:27Z",
+"c": "Navarra"
+},
+{
 "t": "Cuatro personas trasladadas tras sufrir una intoxicación por monóxido de carbono en Tafalla",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/21/cuatro-personas-trasladadas-sufrir-intoxicacion-monoxido-carbono-tafalla-846655-24.html",
 "f": "Diario de Navarra",
@@ -485,27 +506,6 @@
 "c": "Navarra"
 },
 {
-"t": "Osasuna califica de “aberración” la propuesta de Superliga española",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/21/osasuna-califica-aberracion-propuesta-superliga-espanola-846629-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T04:00Z",
-"c": "Deportes"
-},
-{
-"t": "Naroa Amundarain: \"No me esperaba debutar con el Osés Construcción\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/baloncesto/2026/12/21/naroa-amundarain-no-me-esperaba-debutar-oses-construccion-846633-46.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Asier Yurrita, nuevo director deportivo de Anaitasuna: \"Lo prioritario ahora mismo es la financiación, el patrocinio\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/balonmano/2026/12/21/asier-yurrita-nuevo-director-deportivo-anaitasuna-prioritario-financiacion-patrocinio-846634-45.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "La nueva marca sazonada de humor con la que El Navarrico quiere atraer al público joven",
 "u": "https://navarracapital.es/la-nueva-marca-sazonada-de-humor-con-la-que-el-navarrico-quiere-atraer-al-publico-joven/",
 "f": "Navarra Capital",
@@ -517,13 +517,6 @@
 "u": "https://navarracapital.es/la-unanime-cuando-las-bodegas-cooperativas-de-navarra-se-unen-para-dar-mas-valor-al-vino-y-al-territorio/",
 "f": "Navarra Capital",
 "d": "2026-12-20T23:05Z",
-"c": "Navarra"
-},
-{
-"t": "El gol de Unai Santos salva la tarde al Promesas",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/20/gol-unai-santos-salva-tarde-promesas-846620-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T19:06Z",
 "c": "Navarra"
 },
 {
@@ -553,6 +546,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T15:46Z",
 "c": "Navarra"
+},
+{
+"t": "Fotos de la lluvia en Pamplona",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-lluvia-pamplona.html",
+"f": "Diario de Navarra",
+"d": "2026-12-20T14:31Z",
+"c": "El tiempo"
 },
 {
 "t": "Navarra, a las puertas del pico de la gripe",
