@@ -1,5 +1,5 @@
 {
- "version": 1094,
+ "version": 1095,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -45,7 +45,7 @@
   "cuadrilla.js": "e1a9d1fe6963cf82b14025114a4cc0b874552de6",
   "cuenta.js": "4b46bdd9ff043041f0935c596f1dbb46c658b7f4",
   "cultura-arte.js": "f89e2ccecade9c8f52480e5dfbfe1dbd08de9b7d",
-  "cultura.js": "388197e8083fcc616de24cf2c025848c17f5783b",
+  "cultura.js": "54f813b4b9ba2349131b8f4f5a96f21debd54d78",
   "curiosas.js": "4a16e0beaea49036c1239f830f9c5a413ec701c8",
   "deporte-adaptado.js": "c90585410568d4c26563fff723e602cd2a64f041",
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
