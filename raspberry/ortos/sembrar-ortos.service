@@ -1,0 +1,14 @@
+# Precarga de las fotos aéreas de IDENA para «Ayer y hoy» (la lanza sembrar-ortos.timer cada noche a la 1:00)
+[Unit]
+Description=BasatiNA: precarga nocturna de las fotos aéreas de IDENA
+After=network-online.target docker.service
+Wants=network-online.target
+RequiresMountsFor=/datos
+
+[Service]
+Type=simple
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/ortos/sembrar_ortos.py
+# a las 6 horas se para sola (a las 7:00); la noche siguiente sigue por donde lo dejó
+RuntimeMaxSec=6h
+Nice=10
