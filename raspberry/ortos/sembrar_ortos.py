@@ -25,6 +25,12 @@ CAPAS = ["ortofoto_2500_1929", "ortofoto_10000_1945", "ortofoto_10000_1957", "or
 # La misma dirección que pide la app (MapLibre), para que la «llave» de la foto guardada sea la misma
 WMS = ("/idena/ogc/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=&CRS=EPSG:3857&BBOX={bbox}"
        "&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg&LAYERS={capa}")
+def tx(lon, n): return int((lon + 180) / 360 * n)
+def ty(lat, n):
+    r = math.radians(lat)
+    return int((1 - math.log(math.tan(r) + 1 / math.cos(r)) / math.pi) / 2 * n)
+
+
 def _js(v):
     # un número escrito como lo escribe JavaScript (0 y no 0.0)
     return str(int(v)) if v == int(v) else repr(v)
