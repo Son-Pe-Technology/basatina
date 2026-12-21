@@ -258,6 +258,45 @@ def crecida(x):
             "ahora": s[-1][1], "lv_ahora": s[-1][2], "t_ahora": s[-1][0]}
 
 
+ECO_KM = 8               # «vecinos» de un pueblo: los que están a menos de 8 km
+ECO_VECES = 4            # un pueblo «llueve» 4 veces más que sus vecinos…
+ECO_DIAS = 0.6           # …en el 60 % de los días o más: es un eco fijo del radar, no lluvia (Lerga, 21 dic. 2026)
+
+
+def ecos_fijos(minimo_dias=7):
+    """Pueblos donde el radar marca lluvia casi todos los días y sus vecinos no: ecos del terreno o de una antena.
+    Se sacan del historial de lluvia, así que si aparece otro sitio con el mismo problema también se quita solo."""
+    dias = [lee_json(f) for f in sorted(glob.glob(os.path.join(H_LLU, "*.json")))[-60:]]
+    dias = [d["p"] for d in dias if d and d.get("p")]
+    if len(dias) < minimo_dias:
+        return set()
+    pos = {"%s|%.3f" % (x[0], x[1]): (x[1], x[2]) for x in (lee_json(LLUVIA_PUB) or {}).get("p") or []}
+    if not pos:
+        return set()
+    vec = {k: [j for j in pos if j != k and _km(pos[k], pos[j]) <= ECO_KM] for k in pos}
+    ecos = set()
+    for k, V in vec.items():
+        if not V:
+            continue
+        raros = 0
+        for d in dias:
+            v = d.get(k)
+            if v is None:
+                continue
+            m = sorted(d.get(j, 0) for j in V)
+            med = m[len(m) // 2]
+            if v >= 1 and v > ECO_VECES * max(med, 0.25):
+                raros += 1
+        if raros >= ECO_DIAS * len(dias):
+            ecos.add(k)
+    return ecos
+
+
+def _km(a, b):
+    import math
+    return math.hypot((a[0] - b[0]) * 111.32, (a[1] - b[1]) * 111.32 * math.cos(math.radians(a[0])))
+
+
 def lluvia_entre(d0, d1):
     """Suma de la lluvia del radar por pueblo entre dos días (los dos incluidos)."""
     tot, dias = {}, 0
@@ -332,7 +371,8 @@ def borrasca(E, ahora):
     d0 = (madrid(t0) - datetime.timedelta(days=1)).date()
     d1 = madrid(tp).date()
     tot, dias = lluvia_entre(d0, d1)
-    top = sorted(tot.items(), key=lambda kv: -kv[1])[:LLUVIA_TOP]
+    ecos = ecos_fijos()
+    top = sorted(((k, v) for k, v in tot.items() if k not in ecos), key=lambda kv: -kv[1])[:LLUVIA_TOP]
     pam = next((v for k, v in tot.items() if k.startswith("Pamplona")), None)
     emb = cambio_embalses(lee_lineas(H_EMB, t0 - 86400e3), t0, ahora)
     clave = "borrasca-" + madrid(tp).strftime("%Y-%m-%d")
@@ -537,7 +577,7 @@ def rehacer_lluvia():
             continue
         ruta = os.path.join(H_LLU, dia.strftime("%Y-%m-%d") + ".json")
         L = []
-        for d in (dia, dia + datetime.timedelta(days=1)):          # los nombres van en hora UTC
+        for d in (dia - datetime.timedelta(days=1), dia):          # los nombres van en hora UTC (la 1.ª hora, en el día anterior)
             L += LC.imagenes("last_accumulated", d)
         ini = datetime.datetime.combine(dia, datetime.time())
         fin = ini + datetime.timedelta(days=1)
@@ -548,10 +588,12 @@ def rehacer_lluvia():
         p = {"%s|%.3f" % (n, la): round(sum(LC.muestra(i, la, lo) for i in imgs), 1) for n, la, lo in P}
         guarda_json(ruta, {"t": int(datetime.datetime.combine(dia, datetime.time(23, 59), ra.MAD).timestamp() * 1000),
                            "fuente": "Radar de Kapildui (© Euskalmet). Estimación del radar. Recalculado.", "p": p})
-        top = sorted(p.items(), key=lambda kv: -kv[1])[:3]
+        top = sorted(p.items(), key=lambda kv: -kv[1])[:4]
         print("%s: %d horas · más lluvia: %s" % (dia, len(fs), ", ".join("%s %s l/m²" % (k.split("|")[0], v) for k, v in top)))
         hechos += 1
     print("Días recalculados: %d" % hechos)
+    e = ecos_fijos()
+    print("Ecos fijos del radar (no se cuentan en las crónicas): %s" % (", ".join(sorted(k.split("|")[0] for k in e)) or "ninguno"))
 
 
 # ---------------------------------------------------------------- una pasada
