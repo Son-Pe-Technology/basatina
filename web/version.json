@@ -1,5 +1,5 @@
 {
- "version": 1089,
+ "version": 1090,
  "apk": 47,
  "files": {
   "abiertos.js": "b12f56430cfbe1edaa5d7f9f0e96df972c6ff4a4",
@@ -367,7 +367,7 @@
   "radar-central.js": "b9edd89bcd2289670ef3b1b0d0231e84a5a25699",
   "radar-viva.js": "a98485eeea6553baac6e2be77263faa5bcc61838",
   "radares-ui.js": "30af8310cb2b52276398201afe0626510e22e254",
-  "radares.js": "ed6e7b75ee9b24e9eb0bd444995cd4c43638d219",
+  "radares.js": "675a0940630ed54ac45c50d1da607c68492e0f06",
   "relax.js": "5da061a10b6e516428eeb8e968478e323614b20a",
   "relieve-inicio.js": "b3fadec7c4f6b80bcc06bdcecd4a0230ed4b96d3",
   "retoques-28nov.js": "d335f34fb3ec7cb3b7e03c8367c3f696588be827",
