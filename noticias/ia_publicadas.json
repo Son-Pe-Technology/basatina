@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "41c9c58d7cb7",
+   "pub": "2026-12-21T11:05Z",
+   "titulo": "Tecnimoem Care adquiere Vitalvia y supera los 15 millones de facturación",
+   "texto": "El grupo navarro Tecnimoem Care, con sede en Viana, ha adquirido la totalidad de Vitalvia, una empresa ubicada en Getxo que comercializa material médico y equipamiento sanitario. Con esta operación, la facturación del grupo navarro ya supera los 15 millones de euros.\n\nFundada en 2004, Vitalvia se dedica a comercializar dispositivos para úlceras por presión, equipos de respiración para domicilios, residencias y hospitales, además de soluciones para facilitar el movimiento y posicionamiento de personas con movilidad reducida. Esta compra se suma a la adquisición anterior de Ugari, que permitió a Tecnimoem Care reforzar su presencia en el mercado ortoprotésico.\n\nLa operación forma parte de la estrategia de crecimiento que Tecnimoem Care desarrolla con Stellum Growth, socio de la compañía desde 2023. El grupo indica que Vitalvia cuenta con especialización en áreas que complementan su oferta y que sus clientes demandaban, lo que permite dar respuestas más completas en los sectores domiciliario, residencial, ortoprotésico y hospitalario.\n\nEnrique Barragán, director general de Tecnimoem Care, señaló que la incorporación de Vitalvia amplía las capacidades del grupo y proporciona nuevas soluciones para los profesionales sociosanitarios. Jon Jauregui, director general y fundador de Vitalvia, indicó que sumarse a un grupo con marca establecida impulsa significativamente su proyecto.\n\nLa integración conservará la actividad, el equipo y la marca de Vitalvia, aprovechando las capacidades comerciales y operativas de ambas organizaciones. Cruces Torres asesoró legalmente la operación, mientras que PKF Attest realizó el análisis financiero.",
+   "pueblo": "Viana",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/21/grupo-navarro-tecnimoem-care-adquiere-compania-vasca-vitalvia-846676-97.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-grupo-navarro-tecnimoem-care-adquiere-la-empresa-vasca-vitalvia/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "2710044946ca",
    "pub": "2026-12-18T19:00Z",
    "titulo": "Una decoradora navarra dirige el balneario con el agua más salada de Europa",
@@ -2337,26 +2356,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "0965e5dbd9d5",
-   "pub": "2026-12-05T02:51Z",
-   "titulo": "Pamplona duplica las citas de matrimonios civiles express por alta demanda",
-   "texto": "El Ayuntamiento de Pamplona amplía el servicio de bodas civiles rápidas, aumentando de ocho a dieciséis las citas mensuales que se celebran los primeros viernes en la Casa Consistorial. La medida incluye una ampliación del horario, que pasará de 11:30 a 13:30 a las 10 a 14 horas. Desde mayo se han celebrado 63 matrimonios mediante este procedimiento, agotándose todas las plazas salvo en el primer mes. Las solicitudes requieren una antelación mínima de 45 días y ya hay reservas confirmadas para los seis primeros meses de 2027.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-duplicara-numero-bodas-civiles-rapidas-celebran-casa-consistorial-debido-demanda-20261204144546.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-duplicara-debido-la-demanda-existente-el-numero-de-bodas"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-18T18:03Z"
+ "t": "2026-12-21T11:05Z"
 }
