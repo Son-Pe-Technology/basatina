@@ -34,7 +34,7 @@ ZONAS = [("Pirineo", 42.86, -1.00), ("Baztan y Bidasoa", 43.17, -1.62), ("Sakana
 ETIQ = [("func", "Funciones y tareas"), ("cat", "Categoría profesional"), ("exp", "Experiencia profesional"), ("est", "Estudios"),
         ("form", "Formación complementaria"), ("idi", "Idiomas"), ("carnet", "Permiso/s de conducir"), ("veh", "Vehículo propio"),
         ("otros", "Otros requisitos"), ("obs", "Observaciones"), ("contrato", "Tipo de Contrato/Prácticas no laborales"),
-        ("dur", "Duración"), ("jornada", "Jornada laboral"), ("horario", "Horario"), ("salario", "Salario")]
+        ("dur", "Duración"), ("jornada", "Jornada laboral"), ("horario", "Horario"), ("salario", "Salario"), ("empresa", "Empresa")]
 
 cj = http.cookiejar.CookieJar()
 web = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
@@ -126,12 +126,13 @@ def lista():
 def ficha(o):
     t = texto(pide(BASE + "empleo/%d" % o["id"])).replace("¶", " ")
     t = re.sub(r"\s+", " ", t)
-    pos = []
+    # cada apartado se busca DETRÁS del anterior (en el orden de la ficha): así la palabra «Salario» escrita dentro de
+    # otro apartado no se confunde con el apartado «Salario» (pasaba en la oferta de Ablitas)
+    pos, desde = [], 0
     for k, e in ETIQ:
-        i = t.find(e + " ")
+        i = t.find(e + " ", desde)
         if i >= 0:
-            pos.append((i, k, e))
-    pos.sort()
+            pos.append((i, k, e)); desde = i + len(e)
     d = {}
     for n, (i, k, e) in enumerate(pos):
         fin = pos[n + 1][0] if n + 1 < len(pos) else len(t)
@@ -156,8 +157,9 @@ def mapa_pueblos():
         print("Sin pueblos (%s): las ofertas irán sin comarca" % e); return {}
     m = {}
     for p in P:
-        for parte in p["n"].split("/"):
-            m.setdefault(nrm(parte), p["pt"])
+        for parte in re.split(r"[/-]", p["n"]) + [p["n"]]:
+            if nrm(parte):
+                m.setdefault(nrm(parte), p["pt"])
     return m
 
 
@@ -181,8 +183,10 @@ def main():
         print("Solo %d ofertas: algo ha cambiado en la web del SNE. No se publica nada." % len(L)); return 1
     M = mapa_pueblos()
     nuevas = 0
-    hoy = datetime.now(MAD).strftime("%Y-%m-%d")
+    hoy = datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")      # cuándo la vio el robot por primera vez (para «nuevas»)
     for o in L:
+        o["z"] = comarca(o["pueblo"], M)
+        o["url"] = BASE + "empleo/%d" % o["id"]
         g = guardadas.get(o["num"])
         if g and g.get("f"):
             o["f"], o["vista"] = g["f"], g.get("vista", hoy)
@@ -196,8 +200,6 @@ def main():
                 print("  ficha %s sin leer: %s" % (o["num"], e)); o["f"] = {}
             o["vista"] = hoy
             nuevas += 1
-        o["z"] = comarca(o["pueblo"], M)
-        o["url"] = BASE + "empleo/%d" % o["id"]
     J = {"gen": int(time.time()), "total": len(L), "fuente": "Servicio Navarro de Empleo – Nafar Lansare (Gobierno de Navarra)",
          "web": LISTA, "ofertas": L}
     if PRUEBA:
