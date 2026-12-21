@@ -34,7 +34,7 @@ const GRUPOS=[
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
  ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
- ['Para los peques','foto-cab2-peques2.webp','Sonia U.P.',SOLO+'peques'],
+ ['Para los peques','foto-cab2-peques2.webp','Pedrito',SOLO+'peques'],
  ['Historia','foto-panel-historia.webp','Sonia U.P.',['reyno','voces','antes']],
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','juegos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */

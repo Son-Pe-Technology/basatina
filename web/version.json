@@ -1,5 +1,5 @@
 {
- "version": 1101,
+ "version": 1102,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -29,7 +29,7 @@
   "btt-plus.js": "8f2d7031369d384c643833ba6342fcabae83276d",
   "c12.jpg": "ac3fa4c4bc823c0b64c7c69990cf891eb00e6319",
   "c14.jpg": "00f5a26af1b6c701d5ffd8b64b9832f8c3b3fe03",
-  "cabeceras-fotos.js": "440828c60d70eafc00163eb6e6f64f0a6f8c48d7",
+  "cabeceras-fotos.js": "b5f08c6e905a1ec15864e57d87655f2166db2705",
   "camino-santiago.js": "4303535ecbb118e7fb0b51fccd6425d16f296c36",
   "caza.js": "823219a3c62b9d3576d0f1ea2090d76876ced2da",
   "chinchon.js": "b45c8fb64fd79aa3e3993f1dc4e6ade151490161",
@@ -313,7 +313,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "f5b4d76e8cf9f0f585bcdea6b56fde40f2872ba6",
-  "index.html": "23edd40d404ae725e0adefab193ad2a387828ceb",
+  "index.html": "c2bdf3c10504072f9c950ba607fb95281ad12bbe",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
@@ -344,7 +344,7 @@
   "mejoras-sonia.js": "2c7a18641e4dbc80d832efa62854929c5732f5c0",
   "mejoras.js": "2a5e228df91953d2134c423f68f8419878b9c2c3",
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
-  "menu-cristal.js": "b9b73db83cfd0552393ad68615e4e4875a5d83ea",
+  "menu-cristal.js": "a30d8cb88e849454bd1d6378c8a844cae1edf862",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "e70b24a30d748cce6ef8c10a5b4b01c58f3b7571",
   "menu6.js": "715bb0c2b44b236b0b56367017913a2cffc611e0",
