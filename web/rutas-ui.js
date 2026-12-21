@@ -189,7 +189,7 @@ function ruCardHtml(r) {
   return `<div class="card ruCard" data-i="${r.i}"><canvas class="ruMini" data-i="${r.i}"></canvas>
    <div class="ruTx"><b class="ruNom">${ruE(r.n)}</b>
     <div class="note">${ruE(ruT(r.zona))} · ${ruE(ruT(r.circ ? 'circular desde {p}' : 'sale de {p}', {p: r.pueblo}))}${d}</div>
-    <div class="ruDat"><span class="ruDif" style="background:${RU_DIF[r.dif]}">${ruT(r.dif)}</span><span>${ruI('ruler', 14)} ${ruF(r.km)} km</span><span>${ruI('trend-up', 14)} ${r.up} m</span><span>${ruI('clock', 14)} ${ruH(r.h)}</span></div>
+    <div class="ruDat"><span class="ruDif" style="background:${({'Moderada':'#a06c00','Difícil':'#c75300'})[r.dif]||RU_DIF[r.dif]}">${ruT(r.dif)}</span><span>${ruI('ruler', 14)} ${ruF(r.km)} km</span><span>${ruI('trend-up', 14)} ${r.up} m</span><span>${ruI('clock', 14)} ${ruH(r.h)}</span></div>
     ${ruSpark(r)}</div></div>`;
 }
 function ruSpark(r) {const p = r.pf, mn = Math.min(...p), mx = Math.max(...p), rg = Math.max(30, mx - mn), W = 200, H = 26;

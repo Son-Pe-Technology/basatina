@@ -49,7 +49,7 @@ window.lcExtra=function(el,y,m,LCS){const F=feMes(y,m),by={};F.forEach(e=>(by[e.
     b.insertAdjacentHTML('beforeend',`<span style="position:absolute;top:1px;right:2px;font-size:11px;line-height:1">${L[0].ico}</span>`);b.title=L.map(e=>e.t).join(' · ');});
   // el día elegido, si tiene fenómeno, se cuenta arriba
   const sel=by[LCS],top=el.querySelector('.card');
-  if(sel&&top)top.insertAdjacentHTML('beforeend',sel.map(e=>`<div style="margin-top:8px;padding:8px 10px;border-radius:10px;background:linear-gradient(90deg,#1a237e,#4a148c);color:#fff;line-height:1.45"><b>${e.ico} ${esc(e.t)}</b><div style="font-size:13px;opacity:.92">${esc(e.d)}</div></div>`).join(''));
+  if(sel&&top)top.insertAdjacentHTML('beforeend',sel.map(e=>`<div class="noFB" style="margin-top:8px;padding:8px 10px;border-radius:10px;background:linear-gradient(90deg,#1a237e,#4a148c);color:#fff;line-height:1.45"><b>${e.ico} ${esc(e.t)}</b><div style="font-size:13px;opacity:.92">${esc(e.d)}</div></div>`).join(''));
   // leyenda y lista del mes, debajo del calendario
   const cal=el.querySelector('.calG:not(.calH)'),card=cal&&cal.closest('.card');
   if(card)card.insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:4px">🌠 lluvia de estrellas · 🌒💍 eclipse · ☀️🌱🍂 solsticio o equinoccio</div>`+

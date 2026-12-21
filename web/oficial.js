@@ -97,7 +97,7 @@
   function abrir(u){try{if(typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.openUrl)window.AndroidNet.openUrl(u);else window.open(u,'_blank');}catch(e){window.open(u,'_blank');}}
   window.bnaAbrirFuente=abrir;
   const dom=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
-  const enlace=k=>{const f=FUENTES[k];return `<a href="#" data-url="${f[1]}" class="bnaSrcA" style="color:var(--acc);text-decoration:underline">${f[0].split(' · ')[0]} ↗ <span style="opacity:.75">(${dom(f[1])})</span></a>`;};
+  const enlace=k=>{const f=FUENTES[k];return `<a href="#" data-url="${f[1]}" class="bnaSrcA" style="color:var(--acc);text-decoration:underline">${f[0].split(' · ')[0]} ↗ <span style="opacity:.95">(${dom(f[1])})</span></a>`;};
 
   // estilos
   const st=document.createElement('style');

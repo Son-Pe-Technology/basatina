@@ -21,7 +21,7 @@ const ANOS=[
  ['ortofoto_10000_1945','1945–1946','Vuelo americano «serie A», en blanco y negro'],
  ['ortofoto_10000_1957','1956–1957','El «vuelo americano», en blanco y negro','AMS_1956-1957'],
  ['ortofoto_5000_1966','1966–1971','Blanco y negro'],
- ['ortofoto_5000_1982_1984','1982–1984','Blanco y negro (no cubre toda Navarra)'],
+ ['ortofoto_5000_1982_1984','1982–1984','Blanco y negro (no cubre toda Navarra)','Nacional_1981-1986'],
  ['ortofoto_5000_1992_1996','1992–1996','Blanco y negro'],
  ['ortofoto_5000_98_00','1998–2000','Las primeras en color','OLISTAT'],
  ['ortofoto_5000_2008','2008','Color','PNOA2008'],
@@ -37,17 +37,27 @@ const ANOS=[
    La prueba se repite cada 10 minutos, así que cuando IDENA se arregle se vuelve a usar sola. */
 const VIA={};// capa -> {v:'idena'|'ign'|'nada', t:momento}
 const fila=k=>ANOS.find(a=>a[0]===k)||[k,k,'',null];
-async function prueba(capa){const ya=VIA[capa];if(ya&&Date.now()-ya.t<600000)return ya.v;
-  const bb='-185000,5280000,-180000,5285000';// un trozo de Pamplona y alrededores
-  let v='idena';
-  try{const r=await fetch(WMS.replace('{bbox-epsg-3857}',bb)+capa,{cache:'no-store'});const ct=(r.headers.get('content-type')||'');
-    if(!r.ok||!ct.startsWith('image'))v=fila(capa)[3]?'ign':'nada';}
-  catch(e){v=fila(capa)[3]?'ign':'nada';}
-  VIA[capa]={v,t:Date.now()};return v;}
+/* 21 dic. 2026 (Sonia: «sigue sin estar disponible»):
+   · cada prueba espera como mucho 6 segundos (antes, si IDENA se quedaba colgado, la pantalla no pasaba de «Cargando las fotos…»);
+   · también se prueba la foto del IGN antes de usarla, y no vale una foto vacía (toda de un color);
+   · si el año elegido no está, al abrir se pone solo el primer año antiguo que sí se ve, y los que ahora no están lo dicen en la lista. */
+async function mira(url){const c=typeof AbortController==='function'?new AbortController():null,t=setTimeout(()=>{if(c)c.abort();},6000);
+  try{const r=await fetch(url,{cache:'no-store',signal:c?c.signal:undefined});
+    if(!r.ok||!(r.headers.get('content-type')||'').startsWith('image'))return 0;
+    const b=await r.blob();return b.size>2500?2:1;}   // 2: foto de verdad · 1: imagen vacía · 0: no responde
+  catch(e){return 0;}finally{clearTimeout(t);}}
+const EN_CURSO={};
+function prueba(capa){const ya=VIA[capa];if(ya&&Date.now()-ya.t<600000)return Promise.resolve(ya.v);
+  return EN_CURSO[capa]||(EN_CURSO[capa]=(async()=>{
+    const bb='-185000,5280000,-180000,5285000';// un trozo de Pamplona y alrededores
+    const a=await mira(WMS.replace('{bbox-epsg-3857}',bb)+capa);let v=a===2?'idena':'nada';
+    if(a!==2&&fila(capa)[3]&&await mira(IGN.replace('{bbox-epsg-3857}',bb)+fila(capa)[3])===2)v='ign';
+    if(v==='nada'&&a===1)v='idena';   // IDENA responde, pero ese año no tiene foto justo en Pamplona
+    VIA[capa]={v,t:Date.now()};delete EN_CURSO[capa];opciones();return v;})());}
 const urlDe=capa=>{const x=VIA[capa];return x&&x.v==='ign'?IGN+fila(capa)[3]:WMS+capa;};
 const ANTES0='ortofoto_10000_1957',AHORA0='ortofoto_5000_2025';
 const NAV=[[-2.6,41.85],[-0.65,43.35]];
-let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false;
+let A=null,B=null,POS=50,ANT=ANTES0,AHO=AHORA0,listo=false,CAMBIO='';   // CAMBIO: el año que se quería ver y ahora no está
 
 const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Ayer y hoy</b>
   <div class="note" style="margin-top:4px;line-height:1.5">Las fotos aéreas antiguas de Navarra junto a las de hoy. Arrastra la raya del medio para ver cómo ha cambiado tu pueblo: casas, caminos, campos y montes.</div></div>
@@ -70,8 +80,8 @@ const st=document.createElement('style');st.textContent=`
 #t-antes .aaSug .btn{text-align:left;justify-content:flex-start;width:100%}#t-antes .aaSug small{color:#7a8a78;margin-left:6px}
 #t-antes .aaFila{display:flex;gap:8px;margin-top:8px}#t-antes .aaFila .btn{flex:1}
 #t-antes .aaAnos{display:flex;gap:8px;margin-top:8px}
-#t-antes .aaAnos label{flex:1;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:800;color:#4a5a48;letter-spacing:.04em;text-transform:uppercase}
-#t-antes .aaAnos select{font-size:15px;padding:8px;border-radius:10px;border:1px solid #d5dfd0;background:#fff;text-transform:none;letter-spacing:0;font-weight:600;color:#1e2a1c}
+#t-antes .aaAnos label{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:800;color:#4a5a48;letter-spacing:.04em;text-transform:uppercase}
+#t-antes .aaAnos select{width:100%;min-width:0;box-sizing:border-box;font-size:15px;padding:8px;border-radius:10px;border:1px solid #d5dfd0;background:#fff;text-transform:none;letter-spacing:0;font-weight:600;color:#1e2a1c}
 #t-antes .aaMapa{position:relative;height:62vh;min-height:340px;margin:0 6px 8px;border-radius:18px;overflow:hidden;background:#d9ddd6;touch-action:none}
 #t-antes .aaM{position:absolute;inset:0}
 #t-antes #aaM2{clip-path:inset(0 0 0 50%)}
@@ -86,7 +96,7 @@ const st=document.createElement('style');st.textContent=`
 #t-antes .aaNota{margin:0 10px 6px}#t-antes .aaPie{margin:0 10px 14px;font-size:12px}`;
 document.head.appendChild(st);
 
-function opciones(){const o=(sel)=>ANOS.map(([k,n])=>`<option value="${k}"${k===sel?' selected':''}>${X(n)}</option>`).join('');
+function opciones(){const o=(sel)=>ANOS.map(([k,n])=>`<option value="${k}"${k===sel?' selected':''}>${X(n)}${VIA[k]&&VIA[k].v==='nada'?' · ahora no':''}</option>`).join('');
   $('aaA').innerHTML=o(ANT);$('aaB').innerHTML=o(AHO);}
 opciones();
 function etiquetas(){const n=k=>(ANOS.find(a=>a[0]===k)||['',k,''])[1],d=k=>(ANOS.find(a=>a[0]===k)||['','',''])[2];
@@ -96,6 +106,7 @@ function etiquetas(){const n=k=>(ANOS.find(a=>a[0]===k)||['',k,''])[1],d=k=>(ANO
     if(x.v==='ign')return ` Las fotos de ${n(k)} salen ahora del IGN, porque el servidor de IDENA no las está dando.`;
     if(x.v==='nada')return ` IDENA no está dando ahora las fotos de ${n(k)} (sale gris). Suele ser un fallo pasajero de su servidor: prueba más tarde.`;return '';};
   t+=av(ANT)+(AHO!==ANT?av(AHO):'');
+  if(CAMBIO&&CAMBIO!==ANT)t+=` Las de ${n(CAMBIO)} no están disponibles ahora en el servidor de IDENA: por eso sale otro año. Puedes elegir otro arriba.`;
   $('aaNota').textContent=t;}
 
 function carga(src,css){return new Promise((ok,ko)=>{const e=document.createElement(css?'link':'script');if(css){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
@@ -110,7 +121,14 @@ async function arranca(){if(listo){A&&A.resize();B&&B.resize();return;}
   av.style.display='';av.textContent='Cargando las fotos…';
   try{if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}}catch(e){}
   if(!window.maplibregl){av.textContent='No se ha podido cargar el mapa. Prueba otra vez con cobertura.';return;}
-  listo=true;await Promise.all([prueba(ANT),prueba(AHO)]);av.style.display='none';
+  listo=true;await Promise.all([prueba(ANT),prueba(AHO)]);
+  if(VIA[ANT].v==='nada'){av.textContent='Buscando un año que se pueda ver…';
+    const otros=ANOS.map(a=>a[0]).filter(k=>k!==ANT&&k!==AHO);await Promise.all(otros.map(prueba));
+    const si=otros.find(k=>VIA[k].v!=='nada');
+    if(si){CAMBIO=ANT;ANT=si;opciones();}}
+  if(VIA[ANT].v==='nada'&&VIA[AHO].v==='nada'){listo=false;av.innerHTML='<div>El servidor de fotos aéreas del Gobierno de Navarra (IDENA) no responde ahora mismo.<br><button class="btn" id="aaOtra" style="margin-top:12px">Probar otra vez</button></div>';
+    $('aaOtra').onclick=()=>{for(const k in VIA)delete VIA[k];arranca();};return;}
+  av.style.display='none';
   const yo=(typeof MYPOS!=='undefined'&&MYPOS&&MYPOS.la)?MYPOS:null,c0=yo?[yo.lo,yo.la]:[-1.6432,42.8125],z0=yo?16:15;
   const op=(id,capa)=>({container:id,style:estilo(capa),center:c0,zoom:z0,minZoom:9,maxZoom:18.5,maxBounds:[[-3.2,41.5],[0,43.7]],
     attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,fadeDuration:0});

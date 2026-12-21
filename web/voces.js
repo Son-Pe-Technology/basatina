@@ -48,6 +48,7 @@ const st=document.createElement('style');st.textContent=`
 #t-voces .vcF input,#t-voces .vcF select,#t-voces .vcF textarea{width:100%;box-sizing:border-box}
 body.aitona #t-voces .vcH .vcT{font-size:22px}
 #t-voces .vcGr{display:flex;gap:8px;margin:2px 0 8px}#t-voces .vcGr .btn{flex:1;border-radius:14px;padding:9px 6px;line-height:1.2}
+#t-voces .vcGr .btn{flex-direction:column!important}
 #t-voces .vcGr .btn small{display:block;font-size:11.5px;font-weight:500;opacity:.8;margin-top:2px}
 #t-voces .vcGr .btn.on{background:#3d7031;color:#fff;border-color:#3d7031}`;
 document.head.appendChild(st);

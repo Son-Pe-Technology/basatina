@@ -58,7 +58,7 @@ body:not(.light):not(.bna):not(.alegre) .nwTkC b{color:#90caf9}.nwTkC i{font-sty
 .tmBol{white-space:pre-wrap;font-size:14px;line-height:1.45;max-height:340px;overflow:auto;background:rgba(0,0,0,.03);border-radius:10px;padding:10px}
 .tmLvl{display:inline-block;border-radius:8px;padding:3px 10px;font-weight:800;color:#fff}
 .tmMes{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}.tmMes button{flex:none;border:1px solid var(--line);background:none;color:inherit;border-radius:10px;padding:6px 9px;font:inherit;font-size:13px;cursor:pointer;text-transform:capitalize}
-.tmMes button.on{background:#e09b00;color:#fff;border-color:transparent;font-weight:700}
+.tmMes button.on{background:#9a6400;color:#fff;border-color:transparent;font-weight:700}
 .tmProd{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}.tmProd:first-child{border-top:0}.tmProd .e{font-size:24px;width:32px;text-align:center}
 .jdBox{background:linear-gradient(180deg,#e9f1e3,#dbe7d2);color:#1d2b23;border-radius:16px;padding:12px;margin:10px 0;display:flex;flex-direction:column;gap:10px}
 .jdBox canvas{width:100%;max-width:440px;align-self:center;border-radius:12px;background:#dfe4e2;touch-action:none}

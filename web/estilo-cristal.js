@@ -36,8 +36,23 @@ html body section.ecOn>#pvSec.cfFoto:before,html body section.ecOn>#pvSec.cfFoto
 html body section.ecOn>#pvSec.cfFoto .pvsT{bottom:22px!important}
 html body section.ecOn>#pvSec .cfFirma{bottom:18px!important}
 html body section.ecOn>.note,html body section.ecOn>p,html body section.ecOn>h2,html body section.ecOn>h3,html body section.ecOn>.cfCred,html body section.ecOn>.cfCred a,html body section.ecOn>.fsCred{color:rgba(255,255,255,.82)!important}
+/* 21 dic. 2026 (Sonia: «los textos de final de página, casi siempre fuentes, no suelen verse»): el pie (fuente oficial, datos,
+   proyecto independiente y crédito de la foto) en letra blanca sobre una franja oscura, para que se lea con cualquier foto detrás */
+html body section.ecOn>.bnaPie,html body section.ecOn>.bnaLeg,html body section.ecOn>.cfCred,html body section.ecOn>.fsCred{color:#fff!important;opacity:1!important;background:rgba(12,22,16,.62)!important;border:0!important;border-radius:14px!important;padding:10px 12px!important;margin-left:0!important;margin-right:0!important;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+html body section.ecOn>.bnaPie *,html body section.ecOn>.bnaLeg *,html body section.ecOn>.cfCred *{color:#fff!important;opacity:1!important}
+html body section.ecOn>.bnaPie .na,html body section.ecOn>.bnaLeg .na,html body section.ecOn>.note .na{color:#ff9d80!important}
+/* 21 dic. 2026 (Sonia): las notas y los rótulos sueltos que van directamente sobre la foto (no dentro de un cuadro), en blanco */
+html body section.ecOn>.note a,html body #t-montana.ecOn .mnMes,html body #t-montana.ecOn #mnBody>.note,html body #t-monte.ecOn #ruN,html body #t-sismo.ecOn>.row>.note,
+html body #t-pueblos.ecOn #pbList>.note,html body #t-pueblos.ecOn #pbList>.note *,html body #t-super.ecOn #suSemana>.note,html body #t-cines.ecOn #ciL>.note,html body #t-padel.ecOn #pdV1>.note,html body #t-padel.ecOn #pdV1>.note a,html body #t-padel.ecOn #pdL>.note,
+html body #t-gps.ecOn>.noFB>.note{color:#fff!important;opacity:1!important;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+html body section.ecOn>.note,html body section.ecOn>p{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+/* 21 dic. 2026 (Sonia): dentro de los cuadros claros, la segunda línea de cada fila (fecha, sitio…) era un gris muy flojo */
+html body section.ecOn .st .s,html body section.ecOn .st .s>*:not(a):not(.pill){color:#556471!important}
+/* 21 dic. 2026: los botones de cristal que van sobre la foto, con la foto difuminada detrás (como en el menú), para que la letra blanca se lea también con fotos claras o muy recargadas */
+html body section.ecOn .ruHm .bnHm>.bnHmB,html body section.ecOn>.seg>button:not(.on),html body section.ecOn>div:not(.card)>.seg>button:not(.on),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button:not(.bnHmB):not(.on),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.mapm)>div:not(.card):not(.bnHmL):not(.fbFila):not(.mapm)>button:not(.on){-webkit-backdrop-filter:blur(10px) brightness(.8);backdrop-filter:blur(10px) brightness(.8);text-shadow:0 1px 3px rgba(0,0,0,.5)}
+html body #t-noticias.ecOn .iaPie{color:#556471!important}
 /* ☰ de cada pantalla y filtros fuera de las tarjetas: cristal */
-html body section.ecOn>.m6Tabs.m6Hm>.m6HmB,html body section.ecOn>.bnHm>.bnHmB,html body section.ecOn>.ruHm .bnHm>.bnHmB{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important;border-radius:14px!important;min-height:50px}
+html body section.ecOn>.m6Tabs.m6Hm>.m6HmB,html body section.ecOn>.bnHm>.bnHmB,html body section.ecOn .ruHm .bnHm>.bnHmB{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important;border-radius:14px!important;min-height:50px}
 html body section.ecOn>.m6Tabs.m6Hm{margin-left:14px!important;margin-right:14px!important}
 html body section.ecOn>.m6Tabs.m6Hm .m6HmI{display:none!important}
 html body section.ecOn>.m6Tabs.m6Hm .m6HmT{padding-left:6px}
@@ -55,8 +70,8 @@ html body section.ecOn .m6Tabs.m6Hm>.m6HmL>button.on,html body section.ecOn .bnH
 html body section.ecOn .m6Tabs.m6Hm>.m6HmL>button b,html body section.ecOn .bnHm>.bnHmL>button b{color:#fff!important}
 html body section.ecOn .bnHm:has(>.bnHmL:empty){display:none!important}
 /* filas de botones fuera de las tarjetas (p. ej. Agenda cultural · Navarra en fiestas): cristal */
-html body section.ecOn>.seg>button,html body section.ecOn>div:not(.card)>.seg>button,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button:not(.bnHmB),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important}
-html body section.ecOn>.seg>button.on,html body section.ecOn>div:not(.card)>.seg>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs)>div:not(.card):not(.bnHmL)>button.on{background:rgba(255,255,255,.92)!important;color:#14261c!important;border-color:transparent!important}
+html body section.ecOn>.seg>button,html body section.ecOn>div:not(.card)>.seg>button,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button:not(.bnHmB),html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.mapm)>div:not(.card):not(.bnHmL):not(.fbFila):not(.mapm)>button{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.38)!important;color:#fff!important;box-shadow:none!important}
+html body section.ecOn>.seg>button.on,html body section.ecOn>div:not(.card)>.seg>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.bnHm)>button.on,html body section.ecOn>div:not(.card):not(#pvSec):not(.m6Tabs):not(.mapm)>div:not(.card):not(.bnHmL):not(.fbFila):not(.mapm)>button.on{background:rgba(255,255,255,.92)!important;color:#14261c!important;border-color:transparent!important}
 /* 20 dic. 2026 (Pedro): sin el desplegable de pantallas (☰ «Ahora», «Caudal»…): esas pantallas ya están en el panel del menú */
 html body section.ecOn:not(#t-about):not(#t-fuentes):not(#t-creditos)>.m6Tabs{display:none!important}
 /* los desplegables abiertos, por encima de las tarjetas de debajo (antes se abrían pero quedaban tapados) */
@@ -105,6 +120,9 @@ PROPIA.camaras='foto-fondo-camaras2.webp';   // 20 dic. 2026 (Sonia): el poste m
 PROPIA.astro='foto-fondo-astro.webp';PROPIA.medic='foto-fondo-medic.webp';
 /* 20 dic. 2026 (Sonia): El tiempo (foto-subcarpeta-eltiempo-Pedrito.jpg) y Energía (foto-subcarpeta-energia-Miren-IG.jpg), enteras y guardadas en el móvil */
 PROPIA.tiempo='foto-fondo-tiempo.webp';PROPIA.energia='foto-fondo-energia.webp';
+/* 21 dic. 2026 (Sonia): Para los peques salía primero con la rayuela y al momento saltaba a la foto antigua (el parque de noche): ahora solo la rayuela, girada para que se vea entera a lo alto.
+   A pie: foto-a-pie.jpg de Drive. Historia de nuestra gente y Ayer y hoy: la foto nueva del apartado Historia (foto-ppal-historia.jpg de Drive) */
+PROPIA.peques='foto-fondo-peques.webp';PROPIA.monte='foto-fondo-monte.webp';PROPIA.voces=PROPIA.antes='foto-panel-historia.webp';
 PROPIA.cultura='foto-panel-ocio.webp';window.ecPropia=PROPIA;
 const fotoAdmin=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return !!(x&&x.f);};
 function fondo(s){const pv=$('pvSec');if(!pv)return;
