@@ -1,8 +1,8 @@
 {
- "version": 1092,
+ "version": 1093,
  "apk": 47,
  "files": {
-  "abiertos.js": "b12f56430cfbe1edaa5d7f9f0e96df972c6ff4a4",
+  "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
   "accesos-libres.js": "e8294e5451ba17b7751cd8a910c2250d6e149d5a",
   "agenda-cultural.js": "d39be1944d7414c8de1e32177a431cd90cf7b0c8",
   "agenda.js": "d217eb1da429425e2cfb8a4c63541f3568df3541",
