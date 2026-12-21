@@ -38,6 +38,11 @@ PALETA = {
     (115, 255, 32): 0.15, (53, 212, 32): 0.25, (0, 170, 0): 0.35, (0, 85, 0): 0.45,
     (0, 255, 255): 0.75, (0, 170, 255): 1.25, (0, 85, 255): 1.75,
 }
+# Ecos fijos del radar (21 dic. 2026): sitios donde el radar marca lluvia casi todos los días aunque no llueva
+# (Lerga). Los detecta solo raspberry/rios/cronicas_datos.py con el historial y los apunta en este archivo; esos
+# pueblos no salen en lluvia_caida.json, así la app enseña el dato del pueblo de al lado, que sí es lluvia de verdad.
+ECOS = "/datos/radar/historial/ecos.json"
+ECOS_FIJOS = {"Lerga"}   # por si el archivo aún no existe
 VIEJA_MIN = 150  # una imagen de hace más de 2 h y media (sin lluvia, kapildui.py solo baja cada hora y Euskalmet va con ~30 min de retraso) ya no vale para «ahora» ni para «última hora»
 
 
@@ -156,6 +161,11 @@ def main():
     ahora = datetime.datetime.now()
     hoy = ahora.date()
     P = [p for p in pueblos() if km((p[1], p[2]), CENTRO) <= ALCANCE_KM]
+    try:
+        ecos = set(json.load(open(ECOS, encoding="utf-8")).get("ecos", []))
+    except (OSError, ValueError):
+        ecos = set()
+    P = [p for p in P if p[0] not in ECOS_FIJOS and "%s|%.3f" % (p[0], p[1]) not in ecos]
     if not P:
         apunta("sin pueblos dentro del alcance del radar"); return
 
