@@ -469,11 +469,24 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> web.getSettings().setTextZoom(z));
         }
 
+        /** 🌊 Ríos de los que quiere avisos de crecida (21 dic. 2026, APK 6.7): ["arga","irati",…] */
+        @JavascriptInterface
+        public void setRios(final String json) {
+            try { new org.json.JSONArray(json); } catch (Exception e) { return; }
+            getSharedPreferences("rio", MODE_PRIVATE).edit().putString("rios", json).apply();
+            new Thread(() -> RiosPush.aplicar(MainActivity.this)).start();
+        }
+
+        /** 🌊 Ríos marcados (para pintar Ajustes) */
+        @JavascriptInterface
+        public String getRios() { return RiosPush.elegidos(MainActivity.this).toString(); }
+
         /** Guarda la configuración de avisos y, si se activan, pide permiso para notificar */
         @JavascriptInterface
         public void setAlerts(final String json) {
             getSharedPreferences("rio", MODE_PRIVATE).edit().putString("alerts", json).apply();
             new Thread(() -> LluviaPush.aplicar(MainActivity.this)).start();   // 🌧️⏱️ tema de la celda (17 dic. 2026)
+            new Thread(() -> RiosPush.aplicar(MainActivity.this)).start();     // 🌊 temas de los ríos (21 dic. 2026)
             try {
                 JSONObject jj = new JSONObject(json);
                 JSONObject ll = jj.optJSONObject("lluvia"), vv = jj.optJSONObject("viento"), ti = jj.optJSONObject("tiempo");
