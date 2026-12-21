@@ -7,6 +7,8 @@
 #  · Balonmano de cantera: juvenil, cadete, infantil y alevín (misma web), toda la temporada.
 #  · Metido a mano el 20 dic. 2026 (se mantiene): atletismo (ids «atl»), Osasuna en LaLiga («osa»)
 #    y Anaitasuna en División de Honor Plata («ana»).
+#  · Metido a mano el 21 dic. 2026 (se mantiene): fútbol y fútbol sala de la Federación Navarra de Fútbol
+#    («fnf», con categoría y grupo), ciclismo («cic») e hípica («hip»).
 #  · El resto (lo metido a mano) se mantiene. Se guardan los partidos de los últimos 7 días (resultados).
 #  · Si una fuente falla, se conservan sus partidos de la vez anterior.
 #  Campo «o» = orden de la liga dentro de su deporte (1 = la más alta).
@@ -227,7 +229,8 @@ def traer_balonmano():
 # 20 dic. 2026: misma web que el balonmano sénior. Toda la temporada que queda (no solo 75 días), porque
 # al principio se metió a mano desde los calendarios de la federación (ids «can…»). Si no trae nada,
 # se conservan los de antes.
-CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11), ("ALEVIN", "Alevín", 12))
+CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11), ("ALEVIN", "Alevín", 12),
+           ("BENJAMIN", "Benjamín", 13))
 def traer_cantera():
     pag = get(BASE_BM + "maqueta/")
     tok = re.search(r'name="client-token" content="([^"]+)"', pag).group(1)
@@ -240,7 +243,7 @@ def traer_cantera():
     for cat in api(tipo="selectores", t=31, am=0, s=1, se=0).get("categorias", []):
         for co in api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"]).get("competiciones", []):
             n = co["nombre"].upper().replace("Í", "I")
-            if not n.startswith("LIGA") or "JDN" in n or "JUEGOS" in n:
+            if not (n.startswith("LIGA") or n.startswith("COPA")) or "JDN" in n or "JUEGOS" in n:
                 continue
             c = next((c for c in CANTERA if c[0] in n), None)
             if not c:
@@ -249,10 +252,12 @@ def traer_cantera():
             tors = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"], comp=co["id"]).get("torneos", [])
             for t in tors:
                 tn = t.get("nombre") or ""
+                # 21 dic. 2026: categoría («cat»), liga («comp») y grupo («gr») por separado, como en la pantalla
                 m = re.search(r"DEL (\d+)\D+ AL (\d+)", tn.upper())
-                comp = "%s %s" % (c[1], "femenino" if gen == "f" else "masculino") + (
-                    " · puestos %d.º-%d.º" % (int(m.group(1)), int(m.group(2))) if m else
-                    (" · " + nombre(tn).lower() if len(tors) > 1 and tn else ""))
+                g = re.search(r"GRUPO ([A-Z])\b", tn.upper())
+                comp = "%s %s %s" % ("Copa" if n.startswith("COPA") else "Liga", c[1].lower(), "femenina" if gen == "f" else "masculina")
+                gr = ("Puestos %d.º-%d.º" % (int(m.group(1)), int(m.group(2))) if m else
+                      "Grupo " + g.group(1) if g else (nombre(tn) if len(tors) > 1 and tn else ""))
                 d = api(tipo="torneo", id=t["id"])
                 for p in d.get("partidos", []):
                     f, h = (p.get("fecha") or " ").split(" ")[0], (p.get("fecha") or "  ").split(" ")[1][:5]
@@ -260,7 +265,7 @@ def traer_cantera():
                         continue
                     vistos.add(p["id"])
                     res = "%s-%s" % (p["gl"], p["gv"]) if f < hoy and p.get("gl") is not None and p.get("gv") is not None else ""
-                    out.append({"id": "can" + str(p["id"]), "dep": "balonm", "comp": comp, "o": c[2], "gen": gen,
+                    out.append({"id": "can" + str(p["id"]), "dep": "balonm", "cat": c[1], "comp": comp, "gr": gr, "o": c[2], "gen": gen,
                                 "loc": nombre(p["l"]["n"]), "vis": nombre(p["v"]["n"]), "f": f,
                                 "h": "" if (h == "00:00" or not p.get("confirmada")) else h,
                                 "lugar": nombre(p.get("campo") or ""),

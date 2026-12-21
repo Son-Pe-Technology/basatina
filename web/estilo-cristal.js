@@ -143,11 +143,13 @@ function marca(){try{prestada(document.querySelector('section.on'));}catch(e){}d
 
 /* ---------- Deporte: Deporte, Equipos y Categoría en desplegables ---------- */
 function deporte(){const hm=window.bnHmFiltro;if(typeof hm!=='function')return;
-  const d=$('dpDep'),g=$('dpGen'),c=$('dpComp');if(!d||!g||!c||d.dataset.bnHm)return;
+  const d=$('dpDep'),g=$('dpGen'),c=$('dpComp'),gr=$('dpGrp');if(!d||!g||!c||d.dataset.bnHm)return;
   if(!d.querySelector('button'))return;   // aún sin pintar
   const box=document.createElement('div');box.className='ecDp';d.before(box);
-  const f1=hm(d,'Deporte'),f2=hm(g,'Equipos'),f3=hm(c,'Categoría');
-  if(f1)f1.classList.add('ecDpDep');[f1,f2,f3].forEach(f=>{if(f)box.appendChild(f);});if(f3)f3.classList.add('ecAncho');}
+  const f1=hm(d,'Deporte'),f2=hm(g,'Equipos'),f3=hm(c,'Categoría'),f4=gr?hm(gr,'Liga y grupo'):null;
+  if(f1)f1.classList.add('ecDpDep');[f1,f2,f3,f4].forEach(f=>{if(f)box.appendChild(f);});if(f3)f3.classList.add('ecAncho');if(f4)f4.classList.add('ecAncho');
+  /* el desplegable de grupo solo se ve cuando tiene algo que elegir */
+  if(f4){const ve=()=>{f4.style.display=gr.querySelector('button')?'':'none';};ve();new MutationObserver(ve).observe(gr,{childList:true});}}
 
 /* ---------- Agenda cultural: el tipo (Conciertos, Teatro…) en un desplegable ---------- */
 function agenda(){const hm=window.bnHmFiltro,c=$('agCat');if(typeof hm!=='function'||!c||c.dataset.bnHm||c.querySelectorAll('button').length<5)return;hm(c,'Tipo');}
