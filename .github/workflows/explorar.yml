@@ -1,0 +1,19 @@
+# Temporal (22 dic. 2026): exploración de fuentes para guardias, DESA y voluntariado. Se borra al terminar.
+name: Explorar fuentes
+on:
+  push:
+    paths: ['tools/explorar_22dic.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyshp
+      - run: python3 tools/explorar_22dic.py
+      - run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add tools/explorar_info.txt; git commit -m "Exploración de fuentes" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"; git push origin "HEAD:${GITHUB_REF_NAME}"
