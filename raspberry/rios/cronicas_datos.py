@@ -292,6 +292,21 @@ def ecos_fijos(minimo_dias=7):
     return ecos
 
 
+ECOS_ARCH = os.path.join(HIST, "ecos.json")   # lo lee también lluvia_caida.py, para no enseñar el eco en la app
+
+
+def ecos_guardados():
+    return set((lee_json(ECOS_ARCH, {}) or {}).get("ecos", []))
+
+
+def actualiza_ecos():
+    """Junta los ecos de ahora con los ya conocidos (un eco no se olvida solo: para quitar uno, se borra del archivo)."""
+    e = ecos_fijos() | ecos_guardados()
+    guarda_json(ECOS_ARCH, {"ecos": sorted(e), "nota": "Pueblos con eco fijo del radar: ni las crónicas ni la app "
+                                                       "enseñan su lluvia. Se detectan solos (cronicas_datos.py)."}, bonito=True)
+    return e
+
+
 def _km(a, b):
     import math
     return math.hypot((a[0] - b[0]) * 111.32, (a[1] - b[1]) * 111.32 * math.cos(math.radians(a[0])))
@@ -371,8 +386,9 @@ def borrasca(E, ahora):
     d0 = (madrid(t0) - datetime.timedelta(days=1)).date()
     d1 = madrid(tp).date()
     tot, dias = lluvia_entre(d0, d1)
-    ecos = ecos_fijos()
-    top = sorted(((k, v) for k, v in tot.items() if k not in ecos), key=lambda kv: -kv[1])[:LLUVIA_TOP]
+    ecos = ecos_fijos() | ecos_guardados()
+    nombres_eco = {k.split("|")[0] for k in ecos}
+    top = sorted(((k, v) for k, v in tot.items() if k not in ecos and k.split("|")[0] not in nombres_eco), key=lambda kv: -kv[1])[:LLUVIA_TOP]
     pam = next((v for k, v in tot.items() if k.startswith("Pamplona")), None)
     emb = cambio_embalses(lee_lineas(H_EMB, t0 - 86400e3), t0, ahora)
     clave = "borrasca-" + madrid(tp).strftime("%Y-%m-%d")
@@ -592,7 +608,7 @@ def rehacer_lluvia():
         print("%s: %d horas · más lluvia: %s" % (dia, len(fs), ", ".join("%s %s l/m²" % (k.split("|")[0], v) for k, v in top)))
         hechos += 1
     print("Días recalculados: %d" % hechos)
-    e = ecos_fijos()
+    e = actualiza_ecos()
     print("Ecos fijos del radar (no se cuentan en las crónicas): %s" % (", ".join(sorted(k.split("|")[0] for k in e)) or "ninguno"))
 
 
@@ -613,6 +629,10 @@ def pasada(guardar=True):
                 if os.path.basename(f)[:10] < madrid(ahora - GUARDA_D * 86400e3).strftime("%Y-%m-%d"):
                     os.remove(f)
             E["poda"] = hoy
+            try:
+                actualiza_ecos()
+            except Exception as e:
+                apunta("no se pudieron revisar los ecos del radar: %s" % e)
     calcula(E, ahora, guardar)
     if guardar:
         os.makedirs(ra.CASA, exist_ok=True)
