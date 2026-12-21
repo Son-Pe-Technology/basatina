@@ -229,8 +229,8 @@ def traer_balonmano():
 # 20 dic. 2026: misma web que el balonmano sénior. Toda la temporada que queda (no solo 75 días), porque
 # al principio se metió a mano desde los calendarios de la federación (ids «can…»). Si no trae nada,
 # se conservan los de antes.
-CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11), ("ALEVIN", "Alevín", 12),
-           ("BENJAMIN", "Benjamín", 13))
+# 21 dic. 2026 (Pedro): por debajo de Infantil no (fuera alevín y benjamín)
+CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11))
 def traer_cantera():
     pag = get(BASE_BM + "maqueta/")
     tok = re.search(r'name="client-token" content="([^"]+)"', pag).group(1)
@@ -298,6 +298,19 @@ for nom, es, traer in FUENTES:
 # 10 dic. 2026: lo apuntado a mano de deporte adaptado, rural y pádel se guarda 60 días (hay pocos partidos)
 desde60 = (HOY - datetime.timedelta(days=60)).isoformat()
 P = [x for x in P if x.get("f", "") >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
+# 21 dic. 2026 (Pedro): «fuera todo lo que queda debajo de infantil; seguimos a los primeros equipos, a los
+# segundos y como mucho al tercero». Fuera las categorías de críos y los partidos en los que juega el cuarto
+# equipo de un club o más («D», «E», «F»…). Se aplica a todo, también a lo metido a mano.
+FUERA_CAT = ("Alevín", "Benjamín", "Fútbol base femenino")
+def letra(n):
+    m = re.search(r'\s["“]?([A-Z])["”]?$', (n or "").strip())
+    return m.group(1) if m else ""
+def vale(x):
+    if x.get("cat") in FUERA_CAT: return False
+    if x.get("vis") and x.get("dep") in ("futbol", "sala", "balonm", "balonc"):
+        return all(letra(n) in ("", "A", "B", "C") for n in (x.get("loc"), x.get("vis")))
+    return True
+P = [x for x in P if vale(x)]
 P.sort(key=lambda x: (x.get("f", ""), x.get("h") or "99", x.get("dep", "")))
 json.dump({"partidos": P}, open(PATH, "w"), ensure_ascii=False, indent=1)
 print("Total: %d partidos" % len(P))
