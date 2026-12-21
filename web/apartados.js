@@ -45,14 +45,14 @@ const titulo=c=>{const b=c&&c.querySelector(':scope>b');return b?limpia(b.textCo
 /* ---------- 🛒 Compras ---------- */
 let COMPRAS=null;
 function compras(){const S=$('t-super'),T=$('t-temporada'),seg=$('suSeg');if(!S||!seg||S.dataset.ap)return;S.dataset.ap='1';
-  const I=[['super','Supermercados','Por cadenas: BM, Eroski, Mercadona…'],['mercado','Mercados','Los mercados municipales'],['semana','Mercadillos','Los de cada semana, pueblo a pueblo'],['temp','Productos de temporada','Fruta, verdura, setas… de este mes']];
-  const act=()=>{const o=seg.querySelector('button.on');return o?o.dataset.v:'super';};
+  /* 21 dic. 2026 (Sonia): primero Mercados, luego Mercadillos y Supermercados; Productos de temporada ya tiene su sección y no sale aquí */
+  const I=[['mercado','Mercados','Los mercados municipales'],['semana','Mercadillos','Los de cada semana, pueblo a pueblo'],['super','Supermercados','Por cadenas: BM, Eroski, Mercadona…']];
+  const act=()=>{const o=seg.querySelector('button.on');return o?o.dataset.v:'mercado';};
   const elige=k=>{if(k==='temp'){showTab('temporada');return;}if(!S.classList.contains('on'))showTab('super');setTimeout(()=>{const b=seg.querySelector(`button[data-v="${k}"]`);if(b)b.click();},S.classList.contains('on')?0:200);};
   oc(seg,true);
   // el desplegable de pestañas de siempre (Supermercados / Temporada) sobra: este lleva a las dos
   [S,T].forEach(s=>{const m=s&&s.querySelector(':scope>.m6Tabs');if(m)oc(m,true);});
   const f=rayas(S,'Compras',I,act,elige);new MutationObserver(()=>{oc(seg,true);f._pinta();}).observe(seg,{subtree:true,attributes:true,attributeFilter:['class']});
-  if(T){const g=rayas(T,'Compras',I,()=>'temp',elige);T._ap=g;}
   // supermercados: la cadena en un desplegable
   const sm=$('suM');if(sm&&window.bnHmSel){const d=bnHmSel(sm,'Cadena');COMPRAS=d;
     // el select venía metido en un «chip» de filtros-chips.js (sin altura): el desplegable sale fuera y el chip se esconde
@@ -91,9 +91,10 @@ function empleo(){const S=$('t-empleo'),emT=$('emT');if(!S||!emT||S.dataset.ap||
 
 /* ---------- 🤝 Voluntariado: temas + Próximas jornadas + Antes de empezar ---------- */
 function voluntariado(){const S=$('t-voluntariado'),voT=$('voT');if(!S||!voT||S.dataset.ap||!voT.querySelector('button'))return;S.dataset.ap='1';
-  const lista=voT.closest('.card'),C=[...S.querySelectorAll(':scope>.card')],jor=C.find(c=>/Próximas jornadas/.test(titulo(c))),antes=C.find(c=>/Antes de empezar/.test(titulo(c)));
+  const lista=voT.closest('.card'),C=[...S.querySelectorAll(':scope>.card')],jor=C.find(c=>/Jornadas y acciones|Próximas jornadas/.test(titulo(c))),antes=C.find(c=>/Antes de empezar/.test(titulo(c)));
   const temas=()=>[...voT.querySelectorAll('button')].filter(b=>b.dataset.k!=='todo').map(b=>['t:'+b.dataset.k,limpia(b.textContent),'Entidades de voluntariado']);
-  const I=()=>[...temas(),['jornadas','Próximas jornadas','Limpiezas, plantaciones, recogidas…'],['antes','Antes de empezar','Lo que conviene saber']];
+  /* 21 dic. 2026 (Sonia): lo primero, las jornadas y acciones con fecha; luego las entidades por tema */
+  const I=()=>[['jornadas','Jornadas y acciones','Recogidas, limpiezas, quedadas… con fecha'],...temas(),['antes','Antes de empezar','Lo que conviene saber']];
   let A=null;
   const actual=()=>A||(()=>{const o=voT.querySelector('button.on');return o?'t:'+o.dataset.k:'';})();
   const elige=k=>{A=k.startsWith('t:')?null:k;[lista,jor,antes].forEach(c=>oc(c,true));
@@ -106,7 +107,7 @@ function voluntariado(){const S=$('t-voluntariado'),voT=$('voT');if(!S||!voT||S.
   // los botones grandes de arriba (Personas, Animales, Medio ambiente) también eligen tema
   S.querySelectorAll('.voTop button').forEach(b=>b.addEventListener('click',()=>{A=null;[jor,antes].forEach(c=>oc(c,true));oc(lista,false);setTimeout(()=>f._pinta(),30);}));
   // al entrar, «Por dónde empezar» (con «Todo» salían cientos de entidades)
-  const b0=voT.querySelector('button[data-k="inicio"]');if(b0&&voT.querySelector('button.on[data-k="todo"]'))elige('t:inicio');else elige(actual()||'t:inicio');setTimeout(()=>f._pinta(),50);}
+  elige(jor?'jornadas':'t:inicio');setTimeout(()=>f._pinta(),50);}
 
 /* ---------- 🐾 Peludos ---------- */
 function peludos(){const S=$('t-mascotas'),maT=$('maT');if(!S||!maT||S.dataset.ap||!maT.querySelector('button'))return;S.dataset.ap='1';

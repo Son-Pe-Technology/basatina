@@ -67,10 +67,14 @@ def main():
         if x["id"] in vistos or not x["t"]: continue
         vistos.add(x["id"])
         if x["a"] and x["a"] < hoy: continue
-        x["p"] = 1 if x["id"] in P else 0; x = {k: v for k, v in x.items() if v not in ("", None)}; out.append(x)
+        # «jornada»: dura un mes o menos (en su web casi todas son «regulares» de todo el curso, y las «puntuales» a veces duran un año)
+        try: corta = (datetime.date.fromisoformat(x["a"]) - datetime.date.fromisoformat(x["de"])).days <= 31
+        except Exception: corta = False
+        x["p"] = 1 if corta else 0; x["pu"] = 1 if x["id"] in P else 0
+        x = {k: v for k, v in x.items() if v not in ("", None, 0)}; out.append(x)
     out.sort(key=lambda x: (-x.get("p", 0), max(x.get("de", hoy), hoy), x["t"]))
     res = {"t": time.strftime("%Y-%m-%d"), "a": out}
-    INFO.insert(0, "Generado %s · %d acciones (%d puntuales)" % (res["t"], len(out), sum(1 for x in out if x.get("p"))))
+    INFO.insert(0, "Generado %s · %d acciones (%d jornadas de un mes o menos)" % (res["t"], len(out), sum(1 for x in out if x.get("p"))))
     INFO.append("ámbitos: " + ", ".join(sorted(set(x.get("c", "") for x in out))))
     open("tools/voluntariado_info.txt", "w", encoding="utf-8").write("\n".join(INFO) + "\n"); print("\n".join(INFO))
     if not out: sys.exit(1)

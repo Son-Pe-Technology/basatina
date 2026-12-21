@@ -109,7 +109,7 @@ async function pdComp(){const el=$('pdC');let G;try{G=await jsLoad(DP_PATH,DP_DE
     <div style="flex:1;min-width:0"><b>${E(x.loc)} – ${E(x.vis)}</b><div class="s">${E(x.comp||'')}${x.lugar?' · 📍 '+E(x.lugar):''}</div>${urlOk(x.url)?`<div class="s"><a href="#" data-u="${E(x.url)}">Más información ›</a></div>`:''}</div>
     <div class="r">${x.res?E(x.res):(x.h?E(x.h):'--:--')}</div></div>`;};
   el.innerHTML=`<b>🏆 <span>Pádel navarro por equipos</span></b><div class="note">Copa Reyno, Liga Comunidad Foral y campeonatos de clubes navarros.</div>
-   <div style="margin-top:8px"><b>📅 <span>Próximos partidos</span></b>${prox.length?prox.slice(0,30).map(fila).join(''):'<div class="note">Todavía no hay partidos de pádel apuntados.</div>'}</div>
+   <div style="margin-top:8px"><b>📅 <span>Próximos eventos</span></b>${prox.length?prox.slice(0,30).map(fila).join(''):'<div class="note">Todavía no hay partidos de pádel apuntados.</div>'}</div>
    <div style="margin-top:10px"><b>🏁 <span>Últimos resultados</span></b>${res.length?res.slice(0,20).map(fila).join(''):'<div class="note">Aún no hay resultados.</div>'}</div>
    ${TECH?'<div class="row" style="margin-top:8px"><button class="btn pri" id="pdAdd">➕ Añadir partido de pádel</button></div><div class="note">Se apunta en Deporte navarro con el deporte «🎾 Pádel». Después del partido, edítalo y pon el resultado (p. ej. 3-2).</div>':''}`;
   el.querySelectorAll('[data-u]').forEach(a=>a.onclick=e=>{e.preventDefault();abre(a.dataset.u);});

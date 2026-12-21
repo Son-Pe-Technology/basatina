@@ -154,7 +154,7 @@ const sec=(window.svSec?svSec:(id,h)=>{const s=document.createElement('section')
  <div class="row" style="margin-top:8px"><button class="btn pri" id="voNV">🔎 Buscar acciones abiertas ahora</button></div></div>
 <div class="card"><div class="voChips" id="voT"></div><input id="voQ" class="town" placeholder="🔎 Buscar por pueblo, entidad o tarea (pasear perros, ríos…)" style="width:100%;box-sizing:border-box">
  <div id="voL" style="margin-top:6px"></div></div>
-<div class="card"><b>📅 Próximas jornadas en la agenda</b><div class="note">Limpiezas, plantaciones, recogidas de alimentos… que hay en la Agenda cultural.</div><div id="voA" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
+<div class="card"><b>📅 Jornadas y acciones abiertas</b><div class="note">Limpiezas, plantaciones, recogidas, acompañamiento… con fecha y sitio. Toca «Apúntate» para inscribirte.</div><div class="seg amSeg" id="voAS" style="margin-top:8px"><button class="btn on" data-v="p">📌 Jornadas</button><button class="btn" data-v="t">🔁 Todas las acciones</button></div><select class="town" id="voAC" style="width:100%;box-sizing:border-box;margin-top:6px"><option value="">Todos los ámbitos</option></select><div id="voA" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
 <div class="card"><b>💡 Antes de empezar</b><div class="note" style="line-height:1.55">• Empieza con poco: muchas entidades tienen jornadas de un solo día.<br>• La entidad te tiene que explicar tus tareas, darte formación y tener un seguro para su voluntariado.<br>• Si vas a estar con menores, te pedirán el certificado de delitos de naturaleza sexual (es gratis).<br>• Si eres menor de 18 años, pregunta: muchas actividades aceptan jóvenes desde los 14 o 16 años con permiso.<br>• ¿Conoces una entidad que falte? Cuéntanoslo en el <a href="#" id="voBuz">buzón de sugerencias</a>.</div></div>`);
 nuevo('voluntariado','Servicios','🤝 Voluntariado','pueblo','i-manos','b');
 
@@ -172,18 +172,37 @@ function voRender(){
   el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>abre(b.dataset.w));
   el.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const x=L[+b.dataset.s];abre('https://www.google.com/search?q='+encodeURIComponent(x.n+' Navarra voluntariado'));});}
 
-async function voAgenda(){const el=$('voA');let G=null;try{G=await jsLoad('agenda/cultura.json',{eventos:[]});}catch(e){}
+/* 21 dic. 2026 (Sonia: «que se vean los eventos, las recogidas, las quedadas para limpiar…»): las acciones abiertas de Navarra+Voluntaria
+   (tools/voluntariado.py → voluntariado-datos.js, cada día) y, debajo, las de la Agenda cultural */
+let VOAS='',VOAC='';   // '' = jornadas si las hay; si no, todas
+const voF=d=>{if(!d)return'';const [y,m,dd]=d.split('-');return +dd+' '+['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m-1]+(y!==String(new Date().getFullYear())?' '+y:'');};
+function voAcc(){const L0=(window.VOLUNT&&VOLUNT.a)||[],hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10);
+  const sel=$('voAC'),C=[...new Set(L0.map(x=>x.c).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
+  if(sel.options.length-1!==C.length)sel.innerHTML='<option value="">Todos los ámbitos</option>'+C.map(c=>`<option${c===VOAC?' selected':''}>${E(c)}</option>`).join('');
+  if(!VOAS)VOAS=L0.some(x=>x.p)?'p':'t';$('voAS').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===VOAS));
+  let L=L0.filter(x=>(VOAS==='t'||x.p)&&(!VOAC||x.c===VOAC));
+  if(VOAS==='p'&&!L.length&&L0.length)return `<div class="note">Ahora no hay jornadas de uno o pocos días${VOAC?' de '+E(VOAC):''} (recogidas, limpiezas…). Toca «Todas las acciones» para ver las que duran todo el curso.</div>`;
+  return (VOAS==='t'&&!L0.some(x=>x.p)?'<div class="note" style="margin-bottom:6px">Ahora no hay jornadas de un día apuntadas: estas son las acciones abiertas, la mayoría para todo el curso.</div>':'')+L.slice(0,40).map(x=>{const f=x.de===x.a?'El '+voF(x.de):x.de&&x.de>hoy?'Del '+voF(x.de)+' al '+voF(x.a):'Hasta el '+voF(x.a);
+    return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${x.p?'📌':'🔁'} ${E(x.t)}</b>${x.e?`<div class="s">🤝 ${E(x.e)}</div>`:''}<div class="s">📅 ${E(f)}</div>${x.l?`<div class="s">📍 ${E(x.l)}</div>`:''}
+     <div style="margin-top:4px">${x.c?`<span class="amPill" style="background:${E(x.col||'#3d7031')}">${E(x.c)}</span>`:''}</div>
+     <div class="row" style="margin-top:6px"><button class="btn pri" data-u="https://navarramasvoluntaria.navarra.es/es/quiero-participar/${x.id}">🙋 Apúntate</button></div></div></div>`;}).join('')+(L.length>40?`<div class="note">Y ${L.length-40} más en Navarra+Voluntaria.</div>`:'');}
+async function voAgenda(){const el=$('voA');
+  if(!window.VOLUNT&&!voAgenda.pedido){voAgenda.pedido=1;await new Promise(r=>svLoad('voluntariado-datos.js','VOLUNT',r));}
+  let G=null;try{G=await jsLoad('agenda/cultura.json',{eventos:[]});}catch(e){}
   const hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10);
   const L=((G&&G.eventos)||[]).filter(e=>(e.ff||e.f)>=hoy&&VO_KW.test((e.t||'')+' '+(e.desc||''))).sort((a,b)=>(a.f<hoy?hoy:a.f).localeCompare(b.f<hoy?hoy:b.f));
   const fl=d=>typeof fLarga==='function'?fLarga(d):d;
-  el.innerHTML=L.length?L.slice(0,20).map(e=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>🤝 ${E(e.t)}</b><div class="s">📅 ${e.ff&&e.ff!==e.f?'Hasta el '+fl(e.ff):fl(e.f)}${e.h?' · '+E(e.h):''}</div><div class="s">📍 ${E([e.lugar,e.pueblo].filter(Boolean).join(', '))}</div>${e.url?`<div class="s"><a href="#" data-u="${E(e.url)}">Más información ›</a></div>`:''}</div></div>`).join('')
-   :'<div class="note">Ahora mismo no hay jornadas de voluntariado en la agenda. En Navarra+Voluntaria salen todas las que están abiertas.</div>';
+  const acc=window.VOLUNT?voAcc():'';
+  el.innerHTML=acc+(L.length?(acc?'<div class="amDay" style="text-transform:none">En la Agenda cultural</div>':'')+L.slice(0,20).map(e=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>🤝 ${E(e.t)}</b><div class="s">📅 ${e.ff&&e.ff!==e.f?'Hasta el '+fl(e.ff):fl(e.f)}${e.h?' · '+E(e.h):''}</div><div class="s">📍 ${E([e.lugar,e.pueblo].filter(Boolean).join(', '))}</div>${e.url?`<div class="s"><a href="#" data-u="${E(e.url)}">Más información ›</a></div>`:''}</div></div>`).join('')
+   :(acc?'':'<div class="note">Ahora mismo no hay jornadas de voluntariado apuntadas. En Navarra+Voluntaria salen todas las que están abiertas.</div>'));
   el.querySelectorAll('[data-u]').forEach(a=>a.onclick=ev=>{ev.preventDefault();abre(a.dataset.u);});}
 
 sec.querySelectorAll('.voTop button').forEach(b=>b.onclick=()=>{VOT=b.dataset.k;voRender();$('voT').scrollIntoView({behavior:'smooth',block:'start'});});
 $('voNV').onclick=()=>abre('https://navarramasvoluntaria.navarra.es');
 $('voQ').oninput=e=>{VOQ=e.target.value;clearTimeout(voRender.t);voRender.t=setTimeout(voRender,200);};
 $('voBuz').onclick=e=>{e.preventDefault();showTab('buzon');};
+$('voAS').querySelectorAll('button').forEach(b=>b.onclick=()=>{VOAS=b.dataset.v;$('voAS').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));voAgenda();});
+$('voAC').onchange=e=>{VOAC=e.target.value;voAgenda();};
 hook('voluntariado',()=>{voRender();voAgenda();});
 window.VO_L=VO_L;
 })();

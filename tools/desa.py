@@ -49,18 +49,29 @@ def osm():
         for e in E:
             t = e.get("tags", {}); la, lo = (e.get("lat"), e.get("lon")) if "lat" in e else (e.get("center", {}).get("lat"), e.get("center", {}).get("lon"))
             if la is None: continue
-            n = t.get("defibrillator:location") or t.get("name") or t.get("operator") or "Desfibrilador"
+            n = t.get("name") or t.get("operator") or "Desfibrilador"
+            donde = t.get("defibrillator:location:es") or t.get("defibrillator:location") or t.get("description:es") or t.get("description") or ""
             h = t.get("opening_hours", ""); h = "24 horas" if h.strip() == "24/7" else h
             ac = {"yes": "Acceso libre", "public": "Acceso libre", "customers": "Solo clientes", "private": "Privado", "permissive": "Acceso libre"}.get(t.get("access", ""), "")
             out.append({"n": n.strip(), "m": t.get("addr:city", ""), "d": " ".join(x for x in [t.get("addr:street", ""), t.get("addr:housenumber", "")] if x),
-                        "h": h, "ac": ac, "dentro": t.get("indoor") == "yes", "pt": [round(la, 5), round(lo, 5)], "f": "OSM"})
+                        "w": donde.strip(), "h": h, "ac": ac, "dentro": t.get("indoor") == "yes", "pt": [round(la, 5), round(lo, 5)], "f": "OSM"})
         INFO.append("OSM (%s): %d" % (s, len(out))); return out
     INFO.append("OSM: ningún servidor respondió"); return []
 
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
+def pueblos():
+    """El pueblo de cada punto: el de la farmacia más cercana (web/servicios.js), si está a menos de 4 km."""
+    try:
+        t = open("web/servicios.js", encoding="utf-8").read(); return [(f["pt"], re.sub(r"\s*/\s*.*$", "", f["m"])) for f in json.loads(t[t.index("{"):t.rindex("}") + 1])["farmacias"]]
+    except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
+
 def main():
-    A = idena(); B = osm(); L = list(A)
+    A = idena(); B = osm(); L = list(A); P = pueblos()
+    for o in B:
+        if not o.get("m") and P:
+            pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
+            if km(o["pt"], pt) < 4: o["m"] = m
     for o in B:
         if any(km(o["pt"], x["pt"]) < 0.04 for x in A): continue   # ya lo tiene IDENA
         L.append(o)

@@ -155,10 +155,16 @@ function asBanner(){const el=document.getElementById('asBanner');if(!el)return;c
 asBanner();svHook('mtiempo',asBanner);
 
 /* ---------- 💊 FARMACIAS ---------- */
-svSec('farmacia',`<div class="card" style="border-left:4px solid #2e7d32"><b>💊 Farmacias de guardia</b>
-  <div class="note">Las guardias las organiza cada día el Colegio Oficial de Farmacéuticos de Navarra por zonas. Consulta la de hoy en su buscador oficial:</div>
-  <div class="row" style="margin-top:6px"><a class="btn pri" href="https://www.farmaceuticos.com/farmacias-de-guardia/navarra/" target="_blank" rel="noopener">🔎 Ver guardias de hoy</a><a class="btn" href="tel:948222111">📞 Colegio: 948 22 21 11</a></div>
-  <div class="note" style="margin-top:6px">Cada farmacia pertenece a una <b>zona de guardia</b> (la ves en su ficha, abajo): busca esa zona en el buscador oficial. De noche, algunas farmacias atienden por ventanilla o hay que llamar al timbre, y pueden pedir receta. <b>Si es una urgencia, llama al 112.</b></div></div>
+/* 21 dic. 2026 (Sonia: «el enlace Ver guardias hoy no lleva a nada útil»): las guardias de hoy y de mañana salen aquí mismo,
+   con los datos abiertos del Gobierno de Navarra (tools/guardias.py → guardias.js, dos veces al día) */
+svSec('farmacia',`<div class="card" style="border-left:4px solid #2e7d32" id="gdC"><b>💊 Farmacias de guardia</b>
+  <div class="seg amSeg" id="gdDia" style="margin-top:8px"><button class="btn on" data-d="0">Hoy</button><button class="btn" data-d="1">Mañana</button></div>
+  <div class="row" style="margin-top:6px"><button class="btn pri" id="gdCerca">📍 Las de guardia más cerca</button></div>
+  <select class="town" id="gdZona" style="width:100%;box-sizing:border-box;margin-top:8px"><option value="">Todas las zonas de guardia</option></select>
+  <div id="gdMsg" class="note"></div><div id="gdList" style="margin-top:6px"><div class="note">Cargando…</div></div>
+  <div class="note" style="margin-top:8px">De noche, algunas farmacias atienden por ventanilla o hay que llamar al timbre, y pueden pedir receta. Llama antes si puedes. <b>Si es una urgencia, llama al 112.</b></div>
+  <div class="row" style="margin-top:6px"><a class="btn" href="tel:948222111">📞 Colegio de Farmacéuticos: 948 22 21 11</a></div>
+  <div class="note" id="gdFte" style="margin-top:6px;font-size:12px">Datos: Gobierno de Navarra (datos abiertos, CC BY 4.0).</div></div>
   <div class="card"><b>📍 Farmacias cerca</b><div class="row" style="margin-top:6px"><button class="btn pri" id="faNear">📍 Las más cercanas a mí</button></div>
   <input class="town" id="faQ" type="search" placeholder="🔎 Buscar por pueblo o nombre (p. ej. Elizondo)" style="width:100%;box-sizing:border-box;margin-top:8px">
   <div id="faMsg" class="note"></div><div id="faList" style="margin-top:6px"></div></div>
@@ -182,6 +188,32 @@ function faInit(){svLoad('servicios.js','SERVICIOS',()=>{if(!FAM){FAM=NavMap('fa
     document.getElementById('faNear').onclick=async()=>{const m=document.getElementById('faMsg');m.textContent='Buscando tu posición…';try{FAPOS=await myPos();m.textContent='';FAM.fit(FAPOS.la-.04,FAPOS.la+.04,FAPOS.lo-.06,FAPOS.lo+.06);faRender();}catch(e){m.textContent='❌ '+e.message;}};}
   faRender();setTimeout(()=>{FAM.draw();FAM.base();},60);});}
 svHook('farmacia',faInit);
+let GDD=0,GDPOS=null;
+const gdYmd=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+/* las guardias de un día: en Pamplona, Tudela y Estella son diarias; en el resto de zonas vale la del primer día de la semana */
+function gdDelDia(n){const G=(window.GUARDIAS&&GUARDIAS.g)||[],D=gdYmd(n),z={};
+  G.forEach(r=>{if(r[0]>D)return;const dd=(new Date(D+'T12:00')-new Date(r[0]+'T12:00'))/864e5;if(dd>6)return;const k=r[4];if(!z[k]||r[0]>z[k].f)z[k]={f:r[0],L:[]};if(z[k].f===r[0])z[k].L.push(r);});
+  return Object.values(z).flatMap(x=>x.L);}
+const gdH=r=>r[1]===r[2]?`24 horas (de ${r[1]}:00 a ${r[2]}:00 del día siguiente)`:`de ${r[1]}:00 a ${r[2]}:00`;
+function gdFila(r,d){const t=String(r[7]||'').replace(/\s/g,''),pt=r[8];
+  return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>💊 ${esc(r[6])}</b><div class="s">📍 ${esc(r[5])} · ${esc(r[3])}</div><div class="s">🕐 Guardia ${esc(gdH(r))}${r[0]!==gdYmd(GDD)?' · guardia de la semana':''}</div>
+   <div class="row" style="margin-top:4px">${t?`<a class="btn" href="tel:${esc(t)}">📞 ${esc(r[7])}</a>`:''}<a class="btn" href="${pt?svMapa(pt[0],pt[1]):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Farmacia '+r[5]+', '+r[3])}" target="_blank" rel="noopener">🧭 Cómo llegar</a></div></div>${d!=null?`<span class="note">${fmtN(d,d<10?1:0)} km</span>`:''}</div>`;}
+function gdRender(){const el=document.getElementById('gdList');if(!el)return;
+  document.querySelectorAll('#gdDia button').forEach(b=>b.classList.toggle('on',+b.dataset.d===GDD));
+  if(!window.GUARDIAS){el.innerHTML='<div class="note">Cargando…</div>';svLoad('guardias.js','GUARDIAS',ok=>{if(ok)gdRender();else el.innerHTML='<div class="note">⏳ Las guardias llegan con la próxima actualización de datos. Mientras, llama al Colegio de Farmacéuticos.</div>';});return;}
+  const L=gdDelDia(GDD),sel=document.getElementById('gdZona'),Z=[...new Set(L.map(r=>r[4]))].sort((a,b)=>a.localeCompare(b,'es'));
+  if(sel.options.length-1!==Z.length){const v=sel.value;sel.innerHTML='<option value="">Todas las zonas de guardia</option>'+Z.map(z=>`<option${z===v?' selected':''}>${esc(z)}</option>`).join('');}
+  if(!L.length){el.innerHTML='<div class="note">Todavía no están publicadas las guardias de ese día. Llama al Colegio de Farmacéuticos.</div>';return;}
+  let V;if(GDPOS&&!sel.value){V=L.filter(r=>r[8]).map(r=>[r,km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1])]).sort((a,b)=>a[1]-b[1]).slice(0,8);el.innerHTML=V.map(x=>gdFila(x[0],x[1])).join('');return;}
+  V=sel.value?L.filter(r=>r[4]===sel.value):L;const g={};V.forEach(r=>(g[r[4]]=g[r[4]]||[]).push(r));
+  el.innerHTML=Object.keys(g).sort((a,b)=>a.localeCompare(b,'es')).map(z=>`<div class="amDay" style="text-transform:none">${esc(z)}</div>`+g[z].map(r=>gdFila(r,GDPOS&&r[8]?km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1]):null)).join('')).join('');}
+function gdInit(){const c=document.getElementById('gdC');if(!c)return;
+  if(!c.dataset.ok){c.dataset.ok=1;document.querySelectorAll('#gdDia button').forEach(b=>b.onclick=()=>{GDD=+b.dataset.d;gdRender();});
+    document.getElementById('gdZona').onchange=gdRender;
+    document.getElementById('gdCerca').onclick=async()=>{const m=document.getElementById('gdMsg'),b=document.getElementById('gdCerca');m.textContent='Buscando tu posición…';
+      try{GDPOS=await myPos();m.textContent='';document.getElementById('gdZona').value='';b.textContent='📍 Ordenadas por cercanía';}catch(e){m.textContent='❌ '+e.message;}gdRender();};}
+  gdRender();}
+svHook('farmacia',gdInit);
 
 /* ---------- 🧺 MERCADOS SEMANALES (lista editable: mercados/mercados.json) ---------- */
 const MK_PATH='mercados/mercados.json',MK_DIAS=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
