@@ -1,6 +1,62 @@
 {
-"t": "2026-12-21T11:20Z",
+"t": "2026-12-21T11:50Z",
 "items": [
+{
+"t": "La plaza de la Estación de Tudela concentra hasta cuatro intervenciones de Policía Local este fin de semana",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/21/plaza-estacion-tudela-concentra-cuatro-intervenciones-policia-local-semana-846687-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T11:42Z",
+"c": "Sucesos"
+},
+{
+"t": "¿A dónde van tus impuestos?: Navarra lanza una campaña para explicarlo a través de historias reales",
+"u": "https://cadenaser.com/navarra/2026/12/21/a-donde-van-los-impuestos-navarra-lanza-una-campana-para-explicarlo-a-traves-de-historias-reales-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-21T11:40Z",
+"c": "Navarra"
+},
+{
+"t": "El 75% de las personas sin hogar vienen a Pamplona en busca de trabajo",
+"u": "https://cadenaser.com/navarra/2026/12/21/el-75-de-las-personas-sin-hogar-vienen-a-pamplona-en-busca-de-trabajo-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-21T11:39Z",
+"c": "Navarra"
+},
+{
+"t": "El proyecto navarro contra las infecciones hospitalarias resistentes avanza hacia la producción industrial",
+"u": "https://navarracapital.es/el-proyecto-navarro-contra-las-infecciones-hospitalarias-resistentes-avanza-hacia-la-produccion-industrial/",
+"f": "Navarra Capital",
+"d": "2026-12-21T11:30Z",
+"c": "Economía"
+},
+{
+"t": "Tudela pone en marcha el concurso para diseñar su futuro pabellón multiusos en la antigua Cooperativa de Labradores",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-pone-marcha-concurso-disenar-futuro-pabellon-multiusos-antigua-cooperativa-labradores-20261221_3497749.html",
+"f": "COPE",
+"d": "2026-12-21T11:27Z",
+"c": "Navarra"
+},
+{
+"t": "Carmen Maura, Goya de Honor 2027",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/carmen-maura-goya-honor-2027-846685-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T11:26Z",
+"c": "Navarra"
+},
+{
+"t": "La ilusión llega a los parques de Tudela: así serán las nuevas zonas infantiles",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/ilusion-llega-parques-tudela-asi-seran-nuevas-zonas-infantiles-20261221_3497746.html",
+"f": "COPE",
+"d": "2026-12-21T11:24Z",
+"c": "Navarra"
+},
+{
+"t": "Las obras de creación de un taller ocupacional para la formación en jardinería y labores agrícolas en las huertas de Aranzadi comenzarán en el primer trimestre de 2027",
+"u": "https://www.pamplona.es/actualidad/noticias/las-obras-de-creacion-de-un-taller-ocupacional-para-la-formacion-en-jardineria",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-21T11:21Z",
+"c": "Navarra"
+},
 {
 "t": "El Gobierno de Navarra solicita al Ayuntamiento de Pamplona licencia de derribo para la antigua ikastola Jaso",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/21/gobierno-navarra-solicita-ayuntamiento-pamplona-licencia-derribo-antigua-ikastola-jaso-846683-16.html",
@@ -114,13 +170,6 @@
 "c": "Cultura"
 },
 {
-"t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/denuncias-violencia-genero-aumentan-10-9-tercer-trimestre-navarra-846666-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T09:51Z",
-"c": "Navarra"
-},
-{
 "t": "El grupo navarro Tecnimoem Care adquiere la empresa vasca Vitalvia",
 "u": "https://navarracapital.es/el-grupo-navarro-tecnimoem-care-adquiere-la-empresa-vasca-vitalvia/",
 "f": "Navarra Capital",
@@ -147,6 +196,13 @@
 "f": "Navarra Capital",
 "d": "2026-12-21T09:26Z",
 "c": "Economía"
+},
+{
+"t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
+"u": "https://www.europapress.es/navarra/noticia-denuncias-violencia-genero-aumentan-109-tercer-trimestre-navarra-20261221102507.html",
+"f": "Europa Press",
+"d": "2026-12-21T09:25Z",
+"c": "Navarra"
 },
 {
 "t": "Herida una ciclista de 29 años tras colisionar con un coche en Pamplona",
@@ -324,13 +380,6 @@
 "c": "Navarra"
 },
 {
-"t": "Maialen Lujanbio entra en el olimpo del campeonato de bertsolaris",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/20/alaia-martin-maialen-lujanbio-juegan-txapela-campeonato-bertsolaris-846623-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T18:49Z",
-"c": "Navarra"
-},
-{
 "t": "Nuevo episodio de camionero atrapado en una localidad navarra... y no es Etulain",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/20/nuevo-episodio-camionero-atrapado-localidad-navarra-no-etulain-846619-22.html",
 "f": "Diario de Navarra",
@@ -503,13 +552,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/19/homenaje-a-la-comunidad-jotera-navarra-por-contribuir-a-salvaguardar-esta-manifestacion-cultural-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-19T12:16Z",
-"c": "Navarra"
-},
-{
-"t": "Autobuses de ciudadanos franceses: hasta 6 horas de viaje para comprar en Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/19/autobuses-ciudadanos-franceses-6-horas-viaje-comprar-navarra-846491-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T11:38Z",
 "c": "Navarra"
 }
 ]
