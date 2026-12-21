@@ -1,5 +1,5 @@
 {
-"t": "2026-12-21T21:50Z",
+"t": "2026-12-21T22:20Z",
 "items": [
 {
 "t": "Rescate nocturno y en esquís de los ocupantes de un coche que trató de cruzar el puerto cerrado de Belagua en plena nevada",
@@ -79,13 +79,6 @@
 "c": "Navarra"
 },
 {
-"t": "Conoce el once ideal de la jornada 16 y elige a los MVP de la Tercera RFEF",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/2026/12/21/conoce-once-ideal-jornada-16-elige-mvp-tercera-rfef-846729-37.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T16:50Z",
-"c": "Navarra"
-},
-{
 "t": "El festival de música a 15 minutos de Navarra que comienza el año con los mejores artistas españoles",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/festival-musica-15-minutos-navarra-comienza-ano-mejores-artistas-espanoles-846723-104.html",
 "f": "Diario de Navarra",
@@ -118,6 +111,13 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/nuevo-atlas-aves-pamplona-revela-riqueza-ornitologica-comarca-grandes-amenazas-20261221_3497788.html",
 "f": "COPE",
 "d": "2026-12-21T15:01Z",
+"c": "Navarra"
+},
+{
+"t": "Un desconocido agrede a Carlos Mazón cuando caminaba por el centro de Alicante",
+"u": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/desconocido-agrede-carlos-mazon-caminaba-centro-alicante-20261221_3498034.html",
+"f": "COPE",
+"d": "2026-12-21T14:56Z",
 "c": "Navarra"
 },
 {
@@ -476,6 +476,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-21T08:14Z",
 "c": "Navarra"
+},
+{
+"t": "Muere a los 92 años el legendario cantante estadounidense Frankie Valli",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/muere-92-anos-legendario-cantante-estadounidense-frankie-valli-846653-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T07:21Z",
+"c": "Sucesos"
 },
 {
 "t": "Supuestos y presupuestos",
