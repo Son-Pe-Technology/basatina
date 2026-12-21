@@ -4,6 +4,7 @@
 #   (cada 2 h de 6 a 23 h, hora de Madrid en invierno; 8 dic. 2026, antes cada 3 h)
 #   tools/ia_cronicas.py → crónicas con NUESTROS datos (borrascas, embalses), siempre a revisión (21 dic. 2026)
 #   tools/ia_tiempo.py   → «El tiempo hoy en Navarra» comarca a comarca, a las 5:40, sola si cuadran las cifras (21 dic. 2026)
+#   tools/ia_euskera.py  → versión en euskera de «El tiempo hoy» y las crónicas (modelo Sonnet, mismas cifras) (21 dic. 2026)
 #   tools/ia_hoy.py      → noticias/navarra_hoy.json   (a las 5:40 hora de Madrid, listo para el desayuno de las 6:30;
 #                          dos horarios en UTC para que valga en invierno y en verano: solo se hace una vez al día)
 # La clave va en el secreto ANTHROPIC_API_KEY. Si hay dudas, se acaba el saldo o falla la clave,
@@ -16,7 +17,7 @@ on:
     - cron: '40 4 * * *'        # Navarra hoy (5:40 en invierno)
   push:
     branches: [main]
-    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_cronicas.py', 'tools/ia_tiempo.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
+    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_cronicas.py', 'tools/ia_tiempo.py', 'tools/ia_euskera.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
   workflow_dispatch:
     inputs:
       tarea:
@@ -79,6 +80,12 @@ jobs:
             if [ "$H" -lt 5 ] || [ "$H" -gt 9 ]; then echo "Fuera de hora ($H h): nada"; exit 0; fi
           fi
           python3 tools/ia_tiempo.py
+      - name: Noticias propias también en euskera (21 dic. 2026)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ia_euskera.py
       - name: Guardar los borradores (repositorio privado)
         run: |
           cd priv

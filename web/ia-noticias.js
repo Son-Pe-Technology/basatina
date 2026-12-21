@@ -98,7 +98,7 @@ const IA_CAT={'Deportes':['#0d47a1','#42a5f5'],'Economía':['#1b5e20','#66bb6a']
  'Salud':['#006064','#26c6da'],'Educación':['#e65100','#ffa726'],'Medio ambiente':['#33691e','#9ccc65'],'Navarra':['#b71c1c','#ef5350'],
  'Pamplona':['#b71c1c','#ef5350'],'Sucesos':['#37474f','#78909c'],'El tiempo':['#01579b','#4fc3f7'],'Navarros por el mundo':['#bf360c','#ff8a65']};
 const iaCol=c=>IA_CAT[c]||['#2e6b2a','#7cb342'];
-const iaFoto=x=>{try{return window.tfFoto?tfFoto(x.titulo,x.id,x.cat):null;}catch(e){return null;}};
+const iaFoto=x=>{try{return window.tfFoto?tfFoto(x.titulo_es||x.titulo,x.id,x.cat):null;}catch(e){return null;}};
 // el texto viene en párrafos separados por una línea en blanco (las antiguas, en un solo bloque)
 const iaParr=t=>String(t||'').split(/\n\s*\n|\n/).map(p=>p.trim()).filter(Boolean);
 let IA_PUB=[];
@@ -107,7 +107,8 @@ const iaHace=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))
   if(m<60)return 'hace '+Math.max(1,m)+' min';if(m<24*60)return 'hace '+Math.round(m/60)+' h';
   const dd=Math.round(m/1440);return dd<=1?'ayer':'hace '+dd+' días';};
 function iaCierra(){const L=$('iaLec');if(L)L.remove();document.body.style.overflow='';}
-function iaLeer(id){const x=IA_PUB.find(y=>y.id===id);if(!x)return;iaCierra();
+const iaEU=x=>window.iaEU?window.iaEU(x):x;   // 21 dic. 2026: en euskera si la noticia lo tiene
+function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierra();
   const c=iaCol(x.cat),f=iaFoto(x),k=f&&window.tfCred?tfCred(f):null;
   const fu=(x.fuentes||[]).filter((g,i,a)=>a.findIndex(y=>y.f===g.f)===i);
   const L=document.createElement('div');L.id='iaLec';L.style.cssText=`--c1:${c[0]};--c2:${c[1]}`;
@@ -133,7 +134,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
   const npC='Todo',CINCO=5*864e5;
   const P=(PD.items||[]).filter(x=>{const t=Date.parse(x.pub);return !isNaN(t)&&Date.now()-t<CINCO;}).sort((a,b)=>String(b.pub).localeCompare(String(a.pub))),pub=$('iaPub');
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
-  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de los últimos 5 días.</div>')+P.map(x=>{const c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
+  pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de los últimos 5 días.</div>')+P.map(x0=>{const x=iaEU(x0),c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
     return `<div class="iaN" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
@@ -217,7 +218,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
       if(a==='pub'){const it=((BR.d||{}).items||[]).find(y=>y.id===id);if(!it)throw new Error('No encuentro el borrador; recarga');
         // 1) se copia al archivo público (solo lo que se ve en la app)
         await jsEdit(PUB_PATH,PUB_DEF,d=>{d.items=(d.items||[]).filter(y=>y.id!==id);
-          d.items.unshift({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))});
+          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))},it.clave?{clave:it.clave}:{}));
           d.items=d.items.slice(0,120);},'IA: noticia publicada');}
       // 2) se marca en los borradores (privado)
       await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)return;it.titulo=t;it.texto=x;

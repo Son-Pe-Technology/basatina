@@ -9,6 +9,11 @@
   let L = 'es';
   try { L = localStorage.getItem('lang') || 'es'; } catch (e) {}
   window.LANG = L;
+  // 21 dic. 2026: las noticias de BasatiNA que tienen versión en euskera («eu», tools/ia_euskera.py) se enseñan en
+  // euskera a quien tiene la app en euskera. Solo para enseñar: nunca para guardar ni corregir.
+  window.iaEU = function (x) {
+    return (L === 'eu' && x && x.eu && x.eu.titulo && x.eu.texto) ? Object.assign({}, x, { titulo: x.eu.titulo, texto: x.eu.texto, titulo_es: x.titulo }) : x;
+  };
   window.LOC = 'es-ES';   // números y fechas con formato español; los nombres de meses y días se traducen abajo
   document.documentElement.lang = L;
 
