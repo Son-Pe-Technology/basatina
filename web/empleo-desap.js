@@ -79,6 +79,10 @@ const EM_L=[
 let EMT='todo';
 svs('empleo',`<div class="card"><b>💼 Empleo en Navarra</b><div class="note">Ofertas de trabajo abiertas ahora mismo. BasatiNA no gestiona ofertas: te lleva a las webs donde se publican.</div>
  <button class="emBig" id="emSNE">🏛️ Ofertas del Servicio Navarro de Empleo<small>Todas las ofertas públicas de Navarra, al día</small></button></div>
+<div class="card" id="emOfC"><b>🆕 Ofertas del SNE abiertas ahora</b><div class="note" id="emOfN">Cargando…</div>
+ <div class="emQ"><select id="emOfZ" class="town"><option value="">Toda Navarra</option></select><input id="emOfK" class="town" placeholder="Puesto o pueblo"></div>
+ <div class="emQb"><label><input type="checkbox" id="emOfS"> Sin experiencia</label><label><input type="checkbox" id="emOfJ"> Jornada completa</label></div>
+ <div id="emOfL" style="margin-top:6px"></div></div>
 <div class="card"><b>🔎 Buscar un trabajo</b><div class="emQ"><input id="emK" class="town" placeholder="¿De qué? (camarero, soldador…)"><input id="emP" class="town" placeholder="¿Dónde? (Navarra)"></div>
  <div class="emQb"><button class="btn pri" data-q="indeed">Buscar en Indeed</button><button class="btn" data-q="jooble">En Jooble</button><button class="btn" data-q="google">En Google</button></div></div>
 <div class="card"><div class="emChips" id="emT"></div><div id="emL" style="margin-top:6px"></div></div>
@@ -98,6 +102,32 @@ function emRender(){
   el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>abre(b.dataset.w));
   el.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>abre('https://www.google.com/search?q='+encodeURIComponent(L[+b.dataset.s].n+' Navarra')));}
 $('emSNE').onclick=()=>abre(SNE);
+/* 🆕 21 dic. 2026 (Pedro): las ofertas del SNE dentro de la app. Las lee tools/empleo_sne.py cada 3 horas (rama «empleo»)
+   y aquí se enseñan TAL CUAL las publica el SNE, sin IA. Para apuntarse, el botón abre la oferta oficial. */
+const OF_URL='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/empleo/ofertas.json';
+let OF=null,OFn=30;
+const ofDia=s=>{const m=/(\d\d)\/(\d\d)\/(\d{4})/.exec(s||'');return m?new Date(+m[3],+m[2]-1,+m[1]):null;};
+async function ofCarga(){if(OF)return OF;try{const r=await fetch(OF_URL+'?t='+Math.floor(Date.now()/1800e3));if(r.ok)OF=await r.json();}catch(e){}return OF;}
+function ofPinta(){const J=OF,el=$('emOfL');if(!el)return;
+  if(!J||!(J.ofertas||[]).length){$('emOfN').textContent='Ahora no se pueden cargar las ofertas. Míralas en la web del SNE con el botón de arriba.';el.innerHTML='';return;}
+  const zs=[...new Set(J.ofertas.map(o=>o.z).filter(Boolean))].sort(),sel=$('emOfZ');
+  if(sel.options.length<2)sel.insertAdjacentHTML('beforeend',zs.map(z=>`<option>${E(z)}</option>`).join(''));
+  const z=sel.value,k=nrm($('emOfK').value.trim()),sin=$('emOfS').checked,com=$('emOfJ').checked,hoy=new Date();hoy.setHours(0,0,0,0);
+  const L=J.ofertas.filter(o=>{const f=o.f||{},h=ofDia(o.hasta);if(h&&h<hoy)return false;if(z&&o.z!==z)return false;
+    if(sin&&!/sin experiencia/i.test(f.exp||''))return false;if(com&&!/completa/i.test(f.jornada||''))return false;
+    return !k||nrm(o.t+' '+o.pueblo+' '+(f.cat||'')).includes(k);});
+  const hh=Math.round((Date.now()/1000-J.gen)/3600);
+  $('emOfN').innerHTML=`${L.length} de ${J.ofertas.length} ofertas · actualizado ${hh<1?'hace menos de una hora':'hace '+hh+' h'}. Toca una para ver los detalles. Fuente: Servicio Navarro de Empleo – Nafar Lansare.`;
+  const fila=(l,v)=>v?`<div><b style="font-size:13px">${l}:</b> ${E(v)}</div>`:'';
+  el.innerHTML=L.slice(0,OFn).map(o=>{const f=o.f||{};return `<details class="emIt"><summary><b>${E(o.t)}</b><div class="d">📍 ${E(o.pueblo)}${o.plazas>1?' · '+o.plazas+' plazas':''}${f.jornada?' · '+E(f.jornada):''}${o.hasta?' · hasta el '+E(o.hasta.slice(0,5)):''}</div></summary>
+    <div class="d">${fila('Sueldo',f.salario)}${fila('Horario',f.horario)}${fila('Experiencia',f.exp)}${fila('Estudios',f.est)}${fila('Contrato',f.contrato)}${fila('Duración',f.dur)}${fila('Carnet',f.carnet)}${fila('Vehículo propio',f.veh)}${fila('Funciones',f.func)}${fila('Otros requisitos',f.otros)}${fila('Empresa',f.empresa)}<div class="note">Oferta ${E(o.num)}</div></div>
+    <div class="a"><button data-of="${E(o.url)}">✍️ Ver y apuntarse en el SNE</button></div></details>`;}).join('')+
+    (L.length>OFn?`<button class="btn" id="emOfM" style="margin-top:8px">Ver ${Math.min(30,L.length-OFn)} más</button>`:'')+(L.length?'':'<div class="note">No hay ofertas con esos filtros.</div>');
+  el.querySelectorAll('[data-of]').forEach(b=>b.onclick=()=>abre(b.dataset.of));
+  const m=$('emOfM');if(m)m.onclick=()=>{OFn+=30;ofPinta();};}
+['emOfZ','emOfS','emOfJ'].forEach(i=>$(i).addEventListener('change',()=>{OFn=30;ofPinta();}));
+$('emOfK').addEventListener('input',()=>{OFn=30;ofPinta();});
+hook('empleo',async()=>{await ofCarga();ofPinta();});
 document.querySelectorAll('#t-empleo [data-q]').forEach(b=>b.onclick=()=>{const k=$('emK').value.trim(),p=$('emP').value.trim()||'Navarra';
   const u={indeed:'https://es.indeed.com/jobs?q='+encodeURIComponent(k)+'&l='+encodeURIComponent(p),
     jooble:'https://es.jooble.org/SearchResult?ukw='+encodeURIComponent(k)+'&rgns='+encodeURIComponent(p),
@@ -140,7 +170,7 @@ setInterval(()=>{if($('t-mtiempo')&&$('t-mtiempo').classList.contains('on'))dsHo
 
 /* ---------- fuentes en el pie de cada pantalla (oficial.js) ---------- */
 try{Object.assign(window.BNA_DATOS||{},{
-  empleo:'enlaces a las webs de cada servicio o portal de empleo; BasatiNA no guarda ofertas',
+  empleo:'ofertas: Servicio Navarro de Empleo – Nafar Lansare (Gobierno de Navarra), tal cual se publican, cada 3 horas · enlaces a las webs de cada portal de empleo',
   desaparecidos:'titulares y enlaces de los medios de Titulares de Navarra · alertas oficiales: Centro Nacional de Desaparecidos (Ministerio del Interior)'});}catch(e){}
 window.EM_L=EM_L;
 })();

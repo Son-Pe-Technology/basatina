@@ -66,8 +66,9 @@ def numeros(t):
 
 def permitidos(d):
     """Números que puede usar el texto: todos los del JSON (también los de las fechas: «20», «17:00»),
-    en metros y en centímetros, con sus redondeos; y los pequeños (1 a 12, para «dos ríos», «tres embalses»…)."""
-    P = set(range(0, 13))
+    en metros y en centímetros, con sus redondeos; y el 0 y el 1. (21 dic. 2026: antes se dejaban pasar todos del 0 al 12,
+    pero así un «5 sin experiencia» inventado no se pillaba: ahora cualquier cuenta tiene que estar en los datos)."""
+    P = {0.0, 1.0}
     for v in numeros(json.dumps(d, ensure_ascii=False)) + [float(x) for x in _valores(d)]:
         for x in (v, round(v), round(v, 1), round(v * 100), abs(v), round(abs(v), 1), round(abs(v))):
             P.add(round(float(x), 2))

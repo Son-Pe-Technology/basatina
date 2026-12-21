@@ -4,7 +4,7 @@
   python3 tools/ia_euskera.py   ->  añade «eu»: {"titulo", "texto", "h"} a las noticias de noticias/ia_publicadas.json
 
 Quien tiene la app en euskera (menú → idioma) ve esas noticias en euskera; si una no tiene traducción, sale en castellano.
-De momento solo se traducen «El tiempo hoy» (id tiempo-…) y las crónicas con datos propios (las que llevan «clave»).
+De momento solo se traducen «El tiempo hoy» (id tiempo-…), «Empleo en Navarra» (id empleo-…) y las crónicas con datos propios (las que llevan «clave»).
 Con EU_TODAS=1 se traducirían todas las noticias propias (cuando se haya visto que el euskera sale bien).
 
   · Se usa un modelo mejor que el de las noticias (IA_MODELO_EU, Sonnet), porque en euskera es donde más se notan los fallos.
@@ -41,7 +41,7 @@ def huella(x):
 
 
 def toca(x):
-    return TODAS or str(x.get("id", "")).startswith("tiempo-") or bool(x.get("clave"))
+    return TODAS or str(x.get("id", "")).startswith(("tiempo-", "empleo-")) or bool(x.get("clave"))
 
 
 def cifras(t):
