@@ -1,53 +1,270 @@
-dispatcher 129258
+### ajaxListadoAcciones.php 5451
+		<p><b>Total acciones: 82</b></p>
+					<div class="accion" data-id="1261">
+				<div class="row">
+					<div class="col-xs-12 col-sm-9 col-md-10">						
+						<span class="icono" style="background-color:#FF008D;" title="Cultural"></span>
+						<div style="margin-left:45px;">
+							<h3 style="color:#FF008D" data-url="es/quiero-participar/1261">Comparte tu pasiÃ³n por la guitarra de forma solidaria</h3>
+							<p><b>del 26 de noviembre de 2026<span class="salto"> </span>al 15 de junio de 2027</b><br>
+							FundaciÃ³n CORE San Jorge . 31001 Pamplona (Navarra)</p>
+						</div>
+					</div>
+					<div class="hidden-xs col-sm-3 col-md-2 text-right">
+						<div class="img"><img src="imagen_escala.php?x=183&y=183&imagen=imagenes/entidades/logo418_20261126134229.png" alt="AsociaciÃ³n TrÃ©molo " title="AsociaciÃ³n TrÃ©molo "></div>
+					</div>
+					<div class="col-xs-12 visible-xs formu">
+						<a href="es/quiero-participar/1261" class="btn btn-default btn_accion">mas_informacion</a>
+					</div>
+				</div>
+			</div>
+					<div class="accion" data-id="1256">
+				<div class="row">
+					<div class="col-xs-12 col-sm-9 col-md-10">						
+						<span class="icono" style="background-color:#B12CDA;" title="Ocio y tiempo libre"></span>
+						<div style="margin-left:45px;">
+							<h3 style="color:#B12CDA" data-url="es/quiero-participar/1256">Ocio los sÃ¡bados durante el curso  </h3>
+							<p><b>del 10 de noviembre de 2026<span class="salto"> </span>al 30 de junio de 2027</b><br>
+							 Av. CataluÃ±a, 18, bajo. 31001 Pamplona (Navarra)</p>
+						</div>
+					</div>
+					<div class="hidden-xs col-sm-3 col-md-2 text-right">
+						<div class="img"><img src="imagen_escala.php?x=183&y=183&imagen=imagenes/entidades/logo45_20200805143320.png" alt="AsociaciÃ³n SÃ­ndrome Down de Navarra" title="AsociaciÃ³n SÃ­ndrome Down de Navarra"></div>
+					</div>
+					<div class="col-xs-12 visible-xs formu">
+						<a href="es/quiero-participar/1256" class="btn btn-default btn_accion">mas_informacion</a>
+					</div>
+				</div>
+			</div>
+					<div class="accion" data-id="1252">
+				<div class="row">
+					<div class="col-xs-12 col-sm-9 col-md-10">						
+						<span class="icono" style="background-color:#FF8700;" title="Deportivo"></span>
+						<div style="margin-left:45px;">
+							<h3 style="color:#FF8700" data-url="es/quiero-participar/1252">NataciÃ³n Adaptada</h3>
+							<p><b>del 1 de noviembre de 2026<span class="salto"> </span>al 1 de junio de 2027</b><br>
+							Av. de PÃ­o XII, 2, 31008 Pamplona, Navarra. 31001 Pamplona (Navarra)</p>
+						</div>
+					</div>
+					<div class="hidden-xs col-sm-3 col-md-2 text-right">
+						<div class="img"><img src="imagen_escala.php?x=183&y=183&imagen=imagenes/entidades/logo23_20250908094044.jpg" alt="AsociaciÃ³n Navarra de Autismo ANA" title="AsociaciÃ³n Navarra de Autismo ANA"></div>
+					</div>
+					<div class="col-xs-12 visible-xs formu">
+						<a href="es/quiero-participar/1252" class="btn btn-default btn_accion">mas_informacion</a>
+					</div>
+				</div>
+			</div>
+					<div class="accion" data-id="1247">
+				<div class="row">
+					<div class="col-xs-12 col-sm-9 col-md-10">						
+						<span class="icono" style="background-color:#3F59B1;" title="Cooperación al desarrollo"></span>
+						<div style="margin-left:45px;">
+							<h3 style="color:#3F59B1" data-url="es/quiero-participar/1247">Apoyo a elaboraciÃ³n boletÃ­n digital mensual SOMOS MUNDI</h3>
+							<p><b>del 5 de octubre de 2026<span class="salto"> </span>al 30 de junio de 2027</b><br>
+							</p>
+						</div>
+					</div>
+					<div class="hidden-xs col-sm-3 col-md-2 text-right">
+						<div class="img"><img src="imagen_escala.php?x=183&y=183&imagen=imagenes/entidades/logo119_20200221130252.png" alt="Medicus Mundi" title="Medicus Mundi"></div>
+					</div>
+					<div class="col-xs-12 visible-xs formu">
+						<a href="es/quiero-participar/1247" class="btn btn-default btn_accion">mas_informacion</a>
+					</div>
+				</div>
+			</div>
+					<div class="accion" data-id="1246">
+				<div class="row">
+					<div class="col-xs-12 col-sm-9 col-md-10">						
+						<span class="icono" style="background-color:#3F59B1;" title="Cooperación al desarrollo"></span>
+						<div style="margin-left:45px;">
+							<h3 style="color:#3F59B1" data-url="es/quiero-participar/1246">Montaje de videos y apoyo en Redes Sociales de Medicus Mundi</h3>
+							<p><b>del 5 de octubre de 2026<span class="salto"> </span>al 30 de junio de 2027</b><br>
+							31600 Burlada (Navarra)</p>
+						</div>
+					</div>
+					<div class="hidden-xs col-sm-3 col-md-2 text-right">
+						<div class="img"><img src="imagen_escala.php?x=183&y=183&imagen=imagenes/entidades/logo119_20200221130252.png" alt="Medicus Mundi" title="Medicus Mundi"></div>
+					</div>
+					<div class="col-xs-12 visible-xs formu">
+						<a href="es/quiero-participar/1246" class="btn btn-default btn_accion">mas_informacion</a>
+					</div>
+				</div>
+			</div>
+		<nav class="text-right">
+			<ul class="pagination" id="paginador_ajax"><li class="disabled"><span aria-hidden="true" data-pagina="1">&laquo;</span></li><li class="active"><span data-pagina="1">1</span></li><li><span data-pagina="2">2</span></li><li><span data-pagina="3">3</span></li><li><span data-pagina="4">4</span></li><li><span data-pagina="5">5</span></li><li><span aria-hidden="true" data-pagina="2">&raquo;</span></li></ul>
+		</nav>
 
-[mosaico] ').val(), tipoaccion: $('#tipoaccion').val(), cataccion: $('#cataccion').val(), ods: $('#ods').val(), palabraclave: $('#palabraclave').val() }, function() { // igualar altura del mapa con la del listado $('#mapa').height($('#listado-acciones').outerHeight()); }); $('#mosaico-acciones').load('ajaxMosaicoAcciones.php', { pagina: 1, idLocalidad: $('#idLocalidad').val(), radio: $('#radio').val(), fecha_inicio: $('#fecha_inicio').val(), fecha_final: $('#fecha_final').val(), semana_1: $('#semana_1').is(':checked'), semana_2: $('#semana_2').is(':checked'), semana_3: $('#semana_3').is(':checked'), semana_4: $('#semana_4').is(':checked'), semana_5: $('#semana_5').is(':checked'), semana_6: $('#semana_6').is(':checked'), 
+### ajaxMosaicoAcciones.php 13631
+		<p><b>Total acciones: 82</b></p>
+		<div class="grid">
+			
+					<div class="accion" data-id="1261" data-url="es/quiero-participar/1261">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#FF008D;" title="Cultural"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#FF008D">Comparte tu pasiÃ³n por la guitarra de forma solidaria</h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo418_20261126134229.png" alt="AsociaciÃ³n TrÃ©molo " title="AsociaciÃ³n TrÃ©molo " class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 26 de noviembre de 2026<span class="salto"> </span>al 15 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1261" class="btn btn-default btn_accion" style="background-color:#FF008D;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[mosaico] a_inicio').val(), hora_final: $('#hora_final').val(), tipoaccion: $('#tipoaccion').val(), cataccion: $('#cataccion').val(), ods: $('#ods').val(), palabraclave: $('#palabraclave').val() }, function() { // igualar altura del mapa con la del listado //$('#mapa').height($('#mosaico-acciones').outerHeight()); }); $(document).on('click','#paginador_ajax span',function() { var pag=$(this).data('pagina'); var parametros = { pagina: pag, idLocalidad: $('#idLocalidad').val(), radio: $('#radio').val(), fecha_inicio: $('#fecha_inicio').val(), fecha_final: $('#fecha_final').val(), semana_1: $('#semana_1').is(':checked'), semana_2: $('#semana_2').is(':checked'), semana_3: $('#semana_3').is(':checked'), semana_4: $('#semana_4
+				
+					<div class="accion" data-id="1256" data-url="es/quiero-participar/1256">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#B12CDA;" title="Ocio y tiempo libre"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#B12CDA">Ocio los sÃ¡bados durante el curso  </h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo45_20200805143320.png" alt="AsociaciÃ³n SÃ­ndrome Down de Navarra" title="AsociaciÃ³n SÃ­ndrome Down de Navarra" class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 10 de noviembre de 2026<span class="salto"> </span>al 30 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1256" class="btn btn-default btn_accion" style="background-color:#B12CDA;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[mosaico] ), cataccion: $('#cataccion').val(), palabraclave: $('#palabraclave').val() }; $('#listado-acciones').load('ajaxListadoAcciones.php', parametros, function() { // igualar altura del mapa con la del listado $('#mapa').height($('#listado-acciones').outerHeight()); }); $('#mosaico-acciones').load('ajaxMosaicoAcciones.php', parametros, function() { // igualar altura del mapa con la del listado //$('#mapa').height($('#mosaico-acciones').outerHeight()); }); }); // Click en una acción del listado $(document).on('click','.listado-acciones .accion',function(e) { var id = $(this).data('id'); if ($('.mapa-acciones').css('display')=='none') { location.href=$(e.target).data('url'); } else { centrarEnAlojamiento(id); } }); // 
+				
+					<div class="accion" data-id="1252" data-url="es/quiero-participar/1252">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#FF8700;" title="Deportivo"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#FF8700">NataciÃ³n Adaptada</h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo23_20250908094044.jpg" alt="AsociaciÃ³n Navarra de Autismo ANA" title="AsociaciÃ³n Navarra de Autismo ANA" class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 1 de noviembre de 2026<span class="salto"> </span>al 1 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1252" class="btn btn-default btn_accion" style="background-color:#FF8700;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[mosaico] metros, function() { // igualar altura del mapa con la del listado $('#mapa').height($('#listado-acciones').outerHeight()); }); $('#mosaico-acciones').load('ajaxMosaicoAcciones.php', parametros, function() { // igualar altura del mapa con la del listado //$('#mapa').height($('#mosaico-acciones').outerHeight()); }); }); // Click en una acción del listado $(document).on('click','.listado-acciones .accion',function(e) { var id = $(this).data('id'); if ($('.mapa-acciones').css('display')=='none') { location.href=$(e.target).data('url'); } else { centrarEnAlojamiento(id); } }); // Click en una acción del mosaico $(document).on('click','.mosaico-acciones .accion',function(e) { location.href=$(this).data('url'); }); // B
+				
+					<div class="accion" data-id="1247" data-url="es/quiero-participar/1247">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#3F59B1;" title="Cooperación al desarrollo"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#3F59B1">Apoyo a elaboraciÃ³n boletÃ­n digital mensual SOMOS MUNDI</h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo119_20200221130252.png" alt="Medicus Mundi" title="Medicus Mundi" class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 5 de octubre de 2026<span class="salto"> </span>al 30 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1247" class="btn btn-default btn_accion" style="background-color:#3F59B1;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[buscador_acciones]  $(this).find('.fa').addClass('fa-eye-slash'); } else { $(this).prev().attr('type', 'password'); $(this).find('.fa').addClass('fa-eye'); $(this).find('.fa').removeClass('fa-eye-slash'); } }); } // buscador colapsado if ($('.slider_sup').length > 0) { $('.buscador_acciones').affix({ offset: { top: $('.slider_sup').height()+$('.main').height()-$('.barra_sup').height(), } }); } else { //console.log($('#carousel-contenido').height()+'+'+$('.main').height()+'-'+$('.barra_sup').height()); $('.buscador_acciones').affix({ offset: { top: $('header').height(), //top: $('#carousel-contenido').height()+$('.main').height()-$('.barra_sup').height(), } }); //console.log($('.buscador_acciones').css('top')); } 
+				
+					<div class="accion" data-id="1246" data-url="es/quiero-participar/1246">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#3F59B1;" title="Cooperación al desarrollo"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#3F59B1">Montaje de videos y apoyo en Redes Sociales de Medicus Mundi</h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo119_20200221130252.png" alt="Medicus Mundi" title="Medicus Mundi" class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 5 de octubre de 2026<span class="salto"> </span>al 30 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1246" class="btn btn-default btn_accion" style="background-color:#3F59B1;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[buscador_acciones] $('.slider_sup').length > 0) { $('.buscador_acciones').affix({ offset: { top: $('.slider_sup').height()+$('.main').height()-$('.barra_sup').height(), } }); } else { //console.log($('#carousel-contenido').height()+'+'+$('.main').height()+'-'+$('.barra_sup').height()); $('.buscador_acciones').affix({ offset: { top: $('header').height(), //top: $('#carousel-contenido').height()+$('.main').height()-$('.barra_sup').height(), } }); //console.log($('.buscador_acciones').css('top')); } // directorio jQuery('.listado_elems').change(function() { if (jQuery(this).val()!='') { jQuery(this).parents('form.directorio').attr('action',jQuery(this).val()); jQuery(this).parents('form.directorio').submit(); } }); // datepicker /
+				
+					<div class="accion" data-id="1245" data-url="es/quiero-participar/1245">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#3F59B1;" title="Cooperación al desarrollo"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#3F59B1">Apoyo a ComunicaciÃ³n General de Medicus Mundi</h3>
+								</div>
+							</div>
+							<div class="col-xs-4 col-sm-5 col-lg-4">
+								<img src="imagen_escala.php?x=300&y=300&imagen=imagenes/entidades/logo119_20200221130252.png" alt="Medicus Mundi" title="Medicus Mundi" class="thumbnail img-responsive">
+							</div>
+							<div class="col-xs-8 col-sm-7 col-lg-8">		
+								<p><b>del 5 de octubre de 2026<span class="salto"> </span>al 30 de junio de 2027</b></p>
+															</div>
+							
+							<div class="col-xs-12 formu hidden">
+								<a href="es/quiero-participar/1245" class="btn btn-default btn_accion" style="background-color:#3F59B1;">+ info</a>
+							</div>
+						</div>
+					</div>
 
-[buscador_acciones] log($('#carousel-contenido').height()+'+'+$('.main').height()+'-'+$('.barra_sup').height()); $('.buscador_acciones').affix({ offset: { top: $('header').height(), //top: $('#carousel-contenido').height()+$('.main').height()-$('.barra_sup').height(), } }); //console.log($('.buscador_acciones').css('top')); } // directorio jQuery('.listado_elems').change(function() { if (jQuery(this).val()!='') { jQuery(this).parents('form.directorio').attr('action',jQuery(this).val()); jQuery(this).parents('form.directorio').submit(); } }); // datepicker /*$('.calendar_datepicker_es').datepicker(); $('.calendar_datepicker_eu').datepicker({ dayNamesMin: ["Ig", "Al", "Ar", "Az", "Og", "Ot", "Lb"], monthNames: ["Urtarrila", "Otsaila", "Martxoa", "
+				
+					<div class="accion" data-id="1239" data-url="es/quiero-participar/1239">
+						<div class="row">
+							<div class="col-xs-12" style="position:relative;">						
+								<span class="icono" style="background-color:#00A5E1;" title="Educativo"></span>
+								<div style="margin:0 0 15px 45px;">
+									<h3 style="color:#00A5E1">Proyecto Puzzle. Apoyo escolar </h3>
+		
 
-[buscador_acciones] play')=='none') { location.href=$(e.target).data('url'); } else { centrarEnAlojamiento(id); } }); // Click en una acción del mosaico $(document).on('click','.mosaico-acciones .accion',function(e) { location.href=$(this).data('url'); }); // Buscar acciones $('#buscador_acciones input[type=submit]').click(function(e) { e.preventDefault(); $('#ext_donde').hide(); $('#ext_cuando').hide(); var parametros = { pagina: 1, idLocalidad: $('#idLocalidad').val(), radio: $('#radio').val(), fecha_inicio: $('#fecha_inicio').val(), fecha_final: $('#fecha_final').val(), semana_1: $('#semana_1').is(':checked'), semana_2: $('#semana_2').is(':checked'), semana_3: $('#semana_3').is(':checked'), semana_4: $('#semana_4
+### es/ajaxListadoAcciones.php 31
+ERROR HTTP Error 404: Not Found
 
-[ajax] n controles_agenda(id) { $(id+' .flecha-izda').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda--; if (mes_agenda==0){ mes_agenda=12; anio_agenda--; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controle
+### agenda 1043
+<input type="hidden" name="dia_agenda" value="22" class="dia_agenda">
+<input type="hidden" name="mes_agenda" value="12" class="mes_agenda">
+<input type="hidden" name="anio_agenda" value="2026" class="anio_agenda">
+<div class="agenda_cabecera col-md-12">
+	<div class="row">
+		<div class="col-md-2 col-xs-2"><span class="flecha-izda"></span></div>
+		<div class="col-md-8 col-xs-8 cabecera_mes"><a href="es//2026-12"><span>diciembre&nbsp;2026</span></a></div>
+		<div class="col-md-2 col-xs-2 text-right"><span class="flecha-dcha"></span></div>
+	</div>
+</div>
+<div class="agenda_cuerpo col-md-12">
+	<div class="agenda_semana">
+		<div class="dias_semana"><span>L</span></div>
+		<div class="dias_semana"><span>M</span></div>
+		<div class="dias_semana"><span>X</span></div>
+		<div class="dias_semana"><span>J</span></div>
+		<div class="dias_semana"><span>V</span></div>
+		<div class="dias_semana"><span>S</span></div>
+		<div class="dias_semana"><span>D</span></div>
+	</div>
+	<div class="agenda_dias">
+		<div class="dia_otro_mes"><span>30</span></div>
 
-[ajax] agenda(id); }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.preven
+TIPO id="tipoaccion" name="tipoaccion" class="control"> <option value="-1" selected="selected">Todos los tipos</option> <option value="0">Acciones regulares</option> <option value="1">Acciones puntuales</option> </select>
 
-[ajax] p?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.preventDefault) { if (e.keyCode==0) { code=e.charCode; } else { return true } } else { code=e.keyCode; } return ((code >= 48) && (code <= 57)); } (function( factory ) { if ( typeof define === "function" && define.amd ) { 
-
-[ajax]  } }); // cambio idioma en tablet vertical $('#cambio_idioma').change(function() { var url = $(this).val(); // get selected value if (url) { // require a URL window.location = url; // redirect } return false; }); if ($('#agenda_portada')) { if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+$('#anio_agenda_ajax').val(); } $('#agenda_portada').load('ajax_agenda.php'+parametros_ajax, function() { controles_agenda('#agenda_portada'); }); } if ($('#agenda_portada_movil')) { var parametros_ajax = ''; if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+
-
-[.php] _agenda(id) { $(id+' .flecha-izda').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda--; if (mes_agenda==0){ mes_agenda=12; anio_agenda--; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id
-
-[.php]  }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.preventDefault) {
-
-[.php] _agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.preventDefault) { if (e.keyCode==0) { code=e.charCode; } else { return true } } else { code=e.keyCode; } return ((code >= 48) && (code <= 57)); } (function( factory ) { if ( typeof define === "function" && define.amd ) { // AMD. Re
-
-[.php] rl; // redirect } return false; }); if ($('#agenda_portada')) { if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+$('#anio_agenda_ajax').val(); } $('#agenda_portada').load('ajax_agenda.php'+parametros_ajax, function() { controles_agenda('#agenda_portada'); }); } if ($('#agenda_portada_movil')) { var parametros_ajax = ''; if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+$('#anio_agenda_ajax').val(); } $('#agenda_portada_movil').load('ajax_agenda.php'+parametros_ajax, function() { controles_agenda('#agenda_portada_movil'); }); } /* Validación f
-
-[url:] .hide(); $('.espere').show(); document.getElementById('textoes').value = CKEDITOR.instances.textoes.getData(); document.getElementById('textoeu').value = CKEDITOR.instances.textoeu.getData(); var miformu = document.getElementById('form_entidad_registro'); $.ajax({ url: 'ajaxEntidadRegistro.php', type: 'POST', data: new FormData(miformu), processData: false, contentType: false, success: function(resp) { if ($(resp).hasClass('alert-success')) { $('.espere').hide(); location.href=location.href; } else { $('#form_entidad_registro #btn_guardar').show(); $('.espere').hide(); $('#msg_entidad_registro').html(resp); } } }); }); }); }); if ($('#
-
-[url:] on #btn_guardar').click(function() { document.getElementById('entradillaes').value = CKEDITOR.instances.entradillaes.getData(); document.getElementById('entradillaeu').value = CKEDITOR.instances.entradillaeu.getData(); var miformu = document.getElementById('form_accion'); $.ajax({ url: 'ajaxEntidadAccion.php', type: 'POST', data: new FormData(miformu), processData: false, contentType: false, success: function(resp) { if ($(resp).hasClass('alert-success')) { location.href=$(resp).data('url'); } else { $('#msg_accion').html(resp); } } }); }); $('#form_accion #geolocalizada').on('switchChange.bootstrapSwitch', function (event, state) { if(state) { $('#direccion_accion').show('slow'); $('#txt_geolocalizad
-
-[url:] /* Validación formulario registro anuncio */ $('#form_anuncio input[type=button]').click(function() { document.getElementById('texto').value = CKEDITOR.instances.texto.getData(); var miformu = document.getElementById('form_anuncio'); var enviar = $(this).data('enviar'); $.ajax({ url: 'ajaxEntidadAnuncio.php?enviar='+enviar, type: 'POST', data: new FormData(miformu), processData: false, contentType: false, success: function(resp) { if ($(resp).hasClass('alert-success')) { location.href=$(resp).data('url'); } else { $('#msg_anuncio').html(resp); } } }); }); /* Eliminar un anuncio del listado */ $('.lista.anuncios .fa-trash').click(function() { var url = $(this).data('url'); //console.log(url); var idi
-
-[url:] location.href=url; } }); /* Validación formulario respuesta anuncio */ $('#form_respuesta #btn_enviar').click(function() { document.getElementById('respuesta').value = CKEDITOR.instances.respuesta.getData(); var miformu = document.getElementById('form_respuesta'); $.ajax({ url: 'ajaxRespuestaAnuncio.php', type: 'POST', data: new FormData(miformu), processData: false, contentType: false, success: function(resp) { $('#msg_respuesta').html(resp); } }); }); /* VOLUNTARIOS */ /* ============================================================================== */ /* Validación formulario login */ $(document).bind('keypress', function(e) { if(e.keyCode==13){ $('#form_voluntario_login input[type=button]
-
-[load(] unction controles_agenda(id) { $(id+' .flecha-izda').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda--; if (mes_agenda==0){ mes_agenda=12; anio_agenda--; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { co
-
-[load(] roles_agenda(id); }); }); $(id+' .flecha-dcha').click(function() { dia_agenda = $(id+' .dia_agenda').val(); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); mes_agenda++; if (mes_agenda==13){ mes_agenda=1; anio_agenda++; } $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.
-
-[load(] nda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); $(id+' .dia_mes').click(function() { dia_agenda = $(this).attr('data-dia'); mes_agenda = $(id+' .mes_agenda').val(); anio_agenda = $(id+' .anio_agenda').val(); $(id).load('ajax_agenda.php?dia='+dia_agenda+'&mes='+mes_agenda+'&anio='+anio_agenda, function() { controles_agenda(id); }); }); } function IsDigit(e) { var code; if (e.preventDefault) { if (e.keyCode==0) { code=e.charCode; } else { return true } } else { code=e.keyCode; } return ((code >= 48) && (code <= 57)); } (function( factory ) { if ( typeof define === "function" && define.amd ) 
-
-[load(] ndow.location = url; // redirect } return false; }); if ($('#agenda_portada')) { if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+$('#anio_agenda_ajax').val(); } $('#agenda_portada').load('ajax_agenda.php'+parametros_ajax, function() { controles_agenda('#agenda_portada'); }); } if ($('#agenda_portada_movil')) { var parametros_ajax = ''; if ($('#mes_agenda_ajax').val()!='') { parametros_ajax = '?dia='+$('#dia_agenda_ajax').val()+'&mes='+$('#mes_agenda_ajax').val()+'&anio='+$('#anio_agenda_ajax').val(); } $('#agenda_portada_movil').load('ajax_agenda.php'+parametros_ajax, function() { controles_agenda('#agenda_portada_movil'); }); } 
-
-FORM: <form id="buscador_acciones" class="form-inline" method="post"> <input type="hidden" id="ods" name="ods" value="0"> <div class="form-group"> <span class="fa fa-map-marker"></span> <label class="sr-only" for="donde">¿Dónde?</label> <input type="text" id="donde" name="donde" placeholder="¿Dónde?" readonly="readonly" class="control"> <div id="ext_donde" style="display:none;"> <div class="row"> <div class="col-xs-12 form-group"> <label for="idLocalidad">Localidad</label> <select name="idLocalidad" id="idLocalidad" class="form-control"> <option value="">-- TODAS --</option> <option value="1">Abáigar</option> <option value="2">Abárzuza</option> <option value="3">Abaurregaina/Abaurrea Alta</option> <option value="4">Abaurrepea/Abaurrea Baja</option> <option value="5">Aberin</option> <option value="436">Abínzano</option> <option value="6">Ablitas</option> <option value="506">Acedo</option> <option value="7">Adiós</option> <option value="8">Aguilar de Codés</option> <option value="452">Aguinaga</option> <option value="9">Aibar</option> <option value="376">Aintzioa</option> <option value="340">Aizoáin</option> <option value="416">Aizpún</option> <option value="483">Albiasu</option> <option value="453">Aldaba</option> <option value="484">Aldatz</option> <option value="552">Alkotz</option> <option value="485">Alli</option> <option value="10">Allín</option> <option value="11">Allo</option> <option value="597">Alloz</option> <option value="619">Almandoz</option> <option value="12">Altsasu/Alsasua</option> <option value="566">Alzórriz</option> <option value="579">Alzuza</option> <option value="620">Amaiur</option> <option value="13">Améscoa Baja</option> <option value="273">Amillano</option> <option value="14">Ancín</option> <option value="290">Ancín</option> <option value="15">Andosilla</option> <option value="341">Añézcar</option> <option value="621">Aniz</option> <option value="527">Anocíbar</option> <option value="18">Añorbe</option> <option value="589">Anoz</option> <option value="16">Ansoáin</option> <option value="385">Antxoritz</option> <option value="17">Anue</option> <option value="19">Aoiz</option> <option value="501">Aos</option> <option value="20">Araitz</option> <option value="21">Arakil</option> <option value="274">Aramendía</option> <option value="22">Aranarache</option> <option value="598">Arandigoyen</option> <option value="23">Aranguren</option> <option value="315">Aranguren</option> <option value="24">Arano</option> <option value="25">Arantza</option> <option value="26">Aras</option> <option value="356">Arazuri</option> <option value="275">Arbeiza</option> <option value="27">Arbizu</option> <option value="542">Arboniés</option> <option value="28">Arce</option> <option value="580">Ardanaz de Egües</option> <option value="465">Ardanaz de Izagaondoa</option> <option value="29">Arellano</option> <option value="30">Areso</option> <option value="31">Arguedas</option> <option value="423">Arguiñano</option> <option value="32">Aria</option> <option value="33">Aribe</option> <option value="292">Aritzu</option> <option value="454">Ariz</option> <option value="599">Arizala</option> <option value="600">Arizaleta</option> <option value="623">Arizkun</option> <option value="405">Arlegui</option> <option value="34">Armañanzas</option> <option value="326">Aróstegui</option> <option value="622">Arraioz</option> <option value="553">Arraitz-Orkin</option> <option value="616">Arraiza</option> <option value="331">Arrarats</option> <option value="396">Arre</option> <option value="299">Arribe-Atallu</option> <option value="319">Arrieta</option> <option value="35">Arróniz</option> <option value="36">Arruazu</option> <option value="486">Arruitz</option> <option value="567">Artaiz</option> <option value="502">Artajo</option> <option value="37">Artajona</option> <option value="276">Artavia</option> <option value="283">Artaza</option> <option value="357">Artázcoz</option> <option value="38">Artazu</option> <option value="510">Arteaga</option> <option value="590">Arteta</option> <option value="342">Artica</option> <option value="575">Artieda</option> <option value="507">Asarta</option> <option value="358">Asiáin</option> <option value="519">Aspurz</option> <option value="487">Astitz</option> <option value="365">Astráin</option> <option value="39">Atez</option> <option value="455">Atondo</option> <option value="40">Auritz/Burguete</option> <option value="377">Aurizberri/Espinal</option> <option value="554">Auza</option> <option value="571">Ayechu</option> <option value="41">Ayegui</option> <option value="404">Ayesa</option> <option value="42">Azagra</option> <option value="417">Azanza</option> <option value="601">Azcona</option> <option value="300">Azkarate</option> <option value="397">Azoz</option> <option value="581">Azpa</option> <option value="320">Azparren</option> <option value="624">Azpilkueta</option> <option value="488">Azpirotz-Lezaeta</option> <option value="440">Azqueta</option> <option value="43">Azuelo</option> <option
-
-inline scripts:  || || || || || $('.calendar_datepicker').datepicker(); || $('.calendar_datepicker').datepicker(); || || || || || || || $(document).ready(function() { if (!$.cookie("msgcookie")) { $("body").prepend("<div class='msgcookie'><p>Este sitio web utiliza cookies propias y de terceros para gestionar su visita en la página, para recoger información sobre su navegación y mejorar nuestros servicios y el funcionamiento de la página web. En cualquier caso, entre otros derechos siempre podrá cambiar su decisión y oponerse al tratamiento. Consulte los derechos que le asisten y la política completa <a href='es/cookies' target='_blank'>aquí</a>.</p><p style='text-align:center;'><a href='#' class='aceptar boton'>ACEPTAR</a> <a href='#' class='denegar boton'>DENEGAR</a></p></div>"); $("body").on("click", ".denegar", function(e) { e.preventDefault(); $.cookie('msgcookie', 'denegado', {expires: 30, sameSite: 'strict'}); $(".msgcookie").fadeOut(); }); $("body").on("click", ".aceptar", function(e) { e.preventDefault(); $.cookie('msgcookie', 'aceptado', {expires: 30, sameSite: 'strict'}); $(".msgcookie").fadeOut(); }); } }); 
+CAT id="cataccion" name="cataccion" class="control"> <option value="0">Todos los ámbitos</option> <option value="5">Ambiental</option> <option value="22">Comunitario</option> <option value="9">Cooperación al desarrollo</option> <option value="1">Cultural</option> <option value="2">Deportivo</option> <option value="4">Educativo</option> <option value="6">Ocio y tiempo libre</option> <option value="7">Protección civil</option> <option value="11">Social</option> <option value="3">Socio-sanitario</option> </select>
