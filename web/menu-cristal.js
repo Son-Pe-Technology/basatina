@@ -35,7 +35,7 @@ const GRUPOS=[
  ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
- ['Historia','foto-patrimonio-roncesvalles.webp','Pedrito',['reyno','voces','antes']],
+ ['Historia','foto-panel-historia.webp','Sonia U.P.',['reyno','voces','antes']],
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','juegos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
@@ -109,6 +109,9 @@ html body #drawer #mcRoot .mcP{display:none!important;position:absolute!importan
 html body #drawer #mcRoot .mcP.open{display:flex!important}
 #mcRoot .mcPF{position:absolute;inset:0;background:#2a3a30 center/cover no-repeat}   /* 20 dic. 2026 (Pedro): la foto del grupo, de fondo en todo el panel */
 #mcRoot .mcPF:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 0px,rgba(0,0,0,.32) 200px,rgba(0,0,0,.32) 100%)}
+/* 21 dic. 2026 (Sonia: «¿podemos aclarar un poco la foto? La original se veía mejor»): Rutas y Escapadas, casi sin velo */
+#mcRoot .mcP[data-mcg="Rutas y Escapadas"] .mcPF:after{background:linear-gradient(180deg,rgba(0,0,0,.12) 0px,rgba(0,0,0,0) 170px)}
+#mcRoot .mcP[data-mcg="Rutas y Escapadas"] .mcT{text-shadow:0 2px 10px rgba(0,0,0,.6)}
 html body #mcRoot button.mcX{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;display:flex!important;align-items:center;justify-content:center;padding:0!important;margin:0!important;
   border-radius:12px!important;background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.4)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer}
 #mcRoot .mcH{position:absolute;left:0;right:0;top:124px;bottom:0;z-index:2;border-radius:24px 24px 0 0;background:none;   /* 20 dic. 2026 (Pedro): sin fondo, los botones directamente sobre la foto */
