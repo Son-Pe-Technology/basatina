@@ -57,7 +57,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  comunidad:['Alertas ciudadanas','Avisos de la gente'],fotos:['Fotos de la Cuadrilla'],buzon:['Buzón de sugerencias'],refranes:['Refranes de tu pueblo'],enviar:['Envía tu foto','Solo administradores']};
 /* deportes con pantalla propia (van después de los de partidos) */
 const DEP_PROPIOS=[['montana','Montaña y escalada'],['rural','Deporte rural'],['adaptado','Deporte adaptado'],['padel','Pádel']];
-const DEP_PARTIDOS=[['futbol','Fútbol'],['sala','Fútbol sala'],['balonc','Baloncesto'],['balonm','Balonmano'],['pelota','Pelota'],['voley','Voleibol'],['natacion','Natación'],['rugby','Rugby'],['hockey','Hockey'],['atletismo','Atletismo'],['otros','Otros deportes']];
+const DEP_PARTIDOS=[['futbol','Fútbol'],['sala','Fútbol sala'],['balonc','Baloncesto'],['balonm','Balonmano'],['pelota','Pelota'],['voley','Voleibol'],['natacion','Natación'],['rugby','Rugby'],['hockey','Hockey'],['atletismo','Atletismo'],['ciclismo','Ciclismo'],['hipica','Hípica'],['otros','Otros deportes']];
 let DEP_CON=null;   // deportes que tienen partidos (se mira en deporte/partidos.json)
 
 /* textos nuevos en los otros idiomas (eu.js traduce por el texto exacto) */
@@ -224,7 +224,7 @@ function dpSolo(v){const s=document.getElementById('t-deporte');if(!s)return;con
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(t==='deporte'&&!DP_DESDE_MENU)dpSolo('');return _st.apply(this,arguments);};}
 (()=>{const st=document.createElement('style');st.textContent='#t-deporte.dpSolo .ecDpDep,#t-deporte.dpSolo #dpDep,#t-deporte.dpSolo .dpIntro{display:none!important}';document.head.appendChild(st);})();
 function ir(t){
-  if(t.startsWith('dep:')){const v=t.slice(4);try{DPDEP=v;DPCOMP='';}catch(e){}
+  if(t.startsWith('dep:')){const v=t.slice(4);try{DPDEP=v;DPCOMP='';DPGRP='';}catch(e){}
     DP_DESDE_MENU=true;showTab('deporte');DP_DESDE_MENU=false;dpSolo(v);try{menu(false);}catch(e){}
     setTimeout(()=>{try{if(typeof dpRender==='function')dpRender();}catch(e){}},120);return;}
   showTab(t);try{menu(false);}catch(e){}}

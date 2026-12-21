@@ -372,21 +372,23 @@ const dpMios=()=>lsGet('dpMios',[]);
 // el Osasuna de LaLiga no meta también el femenino o el filial. Los favoritos antiguos (solo el nombre) siguen valiendo para todo.
 const dpEqK=(n,x)=>n+'@@'+x.dep+'|'+x.comp;
 const dpEqNom=k=>{const [n,c]=String(k).split('@@');return c?n+' · '+c.split('|')[1]:n;};
-const dpEsFav=x=>{const F=dpFav();return F.eq.includes(x.loc)||(x.vis&&F.eq.includes(x.vis))||F.eq.includes(dpEqK(x.loc,x))||F.eq.includes(dpEqK(x.vis,x))||F.comp.includes(x.dep+'|'+x.comp);};
+const dpEsFav=x=>{const F=dpFav();return F.eq.includes(x.loc)||(x.vis&&F.eq.includes(x.vis))||F.eq.includes(dpEqK(x.loc,x))||F.eq.includes(dpEqK(x.vis,x))||F.comp.includes(x.dep+'|'+x.comp)||(!!x.gr&&F.comp.includes(x.dep+'|'+x.comp+' · '+x.gr));};
 // botones de cada partido (los pinta dpRender de index.html)
 window.dpMineBtns=function(x){const mio=dpMios().some(m=>m.id===x.id),F=dpFav();
   const st=n=>`<button class="btn dpStar" data-eq="${esc(dpEqK(n,x))}" data-n="${esc(n)}" style="padding:3px 8px;font-size:12px">${F.eq.includes(n)||F.eq.includes(dpEqK(n,x))?'⭐':'☆'} ${esc(n.length>18?n.slice(0,17)+'…':n)}</button>`;
   return `<div class="row dpMine" style="margin-top:4px;flex-wrap:wrap;gap:4px">${x.res?'':`<button class="btn" data-dpadd="${esc(x.id)}" style="padding:3px 8px;font-size:12px">${mio?'✅ En mi calendario':dpEsFav(x)?'⭐ En mi calendario':'➕ Mi calendario'}</button>`}${x.vis?st(x.loc)+st(x.vis):''}</div>`;};   // las pruebas (atletismo) no tienen equipos
 async function dpMineBind(){let G=null;try{G=await jsLoad(DP_PATH,DP_DEF);}catch(e){return;}const P=G.partidos||[];
   document.querySelectorAll('#t-deporte [data-dpadd]').forEach(b=>b.onclick=e=>{e.stopPropagation();const x=P.find(p=>p.id===b.dataset.dpadd);if(!x)return;let M=dpMios();
-    if(M.some(m=>m.id===x.id)){M=M.filter(m=>m.id!==x.id);toast('Quitado de tu calendario deportivo');}else{M.push({id:x.id,dep:x.dep,comp:x.comp,loc:x.loc,vis:x.vis,f:x.f,h:x.h||'',lugar:x.lugar||''});toast('✅ Añadido a ⭐ Mi calendario deportivo (Mi Espacio)');}
+    if(M.some(m=>m.id===x.id)){M=M.filter(m=>m.id!==x.id);toast('Quitado de tu calendario deportivo');}else{M.push({id:x.id,dep:x.dep,comp:x.comp,gr:x.gr||"",loc:x.loc,vis:x.vis,f:x.f,h:x.h||'',lugar:x.lugar||''});toast('✅ Añadido a ⭐ Mi calendario deportivo (Mi Espacio)');}
     lsSet('dpMios',M);dpRender();});
   document.querySelectorAll('#t-deporte .dpStar').forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.eq,n=b.dataset.n||k,F=dpFav(),nom=dpEqNom(k);
     if(F.eq.includes(k)||F.eq.includes(n)){F.eq=F.eq.filter(x=>x!==k&&x!==n);toast('☆ '+nom+' ya no es favorito');}else{F.eq.push(k);toast('⭐ '+nom+': sus partidos saldrán en tu calendario deportivo');}lsSet('dpFav',F);dpRender();});
   // ⭐ seguir la liga elegida
   const cs=$('dpComp');let lb=$('dpLigaFav');if(lb)lb.remove();
-  if(typeof DPCOMP!=='undefined'&&DPCOMP&&cs){const k=DPDEP+'|'+DPCOMP,on=dpFav().comp.includes(k);
-    cs.insertAdjacentHTML('afterend',`<div class="row" id="dpLigaFav" style="margin-top:6px"><button class="btn${on?' pri':''}" style="flex:1">${on?'⭐ Sigues esta liga (todos sus partidos van a tu calendario)':'☆ Seguir la liga «'+esc(DPCOMP)+'» en mi calendario'}</button></div>`);
+  // 21 dic. 2026: con categorías (Alevín, Cadete…) se sigue la liga y grupo elegidos, no la categoría entera
+  const LG=window.DP_CONCAT?(typeof DPGRP!=='undefined'?DPGRP:''):(typeof DPCOMP!=='undefined'?DPCOMP:''),ca=$('dpGrp')&&window.DP_CONCAT?$('dpGrp'):cs;
+  if(LG&&ca){const k=DPDEP+'|'+LG,on=dpFav().comp.includes(k);
+    ca.insertAdjacentHTML('afterend',`<div class="row" id="dpLigaFav" style="margin-top:6px"><button class="btn${on?' pri':''}" style="flex:1">${on?'⭐ Sigues esta liga (todos sus partidos van a tu calendario)':'☆ Seguir la liga «'+esc(LG)+'» en mi calendario'}</button></div>`);
     $('dpLigaFav').querySelector('button').onclick=()=>{const F=dpFav();if(F.comp.includes(k))F.comp=F.comp.filter(x=>x!==k);else F.comp.push(k);lsSet('dpFav',F);toast(on?'Ya no sigues esta liga':'⭐ Liga añadida a tu calendario deportivo');dpRender();};}
   // acceso al calendario
   if(!$('dpMiCal')){const c=$('dpProx');if(c)c.insertAdjacentHTML('beforebegin',`<div class="card" id="dpMiCal" style="cursor:pointer" onclick="showTab('misdep')"><b>⭐ Mi calendario deportivo</b><div class="note">Marca ☆ tus equipos o sigue una liga entera y sus partidos irán solos a tu calendario. Con ➕ añades un partido suelto. Toca aquí para verlo.</div></div>`);}}
@@ -400,7 +402,7 @@ async function mdLista(){let P=[];try{P=(await jsLoad(DP_PATH,DP_DEF)).partidos|
 function mdIcs(L){const p=n=>String(n).padStart(2,'0'),dt=(f,h)=>f.replace(/-/g,'')+(h?'T'+h.replace(':','')+'00':''),e=s=>String(s||'').replace(/([,;\\])/g,'\\$1');
   const ev=L.map(x=>{const fin=x.h?(()=>{const d=new Date(x.f+'T'+x.h);d.setHours(d.getHours()+2);return ymd(d).replace(/-/g,'')+'T'+p(d.getHours())+p(d.getMinutes())+'00';})():ymd(new Date(new Date(x.f+'T12:00').getTime()+864e5)).replace(/-/g,'');
     return ['BEGIN:VEVENT','UID:'+x.id+'@basatina.es','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',x.h?'DTSTART;TZID=Europe/Madrid:'+dt(x.f,x.h):'DTSTART;VALUE=DATE:'+dt(x.f),x.h?'DTEND;TZID=Europe/Madrid:'+fin:'DTEND;VALUE=DATE:'+fin,
-      'SUMMARY:'+e(x.loc+(x.vis?' - '+x.vis:'')),'DESCRIPTION:'+e(x.comp),x.lugar?'LOCATION:'+e(x.lugar):'','END:VEVENT'].filter(Boolean).join('\r\n');}).join('\r\n');
+      'SUMMARY:'+e(x.loc+(x.vis?' - '+x.vis:'')),'DESCRIPTION:'+e(x.comp+(x.gr?' · '+x.gr:'')),x.lugar?'LOCATION:'+e(x.lugar):'','END:VEVENT'].filter(Boolean).join('\r\n');}).join('\r\n');
   return 'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//BasatiNA//Deporte//ES\r\n'+ev+'\r\nEND:VCALENDAR\r\n';}
 function mdBajar(L,nom){const t=mdIcs(L);if(APP&&window.AndroidNet&&window.AndroidNet.shareFile){window.AndroidNet.shareFile(nom,btoa(unescape(encodeURIComponent(t))),'text/calendar');return;}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download=nom;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
@@ -411,7 +413,7 @@ async function mdRender(){const el=$('mdBody');if(!el)return;const hoy=hoyYmd();
   for(let d=1;d<=nd;d++){const f=`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`,n=L.filter(x=>x.f===f).length;
     g+=`<button class="calD${f===hoy?' hoy':''}${f===MDS?' sel':''}" data-f="${f}">${d}<span>${n?'<i class="e"></i>':''}${n>1?'<i class="e"></i>':''}</span></button>`;}
   const fila=x=>`<div class="st" style="align-items:flex-start"><div style="font-size:22px">${typeof dpIco==='function'?dpIco(x.dep):'🏆'}</div><div style="flex:1"><b>${esc(x.loc)}${x.vis?' – '+esc(x.vis):''}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
-     <div class="s">${esc(x.comp||'')}</div><div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':' · hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>
+     <div class="s">${esc((x.comp||'')+(x.gr?' · '+x.gr:''))}</div><div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':' · hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>
      <div class="s">${x.fav?'⭐ por tus favoritos':''}${x.fav&&x.mano?' · ':''}${x.mano?'➕ añadido por ti':''}</div>
      <div class="row" style="margin-top:4px"><button class="btn" data-ics="${esc(x.id)}" style="padding:3px 8px;font-size:12px">📲 Al calendario del móvil</button>${x.mano?`<button class="btn" data-mdx="${esc(x.id)}" style="padding:3px 8px;font-size:12px">🗑️ Quitar</button>`:''}</div></div></div>`;
   const dia=L.filter(x=>x.f===MDS),prox=L.filter(x=>x.f>=hoy&&!x.res).slice(0,30);
