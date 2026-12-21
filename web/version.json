@@ -1,5 +1,5 @@
 {
- "version": 1090,
+ "version": 1091,
  "apk": 47,
  "files": {
   "abiertos.js": "b12f56430cfbe1edaa5d7f9f0e96df972c6ff4a4",
@@ -395,7 +395,7 @@
   "servicios.js": "07f156c9b39d13d9b6516654d6351f95855f42b4",
   "seta.svg": "35a4b97d267a6d106f67b400620c70cd79609803",
   "setas.js": "297fd640771b8d32fc27b6133b7c4a1f9acc5944",
-  "sismo.js": "4258f2218932ff771955792e001c55f3fe6f39ff",
+  "sismo.js": "3018716074ed0f404773a28b8dae8c5b39d80c92",
   "sonido-calor.mp3": "6c60fa789890dabeebee2e48aa73103e7e2ba938",
   "sonido-helada.mp3": "9a298061aa9f72434553e32ba9cba182c8a0701f",
   "sonido-lluvia.mp3": "56fb7863378913f98901b0046027addb105c5867",
