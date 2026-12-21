@@ -34,7 +34,7 @@ const GRUPOS=[
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
  ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
- ['Para los peques','foto-cab2-peques.webp','Sonia U.P.',SOLO+'peques'],
+ ['Para los peques','foto-cab2-peques2.webp','Sonia U.P.',SOLO+'peques'],
  ['Historia','foto-panel-historia.webp','Sonia U.P.',['reyno','voces','antes']],
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','juegos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
@@ -210,7 +210,8 @@ function pinta(){
    grupos.map((g,i)=>`<button class="mcB${(grupos.length%2&&i===grupos.length-1)?' mcAncho':''}" data-g="${i}"><b>${X(g[0])}</b>${FLECHA}</button>`).join('')+
    `</div></div>`+grupos.filter(g=>Array.isArray(g[3])||g[3]===DEP).map(panel).join('');
   if(ab)abre(ab);}
-function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;}
+function abre(k){root.querySelectorAll('.mcP').forEach(p=>p.classList.toggle('open',p.dataset.mcg===k));ULT=k;
+  try{const g=grupos.find(x=>x[0]===k);if(g&&window.ecLee)ecLee(Array.isArray(g[3])?g[3]:['peques','deporte']);}catch(e){}}   // 21 dic. 2026: las fotos de sus secciones, preparadas antes de entrar
 function cierra(){root.querySelectorAll('.mcP.open').forEach(p=>p.classList.remove('open'));}
 let ULT=null;
 /* 20 dic. 2026: al entrar desde el botón de un deporte (p. ej. «Fútbol») solo sale ese deporte: sin el
