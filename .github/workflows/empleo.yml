@@ -1,0 +1,54 @@
+# 💼 Ofertas del Servicio Navarro de Empleo (21 dic. 2026).
+#   tools/empleo_sne.py → lee las ofertas abiertas y publica ofertas.json en la rama «empleo» (la app lo enseña en Empleo)
+#   tools/ia_empleo.py  → los lunes, miércoles y viernes por la mañana, la noticia «Empleo en Navarra» (IA, cifras
+#                         comprobadas; sola si cuadra, si no a Borradores). El euskera lo pone después ia.yml.
+# Cada 3 horas (a las 7:17, 10:17, 13:17… hora de Madrid en invierno).
+name: "Empleo: ofertas del SNE"
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: empleo
+jobs:
+  empleo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer las ofertas del SNE
+        run: python3 tools/empleo_sne.py
+      - name: Publicar en la rama «empleo»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b empleo
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Ofertas del Servicio Navarro de Empleo"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" empleo
+      - name: Bajar los borradores (repositorio privado)
+        uses: actions/checkout@v4
+        with:
+          repository: Son-Pe-Technology/basatina-borradores
+          token: ${{ secrets.BORRADORES_TOKEN }}
+          path: priv
+      - name: Noticia «Empleo en Navarra» (lunes, miércoles y viernes)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: '[ -f pub/ofertas.json ] && python3 tools/ia_empleo.py || echo "Sin ofertas nuevas: no hay noticia"'
+      - name: Guardar
+        run: |
+          cd priv
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add -A .; git commit -qm "IA: borrador de empleo" && for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 10; done
+          cd ..
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add noticias/ia_publicadas.json noticias/ia_gasto.json
+          git commit -qm "IA: noticia de empleo" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep $((i*10)); done
