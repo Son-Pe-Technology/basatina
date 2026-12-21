@@ -1,0 +1,30 @@
+# ❤️ Puntos DESA (tools/desa.py → web/desa.js). Cada lunes, cuando cambia tools/desa.py o a mano desde la pestaña Actions.
+name: Puntos DESA
+on:
+  push:
+    paths: ['tools/desa.py']
+  schedule:
+    - cron: '37 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  desa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install pyshp pyproj
+      - name: Descargar
+        run: python3 tools/desa.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in tools/desa_info.txt web/desa.js; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Puntos DESA actualizados" || exit 0
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase -X theirs origin "$B"
+          if [ "$B" = "main" ]; then python3 tools/make_version.py && git add web/version.json && git commit -m "Nueva versión de la pantalla" || true; fi
+          for i in 1 2 3 4 5; do git push origin "HEAD:$B" && break; sleep $((i*15)); git pull --rebase -X theirs origin "$B" || true; done
