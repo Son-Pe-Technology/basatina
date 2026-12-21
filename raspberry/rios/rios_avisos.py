@@ -55,7 +55,7 @@ UA = {"User-Agent": "BasatiNA-rios/1.0 (+https://basatina.es)"}
 # se queda en el primero. El Arga va con su lista fija de estaciones (ARGA_PT de web/rios-plus.js).
 RIOS = [
     ("arga", "Arga", None),
-    ("irati", "Irati", re.compile(r"IRATI|URROBI|\bERRO\b|ARETA|SALAZAR|ITOIZ|IRABIA|ZATOYA|ANDU[ÑN]A|EZKA|ESCA\b", re.I)),
+    ("irati", "Irati", re.compile(r"IRATI|URROBI|\bERRO\b|ARETA|SALAZAR|ITOIZ|IRABIA|ZATOYA|ANDU[ÑN]A", re.I)),
     ("ega", "Ega", re.compile(r"\bEGA\b|UREDERRA|IRANZU", re.I)),
     ("aragon", "Aragón", re.compile(r"ARAG[OÓ]N|\bESCA\b|ZIDACOS|CIDACOS|ONSELLA|\bYESA\b", re.I)),
     ("ebro", "Ebro", re.compile(r"^EBRO\b|QUEILES|ALHAMA|ODR[OÓ]N|LINARES", re.I)),
@@ -64,6 +64,10 @@ RIOS = [
 NOMBRE = {k: n for k, n, _ in RIOS}
 ARGA = ["A152", "A159", "A067", "A313", "A323", "A270", "A324", "A068", "A069", "A355", "A356", "A322", "A321",
         "A358", "A004"]
+# El Esca (Isaba, Sigüés) desemboca en el Aragón (Yesa): va con el Aragón, como dice Ajustes. Y el Cidacos de
+# La Rioja (Yanguas, Arnedillo, Autol) no es el Zidacos de Navarra: no se vigila (revisado con Pedro, 21 dic. 2026).
+FUERA = {"A044", "A253", "A378"}
+LISTA_V = 2                # si se cambia qué estaciones van en cada río, se sube y la lista se vuelve a buscar
 CAJA = dict(s=41.85, n=43.35, w=-2.6, e=-0.7)       # Navarra y alrededores (RIVBOX de la app)
 COLOR = {1: "🟡", 2: "🟠", 3: "🔴"}
 AVISO = {1: "aviso amarillo", 2: "aviso naranja", 3: "aviso rojo"}
@@ -144,7 +148,7 @@ def busca_estaciones():
             cand.append((c, fichas[c], "arga"))
     ya = {c for c, _, _ in cand}
     for c, n in sorted(fichas.items()):
-        if c in ya:
+        if c in ya or c in FUERA:
             continue
         for rio, _, rx in RIOS:
             if rx is not None and rx.search(n):
@@ -307,11 +311,11 @@ def guarda_estado(E):
 
 def lecturas_saih(E, ahora):
     """[{id, rio, n, v_n, v_q, t, lv, umb}] de todas las estaciones del SAIH Ebro."""
-    if not E.get("est") or ahora - E.get("estT", 0) > ESTACIONES_DIAS * 86400e3:
+    if not E.get("est") or E.get("estV") != LISTA_V or ahora - E.get("estT", 0) > ESTACIONES_DIAS * 86400e3:
         try:
             L = busca_estaciones()
             if L:
-                E["est"], E["estT"] = L, ahora
+                E["est"], E["estT"], E["estV"] = L, ahora, LISTA_V
                 apunta("lista de estaciones renovada: %d (%s)" % (len(L), ", ".join(
                     "%s %d" % (NOMBRE[r], sum(1 for s in L if s["rio"] == r)) for r in NOMBRE if r != "bidasoa")))
         except Exception as e:
