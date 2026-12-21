@@ -1,6 +1,41 @@
 {
-"t": "2026-12-21T10:50Z",
+"t": "2026-12-21T11:20Z",
 "items": [
+{
+"t": "El Gobierno de Navarra solicita al Ayuntamiento de Pamplona licencia de derribo para la antigua ikastola Jaso",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/21/gobierno-navarra-solicita-ayuntamiento-pamplona-licencia-derribo-antigua-ikastola-jaso-846683-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T11:14Z",
+"c": "Navarra"
+},
+{
+"t": "Raphael anuncia gira para 2027: \"Todavía tengo muchas cosas que compartir con mi público\"",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/raphael-anuncia-gira-2027-todavia-muchas-cosas-compartir-mi-publico-846680-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T11:06Z",
+"c": "Navarra"
+},
+{
+"t": "Carlos González, actor navarro de 'La bola negra', denuncia el rechazo de las marcas: \"No han querido trabajar conmigo por la talla\"",
+"u": "https://www.diariodenavarra.es/noticias/magazine/television/2026/12/21/carlos-gonzalez-actor-navarro-bola-negra-denuncia-rechazo-marcas-no-han-querido-trabajar-talla-846679-107.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T10:59Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra activa el Plan de Contingencia Invernal 2026-2027 ante el aumento de la demanda asistencial",
+"u": "https://cadenaser.com/navarra/2026/12/21/navarra-activa-el-plan-de-contingencia-invernal-2026-2027-ante-el-aumento-de-la-demanda-asistencial-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-21T10:58Z",
+"c": "Navarra"
+},
+{
+"t": "La Guardia Civil entra en Medio Ambiente del Gobierno de Navarra para pedir información sobre varios expedientes",
+"u": "https://www.europapress.es/navarra/noticia-guardia-civil-entra-medio-ambiente-gobierno-navarra-pedir-informacion-varios-expedientes-20261221115741.html",
+"f": "Europa Press",
+"d": "2026-12-21T10:57Z",
+"c": "Sucesos"
+},
 {
 "t": "El grupo navarro Tecnimoem Care adquiere la compañía vasca Vitalvia",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/empresas-navarras/2026/12/21/grupo-navarro-tecnimoem-care-adquiere-compania-vasca-vitalvia-846676-97.html",
@@ -23,11 +58,25 @@
 "c": "Navarra"
 },
 {
+"t": "Arde un vehículo en la PA-30, en el valle de Egüés",
+"u": "https://www.europapress.es/navarra/noticia-arde-vehiculo-pa-30-valle-egues-20261221112546.html",
+"f": "Europa Press",
+"d": "2026-12-21T10:25Z",
+"c": "Navarra"
+},
+{
 "t": "La Policía Judicial de la Guardia Civil está en el departamento de Medio ambiente pidiendo varios expedientes",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/policia-judicial-guardia-civil-departamento-medio-ambiente-pidiendo-expedientes-846673-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-21T10:23Z",
 "c": "Sucesos"
+},
+{
+"t": "Arasti se muestra \"absolutamente tranquilo\" con la investigación sobre Sendaviva y ofrece \"total colaboración\"",
+"u": "https://www.europapress.es/navarra/noticia-arasti-muestra-absolutamente-tranquilo-investigacion-sendaviva-ofrece-total-colaboracion-20261221111601.html",
+"f": "Europa Press",
+"d": "2026-12-21T10:16Z",
+"c": "Navarra"
 },
 {
 "t": "Desmantelada una red de comercio de carne ilegal con seis detenidos de España y Portugal",
@@ -56,6 +105,13 @@
 "f": "Europa Press",
 "d": "2026-12-21T09:56Z",
 "c": "Navarra"
+},
+{
+"t": "TxikiPamp abre este martes en la antigua estación de autobuses como espacio de ocio infantil y familiar durante las fiestas navideñas",
+"u": "https://www.pamplona.es/actualidad/noticias/txikipamp-abre-este-martes-en-la-antigua-estacion-de-autobuses-como-espacio-de",
+"f": "Ayuntamiento de Pamplona",
+"d": "2026-12-21T09:52Z",
+"c": "Cultura"
 },
 {
 "t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
@@ -240,13 +296,6 @@
 "c": "Navarra"
 },
 {
-"t": "Patxo Abarzuza vuelca en su primera novela “cumplir con la Memoria”",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/patxo-abarzuza-vuelca-primera-novela-cumplir-memoria-846025-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "La nueva marca sazonada de humor con la que El Navarrico quiere atraer al público joven",
 "u": "https://navarracapital.es/la-nueva-marca-sazonada-de-humor-con-la-que-el-navarrico-quiere-atraer-al-publico-joven/",
 "f": "Navarra Capital",
@@ -301,13 +350,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T17:20Z",
 "c": "Navarra"
-},
-{
-"t": "Las lluvias provocan caídas de arbolado, cascotes y elementos de cubiertas sin producir daños personales",
-"u": "https://www.europapress.es/navarra/noticia-lluvias-provocan-caidas-arbolado-cascotes-elementos-cubiertas-producir-danos-personales-20261220174310.html",
-"f": "Europa Press",
-"d": "2026-12-20T16:43Z",
-"c": "El tiempo"
 },
 {
 "t": "Garaine Jorajuria: \"El txistu se puede adaptar a diferentes estilos y entornos, y eso es muy mágico\"",
@@ -366,13 +408,6 @@
 "c": "Navarra"
 },
 {
-"t": "Se cancela la XVIII Jornada del Cardo Rojo de Corella",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/20/cancela-xviii-jornada-cardo-rojo-corella-846584-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T12:29Z",
-"c": "Navarra"
-},
-{
 "t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad",
 "u": "https://cadenaser.com/navarra/2026/12/20/cada-navarro-gastara-una-media-de-5862-euros-en-loteria-de-navidad-radio-pamplona/",
 "f": "Cadena SER",
@@ -385,27 +420,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-20T11:55Z",
 "c": "Navarra"
-},
-{
-"t": "La Guardia Civil auxilia a dos hermanas cuyo vehículo se había quedado atrapado en el Valle de Yerri",
-"u": "https://www.europapress.es/navarra/noticia-guardia-civil-auxilia-dos-hermanas-cuyo-vehiculo-quedado-atrapado-valle-yerri-20261220125523.html",
-"f": "Europa Press",
-"d": "2026-12-20T11:55Z",
-"c": "Sucesos"
-},
-{
-"t": "El 'Gordo' de la Lotería de Navidad ha caído en Navarra en ocho ocasiones, seis de ellas en Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-gordo-loteria-navidad-caido-navarra-ocho-ocasiones-seis-ellas-pamplona-20261220120952.html",
-"f": "Europa Press",
-"d": "2026-12-20T11:09Z",
-"c": "Navarra"
-},
-{
-"t": "Cada navarro gastará una media de 58,62 euros en Lotería de Navidad, casi 18 euros menos que la media nacional",
-"u": "https://www.europapress.es/navarra/noticia-cada-navarro-gastara-media-5862-euros-loteria-navidad-casi-18-euros-menos-media-nacional-20261220112753.html",
-"f": "Europa Press",
-"d": "2026-12-20T10:27Z",
-"c": "Economía"
 },
 {
 "t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
@@ -497,13 +511,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-19T11:38Z",
 "c": "Navarra"
-},
-{
-"t": "El avituallamiento de un mítico ciclista en un céntrico restaurante de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/19/avituallamiento-mitico-ciclista-centrico-restaurante-pamplona-846489-109.html",
-"f": "Diario de Navarra",
-"d": "2026-12-19T11:18Z",
-"c": "Deportes"
 }
 ]
 }
