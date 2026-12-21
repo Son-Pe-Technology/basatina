@@ -14,6 +14,10 @@ const $=id=>document.getElementById(id);
 const FUERA=new Set(['t-mtiempo','t-reyno']);   // el Inicio y la Historia de un Reyno (papel viejo) se quedan como están
 const st=document.createElement('style');st.textContent=`
 html body section.ecOn{position:relative;padding-bottom:24px;min-height:calc(100vh - 140px)}
+/* 21 dic. 2026 (Sonia: «las fotos se redimensionan»): la entrada de cada sección (pvEntra, 0,35 s, en index.html) mueve la sección entera, y mientras algo se mueve
+   el navegador mide la foto fija de fondo con el alto de TODA la página (62.000 px en Localidades) y al acabar la encoge de golpe. Con foto de fondo, sin esa entrada.
+   NO poner transform, filter ni animaciones con transform en section.ecOn: vuelve el salto. */
+html body.bna section.ecOn,html body section.ecOn{animation:none!important}
 html body section.ecOn>#pvSec.cfFoto{position:relative;z-index:0;margin:0 calc(-1 * var(--ecPadR,0px)) 0 calc(-1 * var(--ecPadL,0px))!important;border-radius:0!important;height:210px!important;min-height:0!important;box-shadow:none!important;border:0!important}
 html body section.ecOn>#pvSec.cfFoto .pvsT{bottom:38px!important;left:16px!important;right:16px!important}
 html body section.ecOn>#pvSec.cfFoto .pvsT b{font-size:30px!important;font-weight:900!important;line-height:1.02!important;text-transform:uppercase;letter-spacing:.3px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
@@ -108,9 +112,6 @@ function prestada(s){const pv=$('pvSec');if(!pv)return;
   pv.dataset.ecF=s.id;pv.classList.add('cfFoto');pv.style.backgroundImage=`url('${f[0]}')`;
   if(f[1]&&!pv.querySelector(':scope>.cfFirma')){const e=document.createElement('em');e.className='cfFirma ecF';e.textContent=/^Ilustración/.test(f[1])?f[1]:'© '+f[1];pv.appendChild(e);}}
 const NITIDA=new Set(['noticias']);   // fotos de cabecera que ya son grandes (no hace falta difuminarlas)
-const FULL=new Set(["astro", "biodiversidad", "buzon", "camaras", "cerca", "cines", "clima", "comarcas", "cultura", "deporte", "emb", "energia", "gas", "ident", "mascotas", "monte", "nieve", "pedalea", "peques", "prev", "pueblos", "radar", "setas", "sismo", "transp", "vias3", "vivienda"]);   // fotos grandes que hay en web/fotos-full
-const RAW=()=>typeof GH_RAW!=='undefined'?GH_RAW:'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/';
-const GRANDE={};
 /* 20 dic. 2026 (Sonia): Localidades y Comarcas y valles, con su foto grande guardada en el móvil (sin esperar a otra) */
 const PROPIA={pueblos:'foto-fondo-localidades.webp',comarcas:'foto-fondo-comarcas.webp'};
 ['setas','transp','ident','gas','moto','furgo','pedalea','emb','camino','camaras'].forEach(k=>{PROPIA[k]='foto-fondo-'+k+'.webp';});   // fotos «foto-subcarpeta-…» de Drive, ya con la forma del móvil
@@ -122,8 +123,19 @@ PROPIA.astro='foto-fondo-astro.webp';PROPIA.medic='foto-fondo-medic.webp';
 PROPIA.tiempo='foto-fondo-tiempo.webp';PROPIA.energia='foto-fondo-energia.webp';
 /* 21 dic. 2026 (Sonia): Para los peques salía primero con la rayuela y al momento saltaba a la foto antigua (el parque de noche): ahora solo la rayuela, girada para que se vea entera a lo alto.
    A pie: foto-a-pie.jpg de Drive. Historia de nuestra gente y Ayer y hoy: la foto nueva del apartado Historia (foto-ppal-historia.jpg de Drive) */
-PROPIA.peques='foto-fondo-peques.webp';PROPIA.monte='foto-fondo-monte.webp';PROPIA.voces=PROPIA.antes='foto-panel-historia.webp';
-PROPIA.cultura='foto-panel-ocio.webp';window.ecPropia=PROPIA;
+PROPIA.peques='foto-fondo-peques2.webp';   // 21 dic. 2026, noche (Sonia): foto-subcarpeta-juegos.jpg de Drive, la rayuela de frente
+PROPIA.caudal='foto-fondo-rios.webp';   // 21 dic. 2026 (Sonia): Ríos, foto-subcarpeta-rios.jpg de Drive
+PROPIA.monte='foto-fondo-monte.webp';PROPIA.voces=PROPIA.antes='foto-panel-historia.webp';
+PROPIA.cultura='foto-panel-ocio.webp';
+window.ecPropia=Object.assign({},PROPIA);   // la lupa de la cabecera: estas se amplían tal cual; las de abajo están recortadas y la lupa sigue enseñando la entera
+/* 21 dic. 2026 (Sonia: «sale una antes y luego otra»): estas enseñaban la pequeña difuminada mientras bajaban la grande de GitHub. Ahora TODAS las grandes van guardadas
+   en el móvil y cada sección enseña una sola foto desde el principio. Para una sección nueva: su foto-fondo-*.webp en web/ y una línea aquí. */
+Object.assign(PROPIA,{clima:'foto-panel-tiempo.webp',deporte:'foto-panel-deporte.webp',vias3:'foto-panel-movilidad.webp',vivienda:'foto-panel-diaadia.webp',buzon:'foto-panel-cuadrilla.webp'});
+['biodiversidad','cerca','cines','mascotas','nieve','prev','radar','sismo'].forEach(k=>{PROPIA[k]='foto-fondo-'+k+'.webp';});
+/* En la app las fotos ya están en el móvil: se van leyendo de una en una, con calma, para que al abrir la sección salgan al momento. En la web no (gastaría datos): solo las del grupo del menú que se abre */
+const LEIDAS={};const lee=u=>LEIDAS[u]||(LEIDAS[u]=new Promise(ok=>{const i=new Image();i.onload=i.onerror=()=>ok(i);i.src=u;}));
+if(location.protocol==='file:')setTimeout(async()=>{for(const u of new Set(Object.values(PROPIA))){await lee(u);await new Promise(r=>setTimeout(r,120));}},5000);
+window.ecLee=L=>(L||[]).forEach(t=>{if(PROPIA[t])lee(PROPIA[t]);});
 const fotoAdmin=t=>{const x=window.FOTOS_PROPIAS&&FOTOS_PROPIAS.cab&&FOTOS_PROPIAS.cab[t];return !!(x&&x.f);};
 function fondo(s){const pv=$('pvSec');if(!pv)return;
   const m=(pv.style.backgroundImage||getComputedStyle(pv).backgroundImage||'').match(/url\((['"]?)([^'")]+)\1\)(?!.*url\()/);
@@ -133,10 +145,8 @@ function fondo(s){const pv=$('pvSec');if(!pv)return;
   /* 20 dic. 2026: solo se toca si cambia. Escribir la clase aunque sea la misma despertaba al vigilante de abajo, que volvía a llamar aquí, sin parar (Comarcas y valles no dejaba bajar) */
   const pon=(u,nitida)=>{const v=`url('${u}')`;if(s.style.getPropertyValue('--ecFoto')!==v)s.style.setProperty('--ecFoto',v);if(s.classList.contains('ecBlur')===!!nitida)s.classList.toggle('ecBlur',!nitida);};
   if(PROPIA[t]&&!fotoAdmin(t)){pon(PROPIA[t],t!=='comarcas');return;}
-  if(GRANDE[t]){pon(GRANDE[t],true);return;}
   if(NITIDA.has(t)){pon(peq,true);return;}
-  pon(peq,false);
-  if(FULL.has(t)){const u=RAW()+'web/fotos-full/foto-full-'+t+'.webp',i=new Image();i.onload=()=>{GRANDE[t]=u;if(s.classList.contains('on')&&s.id==='t-'+t)pon(u,true);};i.src=u;}}
+  pon(peq,false);}
 function marca(){try{prestada(document.querySelector('section.on'));}catch(e){}document.querySelectorAll('section.ecOn').forEach(s=>{if(!s.classList.contains('on')||!s.querySelector(':scope>#pvSec.cfFoto'))s.classList.remove('ecOn');});
   const s=document.querySelector('section.on');if(!s||FUERA.has(s.id))return;
   if(s.querySelector(':scope>#pvSec.cfFoto')){if(!s.classList.contains('ecOn'))s.classList.add('ecOn');try{fondo(s);}catch(e){}const c=getComputedStyle(s);s.style.setProperty('--ecPadL',c.paddingLeft);s.style.setProperty('--ecPadR',c.paddingRight);}}
@@ -170,9 +180,9 @@ function rios(){const s=$('t-caudal');if(!s)return;
   else{const pv=s.querySelector(':scope>#pvSec');const e=$('ecPrev');if(pv&&e.previousElementSibling!==pv&&!(e.previousElementSibling&&e.previousElementSibling.classList.contains('m6Tabs')))pv.after(e);}}
 function repasa(){try{embalses();}catch(e){}try{rios();}catch(e){}todo('agCat');todo('dpDep');try{marca();}catch(e){}try{deporte();}catch(e){}try{agenda();}catch(e){}}
 let tm=0;const pide=()=>{if(!tm)tm=setTimeout(()=>{tm=0;repasa();},60);};
-if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);pide();setTimeout(repasa,400);setTimeout(repasa,1200);return r;};}
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);try{marca();}catch(e){}pide();setTimeout(repasa,400);setTimeout(repasa,1200);return r;};}
 // la foto de cabecera se pone un poco después de abrir la sección
-const pv=$('pvSec');if(pv)new MutationObserver(pide).observe(pv,{attributes:true,attributeFilter:['class','style']});
+const pv=$('pvSec');if(pv)new MutationObserver(()=>{try{marca();}catch(e){}pide();}).observe(pv,{attributes:true,attributeFilter:['class','style']});
 const wrap=document.querySelector('.wrap');if(wrap)new MutationObserver(pide).observe(wrap,{childList:true});
 document.querySelectorAll('section').forEach(s=>new MutationObserver(pide).observe(s,{attributes:true,attributeFilter:['class']}));
 ['t-deporte','t-cultura','t-caudal','emList'].forEach(k=>{const x=$(k);if(x)new MutationObserver(pide).observe(x,{childList:true,subtree:true});});
