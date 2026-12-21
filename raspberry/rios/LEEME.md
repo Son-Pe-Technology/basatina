@@ -47,3 +47,41 @@ Ríos: `arga`, `irati`, `ega`, `aragon`, `ebro`, `bidasoa`.
 - Resumen público: `<rutas_casa>/radar/rios_avisos.json`.
 - Estado de cada estación (para no repetir avisos): `/home/basatina/rios/rios_estado.json`.
 - ¿Funciona el temporizador?: `systemctl list-timers rios-avisos.timer`
+
+---
+
+# 📰 Datos para las crónicas de BasatiNA (21 dic. 2026)
+
+## Qué es
+`cronicas_datos.py` corre en el HP cada 10 minutos (`cronicas-datos.timer`), después del vigilante de los ríos:
+
+1. **Apunta el pasado** en el disco grande (`/datos/radar/historial`), que antes no se guardaba:
+   - `rios.jsonl`: cómo está cada estación de los ríos, una vez por hora.
+   - `embalses.jsonl`: volumen (hm³) y % de llenado de los embalses de Navarra, una vez por hora (SAIH Ebro).
+   - `lluvia/AAAA-MM-DD.json`: la lluvia de cada pueblo según el radar, día a día.
+   Se guarda un año.
+2. **Calcula las crónicas** (sin IA, solo cuentas) y las deja en `<rutas_casa>/radar/cronicas_datos.json`:
+   - 🌧️ **Borrasca**: cuando algún río llega a aviso amarillo, o al menos dos estaciones suben medio metro, y la
+     crecida ya ha pasado (pico hace 12 horas o más y los ríos ya bajan).
+   - 💧 **Embalses de la semana**: los lunes desde las 8 (cuando ya hay una semana de datos).
+
+Luego GitHub (`tools/ia_cronicas.py`, cada 2 horas) recoge ese archivo, la IA escribe la noticia **solo con esas
+cifras**, se comprueba que no ha metido ninguna cifra que no esté en los datos y va a **Noticias → Borradores de la
+IA** para revisarla. Nunca se publica sola.
+
+## Instalar en el HP (una sola vez)
+```
+sudo -u basatina curl -fsSL -o /home/basatina/rios/cronicas_datos.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/rios/cronicas_datos.py
+sudo curl -fsSL -o /etc/systemd/system/cronicas-datos.service https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/rios/cronicas-datos.service
+sudo curl -fsSL -o /etc/systemd/system/cronicas-datos.timer https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/rios/cronicas-datos.timer
+sudo -u basatina python3 /home/basatina/rios/cronicas_datos.py --siembra
+sudo -u basatina python3 /home/basatina/rios/cronicas_datos.py
+sudo systemctl daemon-reload
+sudo systemctl enable --now cronicas-datos.timer
+```
+`--siembra` intenta rellenar las últimas horas de cada río con la gráfica del SAIH, para no empezar de cero.
+
+## Mirar
+- Lo que saldría ahora, sin guardar nada: `sudo -u basatina python3 /home/basatina/rios/cronicas_datos.py --ver`
+- Registro: `/datos/radar/registro.log` (líneas «crónicas:»).
+- Lo publicado: `<rutas_casa>/radar/cronicas_datos.json`.

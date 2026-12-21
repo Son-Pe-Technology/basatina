@@ -2,6 +2,7 @@
 #   tools/ia_noticias.py → ia_borradores.json en el repositorio PRIVADO basatina-borradores (llave: secreto BORRADORES_TOKEN)
 #                          las seguras las publica sola en noticias/ia_publicadas.json (público); el resto, desde la app
 #   (cada 2 h de 6 a 23 h, hora de Madrid en invierno; 8 dic. 2026, antes cada 3 h)
+#   tools/ia_cronicas.py → crónicas con NUESTROS datos (borrascas, embalses), siempre a revisión (21 dic. 2026)
 #   tools/ia_hoy.py      → noticias/navarra_hoy.json   (a las 5:40 hora de Madrid, listo para el desayuno de las 6:30;
 #                          dos horarios en UTC para que valga en invierno y en verano: solo se hace una vez al día)
 # La clave va en el secreto ANTHROPIC_API_KEY. Si hay dudas, se acaba el saldo o falla la clave,
@@ -14,7 +15,7 @@ on:
     - cron: '40 4 * * *'        # Navarra hoy (5:40 en invierno)
   push:
     branches: [main]
-    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
+    paths: ['tools/ia.py', 'tools/ia_noticias.py', 'tools/ia_cronicas.py', 'tools/ia_hoy.py', '.github/workflows/ia.yml']
   workflow_dispatch:
     inputs:
       tarea:
@@ -43,6 +44,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           IA_AUTO: '1'          # '0' = no publica nada sola (todo a revisión a mano)
         run: python3 tools/ia_noticias.py
+      - name: Crónicas con datos de BasatiNA (borrascas y embalses)
+        if: github.event.schedule != '40 3 * * *' && github.event.schedule != '40 4 * * *' && github.event.inputs.tarea != 'hoy'
+        continue-on-error: true      # si el servidor de casa está apagado, lo demás sigue
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ia_cronicas.py
       - name: Navarra hoy
         if: github.event.schedule == '40 3 * * *' || github.event.schedule == '40 4 * * *' || github.event_name == 'push' || github.event.inputs.tarea == 'hoy' || github.event.inputs.tarea == 'las-dos'
         env:

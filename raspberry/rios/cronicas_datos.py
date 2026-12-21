@@ -1,0 +1,534 @@
+#!/usr/bin/env python3
+"""📰 Datos para las crónicas de BasatiNA: borrascas y embalses (21 dic. 2026, lo pidió Pedro).
+
+Las noticias propias de BasatiNA se escriben con NUESTROS datos. Este programa corre en el mini PC HP cada 10 minutos
+(cronicas-datos.timer), justo después del vigilante de los ríos, y hace dos cosas:
+
+ 1. APUNTA el pasado (hasta ahora solo se guardaban las 3 últimas horas de cada río):
+      · ríos: una foto por hora de todas las estaciones (lo que deja rios_avisos.json)  → historial/rios.jsonl
+      · embalses de Navarra: volumen (hm³) y % de llenado, una vez por hora (SAIH Ebro)  → historial/embalses.jsonl
+      · lluvia del radar por pueblos: la lluvia «de hoy» del último dato del día          → historial/lluvia/AAAA-MM-DD.json
+    Todo en /datos/radar/historial (el disco grande). Se guarda un año.
+
+ 2. CALCULA las crónicas y las deja en /datos/radar/publico/cronicas_datos.json («rutas_casa»/radar/cronicas_datos.json):
+      · 🌧️ BORRASCA: cuando los ríos han crecido de verdad (algún aviso amarillo o más, o al menos dos estaciones que
+        suben medio metro) y la crecida ya ha pasado (el pico fue hace 12 horas o más y los ríos ya bajan). Lleva lo
+        que subió cada río y su máximo, los pueblos donde más llovió según el radar y lo que ganaron los embalses.
+      · 💧 EMBALSES DE LA SEMANA: los lunes desde las 8, cómo están y cuánto han subido o bajado en 7 días.
+    Aquí NO hay IA: solo cuentas. La IA de GitHub (tools/ia_cronicas.py) recoge este archivo, redacta la noticia
+    SOLO con estas cifras, se comprueba que no se ha inventado ninguna y va a los borradores para revisarla a mano.
+
+Uso:
+  python3 cronicas_datos.py              una pasada normal (apunta y calcula)
+  python3 cronicas_datos.py --siembra    intenta rellenar las últimas horas/días de cada río con la gráfica del SAIH
+  python3 cronicas_datos.py --ver        enseña lo que saldría ahora (sin guardar nada en las crónicas)
+
+Va en la misma carpeta que rios_avisos.py (/home/basatina/rios) porque usa sus piezas para leer el SAIH.
+"""
+import datetime, glob, json, os, re, sys, time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rios_avisos as ra   # noqa: E402  (lectura del SAIH, nombres bonitos, hora de Madrid)
+
+# ---------------------------------------------------------------- ajustes
+SUBE_M = 0.50            # una estación «ha crecido» si sube medio metro o más…
+SUBE_Q_VECES = 3.0       # …o, si solo da caudal, si se multiplica por 3 y…
+SUBE_Q_MIN = 20.0        # …sube al menos 20 m³/s
+PICO_HACE_H = 12         # la crecida se da por pasada si el pico fue hace 12 h o más…
+BAJA_PCT = 0.30          # …y cada estación ya ha bajado al menos un 30 % de lo que subió
+VENTANA_D = 6            # se mira lo que ha pasado en los últimos 6 días
+LLUVIA_TOP = 10          # pueblos con más lluvia que se cuentan
+GUARDA_D = 366           # días de historial que se guardan
+EMB_CADA_MIN = 55        # los embalses se leen una vez por hora
+
+DATOS = ra.DATOS                                    # /datos/radar
+HIST = os.path.join(DATOS, "historial")
+H_RIOS = os.path.join(HIST, "rios.jsonl")
+H_EMB = os.path.join(HIST, "embalses.jsonl")
+H_LLU = os.path.join(HIST, "lluvia")
+RIOS_PUB = ra.PUBLICO                               # /datos/radar/publico/rios_avisos.json
+LLUVIA_PUB = os.path.join(DATOS, "publico", "lluvia_caida.json")
+SALIDA = os.path.join(DATOS, "publico", "cronicas_datos.json")
+ESTADO = os.path.join(ra.CASA, "cronicas_estado.json")
+AVISO = {1: "amarillo", 2: "naranja", 3: "rojo"}
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+         "noviembre", "diciembre"]
+
+
+def apunta(t):
+    ra.apunta("crónicas: " + t)
+
+
+def madrid(ms):
+    return datetime.datetime.fromtimestamp(ms / 1000, ra.MAD)
+
+
+def cuando(ms, hora=True):
+    """«sábado 20 de diciembre a las 14:00»"""
+    d = madrid(ms)
+    s = "%s %d de %s" % (DIAS[d.weekday()], d.day, MESES[d.month - 1])
+    return s + (" a las %02d:00" % d.hour if hora else "")
+
+
+def r2(x, n=2):
+    return round(x, n) if x is not None else None
+
+
+def lee_json(ruta, defecto=None):
+    try:
+        return json.load(open(ruta, encoding="utf-8"))
+    except Exception:
+        return defecto
+
+
+def guarda_json(ruta, d, bonito=False):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    with open(ruta + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1 if bonito else None, separators=None if bonito else (",", ":"))
+    os.replace(ruta + ".tmp", ruta)
+
+
+def lee_lineas(ruta, desde_ms=0):
+    out = []
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            for l in f:
+                try:
+                    x = json.loads(l)
+                except ValueError:
+                    continue
+                if x.get("t", 0) >= desde_ms:
+                    out.append(x)
+    except OSError:
+        pass
+    return out
+
+
+def anade_linea(ruta, x):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    with open(ruta, "a", encoding="utf-8") as f:
+        f.write(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
+def poda(ruta, ahora):
+    """Quita del historial lo de hace más de un año (una vez al día basta)."""
+    L = lee_lineas(ruta, ahora - GUARDA_D * 86400e3)
+    with open(ruta + ".tmp", "w", encoding="utf-8") as f:
+        for x in L:
+            f.write(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n")
+    os.replace(ruta + ".tmp", ruta)
+
+
+# ---------------------------------------------------------------- 1. apuntar
+def apunta_rios(E, ahora):
+    """Una foto por hora de todas las estaciones: {t, e: {id: [río, nombre, unidad, valor, aviso]}}"""
+    hora = ahora // 3600000
+    if E.get("rios_h") == hora:
+        return
+    R = lee_json(RIOS_PUB)
+    if not R or ahora - R.get("gen", 0) * 1000 > 30 * 60e3:
+        apunta("rios_avisos.json no está al día: esta hora no se apunta"); return
+    e = {k: [x.get("r"), x.get("n"), x.get("u"), x.get("v"), x.get("lv", 0)] for k, x in (R.get("est") or {}).items()
+         if ra.es_num(x.get("v"))}
+    if e:
+        anade_linea(H_RIOS, {"t": hora * 3600000, "e": e})
+        E["rios_h"] = hora
+
+
+def embalses_lista(E, ahora):
+    """Los embalses de Navarra en el SAIH (como emStations de la app: Comunidad Foral, más Yesa). Se guarda un mes."""
+    if E.get("emb") and ahora - E.get("embT", 0) < 30 * 86400e3:
+        return E["emb"]
+    todas = ra.saih("/api/common/getBusquedas").get("BUSQUEDA") or []
+    out = []
+    for e in todas:
+        if e.get("TIPO") != "_ficha" or e.get("TIPO_REMOTA") != "E" or not e.get("CODIGO_ESTACION"):
+            continue
+        c, n = e["CODIGO_ESTACION"], e.get("NOMBRE_ESTACION") or e["CODIGO_ESTACION"]
+        try:
+            h = ra.saih("/api/ficha/procesarTablaInfoGeneral?estacion=" + c).get("INFO_GENERAL") or ""
+            m = re.search(r"Comunidad Aut[oó]noma</td>\s*<td>([^<]*)", h)
+            ca = (m.group(1) if m else "").strip()
+        except Exception:
+            ca = ""
+        if re.search("navarra", ca, re.I) or re.search("YESA", n, re.I):
+            out.append({"c": c, "n": ra.bonito(n)})
+    if out:
+        E["emb"], E["embT"] = out, ahora
+        apunta("embalses de Navarra: %s" % ", ".join(x["n"] for x in out))
+    return out
+
+
+def lee_embalse(code):
+    """(volumen hm³, % de llenado) de un embalse, de la tabla de valores actuales del SAIH."""
+    h = ra.saih("/api/ficha/procesarTablaValoresActuales?estacion=" + code).get("VALORES_ACTUALES") or ""
+    vol = pct = None
+    for fila in re.split(r"<tr>", h, flags=re.I)[1:]:
+        g = lambda rx: (re.search(rx, fila).group(1).strip() if re.search(rx, fila) else "")
+        desc = g(r"aria-label='Señal ([^']*)'").upper()
+        val = g(r"aria-label='Valor ([^']*)'")
+        m = re.match(r"^(-?[\d.,]+)\s*(.*)$", val)
+        if not desc or not m:
+            continue
+        try:
+            v = ra.num(m.group(1))
+        except ValueError:
+            continue
+        uni = m.group(2).lower()
+        if vol is None and "VOLUMEN" in desc and "hm" in uni:
+            vol = v
+        elif pct is None and ("PORCENT" in desc or uni.startswith("%")):
+            pct = v
+    return vol, pct
+
+
+def apunta_embalses(E, ahora):
+    if ahora - E.get("emb_t", 0) < EMB_CADA_MIN * 60e3:
+        return
+    E["emb_t"] = ahora
+    try:
+        L = embalses_lista(E, ahora)
+    except Exception as e:
+        apunta("no se pudo leer la lista de embalses: %s" % e); return
+    e = {}
+    for x in L:
+        try:
+            vol, pct = lee_embalse(x["c"])
+        except Exception:
+            continue
+        if vol is not None:
+            e[x["c"]] = [x["n"], vol, pct]
+    if e:
+        anade_linea(H_EMB, {"t": ahora, "e": e})
+    else:
+        apunta("embalses: el SAIH no ha dado ningún volumen")
+
+
+def apunta_lluvia(ahora):
+    """La lluvia «de hoy» de cada pueblo (radar). El último dato del día es lo que ha llovido ese día."""
+    L = lee_json(LLUVIA_PUB)
+    if not L or ahora - L.get("gen", 0) * 1000 > 40 * 60e3:
+        return
+    dia = madrid(L["gen"] * 1000).strftime("%Y-%m-%d")
+    p = {}
+    for x in L.get("p") or []:
+        try:
+            n, lat, lon, hoy = x[0], x[1], x[2], x[5]
+        except (IndexError, TypeError):
+            continue
+        if ra.es_num(hoy):
+            p["%s|%.3f" % (n, lat)] = hoy
+    if p:
+        guarda_json(os.path.join(H_LLU, dia + ".json"), {"t": L["gen"] * 1000, "fuente": L.get("fuente", ""), "p": p})
+
+
+# ---------------------------------------------------------------- 2. borrascas
+def series(H):
+    """{id: {"r", "n", "u", "s": [(t, v, aviso)]}} a partir de las fotos por hora."""
+    S = {}
+    for foto in H:
+        for k, (r, n, u, v, lv) in foto["e"].items():
+            s = S.setdefault(k, {"r": r, "n": n, "u": u, "s": []})
+            if u == s["u"]:
+                s["s"].append((foto["t"], v, lv or 0))
+    return S
+
+
+def crecida(x):
+    """Lo que ha subido una estación en la ventana: dict o None si no ha crecido de verdad."""
+    s = x["s"]
+    if len(s) < 4:
+        return None
+    ip = max(range(len(s)), key=lambda i: s[i][1])
+    pico = s[ip]
+    antes = s[:ip + 1]
+    ib = min(range(len(antes)), key=lambda i: antes[i][1])
+    base = antes[ib]
+    sube = pico[1] - base[1]
+    lv = max(p[2] for p in s)
+    if x["u"] == "m":
+        vale = sube >= SUBE_M or lv >= 1
+    else:
+        vale = (pico[1] >= SUBE_Q_VECES * max(base[1], 0.1) and sube >= SUBE_Q_MIN) or lv >= 1
+    if not vale:
+        return None
+    return {"t0": base[0], "base": base[1], "tp": pico[0], "pico": pico[1], "sube": sube, "lv": lv,
+            "ahora": s[-1][1], "lv_ahora": s[-1][2], "t_ahora": s[-1][0]}
+
+
+def lluvia_entre(d0, d1):
+    """Suma de la lluvia del radar por pueblo entre dos días (los dos incluidos)."""
+    tot, dias = {}, 0
+    d = d0
+    while d <= d1:
+        L = lee_json(os.path.join(H_LLU, d.strftime("%Y-%m-%d") + ".json"))
+        if L:
+            dias += 1
+            for k, v in (L.get("p") or {}).items():
+                tot[k] = tot.get(k, 0) + v
+        d += datetime.timedelta(days=1)
+    return tot, dias
+
+
+def embalse_en(H, t):
+    """La foto de los embalses más cercana a un momento (como mucho 6 h de diferencia)."""
+    mejor = None
+    for x in H:
+        if abs(x["t"] - t) <= 6 * 3600e3 and (mejor is None or abs(x["t"] - t) < abs(mejor["t"] - t)):
+            mejor = x
+    return mejor
+
+
+def cambio_embalses(Hemb, t0, t1):
+    a, b = embalse_en(Hemb, t0), embalse_en(Hemb, t1)
+    if not a or not b:
+        return []
+    out = []
+    for c, (n, v1, p1) in b["e"].items():
+        if c not in a["e"]:
+            continue
+        v0 = a["e"][c][1]
+        out.append({"embalse": n, "antes_hm3": r2(v0, 1), "ahora_hm3": r2(v1, 1), "cambio_hm3": r2(v1 - v0, 1),
+                    "llenado_ahora_pct": r2(p1, 0) if p1 is not None else None})
+    out.sort(key=lambda x: -(x["cambio_hm3"] or 0))
+    return out
+
+
+def borrasca(E, ahora):
+    """La crónica de la última crecida, si ya ha pasado y no está hecha. Devuelve el dict de datos o None."""
+    desde = ahora - VENTANA_D * 86400e3
+    desde = max(desde, E.get("ultima_hasta", 0))          # lo ya contado en otra crónica no se vuelve a contar
+    S = series(lee_lineas(H_RIOS, desde))
+    C = {k: (x, crecida(x)) for k, x in S.items()}
+    C = {k: v for k, v in C.items() if v[1]}
+    if not C:
+        return None
+    con_aviso = [k for k, (x, c) in C.items() if c["lv"] >= 1]
+    if len(C) < 2 and not con_aviso:
+        return None
+    # ¿ya ha pasado?
+    tp = max(c["tp"] for _, c in C.values())
+    if ahora - tp < PICO_HACE_H * 3600e3:
+        return None
+    for x, c in C.values():
+        if c["lv_ahora"] >= 1 or c["ahora"] > c["pico"] - BAJA_PCT * c["sube"]:
+            return None
+    t0 = min(c["t0"] for _, c in C.values())
+    rios = {}
+    for k, (x, c) in C.items():
+        rios.setdefault(ra.NOMBRE.get(x["r"], x["r"]), []).append({
+            "sitio": x["n"], "unidad": "m" if x["u"] == "m" else "m³/s",
+            "antes": r2(c["base"], 2 if x["u"] == "m" else 1), "maximo": r2(c["pico"], 2 if x["u"] == "m" else 1),
+            "subida": r2(c["sube"], 2 if x["u"] == "m" else 1), "cuando_maximo": cuando(c["tp"]),
+            "aviso_maximo": AVISO.get(c["lv"]), "ahora": r2(c["ahora"], 2 if x["u"] == "m" else 1)})
+    for L in rios.values():
+        L.sort(key=lambda e: (-(1 if e["unidad"] == "m" else 0), -(e["subida"] or 0)))
+        del L[6:]                                         # las 6 que más subieron de cada río
+    orden = sorted(rios, key=lambda r: -max([e["subida"] for e in rios[r] if e["unidad"] == "m"] or [0]))
+    lv_max = max(c["lv"] for _, c in C.values())
+    # lluvia del radar entre el día antes de empezar a subir y el día del pico
+    d0 = (madrid(t0) - datetime.timedelta(days=1)).date()
+    d1 = madrid(tp).date()
+    tot, dias = lluvia_entre(d0, d1)
+    top = sorted(tot.items(), key=lambda kv: -kv[1])[:LLUVIA_TOP]
+    pam = next((v for k, v in tot.items() if k.startswith("Pamplona")), None)
+    emb = cambio_embalses(lee_lineas(H_EMB, t0 - 86400e3), t0, ahora)
+    clave = "borrasca-" + madrid(tp).strftime("%Y-%m-%d")
+    return {
+        "tipo": "borrasca", "clave": clave, "cat": "El tiempo",
+        "desde": cuando(t0, False), "hasta": cuando(ahora, False), "pico": cuando(tp),
+        "aviso_maximo": AVISO.get(lv_max), "estaciones_que_crecieron": len(C), "estaciones_con_aviso": len(con_aviso),
+        "rios": [{"rio": r, "estaciones": rios[r]} for r in orden],
+        "lluvia_radar": {
+            "dias": "del %s al %s" % (cuando(datetime.datetime.combine(d0, datetime.time(12), ra.MAD).timestamp() * 1000, False),
+                                     cuando(datetime.datetime.combine(d1, datetime.time(12), ra.MAD).timestamp() * 1000, False)),
+            "dias_con_dato": dias,
+            "pueblos": [{"pueblo": k.split("|")[0], "litros_m2": r2(v, 0)} for k, v in top if v >= 1],
+            "pamplona_litros_m2": r2(pam, 0) if pam is not None else None,
+            "nota": "Estimación del radar de Kapildui (Euskalmet), no medida de pluviómetro. El extremo este de Navarra "
+                    "queda fuera del alcance del radar."} if dias else None,
+        "embalses": [e for e in emb if e["cambio_hm3"] and abs(e["cambio_hm3"]) >= 0.5][:8],
+        "fuentes": ["SAIH Ebro (Confederación Hidrográfica del Ebro)", "Gobierno de Navarra (ríos del norte)",
+                    "Radar de Kapildui (Euskalmet)"],
+        "_hasta_ms": ahora,
+    }
+
+
+def embalses_semana(ahora):
+    """Los lunes desde las 8: cómo están los embalses y cuánto han cambiado en 7 días."""
+    d = madrid(ahora)
+    if d.weekday() != 0 or d.hour < 8:
+        return None
+    H = lee_lineas(H_EMB, ahora - 8 * 86400e3)
+    if not H or ahora - H[0]["t"] < 6 * 86400e3:
+        return None                                       # aún no hay una semana de datos
+    viejo = embalse_en(H, ahora - 7 * 86400e3) or H[0]
+    nuevo = H[-1]
+    L = cambio_embalses([viejo, nuevo], viejo["t"], nuevo["t"])
+    if not L:
+        return None
+    for x in L:
+        x["hace_una_semana_hm3"] = x.pop("antes_hm3")
+    L.sort(key=lambda x: -(x["ahora_hm3"] or 0))
+    tot0 = sum(x["hace_una_semana_hm3"] for x in L)
+    tot1 = sum(x["ahora_hm3"] for x in L)
+    return {"tipo": "embalses", "clave": "embalses-" + d.strftime("%G-S%V"), "cat": "Medio ambiente",
+            "semana": "del %s al %s" % (cuando(viejo["t"], False), cuando(nuevo["t"], False)),
+            "embalses": L, "total_ahora_hm3": r2(tot1, 1), "total_hace_una_semana_hm3": r2(tot0, 1),
+            "total_cambio_hm3": r2(tot1 - tot0, 1),
+            "fuentes": ["SAIH Ebro (Confederación Hidrográfica del Ebro)"]}
+
+
+def calcula(E, ahora, guardar=True):
+    P = lee_json(SALIDA, {"items": []})
+    items = [x for x in P.get("items", []) if ahora - x.get("_gen", 0) < 3 * 86400e3]   # 3 días a la vista
+    hechas = {x["clave"] for x in items} | set(E.get("hechas", []))
+    for f in (borrasca, embalses_semana):
+        try:
+            x = f(E, ahora) if f is borrasca else f(ahora)
+        except Exception as e:
+            apunta("error calculando %s: %s" % (f.__name__, e)); continue
+        if not x or x["clave"] in hechas:
+            continue
+        x["_gen"] = ahora
+        hasta = x.pop("_hasta_ms", None)
+        if guardar:
+            items.insert(0, x)
+            E.setdefault("hechas", []).append(x["clave"])
+            E["hechas"] = E["hechas"][-60:]
+            if hasta:
+                E["ultima_hasta"] = hasta
+            apunta("nueva crónica: %s" % x["clave"])
+        else:
+            print(json.dumps(x, ensure_ascii=False, indent=1))
+    if guardar:
+        guarda_json(SALIDA, {"gen": ahora // 1000, "items": items,
+                             "nota": "Datos calculados por BasatiNA para sus crónicas. Sin IA."}, bonito=True)
+
+
+# ---------------------------------------------------------------- siembra (rellenar el pasado reciente)
+def serie_minigrafica(j):
+    """Saca [(ms, valor)] de la respuesta de la minigráfica del SAIH (formato flexible, como seriesOf de la app)."""
+    mejor = []
+
+    def ms_de(x):
+        if isinstance(x, (int, float)) and x > 1e12:
+            return int(x)
+        s = str(x or "")
+        if re.fullmatch(r"\d{12,13}", s):
+            return int(s)
+        m = re.search(r"(\d\d)/(\d\d)/(\d{4})[ T](\d\d):(\d\d)", s) or None
+        if m:
+            d, mo, y, hh, mi = map(int, m.groups())
+            return int(datetime.datetime(y, mo, d, hh, mi, tzinfo=ra.MAD).timestamp() * 1000)
+        m = re.search(r"(\d{4})-(\d\d)-(\d\d)[ T](\d\d):(\d\d)", s)
+        if m:
+            y, mo, d, hh, mi = map(int, m.groups())
+            return int(datetime.datetime(y, mo, d, hh, mi, tzinfo=ra.MAD).timestamp() * 1000)
+        return None
+
+    def anda(o):
+        nonlocal mejor
+        if isinstance(o, list) and len(o) > 3:
+            pts = []
+            for e in o:
+                t = v = None
+                if isinstance(e, list) and len(e) >= 2:
+                    t, v = ms_de(e[0]), e[1]
+                elif isinstance(e, dict):
+                    t = ms_de(next((e[k] for k in ("x", "fecha", "FECHA", "t", "time", "FECHA_HORA") if k in e), None))
+                    v = next((e[k] for k in ("y", "valor", "VALOR", "value", "v") if k in e), None)
+                try:
+                    v = float(str(v).replace(",", ".")) if v is not None else None
+                except ValueError:
+                    v = None
+                if t and v is not None:
+                    pts.append((t, v))
+            if len(pts) > len(mejor):
+                mejor = pts
+            for e in o:
+                anda(e)
+        elif isinstance(o, dict):
+            for e in o.values():
+                anda(e)
+
+    anda(j)
+    return sorted(mejor)
+
+
+def siembra():
+    """Rellena el historial de ríos con lo que enseñe la minigráfica del SAIH de cada estación (lo que llegue)."""
+    Ea = ra.carga_estado()
+    est = Ea.get("est") or []
+    if not est:
+        sys.exit("Primero tiene que haber corrido rios_avisos.py (no hay lista de estaciones).")
+    por_hora = {}
+    ok = 0
+    for s in est:
+        try:
+            f = ra.lee_ficha(s["c"])
+        except Exception:
+            continue
+        x = f.get("n") or f.get("q")
+        if not x:
+            continue
+        u = "m" if f.get("n") else "m3/s"
+        try:
+            j = json.loads(ra.pide(ra.SAIH + "/api/ficha/getDatosMinigraficaSenal?tag=" + x[2]).decode("utf-8", "replace"))
+        except Exception:
+            continue
+        pts = serie_minigrafica(j)
+        if not pts:
+            continue
+        ok += 1
+        for t, v in pts:
+            h = t // 3600000
+            por_hora.setdefault(h, {})[s["c"]] = [s["rio"], s["n"], u, v, 0]
+        if ok == 1:
+            print("Ejemplo %s: %d puntos, de %s a %s" % (s["n"], len(pts), madrid(pts[0][0]), madrid(pts[-1][0])))
+    if not por_hora:
+        sys.exit("La minigráfica del SAIH no ha dado datos aprovechables: el historial empieza desde ahora.")
+    ya = {x["t"] // 3600000 for x in lee_lineas(H_RIOS)}
+    nuevas = [{"t": h * 3600000, "e": e} for h, e in sorted(por_hora.items()) if h not in ya]
+    viejas = lee_lineas(H_RIOS)
+    todas = sorted(viejas + nuevas, key=lambda x: x["t"])
+    os.makedirs(HIST, exist_ok=True)
+    with open(H_RIOS + ".tmp", "w", encoding="utf-8") as f:
+        for x in todas:
+            f.write(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n")
+    os.replace(H_RIOS + ".tmp", H_RIOS)
+    print("Estaciones con gráfica: %d de %d · horas añadidas al historial: %d (desde %s)" % (
+        ok, len(est), len(nuevas), madrid(nuevas[0]["t"]) if nuevas else "-"))
+
+
+# ---------------------------------------------------------------- una pasada
+def pasada(guardar=True):
+    ahora = int(time.time() * 1000)
+    E = lee_json(ESTADO, {})
+    if guardar:
+        apunta_rios(E, ahora)
+        apunta_embalses(E, ahora)
+        apunta_lluvia(ahora)
+        hoy = madrid(ahora).strftime("%Y-%m-%d")
+        if E.get("poda") != hoy:
+            for r in (H_RIOS, H_EMB):
+                if os.path.exists(r):
+                    poda(r, ahora)
+            for f in glob.glob(os.path.join(H_LLU, "*.json")):
+                if os.path.basename(f)[:10] < madrid(ahora - GUARDA_D * 86400e3).strftime("%Y-%m-%d"):
+                    os.remove(f)
+            E["poda"] = hoy
+    calcula(E, ahora, guardar)
+    if guardar:
+        os.makedirs(ra.CASA, exist_ok=True)
+        guarda_json(ESTADO, E)
+
+
+if __name__ == "__main__":
+    if "--siembra" in sys.argv:
+        siembra()
+    elif "--ver" in sys.argv:
+        pasada(guardar=False)
+    else:
+        pasada()
