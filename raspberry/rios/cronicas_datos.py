@@ -21,6 +21,7 @@ Las noticias propias de BasatiNA se escriben con NUESTROS datos. Este programa c
 Uso:
   python3 cronicas_datos.py              una pasada normal (apunta y calcula)
   python3 cronicas_datos.py --siembra    intenta rellenar las últimas horas/días de cada río con la gráfica del SAIH
+  python3 cronicas_datos.py --rehacer-lluvia   recalcula la lluvia de cada día pasado con las imágenes del radar guardadas
   python3 cronicas_datos.py --ver        enseña lo que saldría ahora (sin guardar nada en las crónicas)
 
 Va en la misma carpeta que rios_avisos.py (/home/basatina/rios) porque usa sus piezas para leer el SAIH.
@@ -502,6 +503,57 @@ def siembra():
         ok, len(est), len(nuevas), madrid(nuevas[0]["t"]) if nuevas else "-"))
 
 
+# ---------------------------------------------------------------- lluvia de los días pasados (radar guardado)
+def modulo_lluvia():
+    """Carga lluvia_caida.py (las mismas cuentas que la app). Si no está a mano, se baja de GitHub a esta carpeta."""
+    aqui = os.path.dirname(os.path.abspath(__file__))
+    for d in (aqui, os.path.expanduser("~/radar"), "/home/pedro/radar", "/home/basatina/radar"):
+        if os.path.exists(os.path.join(d, "lluvia_caida.py")):
+            break
+    else:
+        d = aqui
+        open(os.path.join(d, "lluvia_caida.py"), "wb").write(ra.pide(
+            "https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/radar/lluvia_caida.py"))
+    sys.path.insert(0, d)
+    import lluvia_caida as LC
+    os.makedirs(os.path.dirname(LC.PUEBLOS_CACHE), exist_ok=True)
+    return LC
+
+
+def rehacer_lluvia():
+    """Para cada día con imágenes del radar (hasta ayer): suma de las imágenes que terminan en punto, como «hoy»."""
+    from PIL import Image
+    LC = modulo_lluvia()
+    LC.escala_aprendida()
+    P = [p for p in LC.pueblos() if LC.km((p[1], p[2]), LC.CENTRO) <= LC.ALCANCE_KM]
+    if not P:
+        sys.exit("No hay lista de pueblos (¿sin internet?).")
+    dias = sorted({datetime.date(*map(int, x.split(os.sep)[-3:]))
+                   for x in glob.glob(os.path.join(LC.RADAR, "last_accumulated", "*", "*", "*"))})
+    hoy = datetime.date.today()
+    hechos = 0
+    for dia in dias:
+        if dia >= hoy:
+            continue
+        ruta = os.path.join(H_LLU, dia.strftime("%Y-%m-%d") + ".json")
+        L = []
+        for d in (dia, dia + datetime.timedelta(days=1)):          # los nombres van en hora UTC
+            L += LC.imagenes("last_accumulated", d)
+        ini = datetime.datetime.combine(dia, datetime.time())
+        fin = ini + datetime.timedelta(days=1)
+        fs = [f for f in L if LC.hora_de(f).minute == 0 and ini < LC.hora_de(f) <= fin]
+        if len(fs) < 20:
+            print("%s: solo %d horas de radar, no se cuenta" % (dia, len(fs))); continue
+        imgs = [Image.open(f).convert("RGBA") for f in fs]
+        p = {"%s|%.3f" % (n, la): round(sum(LC.muestra(i, la, lo) for i in imgs), 1) for n, la, lo in P}
+        guarda_json(ruta, {"t": int(datetime.datetime.combine(dia, datetime.time(23, 59), ra.MAD).timestamp() * 1000),
+                           "fuente": "Radar de Kapildui (© Euskalmet). Estimación del radar. Recalculado.", "p": p})
+        top = sorted(p.items(), key=lambda kv: -kv[1])[:3]
+        print("%s: %d horas · más lluvia: %s" % (dia, len(fs), ", ".join("%s %s l/m²" % (k.split("|")[0], v) for k, v in top)))
+        hechos += 1
+    print("Días recalculados: %d" % hechos)
+
+
 # ---------------------------------------------------------------- una pasada
 def pasada(guardar=True):
     ahora = int(time.time() * 1000)
@@ -528,6 +580,8 @@ def pasada(guardar=True):
 if __name__ == "__main__":
     if "--siembra" in sys.argv:
         siembra()
+    elif "--rehacer-lluvia" in sys.argv:
+        rehacer_lluvia()
     elif "--ver" in sys.argv:
         pasada(guardar=False)
     else:
