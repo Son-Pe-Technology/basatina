@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "e40ac8870381",
+   "pub": "2026-12-21T15:05Z",
+   "titulo": "Lurberri duplica las incorporaciones de jóvenes al sector agrario navarro",
+   "texto": "Navarra ha registrado este año 131 nuevas incorporaciones de personas jóvenes al sector agrario y ganadero, una cifra que duplica con creces los 60 ingresos anuales que se contabilizaban antes de poner en marcha el programa de apoyo Lurberri. Con las 95 altas de la primera convocatoria en 2025, el total acumulado alcanza las 226 personas que han accedido al sector primario a través de estas ayudas a la primera instalación.\n\nEl lunes se entregaron diplomas a veintisiete jóvenes que completaron la formación especializada en agricultura o ganadería impartida por INTIA, la sociedad pública navarra dedicada a la innovación tecnológica agroalimentaria. De ellos, diecinueve cursaron estudios en ganadería y ocho en agricultura. Entre los graduados, dieciséis ya cuentan con las subvenciones aprobadas para comenzar su actividad. El consejero de Desarrollo Rural y Medio Ambiente, José Mari Aierdi, asistió a la ceremonia en el Hotel Don Carlos de Huarte para entregar los certificados oficialmente.\n\nAierdi subrayó que estos números reflejan un cambio significativo en la atracción que ejercen las actividades agroalimentarias entre las nuevas generaciones navarras, así como la efectividad de los estímulos económicos activados desde las administraciones públicas. La cifra de duplicación demuestra, según el consejero, que el sector primario posee suficiente potencial para garantizar un relevo generacional sólido.\n\nA lo largo de 2026, INTIA ha prestado asesoramiento a 187 jóvenes en diferentes etapas del programa y ha tramitado las solicitudes de ayudas de 76 de los 131 beneficiarios que finalmente se incorporaron al sector este año. Según INTIA, la directora gerente, Natalia Bellostas, destacó la relevancia de ofrecer apoyo continuado a quienes se inician en la profesión agraria, garantizando que reciban formación práctica y transferencia de conocimientos durante todo su desarrollo profesional futuro.\n\nEl acto incluyó catas de productos locales, con participación de dos emprendedores jóvenes: una viticultora de Arizkun y un ganadero de ovino con quesería en Azpilkueta. Caja Rural de Navarra colaboró en la organización del encuentro.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/21/sergio-vela-mecanico-cultivar-tomate-rosa-brocoli-bunuel-idea-dedicarme-campo-me-atraia-vez-846706-84.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/mas-de-220-jovenes-navarros-han-accedido-al-sector-primario-a-traves-de-lurberri/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "41c9c58d7cb7",
    "pub": "2026-12-21T11:05Z",
    "titulo": "Tecnimoem Care adquiere Vitalvia y supera los 15 millones de facturación",
@@ -2337,26 +2356,7 @@
      "u": "https://www.europapress.es/navarra/noticia-desmantelado-tudela-taller-clandestino-albergaba-estupefacientes-plantacion-marihuana-20261204103431.html"
     }
    ]
-  },
-  {
-   "id": "78e738156c4b",
-   "pub": "2026-12-05T02:51Z",
-   "titulo": "Osasuna se mide al Rayo Majadahonda en dieciseisavos de Copa del Rey",
-   "texto": "El CA Osasuna jugará contra el Rayo Majadahonda, equipo de Primera Federación, en los dieciseisavos de final de la Copa del Rey. El sorteo se celebró el viernes 4 de diciembre en la Ciudad del Fútbol de Las Rozas. Como el Rayo milita en una categoría inferior, el encuentro se disputará en su campo. En esta ronda participan 32 equipos de diferentes divisiones, incluidos los cuatro semifinalistas de la Supercopa de España que se incorporan ahora a la competición.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-se-medira-al-rayo-majadahonda-de-primera-federacion-en-los-dieciseisavos-de-la-copa-del-rey/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/arrasate-presume-osasuna-practico-enchufado-pasar-ronda-copa-20261204_3488350.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-21T11:05Z"
+ "t": "2026-12-21T15:05Z"
 }
