@@ -1,5 +1,5 @@
 {
-"t": "2026-12-21T20:20Z",
+"t": "2026-12-21T20:50Z",
 "items": [
 {
 "t": "Graban a un conductor circulando por el carril-bici en Pío XII",
@@ -111,13 +111,6 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/nuevo-atlas-aves-pamplona-revela-riqueza-ornitologica-comarca-grandes-amenazas-20261221_3497788.html",
 "f": "COPE",
 "d": "2026-12-21T15:01Z",
-"c": "Navarra"
-},
-{
-"t": "Un desconocido agrede a Carlos Mazón cuando caminaba por el centro de Alicante",
-"u": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/desconocido-agrede-carlos-mazon-caminaba-centro-alicante-20261221_3498034.html",
-"f": "COPE",
-"d": "2026-12-21T14:56Z",
 "c": "Navarra"
 },
 {
@@ -478,6 +471,13 @@
 "c": "Navarra"
 },
 {
+"t": "Muere a los 92 años el legendario cantante estadounidense Frankie Valli",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/muere-92-anos-legendario-cantante-estadounidense-frankie-valli-846653-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T07:21Z",
+"c": "Sucesos"
+},
+{
 "t": "Supuestos y presupuestos",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/21/supuestos-presupuestos.html",
 "f": "Diario de Navarra",
@@ -494,13 +494,6 @@
 {
 "t": "Regala bienestar en Balneario Elgorriaga",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/regala-bienestar-balneario-elgorriaga-845463-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Un joven profesor navarro, de un pueblo de 1000 habitantes a dar clase en Bruselas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/joven-profesor-navarro-pueblo-1000-habitantes-dar-clase-bruselas-845274-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-21T04:00Z",
 "c": "Navarra"
