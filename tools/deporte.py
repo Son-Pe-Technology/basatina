@@ -13,6 +13,7 @@
 #    natación artística y máster («nat»), triatlón («tri»), tenis («ten»), tiro («tir»), judo («jud»), pádel («pad») y
 #    pelota de enero a marzo («pem»: cada fecha se quita en cuanto el robot trae la cartelera de ese día).
 #  Campos opcionales: «ff» = último día (torneos de varios días) y «prov» = 1 si la fecha es provisional.
+#  · Voleibol, ajedrez, judo y las agendas de otras federaciones se leen solos: tools/deporte_feds.py (22 dic. 2026).
 #  · El resto (lo metido a mano) se mantiene. Se guardan los partidos de los últimos 7 días (resultados).
 #  · Si una fuente falla, se conservan sus partidos de la vez anterior.
 #  Campo «o» = orden de la liga dentro de su deporte (1 = la más alta).
@@ -286,6 +287,9 @@ def traer_cantera():
     return out
 
 # ---------------- Mezclar ----------------
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import deporte_feds
+deporte_feds.nombre = nombre
 G = {"partidos": []}
 if os.path.exists(PATH):
     try: G = json.load(open(PATH))
@@ -295,7 +299,7 @@ FUENTES = [("pelota", lambda x: str(x.get("id", "")).startswith("pel"), traer_pe
            ("baloncesto", lambda x: str(x.get("id", "")).startswith("fnb"), traer_baloncesto),
            ("baloncesto vasco-navarro", lambda x: str(x.get("id", "")).startswith("fbv"), traer_baloncesto_pv),
            ("balonmano", lambda x: str(x.get("id", "")).startswith("bm"), traer_balonmano),
-           ("balonmano cantera", lambda x: str(x.get("id", "")).startswith("can"), traer_cantera)]
+           ("balonmano cantera", lambda x: str(x.get("id", "")).startswith("can"), traer_cantera)] + deporte_feds.FUENTES
 P = [x for x in viejos if not any(es(x) for _, es, _ in FUENTES)]
 for nom, es, traer in FUENTES:
     try:
@@ -326,3 +330,5 @@ P = [x for x in P if vale(x)]
 P.sort(key=lambda x: (x.get("f", ""), x.get("h") or "99", x.get("dep", "")))
 json.dump({"partidos": P}, open(PATH, "w"), ensure_ascii=False, indent=1)
 print("Total: %d partidos" % len(P))
+try: deporte_feds.vigila()
+except Exception as e: print("vigilante: ERROR", e, file=sys.stderr)

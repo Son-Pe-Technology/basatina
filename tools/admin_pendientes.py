@@ -92,12 +92,23 @@ def fotos():
         return None
 
 
+def calendarios():
+    """Calendarios en PDF de las federaciones que han cambiado (los apunta tools/deporte_feds.py los miércoles)."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(RAW + 'deporte/calendarios_pdf.json', headers={'User-Agent': 'BasatiNA-avisos'}), timeout=60) as f:
+            return ['cal:%s:%s' % (x['nom'], x['id']) for x in json.loads(f.read()).get('nuevos', [])]
+    except urllib.error.HTTPError as e:
+        return [] if e.code == 404 else None
+    except Exception:
+        return None
+
+
 def main():
     sa = os.environ.get('FIREBASE_SA')
     if not sa:
         print('Sin el secreto FIREBASE_SA: nada.'); return
     tok = token(json.loads(sa))
-    G = {'ia': borradores(), 'fotos': fotos()}
+    G = {'ia': borradores(), 'fotos': fotos(), 'calendarios': calendarios()}
     for k, col, est in (('refranes', 'refranes', 'pendiente'), ('alertas', 'avisos', 'pendiente'), ('denuncias', 'denuncias', None)):
         try:
             G[k] = ids(tok, col, est)
@@ -121,8 +132,11 @@ def main():
     if n:
         NOM = {'ia': ('noticia de la IA', 'noticias de la IA'), 'refranes': ('refrán', 'refranes'),
                'alertas': ('alerta ciudadana', 'alertas ciudadanas'), 'denuncias': ('denuncia', 'denuncias'),
-               'fotos': ('foto de la gente', 'fotos de la gente')}
+               'fotos': ('foto de la gente', 'fotos de la gente'),
+               'calendarios': ('calendario deportivo cambiado', 'calendarios deportivos cambiados')}
         partes = ['%d %s' % (len(v), NOM[k][len(v) != 1]) for k, v in nuevos.items() if v]
+        if nuevos.get('calendarios'):
+            partes[-1] += ' (%s)' % ', '.join(sorted(set(i.split(':')[1] for i in nuevos['calendarios'])))
         total = len(ahora)
         titulo = '⭐ BasatiNA: tienes cosas por revisar'
         texto = 'Nuevo: ' + ', '.join(partes) + '.' + (' En total hay %d pendientes.' % total if total > n else '') + ' Toca para abrir el panel.'
