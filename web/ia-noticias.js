@@ -92,6 +92,11 @@ document.head.appendChild(st);
    dónde salen los datos (no quitar: es lo que pide el 50.4). Con el botón «Revisada» (x.rev) o publicada a mano desde los
    borradores queda «Redacción BasatiNA» a secas: una persona la ha leído y responde de ella. */
 const iaSola=x=>!!x.auto&&!x.rev;
+/* ¿la noticia del tiempo sirve ahora? La de hoy sí; la de «tarde y noche» de ayer, también hasta las 6 de la mañana */
+const tiFecha=d=>`tiempo-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const tiVale=x=>{if(!x||!x.titulo)return false;const h=new Date();if(x.id===tiFecha(h))return true;
+  const a=new Date(h);a.setDate(a.getDate()-1);return h.getHours()<6&&x.id===tiFecha(a)&&/-tarde$/.test(x.clave||'');};
+window.tiVale=tiVale;
 const iaDatos=x=>/^(tiempo|empleo)-/.test(x.id||'')||!!x.clave;   // hecha con datos, no con lo que cuentan los medios
 function iaFirma(x){const F=[...new Set((x.fuentes||[]).map(g=>g.f))],lista=F.length>1?F.slice(0,-1).join(', ')+' y '+F[F.length-1]:F[0]||'';
   return 'Redacción BasatiNA'+(iaSola(x)?', hecha con IA'+(iaDatos(x)?(lista?', con datos de '+lista:''):', contrastada con varios medios'):x.titulo_es?' · traducida al euskera con IA':'');}
@@ -139,7 +144,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
   // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
   // nuevas arriba) y cada una desaparece a los 5 días.
   const npC='Todo',CINCO=5*864e5;
-  const hd=new Date(),tiH=`tiempo-${hd.getFullYear()}-${String(hd.getMonth()+1).padStart(2,'0')}-${String(hd.getDate()).padStart(2,'0')}`;
+  const tiX=(PD.items||[]).find(tiVale),tiH=tiX?tiX.id:'';
   // 22 dic. 2026 (Pedro): «El tiempo hoy», fija la primera todo el día y en su recuadro; la de otro día no se enseña
   const P=(PD.items||[]).filter(x=>{const t=Date.parse(x.pub);return !isNaN(t)&&Date.now()-t<CINCO&&(!/^tiempo-/.test(x.id||'')||x.id===tiH);})
     .sort((a,b)=>(b.id===tiH)-(a.id===tiH)||String(b.pub).localeCompare(String(a.pub))),pub=$('iaPub');

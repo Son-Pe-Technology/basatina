@@ -4,6 +4,7 @@
 #   (cada 2 h de 6 a 23 h, hora de Madrid en invierno; 8 dic. 2026, antes cada 3 h)
 #   tools/ia_cronicas.py → crónicas con NUESTROS datos (borrascas, embalses), siempre a revisión (21 dic. 2026)
 #   tools/ia_tiempo.py   → «El tiempo hoy en Navarra» comarca a comarca, a las 5:40, sola si cuadran las cifras (21 dic. 2026)
+#                          y otra vez a las 14:05 con la tarde y la noche, que sustituye a la de la mañana (22 dic. 2026)
 #   tools/ia_euskera.py  → versión en euskera de «El tiempo hoy» y las crónicas (modelo Sonnet, mismas cifras) (21 dic. 2026)
 #   tools/ia_hoy.py      → noticias/navarra_hoy.json   (a las 5:40 hora de Madrid, listo para el desayuno de las 6:30;
 #                          dos horarios en UTC para que valga en invierno y en verano: solo se hace una vez al día)
@@ -80,6 +81,17 @@ jobs:
             if [ "$H" -lt 5 ] || [ "$H" -gt 9 ]; then echo "Fuera de hora ($H h): nada"; exit 0; fi
           fi
           python3 tools/ia_tiempo.py
+      - name: El tiempo esta tarde y noche (22 dic. 2026)
+        # con la pasada de noticias de las 14:05 (si falla, la de las 16:05 o las 18:05); el programa solo la hace una vez al día
+        if: github.event_name != 'push' && github.event.schedule != '40 3 * * *' && github.event.schedule != '40 4 * * *' && github.event.inputs.tarea != 'hoy'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          H=$(TZ=Europe/Madrid date +%-H)
+          if [ "$H" -lt 14 ] || [ "$H" -gt 19 ]; then echo "Fuera de hora ($H h): nada"; exit 0; fi
+          python3 tools/ia_tiempo.py --tarde
       - name: Noticias propias también en euskera (21 dic. 2026)
         continue-on-error: true
         env:
