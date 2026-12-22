@@ -7,28 +7,16 @@ def get(u):
     except Exception as e: return str(e)[:80],""
 T=lambda s:re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",s))).strip()
 
-def una(k):
-    st,h=get(AG[k]+"/agenda/")
-    a=re.search(r"pr[oó&#;0-9]*ximos",h,re.I);b=re.search(r"pasados",h,re.I)
-    x=h[a.start():b.start()] if a and b else ""
-    x=re.sub(r"\s+"," ",x)
-    return "### %s %s prox=%d pas=%s\n%s"%(k,st,len(x),T(h[b.start():])[:260] if b else "",x[:1800] if k!="judo" else "")
-with cf.ThreadPoolExecutor(6) as ex:
-    for t in ex.map(una,AG): print(t)
-def trozo(u,pats,n=1800):
-    st,h=get(u);print("=====",u,st,len(h))
-    for p in pats:
-        m=re.search(p,h);print("--",p,bool(m),re.sub(r"\s+"," ",h[max(0,m.start()-500):m.start()+n]) if m else "")
-    print("PDF",sorted(set(re.findall(r'href="([^"]+\.(?:pdf|jpg|xlsx?))"',h)))[:15])
-trozo("https://fnt.es/calendario/",[r"/events/xvi-open"])
-trozo("https://fnhipica.com/calendario/",[r"FASE 1 CAMPEONATO|Fase 1|Salto"])
-trozo("https://www.fnaf.es/calendario/",[r"San Silvestre|2027"])
-trozo("https://www.fnavarratirolimpico.com/calendarios/",[])
-trozo("https://www.fnn-nif.com/contenido/58/calendario--egutegia",[])
-trozo("https://www.navarratriatlon.com/",[])
-trozo("https://stats.fenabs.es/2026/categories.php",[r"<body"])
-trozo("https://www.nafarmendi.org/",[])
-st,h=get("https://fnajedrez.com/?mec-ical-feed=1")
-for e in h.split("BEGIN:VEVENT")[1:]:
-    g=lambda k:(re.search(k+r"[^:\n]*:(.*)",e) or [0,""])[1].strip()
-    print("AJ",g("DTSTART"),g("DTEND"),g("SUMMARY"),"|",g("CATEGORIES"),"|",g("LOCATION"),"|",g("RRULE"))
+
+st,h=get("https://fnhipica.com/calendario/");i=h.find("var out=document.getElementById");x=h[i:]
+for m in re.finditer(r"fetch\(|XMLHttp|wp-json|\.json",x): print("HIP",x[max(0,m.start()-100):m.start()+260].replace("\n"," "))
+for u in ["https://fnt.es/?mec-ical-feed=1","https://www.fenauto.com/?mec-ical-feed=1"]:
+    st,h=get(u);print("==",u,st,len(h),h[:60].replace("\n"," "))
+    for e in h.split("BEGIN:VEVENT")[1:]:
+        g=lambda k:(re.search(k+r"[^:\n]*:(.*)",e) or [0,""])[1].strip()
+        if g("DTSTART")>"202612": print("TE",g("DTSTART"),g("DTEND"),g("SUMMARY"),"|",g("CATEGORIES"),"|",g("LOCATION"),"|",g("URL"))
+st,h=get("https://www.fndas.com/agenda/");i=h.find("PASADOS</h1>");print("VIEJO",h[i:i+1800])
+st,h=get("https://www.fnavarratirolimpico.com/calendarios/");print("TIRO",sorted(set(re.findall(r'https?://[^"\'\s<>]+\.(?:pdf|jpg)',h))))
+st,h=get("https://www.fenavoley.com/contenido/307/liga-navarra-senior-26-27")
+for m in list(re.finditer(r'<h3>[^<]*</h3>|<option[^>]*>[^<]*|gas-badge[^<]*<',h))[:40]: print("V",m[0][:120])
+st,h=get("https://fnciclismo.es/index.php/es/smartweb/seccion/seccion/navarra/CALENDARIO");i=h.find("2027");print("CIC",re.sub(r"\s+"," ",h[max(0,i-1200):i+1200]))
