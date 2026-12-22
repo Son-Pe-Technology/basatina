@@ -2,7 +2,7 @@
    🗂️ MENÚ CON FOTOS (22 nov. 2026, diseño que pidió Pedro) — se carga después de inicio-fotos.js
    - Cabecera del menú con el paisaje de la estación (las mismas fotos que la barra de arriba, IF_CAB).
    - Cada grupo del menú es un cuadro con foto de fondo, el nombre en blanco y la flecha.
-   Las fotos son nuestras (Pedro, Miren I.G., Sonia U.P.) y las de Commons/Pixabay que ya usa la app;
+   Las fotos son nuestras (Pedro, Miren I.G., Sonia) y las de Commons/Pixabay que ya usa la app;
    sus autores salen en los créditos de cada sección. Para cambiar una foto: MF_FOTO (nombre del grupo → archivo).
    ===================================================================== */
 (function(){
@@ -55,7 +55,7 @@ const MF_SUB={tiempo:'Ahora y los próximos días',clima:'Cómo ha sido el tiemp
  biodiversidad:'Animales y plantas de Navarra',ident:'Haz una foto y descubre qué es',enp:'Parques y reservas naturales',natura:'Setas, frutos y lo que da el monte',
  incid:'Cómo están ahora las carreteras',gas:'Dónde echar más barato',puertos:'Abiertos, cerrados o con cadenas',camaras:'Mira cómo están las carreteras',vias3:'Lluvia, nieve y viento en la ruta',
  pueblos:'Pueblos, comarcas y valles',dormir:'Hoteles, casas rurales y albergues',comer:'Restaurantes y bares',cocina:'Recetas de siempre',patrimonio:'Qué ver en cada sitio',temporada:'Lo que toca comer este mes',
- super:'Supermercados, mercados y mercadillos',bus:'Villavesas, autobuses y tren',noticias:'Las noticias de Navarra contadas por BasatiNA',titulares:'Lo último de los periódicos y radios de Navarra',mascotas:'Veterinarios y sitios para ir con ellas',voluntariado:'Echa una mano en Navarra',empleo:'Webs con ofertas en Navarra',desaparecidos:'Avisos de personas desaparecidas',vivienda:'Alquiler, venta e hipotecas',
+ super:'Mercados, mercadillos y supermercados',bus:'Villavesas, autobuses y tren',noticias:'Las noticias de Navarra contadas por BasatiNA',titulares:'Lo último de los periódicos y radios de Navarra',mascotas:'Veterinarios y sitios para ir con ellas',voluntariado:'Echa una mano en Navarra',empleo:'Webs con ofertas en Navarra',desaparecidos:'Avisos de personas desaparecidas',vivienda:'Alquiler, venta e hipotecas',
  salud:'Cómo te puede afectar el tiempo',medic:'Para qué sirve cada planta',farmacia:'Abiertas hoy',centros:'Dónde ir y teléfonos',relax:'Sonidos para descansar',
  energia:'De dónde sale la luz ahora',transp:'Recarga eléctrica y carriles bici',sismo:'Últimos terremotos y fallas',
  monte:'Rutas a pie por toda Navarra',cultura:'Conciertos, teatro y fiestas',deporte:'Partidos y resultados',peques:'Planes para ir con niños',cines:'Qué echan en Navarra',moto:'Rutas y puertos',furgo:'Dónde pasar la noche',pedalea:'Bici y vías verdes',picnic:'Merenderos y zonas verdes',

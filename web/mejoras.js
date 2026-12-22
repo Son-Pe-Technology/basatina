@@ -335,7 +335,7 @@ if(typeof APP==='undefined'||!APP){
    5. 🛒 SUPERMERCADOS Y MERCADOS (web/tiendas.js)
    ===================================================================== */
 let SUV='mercado',SUQ='',SUM='',SUC=false,SUN=40;
-svSec('super',`<div class="card"><b>🛒 Supermercados y mercados</b><div class="note">Supermercados y mercados municipales de Navarra, con horario (si se conoce), cómo llegar y teléfono. Los mercadillos de cada semana están en 🧺 Mercados semanales.</div>
+svSec('super',`<div class="card"><b>🛒 Mercados, mercadillos y supermercados</b><div class="note">Supermercados y mercados municipales de Navarra, con horario (si se conoce), cómo llegar y teléfono. Los mercadillos de cada semana están en 🧺 Mercados semanales.</div>
   <div class="seg" id="suSeg" style="margin-top:8px"><button class="btn on" data-v="mercado">🏛️ Mercados</button><button class="btn" data-v="semana">🧺 Mercadillos</button><button class="btn" data-v="super">🛒 Supermercados</button></div>
   <div style="display:flex;gap:6px;margin-top:8px"><input id="suQ" class="town" type="search" placeholder="🔎 Pueblo, calle o nombre" style="flex:1;min-width:0"><button class="btn" id="suC">📍 Cerca de mí</button></div>
   <select id="suM" class="town" style="width:100%;margin-top:6px"></select></div>
@@ -506,10 +506,10 @@ svHook('peques',pqRender);
    ===================================================================== */
 btnAfter(dsub('El tiempo'),'astro','lunacampo','🌙 La Luna y el campo');
 btnAfter(dsub('Turismo'),'comer','cocina','🍲 Cocina tradicional');
-btnAfter(dsub('Servicios'),'mercados','super','🛒 Supermercados y mercados');
+btnAfter(dsub('Servicios'),'mercados','super','🛒 Mercados y supermercados');
 btnAfter(dsub('Mi Espacio'),'sitios','misdep','⭐ Mi calendario deportivo');
 btnAfter(dsub('Qué hacer'),'deporte','peques','🧸 Para los peques');
-Object.assign(TITLES,{lunacampo:'🌙 La Luna y el campo',cocina:'🍲 Cocina tradicional',super:'🛒 Supermercados y mercados',misdep:'⭐ Mi calendario deportivo',peques:'🧸 Para los peques',comer:'🍽️ Dónde comer'});
+Object.assign(TITLES,{lunacampo:'🌙 La Luna y el campo',cocina:'🍲 Cocina tradicional',super:'🛒 Mercados, mercadillos y supermercados',misdep:'⭐ Mi calendario deportivo',peques:'🧸 Para los peques',comer:'🍽️ Dónde comer'});
 try{Object.assign(PVS_ESC,{lunacampo:'cielo',cocina:'pueblo',super:'pueblo',misdep:'fiesta',peques:'bosque'});}catch(e){}
 try{Object.assign(ICK,{lunacampo:'globe',cocina:'basket',super:'basket',misdep:'trend-up',peques:'tree'});Object.assign(ICC,{lunacampo:'#3949ab',cocina:'#e64a19',super:'#e64a19',misdep:'#e53935',peques:'#43a047'});}catch(e){}
 try{Object.assign(BNK,{lunacampo:'i-tiempo',cocina:'i-comer',super:'i-comer',misdep:'i-trofeo',peques:'i-monte'});Object.assign(BNF,{lunacampo:'b',cocina:'r',super:'r',misdep:'r',peques:'g'});}catch(e){}

@@ -58,6 +58,22 @@ def osm():
         INFO.append("OSM (%s): %d" % (s, len(out))); return out
     INFO.append("OSM: ningún servidor respondió"); return []
 
+# Oficiales que no están en IDENA ni en OpenStreetMap (22 dic. 2026, los buscó Sonia). Solo los que se han podido situar bien:
+#   · Ayuntamiento de Pamplona: https://www.pamplona.es/en/node/58934 (1 feb. 2023) y /53171 (31 dic. 2021)
+#   · Policía Nacional: convenio publicado en el BOE (BOE-A-2025-3854), ya instalados según la prensa (ene. 2026)
+# Faltan por situar: polideportivos de Ermitagaña, Ezkaba y San Jorge, campo de fútbol de San Jorge, Civivox Ensanche y,
+# de la Policía Nacional, General Chinchilla (Pamplona), los dos de Tudela, Dantxarinea y Valcarlos.
+A1, A2, PN = "Según el Ayuntamiento de Pamplona (2023)", "Según el Ayuntamiento de Pamplona (2021)", "Según el convenio de la Policía Nacional (BOE, 2025)"
+OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1), ("Polideportivo Azpilagaña", "", 42.80141, -1.64789, A1),
+    ("Polideportivo José María Iribarren", "Calle Ermitagaña", 42.81083, -1.67011, A1), ("Polideportivo y trinquete de Mendillorri", "Calle Concejo de Sarriguren", 42.80841, -1.61822, A1),
+    ("Polideportivo Rochapea", "", 42.82751, -1.65515, A1), ("Campo de fútbol de Lezkairu", "", 42.8073, -1.62323, A1),
+    ("Frontón Labrit", "Calle Juan de Labrit", 42.81716, -1.63903, A1), ("Complejo Deportivo Aranzadi", "Calle Vuelta de Aranzadi", 42.82446, -1.64235, A1),
+    ("Ciudad Deportiva San Jorge (Aquavox)", "Carretera Cementerio", 42.81663, -1.67714, A1), ("Centro de piragüismo Molino de Caparroso", "", 42.81777, -1.63658, A1),
+    ("Policía Municipal de Pamplona", "Calle Monasterio de Irache", 42.81915, -1.65681, A1), ("Aquavox San Agustín", "Calle San Agustín", 42.81741, -1.64047, A2),
+    ("Civivox Milagrosa", "", 42.80412, -1.63605, A2), ("Civivox San Jorge", "Calle Doctor Gortari, 2", 42.82229, -1.66831, A2),
+    ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
+    ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
+
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -75,6 +91,11 @@ def main():
     for o in B:
         if any(km(o["pt"], x["pt"]) < 0.04 for x in A): continue   # ya lo tiene IDENA
         L.append(o)
+    n = len(L)
+    for nom, d, la, lo, w in OFICIALES:
+        if any(km([la, lo], x["pt"]) < 0.04 for x in L[:n]): continue   # ya está en IDENA o en OpenStreetMap
+        L.append({"n": nom, "m": "Pamplona", "d": d, "w": w, "dentro": not nom.startswith("Campo"), "pt": [la, lo], "f": "OFI"})
+    INFO.append("Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): %d" % (len(L) - n))
     L = [{k: v for k, v in x.items() if v not in ("", None, False)} for x in L]
     res = {"t": time.strftime("%Y-%m-%d"), "p": L}
     INFO.insert(0, "Generado %s · %d puntos DESA" % (res["t"], len(L)))

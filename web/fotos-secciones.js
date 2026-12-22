@@ -91,14 +91,14 @@ FS_CAB.jdonde='foto-jdonde-pueblo.webp';FS_CRED.jdonde=[['Cabecera: pueblo navar
 FS_CAB.jcruci='foto-cruci-ciudadela.webp';FS_CRED.jcruci=[['Cabecera: fosos de la Ciudadela de Pamplona','JLVwiki','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:La_Ciudadela_de_Pamplona_(Navarra)-10.jpg']];
 FS_CAB.cerca='foto-cerca-lesaka.webp';FS_CRED.cerca=[['Cabecera: calle con el regato, Lesaka','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com']];
 FS_CAB.caudal='foto-caudal-cascada.webp';FS_CRED.caudal=[['Cabecera: cascada en el río','Pedrito','foto propia','']];
-FS_CAB.emb='foto-emb-sonia.webp';FS_CRED.emb=[['Cabecera: embalse al atardecer','Sonia U.P.','foto propia','']];
+FS_CAB.emb='foto-emb-sonia.webp';FS_CRED.emb=[['Cabecera: embalse al atardecer','Sonia','foto propia','']];
 FS_CAB.prev='foto-prev-valle.webp';FS_CRED.prev=[['Cabecera: valle entre montes','Pedrito','foto propia','']];
 FS_CAB.incid='foto-incid-burguete.webp';FS_CRED.incid=[['Cabecera: coche antiguo en Burguete/Auritz (matrícula difuminada)','Pedrito','foto propia','']];
 FS_CAB.puertos='foto-puertos-miren.webp';FS_CRED.puertos=[['Cabecera: carretera bajo un cielo aborregado','Miren I.G.','foto propia','']];
 FS_CAB.camaras='foto-camaras-ap15.webp';FS_CRED.camaras=[['Cabecera: autopista AP-15 en Marcilla','Zarateman','CC0','https://commons.wikimedia.org/wiki/File:Marcilla_-_AP-15_(1).jpg']];
 FS_CAB.vias3='foto-vias3-miren.webp';FS_CRED.vias3=[['Cabecera: cielo de tormenta (mammatus)','Miren I.G.','foto propia','']];
 FS_CAB.mercados='foto-mercados-sdomingo.webp';FS_CRED.mercados=[['Cabecera: Mercado de Santo Domingo, Pamplona','Millars','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Market_of_Santo_Domingo,_Pamplona_02.jpg']];
-FS_CAB.mascotas='foto-mascotas-chou.webp';(FS_CRED.mascotas=FS_CRED.mascotas||[[]])[0]=['Cabecera: Chou','Sonia U.P.','foto propia',''];
+FS_CAB.mascotas='foto-mascotas-chou.webp';(FS_CRED.mascotas=FS_CRED.mascotas||[[]])[0]=['Cabecera: Chou','Sonia','foto propia',''];
 FS_CAB.voluntariado='foto-volunt-haya.webp';FS_CRED.voluntariado=[['Cabecera: haya recién plantada','Pedrito','foto propia','']];
 FS_CAB.empleo='foto-empleo-gruas.webp';FS_CRED.empleo=[['Cabecera: grúas de obra junto a El Sadar, Pamplona','Pedrito','foto propia','']];
 FS_CAB.vivienda='foto-vivienda-eos.webp';(FS_CRED.vivienda=FS_CRED.vivienda||[[]])[0]=['Cabecera: obras de viviendas junto a El Sadar, Pamplona','Pedrito','foto propia',''];

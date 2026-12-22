@@ -19,7 +19,7 @@ svSec('desa',`<div class="card" style="border-left:4px solid #009640"><b style="
  <div class="card" style="padding:6px"><div style="position:relative"><canvas id="dec" height="360"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="decIn">＋</button><button class="btn mtb" id="decOut">－</button></div></div>
   <div class="note" style="margin:4px 4px 0">Toca un punto rojo para ver el desfibrilador.</div></div>
  <div class="card"><b>⚠️ Antes de ir</b><div class="note" style="line-height:1.55">Muchos están dentro de polideportivos, colegios o tiendas y solo se pueden coger cuando están abiertos: mira el horario. Puede faltar alguno o haber cambiado de sitio.<br>¿Conoces uno que no sale? <a href="#" id="deAvisa">Avísanos por el buzón</a>.</div></div>
- <div class="note" style="margin:0 6px 12px">Datos: IDENA, Gobierno de Navarra (CC BY 4.0) y © colaboradores de OpenStreetMap (ODbL).</div>`);
+ <div class="note" style="margin:0 6px 12px">Datos: IDENA, Gobierno de Navarra (CC BY 4.0), © colaboradores de OpenStreetMap (ODbL), Ayuntamiento de Pamplona y BOE.</div>`);
 try{window.amNuevo('desa','Servicios','❤️ Puntos DESA','pueblo','i-hosp','r');}catch(e){}
 const L=()=>(window.DESA&&DESA.p)||[];
 function fila(p,d){const h=[p.h,p.ac,p.dentro?'Está dentro de un edificio':''].filter(Boolean).join(' · ');
