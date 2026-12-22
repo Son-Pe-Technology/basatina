@@ -1,5 +1,5 @@
 {
- "version": 1125,
+ "version": 1126,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -344,7 +344,7 @@
   "mapas-rutas.js": "86f362d5bf207dd54fd9ea16b10c30610ae81a27",
   "maplibre-gl.css": "7e27dfc94a21ae609f5bc4d533db4f60fc989dd8",
   "maplibre-gl.js": "243f9a9bb294d888617096f5caa9bc9e2788ba79",
-  "mascotas.js": "ea75979c3a87c5ff09a45718163b0e65f1edbe2f",
+  "mascotas.js": "12e2e19d7b6a238a6c722018699ce712e7ab8423",
   "mejoras-sonia.js": "2c7a18641e4dbc80d832efa62854929c5732f5c0",
   "mejoras.js": "c986eb5dec498a962747c20e37572c58313c252a",
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
