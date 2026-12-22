@@ -293,10 +293,10 @@ function maRender(){$('maT').innerHTML=MA_T.map(([k,l])=>`<button class="${k===M
   MALV=L;if(MAT==='park')setTimeout(maMapa,30);
   if(MAT==='vet'){const fi=x=>{const i=MA_PRIMERAS.findIndex(n=>nrm(n)===nrm(x.n));return i<0?999:i;};L=L.slice().sort((a,b)=>fi(a)-fi(b));}
   el.innerHTML=(MAT==='vet'?'<div class="note" style="margin-bottom:6px">🚨 Las marcadas con <b>24 h</b> atienden urgencias: confírmalo por teléfono.</div>':'')+
-   (L.length?L.slice(0,80).map(x=>`<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${E(x.n)}</b>${x.u?' <span class="amPill" style="background:#c62828">24 h</span>':''}
+   (L.length?L.slice(0,200).map(x=>`<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${E(x.n)}</b>${x.u?' <span class="amPill" style="background:#c62828">24 h</span>':''}
      <div class="s">📍 ${E([x.d,x.p].filter(Boolean).join(', '))}${x._k!=null?' · '+fmtN(x._k,x._k<10?1:0)+' km':''}</div>${x.v?'<div class="s">Vallada</div>':''}${x.ap?'<div class="s">Situación aproximada</div>':''}${x.txt?`<div class="s">${E(x.txt)}</div>`:''}${x.h?`<div class="s">🕐 ${E(x.h)}</div>`:''}
      <div class="s">${x.tel?`<a href="tel:${E(x.tel.replace(/\s/g,''))}">📞 ${E(x.tel)}</a> · `:''}<a href="#" data-m="${x.pt}">🗺️ Cómo llegar</a>${x.w?` · <a href="#" data-w="${E(x.w)}">🌐 Web</a>`:''}${x.m?` · <a href="mailto:${E(x.m)}">✉️ Correo</a>`:''}</div></div></div>`).join('')
-    :'<div class="note">No hay ninguno con ese nombre o pueblo.</div>')+(L.length>80?`<div class="note">Y ${L.length-80} más: busca por pueblo.</div>`:'');
+    :'<div class="note">No hay ninguno con ese nombre o pueblo.</div>')+(L.length>200?`<div class="note">Y ${L.length-200} más: busca por pueblo.</div>`:'');
   el.querySelectorAll('[data-m]').forEach(a=>a.onclick=e=>{e.preventDefault();abre('https://www.google.com/maps/search/?api=1&query='+a.dataset.m);});
   el.querySelectorAll('[data-w]').forEach(a=>a.onclick=e=>{e.preventDefault();abre(a.dataset.w);});}
 /* 21 dic. 2026 (Sonia: «¿ves conveniente añadir mapa?»): las zonas para perros casi todas se llaman igual, así que se buscan mejor en el mapa */
