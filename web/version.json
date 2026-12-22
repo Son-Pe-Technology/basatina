@@ -1,5 +1,5 @@
 {
- "version": 1136,
+ "version": 1137,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -51,7 +51,7 @@
   "deporte-rural.js": "2ea48eebce5c0e9dbc9431ff5563697718aa2d3e",
   "desa-icono.svg": "6f0f2f07533e581b955490898141166a53238f0e",
   "desa-ui.js": "e578bcbabe19167d9526780aa61862b8b3a5aeb3",
-  "desa.js": "5b7d1b8f2b014690bbc1366a46e94c2114002b66",
+  "desa.js": "62b55cddd5856c64308b251fc5ba77838a1a6289",
   "dia-navarra.js": "8db8d8e6d3e610d8a4670d332c3c7a8df8c4fb72",
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "empleo-desap.js": "6b140902972381f83612ec138d7300d989f3c17a",
