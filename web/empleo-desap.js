@@ -18,6 +18,9 @@
        y 116 000, y qué hacer si desaparece alguien.
      - Inicio: tarjeta roja «Se busca» (#dsCard) si hay un titular de búsqueda de las últimas 72 horas.
        Se puede cerrar (✕): no vuelve a salir para ese titular (localStorage `dsVisto`).
+     - 🚫 Anular (22 dic. 2026, lo pidió Pedro: se coló una de talonarios de lotería): Pedro y Sonia quitan una alerta para
+       TODOS desde el ⭐ Panel de administración, esta pantalla o la tarjeta del Inicio. Se apunta en
+       noticias/desaparecidos_ocultos.json (urls + items); la app la esconde y el robot ya no la vuelve a sacar ni a avisar.
    ===================================================================== */
 (function(){
 const $=id=>document.getElementById(id);
@@ -138,7 +141,22 @@ hook('empleo',emRender);
 /* =================== 🔎 PERSONAS DESAPARECIDAS =================== */
 const CNDES='https://cndes-web.ses.mir.es';
 let DS=null;
-async function dsLoad(force){if(DS&&!force)return DS;try{DS=await jsLoad('noticias/desaparecidos.json',{items:[]},force);}catch(e){DS={items:[]};}return DS||{items:[]};}
+const DS_P='noticias/desaparecidos.json',DS_OC='noticias/desaparecidos_ocultos.json';let OC=null;
+async function dsLoad(force){if(DS&&!force)return DS;let D={items:[]};
+  try{const r=await Promise.all([jsLoad(DS_P,{items:[]},force),jsLoad(DS_OC,{urls:[]},force)]);D=r[0]||D;OC=r[1]||{};}catch(e){}
+  const no=new Set((OC&&OC.urls)||[]);DS=Object.assign({},D,{items:(D.items||[]).filter(x=>!no.has(x.u))});return DS;}
+// 🚫 anular y ↩️ recuperar (solo administradores: hace falta la llave de GitHub)
+async function dsAnula(x){OC=await jsEdit(DS_OC,{urls:[]},d=>{d.urls=(d.urls||[]).filter(u=>u!==x.u).concat(x.u).slice(-300);
+    d.items=(d.items||[]).filter(y=>y.u!==x.u).concat({t:x.t,u:x.u,f:x.f,d:x.d,e:x.e}).slice(-30);},'Desaparecidos: anular alerta');dsTras();}
+async function dsRecupera(u){let x=null;OC=await jsEdit(DS_OC,{urls:[]},d=>{x=(d.items||[]).find(y=>y.u===u);d.urls=(d.urls||[]).filter(y=>y!==u);d.items=(d.items||[]).filter(y=>y.u!==u);},'Desaparecidos: recuperar alerta');
+  // si el robot ya la había quitado de la lista, se vuelve a poner
+  const D=await jsLoad(DS_P,{items:[]},true);
+  if(x&&!(D.items||[]).some(y=>y.u===u))await jsEdit(DS_P,{items:[]},d=>{d.items=(d.items||[]).concat(x).sort((a,b)=>a.d<b.d?1:-1);},'Desaparecidos: recuperar alerta');
+  dsTras();}
+function dsTras(){DS=null;dsLoad().then(()=>{dsHome();dsRender();});}
+async function dsPide(x){if(!confirm('¿Anular esta alerta? Dejará de salir a todo el mundo.\n\n«'+x.t+'»'))return false;
+  try{await dsAnula(x);toast('🚫 Alerta anulada para todos');return true;}catch(e){toast('❌ No se pudo anular: '+e.message);return false;}}
+window.DSX={lista:async f=>(await dsLoad(f)).items,anuladas:()=>((OC&&OC.items)||[]).slice().reverse(),anula:dsPide,recupera:dsRecupera};
 svs('desaparecidos',`<div class="card"><b>🔎 Desaparecidos en Navarra</b><div class="note">Si ves a alguien de estas alertas, <b>no actúes por tu cuenta: llama al 112</b> y di dónde y cuándo lo has visto. Compartir la alerta oficial también ayuda.</div>
  <div class="dsTel"><a href="tel:112" style="background:#c62828">112<small>Emergencias · SOS Navarra</small></a><a href="tel:116000" style="background:#6a1b9a">116 000<small>Menores desaparecidos</small></a></div></div>
 <div class="card"><b>🚨 Alertas oficiales</b><div class="note">Las fichas con foto las publica la policía. Aquí tienes dónde verlas:</div>
@@ -148,9 +166,10 @@ svs('desaparecidos',`<div class="card"><b>🔎 Desaparecidos en Navarra</b><div 
 nuevo('desaparecidos','Servicios','🔎 Desaparecidos','pueblo','i-lupa','r');
 
 async function dsRender(force){const el=$('dsL');const D=await dsLoad(force);const L=(D.items||[]);
-  el.innerHTML=L.length?L.map((x,i)=>`<div class="dsIt" data-i="${i}"><b><span class="dsE ${x.e==='ok'?'ok':'busca'}">${x.e==='ok'?'📍 Localizada':'🔎 Se busca'}</span>${E(x.t)}</b><div class="m">${E(x.f)} · ${hace(x.d)}</div></div>`).join('')
+  el.innerHTML=L.length?L.map((x,i)=>`<div class="dsIt" data-i="${i}"><b><span class="dsE ${x.e==='ok'?'ok':'busca'}">${x.e==='ok'?'📍 Localizada':'🔎 Se busca'}</span>${E(x.t)}</b><div class="m">${E(x.f)} · ${hace(x.d)}</div>${TECH?`<button class="btn" data-an="${i}" style="margin-top:6px">🚫 Anular alerta</button>`:''}</div>`).join('')
    :'<div class="note">No hay titulares de desapariciones en Navarra estos días. Las alertas oficiales están en el Centro Nacional de Desaparecidos.</div>';
-  el.querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>abre(L[+d.dataset.i].u));}
+  el.querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>abre(L[+d.dataset.i].u));
+  el.querySelectorAll('[data-an]').forEach(b=>b.onclick=async e=>{e.stopPropagation();b.disabled=true;if(!await dsPide(L[+b.dataset.an]))b.disabled=false;});}
 $('dsCN').onclick=()=>abre(CNDES);
 $('dsSOS').onclick=()=>abre('https://sosdesaparecidos.es');
 hook('desaparecidos',()=>dsRender(true));
@@ -163,8 +182,8 @@ async function dsHome(force){const ini=$('t-mtiempo');if(!ini)return;let el=$('d
   if(!x){if(el)el.style.display='none';return;}
   if(!el){const ref=$('nwTk');ini.insertAdjacentHTML('afterbegin','<div id="dsCard" role="button"></div>');el=$('dsCard');if(ref&&ref.parentNode===ini)ref.after(el);}
   el.style.display='';
-  el.innerHTML=`<div class="i">🔎</div><div class="x"><div class="k">Alerta · Se busca en Navarra</div><div class="t">${E(x.t)}</div><div class="m">${E(x.f)} · ${hace(x.d)} · toca para ver más</div></div><button class="c" aria-label="Cerrar">✕</button>`;
-  el.onclick=e=>{if(e.target.closest('.c')){e.stopPropagation();try{const v=visto();v.push(x.u);localStorage.setItem('dsVisto',JSON.stringify(v.slice(-40)));}catch(_){}el.style.display='none';return;}showTab('desaparecidos');};}
+  el.innerHTML=`<div class="i">🔎</div><div class="x"><div class="k">Alerta · Se busca en Navarra</div><div class="t">${E(x.t)}</div><div class="m">${E(x.f)} · ${hace(x.d)} · toca para ver más</div>${TECH?'<button class="btn an" style="margin-top:6px">🚫 Anular alerta</button>':''}</div><button class="c" aria-label="Cerrar">✕</button>`;
+  el.onclick=e=>{if(e.target.closest('.an')){e.stopPropagation();dsPide(x);return;}if(e.target.closest('.c')){e.stopPropagation();try{const v=visto();v.push(x.u);localStorage.setItem('dsVisto',JSON.stringify(v.slice(-40)));}catch(_){}el.style.display='none';return;}showTab('desaparecidos');};}
 setTimeout(()=>dsHome(),2600);
 setInterval(()=>{if($('t-mtiempo')&&$('t-mtiempo').classList.contains('on'))dsHome(true);},30*60e3);
 

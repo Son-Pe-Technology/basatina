@@ -136,6 +136,7 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
        <div class="row" style="gap:6px;margin-top:6px"><button class="btn pri" data-rfok="${X(r.id)}">✅ Publicar</button><button class="btn" data-rfno="${X(r.id)}">🗑️ Eliminar</button></div></div>`).join(''):`<div class="note" style="margin-top:6px">${P.refranes==null?'No se han podido mirar (¿están publicadas las reglas nuevas de Firestore?).':'No hay ninguno esperando. 👍'}</div>`}</div>
      ${P.err&&P.err.length?`<div class="note" style="margin-top:6px">⚠️ No se ha podido mirar todo (${X(P.err.join('; '))}). ¿Están publicadas las reglas nuevas de Firestore?</div>`:''}
      ${P.ia==null?'<div class="note" style="margin-top:6px">Para ver las noticias de la IA hace falta la llave de GitHub (abajo).</div>':''}</div>
+   <div class="card" id="sadDs"><b>🔎 Alertas de desaparecidos</b><div class="note">Cargando…</div></div>
    <div class="card" id="sadPush"><b>🔔 Avisarme en el móvil</b><div class="note" style="margin-top:4px;line-height:1.5">Te llega un aviso en cuanto haya algo nuevo por revisar (noticias de la IA, refranes, fotos, alertas ciudadanas o denuncias), aunque tengas la app cerrada. Al tocarlo se abre este panel. De 23:00 a 7:00 no suena: lo que entre de noche te llega a las 7.</div>
      ${window.puAdmin&&puAdmin.puede()?`<label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="sadPu" ${puAdmin.on()?'checked':''}><b>Avisarme de lo pendiente</b></label>`:'<div class="note" style="margin-top:6px">⚠️ Hace falta la app 5.7 o más nueva (Google Play).</div>'}
      <div class="note" style="margin-top:6px">También avisa de las fotos que manda la gente (y además llegan por correo a participa@basatina.es).</div></div>
@@ -151,6 +152,7 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
      Si la guardáis en la nube, vuestros otros móviles la cogen solos al entrar con vuestra cuenta. Solo la podéis leer Sonia y tú.</div>
      <div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px">${ghTok()?'<button class="btn pri" id="sadGu">☁️ Guardar en la nube</button>':''}<button class="btn" id="sadQu">🗑️ Quitar de la nube</button>${ghTok()?'':'<button class="btn" id="sadPeg">📋 Pegar llave</button>'}</div><div class="note" id="sadKm"></div></div>
    <div class="card"><div class="note" style="line-height:1.5">El modo Administrador solo se abre con vuestras cuentas y se cierra solo si sales de la cuenta. Ya no hay PIN.</div></div>`;
+  desap();
   el.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>{const v=b.dataset.ir;if(v==='rfVer'){const c=$('sadRfL');if(c){const on=c.style.display==='none';window._sadRfV=on;c.style.display=on?'':'none';b.classList.toggle('on',on);if(on)c.scrollIntoView({behavior:'smooth',block:'nearest'});}return;}
     if(v==='fotosRev'){showTab('fotos');setTimeout(()=>{const b=$('foPendB');if(b){b.click();b.scrollIntoView({behavior:'smooth',block:'start'});}},500);return;}v==='mod'?abrirMod():v==='ia'?abrirIA():showTab(v);});
   // 🗣️ publicar o eliminar refranes con un toque
@@ -168,6 +170,21 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
   if($('sadPeg'))$('sadPeg').onclick=async()=>{const v=(prompt('Pega la llave de edición de GitHub (empieza por github_pat_)')||'').trim();if(!v)return;km('Comprobando…');
     try{const r=await fetch('https://api.github.com/repos/'+GH_REPO,{headers:{Authorization:'Bearer '+v,Accept:'application/vnd.github+json'}});const j=await r.json();
       if(!(r.ok&&j.permissions&&j.permissions.push))return km('❌ Llave no válida');localStorage.setItem('ghTok',v);km('✅ Llave guardada en este móvil');panel();}catch(e){km('❌ Sin conexión');}};}
+
+/* 🔎 anular alertas de desaparecidos (22 dic. 2026, lo pidió Pedro): las coge el robot de los titulares y a veces se cuela
+   una que no es una búsqueda. Código de anular y recuperar en window.DSX (empleo-desap.js). */
+let DS_T=0;
+async function desap(){if(!$('sadDs')||!window.DSX)return;const f=Date.now()-DS_T>60000;if(f)DS_T=Date.now();
+  let L=[];try{L=await DSX.lista(f);}catch(e){}
+  const el=$('sadDs');if(!el)return;const A=DSX.anuladas();
+  const fila=(x,b)=>`<div class="sadFila" style="display:block"><div style="font-weight:700;line-height:1.35">${x.e==='ok'?'📍 Localizada':'🔎 Se busca'} · ${X(x.t)}</div><div class="note">${X(x.f)} · ${X(new Date(x.d).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</div><div class="row" style="gap:6px;margin-top:6px">${b}<button class="btn" data-dsv="${X(x.u)}">📰 Leer</button></div></div>`;
+  el.innerHTML=`<b>🔎 Alertas de desaparecidos</b><div class="note" style="margin-top:4px;line-height:1.5">Salen solas de los titulares. Si se cuela una que no es una búsqueda, anúlala: se quita a todo el mundo en unos minutos. El aviso que ya haya llegado a un móvil no se puede retirar.</div>`+
+    (L.length?L.map((x,i)=>fila(x,`<button class="btn pri" data-dsa="${i}">🚫 Anular</button>`)).join(''):'<div class="note" style="margin-top:8px">No hay ninguna alerta ahora mismo. 👍</div>')+
+    (A.length?`<details style="margin-top:10px"${window._sadDsV?' open':''}><summary style="cursor:pointer;font-weight:700">Anuladas (${A.length})</summary>${A.map(x=>fila(x,`<button class="btn" data-dsr="${X(x.u)}">↩️ Recuperar</button>`)).join('')}</details>`:'');
+  const D=el.querySelector('details');if(D)D.ontoggle=()=>{window._sadDsV=D.open;};
+  el.querySelectorAll('[data-dsv]').forEach(b=>b.onclick=()=>{try{C.abre(b.dataset.dsv);}catch(e){window.open(b.dataset.dsv,'_blank');}});
+  el.querySelectorAll('[data-dsa]').forEach(b=>b.onclick=async()=>{b.disabled=true;await DSX.anula(L[+b.dataset.dsa]);desap();});
+  el.querySelectorAll('[data-dsr]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await DSX.recupera(b.dataset.dsr);toast('↩️ Alerta recuperada');}catch(e){toast('❌ '+e.message);}desap();});}
 
 /* 🔐 todas las claves de servicios juntas (24 nov. 2026, lo pidió Pedro): se guardan en Firestore claves/app */
 const SA_K=[['aemet','🌦️ AEMET','Radar, rayos y aludes. También va en GitHub → secreto AEMET_KEY (para el robot).','https://opendata.aemet.es/centrodedescargas/altaUsuario'],

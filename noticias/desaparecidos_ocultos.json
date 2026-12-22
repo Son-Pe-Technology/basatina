@@ -1,4 +1,15 @@
 {
  "_nota": "Enlaces de noticias que no deben salir en «Se busca» aunque el titular lo parezca. Se añaden a la lista urls.",
- "urls": []
+ "urls": [
+  "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/el-tudelano-denuncia-el-extravio-de-dos-talonarios-de-su-loteria-de-navidad/"
+ ],
+ "items": [
+  {
+   "t": "Tudelano reporta pérdida de dos talonarios de Lotería de Navidad enigmáticamente desaparecidos",
+   "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/el-tudelano-denuncia-el-extravio-de-dos-talonarios-de-su-loteria-de-navidad/",
+   "f": "Pamplona Actual",
+   "d": "2026-12-21T20:33Z",
+   "e": "busca"
+  }
+ ]
 }
