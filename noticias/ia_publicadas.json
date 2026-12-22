@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "b52a973a4379",
+   "pub": "2026-12-22T17:05Z",
+   "titulo": "Nagore Giménez gana Enfoca Pamplona con 'Invierno urbano'",
+   "texto": "El concurso de fotografía Enfoca Pamplona ha fallado esta mañana en Civivox Condestable. Nagore Giménez se ha llevado el primer premio de 900 euros con 'Invierno urbano', una imagen en blanco y negro que muestra un árbol en disposición triangular sobre un fondo de tres bandas grises, seleccionada entre 367 fotografías presentadas por 142 autores y autoras.\n\nEl jurado ha valorado cómo la obra transforma lo que podría parecer un tema sencillo en una imagen de gran impacto visual. La geometría que forma el árbol contrasta con las tonalidades del fondo, logrando una composición equilibrada que el jurado ha considerado ganadora.\n\nAntonio Lana Salinas ha obtenido el segundo premio de 600 euros con 'Geltokia', una fotografía nocturna de la estación de tren realizada también en blanco y negro. Naiara Conde Ruiz ha recibido 500 euros por 'Arcoíris en el jardín', que captura el fenómeno óptico generado por los aspersores de riego bajo la luz solar. Mikel Legaristi Arrizabalaga ha conseguido un accésit con 'Campaneros', tomada durante el bandeo de campanas de la Catedral.\n\nTres obras más han sido elegidas como finalistas: 'Un relax en el Camino' de Carlos Jesús Sagüés Moriones, 'Lezkairuko frontoiak/Frontones de Lezkairu' de Pedro Gonzaga Vélez y 'El bosque urbano' de Daniel Andión Espinal. Las imágenes premiadas y finalistas se exhibirán en una exposición abierta al público hasta el 17 de enero en Civivox Condestable, durante su horario habitual de apertura. La concejala de Cultura, Fiestas y Deporte, Maider Beloki Unzu, ha presidido la entrega de premios.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/invierno-urbano-de-nagore-gimenez-pascual-gana-el-concurso-de-fotografia-enfoca-pamplona/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/nagore-gimenez-pascual-gana-el-concurso-de-fotografia-enfoca-pamplona-con"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "3d4fef20660a",
+   "pub": "2026-12-22T17:05Z",
+   "titulo": "Etxabakoitz abre inscripciones para su comedor comunitario de invierno",
+   "texto": "El Ayuntamiento de Pamplona comienza este miércoles, 23 de diciembre, a recoger solicitudes para participar en el comedor comunitario del barrio de Etxabakoitz. El servicio funcionará entre el 11 de enero y el 24 de marzo de 2027, ofreciendo encuentros alrededor de la mesa a mediodía de lunes a viernes.\n\nLa iniciativa dispone de 24 puestos para vecinos mayores de 60 años que vivan en el barrio y estén censados en Pamplona. Las personas interesadas pueden inscribirse en persona en el local de mayores situado en avenida de Aróstegui, o llamando al 621 24 61 06. El período de registro se extiende hasta el 30 de diciembre, con horarios especiales: de 12:00 a 17:00 en los días 23, 28, 29 y 30, y de 9:00 a 14:00 el 24 y 31. Si las solicitudes superan las 24 plazas disponibles, se realizará un sorteo el 4 de enero.\n\nEl precio total es de 208 euros, dividido en tres pagos mensuales según la cantidad de comidas: 60 en enero, 80 en febrero y 68 en marzo. Cada ración individual cuesta 4 euros. El servicio no funcionará los días festivos del calendario municipal, y solo se devuelven aportaciones cuando el participante falta con justificación documentada.\n\nEl proyecto nació de la Plataforma Vecinal de Etxabakoitz con apoyo del Ayuntamiento. Su objetivo va más allá de la alimentación: pretende crear un espacio donde compartir comida refuerce las relaciones entre vecinos, genere actividades de ocio conjunto y favorezca iniciativas comunitarias adaptadas a las necesidades de la población mayor del barrio.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/etxabakoitz-abre-este-miercoles-las-inscripciones-para-las-24-plazas-de-su-comedor-comunitario/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/este-miercoles-se-abren-las-inscripciones-para-el-comedor-comunitario-de"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "b2d7dd7aaf69",
    "pub": "2026-12-22T15:05Z",
    "titulo": "Sanitarios de FP reclaman igualdad en la clasificación profesional navarra",
@@ -2354,40 +2392,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "eee458e90b47",
-   "pub": "2026-12-06T15:32Z",
-   "titulo": "Una rotura de tubería inunda Urgencias del HUN esta madrugada",
-   "texto": "Una conducción de agua se rompió en el edificio de Urgencias del Hospital Universitario de Navarra poco antes de las dos de la madrugada de hoy domingo. El fallo provocó que el agua cayera en cascada desde el techo, empapando varios pasillos del área y sorprendiendo al personal sanitario que se encontraba trabajando en ese momento.\n\nLos operarios de mantenimiento del HUN acudieron rápidamente junto con bomberos para reparar la fuga. Una vez realizadas las comprobaciones necesarias en la instalación, las estancias de triaje del área de Urgencias reanudaron su funcionamiento normal sin más incidencias.\n\nNo se ha reportado afectación a la asistencia de pacientes tras los trabajos de reparación.",
-   "pueblo": "Pamplona",
-   "cat": "Salud",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/06/cascada-agua-techo-urgencias-chn-844945-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/una-rotura-de-caneria-en-urgencias-del-hun-inunda-pasillos-con-agua-cayendo-a-cascada-desde-el-techo/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "d4a6edcce7e8",
-   "pub": "2026-12-06T07:55Z",
-   "titulo": "Paula Agorreta logra el bronce en la Supercopa cadete de judo en Pamplona",
-   "texto": "La judoka Paula Agorreta se ha llevado una medalla de bronce en la XVI Supercopa de España de Navarra - XXIX Torneo Internacional de Navidad, que ha tenido lugar hoy en el Navarra Arena de Pamplona en la categoría cadete de -48 kg. La competición contó con alrededor de quinientos deportistas procedentes de distintas comunidades autónomas, Andorra y Portugal, que se distribuyeron en seis tatamis desde las 9.00 horas de la mañana.\n\nAgorreta se impuso por ippon a su rival en la lucha por el podio, asegurando así su presencia en el tercero. La jornada de combates se prolongó hasta cerca de las 17.00 horas, momento en el que se procedió a la entrega de medallas y diplomas a los ganadores.\n\nDesde la perspectiva autonómica, Madrid dominó la clasificación general con quince medallas, seguida de Asturias con nueve y Portugal con cuatro. Navarra finalizó en la decimotercera posición en el ranking de comunidades. Más allá del bronce de Agorreta, la delegación navarra completó su participación con tres quintos puestos y dos séptimos en las diferentes categorías de peso disputadas a lo largo de la jornada.\n\nEl evento reunió el mejor nivel del judo infantil en Pamplona, mostrando la calidad técnica de los jóvenes deportistas participantes ante los asistentes al pabellón.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/la-categoria-cadete-brilla-en-el-navarra-arena-con-la-xvi-supercopa-de-espana-de-navarra-y-el-bronce-de-paula-agorreta/"
-    }
-   ]
   }
  ],
- "t": "2026-12-22T15:05Z"
+ "t": "2026-12-22T17:05Z"
 }
