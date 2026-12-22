@@ -39,10 +39,10 @@ def eq_vol(n):
     n = limpio(n).replace("N.VILLOSLADA", "NAVARRO VILLOSLADA").replace("C.D.Ibararte", "C.D. Ibararte").replace("Club Deportivo Universidad de Navarra", "Universidad de Navarra")
     n = re.sub(r"^UNAV( (JUV|CAD|INF)\w*\.?)?$", "UNIVERSIDAD DE NAVARRA", n)
     fin = ""
-    for p, f in ((r" CAD-JUV MIX(TO)?$", " (mixto)"), (r" CAD-JUV MASC\.?$", " (masc.)"), (r" CAD MASC\.?$", " cadete"), (r" JUV MASC\.?$", " juvenil"), (r" MASC\.?$", " (masc.)"), (r" FEM\.?$", " (fem.)")):
+    for p, f in ((r" CAD-JUV MIX(TO)?$", " (mixto)"), (r" CAD-JUV MASC\.?$", " (masc.)"), (r" MIXTO$", " (mixto)"), (r" CAD( MASC)?\.?$", " cadete"), (r" JUV MASC\.?$", " juvenil"), (r" MASC\.?$", " (masc.)"), (r" FEM\.?$", " (fem.)")):
         if re.search(p, n):
             n, fin = re.sub(p, "", n), f; break
-    return nombre(n).replace("Noain", "Noáin").replace("Natacion", "Natación").replace("Ika Gasteiz Bk", "IKA Gasteiz BK") + fin
+    return nombre(n).replace("Noain", "Noáin").replace("Natacion", "Natación").replace("Ika Gasteiz Bk", "IKA Gasteiz BK").replace("Cv ", "C.V. ").replace("Zke ", "ZKE ").replace("Udapa ", "UDAPA ") + fin
 def lug_vol(s):
     s = limpio(s).replace(", Tolosa, Tolosa", ", Tolosa").replace("Escolapios Pamplona, Pamplona", "Escolapios, Pamplona")
     if s and s == s.upper():
@@ -73,10 +73,11 @@ def traer_voley():
                 continue
             if solo and not (NAVARROS.search(l) or NAVARROS.search(v)):
                 continue
-            if cat and any(re.search(r" [D-Z]$", n) for n in (l, v)):
+            if cat and any(re.search(r" [D-Z]( \(.*\)| cadete| juvenil| infantil)?$", n) for n in (l, v)):
                 continue
             s = re.search(r'gas-sets">\s*(\d+)\s*-\s*(\d+)', b)
-            lug = [limpio(x) for x in re.findall(r'<div class="gas-det">(.*?)</div>', b.split('<div class="gas-partido">')[0], re.S)]
+            lug = [limpio(x) for x in re.findall(r'<div class="gas-det">(.*?)</div>', b, re.S)]
+            lug = [t for t in lug if not re.match(r"\d+-\d+\b", t)]   # a veces ahí van los tanteos de los sets
             i = ident("vol", comp, l, v, f)   # la misma pareja puede jugar varias veces; el primer bloque se repite
             if i in ids: continue
             ids.add(i)
