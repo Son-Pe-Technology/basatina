@@ -294,7 +294,7 @@ function maRender(){$('maT').innerHTML=MA_T.map(([k,l])=>`<button class="${k===M
   if(MAT==='vet'){const fi=x=>{const i=MA_PRIMERAS.findIndex(n=>nrm(n)===nrm(x.n));return i<0?999:i;};L=L.slice().sort((a,b)=>fi(a)-fi(b));}
   el.innerHTML=(MAT==='vet'?'<div class="note" style="margin-bottom:6px">🚨 Las marcadas con <b>24 h</b> atienden urgencias: confírmalo por teléfono.</div>':'')+
    (L.length?L.slice(0,80).map(x=>`<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${E(x.n)}</b>${x.u?' <span class="amPill" style="background:#c62828">24 h</span>':''}
-     <div class="s">📍 ${E([x.d,x.p].filter(Boolean).join(', '))}${x._k!=null?' · '+fmtN(x._k,x._k<10?1:0)+' km':''}</div>${x.txt?`<div class="s">${E(x.txt)}</div>`:''}${x.h?`<div class="s">🕐 ${E(x.h)}</div>`:''}
+     <div class="s">📍 ${E([x.d,x.p].filter(Boolean).join(', '))}${x._k!=null?' · '+fmtN(x._k,x._k<10?1:0)+' km':''}</div>${x.v?'<div class="s">Vallada</div>':''}${x.ap?'<div class="s">Situación aproximada</div>':''}${x.txt?`<div class="s">${E(x.txt)}</div>`:''}${x.h?`<div class="s">🕐 ${E(x.h)}</div>`:''}
      <div class="s">${x.tel?`<a href="tel:${E(x.tel.replace(/\s/g,''))}">📞 ${E(x.tel)}</a> · `:''}<a href="#" data-m="${x.pt}">🗺️ Cómo llegar</a>${x.w?` · <a href="#" data-w="${E(x.w)}">🌐 Web</a>`:''}${x.m?` · <a href="mailto:${E(x.m)}">✉️ Correo</a>`:''}</div></div></div>`).join('')
     :'<div class="note">No hay ninguno con ese nombre o pueblo.</div>')+(L.length>80?`<div class="note">Y ${L.length-80} más: busca por pueblo.</div>`:'');
   el.querySelectorAll('[data-m]').forEach(a=>a.onclick=e=>{e.preventDefault();abre('https://www.google.com/maps/search/?api=1&query='+a.dataset.m);});
@@ -305,7 +305,7 @@ function maMapa(){const c=$('maMapC');if(MAT!=='park'){c.style.display='none';re
         x.beginPath();x.arc(px,py,MASEL===f?9:Math.max(4,Math.min(7,3+M.z*.3)),0,7);x.fillStyle='#8d5a2b';x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();}
       if(MAPOS){const [px,py]=P(MAPOS.la,MAPOS.lo);x.beginPath();x.arc(px,py,7,0,7);x.fillStyle='#1e88e5';x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.stroke();}},
     (px,py,M)=>{let best=null,bd=20;for(const f of MALV){const [x,y]=M.P(f.pt[0],f.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=f;}}MASEL=best;M.draw();
-      const n=$('maMapC').querySelector('.note');if(best)n.innerHTML=`🐕 <b>${E(best.n)}</b> · ${E(best.p||'')} · <a href="#" id="maIr">🗺️ Cómo llegar</a>`;
+      const n=$('maMapC').querySelector('.note');if(best)n.innerHTML=`🐕 <b>${E(best.n)}</b> · ${E(best.p||'')}${best.ap?' (situación aproximada)':''} · <a href="#" id="maIr">🗺️ Cómo llegar</a>`;
       const a=$('maIr');if(a)a.onclick=e=>{e.preventDefault();abre('https://www.google.com/maps/search/?api=1&query='+best.pt);};});
     mapBtns('mac',MAM);setTimeout(()=>MAM.base&&MAM.base(),60);}
   if(MAPOS)MAM.fit(MAPOS.la-.04,MAPOS.la+.04,MAPOS.lo-.06,MAPOS.lo+.06);
