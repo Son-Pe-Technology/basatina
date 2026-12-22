@@ -58,6 +58,20 @@ def osm():
         INFO.append("OSM (%s): %d" % (s, len(out))); return out
     INFO.append("OSM: ningún servidor respondió"); return []
 
+def lugares():
+    """Candidatos de OpenStreetMap para situar los DESA municipales de Pamplona (solo se apuntan en desa_info.txt)."""
+    q = '[out:json][timeout:200];(nwr["leisure"~"sports_centre|pitch|stadium|sports_hall"]["name"](42.785,-1.69,42.845,-1.595);nwr["name"~"Polideportivo|Kiroldegi|Aquavox|Labrit|Aranzadi|Piragü|Caparroso|Civivox|Iribarren|Policía",i](42.785,-1.69,42.845,-1.595);nwr["amenity"="police"](42.0,-2.2,43.2,-1.2););out center tags;'
+    for s in SERVIDORES:
+        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 300)
+        try: E = json.loads(b)["elements"]
+        except Exception: continue
+        for e in E:
+            c = e if "lat" in e else e.get("center", {}); g = e["tags"]
+            if g.get("highway") or g.get("route") or not c: continue
+            INFO.append("LUGAR %s | %.5f, %.5f | %s %s | %s" % (g.get("name"), c["lat"], c["lon"], g.get("leisure") or g.get("amenity") or g.get("building"), g.get("sport", ""), g.get("addr:street", "")))
+        return
+
+
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -67,7 +81,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm(); L = list(A); P = pueblos()
+    A = idena(); B = osm(); lugares(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
