@@ -57,7 +57,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  comunidad:['Alertas ciudadanas','Avisos de la gente'],fotos:['Fotos de la Cuadrilla'],buzon:['Buzón de sugerencias'],refranes:['Refranes de tu pueblo'],enviar:['Envía tu foto','Solo administradores']};
 /* deportes con pantalla propia (van después de los de partidos) */
 const DEP_PROPIOS=[['montana','Montaña y escalada'],['rural','Deporte rural'],['adaptado','Deporte adaptado'],['padel','Pádel']];
-const DEP_PARTIDOS=[['futbol','Fútbol'],['sala','Fútbol sala'],['balonc','Baloncesto'],['balonm','Balonmano'],['pelota','Pelota'],['voley','Voleibol'],['natacion','Natación'],['rugby','Rugby'],['hockey','Hockey'],['atletismo','Atletismo'],['ciclismo','Ciclismo'],['hipica','Hípica'],['triatlon','Triatlón y duatlón'],['tenis','Tenis'],['judo','Judo'],['tiro','Tiro olímpico'],['otros','Otros deportes']];
+const DEP_PARTIDOS=[['futbol','Fútbol'],['sala','Fútbol sala'],['balonc','Baloncesto'],['balonm','Balonmano'],['pelota','Pelota'],['voley','Voleibol'],['natacion','Natación'],['rugby','Rugby'],['hockey','Hockey'],['atletismo','Atletismo'],['ciclismo','Ciclismo'],['hipica','Hípica'],['triatlon','Triatlón y duatlón'],['tenis','Tenis'],['judo','Judo'],['ajedrez','Ajedrez'],['tiro','Tiro olímpico'],['otros','Otros deportes']];
 let DEP_CON=null;   // deportes que tienen partidos (se mira en deporte/partidos.json)
 
 /* textos nuevos en los otros idiomas (eu.js traduce por el texto exacto) */
