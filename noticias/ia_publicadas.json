@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b2d7dd7aaf69",
+   "pub": "2026-12-22T15:05Z",
+   "titulo": "Sanitarios de FP reclaman igualdad en la clasificación profesional navarra",
+   "texto": "El Sindicato de Técnicos de Enfermería (SAE) ha convocado este martes concentraciones en cinco centros sanitarios navarros para protestar contra lo que considera una discriminación en el Anteproyecto de Ley Foral del Estatuto del Personal al servicio de las Administraciones Públicas de Navarra. Los técnicos sanitarios reclaman que se les incluya en el mismo sistema de encuadramiento profesional que reciben otros funcionarios con formación de nivel medio o superior.\n\nSegún la secretaria autonómica de SAE, Begoña Ruiz, el artículo 15 del anteproyecto expulsa a estos profesionales del régimen foral general, remitiendo su clasificación a la normativa estatal. Las movilizaciones se han producido en el Hospital García Orcoyen de Estella, el Hospital Reina Sofía de Tudela, la Clínica Ubarmin de Elcano, y en Pamplona en el Centro San Francisco Javier y la explanada del Centro de Consultas Príncipe de Viana.\n\nEl sindicato denuncia un agravio comparativo: funcionarios públicos con titulación de Formación Profesional Grado Medio accederían al subnivel C1, y los de Grado Superior al nivel B. Sin embargo, los sanitarios con idéntica formación quedarían excluidos de este reconocimiento. Ruiz advierte de que remitir a estos profesionales a la legislación estatal los dejaría en una situación de incertidumbre jurídica, sin claridad sobre si una eventual reforma estatal se aplicaría inmediatamente en Navarra o requeriría ajustes posteriores.\n\nEl sindicato subraya que, a diferencia de otras regiones, los sanitarios navarros son funcionarios forales cuya regulación profesional corresponde exclusivamente a Navarra, no al Estado. Por ello, SAE considera innecesario remitirlos a la normativa estatal para derechos que ya se regulan en la comunidad foral. La organización ha presentado una propuesta de modificación a los grupos políticos y ha fijado una reunión para el 8 de enero de 2027 con el consejero de Salud para abordar esta cuestión y la deuda pendiente en los niveles C y D.\n\nRuiz ha señalado que las movilizaciones continuarán hasta conseguir cambios en el texto: \"Entendemos que el sistema sanitario público navarro debe velar por la dignidad de los profesionales y por un trato igualitario, evitando que dentro de la Administración Foral exista personal de categorías distintas por razones injustificadas\".",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/los-tecnicos-sanitarios-exigen-estar-incluidos-en-la-clasificacion-profesional-foral-de-navarra/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/tecnicos-sanitarios-exigen-inclusion-regimen-general-clasificacion-navarra-846845-15.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "56278332e7b3",
    "pub": "2026-12-22T13:15Z",
    "titulo": "Dos atropellos en Pamplona dejan a dos mujeres hospitalizadas",
@@ -2368,26 +2387,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/la-categoria-cadete-brilla-en-el-navarra-arena-con-la-xvi-supercopa-de-espana-de-navarra-y-el-bronce-de-paula-agorreta/"
     }
    ]
-  },
-  {
-   "id": "f57c31f3e151",
-   "pub": "2026-12-05T23:57Z",
-   "titulo": "Incendio en Pamplona afecta a varios vecinos por inhalación de humo",
-   "texto": "Un fuego en una vivienda de Pamplona movilizó ayer a los servicios de emergencia. El suceso se registró a las 17:13 horas en la planta segunda de un edificio, según informa Pamplona Actual.\n\nLos Bomberos de Cordovilla, la Policía Municipal y una ambulancia de soporte vital básico acudieron al lugar. El incendio generó abundante humo que se propagó por el descansillo y las escaleras, afectando a varias plantas del inmueble.\n\nPersonal sanitario atendió en el domicilio a varios vecinos que presentaban inhalación leve de humo. Ninguno de ellos precisó ser trasladado a un hospital. Los efectivos trabajaron para controlar la situación y evitar que el fuego se extendiera a otras viviendas.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-azpilagana/varias-personas-atendidas-por-inhalacion-de-humo-tras-un-incendio-en-azpilagana/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/atendidas-personas-inhalacion-humo-incendio-vivienda-pamplona-844901-16.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-22T13:05Z"
+ "t": "2026-12-22T15:05Z"
 }
