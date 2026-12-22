@@ -187,6 +187,12 @@ DESAP_RX = re.compile(r"desaparecid|desaparicion|se busca a |buscan a |busqueda 
 # Titulares que llevan «desaparecido» pero no son una búsqueda de personas (6 dic. 2026: «un desaparecido
 # comercio del centro de Pamplona» salió en «Se busca»). Y los que se oculten a mano en noticias/desaparecidos_ocultos.json.
 DESAP_NO = re.compile(r"desaparecid[oa]s? (comercio|tienda|bar|restaurante|cafe|cine|teatro|hotel|local|negocio|edificio|empresa|fabrica|club|establecimiento|oficio|pueblo|barrio|tradicion|costumbre|equipo|periodico|marca)|(ya|hoy) desaparecid|desaparecid[oa]s? (hace|desde hace) (anos|decadas|siglos)")
+# 22 dic. 2026: cosas perdidas («dos talonarios de Lotería… desaparecidos»). Si el titular nombra también a una persona
+# o a un animal, NO se descarta: mejor que se cuele una (se anula desde el Panel) que perder una búsqueda de verdad.
+DESAP_COSA = re.compile(r"talonario|loteria|boletos|decimos de|joyas|obras? de arte")
+DESAP_SER = re.compile(r"buscan? a |\banos\b|person|hombre|mujer|joven|jovenes|menor|nin[oa]|ancian|vecin|montaner|senderista|pescador|perr[oa]|gat[oa]")
+def no_desap(nt):
+    return bool(DESAP_NO.search(nt) or (DESAP_COSA.search(nt) and not DESAP_SER.search(nt)))
 try:
     DESAP_OCULTOS = set(json.load(open("noticias/desaparecidos_ocultos.json", encoding="utf-8")).get("urls", []))
 except Exception:
@@ -245,7 +251,7 @@ for nombre, home, dom, palabra in MEDIOS:
         if not x["u"].startswith("http") or dom not in x["u"]: continue
         nt = " " + nrm(x["t"]) + " "
         if pal and pal not in nt and pal not in nrm(x["u"]): continue
-        if not DESAP_RX.search(nt) or DESAP_NO.search(nt) or x["u"] in DESAP_OCULTOS: continue
+        if not DESAP_RX.search(nt) or no_desap(nt) or x["u"] in DESAP_OCULTOS: continue
         desap.append({"t": x["t"][:200], "u": x["u"], "f": nombre, "d": x["d"].astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                       "e": "ok" if DESAP_OK.search(nt) else "busca"})
     info.append("%-20s %3d leídos · %3d publicados · %s" % (nombre, n0, len(sel), origen or "SIN RSS (medio saltado)"))
@@ -271,7 +277,7 @@ lim = (ahora - datetime.timedelta(days=DESAP_DIAS)).strftime("%Y-%m-%dT%H:%MZ")
 D, vis = [], set()
 for x in sorted(desap + prev, key=lambda x: x["d"], reverse=True):
     k = x["u"]
-    if x["d"] < lim or k in vis or fuera(k) or k in DESAP_OCULTOS or DESAP_NO.search(" " + nrm(x["t"]) + " "): continue
+    if x["d"] < lim or k in vis or fuera(k) or k in DESAP_OCULTOS or no_desap(" " + nrm(x["t"]) + " "): continue
     vis.add(k); D.append(x)
 json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%MZ"), "dias": DESAP_DIAS, "items": D[:60]}, open("noticias/desaparecidos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print("Desaparecidos:", len(D), "(nuevos en esta pasada:", len(desap), ")")
