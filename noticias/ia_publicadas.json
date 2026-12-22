@@ -265,7 +265,11 @@
      "u": "https://cadenaser.com/navarra/2026/12/22/volotea-anuncia-vuelos-entre-pamplona-y-malaga-a-partir-de-esta-primavera-radio-pamplona/"
     }
    ],
-   "auto": true
+   "auto": true,
+   "rev": {
+    "t": "2026-12-22T17:55Z",
+    "q": "Sonia"
+   }
   },
   {
    "id": "e40ac8870381",
