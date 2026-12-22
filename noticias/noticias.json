@@ -1,5 +1,5 @@
 {
-"t": "2026-12-22T05:50Z",
+"t": "2026-12-22T06:20Z",
 "items": [
 {
 "t": "Aierdi apunta a los cesados como denunciantes y ellos lo niegan",
@@ -11,13 +11,6 @@
 {
 "t": "Plantas de biogás, PSIS, subvenciones...: Los trámites que podrían estar bajo sospecha en Medio Ambiente",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/plantas-biogas-psis-subvenciones-tramites-sospecha-medio-ambiente-846762-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "El Ayuntamiento reconoce que hay 111 personas sin hogar en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/ayuntamiento-reconoce-hay-111-personas-hogar-pamplona-846743-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-22T04:00Z",
 "c": "Navarra"
@@ -109,6 +102,13 @@
 {
 "t": "La Tercera navarra, ¿cosa de dos?",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/futbol-navarra/tercera-division/2026/12/22/tercera-navarra-cosa-dos-846758-38.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El Ayuntamiento reconoce que hay 111 personas sin hogar en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/ayuntamiento-reconoce-hay-111-personas-hogar-pamplona-846743-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-22T04:00Z",
 "c": "Navarra"
@@ -499,13 +499,6 @@
 "c": "Cultura"
 },
 {
-"t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/denuncias-violencia-genero-aumentan-10-9-tercer-trimestre-navarra-846666-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T09:51Z",
-"c": "Navarra"
-},
-{
 "t": "El grupo navarro Tecnimoem Care adquiere la empresa vasca Vitalvia",
 "u": "https://navarracapital.es/el-grupo-navarro-tecnimoem-care-adquiere-la-empresa-vasca-vitalvia/",
 "f": "Navarra Capital",
@@ -518,6 +511,13 @@
 "f": "Navarra Capital",
 "d": "2026-12-21T09:26Z",
 "c": "Economía"
+},
+{
+"t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
+"u": "https://cadenaser.com/navarra/2026/12/21/las-denuncias-por-violencia-de-genero-aumentan-un-109-en-el-tercer-trimestre-en-navarra-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-21T09:26Z",
+"c": "Navarra"
 },
 {
 "t": "¿Adiós a las lentejuelas esta Navidad?",
