@@ -16,3 +16,4 @@ for x in N:
     t = I.texto_de(u)
     O.append("%s | deja=%s | %s | texto=%d | %s\n   robots: %s\n   html: %s" % (x["f"], deja, est, len(t), u, re.sub(r"\s+", " ", rbt)[:600], re.sub(r"\s+", " ", h[:300])))
 open("tools/diag_ia_info.txt", "w").write("\n".join(O)); print("\n".join(O))
+# 2

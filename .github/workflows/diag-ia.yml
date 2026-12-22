@@ -1,4 +1,4 @@
-# Temporal (22 dic. 2026): diagnóstico de por qué la IA no lee las noticias. Se borra al terminar.
+# Temporal 2 (22 dic. 2026): diagnóstico de por qué la IA no lee las noticias. Se borra al terminar.
 name: Diagnóstico IA
 on:
   push:
