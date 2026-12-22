@@ -15,6 +15,9 @@ Las noticias propias de BasatiNA se escriben con NUESTROS datos. Este programa c
         suben medio metro) y la crecida ya ha pasado (el pico fue hace 12 horas o más y los ríos ya bajan). Lleva lo
         que subió cada río y su máximo, los pueblos donde más llovió según el radar y lo que ganaron los embalses.
       · 💧 EMBALSES DE LA SEMANA: los lunes desde las 8, cómo están y cuánto han subido o bajado en 7 días.
+      22 dic. 2026 (Pedro): en vez de esas dos sale UNA, «el balance del agua», los lunes, miércoles y viernes (desde
+      las 7:30): cuánto han cambiado los embalses y los ríos (con su porcentaje) y los litros de cada comarca desde el
+      balance anterior. El primero cuenta la borrasca Diane, desde el 19 de diciembre. Ver balance().
     Aquí NO hay IA: solo cuentas. La IA de GitHub (tools/ia_cronicas.py) recoge este archivo, redacta la noticia
     SOLO con estas cifras, se comprueba que no se ha inventado ninguna y va a los borradores para revisarla a mano.
 
@@ -22,6 +25,7 @@ Uso:
   python3 cronicas_datos.py              una pasada normal (apunta y calcula)
   python3 cronicas_datos.py --siembra    intenta rellenar las últimas horas/días de cada río con la gráfica del SAIH
   python3 cronicas_datos.py --rehacer-lluvia   recalcula la lluvia de cada día pasado con las imágenes del radar guardadas
+  python3 cronicas_datos.py --balance     enseña cómo saldría ahora el balance del agua (sin guardar nada)
   python3 cronicas_datos.py --ver        enseña lo que saldría ahora (sin guardar nada en las crónicas)
 
 Va en la misma carpeta que rios_avisos.py (/home/basatina/rios) porque usa sus piezas para leer el SAIH.
@@ -130,7 +134,7 @@ def apunta_rios(E, ahora):
     R = lee_json(RIOS_PUB)
     if not R or ahora - R.get("gen", 0) * 1000 > 30 * 60e3:
         apunta("rios_avisos.json no está al día: esta hora no se apunta"); return
-    e = {k: [x.get("r"), x.get("n"), x.get("u"), x.get("v"), x.get("lv", 0)] for k, x in (R.get("est") or {}).items()
+    e = {k: [x.get("r"), x.get("n"), x.get("u"), x.get("v"), x.get("lv", 0), x.get("q")] for k, x in (R.get("est") or {}).items()
          if ra.es_num(x.get("v"))}
     if e:
         anade_linea(H_RIOS, {"t": hora * 3600000, "e": e})
@@ -229,7 +233,8 @@ def series(H):
     """{id: {"r", "n", "u", "s": [(t, v, aviso)]}} a partir de las fotos por hora."""
     S = {}
     for foto in H:
-        for k, (r, n, u, v, lv) in foto["e"].items():
+        for k, fila in foto["e"].items():
+            r, n, u, v, lv = fila[:5]                       # desde el 22 dic. 2026 hay un 6.º: el caudal
             s = S.setdefault(k, {"r": r, "n": n, "u": u, "s": []})
             if u == s["u"]:
                 s["s"].append((foto["t"], v, lv or 0))
@@ -437,23 +442,165 @@ def embalses_semana(ahora):
             "fuentes": ["SAIH Ebro (Confederación Hidrográfica del Ebro)"]}
 
 
+# ---------------------------------------------------------------- 3. balance del agua (22 dic. 2026)
+BAL_DIAS = (0, 2, 4)                     # lunes, miércoles y viernes
+BAL_PRIMERO = "2026-12-19"               # el primero cuenta desde que llegó la borrasca Diane
+BAL_BORRASCA = "Diane"
+BAL_SIEMPRE = {"A159"}                   # el Arga en Burlada sale siempre, aunque otras estaciones suban más
+BAL_SIN = re.compile(r"NAGORE", re.I)    # Nagore es el dique de cola de Itoiz: está siempre lleno (102 %), no dice nada
+# Las comarcas de la app (web/tiempo-mapa.js, ZONAS; las mismas de tools/ia_tiempo.py): cada pueblo va a la más cercana
+ZONAS = [("Pirineo (Roncal y Salazar)", 42.86, -1.00), ("Baztan y Bidasoa", 43.17, -1.62), ("Sakana y Aralar", 42.92, -2.05),
+         ("Ultzama, Esteribar y Auritz", 43.00, -1.50), ("Pamplona y Cuenca", 42.81, -1.64),
+         ("Prepirineo (Aoiz, Lumbier, Sangüesa)", 42.67, -1.25), ("Tierra Estella", 42.64, -2.08),
+         ("Zona Media (Tafalla, Olite)", 42.49, -1.68), ("Ribera Alta (Peralta, Lodosa)", 42.30, -1.85),
+         ("Ribera (Tudela, Bardenas)", 42.08, -1.58)]
+
+
+def pct(antes, despues, minimo=0.0):
+    """Cambio en %, o None si se parte de casi nada (un porcentaje sobre 0,1 no dice nada)."""
+    return round((despues - antes) / antes * 100) if antes and antes >= max(minimo, 1e-9) else None
+
+
+def resta(a, b, n=1):
+    """Diferencia de los valores YA redondeados, para que al lector le salga la resta (144,6 → 147,4 = 2,8)."""
+    return round(round(b, n) - round(a, n), n)
+
+
+def tendencia(s, mx, antes):
+    """Cómo va ahora la estación: s = [(ms, valor)], mx = el máximo, antes = el valor al empezar."""
+    b, sube = s[-1][1], mx - antes
+    hace3 = next((v for t, v in reversed(s) if s[-1][0] - t >= 3 * 3600e3), s[0][1])
+    if sube > 0 and b - hace3 >= max(0.02 * abs(hace3), 0.02):
+        return "sigue subiendo"
+    if sube > 0 and mx - b >= 0.1 * sube and b < hace3:
+        return "ya está bajando"
+    return "estable"
+
+
+def lluvia_zonas(d0, d1):
+    tot, dias = lluvia_entre(d0, d1)
+    if not dias:
+        return None
+    pos = {"%s|%.3f" % (x[0], x[1]): (x[1], x[2]) for x in (lee_json(LLUVIA_PUB) or {}).get("p") or []}
+    nombres_eco = {k.split("|")[0] for k in ecos_fijos() | ecos_guardados()}
+    G = {}
+    for k, v in tot.items():
+        if k not in pos or k.split("|")[0] in nombres_eco:
+            continue
+        la, lo = pos[k]
+        i = min(range(len(ZONAS)), key=lambda j: (la - ZONAS[j][1]) ** 2 + ((lo - ZONAS[j][2]) * .74) ** 2)
+        G.setdefault(i, []).append((v, k.split("|")[0]))
+    out = []
+    for i, L in sorted(G.items()):
+        if len(L) < 3:
+            continue
+        mx = max(L)
+        out.append({"comarca": ZONAS[i][0], "litros_m2_media": round(sum(v for v, _ in L) / len(L)),
+                    "donde_mas": mx[1], "litros_m2_donde_mas": round(mx[0])})
+    out.sort(key=lambda z: -z["litros_m2_media"])
+    f = lambda d: cuando(datetime.datetime.combine(d, datetime.time(12), ra.MAD).timestamp() * 1000, False)
+    return {"desde": f(d0), "hasta": f(d1), "dias_con_dato": dias, "comarcas": out,
+            "comarcas_sin_dato": [z[0] for i, z in enumerate(ZONAS) if len(G.get(i, [])) < 3],
+            "nota": "Estimación del radar de Kapildui (Euskalmet), no medida de pluviómetro."}
+
+
+def balance_rios(t0):
+    S = {}
+    for foto in lee_lineas(H_RIOS, t0 - 3600e3):
+        for k, f in foto["e"].items():
+            s = S.setdefault(k, {"r": f[0], "n": f[1], "m": [], "q": [], "lv": 0})
+            if f[2] == "m":
+                s["m"].append((foto["t"], f[3]))
+            q = f[5] if len(f) > 5 else f[3] if f[2] != "m" else None
+            if ra.es_num(q):
+                s["q"].append((foto["t"], q))
+            s["lv"] = max(s["lv"], f[4] or 0)
+    R = {}
+    for cod, s in S.items():
+        e = {"sitio": s["n"], "aviso_maximo": AVISO.get(s["lv"])}
+        orden = 0
+        if len(s["m"]) >= 4:
+            a, b, mx = s["m"][0][1], s["m"][-1][1], max(s["m"], key=lambda p: p[1])
+            orden = mx[1] - a
+            e.update(nivel_antes_m=r2(a), nivel_maximo_m=r2(mx[1]), subida_m=resta(a, mx[1], 2), cuando_maximo=cuando(mx[0]), nivel_ahora_m=r2(b),
+                     tendencia=tendencia(s["m"], mx[1], a))
+        if len(s["q"]) >= 4:
+            a, b, mx = s["q"][0], s["q"][-1][1], max(s["q"], key=lambda p: p[1])
+            e.update(caudal_antes_m3s=r2(a[1], 1), caudal_maximo_m3s=r2(mx[1], 1), caudal_ahora_m3s=r2(b, 1),
+                     caudal_subida_pct=pct(a[1], mx[1], 1.0), caudal_medido_desde=cuando(a[0]))
+            if not s["m"]:
+                e["cuando_maximo"] = cuando(mx[0]); e["tendencia"] = tendencia(s["q"], mx[1], a[1]); orden = (mx[1] - a[1]) / 100
+        fijo = cod in BAL_SIEMPRE and len(e) > 2
+        if e.get("tendencia") == "sigue subiendo":
+            e.pop("cuando_maximo", None)                 # el pico aún no ha llegado: no se dice cuándo fue
+        if orden >= 0.10 or s["lv"] or fijo:
+            R.setdefault(ra.NOMBRE.get(s["r"], s["r"]), []).append((orden, {k: v for k, v in e.items() if v is not None}, fijo))
+    for L in R.values():
+        L.sort(key=lambda x: -x[0])
+        L[2:] = [x for x in L[2:] if x[2]]                    # las 2 estaciones que más subieron de cada río, y Burlada
+    orden = sorted(R, key=lambda r: -R[r][0][0])[:9]
+    return [{"rio": r, "estaciones": [x[1] for x in R[r]]} for r in orden]
+
+
+def balance(E, ahora, ya=False):
+    d = madrid(ahora)
+    B = E.get("balance") or {}
+    if not ya and (d.weekday() not in BAL_DIAS or not 7.5 <= d.hour + d.minute / 60 < 13 or B.get("hecho") == d.strftime("%Y-%m-%d")):
+        return None
+    fecha = lambda s: datetime.datetime.strptime(s, "%Y-%m-%d").date()
+    primero = not B.get("t")
+    ayer = d.date() - datetime.timedelta(days=1)
+    d0 = fecha(BAL_PRIMERO) if primero else fecha(B["lluvia_hasta"]) + datetime.timedelta(days=1)
+    t0 = 0 if primero else B["t"]
+    # si el servidor ha estado parado mucho tiempo, no se compara con algo de hace semanas
+    t0, d0 = max(t0, ahora - 8 * 86400e3), max(d0, ayer - datetime.timedelta(days=7))
+    H = lee_lineas(H_EMB, t0 - 3600e3)
+    emb, tot = [], None
+    if len(H) >= 2 and ahora - H[-1]["t"] < 6 * 3600e3:
+        a, b = H[0], H[-1]
+        for c, (n, v1, p1) in b["e"].items():
+            if c in a["e"] and not BAL_SIN.search(n):
+                v0, p0 = a["e"][c][1], a["e"][c][2]
+                emb.append({k: v for k, v in {"embalse": n, "antes_hm3": r2(v0, 1), "ahora_hm3": r2(v1, 1), "cambio_hm3": resta(v0, v1),
+                            "cambio_pct": round((v1 - v0) / v0 * 100, 1) if v0 >= 1 else None,
+                            "llenado_antes_pct": r2(p0, 1), "llenado_ahora_pct": r2(p1, 1)}.items() if v is not None})
+        emb.sort(key=lambda x: -x["cambio_hm3"])
+        s0, s1 = round(sum(x["antes_hm3"] for x in emb), 1), round(sum(x["ahora_hm3"] for x in emb), 1)
+        if s0:
+            tot = {"antes_hm3": r2(s0, 1), "ahora_hm3": r2(s1, 1), "cambio_hm3": resta(s0, s1), "cambio_pct": round((s1 - s0) / s0 * 100, 1)}
+    rios = balance_rios(t0)
+    ll = lluvia_zonas(d0, ayer) if ayer >= d0 else None
+    if not emb and not rios and not ll:
+        return None
+    x = {"tipo": "agua", "clave": "agua-" + d.strftime("%Y-%m-%d"), "cat": "Medio ambiente", "publicada_el": cuando(ahora, False),
+         "embalses_y_rios_medidos_desde": cuando(H[0]["t"]) if H else None, "lluvia_por_comarcas_radar": ll,
+         "embalses": emb, "total_embalses": tot, "rios": rios,
+         "fuentes": ["SAIH Ebro (Confederación Hidrográfica del Ebro)", "Gobierno de Navarra (ríos del norte)", "Radar de Kapildui (Euskalmet)"],
+         "_balance": {"hecho": d.strftime("%Y-%m-%d"), "t": ahora, "lluvia_hasta": ayer.strftime("%Y-%m-%d")}}
+    if primero:
+        x["borrasca"] = BAL_BORRASCA
+    return {k: v for k, v in x.items() if v not in (None, [])}
+
+
 def calcula(E, ahora, guardar=True):
     P = lee_json(SALIDA, {"items": []})
     items = [x for x in P.get("items", []) if ahora - x.get("_gen", 0) < 3 * 86400e3]   # 3 días a la vista
     hechas = {x["clave"] for x in items} | set(E.get("hechas", []))
-    for f in (borrasca, embalses_semana):
+    for f in (balance,):          # 22 dic. 2026: sustituye a borrasca() y embalses_semana(), que se quedan por si hacen falta
         try:
-            x = f(E, ahora) if f is borrasca else f(ahora)
+            x = f(E, ahora)
         except Exception as e:
             apunta("error calculando %s: %s" % (f.__name__, e)); continue
         if not x or x["clave"] in hechas:
             continue
         x["_gen"] = ahora
-        hasta = x.pop("_hasta_ms", None)
+        hasta, bal = x.pop("_hasta_ms", None), x.pop("_balance", None)
         if guardar:
             items.insert(0, x)
             E.setdefault("hechas", []).append(x["clave"])
             E["hechas"] = E["hechas"][-60:]
+            if bal:
+                E["balance"] = bal
             if hasta:
                 E["ultima_hasta"] = hasta
             apunta("nueva crónica: %s" % x["clave"])
@@ -644,6 +791,10 @@ if __name__ == "__main__":
         siembra()
     elif "--rehacer-lluvia" in sys.argv:
         rehacer_lluvia()
+    elif "--balance" in sys.argv:
+        X = balance(lee_json(ESTADO, {}), int(time.time() * 1000), ya=True) or {}
+        X.pop("_balance", None)
+        print(json.dumps(X, ensure_ascii=False, indent=1) if X else "Aún no hay datos para el balance.")
     elif "--ver" in sys.argv:
         pasada(guardar=False)
     else:

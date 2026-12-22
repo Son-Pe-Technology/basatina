@@ -49,6 +49,15 @@ const st=document.createElement('style');st.textContent=`
 #inNw .inPulso{position:relative;flex:none;width:10px;height:10px;border-radius:50%;background:#e53935}
 #inNw .inPulso:after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #e53935;animation:inPul 1.8s ease-out infinite}
 #inNw .inTodas{margin-left:auto;flex:none;white-space:nowrap;border:1.5px solid #2e6b2a;background:#fff;color:#2e6b2a;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+/* 22 dic. 2026 (Pedro): «El tiempo hoy», en su propio recuadro fijo todo el día, encima de «Últimas noticias» */
+#inNw .inTi{position:relative;overflow:hidden;border-radius:20px;padding:13px 15px 14px;margin:4px 0 14px;color:#fff;cursor:pointer;
+  background:linear-gradient(135deg,#01426e,#01579b 45%,#1f7fc0);box-shadow:0 6px 20px -6px rgba(1,66,110,.5)}
+#inNw .inTi:active{transform:scale(.985)}
+#inNw .inTi>svg{position:absolute;right:-10px;top:-14px;width:112px;height:112px;color:#fff;opacity:.13}
+#inNw .inTi .tiK{position:relative;font-size:13px;font-weight:900;opacity:.95}
+#inNw .inTi .tiT{position:relative;font-size:18px;font-weight:900;line-height:1.24;margin-top:4px}
+#inNw .inTi .tiX{position:relative;font-size:14px;line-height:1.42;margin-top:6px;opacity:.96;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#inNw .inTi .tiM{position:relative;font-size:13px;font-weight:800;margin-top:8px}
 #inNw .inL{position:relative;display:block;border-radius:20px;overflow:hidden;cursor:pointer;background:#fff;
   box-shadow:0 6px 20px -6px rgba(29,45,35,.28);border:1px solid rgba(29,45,35,.06);animation:inIn .55s cubic-bezier(.2,.8,.2,1)}
 #inNw .inF{position:relative;height:168px;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
@@ -157,8 +166,15 @@ const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
    Solo Sucesos escritos por BasatiNA (anónimos y sin morbo: lo vigila tools/ia_noticias.py); los titulares de Sucesos
    de los medios NO, porque su redacción no la controlamos. */
 const MAX_SUC=2,MAX_CAT=3;
+/* 22 dic. 2026 (Pedro): la noticia del tiempo de HOY no rota con las demás: va en su recuadro hasta medianoche.
+   La de «tarde y noche» se ve hasta las 6 de la mañana siguiente (tiVale, en ia-noticias.js). */
+const esTi=x=>/^tiempo-/.test((x&&x.id)||'');
+function tiempoHoy(){const x=((D||{}).items||[]).find(y=>window.tiVale&&tiVale(y));return x?(window.iaEU?window.iaEU(x):x):null;}
+function tiempoHTML(x){if(!x)return '';const i=x.titulo.indexOf(': '),k=i>0&&i<45?x.titulo.slice(0,i):'El tiempo hoy',t=i>0&&i<45?x.titulo.slice(i+2):x.titulo;
+  return `<article class="inTi" data-ti="${X(x.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.5 3.3 3.3 0 0 1 17.5 15z"/><path d="M8 18l-1 2.5M12.5 18l-1 2.5M17 18l-1 2.5"/></g></svg>
+    <div class="tiK">${X(k)}</div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
 function lista(){
-  const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&fresca(x.pub)).map(x=>window.iaEU?window.iaEU(x):x);   // en euskera si la tiene
+  const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&!esTi(x)&&fresca(x.pub)).map(x=>window.iaEU?window.iaEU(x):x);   // en euskera si la tiene
   // 8 dic. 2026 (Pedro): la primera, la más importante = la que cuentan más medios (3 o más), y que no sea un Suceso
   {const nf=x=>(x.fuentes||[]).length,d=ia.filter(x=>x.cat!=='Sucesos'&&nf(x)>=3).sort((a,b)=>nf(b)-nf(a)||String(b.pub).localeCompare(String(a.pub)))[0];
    if(d){ia.splice(ia.indexOf(d),1);ia.unshift(d);d.dest=true;}}
@@ -190,20 +206,23 @@ function grande(x,n){const c=col(x.cat),f=foto(x);
     <div class="inF${f?'':' sin'}"><i${f?` style="background-image:url('${X(f)}')"`:''}></i>
      <div class="inTx"><span class="inChip"><span>${X(x.cat||'Navarra')}</span></span><div class="inT">${X(x.titulo)}</div><div class="inM">${meta(x)}</div></div></div>
     <div class="inX"><span>${x.med?'<span>Titular de</span> '+X(x.fuente||'un medio')+' ›':X(x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${n>1?'<div class="inBar"><i></i></div>':''}</article>`;}
-function pinta(){const el=sitio();if(!el)return;const L=lista();
-  if(!L.length){el.style.display='none';return;}el.style.display='';
-  LI=LI%L.length;const x=L[LI],sig=L.map(y=>y.id).join('|');
+function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy();
+  if(!L.length&&!TI){el.style.display='none';return;}el.style.display='';
+  const abreTi=()=>{const b=el.querySelector('.inTi');if(b)b.onclick=()=>abre(b.dataset.ti);};
+  if(!L.length){el.dataset.sig='';el.innerHTML=tiempoHTML(TI);abreTi();return;}
+  LI=LI%L.length;const x=L[LI],sig=(TI?TI.id+(TI.pub||'')+TI.titulo+TI.texto.length+(TI.rev?'r':''):'')+'|'+L.map(y=>y.id).join('|');
   if(el.dataset.sig===sig&&el.querySelector('.inLs')&&el.querySelector('.inL')){
     // solo la grande: la lista no se toca
     el.querySelector('.inL').outerHTML=grande(x,L.length);
   }else{
     el.dataset.sig=sig;
-    el.innerHTML=`<div class="inH"><span class="inPulso"></span><span class="inHt"><b><span>Últimas noticias</span></b><small><span>Redacción</span> Basati<span class="inNA">NA</span></small></span><button class="inTodas"><span>Ver todas${(()=>{const h=new Date().toDateString(),n=((D||{}).items||[]).filter(y=>y&&y.pub&&new Date(y.pub).toDateString()===h).length+((M||{}).items||[]).filter(y=>y&&y.d&&new Date(y.d).toDateString()===h).length;return n?' · '+n+' hoy':'';})()}</span></button></div>
+    el.innerHTML=tiempoHTML(TI)+`<div class="inH"><span class="inPulso"></span><span class="inHt"><b><span>Últimas noticias</span></b><small><span>Redacción</span> Basati<span class="inNA">NA</span></small></span><button class="inTodas"><span>Ver todas${(()=>{const h=new Date().toDateString(),n=((D||{}).items||[]).filter(y=>y&&y.pub&&new Date(y.pub).toDateString()===h).length+((M||{}).items||[]).filter(y=>y&&y.d&&new Date(y.d).toDateString()===h).length;return n?' · '+n+' hoy':'';})()}</span></button></div>
    ${grande(x,L.length)}
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
       <span class="inMin"${g?` style="background-image:url('${X(g)}')"`:''}>${g?'':X((y.cat||'N')[0])}</span>
-      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+(L.some(y=>y.auto)?'<div class="inRed">Redacción: IA de BasatiNA, contrastada con varios medios</div>':'');
+      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+([TI,...L].some(y=>y&&y.auto&&!y.rev)?'<div class="inRed">Redacción BasatiNA. Algunas noticias están hechas con IA: lo pone al final de cada una</div>':'');
+    abreTi();
     el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
     el.querySelectorAll('.inR[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
   }

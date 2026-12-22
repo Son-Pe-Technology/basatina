@@ -1,6 +1,35 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-22",
+   "pub": "2026-12-22T05:08Z",
+   "titulo": "El tiempo hoy en Navarra: lluvia generalizada y avisos en norte y Pirineo",
+   "texto": "AVISOS DE AEMET. Se mantiene aviso amarillo por lluvia en la Vertiente cantábrica de Navarra entre las 10:00 y las 17:59. El Pirineo navarro tiene aviso amarillo por lluvia desde las 10:00 hasta medianoche, y aviso amarillo por nieve y hielo durante todo el día.\n\nLluvia en el norte. La vertiente cantábrica y el Pirineo esperan lluvia constante. Baztan y Bidasoa tendrán lluvia repartida en todo el día con unos 35,6 litros previstos (máximo de 59,9 en un pueblo) y rachas de hasta 81 km/h. Sakana y Aralar registrarán unos 45,0 litros (58,7 en un pueblo) también repartidos, con rachas de 80 km/h. Ultzama, Esteribar y Auritz acumularán unos 47,2 litros (59,8 máximo) con vientos de hasta 74 km/h. El Pirineo de Roncal y Salazar tendrá lluvia sobre todo por la mañana con unos 29,8 litros (46,7 máximo), 0,9 centímetros de nieve y rachas de 68 km/h. Temperaturas bajas: mínimas de 2 a 6 grados, máximas de 4 a 10 grados.\n\nLluvia moderada en la zona media y este. Pamplona y la Cuenca esperan lluvia débil repartida con unos 28,8 litros (47,6 máximo), rachas de hasta 87 km/h y máximas de 8 grados. El Prepirineo (Aoiz, Lumbier, Sangüesa) tendrá lluvia débil con unos 20,2 litros (32,5 máximo) y rachas de 78 km/h. Tierra Estella registrará lluvia débil con unos 19,8 litros (48,1 máximo) y rachas de 70 km/h.\n\nMenor cantidad en el sur y la Ribera. La Zona Media verá llovizna con unos 10,5 litros (25,9 máximo) y rachas de 77 km/h. Ribera Alta tendrá llovizna con unos 7,7 litros (11,0 máximo) y vientos más moderados de 58 km/h. La Ribera (Tudela, Bardenas) permanecerá con nubes y claros, apenas 2,7 litros previstos con lluvia sobre todo por la tarde y noche, y rachas de 73 km/h. Las máximas serán de 9 grados en la Ribera Alta y de 8 en la Zona Media.\n\nSan Miguel registrará la mínima más baja (0 grados), mientras que Doneztebe alcanzará la máxima más cálida (11 grados).\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Nafarroako eguraldia: euri orokorra eta oharrak iparraldean eta Pirinioan",
+    "texto": "AEMETEN OHARRAK. Ohar horia indarrean jarraitzen du euriagatik Nafarroako Kantauri isurialdean, 10:00etatik 17:59ra. Nafarroako Pirinioan ohar horia dago euriagatik 10:00etatik gauerdira arte, eta ohar horia elurragatik eta izozteagatik egun osoan.\n\nEuria iparraldean. Kantauri isurialdean eta Pirinioan euri etengabea espero da. Baztanen eta Bidasoan euria egun osoan zehar sakabanatuta egingo du, 35,6 litro inguru (herri batean gehienez 59,9) eta 81 km/h-ra arteko boladekin. Sakanan eta Aralarren 45,0 litro inguru bilduko dira (herri batean 58,7), haiek ere egun osoan banatuta, 80 km/h-ko boladekin. Ultzaman, Esteribarren eta Auritzen 47,2 litro inguru metatuko dira (gehienez 59,8), 74 km/h-ra arteko haizeekin. Erronkari eta Zaraitzuko Pirinioan euria batez ere goizean egingo du, 29,8 litro inguru (gehienez 46,7), 0,9 zentimetro elur eta 68 km/h-ko boladekin. Tenperatura baxuak: minimoak 2 eta 6 gradu artean, maximoak 4 eta 10 gradu artean.\n\nEuri moderatua erdialdean eta ekialdean. Iruñean eta Iruñerrian euri ahula egingo du, sakabanatuta, 28,8 litro inguru (gehienez 47,6), 87 km/h-ra arteko boladekin eta 8 graduko maximoekin. Pirinioaurrean (Agoitz, Irunberri, Zangoza) euri ahula egingo du, 20,2 litro inguru (gehienez 32,5) eta 78 km/h-ko boladekin. Lizarraldean euri ahula egingo du, 19,8 litro inguru (gehienez 48,1) eta 70 km/h-ko boladekin.\n\nEuri gutxiago hegoaldean eta Erribera aldean. Erdialdean zirimiria egingo du, 10,5 litro inguru (gehienez 25,9) eta 77 km/h-ko boladekin. Erribera Garaian zirimiria egingo du, 7,7 litro inguru (gehienez 11,0) eta haize moderatuagoekin, 58 km/h-koekin. Erriberan (Tutera, Bardeak) hodeiak eta eguzki-argia txandakatuko dira, 2,7 litro baino ez dira espero, euria batez ere arratsaldean eta gauean egingo du, eta boladak 73 km/h-koak izango dira. Maximoak 9 gradukoak izango dira Erribera Garaian eta 8 gradukoak Erdialdean.\n\nSan Miguelen izango da minimo baxuena (0 gradu), eta Doneztebek erregistratuko du maximo beroena (11 gradu).\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "a405d0f59e"
+   },
+   "corregida": "2026-12-22T05:26Z",
+   "rev": {
+    "t": "2026-12-22T05:26Z",
+    "q": ""
+   }
+  },
+  {
    "id": "e40ac8870381",
    "pub": "2026-12-21T15:05Z",
    "titulo": "Lurberri duplica las incorporaciones de jóvenes al sector agrario navarro",
@@ -2336,24 +2365,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-herido-ciclista-68-anos-atropellado-huarte-20261204184315.html"
-    }
-   ]
-  },
-  {
-   "id": "56c4cae80756",
-   "pub": "2026-12-05T08:19Z",
-   "titulo": "Desmantelado un taller clandestino de drogas en Tudela con 159 plantas",
-   "texto": "La Policía Foral ha detenido a una persona en Tudela tras descubrir un punto de cultivo y distribución de estupefacientes en una bajera. El hallazgo comenzó cuando agentes investigaban denuncias de vecinos sobre un taller mecánico ilegal. En dos espacios preparados encontraron plantas de cannabis —70 en floración y 89 en desarrollo— junto con sistemas de climatización y ventilación. Durante el registro, los efectivos incautaron sustancias diversas, tres vehículos con compartimentos secretos en el salpicadero, bombonas de butano modificadas, 400 euros en efectivo y material de envasado. El juez ha ordenado la prisión provisional del detenido.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-en-tudela-por-cultivar-159-plantas-de-marihuana-en-un-taller-clandestino-y-almacenar-drogas/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-desmantelado-tudela-taller-clandestino-albergaba-estupefacientes-plantacion-marihuana-20261204103431.html"
     }
    ]
   }

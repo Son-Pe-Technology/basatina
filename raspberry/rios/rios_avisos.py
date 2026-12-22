@@ -437,7 +437,8 @@ def pasada():
         s["lv"] = lv
         s["h"] = [h for h in s.get("h", []) if ahora - h[0] < 3 * 3600e3] + [[x["t"], v_n, v_q]]
         s["h"] = [h for i, h in enumerate(s["h"]) if i == 0 or h[0] != s["h"][i - 1][0]]   # sin repetir la misma hora
-        resumen[k] = dict(r=x["rio"], n=x["n"], lv=lv, v=v_n if es_num(v_n) else v_q, u="m" if es_num(v_n) else "m3/s", t=x["t"])
+        resumen[k] = dict(r=x["rio"], n=x["n"], lv=lv, v=v_n if es_num(v_n) else v_q, u="m" if es_num(v_n) else "m3/s", t=x["t"],
+                          q=v_q if es_num(v_q) else None)     # el caudal, para las crónicas (22 dic. 2026)
 
     # resumen público (la app lo usa para saber que el servidor vigila)
     os.makedirs(os.path.dirname(PUBLICO), exist_ok=True)
