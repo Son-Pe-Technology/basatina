@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "f9545e5b2aeb",
+   "pub": "2026-12-22T17:52Z",
+   "titulo": "Pamplona permite abrir bares y discotecas más tarde en Nochebuena y Nochevieja",
+   "texto": "El Ayuntamiento de Pamplona ha autorizado que los establecimientos de ocio y hostelería extiendan su actividad en las madrugadas festivas de fin de año. La medida afecta a las noches entre el 24 y 25 de diciembre, así como entre el 31 de diciembre y el 1 de enero.\n\nSegún la resolución aprobada por la concejalía de Seguridad y Convivencia Ciudadana, los bares, cafeterías y restaurantes podrán funcionar hasta las 4.30 horas. Los establecimientos catalogados como bares especiales tendrán permiso para mantenerse activos hasta las 6 horas, mientras que las discotecas podrán estar abiertas hasta las 8.30 horas. La ampliación supone dos horas adicionales respecto a los horarios ordinarios.\n\nUna vez alcanzada la hora de cierre, los locales deberán detener la música, apagar las luces y dejar de servir bebidas y comidas. No se permitirá el acceso de nuevos clientes y los establecimientos tendrán un máximo de treinta minutos para desalojar completamente al público. Durante este tiempo, persianas y otros sistemas de cierre deberán estar levantados y las puertas abiertas sin cerraduras.\n\nEl Ayuntamiento establece además un intervalo mínimo de tres horas entre el cierre nocturno y la apertura del día siguiente para permitir las labores de limpieza y preparación de los locales.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/los-bares-de-pamplona-podran-cerrar-dos-horas-mas-tarde-en-nochebuena-y-nochevieja/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-amplia-horario-cierre-bares-restaurantes-discotecas-nochebuena-nochevieja-20261222110024.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-amplia-el-horario-de-cierre-de-bares-cafeterias"
+    }
+   ]
+  },
+  {
    "id": "b52a973a4379",
    "pub": "2026-12-22T17:05Z",
    "titulo": "Nagore Giménez gana Enfoca Pamplona con 'Invierno urbano'",
@@ -2374,29 +2396,6 @@
      "u": "https://www.europapress.es/navarra/noticia-policia-foral-ertzaintza-policia-andorra-participan-curso-avanzado-tiradores-precision-20261206113509.html"
     }
    ]
-  },
-  {
-   "id": "1eafa56e4186",
-   "pub": "2026-12-06T15:32Z",
-   "titulo": "Osasuna vence al Elche con goles de Aimar y Budimir",
-   "texto": "Osasuna logró los tres puntos ante el Elche en El Sadar este domingo en la jornada 15 de LaLiga, mejorando su posición en la clasificación. El encuentro comenzó a las 14:00 horas con Jagoba Arrasate en el banquillo local y Martín Anselmi dirigiendo al equipo visitante.\n\nEl primer gol llegó de Aimar Oroz en una jugada que el árbitro revisó en el VAR tras anular inicialmente el tanto por posible fuera de juego. Tras confirmar la legalidad de la anotación, Osasuna se adelantó en el marcador. Posteriormente, Ante Budimir amplió la ventaja desde el punto de penalti tras detectarse una mano en el área del Elche. Budimir alcanzó los 100 tantos con la camiseta rojilla, hito celebrado en El Sadar, y suma ya 16 goles en LaLiga esta temporada.\n\nEl Elche fue un rival competitivo durante todo el encuentro, manteniendo la posesión del balón, especialmente en la primera parte, donde llegó a dominar el 59% de la posesión frente al 41% del equipo navarro. Los ilicitanos realizaron varias llegadas peligrosas a la portería de Herrera y demostraron ser especialistas en sumar puntos fuera de casa, aunque no consiguieron trasladar su intensidad a goles.\n\nArrasate realizó ajustes tácticos durante el partido, incluyendo cambios en el centro del campo con la entrada de Iker Muñoz y posteriores sustituciones en ataque. El encuentro fue arbitrado por Mateo Busquets, con asistencia del VAR coordinado por Valentín Pizarro. Las condiciones meteorológicas en Pamplona fueron de nubes sin lluvia, con una temperatura de alrededor de 10 grados y una humedad relativa del 68%.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/osasuna-elche-directo-dar-gran-salto-844952-32.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/en-directo-sigue-el-osasuna-elche-en-el-sadar/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/alineacion-confirmada-osasuna-medirse-elche-cambios-defensa-centro-campo-844947-32.html"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-22T17:05Z"
