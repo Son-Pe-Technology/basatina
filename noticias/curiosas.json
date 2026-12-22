@@ -1,14 +1,7 @@
 {
-"t": "2026-12-22T00:47Z",
-"turno": "2026-12-21-n",
+"t": "2026-12-22T05:00Z",
+"turno": "2026-12-22-m",
 "dest": [
-{
-"k": "2026-12-18-m",
-"t": "La divertida anécdota de Jorge Drexler con los reyes, Felipe y Letizia: \"Me dijo, horario de poeta\"",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkJmbW1mbXphV0kteDNMc1lNMU5ad0NOMnNIVDc5YTZQVjVyMDV3TmlUZ3EzY0VIV3RJVG5za2hGaU91ZGNXbFZYLWZLWm94QzJVeUF6VHBHR3NwNkowM1VmYjViSzJ0Y3RjUkowNTZpSGxYdWQ4eVU2RjFhVUJqdTFNNU5TZVAtOHdzS0xBTWNBdFRrS3hQNGJzSXNQVi05Y2E4Y1lzRmpOQTRVQnRUXzlieEJfVEE?oc=5",
-"f": "Vanitatis",
-"d": "2026-12-17T09:55Z"
-},
 {
 "k": "2026-12-18-t",
 "t": "En 1830 guardaba vino y almendras: hoy es el hotel más pequeño del mundo, tiene una llave Michelin y un récord Guinness",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRGxQMWZsQUYyS0M1NTVDeUlxQ0RSZm1sdm9lLVhEN3p6dGhnRkpjUWxPMFRkTEgwckpiZzBZT0hqektUelI2MDVJMjI4a09tZWNOMWZKSkFyQjNXYTVZbDJndmUwMVB0dzFHdFlNOW12RHlzdUYzb2xGNWVoc1VEeVZoT2ducEZyblJiWFl4UXd6S2w5bWZTaGV3SlNwb0MyR21lVHhhUHZWTk5ReERBdS15bkRTRExmWG01WmVMZVRob0lTOXBaNTVlblZIdDg3NGs5WEFiYlY1MzhzeXd2cWRhN2lTYWtaX01BNnFBM2dXVmRlSENZ?oc=5",
 "f": "RTVE.es",
 "d": "2026-12-21T04:05Z"
+},
+{
+"k": "2026-12-22-m",
+"t": "Así suena el villancico viral de un profesor y sus alumnos, versión navideña de 'La Graciosa' de Quevedo",
+"u": "https://www.20minutos.es/gonzoo/asi-suena-villancico-viral-un-profesor-sus-alumnos-una-version-navidena-graciosa-quevedo_7076030_0.html",
+"f": "20minutos",
+"d": "2026-12-21T09:41Z"
 }
 ],
 "items": [
@@ -93,13 +93,6 @@
 "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVklyd2c5WVYxN2ExT1VHdDFQUE90Wl9rcDJWTS02UWpEZFlMOTZndW5adkZweGh4emFuUXdmV3FaSzRuTkM4d2o3dWItNkxpckpVZUZTUGQ3ZEVvOWtTLThGdHJsQ1pkOTd4X2lsOEhidUc2Y0F4NXFMZDN6MHJCckE1NWtMNDNRd2YyTWxJVFowZGdqRWRtc3BFZDRtSTd5clExWFRyNlczVHdNT29ocUZvbUFUYkhTcVdIcTczSzdpd0ZRc0t2SUM3cHZBSUs4elRnTkpuTFpObV9jbXotMkY3V2ZiVTRkUVc2d1NWbm5VZ9IB9wFBVV95cUxQLWVUNGF6VExidVFiYm1VOGVUcW9YTGxVa2RpdVFHdS1FWlkxX0N6THZyOUtET1lrZklsMXFrTXJjMWc1cHpMSlJyZ1JkTjI4ZVRHYW9QV0RmcVZNYVp2S1M0ZURNMUdLMjhJbFZkMFNxcW5jM1ZZVGlyNVNWYjhBY0VuWEIyXzk0eHJTaUJjdmRpTHNuY2hLNnBpeTIwbGoyWlZxem1sVktyX0JVZWFiSkVMZk1OUEFGa3F1QWszZWItSElEa0IyX0l6c3c2LUZXbkt2OXcyYUJITmJJVC1LZmU0UUl1NkpQQndoTTExTURsUWkwbmNz?oc=5",
 "f": "El Español",
 "d": "2026-12-21T08:52Z",
-"p": 6
-},
-{
-"t": "Repasamos la Gala de los Premios Forqué y hablamos del récord Guinness de comer polvorones",
-"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRGxQMWZsQUYyS0M1NTVDeUlxQ0RSZm1sdm9lLVhEN3p6dGhnRkpjUWxPMFRkTEgwckpiZzBZT0hqektUelI2MDVJMjI4a09tZWNOMWZKSkFyQjNXYTVZbDJndmUwMVB0dzFHdFlNOW12RHlzdUYzb2xGNWVoc1VEeVZoT2ducEZyblJiWFl4UXd6S2w5bWZTaGV3SlNwb0MyR21lVHhhUHZWTk5ReERBdS15bkRTRExmWG01WmVMZVRob0lTOXBaNTVlblZIdDg3NGs5WEFiYlY1MzhzeXd2cWRhN2lTYWtaX01BNnFBM2dXVmRlSENZ?oc=5",
-"f": "RTVE.es",
-"d": "2026-12-21T04:05Z",
 "p": 6
 },
 {
@@ -145,6 +138,13 @@
 "p": 5
 },
 {
+"t": "Repasamos la Gala de los Premios Forqué y hablamos del récord Guinness de comer polvorones",
+"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRGxQMWZsQUYyS0M1NTVDeUlxQ0RSZm1sdm9lLVhEN3p6dGhnRkpjUWxPMFRkTEgwckpiZzBZT0hqektUelI2MDVJMjI4a09tZWNOMWZKSkFyQjNXYTVZbDJndmUwMVB0dzFHdFlNOW12RHlzdUYzb2xGNWVoc1VEeVZoT2ducEZyblJiWFl4UXd6S2w5bWZTaGV3SlNwb0MyR21lVHhhUHZWTk5ReERBdS15bkRTRExmWG01WmVMZVRob0lTOXBaNTVlblZIdDg3NGs5WEFiYlY1MzhzeXd2cWRhN2lTYWtaX01BNnFBM2dXVmRlSENZ?oc=5",
+"f": "RTVE.es",
+"d": "2026-12-21T04:05Z",
+"p": 5
+},
+{
 "t": "El récord Guinness de comer polvorones lo tiene Valladolid",
 "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYkhqQTlweTVwMEpobl9rQWFkaVE2R3Faa2NnZUE1RUV4MktMVG5kWnh0V2dHOWVEQnFDN0NSUEllR0RTdk1QaWFGeEJKbVl2azRWZFpJVmMzc1hZQW1TeXFLSjhqb21RQXUtQ3lmUzdNQWZQRUZpU2lfajhlZEs0OWRWMmFBZ3RvemVMR1hIRXRjeVBkdHBodEYzRmc1VkRRVFh2S2tFSlFxSnVfYTFNZGlQY3lUMW1vbm5tLVJSNl82OUhRdUdSS9IB5AFBVV95cUxPcmI4OXQ4YThXZVpoeHNBeTBZUFl1aVNoSE9ua1BDUWJHdXRyQ2Q1X3NmWGsxTG1INl8xT0FkOGpoWjhORW9jNlZpUmM2TWxRMVAwaldSRW95UTlIWDBfbTlKRHotT3ZLM1ZzbENfRGJ4NzN2encxaWhGUHVmZDdlRVl5UTNCQ1QyMFBJY1ZjUlA4eEFRaGt2eHFaRXIyQ1pOM0FGMTA4WkJ6dHZ0LWlWSFg5V3JEdUFrWXRXakozUzJlNC1ZTVlaZ2Utdm5hZ3U4eVowQXBMX0JLZWxoNC1DSDM2c0Q?oc=5",
 "f": "La Voz de Galicia",
@@ -180,17 +180,17 @@
 "p": 5
 },
 {
+"t": "Una boda entre agentes y una hija digital: el episodio más surrealista de OpenAI destapa un miedo que va más allá de los ciberataques",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3dlZ2pSVmt1S1cycEI1ZFFkZUd0Nlowcm9HdnRKbFctU3dVV3BTQnJLaFM3MzdFb1JBRnpSWE5DSkxhWGczOFFmbzU3NHFHWmxSRFNFWjUteXRsWkJiZm1yM212YlFjQ0ZBY2JpQ04yX09heTRhYkxnUEQzREhwRFJ1cFgzaG9VaVBnZ01sSjhQTWM?oc=5",
+"f": "El Confidencial",
+"d": "2026-12-22T04:00Z",
+"p": 4
+},
+{
 "t": "La historia de Raphael y José Bono: una curiosa amistad que los convirtió en consuegros y que comenzó mucho antes de la boda de sus hijos",
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkdUb3J3UFo1OUlqSUlTZjZpQUgtMkZDS0dxSElyRmpRT3pudHhpb0JrREtCbVl4QnBLWGRNbHIzUTdpOTFfVjZDcjJrSTNONEFaYzR5QnJTZWRSZXFHMzRJQVRiZGJvR3Ryc0ZOX05VREhnRUlubnhUWGI5LUp0dUZLM25Ua3BxSEtrVkdPbFhrdms1ckIzcWNZaVlXOUR20gGmAUFVX3lxTFA4Ujc2MGlHYWlucHhXVUppNDZ1R0RHNU9fZHVTTTZjSmlTV05uX1lCV0FTd0RQVFV1Sl9yNkRESGdRcjI2SktqRXFKa2xIelJxOE9yTF9Bc1pBQ1ZjdnZBR0ZsU0pRRzJYbDNpd3ZZeXRFRXkwalhuUUZqckRkUmotOFl6YS1GUHpaWWs0OHhkV3BRU3dwSWZtMnV6VlRCVjkzREM3amc?oc=5",
 "f": "The Objective",
 "d": "2026-12-21T06:30Z",
-"p": 4
-},
-{
-"t": "Los 17.000 sobres de sacarina que endulzan la vida del coleccionista Toni Antolí: \"La gracia es buscar\"",
-"u": "https://www.telecinco.es/noticias/catalunya/20261221/17000-sobres-sacarina-coleccionista-toni-antoli-barcelona_18_020970183.html",
-"f": "Telecinco",
-"d": "2026-12-21T04:30Z",
 "p": 4
 },
 {
@@ -199,6 +199,13 @@
 "f": "El Norte de Castilla",
 "d": "2026-12-19T21:22Z",
 "p": 4
+},
+{
+"t": "Qué pasa si un niño de San Ildefonso se equivoca al cantar el Gordo y otras curiosidades de la Lotería de Navidad que pocos conocen",
+"u": "https://www.huffingtonpost.es/loterias/loteria-de-navidad/que-pasano-san-ildefonso-equivoca-cantar-gordo-curiosidades-loteria-navidad-pocos-conocen-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-22T04:34Z",
+"p": 3
 },
 {
 "t": "Hazaña inolvidable de un Athletic heroico",
@@ -261,6 +268,13 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXdmZGtOMHBTNllSemdwSk9paVY5ZXJyR01BaFl1a2VGLXFxaGEtRXV0aEZYclhqdGxtdDRjUDZXQ3Z0MDZhcGlKdFJVWjhXakp6ajBLTlR4anZPZWNLX1Z2cnU3X1dHU191ekNsenlJLXJRdmlmUXJBOEt5T2Z5SFV2dW52UGczai11MG5tS1loRVNsUkdF0gGcAUFVX3lxTE5DeVZpSUdFM19DQXJ1dTgzWkwyaGM2WkhoclVxTllHaVo2RENoZHpiRHRETGJLUVlUWjI4cGJlYldKOTNwellUNjlQMC1hSTVDU3JCZ1lqNHBZN1ZBUkVaZlJ1M0lfUXR3NkxCSkp6dEdNRHZEZ0tpMWszeXAtUWVqa2VhdWY1bU0xMUtDZmNCSUkyYVNaODNiR2s2Rg?oc=5",
 "f": "El Periódico Extremadura",
 "d": "2026-12-21T06:01Z",
+"p": 3
+},
+{
+"t": "Los 17.000 sobres de sacarina que endulzan la vida del coleccionista Toni Antolí: \"La gracia es buscar\"",
+"u": "https://www.telecinco.es/noticias/catalunya/20261221/17000-sobres-sacarina-coleccionista-toni-antoli-barcelona_18_020970183.html",
+"f": "Telecinco",
+"d": "2026-12-21T04:30Z",
 "p": 3
 },
 {
