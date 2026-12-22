@@ -75,7 +75,7 @@ const st=document.createElement('style');st.textContent=`
 #iaAdm .iaF{font-size:12.5px;color:#5b6660;margin-top:6px}#iaAdm .iaF a{color:#3d7031;cursor:pointer}
 #iaAdm .iaBt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 /* 28 nov. 2026: Corregir y Retirar, dos botones iguales debajo de quién la publicó */
-#iaPub .iaBt.iaBt2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}#iaPub .iaBt.iaBt2 .iaM{grid-column:1/-1}#iaPub .iaBt.iaBt2 .btn{width:100%;margin:0;justify-content:center;text-align:center}
+#iaPub .iaBt.iaBt2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}#iaPub .iaBt.iaBt2 .iaM{grid-column:1/-1}#iaPub .iaBt.iaBt2 .iaRv{grid-column:1/-1}#iaPub .iaBt.iaBt2 .btn{width:100%;margin:0;justify-content:center;text-align:center}
 #iaHoy{background:#fff;border-radius:20px;border:1px solid rgba(29,45,35,.06);box-shadow:0 4px 16px rgba(29,45,35,.08);padding:14px 16px;margin:0 0 12px}
 #iaHoy .iaHk{display:flex;align-items:center;gap:8px;color:#b26a00;font-weight:900;font-size:14px}
 #iaHoy .iaHt{font-weight:900;font-size:17px;margin:4px 0 6px;line-height:1.25}
@@ -87,8 +87,14 @@ document.head.appendChild(st);
 /* 4 dic. 2026 (revisión legal): cada noticia dice quién la ha redactado. Lo pide el art. 50.4 del Reglamento europeo de IA
    para textos de interés público publicados sin revisión humana. No quitarlo.
    5 dic. 2026 (Pedro): más discreto, en pequeño al final de la noticia, a la vista al abrirla (no escondido tras otro toque):
-   publicada sola por la IA (x.auto) → «Redacción: IA de BasatiNA, contrastada con varios medios»;
-   revisada por el equipo → «Redacción: equipo de BasatiNA» (con revisión humana y responsabilidad editorial no hace falta decir IA). */
+   22 dic. 2026 (Pedro): la firma es «Redacción BasatiNA». Si salió sola y nadie la ha revisado, añade «hecha con IA» y de
+   dónde salen los datos (no quitar: es lo que pide el 50.4). Con el botón «Revisada» (x.rev) o publicada a mano desde los
+   borradores queda «Redacción BasatiNA» a secas: una persona la ha leído y responde de ella. */
+const iaSola=x=>!!x.auto&&!x.rev;
+const iaDatos=x=>/^(tiempo|empleo)-/.test(x.id||'')||!!x.clave;   // hecha con datos, no con lo que cuentan los medios
+function iaFirma(x){const F=[...new Set((x.fuentes||[]).map(g=>g.f))],lista=F.length>1?F.slice(0,-1).join(', ')+' y '+F[F.length-1]:F[0]||'';
+  return 'Redacción BasatiNA'+(iaSola(x)?', hecha con IA'+(iaDatos(x)?(lista?', con datos de '+lista:''):', contrastada con varios medios'):x.titulo_es?' · traducida al euskera con IA':'');}
+window.iaSola=iaSola;
 function sitio(){const sec=$('t-noticias'),nc=$('nwC');if(!sec||!nc)return null;const ref=nc.closest('.card')||sec.querySelector('.card');
   if(!$('iaPub')){ref.insertAdjacentHTML('beforebegin','<div class="card" id="iaPub" style="display:none"></div><div class="card tech" id="iaAdm"><b>🤖 Borradores de la IA</b><div class="note">Cargando…</div></div>');}
   return true;}
@@ -117,8 +123,8 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
     <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>`<p>${X(p)}</p>`).join('')}</div>
-    <div class="lcRed">${fu.length?`<span class="lcFu">Fuentes: ${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)}</a>`).join(' · ')}</span><br>`:''}Redacción: ${x.auto?'IA de BasatiNA, contrastada con varios medios':'equipo de BasatiNA'}</div>
-    <div class="lcPie">La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
+    <div class="lcRed">${fu.length?`<span class="lcFu">Fuentes: ${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)}</a>`).join(' · ')}</span><br>`:''}${X(iaFirma(x))}</div>
+    <div class="lcPie">${iaDatos(x)?'':'La noticia completa está en cada medio. '}¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
   document.body.appendChild(L);document.body.style.overflow='hidden';
   L.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
   try{history.pushState({t:'noticias',lector:1},'');}catch(e){}
@@ -139,9 +145,16 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
-    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${x.auto?'Publicada sola por la IA':'Publicada a mano'}</span><button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`;}).join('')+
-    `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios. Cada una indica si la ha revisado una persona del equipo antes de publicarse. Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
+    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`;}).join('')+
+    `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios o de datos públicos. Si nadie del equipo la ha revisado, la noticia lo indica al final («hecha con IA»). Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
   IA_PUB=PD.items||[];pub.querySelectorAll('[data-leer]').forEach(e=>e.onclick=()=>iaLeer(e.dataset.leer));
+  // Revisada (22 dic. 2026, Pedro): alguien del equipo la ha leído y responde de ella; deja de poner «hecha con IA»
+  pub.querySelectorAll('button[data-rev]').forEach(b=>b.onclick=async()=>{const id=b.dataset.rev;
+    if(!confirm('¿La has leído entera y has comprobado las cifras? Pasará a firmarse solo como «Redacción BasatiNA».'))return;b.disabled=true;
+    try{await jsEdit(PUB_PATH,PUB_DEF,d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)throw new Error('ya no está publicada');
+        it.rev={t:new Date().toISOString().slice(0,16)+'Z',q:(typeof edName==='function'&&edName())||''};},'Noticia revisada por el equipo');
+      toast('✅ Revisada');pinta(true);}
+    catch(e){b.disabled=false;toast('❌ '+e.message);}});
   // ↩️ Retirar (solo Administrador): la quita de lo público y la marca como «retirada» en los borradores
   pub.querySelectorAll('button[data-ret]').forEach(b=>b.onclick=async()=>{const id=b.dataset.ret;
     if(!confirm('¿Retirar esta noticia? Dejará de verse en la app.'))return;b.disabled=true;
@@ -156,7 +169,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
     ed.innerHTML=`<input class="iaIt" value="${X(x.titulo)}" aria-label="Titular" style="width:100%;box-sizing:border-box;margin-top:8px">
       <textarea class="iaIx" aria-label="Texto" style="width:100%;box-sizing:border-box;min-height:140px;margin-top:6px">${X(x.texto)}</textarea>
       <div class="iaBt"><button class="btn pri" data-g="1">💾 Guardar</button><button class="btn" data-c="1">Cancelar</button></div><div class="iaM" data-m="1"></div>`;
-    n.querySelector('.iaT').style.display='none';n.querySelector('.iaX').style.display='none';b.closest('.iaBt').before(ed);
+    n.querySelector('.iaCard').style.display='none';b.closest('.iaBt').before(ed);
     ed.querySelector('[data-c]').onclick=()=>pinta(false);
     ed.querySelector('[data-g]').onclick=async e=>{const t=ed.querySelector('.iaIt').value.trim(),tx=ed.querySelector('.iaIx').value.trim(),m=ed.querySelector('[data-m]');
       if(!t||!tx)return m.textContent='El titular y el texto no pueden quedar vacíos.';e.target.disabled=true;m.textContent='Guardando…';

@@ -203,7 +203,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista();
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
       <span class="inMin"${g?` style="background-image:url('${X(g)}')"`:''}>${g?'':X((y.cat||'N')[0])}</span>
-      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+(L.some(y=>y.auto)?'<div class="inRed">Redacción: IA de BasatiNA, contrastada con varios medios</div>':'');
+      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+(L.some(y=>y.auto&&!y.rev)?'<div class="inRed">Redacción BasatiNA. Algunas noticias están hechas con IA: lo pone al final de cada una</div>':'');
     el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
     el.querySelectorAll('.inR[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
   }

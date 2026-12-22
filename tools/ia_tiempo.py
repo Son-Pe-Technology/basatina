@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ia import llamar, json_de, avisar, avisar_error, IAError
-from ia_cronicas import raros
+from ia_cronicas import raros, numeros
 
 MAD = ZoneInfo("Europe/Madrid")
 TIEMPO = "https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-mapa/tiempo.json"
@@ -47,6 +47,9 @@ con los DATOS que te paso en JSON. Reglas, sin excepción:
 - Si hay avisos de AEMET, empieza por ellos (tipo de aviso, color y zona, tal cual vienen).
 - Agrupa las comarcas parecidas para no repetir (por ejemplo, el norte húmedo y la Ribera seca), pero que salgan todas.
   Di claramente dónde lloverá más y dónde menos o nada. Menciona la nieve y las rachas fuertes si vienen.
+- Las temperaturas, siempre pegadas a su comarca. No digas cuáles son las más altas o las más bajas de Navarra:
+  para eso solo valen "mas_frio" y "mas_calido", con el nombre del pueblo tal cual viene.
+- No pongas títulos dentro del texto ni hables de humedad. No llames «débil» a la lluvia si pasa de 10 litros.
 - Tono cercano, claro y tranquilo, sin alarmismo. Castellano de España. Sin emojis.
 - Titular de menos de 90 caracteres, que empiece por «El tiempo hoy» y diga lo más importante del día.
 - Texto de 3 a 6 párrafos cortos, separados con una línea en blanco.
@@ -129,7 +132,10 @@ def comarcas(J, dia):
         cuando = None
         if litros >= 1:
             cuando = "sobre todo por la mañana" if manana >= 2 * tarde else "sobre todo por la tarde y la noche" if tarde >= 2 * manana else "repartida en todo el día"
-        out.append({"comarca": nom, "cielo": CIELO.get(cod[0][0], "variable") if cod else "variable",
+        cielo = CIELO.get(cod[0][0], "variable") if cod else "variable"
+        if litros > 10 and cielo in ("llovizna", "lluvia débil"):
+            cielo = "lluvia"          # 22 dic. 2026: «lluvia débil» con 29 litros en el día despista
+        out.append({"comarca": nom, "cielo": cielo,
                     "minima": round(tmin), "maxima": round(tmax), "litros_previstos": litros,
                     "lluvia_maximo_en_un_pueblo": round(max(mm), 1) if litros >= 1 else None,
                     "lluvia_cuando": cuando, "probabilidad_lluvia_pct": round(prob / 5) * 5,
@@ -142,6 +148,42 @@ def comarcas(J, dia):
                 "mas_calido": {"pueblo": calor["n"], "maxima": max(calor["t"][k] for k in hs if calor["t"][k] is not None)}}
     desde = (t0 + datetime.timedelta(hours=hs[0])).strftime("%H:%M")
     return out, dict(extremos, periodo=f"de las {desde} a medianoche")
+
+
+# ---------------------------------------------------------------- cada cifra, en su comarca (22 dic. 2026)
+CLAVES = [("Pirineo (Roncal y Salazar)", r"(?<!Pre)Pirineo|Roncal|Salazar"), ("Baztan y Bidasoa", r"Baztan|Bidasoa"),
+          ("Sakana y Aralar", r"Sakana|Aralar"), ("Ultzama, Esteribar y Auritz", r"Ultzama|Esteribar|Auritz"),
+          ("Pamplona y Cuenca", r"Pamplona|Cuenca"), ("Prepirineo (Aoiz, Lumbier, Sangüesa)", r"Prepirineo|Aoiz|Lumbier|Sangüesa"),
+          ("Tierra Estella", r"Estella"), ("Zona Media (Tafalla, Olite)", r"Zona Media|Tafalla|Olite"),
+          ("Ribera Alta (Peralta, Lodosa)", r"Ribera Alta|Peralta|Lodosa"), ("Ribera (Tudela, Bardenas)", r"Ribera(?! Alta)|Tudela|Bardenas")]
+
+
+def descolocadas(texto, datos):
+    """Frases con una cifra que no es de la comarca que nombran. Las frases de avisos y las del pueblo más frío o más
+    cálido no se miran aquí (ya se comprueba que sus cifras están en los datos)."""
+    Z = {z["comarca"]: z for z in datos["comarcas"]}
+    extremos = [datos["mas_frio"]["pueblo"], datos["mas_calido"]["pueblo"]]
+    mal = []
+    for f in re.split(r"(?<=[.!?;])\s+", texto):
+        if re.search(r"\baviso", f, re.I) or any(e in f for e in extremos):
+            continue
+        C = [Z[n] for n, rx in CLAVES if n in Z and re.search(rx, f)]
+        if not C:
+            continue
+        suyos = {round(float(v), 1) for z in C for v in z.values() if isinstance(v, (int, float))}
+        ns = numeros(f)
+        if any(round(n, 1) not in suyos for n in ns):
+            mal.append(f.strip()); continue
+        # «9 grados en la Ribera Alta y la Zona Media»: tiene que valer para TODAS las que nombra
+        g = [float(n) for m in re.finditer(r"(\d+)(?:\s*(?:a|y|o|e)\s*(\d+))?\s*(?:grados|°|º)", f) for n in m.groups() if n]
+        if g and len(C) > 1 and any(not any(min(g) <= z[k] <= max(g) for k in ("minima", "maxima")) for z in C):
+            mal.append(f.strip())
+    return mal
+
+
+def fallos(R, datos):
+    t, x = R.get("titulo") or "", R.get("texto") or ""
+    return raros(t + "\n" + x, datos) + ["«%s»" % f for f in descolocadas(x, datos)]
 
 
 def main():
@@ -172,13 +214,13 @@ def main():
     msg = "DATOS (JSON):\n" + json.dumps(datos, ensure_ascii=False, indent=1)
     try:
         R = json_de(llamar(SIS, msg, 1600))
-        malos = raros(R.get("titulo", "") + "\n" + R.get("texto", ""), datos)
+        malos = fallos(R, datos)
         if malos:
-            R2 = json_de(llamar(SIS, msg + "\n\nTU VERSIÓN ANTERIOR LLEVABA CIFRAS QUE NO ESTÁN EN LOS DATOS: " + ", ".join(malos) +
+            R2 = json_de(llamar(SIS, msg + "\n\nTU VERSIÓN ANTERIOR LLEVABA CIFRAS QUE NO ESTÁN EN LOS DATOS O FRASES CON CIFRAS DE OTRA COMARCA: " + ", ".join(malos) +
                                 ". Escríbela otra vez usando SOLO cifras del JSON, tal cual.", 1600))
             if R2.get("titulo") and R2.get("texto"):
                 R = R2
-            malos = raros(R.get("titulo", "") + "\n" + R.get("texto", ""), datos)
+            malos = fallos(R, datos)
     except IAError as e:
         avisar_error(e); return
     t, x = (R.get("titulo") or "").strip()[:120], (R.get("texto") or "").strip()[:4500]
@@ -198,7 +240,7 @@ def main():
                                              "pueblo": "Navarra", "cat": "El tiempo", "fuentes": [dict(f, t="Previsión") for f in fu],
                                              "leidas": [], "datos": [], "copias": [], "auto_v": 2,
                                              "auto_motivo": "el tiempo de hoy: alguna cifra no cuadra",
-                                             "dudas": ["❌ Cifras que NO están en los datos: " + ", ".join(malos)]})
+                                             "dudas": ["❌ Cifras que NO cuadran con los datos o están en otra comarca: " + ", ".join(malos)]})
         os.makedirs(os.path.dirname(BORR) or ".", exist_ok=True)
         json.dump(B, open(BORR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         avisar("🌦️ IA: el tiempo de hoy no se ha publicado", "Alguna cifra no cuadraba con la previsión. Está en Noticias → Borradores de la IA.")

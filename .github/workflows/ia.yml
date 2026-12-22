@@ -68,7 +68,7 @@ jobs:
           fi
           python3 tools/ia_hoy.py
       - name: El tiempo hoy en Navarra, comarca a comarca (21 dic. 2026)
-        if: github.event.schedule == '40 3 * * *' || github.event.schedule == '40 4 * * *' || github.event.inputs.tarea == 'tiempo' || github.event.inputs.tarea == 'las-dos'
+        if: github.event.schedule == '40 3 * * *' || github.event.schedule == '40 4 * * *' || github.event.inputs.tarea == 'hoy' || github.event.inputs.tarea == 'tiempo' || github.event.inputs.tarea == 'las-dos'
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
