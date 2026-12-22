@@ -1,6 +1,27 @@
 {
-"t": "2026-12-22T08:20Z",
+"t": "2026-12-22T08:50Z",
 "items": [
+{
+"t": "El programa solidario de la cadena de televisión 3Cat, La Mataró, elige un proyecto del Cima Universidad de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/programa-solidario-cadena-television-3cat-mataro-elige-proyecto-cima-universidad-navarra-846793-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T08:39Z",
+"c": "Navarra"
+},
+{
+"t": "Cortada al tráfico por nieve la NA-137 Burgui-Isaba-Francia desde la Venta de Juan Pito",
+"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/22/cortada-trafico-nieve-na-137-burgui-isaba-francia-venta-juan-pito-846790-26.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T08:25Z",
+"c": "El tiempo"
+},
+{
+"t": "Navarra aprueba nuevos incentivos fiscales para facilitar el acceso a la vivienda en 2027",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/22/navarra-aprueba-nuevos-incentivos-fiscales-facilitar-acceso-vivienda-2027-846788-101.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T08:19Z",
+"c": "Economía"
+},
 {
 "t": "Gonzalo Oliver, director general mancomunado de Grupo Enhol, se incorpora al Consejo de APD Navarra-La Rioja",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/22/gonzalo-oliver-director-general-mancomunado-grupo-enhol-incorpora-consejo-apd-navarra-rioja-846787-84.html",
@@ -107,13 +128,6 @@
 "c": "Navarra"
 },
 {
-"t": "Arambarri, objetivo de Osasuna, habla de su futuro: \"Me voy de vacaciones y después veremos qué sucede\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/22/arambarri-objetivo-osasuna-habla-futuro-me-vacaciones-veremos-sucede-846766-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Anai Morales, 'fichaje' que se suma ya al grupo en Tajonar: \"Estamos ilusionados\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/22/anai-morales-fichaje-suma-grupo-tajonar-ilusionados-846763-32.html",
 "f": "Diario de Navarra",
@@ -195,6 +209,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/21/rescate-nocturno-esquis-ocupantes-coche-trato-cruzar-puerto-cerrado-belagua-plena-nevada-846757-26.html",
 "f": "Diario de Navarra",
 "d": "2026-12-21T20:53Z",
+"c": "Sucesos"
+},
+{
+"t": "El joven agresor del expresidente de la Generalitat Valenciana Carlos Mazón en una calle de Alicante se entrega a la Policía",
+"u": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/joven-agresor-expresidente-generalitat-valenciana-carlos-mazon-calle-alicante-entrega-policia-20261221_3498195.html",
+"f": "COPE",
+"d": "2026-12-21T20:43Z",
 "c": "Sucesos"
 },
 {
@@ -534,13 +555,6 @@
 "c": "Navarra"
 },
 {
-"t": "¿Adiós a las lentejuelas esta Navidad?",
-"u": "https://www.diariodenavarra.es/noticias/vivir/moda/2026/12/21/adios-lentejuelas-navidad-846656-116.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T08:27Z",
-"c": "Navarra"
-},
-{
 "t": "Cuatro personas trasladadas tras sufrir una intoxicación por monóxido de carbono en Tafalla",
 "u": "https://www.europapress.es/navarra/noticia-cuatro-personas-trasladadas-sufrir-intoxicacion-monoxido-carbono-tafalla-20261221091002.html",
 "f": "Europa Press",
@@ -630,13 +644,6 @@
 "f": "Cadena SER",
 "d": "2026-12-20T12:01Z",
 "c": "Economía"
-},
-{
-"t": "Fotos del incendio en el que ha fallecido una mujer en Pamplona",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/20/fotos-incendio-fallecido-mujer-pamplona.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T09:59Z",
-"c": "Sucesos"
 }
 ]
 }
