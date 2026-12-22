@@ -116,17 +116,24 @@ function peludos(){const S=$('t-mascotas'),maT=$('maT');if(!S||!maT||S.dataset.a
   const elige=k=>{const b=maT.querySelectorAll('button')[+k];if(b)b.click();};
   oc(maT,true);
   const f=rayas(S,'Peludos',I,actual,elige);
-  // la lista de cada apartado sale cerrada («Ver los 33 sitios ▾»); con «Cerca de mí», abierta
+  // la lista de cada apartado sale cerrada («Ver los 33 sitios ▾»)
+  // 22 dic. 2026 (Sonia): abierta, el mismo botón la vuelve a plegar (arriba y al final de la lista). En «Zonas para perros» va debajo del mapa y «Cerca de mí» no la abre
   const L=$('maL');let abierto=false;
-  const plegar=()=>{if(!L)return;const F=[...L.querySelectorAll(':scope>.st')];let b=L.querySelector(':scope>.apVer');
-    if(F.length<=12||abierto){F.forEach(x=>{if(x.style.getPropertyPriority('display')==='important')x.style.removeProperty('display');});if(b)b.remove();return;}
-    F.forEach(x=>x.style.setProperty('display','none','important'));
-    if(!b){b=document.createElement('div');b.className='row apVer';b.innerHTML='<button class="btn" type="button" style="flex:1;padding:12px"></button>';L.appendChild(b);b.onclick=()=>{abierto=true;plegar();};}
-    const t=`📋 Ver los ${F.length} sitios ▾`;if(b.firstChild.textContent!==t)b.firstChild.textContent=t;};
+  const boton=(cl,ab)=>{const b=document.createElement('div');b.className='row '+cl;b.innerHTML='<button class="btn" type="button" style="flex:1;padding:12px"></button>';
+    b.onclick=()=>{abierto=ab===undefined?!abierto:ab;plegar();if(!abierto){const y=L.getBoundingClientRect().top;if(y<100)window.scrollTo({top:Math.max(0,y+window.scrollY-130)});}};return b;};
+  const pon=(b,t,ab)=>{const x=b.firstChild;if(x.textContent!==t)x.textContent=t;x.setAttribute('aria-expanded',ab);};
+  const plegar=()=>{if(!L)return;const F=[...L.querySelectorAll(':scope>.st')];let b=L.querySelector(':scope>.apVer'),z=L.querySelector(':scope>.apFin');
+    const corta=F.length<=12,ver=corta||abierto;
+    F.forEach(x=>{if(!ver)x.style.setProperty('display','none','important');else if(x.style.getPropertyPriority('display')==='important')x.style.removeProperty('display');});
+    if(corta){if(b)b.remove();if(z)z.remove();return;}
+    if(!b){b=boton('apVer');F[0].before(b);}
+    pon(b,abierto?`📋 Plegar los ${F.length} sitios ▴`:`📋 Ver los ${F.length} sitios ▾`,abierto);
+    if(abierto&&!z){z=boton('apFin',false);L.appendChild(z);}else if(!abierto&&z){z.remove();z=null;}
+    if(z)pon(z,'Plegar la lista ▴',true);};
   if(L){new MutationObserver(plegar).observe(L,{childList:true});plegar();}
   // 20 dic. 2026: solo se vuelve a plegar al cambiar de apartado (antes, cualquier cambio de clase en los botones la plegaba y «Ver los sitios» no llegaba a abrirse)
   let ult=actual();new MutationObserver(()=>{const a=actual();if(a===ult)return;ult=a;abierto=false;plegar();}).observe(maT,{subtree:true,attributes:true,attributeFilter:['class']});
-  const mb=$('maBus');if(mb)mb.addEventListener('click',e=>{if(e.target.closest('button')){abierto=true;setTimeout(plegar,50);}});new MutationObserver(()=>{oc(maT,true);f._pinta();}).observe(maT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});}
+  const mb=$('maBus');if(mb)mb.addEventListener('click',e=>{if(e.target.closest('button')){const m=$('maMapC');abierto=!(m&&m.style.display!=='none');setTimeout(plegar,50);}});new MutationObserver(()=>{oc(maT,true);f._pinta();}).observe(maT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});}
 
 /* ---------- 📸 Radares (9 dic. 2026, Pedro): en el desplegable ☰ de arriba (Incidencias · Radares · Cámaras…) ----------
    No es otra pantalla: es la de incidencias, con el mismo mapa, enseñando la lista de radares (y los radares encendidos

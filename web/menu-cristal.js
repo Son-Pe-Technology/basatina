@@ -26,16 +26,16 @@ const GRUPOS=[
  /* 20 dic. 2026 (Sonia): cada panel lleva UNA sola foto, ya grande y guardada en el móvil (foto-panel-*.webp); antes salía primero la pequeña y luego otra.
     5.º y 6.º dato: foto del panel y su autor (si no están, la 2.ª y el 3.º). La 2.ª sigue siendo la de las secciones sin foto propia (mcFotoDe). */
  ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
- ['Localidades','foto-panel-localidades.webp','Sonia U.P.',['pueblos','comarcas']],
+ ['Localidades','foto-panel-localidades.webp','Sonia',['pueblos','comarcas']],
  ['Naturaleza','foto-panel-naturaleza2.webp','Pedrito',['biodiversidad','ident','enp','medic','setas']],   // 20 dic. 2026 (Sonia): la ardilla (foto-ppal-naturaleza.jpg de Drive)
- ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
- ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
+ ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
+ ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','desa','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
- ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
+ ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
  ['Para los peques','foto-cab2-peques2.webp','Pedrito',SOLO+'peques'],
- ['Historia','foto-panel-historia.webp','Sonia U.P.',['reyno','voces','antes']],
+ ['Historia','foto-panel-historia.webp','Sonia',['reyno','voces','antes']],
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp','Sonia',['comunidad','fotos','juegos','buzon','refranes','enviar'],'foto-panel-cuadrilla.webp','Miren I.G.']];
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
@@ -48,7 +48,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  monte:['A pie'],camino:['Camino de Santiago'],pedalea:['En bici'],moto:['En moto'],picnic:['De picnic'],furgo:['En furgo'],
  gps:['GPS','La carretera más rápida'],incid:['Carreteras','Incidencias, obras y cortes'],radares:['Radares','Fijos y de tramo'],camaras:['Cámaras','En directo'],
  vias3:['Tiempo en carretera'],gas:['Gasolineras','Precios de hoy'],transp:['Recarga eléctrica'],bus:['Transporte público','Villavesas, autobuses y tren'],
- comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Supermercados y mercadillos'],temporada:['Productos de temporada'],
+ comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Mercados y supermercados'],temporada:['Productos de temporada'],
  farmacia:['Farmacias'],desa:['Puntos DESA','Desfibriladores cerca de ti'],centros:['Centros de salud'],salud:['Tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],
  empleo:['Empleo','Ofertas en Navarra'],voluntariado:['Voluntariado','Echa una mano'],mascotas:['Peludos','Veterinarios y sitios'],
  cultura:['Agenda cultural','Qué hacer estos días'],cines:['Cine','La cartelera de hoy'],agteatro:['Teatro'],agconciertos:['Conciertos','Música y coros'],agexpo:['Exposiciones y charlas'],agtalleres:['Talleres'],agdanza:['Danzas'],

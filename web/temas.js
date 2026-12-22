@@ -278,8 +278,8 @@ const MA_DATOS={'Clínica veterinaria Aoiz':{d:'Calle Aoiz, 18, bajo (Segundo En
   w:'https://www.clinicaveterinariaaoiz.com',h:'Lunes a viernes 10:00–13:00 y 17:00–19:00 · Sábados 10:00–13:00',txt:'Clínica veterinaria de barrio, con trato cercano y profesional.'}};
 svSec('mascotas',`<div class="card"><b>🐾 Peludos en Navarra</b><div class="note">Veterinarios, zonas para soltar al perro, protectoras y tiendas, y consejos para el campo.</div>
  <div class="tmChips" id="maT"></div><div class="row" id="maBus"><input id="maQ" class="town" placeholder="🔎 Buscar por pueblo o nombre…" style="flex:1;min-width:0"><button class="btn" id="maCerca">📍 Cerca de mí</button></div></div>
- <div class="card" id="maL"><div class="note">Cargando…</div></div>
  <div class="card" id="maMapC" style="padding:6px;display:none"><div style="position:relative"><canvas id="mac" height="340"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="macIn">＋</button><button class="btn mtb" id="macOut">－</button></div></div><div class="note" style="margin:4px 4px 0">Toca un punto del mapa para ver qué zona es.</div></div>
+ <div class="card" id="maL"><div class="note">Cargando…</div></div>
  <div class="note" style="margin:0 6px 12px" id="maN">Puede faltar algún sitio o haber cambiado su horario: llama antes de ir.</div>`);
 nuevo('mascotas','Servicios','🐾 Peludos','pueblo','i-pata','g');
 function maRender(){$('maT').innerHTML=MA_T.map(([k,l])=>`<button class="${k===MAT?'on':''}" data-k="${k}">${l}</button>`).join('');
