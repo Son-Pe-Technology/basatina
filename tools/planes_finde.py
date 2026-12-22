@@ -9,6 +9,8 @@ Lo lanza ia.yml en cada pasada (cada 2 horas):
     si alguien lo ha tocado, solo cambia la línea que empieza por «El tiempo para la calle:».
   · Publicada: sábado y domingo renueva esa misma línea, y ninguna otra cosa.
   · El lunes, si no se publicó, se descarta.
+Especiales (Olentzero, cabalgatas…): si un borrador lleva el campo «tiempo» = [[texto, día, hora inicial, hora final, latitud, longitud]…],
+esa misma línea se renueva en cada pasada, en Borradores y también ya publicada, hasta que pasa el último día.
   python3 tools/planes_finde.py --ver   lo enseña sin guardar nada (con --fecha AAAA-MM-DD se elige el día)"""
 import datetime, hashlib, json, os, re, sys, urllib.request
 from collections import Counter
@@ -51,6 +53,37 @@ def tiempo(dias, pt=(42.8125, -1.6458)):
         T = [H["temperature_2m"][i] for i in I]; v = lambda k: round(max(H[k][i] or 0 for i in I))
         P.append("%s, entre %d y %d °C, %d %% de probabilidad de lluvia y viento de hasta %d km/h" % (("el sábado" if d.weekday() == 5 else "el domingo"), round(min(T)), round(max(T)), v("precipitation_probability"), v("wind_speed_10m")))
     return LINEA + " " + "; ".join(P) + " (previsión para Pamplona, de 11:00 a 20:00)."
+
+def tiempo_actos(A):
+    """A = [[«el jueves en Pamplona», «2026-12-24», 18, 21, lat, lon], …]: el tiempo de cada acto a sus horas"""
+    P = []
+    for txt, dia, h1, h2, la, lo in A:
+        u = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&hourly=temperature_2m,precipitation_probability,wind_speed_10m"
+             "&timezone=Europe%%2FMadrid&start_date=%s&end_date=%s" % (la, lo, dia, dia))
+        try:
+            H = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "BasatiNA"}), timeout=60).read())["hourly"]
+        except Exception as e:
+            print("Sin previsión:", type(e).__name__); return ""
+        I = [i for i, t in enumerate(H["time"]) if h1 <= int(t[11:13]) <= h2 and H["temperature_2m"][i] is not None]
+        if not I: return ""
+        T = [H["temperature_2m"][i] for i in I]; a, b = round(min(T)), round(max(T)); v = lambda k: round(max(H[k][i] or 0 for i in I))
+        P.append("%s, de %d:00 a %d:00, %s, %d %% de probabilidad de lluvia y viento de hasta %d km/h" % (txt, h1, h2, "%d °C" % a if a == b else "entre %d y %d °C" % (a, b), v("precipitation_probability"), v("wind_speed_10m")))
+    return LINEA + " " + "; ".join(P) + "." if P else ""
+
+def especiales(L, hoy):
+    """Renueva la línea del tiempo de los borradores especiales y de los ya publicados. Devuelve si han cambiado los borradores."""
+    cambio = False
+    for v in L:
+        if not v.get("tiempo") or v["estado"] not in ("borrador", "publicada") or max(a[1] for a in v["tiempo"]) < hoy.isoformat(): continue
+        tm = tiempo_actos(v["tiempo"])
+        if not tm: continue
+        if v["estado"] == "borrador":
+            if cambia_tiempo(v, tm): cambio = True; print("Tiempo renovado en el borrador:", v["titulo"])
+        else:
+            D = json.load(open(PUB, encoding="utf-8")); p = next((x for x in D["items"] if x["id"] == v["id"]), None)
+            if p and cambia_tiempo(p, tm):
+                json.dump(D, open(PUB, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("Tiempo renovado en la noticia:", v["titulo"])
+    return cambio
 
 def cartelera():
     try:
@@ -142,7 +175,8 @@ def main():
     if "--ver" in sys.argv:
         n = hacer(a.date()); print(json.dumps(n, ensure_ascii=False, indent=1) if n else "Sin actos"); print(n and n["texto"]); return
     wd, ahora = a.weekday(), datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-    B = json.load(open(BORR, encoding="utf-8")); L = B.setdefault("items", []); cambio = False
+    B = json.load(open(BORR, encoding="utf-8")); L = B.setdefault("items", [])
+    cambio = especiales(L, a.date())
     for x in L:   # el lunes ya no sirve
         if str(x.get("clave", "")).startswith("planes-") and x["estado"] == "borrador" and a.date() > datetime.date.fromisoformat(x["clave"][7:]) + datetime.timedelta(days=1):
             x["estado"] = "descartada"; cambio = True
