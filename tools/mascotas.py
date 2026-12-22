@@ -135,6 +135,9 @@ except Exception as e:   # si IDENA no contesta, se conservan las que ya teníam
     try:
         v = open("web/mascotas.js", encoding="utf-8").read(); ID = [x for x in json.loads(v[v.index("{"):v.rindex("}") + 1])["p"] if x.get("f") == "IDENA"]
     except Exception: ID = []
+# la misma zona dibujada dos veces en OpenStreetMap: una sola
+for i in range(len(L) - 1, -1, -1):
+    if L[i]["k"] == "park" and any(y["k"] == "park" and km(L[i]["pt"], y["pt"]) < .02 for y in L[:i]): del L[i]; cuenta["park"] -= 1
 n0 = cuenta["park"]
 for o in ID:
     x = cerca(o["pt"], 60)
