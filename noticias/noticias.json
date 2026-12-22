@@ -1,6 +1,20 @@
 {
-"t": "2026-12-22T11:20Z",
+"t": "2026-12-22T11:50Z",
 "items": [
+{
+"t": "Arrestan a un joven de 19 años en Rotxapea por agresión en el parque de la Runa",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/detenido-en-la-rotxapea-un-joven-de-19-anos-por-agredir-a-otro-por-la-espalda-en-el-parque-de-la-runa/",
+"f": "Pamplona Actual",
+"d": "2026-12-22T11:44Z",
+"c": "Navarra"
+},
+{
+"t": "El Gordo ignora Navarra y un quinto premio sorprende en la Milagrosa",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gordo-el-11076-pasa-de-largo-por-navarra-pero-un-quinto-premio-cae-en-la-milagrosa/",
+"f": "Pamplona Actual",
+"d": "2026-12-22T11:22Z",
+"c": "Navarra"
+},
 {
 "t": "La Clínica Universidad de Navarra fija con expertos 56 recomendaciones sobre la perforación del tabique nasal",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/clinica-universidad-navarra-fija-expertos-56-recomendaciones-sobre-perforacion-tabique-nasal-846833-15.html",
@@ -373,13 +387,6 @@
 "c": "Navarra"
 },
 {
-"t": "El Ayuntamiento reconoce que hay 111 personas sin hogar en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/ayuntamiento-reconoce-hay-111-personas-hogar-pamplona-846743-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "9 carriles bus-taxi y 19 accesos preferentes para las villavesas",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/9-carriles-bus-taxi-19-accesos-preferentes-villavesas-846767-16.html",
 "f": "Diario de Navarra",
@@ -527,25 +534,18 @@
 "c": "Deportes"
 },
 {
-"t": "María Luisa Elío revive su exilio en un libro ilustrado para las nuevas generaciones",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-exilio-de-maria-luisa-elio-contado-a-las-nuevas-generaciones-en-un-libro-ilustrado/",
-"f": "Pamplona Actual",
-"d": "2026-12-21T18:17Z",
-"c": "Cultura"
-},
-{
-"t": "Navarra invierte 3,4 millones en formación laboral para personas vulnerables",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/navarra-destina-34-millones-a-formar-para-el-empleo-a-personas-vulnerables/",
-"f": "Pamplona Actual",
-"d": "2026-12-21T18:11Z",
-"c": "Economía"
-},
-{
 "t": "Las sorpresas de Amaia en su fin de gira en Barcelona: un vestido con su cara, una 'vallaflauta' e invitados especiales",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/sorpresas-amaia-gira-barcelona-vestido-cara-vallaflauta-e-invitados-especiales-846733-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-21T17:34Z",
 "c": "Navarra"
+},
+{
+"t": "El festival de música a 15 minutos de Navarra que comienza el año con los mejores artistas españoles",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/festival-musica-15-minutos-navarra-comienza-ano-mejores-artistas-espanoles-846723-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-21T16:30Z",
+"c": "Cultura"
 },
 {
 "t": "El Consorcio del PSIS de Etxabakoitz aprueba someter a exposición pública los proyectos de urbanización y reparcelación",
