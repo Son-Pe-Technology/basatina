@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "524c339a8e2e",
+   "pub": "2026-12-22T12:35Z",
+   "titulo": "Volotea abre ruta directa Pamplona-Málaga a partir de abril de 2027",
+   "texto": "La aerolínea Volotea ha anunciado una nueva conexión aérea entre Pamplona y Málaga que comenzará a funcionar el 1 de abril de 2027. Los viajes serán dos veces por semana: los lunes saldrán de Pamplona a las 11:10 llegando a Málaga a las 12:40, y los jueves partirán a las 20:50 con llegada a las 22:20. En total, la compañía ofrecerá casi 30.000 plazas repartidas entre 158 vuelos.\n\nMálaga se convierte en el segundo destino que Volotea opera desde el aeropuerto pamplonés, después de la ruta con Sevilla que inauguró en noviembre. Esta conexión supone el regreso de los vuelos directos entre ambas ciudades tras más de dos décadas sin servicio aéreo regular. Según Gabriel Schmilovich, director general de Estrategia de Volotea, la decisión responde a la identificación de oportunidades de crecimiento en Navarra y el potencial de conectar ciudades españolas que llevan años sin esta conexión directa.\n\nEl anuncio se produce apenas semanas después de que Volotea iniciase sus operaciones en Pamplona. La compañía ha expresado su intención de seguir ampliando su presencia en la región navarra con nuevas rutas que amplíen la oferta de conectividad desde el aeropuerto local.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/volotea-conectara-pamplona-y-malaga-con-dos-vuelos-directos-a-la-semana/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/anuncian-primeros-vuelos-pamplona-malaga-fechas-precios-846809-15.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/22/volotea-anuncia-vuelos-entre-pamplona-y-malaga-a-partir-de-esta-primavera-radio-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "tiempo-2026-12-22",
    "pub": "2026-12-22T05:08Z",
    "titulo": "El tiempo hoy en Navarra: lluvia generalizada y avisos en norte y Pirineo",
@@ -2349,25 +2372,7 @@
      "u": "https://navarracapital.es/del-piano-y-el-kung-fu-a-conquistar-mas-de-26-paises-con-tecnologia-navarra/"
     }
    ]
-  },
-  {
-   "id": "05263c644455",
-   "pub": "2026-12-05T08:20Z",
-   "titulo": "Ciclista atropellado en la PA-30 en Huarte trasladado al HUN",
-   "texto": "Un ciclista ha sido atropellado este viernes en la PA-30 a la altura de Huarte, en torno a las 15:16 horas. Según la Policía Foral, sufrió policontusiones y fue trasladado al Hospital Universitario de Navarra con pronóstico reservado. En el lugar intervinieron una ambulancia de soporte vital básico y agentes de la Policía Foral.",
-   "pueblo": "Huarte",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-huarte/un-ciclista-de-68-anos-evacuado-al-hun-tras-sufrir-un-atropello-en-la-pa-30-a-su-paso-por-huarte/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-herido-ciclista-68-anos-atropellado-huarte-20261204184315.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-21T15:05Z"
+ "t": "2026-12-22T12:35Z"
 }
