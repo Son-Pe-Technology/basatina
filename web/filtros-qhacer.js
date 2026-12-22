@@ -18,7 +18,8 @@
   background:#fff!important;border:1px solid #dfe6dc!important;color:#1d1d1d!important;box-shadow:none!important}
 #agCat>button.on,#dpDep>button.on{background:#3d7031!important;border-color:#3d7031!important;color:#fff!important}
 #dpComp{display:none!important}
-#dpLigaBox{margin-top:2px}`;
+#dpLigaBox{margin-top:2px}
+.ecSinLiga #dpLigaBox{display:none!important}`;
   document.head.appendChild(st);
 
   // quita iconos (svg) y emojis del principio del botón, dejando solo el nombre

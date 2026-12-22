@@ -156,6 +156,8 @@ function deporte(){const hm=window.bnHmFiltro;if(typeof hm!=='function')return;
   const d=$('dpDep'),g=$('dpGen'),c=$('dpComp'),gr=$('dpGrp');if(!d||!g||!c||d.dataset.bnHm)return;
   if(!d.querySelector('button'))return;   // aún sin pintar
   const box=document.createElement('div');box.className='ecDp';d.before(box);
+  /* 22 dic. 2026 (Pedro): fuera el chip pequeño «Liga» (filtros-qhacer.js): elegía lo mismo que «Categoría» */
+  const sd=$('t-deporte');if(sd)sd.classList.add('ecSinLiga');
   const f1=hm(d,'Deporte'),f2=hm(g,'Equipos'),f3=hm(c,'Categoría'),f4=gr?hm(gr,'Liga y grupo'):null;
   if(f1)f1.classList.add('ecDpDep');[f1,f2,f3,f4].forEach(f=>{if(f)box.appendChild(f);});if(f3)f3.classList.add('ecAncho');if(f4)f4.classList.add('ecAncho');
   /* el desplegable de grupo solo se ve cuando tiene algo que elegir */
