@@ -1,7 +1,9 @@
 name: Calendario deportivo
 on:
   schedule:
-    - cron: '0 6 * * 3'   # miércoles a las 07:00 (España)
+    # hora de invierno en España; a su hora exacta lo lanza el despertador del HP, esto es la reserva
+    - cron: '0 21 * * 0'   # domingos a las 22:00
+    - cron: '0 6 * * 1,3'  # lunes y miércoles a las 07:00
   workflow_dispatch:
 permissions:
   contents: write
