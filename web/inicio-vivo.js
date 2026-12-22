@@ -167,10 +167,9 @@ const fresca=d=>{const t=Date.parse(d);return t>0&&Date.now()-t<H24;};
    de los medios NO, porque su redacción no la controlamos. */
 const MAX_SUC=2,MAX_CAT=3;
 /* 22 dic. 2026 (Pedro): la noticia del tiempo de HOY no rota con las demás: va en su recuadro hasta medianoche.
-   La de ayer no se enseña (entre las 0:00 y las 5:40 no hay recuadro). */
+   La de «tarde y noche» se ve hasta las 6 de la mañana siguiente (tiVale, en ia-noticias.js). */
 const esTi=x=>/^tiempo-/.test((x&&x.id)||'');
-const hoyId=()=>{const d=new Date();return `tiempo-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
-function tiempoHoy(){const x=((D||{}).items||[]).find(y=>y&&y.id===hoyId()&&y.titulo);return x?(window.iaEU?window.iaEU(x):x):null;}
+function tiempoHoy(){const x=((D||{}).items||[]).find(y=>window.tiVale&&tiVale(y));return x?(window.iaEU?window.iaEU(x):x):null;}
 function tiempoHTML(x){if(!x)return '';const i=x.titulo.indexOf(': '),k=i>0&&i<45?x.titulo.slice(0,i):'El tiempo hoy',t=i>0&&i<45?x.titulo.slice(i+2):x.titulo;
   return `<article class="inTi" data-ti="${X(x.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.5 3.3 3.3 0 0 1 17.5 15z"/><path d="M8 18l-1 2.5M12.5 18l-1 2.5M17 18l-1 2.5"/></g></svg>
     <div class="tiK">${X(k)}</div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
@@ -211,7 +210,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy();
   if(!L.length&&!TI){el.style.display='none';return;}el.style.display='';
   const abreTi=()=>{const b=el.querySelector('.inTi');if(b)b.onclick=()=>abre(b.dataset.ti);};
   if(!L.length){el.dataset.sig='';el.innerHTML=tiempoHTML(TI);abreTi();return;}
-  LI=LI%L.length;const x=L[LI],sig=(TI?TI.id+TI.titulo+TI.texto.length+(TI.rev?'r':''):'')+'|'+L.map(y=>y.id).join('|');
+  LI=LI%L.length;const x=L[LI],sig=(TI?TI.id+(TI.pub||'')+TI.titulo+TI.texto.length+(TI.rev?'r':''):'')+'|'+L.map(y=>y.id).join('|');
   if(el.dataset.sig===sig&&el.querySelector('.inLs')&&el.querySelector('.inL')){
     // solo la grande: la lista no se toca
     el.querySelector('.inL').outerHTML=grande(x,L.length);
