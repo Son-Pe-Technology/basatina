@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ae29f0550119",
+   "pub": "2026-12-22T13:14Z",
+   "titulo": "El Olentzero modifica el servicio de autobuses urbanos en Pamplona este jueves",
+   "texto": "La celebración del Olentzero en Pamplona este jueves, 24 de diciembre, obligará a reorganizar el transporte urbano de la ciudad. Desde las 17:30 hasta las 21:00, aproximadamente, la kalejira afectará a la mayoría de líneas de villavesas, con cambios de trayectos y frecuencias que se extenderán por todo el centro de la capital.\n\nEl cierre de circulación entre plaza Príncipe de Viana y Merindades será el eje de los cambios. Las líneas L4, L5, L6, L9, L10, L11, L12, L17, L18 y L23 serán divididas en dos ramales, invirtiendo su dirección en ambas plazas. Las líneas L1, L2 y L8 terminarán en Príncipe de Viana sin alcanzar sus destinos habituales, mientras que L20 y L25 llegarán solo hasta Merindades. Las líneas L3 y L21 dejarán de prestar servicio circular, con nuevas cabeceras en la Cuesta de Labrit y avenida de San Ignacio. Las líneas L7, L14, L15, L16 y L19 no sufrirán afectaciones.\n\nLas paradas en las zonas cerradas al tráfico desaparecerán temporalmente, pero se habilitarán otras en los recorridos alternativos. Los usuarios encontrarán información en las paradas clausuradas y podrán consultar detalles en www.tuvillavesa.es o llamando al 948 42 32 42. Además, entre las 21:00 y la 01:00, no habrá servicio por la celebración de Nochebuena.\n\nLos Olentzeros de la Comarca también generarán retrasos y cambios puntuales en municipios como Noáin, Burlada, Barañáin y Ansoáin. Previamente, este martes se celebraron las kalejiras escolares, con recorridos de colegios como Hegoalde, Elorri, Escuelas de San Francisco e Ikastola Jaso por diferentes barrios de Pamplona. La Policía Municipal ha pedido a los conductores que circulen con precaución durante todos estos eventos.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-cabalgata-de-olentzero-modificara-el-recorrido-de-las-villavesas-este-jueves-en-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/llegada-olentzero-provocara-retenciones-modificaciones-todas-villavesas-pamplona-846802-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/los-olentzeros-de-los-colegios-toman-las-calles-de-pamplona/"
+    }
+   ]
+  },
+  {
    "id": "tiempo-2026-12-22",
    "pub": "2026-12-22T13:06Z",
    "titulo": "El tiempo esta tarde y noche: lluvia en el norte, nubosidad en la Ribera",
@@ -2362,24 +2384,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "f0ebc6668f6c",
-   "pub": "2026-12-05T16:06Z",
-   "titulo": "Policía Foral intensifica vigilancia en carreteras por el puente festivo",
-   "texto": "La Policía Foral ha puesto en marcha este fin de semana un operativo reforzado en todas las carreteras navarras para controlar los desplazamientos que genera el puente festivo. Según el cuerpo de seguridad, el dispositivo incluirá patrullas extra tanto en la salida como en el regreso de los viajeros, con especial atención a las principales infraestructuras viarias y a las carreteras que conducen a pueblos con eventos o celebraciones.\n\nEl Área de Tráfico y Seguridad Vial vigilará la AP-15, A-12, A-21, A-15 y N-121-A, además de las vías de menor categoría. Los agentes utilizarán radares —tanto móviles como fijos— para detectar infracciones de velocidad en cualquier momento, y realizarán controles de consumo de alcohol y drogas de manera aleatoria en toda la zona.\n\nLa Policía Foral aprovecha la ocasión para repasar las medidas de seguridad básicas. Recomienda revisar el estado de neumáticos, frenos, iluminación y niveles de fluidos antes de viajar, así como consultar el tráfico y la meteorología para elegir la mejor hora de salida. También insiste en mantener distancia suficiente entre vehículos, cumplir los límites permitidos y abrochar el cinturón en todo momento, especialmente en el caso de menores con sistemas de retención homologados.\n\nSobre el consumo de alcohol, el cuerpo recalca que la única cifra segura tras el volante es cero. Además, pide evitar distracciones con el teléfono móvil y hacer pausas de descanso cada dos horas o cada 200 kilómetros. La Policía Foral solicita la colaboración de todos los usuarios de la vía para que el puente transcurra sin incidentes.",
-   "pueblo": "Navarra",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-intensifica-los-controles-de-velocidad-alcohol-y-drogas-en-las-carreteras-navarras-durante-el-puente-de-la-constitucion-y-la-inmaculada/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-policia-foral-activa-dispositivo-especial-vigilancia-carretera-puente-festivo-20261205091558.html"
-    }
-   ]
   }
  ],
  "t": "2026-12-22T13:05Z"
