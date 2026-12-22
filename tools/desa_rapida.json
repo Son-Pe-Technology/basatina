@@ -4,5 +4,9 @@
  {"n": "Teléfono de la Esperanza", "m": "Pamplona", "d": "Calle de San Blas, 13", "h": "En horario de apertura", "pt": [42.83045, -1.64474]},
  {"n": "Orekan, Gestión Ambiental de Navarra", "m": "Pamplona", "d": "Calle Padre Adoáin, 219", "w": "En la entrada a las oficinas, al lado de la recepción", "pt": [42.83056, -1.63823]},
  {"n": "Piscinas municipales de Ansoáin", "m": "Ansoáin", "d": "Plaza Consistorial", "pt": [42.83508, -1.63993]},
- {"n": "Instalaciones deportivas Idaki", "m": "Ansoáin", "d": "Calle Mendikale, s/n", "w": "En el hall de acceso desde el campo de fútbol, a mano derecha, junto a las máquinas expendedoras", "pt": [42.83525, -1.63888]}
+ {"n": "Instalaciones deportivas Idaki", "m": "Ansoáin", "d": "Calle Mendikale, s/n", "w": "En el hall de acceso desde el campo de fútbol, a mano derecha, junto a las máquinas expendedoras", "pt": [42.83525, -1.63888]},
+ {"n": "Ciudad Deportiva Aranzadi", "m": "Pamplona", "d": "Calle Vuelta de Aranzadi, s/n", "h": "En horario de apertura", "pt": [42.82489, -1.64139]},
+ {"n": "Colegio Miravalles-El Redín", "m": "Pamplona", "d": "Calle El Vergel, 8", "w": "En la conserjería, planta baja del edificio anexo a la puerta principal", "pt": [42.82314, -1.64083]},
+ {"n": "Colegio de Educación Especial El Molino", "m": "Pamplona", "d": "Calle Vergel, 2", "w": "Dentro del edificio granate, en recepción, a mano derecha", "pt": [42.82229, -1.63898]},
+ {"n": "IES Padre Moret-Irubide", "m": "Pamplona", "d": "Calle Lumbier, 2", "pt": [42.82394, -1.63558]}
 ]

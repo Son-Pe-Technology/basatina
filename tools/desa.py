@@ -68,7 +68,7 @@ A1, A2, PN = "Según el Ayuntamiento de Pamplona (2023)", "Según el Ayuntamient
 OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1), ("Polideportivo Azpilagaña", "", 42.80141, -1.64789, A1),
     ("Polideportivo José María Iribarren", "Calle Ermitagaña", 42.81083, -1.67011, A1), ("Polideportivo y trinquete de Mendillorri", "Calle Concejo de Sarriguren", 42.80841, -1.61822, A1),
     ("Polideportivo Rochapea", "", 42.82751, -1.65515, A1), ("Campo de fútbol de Lezkairu", "", 42.8073, -1.62323, A1),
-    ("Frontón Labrit", "Calle Juan de Labrit", 42.81716, -1.63903, A1), ("Complejo Deportivo Aranzadi", "Calle Vuelta de Aranzadi", 42.82446, -1.64235, A1),
+    ("Frontón Labrit", "Calle Juan de Labrit", 42.81716, -1.63903, A1),
     ("Ciudad Deportiva San Jorge (Aquavox)", "Carretera Cementerio", 42.81663, -1.67714, A1), ("Centro de piragüismo Molino de Caparroso", "", 42.81777, -1.63658, A1),
     ("Policía Municipal de Pamplona", "Calle Monasterio de Irache", 42.81915, -1.65681, A1), ("Aquavox San Agustín", "Calle San Agustín", 42.81741, -1.64047, A2),
     ("Civivox Milagrosa", "", 42.80412, -1.63605, A2), ("Civivox San Jorge", "Calle Doctor Gortari, 2", 42.82229, -1.66831, A2),
