@@ -98,6 +98,10 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ia_euskera.py
+      - name: Planes para el fin de semana (22 dic. 2026; sin IA, siempre a Borradores)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 tools/planes_finde.py
       - name: Guardar los borradores (repositorio privado)
         run: |
           cd priv
