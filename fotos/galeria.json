@@ -73,10 +73,21 @@
    "d": "2026-12-19",
    "ok": "v1 · noviembre 2026",
    "ts": "2026-12-19T10:51:31.448Z"
+  },
+  {
+   "id": "ftfagmkqptvktbzxnpzr",
+   "url": "https://res.cloudinary.com/ylu8eqgl/image/upload/v1797931186/ftfagmkqptvktbzxnpzr.jpg",
+   "pub": "2026-12-22T09:20:26.881Z",
+   "lugar": "Mutilva",
+   "alias": "M.I.G",
+   "desc": "Amanece lluvioso",
+   "d": "2026-12-22",
+   "ok": "v1 · noviembre 2026",
+   "ts": "2026-12-22T09:19:44.702Z"
   }
  ],
  "descartadas": [
   "g2sxrvsgublbnnqfbmxp"
  ],
- "v": 1797677736678
+ "v": 1797931226881
 }
