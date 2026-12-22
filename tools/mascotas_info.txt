@@ -1,3 +1,4 @@
-Mascotas 2026-12-11
-{'vet': 32, 'tienda': 12, 'park': 66, 'prot': 6}
+Mascotas 2026-12-22
+{'vet': 32, 'tienda': 12, 'park': 98, 'prot': 6}
 Urgencias/24 h: 1
+Zonas para perros: OpenStreetMap 65 · IDENA +14 · Ayuntamiento de Pamplona +19 (aprox.)
