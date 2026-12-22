@@ -65,6 +65,9 @@ Ríos: `arga`, `irati`, `ega`, `aragon`, `ebro`, `bidasoa`.
      crecida ya ha pasado (pico hace 12 horas o más y los ríos ya bajan).
    - 💧 **Embalses de la semana**: los lunes desde las 8 (cuando ya hay una semana de datos).
 
+**Desde el 22 dic. 2026** sale una sola: el **balance del agua**, los lunes, miércoles y viernes a las 7:38 (embalses y ríos con
+su porcentaje, y litros por comarca desde el balance anterior). Para verlo sin guardar nada: `cronicas_datos.py --balance`.
+
 Luego GitHub (`tools/ia_cronicas.py`, cada 2 horas) recoge ese archivo, la IA escribe la noticia **solo con esas
 cifras**, se comprueba que no ha metido ninguna cifra que no esté en los datos y va a **Noticias → Borradores de la
 IA** para revisarla. Nunca se publica sola.
