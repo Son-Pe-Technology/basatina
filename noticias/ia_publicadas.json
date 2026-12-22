@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "56278332e7b3",
+   "pub": "2026-12-22T13:15Z",
+   "titulo": "Dos atropellos en Pamplona dejan a dos mujeres hospitalizadas",
+   "texto": "Pamplona ha registrado dos accidentes de tráfico en menos de veinte minutos este martes por la mañana que han dejado a dos mujeres ingresadas en el Hospital Universitario de Navarra. El primero ocurrió a las 09:55 en la calle Arrieta, donde un vehículo atropelló a una mujer que sufrió múltiples contusiones. Poco después, alrededor de las 10:15, una motocicleta impactó contra otra mujer en la calle Serafín Olave, causándole un traumatismo en la zona de la cadera.\n\nEn ambos casos, la Policía Municipal acudió al lugar de los hechos. La primera víctima fue atendida por una ambulancia de soporte vital avanzado, mientras que en el segundo caso se movilizó un equipo de soporte vital básico. Las dos fueron trasladadas al hospital con pronóstico reservado.\n\nLos accidentes ponen de relieve los riesgos en las vías de Pamplona, donde los atropellos afectan a peatones de muy diferentes edades. Las autoridades no han ofrecido información sobre las circunstancias exactas de ambos sucesos ni sobre las causas que los provocaron.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/dos-heridas-28-84-anos-sendos-atropellos-pamplona-846830-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-iturrama/herida-una-mujer-de-84-anos-tras-ser-atropellada-por-una-moto-en-iturrama/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ensanches/una-mujer-de-28-anos-herida-tras-ser-atropellada-en-la-calle-arrieta-de-pamplona/"
+    }
+   ]
+  },
+  {
    "id": "ae29f0550119",
    "pub": "2026-12-22T13:14Z",
    "titulo": "El Olentzero modifica el servicio de autobuses urbanos en Pamplona este jueves",
@@ -2362,25 +2384,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/atendidas-personas-inhalacion-humo-incendio-vivienda-pamplona-844901-16.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "ad24ca324dca",
-   "pub": "2026-12-05T23:57Z",
-   "titulo": "Destrozados adornos navideños en el Paseo Anelier de Pamplona",
-   "texto": "Una figura decorativa dorada con forma de regalo fue vandalizada en la madrugada entre el jueves y el viernes en el Paseo Anelier de la Rotxapea, en Pamplona. Los equipos de limpieza retiraron los restos el sábado por la mañana, cuando ya no quedaba nada del elemento.\n\nMikel Armendariz, concejal de Comercio y Turismo del Ayuntamiento de Pamplona, condenó el acto en un mensaje publicado el sábado. «Me indigna y genera rabia» lo sucedido, señaló el edil de Geroa Bai, quien enfatizó que esa decoración representa «esfuerzo e ilusión» de quienes buscan potenciar la actividad comercial y animar la vida en la zona. Armendariz fue rotundo: «No vamos a normalizar estos comportamientos».\n\nEl concejal amplió su postura con un mensaje en euskera en el que expresó la firme condena municipal al vandalismo e hizo un llamamiento a que cuidar el barrio sea responsabilidad de todos.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/destrozo-decoracion-navidena-pamplona-844877-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-rotxapea/destrozan-un-arco-de-decoracion-navidena-en-el-paseo-anelier-de-la-rochapea/"
     }
    ],
    "auto": true
