@@ -1,6 +1,6 @@
 """⚽🌧️ El tiempo durante los partidos de fútbol (22 dic. 2026, idea de Pedro)
 
-Para Tercera Federación (masculina y femenina) y Regional Preferente. Lo lanza el robot de la lluvia (lluvia.yml) cada
+Para Tercera Federación, Primera Autonómica (masculinas y femeninas) y Regional Preferente. Solo fútbol. Lo lanza el robot de la lluvia (lluvia.yml) cada
 hora y solo hace algo si hay partidos con HORA y CAMPO en los próximos 3 días. La previsión se renueva cada 3 horas.
 Cómo se rellena: el viernes BasatiNA avisa a los administradores de que faltan los horarios (admin_pendientes.py), Pedro
 los pasa y se apuntan en deporte/partidos.json: «f», «h» y «lugar», que tiene que acabar en el pueblo («Merkatondoa, Estella-Lizarra»).
@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lluvia_pueblos import baja, pueblos, PUB
 
-LIGAS = ("Tercera Federación", "Tercera Federación femenina", "Regional Preferente")
+LIGAS = ("Tercera Federación", "Tercera Federación femenina", "Primera Autonómica", "Primera Autonómica Femenina", "Regional Preferente")
 RAIZ = "https://raw.githubusercontent.com/Son-Pe-Technology/basatina/"
 MADRID = ZoneInfo("Europe/Madrid")
 llano = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn").strip()
@@ -41,7 +41,7 @@ def main():
     P = json.loads(baja(os.environ.get("PARTIDOS_URL", RAIZ + "main/deporte/partidos.json")))["partidos"]
     S, L, sin = sitios(), [], []
     for x in P:
-        if x.get("comp") not in LIGAS or not x.get("h") or x.get("res"): continue
+        if x.get("dep") != "futbol" or x.get("comp") not in LIGAS or not x.get("h") or x.get("res"): continue
         ini = datetime.datetime.fromisoformat(x["f"] + "T" + x["h"])
         if not ahora - datetime.timedelta(hours=2) < ini < ahora + datetime.timedelta(days=3): continue
         pt = S.get(llano((x.get("lugar") or "").split(",")[-1]))
