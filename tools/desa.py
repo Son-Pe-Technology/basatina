@@ -58,6 +58,7 @@ def osm():
         INFO.append("OSM (%s): %d" % (s, len(out))); return out
     INFO.append("OSM: ningún servidor respondió"); return []
 
+# tools/desa_rapida.json: desfibriladores vistos en la app RÁPIDA del Gobierno de Navarra (sin teléfonos).
 # Oficiales que no están en IDENA ni en OpenStreetMap (22 dic. 2026, los buscó Sonia). Solo los que se han podido situar bien:
 #   · Ayuntamiento de Pamplona: https://www.pamplona.es/en/node/58934 (1 feb. 2023) y /53171 (31 dic. 2021)
 #   · Policía Nacional: convenio publicado en el BOE (BOE-A-2025-3854), ya instalados según la prensa (ene. 2026)
@@ -67,7 +68,7 @@ A1, A2, PN = "Según el Ayuntamiento de Pamplona (2023)", "Según el Ayuntamient
 OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1), ("Polideportivo Azpilagaña", "", 42.80141, -1.64789, A1),
     ("Polideportivo José María Iribarren", "Calle Ermitagaña", 42.81083, -1.67011, A1), ("Polideportivo y trinquete de Mendillorri", "Calle Concejo de Sarriguren", 42.80841, -1.61822, A1),
     ("Polideportivo Rochapea", "", 42.82751, -1.65515, A1), ("Campo de fútbol de Lezkairu", "", 42.8073, -1.62323, A1),
-    ("Frontón Labrit", "Calle Juan de Labrit", 42.81716, -1.63903, A1), ("Complejo Deportivo Aranzadi", "Calle Vuelta de Aranzadi", 42.82446, -1.64235, A1),
+    ("Frontón Labrit", "Calle Juan de Labrit", 42.81716, -1.63903, A1),
     ("Ciudad Deportiva San Jorge (Aquavox)", "Carretera Cementerio", 42.81663, -1.67714, A1), ("Centro de piragüismo Molino de Caparroso", "", 42.81777, -1.63658, A1),
     ("Policía Municipal de Pamplona", "Calle Monasterio de Irache", 42.81915, -1.65681, A1), ("Aquavox San Agustín", "Calle San Agustín", 42.81741, -1.64047, A2),
     ("Civivox Milagrosa", "", 42.80412, -1.63605, A2), ("Civivox San Jorge", "Calle Doctor Gortari, 2", 42.82229, -1.66831, A2),
@@ -91,6 +92,12 @@ def main():
     for o in B:
         if any(km(o["pt"], x["pt"]) < 0.04 for x in A): continue   # ya lo tiene IDENA
         L.append(o)
+    # los que Sonia va pasando de la app RÁPIDA (Gobierno de Navarra), con su posición exacta: tools/desa_rapida.json
+    n0 = len(L)
+    for r in json.load(open("tools/desa_rapida.json", encoding="utf-8")):
+        if any(km(r["pt"], x["pt"]) < 0.04 for x in L[:n0]): continue
+        L.append({**r, "dentro": True, "f": "RAPIDA"})
+    INFO.append("De la app RÁPIDA: %d" % (len(L) - n0))
     n = len(L)
     for nom, d, la, lo, w in OFICIALES:
         if any(km([la, lo], x["pt"]) < 0.04 for x in L[:n]): continue   # ya está en IDENA o en OpenStreetMap

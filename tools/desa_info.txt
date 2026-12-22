@@ -1,4 +1,5 @@
-Generado 2026-12-22 · 119 puntos DESA
+Generado 2026-12-22 · 128 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
-Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 17
+De la app RÁPIDA: 10
+Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 16

@@ -82,7 +82,10 @@ PAMPLONA_OSM = [("Portal de Francia", 42.82122, -1.64279), ("Calle Tiburcio de R
     ("Calle Martínez de Ubago (Buztintxuri)", 42.83005, -1.66879), ("Avda. Navarra con Doctor Juaristi (San Jorge)", 42.81885, -1.66848),
     ("Calle Magdalena, parque Virgen del Camino (Txantrea)", 42.82594, -1.63406), ("Parque Pioneras (Lezkairu)", 42.80826, -1.63183),
     ("Parque Ilargi Enea (Milagrosa)", 42.80293, -1.64007), ("Campa Larraina, Cuesta de la Reina (San Juan)", 42.81719, -1.6557),
-    ("Vaguada de San Juan", 42.81328, -1.66792), ("Ronda de Azpilagaña", 42.79962, -1.64702)]
+    ("Vaguada de San Juan", 42.81328, -1.66792), ("Ronda de Azpilagaña", 42.79962, -1.64702),
+    # 22 dic. 2026: las localizó Sonia en el mapa
+    ("Corralillos del Gas, junto al río Arga (Rochapea)", 42.82002, -1.65059), ("Paseo Donantes de Sangre (Ezkaba)", 42.83589, -1.6334)]
+OTRAS_OSM = [("Calle Ezkaba, junto a Harrobi", 42.83224, -1.63594)]   # Ansoáin (también de Sonia)
 # 2) las que faltaban: posición aproximada
 PAMPLONA_AP = [("Parque de la Runa (Rochapea)", 42.82195, -1.64527), ("Calle Santa Engracia (Euntzetxiki)", 42.82751, -1.65671),
     ("Parque de Trinitarios, con circuito de agility", 42.82011, -1.65397), ("Calle Muelle (San Jorge)", 42.82317, -1.66912),
@@ -148,6 +151,9 @@ for n, la, lo in PAMPLONA_OSM:
     x = cerca([la, lo], 60)
     if x: bautiza(x, n); x["p"] = PAM
     else: L.append({"k": "park", "n": n, "p": PAM, "pt": [la, lo], "ap": 1}); cuenta["park"] += 1
+for n, la, lo in OTRAS_OSM:
+    x = cerca([la, lo], 60)
+    if x: bautiza(x, n)
 for n, la, lo in PAMPLONA_AP:
     x = cerca([la, lo], 80)   # si alguien la ha dibujado ya en OpenStreetMap, manda esa
     if x and not x.get("ap"): bautiza(x, n); x["p"] = PAM; continue
