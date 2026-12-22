@@ -65,7 +65,7 @@ function hm(src,tit,extra,fuera){if(!src||src.dataset.bnHm)return null;src.datas
     const s=B.map(b=>txt(b)+(b.classList.contains('on')?'*':'')).join('|');if(s===sig)return;sig=s;
     const i=B.findIndex(b=>b.classList.contains('on'));
     // 8 dic. 2026 (Pedro): sin las tres rayas y diciendo qué hay dentro: «Grupo · Aves, Anfibios, Arbustos y 10 más»
-    const T=typeof window.trT==='function'?trT(tit):tit,O=(B[0]&&/^(tod[oa]s?|cualquier)\b/i.test(txt(B[0]))?B.slice(1):B).map(txt);
+    const T0=typeof tit==='function'?tit():tit,T=typeof window.trT==='function'?trT(T0):T0,O=(B[0]&&/^(tod[oa]s?|cualquier)\b/i.test(txt(B[0]))?B.slice(1):B).map(txt);
     f.querySelector('.bnHmT small').textContent=O.length?`${T} · ${O.slice(0,3).join(', ')}${O.length>3?' y '+(O.length-3)+' más':''}`:T;
     f.querySelector('.bnHmT b').textContent=i>=0?txt(B[i]):(B[0]?txt(B[0]):'');
     f.classList.toggle('on',i>0);   // con un filtro puesto (no el «Todas»), el botón se marca en verde

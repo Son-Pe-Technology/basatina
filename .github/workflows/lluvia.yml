@@ -6,7 +6,7 @@ on:
     - cron: '12 * * * *'
   push:
     branches: [main]
-    paths: ['tools/lluvia_pueblos.py', '.github/workflows/lluvia.yml']
+    paths: ['tools/lluvia_pueblos.py', 'tools/deporte_tiempo.py', '.github/workflows/lluvia.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,6 +24,8 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Pedir la lluvia a Open-Meteo
         run: python3 tools/lluvia_pueblos.py
+      - name: El tiempo durante los partidos de fútbol
+        run: python3 tools/deporte_tiempo.py
       - name: Publicar en la rama «lluvia»
         run: |
           [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }

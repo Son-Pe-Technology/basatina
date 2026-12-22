@@ -1,18 +1,23 @@
-# Actualiza «Qué hacer → Deporte navarro» (deporte/partidos.json). Se ejecuta los miércoles.
+# Actualiza «Qué hacer → Deporte navarro» (deporte/partidos.json). Se ejecuta los domingos (22:00), lunes y miércoles (7:00).
 #  · Pelota: cartelera de la Federación Navarra de Pelota (fnpelota.com). Solo el Campeonato
 #    Navarro de Clubes (sénior) de División de Honor, 1ª y 2ª; fuera Juegos Deportivos (escolares).
 #  · Baloncesto: ligas sénior de la Federación Navarra de Baloncesto (2ª División, 1ª y 2ª Autonómica).
 #  · Baloncesto vasco-navarro: 1ª y 2ª División de la Federación Vasca, solo partidos con equipo navarro.
-#  · Balonmano: ligas sénior de la Federación Navarra de Balonmano (1ª Nacional fem., 2ª Nacional masc.).
+#  · Balonmano (lo lee el HP, raspberry/deporte): ligas sénior de la Federación Navarra de Balonmano (1ª Nacional fem., 2ª Nacional masc.).
 #  · Balonmano de cantera: juvenil, cadete, infantil y alevín (misma web), toda la temporada.
 #  · Metido a mano el 20 dic. 2026 (se mantiene): atletismo (ids «atl»), Osasuna en LaLiga («osa»)
 #    y Anaitasuna en División de Honor Plata («ana»).
 #  · Metido a mano el 21 dic. 2026 (se mantiene): fútbol y fútbol sala de la Federación Navarra de Fútbol
 #    («fnf», con categoría y grupo), ciclismo («cic») e hípica («hip»).
+#  · Metido a mano el 22 dic. 2026 desde los archivos de las federaciones (se mantiene): voleibol («vol»), natación,
+#    natación artística y máster («nat»), triatlón («tri»), tenis («ten»), tiro («tir»), judo («jud»), pádel («pad») y
+#    pelota de enero a marzo («pem»: cada fecha se quita en cuanto el robot trae la cartelera de ese día).
+#  Campos opcionales: «ff» = último día (torneos de varios días) y «prov» = 1 si la fecha es provisional.
+#  · Voleibol, ajedrez, judo y las agendas de otras federaciones se leen solos: tools/deporte_feds.py (22 dic. 2026).
 #  · El resto (lo metido a mano) se mantiene. Se guardan los partidos de los últimos 7 días (resultados).
 #  · Si una fuente falla, se conservan sus partidos de la vez anterior.
 #  Campo «o» = orden de la liga dentro de su deporte (1 = la más alta).
-import html, json, re, urllib.request, urllib.parse, datetime, os, base64, sys
+import hashlib, html, json, re, urllib.request, urllib.parse, datetime, os, base64, sys
 
 PATH = "deporte/partidos.json"
 UA = {"User-Agent": "Mozilla/5.0 (BasatiNA)"}
@@ -70,6 +75,9 @@ def comp_pelota(txt):
     esp = esp.replace("MASCULINA", "masc.").replace("FEMENINA", "fem.").replace("FEMENINO", "fem.")
     esp = esp[:1].upper() + esp[1:].lower() if esp else "Pelota"
     esp = esp.replace("Pcorta", "Pala corta").replace("Pgoma", "Paleta goma")
+    for a, b in (("Paleta goma f36m copa - paleta goma masc. parejas", "Paleta goma masc. parejas (Copa)"), ("Paleta cuero copa - paleta cuero parejas", "Paleta cuero parejas (Copa)"),
+                 ("f30m", "frontón 30 m"), ("trinkete", "trinquete")):
+        esp = esp.replace(a, b)
     nom = esp + (" · " + liga if liga else "") + (" · " + fase if fase else "")
     return nom, o
 
@@ -92,10 +100,13 @@ def traer_pelota():
             except ValueError: pass
         fe = min(cand, key=lambda x: abs((x - HOY).days))
         m, d = "%02d" % fe.month, "%02d" % fe.day
-        out.append({"id": "pel" + cells[0].replace("/", "") + cells[1].replace(":", "") + cells[2],
+        hm = re.match(r"\d{2}:\d{2}", cells[1])   # sin hora la web pone «- !Horario provisional»
+        ident = cells[1][:5].replace(":", "") + cells[2] if hm else hashlib.md5("|".join(cells[4:7]).encode()).hexdigest()[:8]
+        out.append({"id": "pel" + cells[0].replace("/", "") + ident,
                     "dep": "pelota", "comp": c[0], "o": c[1],
                     "loc": cells[4], "vis": cells[5], "f": "%s-%s-%s" % (a, m, d),
-                    "h": cells[1], "lugar": cells[3], "url": URL_PEL, "res": ""})
+                    "h": hm.group(0) if hm else "", "lugar": "" if cells[3] in ("", "-") else cells[3], "url": URL_PEL, "res": "",
+                    **({"prov": 1} if "provisional" in cells[1] else {})})
     return out
 
 # ---------------- BALONCESTO (Federación Navarra) ----------------
@@ -184,108 +195,37 @@ def traer_baloncesto_pv():
                                 "f": f, "h": "" if h == "00:00" else h, "lugar": lugar, "url": URL_ESF, "res": res})
     return out
 
-# ---------------- BALONMANO (Federación Navarra, iSquad) ----------------
-BASE_BM = "https://resultadosbalonmano.isquad.es/"
-def traer_balonmano():
-    pag = get(BASE_BM + "maqueta/")
-    tok = re.search(r'name="client-token" content="([^"]+)"', pag).group(1)
-    def api(**p):
-        return json.loads(get(BASE_BM + "maqueta/json/beta.php", data=urllib.parse.urlencode(p).encode(),
-                              headers={"Content-Type": "application/x-www-form-urlencoded",
-                                       "Referer": BASE_BM + "maqueta/", "X-Client-Token": tok}))
-    sel = api(tipo="selectores", t=31, am=0, s=1, se=0)
-    out = []
-    for cat in sel.get("categorias", []):
-        if "CAMPEONATO TERRITORIAL" not in cat["nombre"].upper():
-            continue
-        comps = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"]).get("competiciones", [])
-        for co in comps:
-            n = co["nombre"].upper()
-            if "LIGA" not in n or any(c in n.replace("Í", "I") for c in ("JUVENIL", "CADETE", "INFANTIL", "ALEVIN")):  # cantera: aparte
-                continue
-            if "1ª" in n and "FEMEN" in n:
-                comp, o = "1ª Nacional femenina (fase navarra)", 5
-            elif "2ª" in n and "MASC" in n:
-                comp, o = "2ª Nacional masculina (fase navarra)", 6
-            else:
-                comp, o = nombre(co["nombre"]), 8
-            tors = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"], comp=co["id"]).get("torneos", [])
-            for t in tors:
-                d = api(tipo="torneo", id=t["id"])
-                for m in d.get("partidos", []):
-                    f, h = (m.get("fecha") or " ").split(" ")[0], (m.get("fecha") or "  ").split(" ")[1][:5]
-                    if not (desde <= f <= hasta) or not m["l"].get("n") or not m["v"].get("n"):
-                        continue
-                    res = "%s-%s" % (m["gl"], m["gv"]) if f < hoy and m.get("gl") is not None and m.get("gv") is not None else ""
-                    out.append({"id": "bm" + str(m["id"]), "dep": "balonm", "comp": comp, "o": o,
-                                "loc": nombre(m["l"]["n"]), "vis": nombre(m["v"]["n"]), "f": f,
-                                "h": "" if (h == "00:00" or not m.get("confirmada")) else h,
-                                "lugar": nombre(m.get("campo") or ""),
-                                "url": BASE_BM + "competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=%s&id_categoria=%s&id_competicion=%s" % (t["id"], cat["id"], co["id"]),
-                                "res": res})
-    return out
-
-# ---------------- BALONMANO de cantera (juvenil, cadete, infantil y alevín) ----------------
-# 20 dic. 2026: misma web que el balonmano sénior. Toda la temporada que queda (no solo 75 días), porque
-# al principio se metió a mano desde los calendarios de la federación (ids «can…»). Si no trae nada,
-# se conservan los de antes.
-# 21 dic. 2026 (Pedro): por debajo de Infantil no (fuera alevín y benjamín)
-CANTERA = (("JUVENIL", "Juvenil", 9), ("CADETE", "Cadete", 10), ("INFANTIL", "Infantil", 11))
-def traer_cantera():
-    pag = get(BASE_BM + "maqueta/")
-    tok = re.search(r'name="client-token" content="([^"]+)"', pag).group(1)
-    def api(**p):
-        return json.loads(get(BASE_BM + "maqueta/json/beta.php", data=urllib.parse.urlencode(p).encode(),
-                              headers={"Content-Type": "application/x-www-form-urlencoded",
-                                       "Referer": BASE_BM + "maqueta/", "X-Client-Token": tok}))
-    fin = (HOY + datetime.timedelta(days=200)).isoformat()
-    out, vistos = [], set()
-    for cat in api(tipo="selectores", t=31, am=0, s=1, se=0).get("categorias", []):
-        for co in api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"]).get("competiciones", []):
-            n = co["nombre"].upper().replace("Í", "I")
-            if not (n.startswith("LIGA") or n.startswith("COPA")) or "JDN" in n or "JUEGOS" in n:
-                continue
-            c = next((c for c in CANTERA if c[0] in n), None)
-            if not c:
-                continue
-            gen = "f" if "FEMEN" in n else "m"
-            tors = api(tipo="selectores", t=31, am=0, s=1, se=0, cat=cat["id"], comp=co["id"]).get("torneos", [])
-            for t in tors:
-                tn = t.get("nombre") or ""
-                # 21 dic. 2026: categoría («cat»), liga («comp») y grupo («gr») por separado, como en la pantalla
-                m = re.search(r"DEL (\d+)\D+ AL (\d+)", tn.upper())
-                g = re.search(r"GRUPO ([A-Z])\b", tn.upper())
-                comp = "%s %s %s" % ("Copa" if n.startswith("COPA") else "Liga", c[1].lower(), "femenina" if gen == "f" else "masculina")
-                gr = ("Puestos %d.º-%d.º" % (int(m.group(1)), int(m.group(2))) if m else
-                      "Grupo " + g.group(1) if g else (nombre(tn) if len(tors) > 1 and tn else ""))
-                d = api(tipo="torneo", id=t["id"])
-                for p in d.get("partidos", []):
-                    f, h = (p.get("fecha") or " ").split(" ")[0], (p.get("fecha") or "  ").split(" ")[1][:5]
-                    if not (desde <= f <= fin) or not p["l"].get("n") or not p["v"].get("n") or p["id"] in vistos:
-                        continue
-                    vistos.add(p["id"])
-                    res = "%s-%s" % (p["gl"], p["gv"]) if f < hoy and p.get("gl") is not None and p.get("gv") is not None else ""
-                    out.append({"id": "can" + str(p["id"]), "dep": "balonm", "cat": c[1], "comp": comp, "gr": gr, "o": c[2], "gen": gen,
-                                "loc": nombre(p["l"]["n"]), "vis": nombre(p["v"]["n"]), "f": f,
-                                "h": "" if (h == "00:00" or not p.get("confirmada")) else h,
-                                "lugar": nombre(p.get("campo") or ""),
-                                "url": BASE_BM + "competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=%s&id_categoria=%s&id_competicion=%s" % (t["id"], cat["id"], co["id"]),
-                                "res": res})
-    if not out:
-        raise ValueError("no ha salido ningún partido de cantera")
-    return out
+# ---------------- BALONMANO (sénior y cantera) ----------------
+# 22 dic. 2026: su web no contesta a GitHub, así que la lee el HP cada mañana y aquí se coge ya hecho. El código está en
+# raspberry/deporte/balonmano.py; si el HP no tiene datos de los últimos 3 días, se intenta leer directamente.
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "raspberry", "deporte"))
+import balonmano
+URL_HP = os.environ.get("BALONMANO_URL", "https://basatina-rutas.tail90d42d.ts.net/radar/balonmano.json")
+_HP = {}
+def del_hp(clave, directo):
+    if not _HP:
+        try: _HP.update(json.loads(get(URL_HP)))
+        except Exception as e: print("balonmano: el HP no da datos (%s)" % str(e)[:80], file=sys.stderr); _HP["gen"] = 0
+    if datetime.datetime.now().timestamp() - _HP.get("gen", 0) < 3 * 86400 and isinstance(_HP.get(clave), list):
+        print("  (desde el HP)"); return _HP[clave]
+    return directo()
+def traer_balonmano(): return del_hp("senior", balonmano.traer_balonmano)
+def traer_cantera(): return del_hp("cantera", balonmano.traer_cantera)
 
 # ---------------- Mezclar ----------------
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import deporte_feds
+deporte_feds.nombre = nombre
 G = {"partidos": []}
 if os.path.exists(PATH):
     try: G = json.load(open(PATH))
     except Exception: pass
 viejos = G.get("partidos", [])
-FUENTES = [("pelota", lambda x: x.get("dep") == "pelota", traer_pelota),
+FUENTES = [("pelota", lambda x: str(x.get("id", "")).startswith("pel"), traer_pelota),
            ("baloncesto", lambda x: str(x.get("id", "")).startswith("fnb"), traer_baloncesto),
            ("baloncesto vasco-navarro", lambda x: str(x.get("id", "")).startswith("fbv"), traer_baloncesto_pv),
            ("balonmano", lambda x: str(x.get("id", "")).startswith("bm"), traer_balonmano),
-           ("balonmano cantera", lambda x: str(x.get("id", "")).startswith("can"), traer_cantera)]
+           ("balonmano cantera", lambda x: str(x.get("id", "")).startswith("can"), traer_cantera)] + deporte_feds.FUENTES
 P = [x for x in viejos if not any(es(x) for _, es, _ in FUENTES)]
 for nom, es, traer in FUENTES:
     try:
@@ -295,18 +235,24 @@ for nom, es, traer in FUENTES:
         nuevos = [x for x in viejos if es(x)]
         print("%s: ERROR (%s), se conservan %d" % (nom, e, len(nuevos)), file=sys.stderr)
     P += nuevos
+dias_pel = {x["f"] for x in P if str(x.get("id", "")).startswith("pel")}
+P = [x for x in P if not (str(x.get("id", "")).startswith("pem") and x.get("f") in dias_pel)]
 # 10 dic. 2026: lo apuntado a mano de deporte adaptado, rural y pádel se guarda 60 días (hay pocos partidos)
 desde60 = (HOY - datetime.timedelta(days=60)).isoformat()
-P = [x for x in P if x.get("f", "") >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
+P = [x for x in P if (x.get("ff") or x.get("f", "")) >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
 # 21 dic. 2026 (Pedro): «fuera todo lo que queda debajo de infantil; seguimos a los primeros equipos, a los
 # segundos y como mucho al tercero». Fuera las categorías de críos y los partidos en los que juega el cuarto
 # equipo de un club o más («D», «E», «F»…). Se aplica a todo, también a lo metido a mano.
 FUERA_CAT = ("Alevín", "Benjamín", "Fútbol base femenino")
+# 22 dic. 2026 (Pedro): de cada deporte, las ligas por encima de las navarras y las primeras ligas navarras. En fútbol se
+# van las «Segunda» de base (Juvenil, Cadete e Infantil); Primera Regional se queda porque juegan los equipos de los pueblos.
+FUERA_LIGA = re.compile(r"^Segunda (Juvenil|Cadete|Infantil)", re.I)
 def letra(n):
     m = re.search(r'\s["“]?([A-Z])["”]?$', (n or "").strip())
     return m.group(1) if m else ""
 def vale(x):
     if x.get("cat") in FUERA_CAT: return False
+    if x.get("dep") == "futbol" and FUERA_LIGA.search(x.get("comp") or ""): return False
     if x.get("vis") and x.get("dep") in ("futbol", "sala", "balonm", "balonc"):
         return all(letra(n) in ("", "A", "B", "C") for n in (x.get("loc"), x.get("vis")))
     return True
@@ -314,3 +260,5 @@ P = [x for x in P if vale(x)]
 P.sort(key=lambda x: (x.get("f", ""), x.get("h") or "99", x.get("dep", "")))
 json.dump({"partidos": P}, open(PATH, "w"), ensure_ascii=False, indent=1)
 print("Total: %d partidos" % len(P))
+try: deporte_feds.vigila()
+except Exception as e: print("vigilante: ERROR", e, file=sys.stderr)
