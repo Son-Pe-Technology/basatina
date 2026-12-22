@@ -38,7 +38,14 @@ ha recogido BasatiNA (ríos, embalses, lluvia del radar). Te paso los datos en J
 Responde SOLO con este JSON:
 {"titulo":"…","texto":"…"}"""
 
-TIPOS = {"borrasca": "Crónica de la crecida de los ríos tras la borrasca (lo que subió cada río, la lluvia del radar y lo que ganaron los embalses).",
+TIPOS = {"agua": "Balance del agua en Navarra (sale los lunes, miércoles y viernes). Titular con lo más llamativo. Cuenta, en este orden: "
+                 "1) la lluvia de cada comarca, de la que más a la que menos, con sus litros y las fechas (si hay comarcas sin dato, dilo); "
+                 "2) los embalses, uno por uno: lo que han subido o bajado en hm³ y en porcentaje (cambio_pct) y cómo están de llenos "
+                 "(llenado_ahora_pct), y el total; 3) los ríos: lo que subió cada uno en metros y, si viene, cuánto creció su caudal en "
+                 "porcentaje (caudal_subida_pct), y si ahora ya baja. Di desde cuándo se miden embalses y ríos "
+                 "(embalses_y_rios_medidos_desde), porque puede no ser el mismo día que la lluvia. No confundas cambio_pct (cuánta agua ha "
+                 "ganado) con el llenado. Si viene el campo «borrasca», nómbrala. Aquí el texto puede tener hasta 9 párrafos cortos.",
+         "borrasca": "Crónica de la crecida de los ríos tras la borrasca (lo que subió cada río, la lluvia del radar y lo que ganaron los embalses).",
          "embalses": "Cómo están los embalses de Navarra esta semana y cuánto han subido o bajado en 7 días."}
 
 
@@ -93,11 +100,31 @@ def raros(texto, d):
     return sorted({("%g" % n).replace(".", ",") for n in numeros(texto) if round(n, 2) not in P})
 
 
+def fuera_de_sitio(texto, d):
+    """Balance del agua: cada cifra tiene que ser del embalse, río o comarca que nombra la frase (22 dic. 2026)."""
+    if d.get("tipo") != "agua":
+        return []
+    E = [(re.escape(e["embalse"]), e) for e in d.get("embalses") or []]
+    E += [("|".join(re.escape(p) for p in re.split(r"[(),]| y ", z["comarca"]) if len(p.strip()) > 3), z)
+          for z in (d.get("lluvia_por_comarcas_radar") or {}).get("comarcas") or []]
+    E += [(re.escape(r["rio"]) + "|" + "|".join(re.escape(e["sitio"]) for e in r["estaciones"]), r) for r in d.get("rios") or []]
+    comunes = [d.get("total_embalses") or {}]
+    mal = []
+    for f in re.split(r"(?<=[.!?;])\s+", texto):
+        C = [e for rx, e in E if re.search(r"\b(?:" + re.sub(r"\|\s*|\\ \|", "|", rx).strip() + r")", f)]
+        limpia = re.sub(r"\b\d{1,2} de [a-z]+|\b\d{1,2}:\d{2}|\b(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo) \d{1,2}", "", f)
+        if not C or not numeros(limpia):
+            continue
+        if raros(limpia, C + comunes):
+            mal.append(f.strip())
+    return mal
+
+
 # ---------------------------------------------------------------- una crónica
 def escribe(d):
     datos = {k: v for k, v in d.items() if not k.startswith("_") and k not in ("clave", "cat")}
     msg = f"TIPO DE CRÓNICA: {TIPOS.get(d['tipo'], d['tipo'])}\n\nDATOS (JSON):\n" + json.dumps(datos, ensure_ascii=False, indent=1)
-    R = json_de(llamar(SIS, msg, 1500))
+    R = json_de(llamar(SIS, msg, 2800 if d["tipo"] == "agua" else 1500))
     malos = raros(R.get("titulo", "") + "\n" + R.get("texto", ""), d)
     if malos:
         R2 = json_de(llamar(SIS, msg + "\n\nTU VERSIÓN ANTERIOR LLEVABA ESTAS CIFRAS QUE NO ESTÁN EN LOS DATOS: " + ", ".join(malos) +
@@ -115,15 +142,20 @@ def c(x):
 def resumen_datos(d):
     """Lista corta de los datos, para verlos al revisar (debajo del texto, en «Datos comparados»)."""
     L = []
-    for r in d.get("rios") or []:
+    for r in (d.get("rios") or []) if d.get("tipo") != "agua" else []:
         for e in r["estaciones"][:3]:
             L.append(f"{e['sitio']}: de {c(e['antes'])} a {c(e['maximo'])} {e['unidad']} ({e['cuando_maximo']})"
                      + (f", aviso {e['aviso_maximo']}" if e.get("aviso_maximo") else ""))
     ll = d.get("lluvia_radar") or {}
     for p in (ll.get("pueblos") or [])[:3]:
         L.append(f"Lluvia (radar) {p['pueblo']}: {c(p['litros_m2'])} l/m²")
-    for e in (d.get("embalses") or [])[:4]:
+    for e in ((d.get("embalses") or []) if d.get("tipo") != "agua" else [])[:4]:
         L.append(f"{e['embalse']}: {c(e['ahora_hm3'])} hm³ ({'+' if (e.get('cambio_hm3') or 0) > 0 else ''}{c(e.get('cambio_hm3'))})")
+    if d.get("tipo") == "agua":
+        L = [f"{e['embalse']}: {c(e['antes_hm3'])} → {c(e['ahora_hm3'])} hm³ ({c(e.get('cambio_pct', 0))} %)" for e in d.get("embalses") or []]
+        L += [f"{z['comarca']}: {c(z['litros_m2_media'])} l/m²" for z in (d.get("lluvia_por_comarcas_radar") or {}).get("comarcas") or []]
+        L += [f"{e['sitio']}: +{c(e['subida_m'])} m" for r in d.get("rios") or [] for e in r["estaciones"][:1] if e.get("subida_m")]
+        return [{"dato": x, "coinciden": True} for x in L[:30]]
     return [{"dato": x, "coinciden": True} for x in L[:12]]
 
 
@@ -152,6 +184,8 @@ def main():
         if not t or not x:
             print("  la IA no ha devuelto crónica para", d["clave"]); continue
         du = ["Crónica con datos propios de BasatiNA: revisa que se entiende bien antes de publicar."]
+        for f in fuera_de_sitio(x, d):
+            du.append("❌ Mira esta frase: lleva una cifra que no es de lo que nombra: «" + f + "»")
         if malos:
             du.append("❌ Cifras que NO están en los datos (corrígelas o quítalas): " + ", ".join(malos))
         fu = [{"f": f, "u": "https://basatina.es", "t": "Datos recogidos por BasatiNA"} for f in d.get("fuentes", [])]
