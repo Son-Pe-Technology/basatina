@@ -9,10 +9,14 @@
 #    y Anaitasuna en División de Honor Plata («ana»).
 #  · Metido a mano el 21 dic. 2026 (se mantiene): fútbol y fútbol sala de la Federación Navarra de Fútbol
 #    («fnf», con categoría y grupo), ciclismo («cic») e hípica («hip»).
+#  · Metido a mano el 22 dic. 2026 desde los archivos de las federaciones (se mantiene): voleibol («vol»), natación,
+#    natación artística y máster («nat»), triatlón («tri»), tenis («ten»), tiro («tir»), judo («jud»), pádel («pad») y
+#    pelota de enero a marzo («pem»: cada fecha se quita en cuanto el robot trae la cartelera de ese día).
+#  Campos opcionales: «ff» = último día (torneos de varios días) y «prov» = 1 si la fecha es provisional.
 #  · El resto (lo metido a mano) se mantiene. Se guardan los partidos de los últimos 7 días (resultados).
 #  · Si una fuente falla, se conservan sus partidos de la vez anterior.
 #  Campo «o» = orden de la liga dentro de su deporte (1 = la más alta).
-import html, json, re, urllib.request, urllib.parse, datetime, os, base64, sys
+import hashlib, html, json, re, urllib.request, urllib.parse, datetime, os, base64, sys
 
 PATH = "deporte/partidos.json"
 UA = {"User-Agent": "Mozilla/5.0 (BasatiNA)"}
@@ -70,6 +74,9 @@ def comp_pelota(txt):
     esp = esp.replace("MASCULINA", "masc.").replace("FEMENINA", "fem.").replace("FEMENINO", "fem.")
     esp = esp[:1].upper() + esp[1:].lower() if esp else "Pelota"
     esp = esp.replace("Pcorta", "Pala corta").replace("Pgoma", "Paleta goma")
+    for a, b in (("Paleta goma f36m copa - paleta goma masc. parejas", "Paleta goma masc. parejas (Copa)"), ("Paleta cuero copa - paleta cuero parejas", "Paleta cuero parejas (Copa)"),
+                 ("f30m", "frontón 30 m"), ("trinkete", "trinquete")):
+        esp = esp.replace(a, b)
     nom = esp + (" · " + liga if liga else "") + (" · " + fase if fase else "")
     return nom, o
 
@@ -92,10 +99,13 @@ def traer_pelota():
             except ValueError: pass
         fe = min(cand, key=lambda x: abs((x - HOY).days))
         m, d = "%02d" % fe.month, "%02d" % fe.day
-        out.append({"id": "pel" + cells[0].replace("/", "") + cells[1].replace(":", "") + cells[2],
+        hm = re.match(r"\d{2}:\d{2}", cells[1])   # sin hora la web pone «- !Horario provisional»
+        ident = cells[1][:5].replace(":", "") + cells[2] if hm else hashlib.md5("|".join(cells[4:7]).encode()).hexdigest()[:8]
+        out.append({"id": "pel" + cells[0].replace("/", "") + ident,
                     "dep": "pelota", "comp": c[0], "o": c[1],
                     "loc": cells[4], "vis": cells[5], "f": "%s-%s-%s" % (a, m, d),
-                    "h": cells[1], "lugar": cells[3], "url": URL_PEL, "res": ""})
+                    "h": hm.group(0) if hm else "", "lugar": "" if cells[3] in ("", "-") else cells[3], "url": URL_PEL, "res": "",
+                    **({"prov": 1} if "provisional" in cells[1] else {})})
     return out
 
 # ---------------- BALONCESTO (Federación Navarra) ----------------
@@ -281,7 +291,7 @@ if os.path.exists(PATH):
     try: G = json.load(open(PATH))
     except Exception: pass
 viejos = G.get("partidos", [])
-FUENTES = [("pelota", lambda x: x.get("dep") == "pelota", traer_pelota),
+FUENTES = [("pelota", lambda x: str(x.get("id", "")).startswith("pel"), traer_pelota),
            ("baloncesto", lambda x: str(x.get("id", "")).startswith("fnb"), traer_baloncesto),
            ("baloncesto vasco-navarro", lambda x: str(x.get("id", "")).startswith("fbv"), traer_baloncesto_pv),
            ("balonmano", lambda x: str(x.get("id", "")).startswith("bm"), traer_balonmano),
@@ -295,9 +305,11 @@ for nom, es, traer in FUENTES:
         nuevos = [x for x in viejos if es(x)]
         print("%s: ERROR (%s), se conservan %d" % (nom, e, len(nuevos)), file=sys.stderr)
     P += nuevos
+dias_pel = {x["f"] for x in P if str(x.get("id", "")).startswith("pel")}
+P = [x for x in P if not (str(x.get("id", "")).startswith("pem") and x.get("f") in dias_pel)]
 # 10 dic. 2026: lo apuntado a mano de deporte adaptado, rural y pádel se guarda 60 días (hay pocos partidos)
 desde60 = (HOY - datetime.timedelta(days=60)).isoformat()
-P = [x for x in P if x.get("f", "") >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
+P = [x for x in P if (x.get("ff") or x.get("f", "")) >= (desde60 if x.get("dep") in ("adaptado", "rural", "padel") else desde)]
 # 21 dic. 2026 (Pedro): «fuera todo lo que queda debajo de infantil; seguimos a los primeros equipos, a los
 # segundos y como mucho al tercero». Fuera las categorías de críos y los partidos en los que juega el cuarto
 # equipo de un club o más («D», «E», «F»…). Se aplica a todo, también a lo metido a mano.

@@ -104,10 +104,10 @@ function pdFicha(p){const fila=(t,v)=>`<div class="st"><b>${t}</b><span style="t
 /* ---------- 🏆 Competición (partidos de pádel de Deporte navarro) ---------- */
 async function pdComp(){const el=$('pdC');let G;try{G=await jsLoad(DP_PATH,DP_DEF);}catch(e){el.innerHTML='<div class="note">No se ha podido cargar la competición.</div>';return;}
   const hoy=hoyYmd(),P=(G.partidos||[]).filter(x=>x.dep==='padel'),asc=(a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99'));
-  const prox=P.filter(x=>x.f>=hoy).sort(asc),res=P.filter(x=>x.f<hoy).sort((a,b)=>asc(b,a));
+  const prox=P.filter(x=>(x.ff||x.f)>=hoy).sort(asc),res=P.filter(x=>(x.ff||x.f)<hoy).sort((a,b)=>asc(b,a));
   const fila=x=>{const dt=new Date(x.f+'T12:00');return `<div class="pdM"><div class="d"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small></div>
-    <div style="flex:1;min-width:0"><b>${E(x.loc)} – ${E(x.vis)}</b><div class="s">${E(x.comp||'')}${x.lugar?' · 📍 '+E(x.lugar):''}</div>${urlOk(x.url)?`<div class="s"><a href="#" data-u="${E(x.url)}">Más información ›</a></div>`:''}</div>
-    <div class="r">${x.res?E(x.res):(x.h?E(x.h):'--:--')}</div></div>`;};
+    <div style="flex:1;min-width:0"><b>${E(x.loc)}${x.vis?' – '+E(x.vis):''}</b><div class="s">${E(x.comp||'')}${x.ff?' · Hasta el '+new Date(x.ff+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'long'}):''}${x.lugar?' · 📍 '+E(x.lugar):''}</div>${urlOk(x.url)?`<div class="s"><a href="#" data-u="${E(x.url)}">Más información ›</a></div>`:''}</div>
+    <div class="r">${x.res?E(x.res):(x.h?E(x.h):x.ff?'':'--:--')}</div></div>`;};
   el.innerHTML=`<b>🏆 <span>Pádel navarro por equipos</span></b><div class="note">Copa Reyno, Liga Comunidad Foral y campeonatos de clubes navarros.</div>
    <div style="margin-top:8px"><b>📅 <span>Próximos eventos</span></b>${prox.length?prox.slice(0,30).map(fila).join(''):'<div class="note">Todavía no hay partidos de pádel apuntados.</div>'}</div>
    <div style="margin-top:10px"><b>🏁 <span>Últimos resultados</span></b>${res.length?res.slice(0,20).map(fila).join(''):'<div class="note">Aún no hay resultados.</div>'}</div>
