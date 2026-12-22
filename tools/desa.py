@@ -58,6 +58,7 @@ def osm():
         INFO.append("OSM (%s): %d" % (s, len(out))); return out
     INFO.append("OSM: ningún servidor respondió"); return []
 
+# tools/desa_rapida.json: desfibriladores vistos en la app RÁPIDA del Gobierno de Navarra (sin teléfonos).
 # Oficiales que no están en IDENA ni en OpenStreetMap (22 dic. 2026, los buscó Sonia). Solo los que se han podido situar bien:
 #   · Ayuntamiento de Pamplona: https://www.pamplona.es/en/node/58934 (1 feb. 2023) y /53171 (31 dic. 2021)
 #   · Policía Nacional: convenio publicado en el BOE (BOE-A-2025-3854), ya instalados según la prensa (ene. 2026)
@@ -91,6 +92,12 @@ def main():
     for o in B:
         if any(km(o["pt"], x["pt"]) < 0.04 for x in A): continue   # ya lo tiene IDENA
         L.append(o)
+    # los que Sonia va pasando de la app RÁPIDA (Gobierno de Navarra), con su posición exacta: tools/desa_rapida.json
+    n0 = len(L)
+    for r in json.load(open("tools/desa_rapida.json", encoding="utf-8")):
+        if any(km(r["pt"], x["pt"]) < 0.04 for x in L[:n0]): continue
+        L.append({**r, "dentro": True, "f": "RAPIDA"})
+    INFO.append("De la app RÁPIDA: %d" % (len(L) - n0))
     n = len(L)
     for nom, d, la, lo, w in OFICIALES:
         if any(km([la, lo], x["pt"]) < 0.04 for x in L[:n]): continue   # ya está en IDENA o en OpenStreetMap
