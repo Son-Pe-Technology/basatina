@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "e4e89ffa9224",
+   "pub": "2026-12-22T19:53Z",
+   "titulo": "Navarra registra un 29% de borracheras, 12 puntos por encima de España",
+   "texto": "El Instituto de Salud Pública y Laboral de Navarra ha presentado datos sobre los hábitos de consumo en la comunidad foral. Según la encuesta EDADES 2026, realizada entre 1.100 personas de 15 a 64 años, los episodios de embriaguez en los últimos 12 meses pasaron del 19,8% en 2024 al 29,2% en 2026, superando ampliamente la media nacional del 16,8%.\n\nEn cuanto al consumo general de alcohol en el último mes, Navarra alcanza el 63,3%, ligeramente superior al 60,8% estatal. La diferencia más notable aparece entre las mujeres navarras, que llegan al 60,1% frente al 53,9% en el resto de España. Los hombres de Navarra presentan cifras inferiores a la media nacional (66,4% frente a 67,6%). El consumo intensivo de bebidas alcohólicas, o 'binge drinking', ha disminuido del 16,6% al 13,6%, equiparándose a la media española del 13%.\n\nOtro aspecto destacable es el incremento del tabaquismo diario en Navarra, que creció del 19,7% al 27,8%, superando el 26,3% nacional. Entre las mujeres el aumento fue especialmente pronunciado, pasando del 16,6% al 27,9%. El ISPLN advierte de interpretar este dato con cautela, recordando que 2024 registró el mínimo histórico de la serie. Respecto al vapeo, sus usuarios tienen una edad media de 31 años, doce años inferior a la de los fumadores de tabaco tradicional.\n\nEn el caso del cannabis, Navarra se sitúa en el 11,2% de consumo anual, ahora superior al 8,1% español tras la contracción observada en el resto del país. El uso de hipnosedantes también ha experimentado un crecimiento considerable: pasó del 5,4% al 12,4% en los últimos treinta días, con prevalencia claramente mayor entre las mujeres, que en algunos grupos de edad duplican las cifras masculinas.\n\nUn hallazgo relevante es la percepción de riesgo: apenas tres de cada diez navarros entienden que consumir cinco o seis bebidas alcohólicas el fin de semana puede causar problemas, frente a casi el total en el caso del consumo habitual de tabaco (97,5%) y a ocho de cada diez respecto al cannabis semanal (88,1%). El instituto subraya la importancia del comportamiento de los adultos para retrasar el inicio del consumo y mejorar la conciencia sobre los riesgos, especialmente considerando cuán normalizado está el alcohol en eventos sociales.",
+   "pueblo": "Navarra",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/las-borracheras-se-disparan-en-navarra-y-superan-en-12-puntos-la-media-estatal/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/borracheras-navarra-12-puntos-encima-media-espanola-846846-15.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-informe-adicciones-sustancia-constata-alta-frecuencia-borracheras-mas-consumo-cannabis-navarra-20261222122902.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "f9545e5b2aeb",
    "pub": "2026-12-22T17:52Z",
    "titulo": "Pamplona permite abrir bares y discotecas más tarde en Nochebuena y Nochevieja",
@@ -2386,25 +2409,7 @@
      "u": "https://www.europapress.es/navarra/noticia-incendio-chimenea-calcina-tejado-vivienda-artariain-20261206130448.html"
     }
    ]
-  },
-  {
-   "id": "0fd966f01519",
-   "pub": "2026-12-06T16:57Z",
-   "titulo": "Policía Foral, Ertzaintza y Andorra completan curso de tiradores de precisión",
-   "texto": "Agentes de los grupos especiales de la Policía Foral de Navarra, la Ertzaintza y la policía andorrana han finalizado recientemente un programa de formación avanzada en tiro de precisión. El entrenamiento, organizado por la Academia Vasca de Policía y Emergencias, se ha llevado a cabo en las instalaciones que la Ertzaintza tiene en Berrozi, según informó el domingo la Policía Foral.\n\nEl curso ha profundizado en aspectos técnicos como el manejo de armas de largo alcance, sistemas ópticos de última generación y cálculos balísticos complejos. Los participantes también han estudiado cómo las condiciones climáticas afectan a la trayectoria de los disparos. En la práctica, han realizado ejercicios simulados en diferentes escenarios —tanto urbanos como rurales— para prepararse ante situaciones de alto riesgo.\n\nLa iniciativa ha perseguido dos objetivos principales: mejorar la destreza operativa de los especialistas en armas de largo alcance y fortalecer la coordinación entre las tres instituciones. Según la Policía Foral, la formación conjunta ha permitido unificar procedimientos y consolidar canales de cooperación que resultan esenciales cuando estos cuerpos deben actuar coordinadamente en operaciones críticas.\n\nEl Grupo de Intervenciones Especiales foral rige su trabajo bajo el lema «Amat Victoria Curam» —la victoria favorece a quienes se preparan—, una filosofía que se sostiene en la disciplina, la precisión técnica y la búsqueda permanente de la excelencia. La Policía Foral subraya que estos ciclos de actualización constante y la colaboración interinstitucional son fundamentales para garantizar respuestas efectivas y seguras cuando el riesgo es elevado.",
-   "pueblo": "Berrozi",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/agentes-de-la-policia-foral-la-ertzaintza-y-andorra-se-forman-juntos-como-tiradores-de-precision-en-berrozi/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-policia-foral-ertzaintza-policia-andorra-participan-curso-avanzado-tiradores-precision-20261206113509.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-22T17:05Z"
+ "t": "2026-12-22T19:53Z"
 }
