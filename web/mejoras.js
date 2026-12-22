@@ -379,7 +379,7 @@ window.dpMineBtns=function(x){const mio=dpMios().some(m=>m.id===x.id),F=dpFav();
   return `<div class="row dpMine" style="margin-top:4px;flex-wrap:wrap;gap:4px">${x.res?'':`<button class="btn" data-dpadd="${esc(x.id)}" style="padding:3px 8px;font-size:12px">${mio?'✅ En mi calendario':dpEsFav(x)?'⭐ En mi calendario':'➕ Mi calendario'}</button>`}${x.vis?st(x.loc)+st(x.vis):''}</div>`;};   // las pruebas (atletismo) no tienen equipos
 async function dpMineBind(){let G=null;try{G=await jsLoad(DP_PATH,DP_DEF);}catch(e){return;}const P=G.partidos||[];
   document.querySelectorAll('#t-deporte [data-dpadd]').forEach(b=>b.onclick=e=>{e.stopPropagation();const x=P.find(p=>p.id===b.dataset.dpadd);if(!x)return;let M=dpMios();
-    if(M.some(m=>m.id===x.id)){M=M.filter(m=>m.id!==x.id);toast('Quitado de tu calendario deportivo');}else{M.push({id:x.id,dep:x.dep,comp:x.comp,gr:x.gr||"",loc:x.loc,vis:x.vis,f:x.f,h:x.h||'',lugar:x.lugar||''});toast('✅ Añadido a ⭐ Mi calendario deportivo (Mi Espacio)');}
+    if(M.some(m=>m.id===x.id)){M=M.filter(m=>m.id!==x.id);toast('Quitado de tu calendario deportivo');}else{M.push({id:x.id,dep:x.dep,comp:x.comp,gr:x.gr||"",loc:x.loc,vis:x.vis,f:x.f,h:x.h||'',lugar:x.lugar||'',...(x.ff?{ff:x.ff}:{})});toast('✅ Añadido a ⭐ Mi calendario deportivo (Mi Espacio)');}
     lsSet('dpMios',M);dpRender();});
   document.querySelectorAll('#t-deporte .dpStar').forEach(b=>b.onclick=e=>{e.stopPropagation();const k=b.dataset.eq,n=b.dataset.n||k,F=dpFav(),nom=dpEqNom(k);
     if(F.eq.includes(k)||F.eq.includes(n)){F.eq=F.eq.filter(x=>x!==k&&x!==n);toast('☆ '+nom+' ya no es favorito');}else{F.eq.push(k);toast('⭐ '+nom+': sus partidos saldrán en tu calendario deportivo');}lsSet('dpFav',F);dpRender();});

@@ -1072,7 +1072,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 </section>
 <!-- ============ 🏆 DEPORTE NAVARRO ============ -->
 <section id="t-deporte">
-<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos eventos (partidos, carreras y pruebas) de los equipos navarros, ordenados por ligas: Osasuna, ligas nacionales y navarras de fútbol, baloncesto, balonmano (también la cantera), pelota, atletismo… Se actualiza solo cada miércoles.</div>
+<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos eventos (partidos, carreras y pruebas) de los equipos navarros, ordenados por ligas: Osasuna, ligas nacionales y navarras de fútbol, baloncesto, balonmano (también la cantera), pelota, voleibol, natación, atletismo, triatlón, tenis… Se actualiza solo cada miércoles.</div>
  <div class="seg" id="dpDep" style="margin-top:8px"></div>
  <div class="seg" id="dpGen" style="margin-top:6px"></div>
  <div class="seg" id="dpComp" style="margin-top:6px"></div>
@@ -4438,7 +4438,7 @@ document.getElementById('agNext').onclick=()=>{const [y,m]=AGMES.split('-').map(
    deporte/partidos.json = {partidos:[{id,dep,comp,loc,vis,f,h,lugar,url,res,gen}]}  (gen: f = femenino, m = masculino, x = mixto)
    No hay una fuente gratuita que tenga todos los deportes, así que la lista la mantenéis vosotros. */
 const DP_PATH='deporte/partidos.json',DP_DEF={partidos:[]};
-const DP_DEPS=[['','Todos','🏆'],['futbol','Fútbol','⚽'],['sala','Fútbol sala','🥅'],['balonc','Baloncesto','🏀'],['balonm','Balonmano','🤾'],['pelota','Pelota','🔵'],['voley','Voleibol','🏐'],['natacion','Natación','🏊'],['rugby','Rugby','🏉'],['hockey','Hockey','🏑'],['atletismo','Atletismo','🏃'],['ciclismo','Ciclismo','🚴'],['hipica','Hípica','🐎'],['otros','Otros','🏅']];
+const DP_DEPS=[['','Todos','🏆'],['futbol','Fútbol','⚽'],['sala','Fútbol sala','🥅'],['balonc','Baloncesto','🏀'],['balonm','Balonmano','🤾'],['pelota','Pelota','🔵'],['voley','Voleibol','🏐'],['natacion','Natación','🏊'],['rugby','Rugby','🏉'],['hockey','Hockey','🏑'],['atletismo','Atletismo','🏃'],['ciclismo','Ciclismo','🚴'],['hipica','Hípica','🐎'],['triatlon','Triatlón y duatlón','🏊'],['tenis','Tenis','🎾'],['judo','Judo','🥋'],['tiro','Tiro olímpico','🎯'],['otros','Otros','🏅']];
 let DPDEP='',DPCOMP='',DPGRP='',DPED=null,DPGEN='';try{DPGEN=localStorage.getItem('bnaDpGen')||'';}catch(e){}
 /* Femenino / masculino: campo «gen» del partido (f, m o x = mixto). Si no lo tiene, se deduce:
    «fem» en la competición o en un equipo = femenino; «mixt» = mixto; lo demás = masculino. */
@@ -4483,13 +4483,16 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
   const ini=n=>{const w=String(n||'').replace(/["“”«»]/g,'').replace(/^(C\.?D\.?|C\.?B\.?|S\.?D\.?|C\.?A\.?|U\.?D\.?|CB|CD|SD|BM|BC)\s+/i,'').split(/[\s\-]+/).filter(Boolean);return ((w[0]||'?')[0]+((w[1]||'')[0]||(w[0]||'')[1]||'')).toUpperCase();};
   const col=n=>{let h=0;for(const c of String(n||''))h=(h*31+c.charCodeAt(0))>>>0;return DPC[h%DPC.length];};
   const eq=n=>`<div class="dpn"><span class="dpe" style="background:${col(n)}">${esc(ini(n))}</span><span>${esc(n)}</span></div>`;
-  const nivel=(d,c,o)=>/vasco|país vasco/i.test(c)?['v','Vasco-navarra']:(d!=='pelota'&&!/fase navarra/i.test(c)&&o<=3)?['n','Nacional']:['','Navarra'];
+  const nivel=(d,c,o)=>/vasco|euskal/i.test(c)?['v','Vasco-navarra']:(d!=='pelota'&&!/fase navarra/i.test(c)&&o<=3)?['n','Nacional']:['','Navarra'];
+  /* 22 dic. 2026: «ff» = último día (torneos de varios días) y «prov» = fecha provisional */
+  const fCor=f=>new Date(f+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'}).replace('.','');
+  const extra=x=>x.ff||x.prov?`<div class="s">${[x.ff?`Del ${fCor(x.f)} al ${fCor(x.ff)}`:'',x.prov?'Fecha provisional':''].filter(Boolean).join(' · ')}</div>`:'';
   const filaB=x=>{const dt=new Date(x.f+'T12:00');return `<div class="dpm"><div class="dpd"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small></div>
-    <div class="dpt">${x.vis?eq(x.loc)+eq(x.vis):`<div class="dpn"><span class="dpe" style="background:${col(x.comp)}">${dpIco(x.dep)}</span><span><b>${esc(x.loc)}</b></span></div>`}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
+    <div class="dpt">${x.vis?eq(x.loc)+eq(x.vis):`<div class="dpn"><span class="dpe" style="background:${col(x.comp)}">${dpIco(x.dep)}</span><span><b>${esc(x.loc)}</b></span></div>`}${extra(x)}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div>
-    ${x.res?`<div class="dph res">${esc(x.res)}<small>Final</small></div>`:`<div class="dph">${x.h?esc(x.h):'--:--'}<small>${x.h?'hora':'pendiente'}</small></div>`}</div>`;};
+    ${x.res?`<div class="dph res">${esc(x.res)}<small>Final</small></div>`:x.ff&&!x.h?'':`<div class="dph">${x.h?esc(x.h):'--:--'}<small>${x.h?'hora':'pendiente'}</small></div>`}</div>`;};
   const fila=(x,conComp)=>isBna()?filaB(x):`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${dpIco(x.dep)} ${esc(x.loc)}${x.vis?' – '+esc(x.vis):''}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
-    ${conComp?`<div class="s">${esc(x.comp||'')}</div>`:''}<div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':' · Hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>
+    ${conComp?`<div class="s">${esc(x.comp||'')}</div>`:''}<div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':x.ff?'':' · Hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>${extra(x)}
     ${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">🔗 Más información / clasificación</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div></div>`;
   const asc=(a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99')),desc=(a,b)=>asc(b,a);
@@ -4505,7 +4508,7 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
       h+=Q.slice(0,max).map(x=>fila(x,false)).join('');
       if(Q.length>max)h+=`<div class="row"><button class="btn" data-dd="${esc(d)}" data-cc="${esc(c)}">Ver los ${Q.length} partidos ›</button></div>`;});
     return h;};
-  const prox=P.filter(x=>x.f>=hoy).sort(asc),res=P.filter(x=>x.f<hoy).sort(desc);
+  const prox=P.filter(x=>(x.ff||x.f)>=hoy).sort(asc),res=P.filter(x=>(x.ff||x.f)<hoy).sort(desc);
   const mx=DPDEP?6:3;
   document.getElementById('dpProx').innerHTML=(DPDEP==='padel'?`<div class="row" style="margin-bottom:8px"><button class="btn" onclick="showTab('padel')">Pistas y clubes de pádel ›</button></div>`:'')+'<b>📅 Próximos eventos</b>'+pinta(prox,mx,'Todavía no hay partidos apuntados.');
   document.getElementById('dpRes').innerHTML='<b>🏁 Últimos resultados</b>'+pinta(res,mx,'Aún no hay resultados.');
@@ -4524,9 +4527,10 @@ function dpAdmin(){const el=document.getElementById('dpAdm'),x=DPED||{dep:DPDEP|
    <label class="note" style="display:block;margin-top:6px">Resultado (cuando se haya jugado)<input id="dpR" class="town" maxlength="20" value="${esc(x.res)}" placeholder="p. ej. 2-1" style="width:100%;box-sizing:border-box"></label>
    <div class="row" style="margin-top:8px"><button class="btn pri" id="dpS" style="flex:1">💾 ${DPED?'Guardar cambios':'Publicar partido'}</button>${DPED?'<button class="btn" id="dpX">🗑️ Borrar</button><button class="btn" id="dpN">✖️</button>':''}</div><div class="note" id="dpMsg"></div>`;
   const v=id=>document.getElementById(id).value.trim(),msg=t=>document.getElementById('dpMsg').textContent=t;
-  document.getElementById('dpS').onclick=async()=>{const p={id:DPED?DPED.id:'p'+Date.now().toString(36),dep:v('dpD'),comp:v('dpC'),loc:v('dpL'),vis:v('dpV'),f:v('dpF'),h:v('dpH'),lugar:v('dpLu'),url:v('dpU'),res:v('dpR'),gen:v('dpG')};if(DPED&&DPED.o!=null)p.o=DPED.o;
-    if(!p.comp||!p.loc||(!p.vis&&!['atletismo','ciclismo','hipica'].includes(p.dep))||!p.f){msg('❌ Rellena competición, equipos y día.');return;}if(p.url&&!urlOk(p.url)){msg('❌ El enlace tiene que empezar por https://');return;}
-    msg('💾 Guardando…');try{await jsEdit(DP_PATH,DP_DEF,G=>{G.partidos=(G.partidos||[]).filter(x=>x.id!==p.id&&x.f>=ymd(new Date(Date.now()-60*864e5)));G.partidos.push(p);},'Deporte: '+p.loc+' - '+p.vis);
+  document.getElementById('dpS').onclick=async()=>{const p={id:DPED?DPED.id:'p'+Date.now().toString(36),dep:v('dpD'),comp:v('dpC'),loc:v('dpL'),vis:v('dpV'),f:v('dpF'),h:v('dpH'),lugar:v('dpLu'),url:v('dpU'),res:v('dpR'),gen:v('dpG')};if(DPED)['o','cat','gr','org','ff','prov'].forEach(k=>{if(DPED[k]!=null)p[k]=DPED[k];});   // lo que no está en el formulario no se pierde
+    if(p.ff&&p.ff<=p.f)delete p.ff;
+    if(!p.comp||!p.loc||(!p.vis&&!['atletismo','ciclismo','hipica','natacion','triatlon','tenis','judo','tiro','padel'].includes(p.dep))||!p.f){msg('❌ Rellena competición, equipos y día.');return;}if(p.url&&!urlOk(p.url)){msg('❌ El enlace tiene que empezar por https://');return;}
+    msg('💾 Guardando…');try{await jsEdit(DP_PATH,DP_DEF,G=>{G.partidos=(G.partidos||[]).filter(x=>x.id!==p.id&&(x.ff||x.f)>=ymd(new Date(Date.now()-60*864e5)));G.partidos.push(p);},'Deporte: '+p.loc+' - '+p.vis);
       DPED=null;msg('✅ Publicado.');dpRender();}catch(e){msg('❌ '+e.message);}};
   if(DPED){document.getElementById('dpN').onclick=()=>{DPED=null;dpAdmin();};
     document.getElementById('dpX').onclick=async()=>{if(!confirm('¿Borrar este partido?'))return;const id=DPED.id;try{await jsEdit(DP_PATH,DP_DEF,G=>{G.partidos=(G.partidos||[]).filter(x=>x.id!==id);},'Deporte: borrar partido');DPED=null;dpRender();}catch(e){msg('❌ '+e.message);}};}}
@@ -5202,7 +5206,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="efemerides.js?v=b4dea96e"></script>
 <script src="rutas-ui.js?v=d2ee2d98"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=a8997856"></script>
+<script src="mejoras.js?v=453add84"></script>
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=4b46bdd9"></script>
 <script src="claves.js?v=223e9a46"></script>
@@ -5223,7 +5227,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="lluvia-llega.js?v=caa625be"></script>
 <script src="lluvia-web.js?v=9b532ba8"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
-<script src="padel-ui.js?v=4ae34dca"></script>
+<script src="padel-ui.js?v=01d5e4f8"></script>
 <script src="oficial.js?v=d6092379"></script>
 <script src="legal.js?v=ce4c9946"></script>
 <script src="contador-web.js?v=09d4b6fb"></script>
@@ -5313,7 +5317,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="batidas.js?v=219b7db4"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
-<script src="menu-cristal.js?v=1289e439"></script>
+<script src="menu-cristal.js?v=9d66ab37"></script>
 <script src="estilo-cristal.js?v=00669da4"></script>
 <script src="agenda-cultural.js?v=d39be194"></script>
 <script src="comunicado.js?v=8ca910ed"></script>
