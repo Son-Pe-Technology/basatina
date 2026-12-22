@@ -6,17 +6,29 @@ def get(u):
         r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40);return r.status,r.read().decode("utf-8","replace")
     except Exception as e: return str(e)[:80],""
 T=lambda s:re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",s))).strip()
+
 def una(k):
-    st,h=get(AG[k]+"/agenda/");o=["### %s %s %d"%(k,st,len(h))]
-    p=h.split("asados</h2>")[0] if "asados</h2>" in h else h
-    for m in re.finditer(r'<a[^>]+href="(/agenda/\d+/[^"]*)"[^>]*>(.*?)</a>',p,re.S): o.append("  "+m[1][:16]+" | "+T(m[2])[:230])
-    if k=="judo":
-        i=h.find("/agenda/1871/");o.append("HTML "+h[max(0,i-300):i+1200])
-    return "\n".join(o)
+    st,h=get(AG[k]+"/agenda/")
+    a=re.search(r"pr[oó&#;0-9]*ximos",h,re.I);b=re.search(r"pasados",h,re.I)
+    x=h[a.start():b.start()] if a and b else ""
+    x=re.sub(r"\s+"," ",x)
+    return "### %s %s prox=%d pas=%s\n%s"%(k,st,len(x),T(h[b.start():])[:260] if b else "",x[:1800] if k!="judo" else "")
 with cf.ThreadPoolExecutor(6) as ex:
     for t in ex.map(una,AG): print(t)
-for u in ["https://www.fenavoley.com/contenido/304/euskal-liga-2-femenina-a-26-27","https://www.fenavoley.com/contenido/301/jdn-juvenil-26-27"]:
-    st,h=get(u);i=h.find("09/01") if "304" in u else h.find("16/01");print("=====",u,st,len(h),"\n",h[max(0,i-1500):i+3000])
-for u in ["https://fnt.es/calendario/","https://fnhipica.com/calendario/","https://fnciclismo.es/index.php/es/smartweb/seccion/seccion/navarra/CALENDARIO","https://www.fnaf.es/calendario/","https://fnajedrez.com/?mec-ical-feed=1","https://fnt.es/events/?ical=1"]:
-    st,h=get(u);print("=====",u,st,len(h),re.sub(r"\s+"," ",h[:300]))
-    if "ical" in u: print(h[:1500])
+def trozo(u,pats,n=1800):
+    st,h=get(u);print("=====",u,st,len(h))
+    for p in pats:
+        m=re.search(p,h);print("--",p,bool(m),re.sub(r"\s+"," ",h[max(0,m.start()-500):m.start()+n]) if m else "")
+    print("PDF",sorted(set(re.findall(r'href="([^"]+\.(?:pdf|jpg|xlsx?))"',h)))[:15])
+trozo("https://fnt.es/calendario/",[r"/events/xvi-open"])
+trozo("https://fnhipica.com/calendario/",[r"FASE 1 CAMPEONATO|Fase 1|Salto"])
+trozo("https://www.fnaf.es/calendario/",[r"San Silvestre|2027"])
+trozo("https://www.fnavarratirolimpico.com/calendarios/",[])
+trozo("https://www.fnn-nif.com/contenido/58/calendario--egutegia",[])
+trozo("https://www.navarratriatlon.com/",[])
+trozo("https://stats.fenabs.es/2026/categories.php",[r"<body"])
+trozo("https://www.nafarmendi.org/",[])
+st,h=get("https://fnajedrez.com/?mec-ical-feed=1")
+for e in h.split("BEGIN:VEVENT")[1:]:
+    g=lambda k:(re.search(k+r"[^:\n]*:(.*)",e) or [0,""])[1].strip()
+    print("AJ",g("DTSTART"),g("DTEND"),g("SUMMARY"),"|",g("CATEGORIES"),"|",g("LOCATION"),"|",g("RRULE"))
