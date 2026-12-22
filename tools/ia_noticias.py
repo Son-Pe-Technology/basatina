@@ -110,12 +110,38 @@ def deja(u):
     return _rb[base] is None or _rb[base].can_fetch("BasatiNA", u)
 
 
+_rss = {}
+def texto_rss(u):
+    """El texto que el propio medio publica en su canal RSS (content:encoded) para esa noticia.
+    22 dic. 2026: Pamplona Actual responde 403 a GitHub al abrir cada artículo, pero su RSS (que sí deja leer a los
+    robots) trae el texto completo. No se insiste en la página bloqueada: se usa lo que el medio da en su canal."""
+    p = urllib.parse.urlparse(u); base = f"{p.scheme}://{p.netloc}/"
+    if base not in _rss:
+        xml = ""
+        for f in [base + "feed/", base + "rss/", base + "rss.xml"]:
+            try:
+                xml = get(f)
+                if "<item" in xml: break
+            except Exception: xml = ""
+        _rss[base] = {}
+        for it in re.findall(r"(?is)<item\b.*?</item>", xml):
+            l = re.search(r"(?is)<link>\s*(?:<!\[CDATA\[)?\s*(.*?)\s*(?:\]\]>)?\s*</link>", it)
+            c = re.search(r"(?is)<content:encoded>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</content:encoded>", it)
+            if l and c: _rss[base][l.group(1).strip().rstrip("/")] = c.group(1)
+    h = _rss[base].get(u.strip().rstrip("/"), "")
+    if not h: return ""
+    ps = [html.unescape(re.sub(r"<[^>]+>", " ", p)) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", h)] or [html.unescape(re.sub(r"<[^>]+>", " ", h))]
+    ps = [re.sub(r"\s+", " ", p).strip() for p in ps]
+    return "\n".join(p for p in ps if len(p) > 50)[:6000]
+
+
 def texto_de(u):
     """Texto de la noticia (los párrafos del artículo). Solo para que la IA lea los hechos; no se guarda."""
     if not deja(u): return ""
     try: h = get(u)
     except Exception as e:
-        print("   no se pudo leer", u[:80], e); return ""
+        t = texto_rss(u)
+        print("   no se pudo leer", u[:80], e, "· texto del RSS:", len(t)); return t
     h = re.sub(r"(?is)<(script|style|nav|footer|aside|form|figure)\b.*?</\1>", " ", h)
     m = re.search(r"(?is)<article\b.*?</article>", h)
     zona = m.group(0) if m else h
