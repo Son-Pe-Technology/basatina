@@ -92,6 +92,21 @@ def fotos():
         return None
 
 
+def horarios():
+    """Los viernes desde las 16 h: jornada de Tercera o Preferente este fin de semana y aún sin horas (para poner el tiempo)."""
+    a = datetime.datetime.now(ZoneInfo('Europe/Madrid'))
+    if a.weekday() != 4 or a.hour < 16:
+        return []
+    try:
+        with urllib.request.urlopen(urllib.request.Request(RAW + 'deporte/partidos.json', headers={'User-Agent': 'BasatiNA-avisos'}), timeout=60) as f:
+            P = json.loads(f.read())['partidos']
+        dias = [(a.date() + datetime.timedelta(days=d)).isoformat() for d in (1, 2)]
+        L = [x for x in P if x.get('comp') in ('Tercera Federación', 'Tercera Federación femenina', 'Regional Preferente') and x.get('f') in dias]
+        return ['fut:' + dias[1]] if L and sum(not x.get('h') for x in L) > len(L) / 2 else []
+    except Exception:
+        return None
+
+
 def calendarios():
     """Calendarios en PDF de las federaciones que han cambiado (los apunta tools/deporte_feds.py los miércoles)."""
     try:
@@ -108,7 +123,7 @@ def main():
     if not sa:
         print('Sin el secreto FIREBASE_SA: nada.'); return
     tok = token(json.loads(sa))
-    G = {'ia': borradores(), 'fotos': fotos(), 'calendarios': calendarios()}
+    G = {'ia': borradores(), 'fotos': fotos(), 'calendarios': calendarios(), 'horarios': horarios()}
     for k, col, est in (('refranes', 'refranes', 'pendiente'), ('alertas', 'avisos', 'pendiente'), ('denuncias', 'denuncias', None)):
         try:
             G[k] = ids(tok, col, est)
@@ -133,7 +148,8 @@ def main():
         NOM = {'ia': ('noticia de la IA', 'noticias de la IA'), 'refranes': ('refrán', 'refranes'),
                'alertas': ('alerta ciudadana', 'alertas ciudadanas'), 'denuncias': ('denuncia', 'denuncias'),
                'fotos': ('foto de la gente', 'fotos de la gente'),
-               'calendarios': ('calendario deportivo cambiado', 'calendarios deportivos cambiados')}
+               'calendarios': ('calendario deportivo cambiado', 'calendarios deportivos cambiados'),
+               'horarios': ('jornada de fútbol sin horarios', 'jornadas de fútbol sin horarios')}
         partes = ['%d %s' % (len(v), NOM[k][len(v) != 1]) for k, v in nuevos.items() if v]
         if nuevos.get('calendarios'):
             partes[-1] += ' (%s)' % ', '.join(sorted(set(i.split(':')[1] for i in nuevos['calendarios'])))
