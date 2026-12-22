@@ -1,0 +1,14 @@
+# Temporal (22 dic. 2026): diagnóstico de por qué la IA no lee las noticias. Se borra al terminar.
+name: Diagnóstico IA
+on:
+  push:
+    branches: [diag-ia]
+    paths: ['tools/diag_ia_22dic.py']
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/diag_ia_22dic.py
