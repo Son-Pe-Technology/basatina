@@ -1,6 +1,27 @@
 {
-"t": "2026-12-22T08:50Z",
+"t": "2026-12-22T09:20Z",
 "items": [
+{
+"t": "Una investigación liderada desde Navarra permite detectar signos de infarto con un reloj",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/investigacion-liderada-navarra-permite-detectar-signos-infarto-reloj-846796-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T08:59Z",
+"c": "Navarra"
+},
+{
+"t": "Gonzalo Oliver, de Grupo Enhol, se incorpora al Consejo de APD Navarra-La Rioja",
+"u": "https://navarracapital.es/gonzalo-oliver-de-grupo-enhol-se-incorpora-al-consejo-de-apd-navarra-la-rioja/",
+"f": "Navarra Capital",
+"d": "2026-12-22T08:57Z",
+"c": "Navarra"
+},
+{
+"t": "Osasuna ve difícil el fichaje de Mauro Arambarri",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/22/osasuna-ve-dificil-fichaje-mauro-arambarri-846789-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T08:53Z",
+"c": "Deportes"
+},
 {
 "t": "El programa solidario de la cadena de televisión 3Cat, La Mataró, elige un proyecto del Cima Universidad de Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/programa-solidario-cadena-television-3cat-mataro-elige-proyecto-cima-universidad-navarra-846793-15.html",
@@ -9,7 +30,7 @@
 "c": "Navarra"
 },
 {
-"t": "Cortada al tráfico por nieve la NA-137 Burgui-Isaba-Francia desde la Venta de Juan Pito",
+"t": "Nieve en Pagozelai, tormentas de granizo y mucha circulación de camiones en la A-15",
 "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/22/cortada-trafico-nieve-na-137-burgui-isaba-francia-venta-juan-pito-846790-26.html",
 "f": "Diario de Navarra",
 "d": "2026-12-22T08:25Z",
@@ -58,15 +79,15 @@
 "c": "El tiempo"
 },
 {
-"t": "Plantas de biogás, PSIS, subvenciones...: Los trámites que podrían estar bajo sospecha en Medio Ambiente",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/plantas-biogas-psis-subvenciones-tramites-sospecha-medio-ambiente-846762-15.html",
+"t": "Aierdi apunta a los cesados como denunciantes y ellos lo niegan",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/aierdi-apunta-cesados-denunciantes-niegan-846760-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-22T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Aierdi apunta a los cesados como denunciantes y ellos lo niegan",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/aierdi-apunta-cesados-denunciantes-niegan-846760-15.html",
+"t": "Plantas de biogás, PSIS, subvenciones...: Los trámites que podrían estar bajo sospecha en Medio Ambiente",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/plantas-biogas-psis-subvenciones-tramites-sospecha-medio-ambiente-846762-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-22T04:00Z",
 "c": "Navarra"
@@ -212,13 +233,6 @@
 "c": "Sucesos"
 },
 {
-"t": "El joven agresor del expresidente de la Generalitat Valenciana Carlos Mazón en una calle de Alicante se entrega a la Policía",
-"u": "https://www.cope.es/emisoras/comunidad-valenciana/alicante-provincia/alicante/noticias/joven-agresor-expresidente-generalitat-valenciana-carlos-mazon-calle-alicante-entrega-policia-20261221_3498195.html",
-"f": "COPE",
-"d": "2026-12-21T20:43Z",
-"c": "Sucesos"
-},
-{
 "t": "Graban a un conductor circulando por el carril-bici en Pío XII",
 "u": "https://www.diariodenavarra.es/multimedia/videos/navarra/pamplona-comarca/2026/12/21/graban-conductor-circulando-carril-bici-pio-xii.html",
 "f": "Diario de Navarra",
@@ -245,13 +259,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-21T18:29Z",
 "c": "Deportes"
-},
-{
-"t": "El día de los navarros, hora a hora: la cena empieza a las 20:50 y la mitad se acuesta antes de las 23:00",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/21/dia-navarros-hora-hora-cena-empieza-20-50-mitad-acuesta-dnexclusivo-846274-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-21T18:00Z",
-"c": "Navarra"
 },
 {
 "t": "Las sorpresas de Amaia en su fin de gira en Barcelona: un vestido con su cara, una 'vallaflauta' e invitados especiales",
@@ -615,13 +622,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/20/navarra-a-las-puertas-del-pico-de-la-gripe-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-20T13:34Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos de la nevada en el Pirineo de Navarra",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/sanguesa-merindad/2026/12/20/fotos-nevada-pirineo-navarra.html",
-"f": "Diario de Navarra",
-"d": "2026-12-20T13:18Z",
 "c": "Navarra"
 },
 {
