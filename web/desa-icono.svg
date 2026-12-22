@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Símbolo DESA dibujado para BasatiNA (22 dic. 2026): corazón blanco con rayo y cruz, sobre verde de seguridad -->
+  <rect width="100" height="100" rx="14" fill="#009640"/>
+  <path d="M78 6h9v9h9v9h-9v9h-9v-9h-9v-9h9z" fill="#fff"/>
+  <path d="M40 91C20 77 6 65 6 50c0-10 7-18 17-18 7 0 13 4 17 10 4-6 10-10 17-10 10 0 17 8 17 18 0 15-14 27-34 41z" fill="#fff"/>
+  <path d="M32 38h7l3 18 11-8-5 24h5l-9 14-7-14h5l3-14-11 8z" fill="#009640"/>
+</svg>
