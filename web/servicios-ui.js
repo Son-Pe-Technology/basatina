@@ -203,9 +203,12 @@ function gdJunta(L){const M=new Map();
     T.sort((a,b)=>a[0]-b[0]);
     for(let i=0;i<T.length&&T.length>1;i++){const j=T.findIndex((t,n)=>n!==i&&t[0]===T[i][1]);if(j>=0){T[i]=[T[i][0],T[j][1]];T.splice(j,1);i=-1;}}
     const x=r.slice();x[1]=T[0][0];x[2]=T[0][1];x[9]=T.length>1?T:null;return x;});}
+/* 22 dic. 2026: de madrugada, «Hoy» enseñaba solo las del día nuevo y no la que sigue de guardia desde anoche.
+   Las que entraron ayer y todavía no han acabado (21:00–10:00, o 24 horas) */
+function gdAhora(){const h=new Date().getHours();return GDD===0?gdJunta(gdDelDia(-1).filter(r=>r[2]<=r[1]&&h<r[2])).map(r=>{const x=r.slice();x[10]=1;return x;}):[];}
 const gdH=r=>r[9]?r[9].map(t=>`de ${t[0]}:00 a ${t[1]}:00`).join(' y '):r[1]===r[2]?`24 horas (de ${r[1]}:00 a ${r[2]}:00 del día siguiente)`:`de ${r[1]}:00 a ${r[2]}:00`;
 function gdFila(r,d){const t=String(r[7]||'').replace(/\s/g,''),pt=r[8];
-  return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>💊 ${esc(r[6])}</b><div class="s">📍 ${esc(r[5])} · ${esc(r[3])}</div><div class="s">🕐 Guardia ${esc(gdH(r))}${r[0]!==gdYmd(GDD)?' · guardia de la semana':''}</div>
+  return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>💊 ${esc(r[6])}</b><div class="s">📍 ${esc(r[5])} · ${esc(r[3])}</div><div class="s">🕐 ${r[10]?`<b>De guardia ahora</b>, hasta las ${esc(r[2])}:00`:`Guardia ${esc(gdH(r))}${r[0]!==gdYmd(GDD)?' · guardia de la semana':''}`}</div>
    <div class="row" style="margin-top:4px">${t?`<a class="btn" href="tel:${esc(t)}">📞 ${esc(r[7])}</a>`:''}<a class="btn" href="${pt?svMapa(pt[0],pt[1]):'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Farmacia '+r[5]+', '+r[3])}" target="_blank" rel="noopener">🧭 Cómo llegar</a></div></div>${d!=null?`<span class="note">${fmtN(d,d<10?1:0)} km</span>`:''}</div>`;}
 function gdRender(){const el=document.getElementById('gdList');if(!el)return;
   document.querySelectorAll('#gdDia button').forEach(b=>b.classList.toggle('on',+b.dataset.d===GDD));
@@ -213,9 +216,11 @@ function gdRender(){const el=document.getElementById('gdList');if(!el)return;
   const L=gdDelDia(GDD),sel=document.getElementById('gdZona'),Z=[...new Set(L.map(r=>r[4]))].sort((a,b)=>a.localeCompare(b,'es'));
   if(sel.options.length-1!==Z.length){const v=sel.value;sel.innerHTML='<option value="">Todas las zonas de guardia</option>'+Z.map(z=>`<option${z===v?' selected':''}>${esc(z)}</option>`).join('');}
   if(!L.length){el.innerHTML='<div class="note">Todavía no están publicadas las guardias de ese día. Llama al Colegio de Farmacéuticos.</div>';return;}
-  let V;if(GDPOS&&!sel.value){V=gdJunta(L).filter(r=>r[8]).map(r=>[r,km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1])]).sort((a,b)=>a[1]-b[1]).slice(0,8);el.innerHTML=V.map(x=>gdFila(x[0],x[1])).join('');return;}
-  V=sel.value?L.filter(r=>r[4]===sel.value):L;const g={};V.forEach(r=>(g[r[4]]=g[r[4]]||[]).push(r));
-  el.innerHTML=Object.keys(g).sort((a,b)=>a.localeCompare(b,'es')).map(z=>`<div class="amDay" style="text-transform:none">${esc(z)}</div>`+gdJunta(g[z]).map(r=>gdFila(r,GDPOS&&r[8]?km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1]):null)).join('')).join('');}
+  const lista=(R,junta)=>{if(GDPOS&&!sel.value)return junta(R).filter(r=>r[8]).map(r=>[r,km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1])]).sort((a,b)=>a[1]-b[1]).slice(0,8).map(x=>gdFila(x[0],x[1])).join('');
+    const g={};(sel.value?R.filter(r=>r[4]===sel.value):R).forEach(r=>(g[r[4]]=g[r[4]]||[]).push(r));
+    return Object.keys(g).sort((a,b)=>a.localeCompare(b,'es')).map(z=>`<div class="amDay" style="text-transform:none">${esc(z)}</div>`+junta(g[z]).map(r=>gdFila(r,GDPOS&&r[8]?km(GDPOS.la,GDPOS.lo,r[8][0],r[8][1]):null)).join('')).join('');};
+  const N0=lista(gdAhora(),x=>x),T=s=>`<div style="font-weight:700;margin:12px 2px 6px">${s}</div>`;
+  el.innerHTML=(N0?T('🌙 De guardia ahora')+N0+T('☀️ Guardias de hoy'):'')+lista(L,gdJunta);}
 function gdInit(){const c=document.getElementById('gdC');if(!c)return;
   if(!c.dataset.ok){c.dataset.ok=1;document.querySelectorAll('#gdDia button').forEach(b=>b.onclick=()=>{GDD=+b.dataset.d;gdRender();});
     document.getElementById('gdZona').onchange=gdRender;
