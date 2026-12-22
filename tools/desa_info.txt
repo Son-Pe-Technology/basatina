@@ -1,3 +1,217 @@
 Generado 2026-12-22 · 102 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
+LUGAR Policía Municipal de Pamplona | 42.81915, -1.65681 | police  | 
+LUGAR Policia Municipal - Udaltzaingoa | 42.83586, -1.67472 | police  | 
+LUGAR Guardia Civil | 42.32796, -1.74302 | police  | 
+LUGAR None | 42.05546, -1.60330 | police  | 
+LUGAR Guardia Civil | 42.58838, -1.76079 | police  | 
+LUGAR Guardia Civil | 42.33646, -1.93495 | police  | 
+LUGAR spinning | 42.81605, -1.66370 | sports_centre spinning | 
+LUGAR Udaltzaingoa | 42.82302, -1.61385 | police  | 
+LUGAR Policía Foral | 42.53025, -1.67260 | police  | 
+LUGAR Guardia Civil | 42.89737, -2.18320 | police  | 
+LUGAR Policía Municipal de Barañain | 42.80463, -1.68470 | police  | 
+LUGAR None | 43.03442, -2.18681 | police  | 
+LUGAR Policía Foral | 42.81602, -1.64301 | police  | 
+LUGAR Goardia Zibilaren Koartela | 42.93666, -1.50155 | police  | 
+LUGAR Juzgado de Paz Barañain | 42.80597, -1.67945 | police  | 
+LUGAR Foruzaingoa - Policía Foral de Navarra | 42.81403, -1.62538 | police  | 
+LUGAR Piscinas Cubiertas Polideportivo | 42.79022, -1.62243 | swimming_pool  | 
+LUGAR Antigua oficina DNI y Pasaporte | 42.81067, -1.63905 | police  | Calle Francisco Bergamín
+LUGAR Policía Local | 42.17943, -1.75208 | police  | 
+LUGAR Cuartel de la Guardia Civil | 42.02319, -1.49280 | police  | Calle Valero Bermejo
+LUGAR Antsoaingo udaltzaingoa | 42.83404, -1.63884 | police  | 
+LUGAR Fitness19 | 42.83172, -1.61665 | sports_centre  | Ronda de Pamplona Norte
+LUGAR Policía Municipal | 42.42432, -2.07831 | police  | 
+LUGAR Navarra Padel Máster Club | 42.79558, -1.61370 | sports_centre padel | 
+LUGAR Oficina DNI y Pasaporte | 42.81123, -1.63229 | police  | Calle Pascual Madoz
+LUGAR Policía Municipal de Villava | 42.83219, -1.60745 | police  | Calle Mayor
+LUGAR Guardia Civil | 42.05943, -1.59969 | police  | Calle Aranaz y Vides
+LUGAR Policía Foral | 42.04190, -1.62109 | police  | Carretera Tudela - Tarazona
+LUGAR Civivox Milagrosa | 42.80412, -1.63605 | community_centre  | 
+LUGAR Civivox Condestable | 42.81829, -1.64561 | community_centre  | 
+LUGAR Oficina de objetos perdidos | 42.81884, -1.65675 | police  | 
+LUGAR Policía Foral | 42.74270, -1.63279 | police  | 
+LUGAR Guardia Civil | 42.11626, -1.78052 | police  | 
+LUGAR Udaltzaingoa | 42.89486, -2.16872 | police  | 
+LUGAR Gendarmerie nationale | 43.16917, -1.24305 | police  | 
+LUGAR Gendarmerie nationale | 43.18159, -1.34065 | police  | 
+LUGAR Policía | 43.10907, -1.28243 | police  | 
+LUGAR Guardia Civil | 42.96013, -1.61624 | police  | 
+LUGAR Restaurante Molino de Caparroso | 42.81784, -1.63659 | restaurant  | Camino Molino de Caparroso
+LUGAR Centro Público de Educación Básica de Personas Adultas José María Iribarren | 42.81090, -1.67106 | school  | Calle Bartolomé de Carranza
+LUGAR Oronozko Guardia Zibila | 43.13889, -1.60880 | police  | Avenida Martín Urrutia
+LUGAR Frontón de la UPNA | 42.79624, -1.62965 | pitch pelota | 
+LUGAR Piscinas de la UPNA | 42.79653, -1.62884 | sports_centre swimming | 
+LUGAR Guardia Civil | 42.05798, -1.85532 | police  | 
+LUGAR Biblioteca Civivox Iturrama | 42.80582, -1.65184 | library  | Calle Esquíroz
+LUGAR Biblioteca Civivox San Jorge | 42.82229, -1.66831 | library  | Calle del Doctor Gortari
+LUGAR Civivox Mendillorri | 42.81036, -1.61783 | bicycle_rental  | 
+LUGAR Udaltzaingoa | 43.19009, -2.05674 | police  | 
+LUGAR Udaltzaingoa | 43.05384, -2.17917 | police  | Kale Nagusia
+LUGAR Escuela Takumi - Dojo Chushinkan | 42.80454, -1.64677 | sports_hall aikido | Calle Abejeras
+LUGAR Guardia Civil de Sádaba | 42.28225, -1.26927 | police  | 
+LUGAR Policía Municipal | 42.80780, -1.69016 | police  | 
+LUGAR Policía Foral | 42.05926, -1.61471 | police  | 
+LUGAR None | 42.67404, -2.03266 | police  | 
+LUGAR Policía Local | 42.33873, -1.79739 | police  | 
+LUGAR Estadio El Sadar | 42.79665, -1.63713 | stadium soccer | Calle Sadar
+LUGAR Berriozarko futbol zelaia | 42.83757, -1.67840 | pitch soccer | 
+LUGAR Parking del Polideportivo | 42.79512, -1.62974 | parking  | 
+LUGAR Campo Municipal "El Soto" | 42.82154, -1.61841 | pitch baseball | 
+LUGAR Avance Ezcabarte | 42.84395, -1.60902 | pitch soccer | 
+LUGAR Nafarroako Unibertsitate Pabilioia | 42.79644, -1.62924 | sports_hall handball | 
+LUGAR Skate Park Antoniutti | 42.81591, -1.65407 | pitch skateboard | 
+LUGAR Guardia Civil | 43.05126, -2.18576 | police  | Agirrebidea
+LUGAR Municipal Valle de Aranguren | 42.79050, -1.62221 | sports_centre multi | 
+LUGAR Frontón López | 42.80660, -1.65199 | sports_centre pelota | 
+LUGAR Frontón Labrit Pilotalekua | 42.81716, -1.63903 | stadium pelota | Calle Juan de Labrit
+LUGAR Civivox Iturrama | 42.80561, -1.65195 | community_centre  | Calle Esquíroz
+LUGAR SCDR Anaitasuna | 42.81912, -1.65859 | sports_centre multi | López-Sanz doktorearen kalea
+LUGAR Campo Mutilbasket | 42.79002, -1.62338 | pitch basketball | 
+LUGAR UD Mutilvera | 42.79040, -1.62109 | pitch soccer | 
+LUGAR Campo Mutilvera | 42.78953, -1.62228 | pitch soccer | 
+LUGAR Campo Mutilbasket | 42.79044, -1.62255 | pitch basketball | 
+LUGAR Polideportivo Hermanos Indurain kiroldegia | 42.83059, -1.61369 | sports_centre  | 
+LUGAR Ertzaintza | 43.13571, -2.07219 | police  | 
+LUGAR campo de fútbol Irati futbol zelaia | 42.82801, -1.65441 | pitch soccer | 
+LUGAR CD Itaroa Huarte | 42.82877, -1.59717 | pitch soccer | 
+LUGAR Larrabide | 42.80812, -1.64090 | sports_centre multi | Calle Sangüesa
+LUGAR Oberena | 42.80434, -1.63727 | sports_centre multi | Calle Sebastián Albero
+LUGAR Polideportivo Arrosadia | 42.80350, -1.63589 | sports_hall  | Calle Tajonar
+LUGAR Pista Polideportiva | 42.79612, -1.62996 | pitch soccer | 
+LUGAR Guardia Civil | 42.80912, -1.64278 | police  | 
+LUGAR None | 43.18193, -1.34092 | police  | 
+LUGAR Polideportivo y Trinquete de Mendillorri | 42.80841, -1.61822 | sports_centre pelota | Calle Concejo de Sarriguren kontzejua kalea
+LUGAR Barañaingo kiroldegia | 42.80370, -1.68162 | sports_centre  | 
+LUGAR Sociedad Deportiva Lagunak | 42.80651, -1.68987 | sports_centre  | 
+LUGAR Civivox Mendillorri | 42.81004, -1.61762 | community_centre  | 
+LUGAR Ciudad Deportiva Sarriguren | 42.81313, -1.59347 | sports_centre  | 
+LUGAR Guardia Civil | 42.22769, -2.09758 | police  | 
+LUGAR Instalaciones deportivas Zizur Mayor | 42.78724, -1.69025 | sports_centre multi | 
+LUGAR Estadio Larrabide | 42.80804, -1.64183 | pitch soccer | 
+LUGAR Centro Deportivo Sociocultural Militar La Ciudadela | 42.81686, -1.65377 | sports_centre  | Basotxo kalea
+LUGAR Antiguo Molino de Caparroso | 42.81777, -1.63658 | yes  | 
+LUGAR Nafarroa Arena | 42.79594, -1.63540 | stadium  | Aizagerria kalea
+LUGAR Kordobako kiroldegia | 42.79397, -1.63895 | sports_centre  | 
+LUGAR Polideportivo Universidad de Navarra | 42.79746, -1.65528 | sports_centre  | 
+LUGAR futbol zelaia | 42.81960, -1.62611 | pitch soccer | 
+LUGAR Polideportivo Orvina kiroldegia | 42.83397, -1.62641 | sports_centre  | 
+LUGAR Zizur Txikiko Udal Kirol Instalazioak | 42.78818, -1.68115 | sports_centre swimming;padel;futsal;multi | Calle Etxepea kalea
+LUGAR Club Tenis Pamplona | 42.80665, -1.63218 | sports_centre multi | Calle Monjardín
+LUGAR Guardia Civil | 42.18599, -1.74853 | police  | 
+LUGAR futbito zelaia | 42.80993, -1.62044 | pitch soccer | 
+LUGAR Piscinas de Burlada | 42.82094, -1.61922 | sports_centre  | 
+LUGAR Campo de Lezkairu | 42.80730, -1.62323 | pitch soccer | 
+LUGAR Pistas de Atletismo El Soto | 42.82092, -1.61685 | stadium  | 
+LUGAR Centro Recreativo Guelbenzu | 42.80596, -1.63834 | sports_centre  | Calle Juan María Guelbenzu
+LUGAR Estadio Lorenzo Goikoa Futbolzelaia | 42.82963, -1.61399 | sports_centre  | 
+LUGAR Beisbol zelaia | 42.81686, -1.62778 | pitch baseball | 
+LUGAR Donibane Kirol Elkatea | 42.81465, -1.66950 | sports_centre multi | Avenida Sancho el Fuerte s / n
+LUGAR None | 42.48275, -1.82202 | police  | 
+LUGAR Polideportivo José María Iribarren | 42.81083, -1.67011 | sports_centre  | Calle Ermitagaña
+LUGAR Complejo Deportivo Martiket Kiroldegia | 42.83347, -1.60411 | sports_centre  | 
+LUGAR Piscina cubierta | 42.83391, -1.60333 | sports_centre swimming | 
+LUGAR Polideportivo | 42.80919, -1.66635 | sports_centre multi | 
+LUGAR AD San Juan | 42.81419, -1.67029 | pitch soccer | 
+LUGAR Cancha de pádel | 42.81843, -1.62685 | pitch padel | 
+LUGAR Pistas de frontenis | 42.81835, -1.62671 | pitch table_tennis | 
+LUGAR Pistas de pádel descubiertas | 42.81825, -1.62652 | pitch padel | 
+LUGAR Pistas de pádel cubiertas | 42.81816, -1.62693 | pitch padel | 
+LUGAR Fronton | 42.81856, -1.62674 | pitch pelota | 
+LUGAR Frontón | 42.81825, -1.62620 | pitch pelota | 
+LUGAR Ugarrandia kiroldegia | 42.82757, -1.59545 | sports_centre  | 
+LUGAR Guardia Civil | 42.22803, -1.88302 | police  | 
+LUGAR Zizur Txikia frontoia | 42.78639, -1.67773 | pitch pelota | 
+LUGAR SDC Etxabakoitz KKE | 42.80161, -1.67360 | sports_centre  | Calle San Raimundo
+LUGAR CA Osasuna | 42.79667, -1.63713 | pitch soccer | 
+LUGAR Cuartel de la Guardia Civil | 42.51872, -1.67699 | police  | 
+LUGAR Polideportivo Municipal Zizur Mayor | 42.78660, -1.68969 | sports_centre  | 
+LUGAR Pistas de pádel | 42.78715, -1.68932 | pitch padel | 
+LUGAR Foruzaingoa | 42.89117, -2.16439 | police  | Iruñeko Etorbidea
+LUGAR S.C.D.R Anaitasuna | 42.81912, -1.65852 | stadium futsal | 
+LUGAR CD Amaya | 42.81805, -1.62658 | sports_centre multi | Beloso Bajo
+LUGAR Gazte Berriak | 42.83589, -1.63885 | pitch soccer | 
+LUGAR Polideportivo de Azpilagaña | 42.80141, -1.64789 | sports_centre  | 
+LUGAR Guardia Civil | 42.41959, -2.07548 | police  | 
+LUGAR Frontón de Mutilva Alta | 42.80046, -1.61874 | pitch pilota | 
+LUGAR Artika kirol hiria | 42.83410, -1.65658 | sports_centre multi | 
+LUGAR Atarrabiako Pilotalekua | 42.83186, -1.60650 | sports_centre pelota | Udaletxe plaza
+LUGAR Pistas de pádel | 42.83472, -1.60344 | pitch padel | 
+LUGAR Jaula futbito | 42.83472, -1.60357 | pitch soccer | 
+LUGAR Edificio Martiket | 42.83240, -1.60467 | sports_centre  | 
+LUGAR Minifrónton grande | 42.83237, -1.60431 | pitch pelota | 
+LUGAR Minifrontón mediano | 42.83233, -1.60440 | pitch pelota | 
+LUGAR Civivox Jus la Rocha | 42.82536, -1.64759 | community_centre  | 
+LUGAR Fronton Askatasuna | 42.82552, -1.61126 | sports_centre pelota | 
+LUGAR Polideportivo Municipal Elizgibela | 42.82529, -1.61218 | sports_centre handball;basketball;soccer;judo;gymnastics | 
+LUGAR Aranzadiko Baserri Eskola | 42.82919, -1.63994 | civic  | 
+LUGAR Escuela de Seguridad de Navarra | 42.74284, -1.63284 | police  | 
+LUGAR Polideportivo Berriozar Kiroldegia | 42.83818, -1.67126 | sports_centre  | Calle Cendea de Ansoáin
+LUGAR Pista Marta Mendia | 42.83856, -1.65713 | pitch soccer | 
+LUGAR Trinketea | 42.80455, -1.63656 | pitch pelota | 
+LUGAR Aquabide | 42.80750, -1.64059 | sports_centre  | Calle Sangüesa
+LUGAR None | 42.04191, -1.62106 | police  | 
+LUGAR Guardia Zibila | 42.99450, -1.32940 | police  | 
+LUGAR polideportivo Arrotxapea kiroldegia | 42.82751, -1.65515 | sports_centre  | 
+LUGAR Guardia Civil | 42.52554, -1.37061 | police  | 
+LUGAR Guardia Civil | 42.22133, -2.00644 | police  | 
+LUGAR Cuartel de la Guardia Civil de Sos | 42.49343, -1.21615 | police  | Plaaza de Aragón
+LUGAR Frontón Artica - Artikako Pilotalekua | 42.83884, -1.65741 | pitch pelota | 
+LUGAR Polideportivo del Santa Luisa | 42.80605, -1.67672 | sports_centre  | 
+LUGAR Guardia Civil | 42.57938, -1.28290 | police  | San Babil karrika
+LUGAR Policía Nacional | 42.81757, -1.62238 | police  | 
+LUGAR Comisaría De Policía Foral De Navarra De Elizondo | 43.14863, -1.52133 | police  | calle Alkurruntz karrika
+LUGAR UDC Arrotxapea KKE | 42.82942, -1.65257 | sports_centre  | Calle Las Cendeas
+LUGAR Idaki | 42.83519, -1.63926 | sports_centre  | 
+LUGAR Guardia Civil | 42.17163, -1.69096 | police  | 
+LUGAR Dirección General de la Guardia Civil | 42.73776, -1.63564 | police  | 
+LUGAR Igueldea | 42.84389, -1.60897 | sports_centre  | 
+LUGAR Campo Municipal de Erripagaina | 42.81758, -1.61579 | sports_centre  | 
+LUGAR CD Beti Onak | 42.82962, -1.61398 | pitch soccer | 
+LUGAR cuartel Guardia Civíl | 42.48402, -1.97689 | police  | 
+LUGAR Policía Municipal de Zizur Mayor | 42.79308, -1.69804 | police  | Calle Arridia
+LUGAR Frontón San Jorge - Sanduzelai pilotalekua | 42.82317, -1.66073 | sports_centre pelota | 
+LUGAR Civivox Pompelo | 42.81485, -1.63562 | community_centre  | 
+LUGAR Frontón Jito-Alai | 42.81750, -1.63864 | pitch pelota | 
+LUGAR Campo de fútbol | 42.78689, -1.68951 | pitch soccer;futsal | 
+LUGAR Piscina cubierta | 42.78654, -1.68991 | sports_centre swimming | 
+LUGAR Frontón mediano | 42.78689, -1.68898 | pitch pelota | 
+LUGAR Guardia Civil Calahorra | 42.31048, -1.96193 | police  | 
+LUGAR Baluarte de Labrit | 42.81779, -1.63844 | yes  | 
+LUGAR Polideportivo de Buztintxuri | 42.83047, -1.66811 | sports_centre multi | 
+LUGAR Cuartel de Tolosa | 43.13000, -2.07841 | police  | 
+LUGAR None | 42.67154, -2.02798 | police  | 
+LUGAR Puesto de Estella | 42.67153, -2.02796 | police  | Calle Plaza Mercado Viejo
+LUGAR Aquavox | 42.81741, -1.64047 | sports_centre  | Calle San Agustín
+LUGAR None | 43.14877, -1.52138 | police  | 
+LUGAR Cuartel de Elizondo | 43.14774, -1.52195 | police  | Erabeta karrika
+LUGAR Guardia Civil | 42.24363, -1.76961 | police  | 
+LUGAR None | 42.67613, -1.81841 | police  | Carretera Señorío de Sarriá
+LUGAR Casa Cuartel de Lumbier | 42.65330, -1.30588 | police  | Calle San Juan
+LUGAR Ertzaintza | 43.04540, -2.19358 | police  | 
+LUGAR None | 42.04201, -1.62144 | police  | 
+LUGAR Berriozarko udal zelaiak | 42.83759, -1.67872 | sports_centre  | 
+LUGAR Campo de Softball de Rochapea | 42.83166, -1.65175 | pitch softball | 
+LUGAR None | 42.06568, -1.61316 | police  | 
+LUGAR Guardia Civil de Trafico | 42.03359, -1.63307 | police  | 
+LUGAR Pilotalekua | 42.80415, -1.63646 | pitch pelota | 
+LUGAR None | 42.47527, -1.65009 | police  | 
+LUGAR Civivox Arrosadia | 42.80413, -1.63600 | community_centre  | 
+LUGAR Frontón | 42.81109, -1.61731 | pitch pelota;frontenis | 
+LUGAR Pistas de atletismo 'Hiru-herri' | 42.82088, -1.61686 | pitch athletics;soccer | 
+LUGAR None | 42.81385, -1.62487 | police  | 
+LUGAR Guardia Civil | 42.33853, -1.80776 | police  | 
+LUGAR Policia Foral-Foruzaingoa | 42.57864, -1.28700 | police  | 
+LUGAR Complejo Deportivo Aranzadi | 42.82446, -1.64235 | sports_centre  | Calle Vuelta de Aranzadi
+LUGAR Club Natación Pamplona | 42.81708, -1.63500 | sports_centre multi | Playa Caparroso
+LUGAR Instalaciones Deportivas UPNA | 42.79530, -1.62754 | sports_centre multi | Campus Arrosadia, Edificio Secuoya
+LUGAR Plaza de Toros de Pamplona | 42.81590, -1.63947 | stadium bullfighting | Calle Amaya
+LUGAR Parque Aranzadi | 42.82685, -1.64009 | park  | 
+LUGAR Aquavox San Jorge-Sanduzelai | 42.81663, -1.67714 | sports_centre multi | Carretera Cementerio
+LUGAR UDC Txantrea KKE | 42.82867, -1.63533 | sports_centre multi | Calle Imarcoain
+LUGAR CD Larraina KZ | 42.81743, -1.65513 | sports_centre multi | Calle Cuesta de La Reina
+LUGAR Complejo Deportivo Areta | 42.82922, -1.59726 | sports_centre  | 
+LUGAR Joanes Labritekoa kalea | 42.81666, -1.63983 | None  | 
+LUGAR Red de Civivox Pamplona-Iruña | 42.81477, -1.64289 | None  | 
