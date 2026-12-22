@@ -36,6 +36,10 @@ ROBOTS = [
     ("aemet-municipios.yml", 240, 37, None, None),                 # AEMET por municipios
     ("tiempo-mapa.yml",     180, 41, None, None),                  # mapa del tiempo de Navarra
     ("pages.yml",           180, 41, None, None),                  # publicar la web
+    # semanales: 10080 minutos, y el desfase se cuenta desde el jueves a las 0:00 (el 1 ene. 1970 fue jueves)
+    ("deporte.yml",       10080, 5640, None, None),                # Deporte, domingos a las 22:00 (22 dic. 2026)
+    ("deporte.yml",       10080, 6180, None, None),                # Deporte, lunes a las 7:00
+    ("deporte.yml",       10080, 9060, None, None),                # Deporte, miércoles a las 7:00
     ("viaje.yml",           360, 23, range(6, 23), None),          # gasolineras, recarga, puertos
 ]
 
@@ -77,6 +81,8 @@ def main():
             continue
         turno = (minutos - desfase) // cada          # cambia una vez cada «cada» minutos, en el minuto «desfase»
         clave = archivo + ("|" + json.dumps(entradas, sort_keys=True) if entradas else "")
+        if cada == 10080:
+            clave += "|%d" % desfase                 # varias vueltas a la semana del mismo robot
         if est.get(clave) == turno:
             continue
         if clave not in est:                         # la primera vez solo se apunta, para no lanzarlo todo de golpe

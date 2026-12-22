@@ -1,4 +1,4 @@
-# Actualiza «Qué hacer → Deporte navarro» (deporte/partidos.json). Se ejecuta los miércoles.
+# Actualiza «Qué hacer → Deporte navarro» (deporte/partidos.json). Se ejecuta los domingos (22:00), lunes y miércoles (7:00).
 #  · Pelota: cartelera de la Federación Navarra de Pelota (fnpelota.com). Solo el Campeonato
 #    Navarro de Clubes (sénior) de División de Honor, 1ª y 2ª; fuera Juegos Deportivos (escolares).
 #  · Baloncesto: ligas sénior de la Federación Navarra de Baloncesto (2ª División, 1ª y 2ª Autonómica).
@@ -244,11 +244,15 @@ P = [x for x in P if (x.get("ff") or x.get("f", "")) >= (desde60 if x.get("dep")
 # segundos y como mucho al tercero». Fuera las categorías de críos y los partidos en los que juega el cuarto
 # equipo de un club o más («D», «E», «F»…). Se aplica a todo, también a lo metido a mano.
 FUERA_CAT = ("Alevín", "Benjamín", "Fútbol base femenino")
+# 22 dic. 2026 (Pedro): de cada deporte, las ligas por encima de las navarras y las primeras ligas navarras. En fútbol se
+# van las «Segunda» de base (Juvenil, Cadete e Infantil); Primera Regional se queda porque juegan los equipos de los pueblos.
+FUERA_LIGA = re.compile(r"^Segunda (Juvenil|Cadete|Infantil)", re.I)
 def letra(n):
     m = re.search(r'\s["“]?([A-Z])["”]?$', (n or "").strip())
     return m.group(1) if m else ""
 def vale(x):
     if x.get("cat") in FUERA_CAT: return False
+    if x.get("dep") == "futbol" and FUERA_LIGA.search(x.get("comp") or ""): return False
     if x.get("vis") and x.get("dep") in ("futbol", "sala", "balonm", "balonc"):
         return all(letra(n) in ("", "A", "B", "C") for n in (x.get("loc"), x.get("vis")))
     return True
