@@ -1,0 +1,13 @@
+# Partidos de balonmano para BasatiNA: lo llama balonmano.timer cada mañana
+[Unit]
+Description=BasatiNA: partidos de balonmano
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/deporte/balonmano.py
+TimeoutStartSec=1800

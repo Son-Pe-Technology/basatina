@@ -1,0 +1,12 @@
+# Cada mañana a las 6:20, antes del robot de Deporte de los miércoles (7:00)
+[Unit]
+Description=BasatiNA: balonmano cada mañana
+
+[Timer]
+OnCalendar=*-*-* 06:20
+AccuracySec=1min
+# si el HP estaba apagado a esa hora, lo hace al encenderse
+Persistent=true
+
+[Install]
+WantedBy=timers.target
