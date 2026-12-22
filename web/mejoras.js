@@ -334,9 +334,9 @@ if(typeof APP==='undefined'||!APP){
 /* =====================================================================
    5. 🛒 SUPERMERCADOS Y MERCADOS (web/tiendas.js)
    ===================================================================== */
-let SUV='super',SUQ='',SUM='',SUC=false,SUN=40;
+let SUV='mercado',SUQ='',SUM='',SUC=false,SUN=40;
 svSec('super',`<div class="card"><b>🛒 Supermercados y mercados</b><div class="note">Supermercados y mercados municipales de Navarra, con horario (si se conoce), cómo llegar y teléfono. Los mercadillos de cada semana están en 🧺 Mercados semanales.</div>
-  <div class="seg" id="suSeg" style="margin-top:8px"><button class="btn on" data-v="super">🛒 Supermercados</button><button class="btn" data-v="mercado">🏛️ Mercados</button><button class="btn" data-v="semana">🧺 Mercadillos</button></div>
+  <div class="seg" id="suSeg" style="margin-top:8px"><button class="btn on" data-v="mercado">🏛️ Mercados</button><button class="btn" data-v="semana">🧺 Mercadillos</button><button class="btn" data-v="super">🛒 Supermercados</button></div>
   <div style="display:flex;gap:6px;margin-top:8px"><input id="suQ" class="town" type="search" placeholder="🔎 Pueblo, calle o nombre" style="flex:1;min-width:0"><button class="btn" id="suC">📍 Cerca de mí</button></div>
   <select id="suM" class="town" style="width:100%;margin-top:6px"></select></div>
   <div class="card" id="suList"><div class="note">Cargando…</div></div>
@@ -420,7 +420,7 @@ async function mdRender(){const el=$('mdBody');if(!el)return;const hoy=hoyYmd();
   el.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><button class="btn" id="mdP">‹</button><b>${cap1(d1.toLocaleDateString('es-ES',{month:'long',year:'numeric'}))}</b><button class="btn" id="mdN">›</button></div>
      <div class="calG calH">${['L','M','X','J','V','S','D'].map(x=>`<div>${x}</div>`).join('')}</div><div class="calG">${g}</div>
      <div style="margin-top:8px"><b>${cap1(fLarga(MDS))}</b>${dia.length?dia.map(fila).join(''):'<div class="note">Ese día no tienes partidos.</div>'}</div></div>
-   <div class="card"><b>📅 Próximos partidos (${prox.length})</b>${prox.length?prox.map(fila).join('')+`<div class="row" style="margin-top:6px"><button class="btn pri" id="mdTodo" style="flex:1">📲 Pasar todos al calendario del móvil</button></div>`:'<div class="note">Aún no hay partidos. Ve a Qué hacer → 🏆 Deporte navarro y marca ☆ tus equipos, sigue una liga o toca ➕ en un partido.</div>'}</div>
+   <div class="card"><b>📅 Próximos eventos (${prox.length})</b>${prox.length?prox.map(fila).join('')+`<div class="row" style="margin-top:6px"><button class="btn pri" id="mdTodo" style="flex:1">📲 Pasar todos al calendario del móvil</button></div>`:'<div class="note">Aún no hay partidos. Ve a Qué hacer → 🏆 Deporte navarro y marca ☆ tus equipos, sigue una liga o toca ➕ en un partido.</div>'}</div>
    <div class="card"><b>⭐ Mis equipos y ligas</b>${F.eq.length||F.comp.length?[...F.eq.map(n=>['eq',n,'👕 '+dpEqNom(n)]),...F.comp.map(k=>['comp',k,'🏆 '+k.split('|')[1]])].map(([t,v,l])=>`<div class="st"><span>${esc(l)}</span><button class="btn" data-fx="${t}" data-fv="${esc(v)}">✕</button></div>`).join(''):'<div class="note">Todavía no tienes favoritos.</div>'}
      <div class="row" style="margin-top:6px"><button class="btn" onclick="showTab('deporte')">🏆 Ir a Deporte navarro</button></div></div>
    <div class="note">Tu calendario deportivo se guarda solo en este dispositivo (entra en la «📦 Copia de mis datos» de Ajustes). «Al calendario del móvil» abre Google Calendar con el partido ya apuntado. «Pasar todos» crea un archivo .ics que puedes abrir con tu calendario o guardar en Drive.</div>`;

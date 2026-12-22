@@ -30,7 +30,7 @@ const GRUPOS=[
  ['Naturaleza','foto-panel-naturaleza2.webp','Pedrito',['biodiversidad','ident','enp','medic','setas']],   // 20 dic. 2026 (Sonia): la ardilla (foto-ppal-naturaleza.jpg de Drive)
  ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia U.P.',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia U.P.'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia U.P.'],
- ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
+ ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','desa','centros','salud','vivienda','empleo','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
  ['Agenda cultural','foto-menu-ocio.webp','Pedrito',['agcalendario','cines','agteatro','agconciertos','agexpo','agtalleres','agdanza','agfiestas','agotros'],'foto-panel-ocio.webp','Sonia U.P.'],
  ['Deporte','foto-cab2-deporte.webp','Pedrito',DEP,'foto-panel-deporte.webp','Pedrito'],
@@ -49,7 +49,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  gps:['GPS','La carretera más rápida'],incid:['Carreteras','Incidencias, obras y cortes'],radares:['Radares','Fijos y de tramo'],camaras:['Cámaras','En directo'],
  vias3:['Tiempo en carretera'],gas:['Gasolineras','Precios de hoy'],transp:['Recarga eléctrica'],bus:['Transporte público','Villavesas, autobuses y tren'],
  comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Supermercados y mercadillos'],temporada:['Productos de temporada'],
- farmacia:['Farmacias'],centros:['Centros de salud'],salud:['Tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],
+ farmacia:['Farmacias'],desa:['Puntos DESA','Desfibriladores cerca de ti'],centros:['Centros de salud'],salud:['Tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],
  empleo:['Empleo','Ofertas en Navarra'],voluntariado:['Voluntariado','Echa una mano'],mascotas:['Peludos','Veterinarios y sitios'],
  cultura:['Agenda cultural','Qué hacer estos días'],cines:['Cine','La cartelera de hoy'],agteatro:['Teatro'],agconciertos:['Conciertos','Música y coros'],agexpo:['Exposiciones y charlas'],agtalleres:['Talleres'],agdanza:['Danzas'],
  agfiestas:['Navarra en fiestas'],agotros:['Otros'],agcalendario:['Calendario','Todos los eventos juntos'],juegos:['Juegos','Aitaball, trivial y más'],

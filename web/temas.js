@@ -259,7 +259,8 @@ hook('nieve',nvRender);
 /* =====================================================================
    4. 🐕 MASCOTAS
    ===================================================================== */
-const MA_T=[['vet','🩺 Veterinarios'],['park','🐕 Zonas para perros'],['prot','🏠 Protectoras'],['tienda','🛍️ Tiendas'],['consejos','💡 Consejos']];
+/* 21 dic. 2026 (Sonia): primero los consejos, luego zonas para perros (con mapa), veterinarios, protectoras y tiendas */
+const MA_T=[['consejos','💡 Consejos'],['park','🐕 Zonas para perros'],['vet','🩺 Veterinarios'],['prot','🏠 Protectoras'],['tienda','🛍️ Tiendas']];
 const MA_C=[
  ['🐛','Procesionaria del pino','De finales de invierno a primavera baja de los pinos en filas. Sus pelos urticantes son muy peligrosos para los perros (lengua y boca). Si la toca: lava con agua sin frotar y ve al veterinario ya.'],
  ['🌾','Espigas en verano','Se clavan en orejas, nariz y entre los dedos. Revisa a tu perro al volver de campo. Si estornuda mucho o sacude la cabeza, al veterinario.'],
@@ -269,7 +270,7 @@ const MA_C=[
  ['🐄','Ganado y fauna','En el monte, perro atado cerca de vacas, ovejas, yeguas y mastines, y en espacios protegidos y épocas de cría. Respeta las señales de cada zona.'],
  ['🚮','Recoge siempre','Lleva bolsas y agua para limpiar el pis en la calle. Es lo justo y en muchos pueblos hay multas.'],
  ['🆔','Microchip y registro','Los perros, gatos y hurones tienen que llevar microchip y estar registrados. Si se pierde, avisa a tu veterinario, a la Policía Municipal y a las protectoras de la zona.']];
-let MAT='vet',MAQ='',MAPOS=null;
+let MAT='consejos',MAQ='',MAPOS=null,MAM=null,MASEL=null,MALV=[];
 // Clínicas que salen siempre las primeras en Veterinarios (petición de Pedro, 21 nov. 2026). Nombre exacto, como en OpenStreetMap.
 const MA_PRIMERAS=['Clínica veterinaria Aoiz'];
 // Datos que nos han pasado de una clínica (tienen prioridad sobre OpenStreetMap). Clave = nombre exacto de OpenStreetMap.
@@ -278,16 +279,18 @@ const MA_DATOS={'Clínica veterinaria Aoiz':{d:'Calle Aoiz, 18, bajo (Segundo En
 svSec('mascotas',`<div class="card"><b>🐾 Peludos en Navarra</b><div class="note">Veterinarios, zonas para soltar al perro, protectoras y tiendas, y consejos para el campo.</div>
  <div class="tmChips" id="maT"></div><div class="row" id="maBus"><input id="maQ" class="town" placeholder="🔎 Buscar por pueblo o nombre…" style="flex:1;min-width:0"><button class="btn" id="maCerca">📍 Cerca de mí</button></div></div>
  <div class="card" id="maL"><div class="note">Cargando…</div></div>
+ <div class="card" id="maMapC" style="padding:6px;display:none"><div style="position:relative"><canvas id="mac" height="340"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="macIn">＋</button><button class="btn mtb" id="macOut">－</button></div></div><div class="note" style="margin:4px 4px 0">Toca un punto del mapa para ver qué zona es.</div></div>
  <div class="note" style="margin:0 6px 12px" id="maN">Puede faltar algún sitio o haber cambiado su horario: llama antes de ir.</div>`);
 nuevo('mascotas','Servicios','🐾 Peludos','pueblo','i-pata','g');
 function maRender(){$('maT').innerHTML=MA_T.map(([k,l])=>`<button class="${k===MAT?'on':''}" data-k="${k}">${l}</button>`).join('');
   $('maT').querySelectorAll('button').forEach(b=>b.onclick=()=>{MAT=b.dataset.k;maRender();});
-  $('maBus').style.display=MAT==='consejos'?'none':'';const el=$('maL');
+  $('maBus').style.display=MAT==='consejos'?'none':'';const el=$('maL');$('maMapC').style.display='none';
   if(MAT==='consejos'){el.innerHTML=MA_C.map(c=>`<div class="tmProd"><div class="e">${c[0]}</div><div><b>${E(c[1])}</b><div class="note">${E(c[2])}</div></div></div>`).join('')+
      `<div class="row" style="margin-top:8px"><button class="btn" onclick="showTab('comunidad')">📣 Ver alertas ciudadanas</button><a class="btn" href="tel:112">📞 112</a></div>`;return;}
   if(!window.MASCOTAS){el.innerHTML='<div class="note">Cargando…</div>';svLoad('mascotas.js','MASCOTAS',ok=>{if(ok)maRender();else el.innerHTML='<div class="note">⏳ La lista llega con la próxima actualización de datos (se prepara sola en unas horas).</div>';});return;}
   const q=nrm(MAQ);let L=MASCOTAS.p.map(x=>MA_DATOS[x.n]?Object.assign({},x,MA_DATOS[x.n]):x).filter(x=>x.k===MAT&&(!q||nrm(x.n+' '+x.p+' '+(x.d||'')).includes(q)));
   if(MAPOS){L=L.map(x=>Object.assign({_k:km(MAPOS.la,MAPOS.lo,x.pt[0],x.pt[1])},x)).sort((a,b)=>a._k-b._k);}
+  MALV=L;if(MAT==='park')setTimeout(maMapa,30);
   if(MAT==='vet'){const fi=x=>{const i=MA_PRIMERAS.findIndex(n=>nrm(n)===nrm(x.n));return i<0?999:i;};L=L.slice().sort((a,b)=>fi(a)-fi(b));}
   el.innerHTML=(MAT==='vet'?'<div class="note" style="margin-bottom:6px">🚨 Las marcadas con <b>24 h</b> atienden urgencias: confírmalo por teléfono.</div>':'')+
    (L.length?L.slice(0,80).map(x=>`<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${E(x.n)}</b>${x.u?' <span class="amPill" style="background:#c62828">24 h</span>':''}
@@ -296,6 +299,18 @@ function maRender(){$('maT').innerHTML=MA_T.map(([k,l])=>`<button class="${k===M
     :'<div class="note">No hay ninguno con ese nombre o pueblo.</div>')+(L.length>80?`<div class="note">Y ${L.length-80} más: busca por pueblo.</div>`:'');
   el.querySelectorAll('[data-m]').forEach(a=>a.onclick=e=>{e.preventDefault();abre('https://www.google.com/maps/search/?api=1&query='+a.dataset.m);});
   el.querySelectorAll('[data-w]').forEach(a=>a.onclick=e=>{e.preventDefault();abre(a.dataset.w);});}
+/* 21 dic. 2026 (Sonia: «¿ves conveniente añadir mapa?»): las zonas para perros casi todas se llaman igual, así que se buscan mejor en el mapa */
+function maMapa(){const c=$('maMapC');if(MAT!=='park'){c.style.display='none';return;}c.style.display='';
+  if(!MAM){MAM=NavMap('mac',(x,P,b,M)=>{for(const f of MALV){const [px,py]=P(f.pt[0],f.pt[1]);if(px<-9||py<-9||px>b.W+9||py>b.H+9)continue;
+        x.beginPath();x.arc(px,py,MASEL===f?9:Math.max(4,Math.min(7,3+M.z*.3)),0,7);x.fillStyle='#8d5a2b';x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();}
+      if(MAPOS){const [px,py]=P(MAPOS.la,MAPOS.lo);x.beginPath();x.arc(px,py,7,0,7);x.fillStyle='#1e88e5';x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.stroke();}},
+    (px,py,M)=>{let best=null,bd=20;for(const f of MALV){const [x,y]=M.P(f.pt[0],f.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=f;}}MASEL=best;M.draw();
+      const n=$('maMapC').querySelector('.note');if(best)n.innerHTML=`🐕 <b>${E(best.n)}</b> · ${E(best.p||'')} · <a href="#" id="maIr">🗺️ Cómo llegar</a>`;
+      const a=$('maIr');if(a)a.onclick=e=>{e.preventDefault();abre('https://www.google.com/maps/search/?api=1&query='+best.pt);};});
+    mapBtns('mac',MAM);setTimeout(()=>MAM.base&&MAM.base(),60);}
+  if(MAPOS)MAM.fit(MAPOS.la-.04,MAPOS.la+.04,MAPOS.lo-.06,MAPOS.lo+.06);
+  else if(MALV.length){const la=MALV.map(f=>f.pt[0]),lo=MALV.map(f=>f.pt[1]);MAM.fit(Math.min(...la)-.02,Math.max(...la)+.02,Math.min(...lo)-.03,Math.max(...lo)+.03);}
+  MAM.draw();}
 $('maQ').oninput=e=>{MAQ=e.target.value;maRender();};
 $('maCerca').onclick=async()=>{const b=$('maCerca');b.textContent='📍 Buscando…';try{MAPOS=await myPos();b.textContent='📍 Ordenado por cercanía';}catch(e){b.textContent='📍 Cerca de mí';toast(e.message);}maRender();};
 hook('mascotas',maRender);

@@ -53,7 +53,7 @@ const CF={
  deporte:['foto-cab2-deporte.webp','partido de pelota en el frontón Labrit (Pamplona)',P,PR,''],
  peques:['foto-cab2-peques2.webp','rayuela pintada en el suelo',P,PR,''],   // 21 dic. 2026: la rayuela de frente es de Pedrito (la anterior era de Sonia)
  // 28 nov. 2026 (Pedro): Localidades y Comarcas, foto de Txus
- mascotas:['foto-cab2-mascotas.webp','chow chow echando la siesta',S,PR,''],   // 3 dic. 2026: la foto es de Sonia
+ mascotas:['foto-cab2-mascotas.webp','cachorro de chow chow bajo la nieve',S,PR,''],   // 21 dic. 2026 (Sonia): foto-subcarpeta-peludos.jpg de Drive (antes, el chow chow dormido)
  pueblos:['foto-cab2-localidades.webp','calle con balcones floridos',S,PR,''],   // 20 dic. 2026 (Sonia): foto-subcarpeta-localidades.jpg de Drive. Antes: 3 dic. 2026 (Pedro): que se vean las casas · 9 dic. 2026: la foto es de Sonia, no de Pedrito
  // 28 nov. 2026: Historia de un Reyno
  reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,''],

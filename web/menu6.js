@@ -41,8 +41,7 @@ const M6_FAM={
  incid:[['incid','Incidencias'],['radares','Radares'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
  gas:[['gas','Gasolineras'],['transp','Recarga eléctrica']],
  comer:[['comer','Restaurantes'],['dormir','Alojamientos'],['cocina','Cocina tradicional']],   // 9 dic. 2026: Museos pasa a «Cultura y arte»
- super:[['super','Supermercados y mercadillos'],['temporada','Productos de temporada']],
- salud:[['farmacia','Farmacias'],['centros','Centros'],['salud','Tiempo y salud']],
+ salud:[['farmacia','Farmacias'],['desa','DESA'],['centros','Centros'],['salud','Tiempo y salud']],
  cultura:[['cultura','Cultura'],['cines','Cine'],['peques','Peques']],
  deporte:[['deporte','Partidos'],['montana','Montaña y escalada'],['adaptado','Deporte adaptado'],['rural','Deporte rural']],   // 20 dic. 2026: + Montaña y escalada (montana.js)   // Pádel: con el botón «Pádel» de los deportes   // 10 dic. 2026: deporte-adaptado.js
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
@@ -53,7 +52,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
  salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
- voluntariado:['Voluntariado','Echa una mano en Navarra'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
+ voluntariado:['Voluntariado','Echa una mano en Navarra'],desa:['Puntos DESA','Desfibriladores cerca de ti'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
  cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, montaña y escalada, deporte adaptado y rural'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
  buzon:['Buzón de sugerencias','Cuéntanos qué mejorarías'],enviar:['Envía tu foto','Solo administradores'],refranes:['Refranes de tu pueblo','Los dichos de cada pueblo']};

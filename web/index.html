@@ -400,6 +400,9 @@ body.bna .seg button.on,body.bna .seg .btn.on{background:var(--verde);border-col
 /* formularios */
 body.bna select.town,body.bna input[type=text],body.bna input[type=search],body.bna input[type=number],body.bna input[type=email],body.bna input[type=date],body.bna input[type=time],body.bna textarea,body.bna input.town{
   background:#fff!important;color:#1D1D1D!important;border:1px solid rgba(29,45,35,.12)!important;border-radius:14px!important;box-shadow:inset 0 1px 2px rgba(29,45,35,.05);transition:border-color .2s,box-shadow .2s}
+/* 21 dic. 2026 (Sonia): al volver de un enlace, el móvil le dejaba un marco redondeado partido entre dos líneas */
+body.bna a{-webkit-tap-highlight-color:transparent}body.bna a:focus:not(:focus-visible){outline:none}
+.agMas{flex-wrap:wrap;gap:8px}.agMas .btn{flex:1 1 auto;text-decoration:none}
 body.bna select.town:focus,body.bna input:focus,body.bna textarea:focus{outline:none;border-color:#3D7031!important;box-shadow:0 0 0 4px rgba(61,112,49,.15)}
 body.bna select.town{-webkit-appearance:none;appearance:none;padding-right:38px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%233D7031' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center!important}
 body.bna input[type=range]{height:28px;accent-color:#3D7031}
@@ -1064,12 +1067,12 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <div class="card agcCal"><div style="display:flex;align-items:center;gap:8px"><button class="btn" id="agPrev">◀</button><b id="agMes" style="flex:1;text-align:center"></b><button class="btn" id="agNext">▶</button></div><div id="agCal" style="margin-top:8px"></div></div>
 <div class="card agcCal" id="agDia"></div>
 <div class="card"><b>📨 ¿Conoces un evento que no sale?</b><div class="note">Mándanoslo por el buzón (qué es, dónde, cuándo y un enlace si lo hay). Lo revisamos y, si encaja, lo publicamos.</div><div class="row"><button class="btn pri" onclick="bzIr('Evento cultural','Evento: \nDónde: \nCuándo (día y hora): \nEnlace: ')">📨 Avisar de un evento</button></div></div>
-<div class="card"><b>🔗 Más agendas</b><div class="note">Agendas oficiales de donde sacamos los eventos: <a href="https://www.culturanavarra.es" target="_blank">Cultura Navarra</a> · <a href="https://www.pamplona.es" target="_blank">Ayuntamiento de Pamplona</a> · y la web de tu ayuntamiento o casa de cultura.</div></div>
+<div class="card"><b>🔗 Más agendas</b><div class="note">Agendas oficiales de donde sacamos los eventos. Mira también la web de tu ayuntamiento o casa de cultura.</div><div class="row agMas" style="margin-top:8px"><a class="btn" href="https://www.culturanavarra.es" target="_blank" rel="noopener">🎭 Cultura Navarra ↗</a><a class="btn" href="https://www.pamplona.es" target="_blank" rel="noopener">🏛️ Ayuntamiento de Pamplona ↗</a></div></div>
 <div class="card tech" style="display:none;border:2px solid #8e24aa" id="agAdm"></div>
 </section>
 <!-- ============ 🏆 DEPORTE NAVARRO ============ -->
 <section id="t-deporte">
-<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos partidos y pruebas de los equipos navarros, ordenados por ligas: Osasuna, ligas nacionales y navarras de fútbol, baloncesto, balonmano (también la cantera), pelota, atletismo… Se actualiza solo cada miércoles.</div>
+<div class="card"><b>🏆 Deporte navarro</b><div class="note">Próximos eventos (partidos, carreras y pruebas) de los equipos navarros, ordenados por ligas: Osasuna, ligas nacionales y navarras de fútbol, baloncesto, balonmano (también la cantera), pelota, atletismo… Se actualiza solo cada miércoles.</div>
  <div class="seg" id="dpDep" style="margin-top:8px"></div>
  <div class="seg" id="dpGen" style="margin-top:6px"></div>
  <div class="seg" id="dpComp" style="margin-top:6px"></div>
@@ -1118,7 +1121,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
-<script src="idiomas.js?v=f5b4d76e"></script>
+<script src="idiomas.js?v=33d332ca"></script>
 <script src="eu.js?v=e39160a2"></script>
 <script src="plegables.js?v=b6359312"></script>
 <script>
@@ -4497,7 +4500,7 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
     return h;};
   const prox=P.filter(x=>x.f>=hoy).sort(asc),res=P.filter(x=>x.f<hoy).sort(desc);
   const mx=DPDEP?6:3;
-  document.getElementById('dpProx').innerHTML=(DPDEP==='padel'?`<div class="row" style="margin-bottom:8px"><button class="btn" onclick="showTab('padel')">Pistas y clubes de pádel ›</button></div>`:'')+'<b>📅 Próximos partidos</b>'+pinta(prox,mx,'Todavía no hay partidos apuntados.');
+  document.getElementById('dpProx').innerHTML=(DPDEP==='padel'?`<div class="row" style="margin-bottom:8px"><button class="btn" onclick="showTab('padel')">Pistas y clubes de pádel ›</button></div>`:'')+'<b>📅 Próximos eventos</b>'+pinta(prox,mx,'Todavía no hay partidos apuntados.');
   document.getElementById('dpRes').innerHTML='<b>🏁 Últimos resultados</b>'+pinta(res,mx,'Aún no hay resultados.');
   document.querySelectorAll('#dpProx [data-cc],#dpRes [data-cc]').forEach(b=>b.onclick=()=>{DPDEP=b.dataset.dd;const x=P0.find(z=>z.dep===b.dataset.dd&&z.cl===b.dataset.cc);if(conCat&&x){DPCOMP=catDe(x);DPGRP=b.dataset.cc;}else{DPCOMP=b.dataset.cc;DPGRP='';}dpRender();document.getElementById('t-deporte').scrollIntoView({behavior:'smooth'});});
   document.querySelectorAll('#dpProx [data-ed],#dpRes [data-ed]').forEach(b=>b.onclick=()=>{DPED=(G.partidos||[]).find(x=>x.id===b.dataset.ed)||null;dpAdmin();document.getElementById('dpAdm').scrollIntoView({behavior:'smooth'});});
@@ -5186,13 +5189,13 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 </script>
 <script src="om-casa.js?v=476b59d2"></script>
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
-<script src="servicios-ui.js?v=fdf9c60f"></script>
+<script src="servicios-ui.js?v=8d2c01c5"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
 <script src="novedades.js?v=793e93c2"></script>
 <script src="efemerides.js?v=b4dea96e"></script>
 <script src="rutas-ui.js?v=d2ee2d98"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=2a5e228d"></script>
+<script src="mejoras.js?v=a8997856"></script>
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=4b46bdd9"></script>
 <script src="claves.js?v=223e9a46"></script>
@@ -5204,7 +5207,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="en-furgo.js?v=f8318cde"></script>
 <script src="btt-plus.js?v=8f2d7031"></script>
 <script src="juegos.js?v=146763b4"></script>
-<script src="temas.js?v=00c8b3de"></script>
+<script src="temas.js?v=9991459a"></script>
 <script src="titulares-fotos.js?v=f53dd89b"></script>
 <script src="juegos2.js?v=a6391aac"></script>
 <script src="juegos-peques.js?v=906c0843"></script>
@@ -5213,11 +5216,12 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="lluvia-llega.js?v=caa625be"></script>
 <script src="lluvia-web.js?v=9b532ba8"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
-<script src="padel-ui.js?v=d2dd507f"></script>
+<script src="padel-ui.js?v=4ae34dca"></script>
 <script src="oficial.js?v=d6092379"></script>
 <script src="legal.js?v=ce4c9946"></script>
 <script src="contador-web.js?v=09d4b6fb"></script>
-<script src="voluntariado.js?v=1668acd3"></script>
+<script src="voluntariado.js?v=87ebb670"></script>
+<script src="desa-ui.js?v=3052a745"></script>
 <script src="relax.js?v=5da061a1"></script>
 <script src="empleo-desap.js?v=ebc18818"></script>
 <script src="deporte-rural.js?v=2ea48eeb"></script>
@@ -5246,12 +5250,12 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="noticias-pestanas.js?v=3c3a0d28"></script>
 <script src="noticias-hoy.js?v=e9c2c1d5"></script>
 <script src="cultura-arte.js?v=f89e2cce"></script>
-<script src="menu6.js?v=715bb0c2"></script>
+<script src="menu6.js?v=1ed7efca"></script>
 <script src="cuadrilla.js?v=e1a9d1fe"></script>
 <script src="superadmin.js?v=34a9857f"></script>
 <script src="perfil-foto.js?v=71e8c3d6"></script>
 <script src="fotos-propias.js?v=90281991"></script>
-<script src="cabeceras-fotos.js?v=b5f08c6e"></script>
+<script src="cabeceras-fotos.js?v=608cbc2e"></script>
 <script src="atras.js?v=754b7d59"></script>
 <script src="cierre.js?v=88ceb10f"></script>
 <script src="ajustes-plegable.js?v=f28194ff"></script>
@@ -5298,11 +5302,11 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="ordenar-pantallas.js?v=710df359"></script>
 <script src="ruta-trabajo.js?v=fdfbe234"></script>
 <script src="camino-santiago.js?v=4303535e"></script>
-<script src="apartados.js?v=b4e8db8f"></script>
+<script src="apartados.js?v=8b5f8f30"></script>
 <script src="batidas.js?v=219b7db4"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
-<script src="menu-cristal.js?v=a30d8cb8"></script>
+<script src="menu-cristal.js?v=1289e439"></script>
 <script src="estilo-cristal.js?v=ea37be9a"></script>
 <script src="agenda-cultural.js?v=d39be194"></script>
 <script src="comunicado.js?v=8ca910ed"></script>
