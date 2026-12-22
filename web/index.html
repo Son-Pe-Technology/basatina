@@ -4322,7 +4322,10 @@ const _showTabFo=showTab;showTab=function(t){if(FO_PRIV.includes(t)&&!foPuede())
 const JST={};   // path -> {d:datos, sha}
 async function jsLoad(path,def,fresh){if(JST[path]&&!fresh)return JST[path].d;
   try{if(TECH&&ghTok()){const r=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'},cache:'no-store'});
-      if(r.ok){const j=await r.json();JST[path]={d:JSON.parse(ub64(j.content)),sha:j.sha};return JST[path].d;}
+      if(r.ok){const j=await r.json();let tx=j.content?ub64(j.content):'';
+        // 22 dic. 2026: de los archivos de más de 1 MB (deporte/partidos.json) GitHub manda aquí el contenido vacío: se pide entero aparte
+        if(!tx){const q=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!q.ok)throw new Error('GitHub '+q.status);tx=await q.text();}
+        JST[path]={d:JSON.parse(tx),sha:j.sha};return JST[path].d;}
       if(r.status===404){JST[path]={d:JSON.parse(JSON.stringify(def)),sha:null};return JST[path].d;}}
     const r=await fetch(GH_RAW+path+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});
     JST[path]={d:r.ok?await r.json():JSON.parse(JSON.stringify(def)),sha:(JST[path]||{}).sha};}
