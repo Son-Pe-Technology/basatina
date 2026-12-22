@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-22",
+   "pub": "2026-12-22T13:06Z",
+   "titulo": "El tiempo esta tarde y noche: lluvia en el norte, nubosidad en la Ribera",
+   "texto": "Avisos amarillos de AEMET por lluvia en la Vertiente cantábrica de Navarra (hasta las 17:59) y en el Pirineo navarro (hasta las 23:59), además de aviso por nieve y hielo en el Pirineo navarro durante todo el día.\n\nEsta tarde lluvia abundante en el norte y la zona central. En el Pirineo (Roncal y Salazar) se esperan unos 12,6 litros con máximas de 4 grados, rachas de hasta 65 km/h y nieve de 0,6 centímetros. En Baztan y Bidasoa lluvia con máximas de 9 grados y unos 12,2 litros. Sakana y Aralar registrarán unos 16,6 litros con máximas de 7 grados y rachas de 73 km/h. La zona de Ultzama, Esteribar y Auritz será la más lluviosa con unos 17,7 litros y máximas de 5 grados. En Pamplona y Cuenca, llovizna con unos 7 litros y máximas de 7 grados. El Prepirineo tendrá lluvia débil con unos 6,7 litros. En cambio, la Ribera se mantendrá nublada con apenas precipitación: unos 1,6 litros en Tudela y Bardenas con máximas de 9 grados.\n\nDurante la noche, Sakana y Aralar seguirá con lluvia (unos 10,3 litros) y rachas de 73 km/h. Baztan y Bidasoa tendrá nubosidad con unos 4,7 litros. El Pirineo se nublará con unos 3,6 litros. Las temperaturas mínimas descenderán: de 2 grados en el Pirineo, 3 grados en el Prepirineo y Ultzama, 4 grados en Pamplona y la Zona Media, 5 grados en Baztan, Tierra Estella y Ribera Alta, y 7 grados en la Ribera. Pikatua bajará de 0 grados con mínima de -1 grado.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "clave": "tiempo-2026-12-22-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: euria iparraldean, hodeiak Erriberan",
+    "texto": "AEMETen alerta horiak euriagatik Nafarroako Kantauri isurialdean (17:59ra arte) eta Nafarroako Pirinioan (23:59ra arte), eta elur eta izotz alerta ere Nafarroako Pirinioan egun osoan.\n\nArratsaldean euri ugari egingo du iparraldean eta erdialdean. Pirinioan (Erronkari eta Zaraitzu) 12,6 litro inguru espero dira, 4 graduko goranzko tenperaturekin, 65 km/h-ra arteko errafagekin eta 0,6 zentimetroko elurrarekin. Baztanen eta Bidasoan euria egingo du, 9 graduko goranzko tenperaturekin eta 12,2 litro inguru. Sakanan eta Aralarren 16,6 litro inguru jasoko dira, 7 graduko goranzko tenperaturekin eta 73 km/h-ko errafagekin. Ultzama, Esteribar eta Auritz aldea izango da euritsuena, 17,7 litro inguru eta 5 graduko goranzko tenperaturekin. Iruñerrian zirimiria egingo du, 7 litro inguru eta 7 graduko goranzko tenperaturekin. Pirinioaurrean euri ahula egingo du, 6,7 litro inguru. Erriberan, berriz, hodeitsu egongo da eta ia ez du euririk egingo: 1,6 litro inguru Tuteran eta Bardeetan, 9 graduko goranzko tenperaturekin.\n\nGauean, Sakanan eta Aralarren euria egingo du berriro (10,3 litro inguru) eta 73 km/h-ko errafagak izango dira. Baztanen eta Bidasoan hodeiak izango dira, 4,7 litro inguru. Pirinioan hodeiak, 3,6 litro inguru. Beheranzko tenperaturek behera egingo dute: 2 gradu Pirinioan, 3 gradu Pirinioaurrean eta Ultzaman, 4 gradu Iruñean eta Erdialdean, 5 gradu Baztanen, Lizarrerrian eta Erribera Garaian, eta 7 gradu Erriberan. Pikatuan 0 gradutik behera egingo du, -1 graduko minimoarekin.\n\nOpen-Meteoren iragarpena eta AEMETen alertak, BasatiNAk bilduta.",
+    "h": "a191a2cc04"
+   }
+  },
+  {
+   "id": "50e3f32eba37",
+   "pub": "2026-12-22T13:05Z",
+   "titulo": "Comptos avala la estabilidad financiera del Ayuntamiento de Pamplona",
+   "texto": "La Cámara de Comptos ha emitido un dictamen positivo sobre las cuentas municipales de Pamplona correspondientes a 2025, confirmando que el consistorio mantiene una situación económica sólida, aunque con aspectos legales que requieren corrección en materia de contratación pública.\n\nEl balance del ejercicio muestra ingresos por 323 millones de euros, un incremento del 23% respecto a 2024, mientras que los gastos se situaron en 295 millones, prácticamente sin variación. Este crecimiento de ingresos se debe principalmente a dos factores: la venta de tres terrenos en Lezkairu, que generó 39 millones, y la revisión de la contribución territorial al alza, con un aporte adicional de diez millones. El resultado presupuestario final fue positivo, con un remanente de 41 millones de euros.\n\nEn inversiones, el Ayuntamiento destinó 40 millones, siendo destacables los siete millones empleados en reurbanización y mejora de infraestructuras en Txantrea, así como los 2,6 millones en equipamiento para labores de limpieza viaria.\n\nComptos ha identificado irregularidades en dos contratos municipales: uno por cinco millones y otro por 59.000 euros. En ambos casos, las empresas beneficiarias presentaban impedimentos legales para contratar con organismos públicos. Además, advierte de que el mecanismo de revisión de precios del contrato de limpieza viaria, dotado con 153 millones y vigencia de hasta diez años, incumple la normativa aplicable.\n\nRespecto a los recursos humanos, la Cámara constata que de las 1.661 plazas autorizadas, 447 permanecen sin cubrir, siendo la mayoría de las incorporaciones de carácter temporal. La edad promedio de la plantilla fija alcanza los 51 años, con un 38% del personal superando los 55 años.\n\nEn una novedad respecto a ejercicios anteriores, Comptos ha evaluado la gestión de tecnologías de la información, recomendando la designación de un responsable específico en este área y un refuerzo en la supervisión que realiza la Intervención municipal sobre los controles internos.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/22/comptos-ve-saneada-la-situacion-financiera-del-ayuntamiento-de-pamplona-pero-salvedades-legales-en-contratacion-radio-pamplona/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/comptos-ve-saneadas-las-cuentas-de-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "67936d20c2d6",
+   "pub": "2026-12-22T13:05Z",
+   "titulo": "Alfonso Urdíroz asume la dirección del Bed4U Pamplona",
+   "texto": "El hotel Bed4U Pamplona ha anunciado un cambio en su equipo directivo. Alfonso Urdíroz se ha incorporado como director del establecimiento, sustituyendo a Pablo Gimeno, quien ha ocupado el cargo durante casi tres años. La compañía ha agradecido públicamente la gestión de Gimeno y ha expresado su confianza en que Urdíroz aportará experiencia al proyecto.\n\nUrdíroz llega con un recorrido consolidado en el sector hotelero. Anteriormente, se desempeñó como subdirector del Hotel Sancho Ramírez y de La Barrica del Sancho, un espacio de restauración integrado en ese complejo. Desde la dirección del Bed4U Pamplona, la cadena ha valorado especialmente su bagaje profesional en el ámbito.\n\nEl Bed4U Pamplona es un establecimiento de tres estrellas situado en la avenida Zaragoza con 75 habitaciones disponibles. La empresa ha subrayado que este cambio busca mantener su compromiso con la calidad en la atención a los clientes, continuando con el objetivo de proporcionar la mejor experiencia posible durante sus estancias.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/alfonso-urdiroz-releva-a-pablo-gimeno-como-director-del-hotel-bed4u-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/22/gonzalo-oliver-director-general-mancomunado-grupo-enhol-incorpora-consejo-apd-navarra-rioja-846787-84.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "fc30d509c677",
    "pub": "2026-12-22T12:57Z",
    "titulo": "Pamplona gana un quinto premio de 6.000 euros en la Lotería de Navidad",
@@ -71,35 +134,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2026-12-22",
-   "pub": "2026-12-22T05:08Z",
-   "titulo": "El tiempo hoy en Navarra: lluvia generalizada y avisos en norte y Pirineo",
-   "texto": "AVISOS DE AEMET. Se mantiene aviso amarillo por lluvia en la Vertiente cantábrica de Navarra entre las 10:00 y las 17:59. El Pirineo navarro tiene aviso amarillo por lluvia desde las 10:00 hasta medianoche, y aviso amarillo por nieve y hielo durante todo el día.\n\nLluvia en el norte. La vertiente cantábrica y el Pirineo esperan lluvia constante. Baztan y Bidasoa tendrán lluvia repartida en todo el día con unos 35,6 litros previstos (máximo de 59,9 en un pueblo) y rachas de hasta 81 km/h. Sakana y Aralar registrarán unos 45,0 litros (58,7 en un pueblo) también repartidos, con rachas de 80 km/h. Ultzama, Esteribar y Auritz acumularán unos 47,2 litros (59,8 máximo) con vientos de hasta 74 km/h. El Pirineo de Roncal y Salazar tendrá lluvia sobre todo por la mañana con unos 29,8 litros (46,7 máximo), 0,9 centímetros de nieve y rachas de 68 km/h. Temperaturas bajas: mínimas de 2 a 6 grados, máximas de 4 a 10 grados.\n\nLluvia moderada en la zona media y este. Pamplona y la Cuenca esperan lluvia débil repartida con unos 28,8 litros (47,6 máximo), rachas de hasta 87 km/h y máximas de 8 grados. El Prepirineo (Aoiz, Lumbier, Sangüesa) tendrá lluvia débil con unos 20,2 litros (32,5 máximo) y rachas de 78 km/h. Tierra Estella registrará lluvia débil con unos 19,8 litros (48,1 máximo) y rachas de 70 km/h.\n\nMenor cantidad en el sur y la Ribera. La Zona Media verá llovizna con unos 10,5 litros (25,9 máximo) y rachas de 77 km/h. Ribera Alta tendrá llovizna con unos 7,7 litros (11,0 máximo) y vientos más moderados de 58 km/h. La Ribera (Tudela, Bardenas) permanecerá con nubes y claros, apenas 2,7 litros previstos con lluvia sobre todo por la tarde y noche, y rachas de 73 km/h. Las máximas serán de 9 grados en la Ribera Alta y de 8 en la Zona Media.\n\nSan Miguel registrará la mínima más baja (0 grados), mientras que Doneztebe alcanzará la máxima más cálida (11 grados).\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Nafarroako eguraldia: euri orokorra eta oharrak iparraldean eta Pirinioan",
-    "texto": "AEMETEN OHARRAK. Ohar horia indarrean jarraitzen du euriagatik Nafarroako Kantauri isurialdean, 10:00etatik 17:59ra. Nafarroako Pirinioan ohar horia dago euriagatik 10:00etatik gauerdira arte, eta ohar horia elurragatik eta izozteagatik egun osoan.\n\nEuria iparraldean. Kantauri isurialdean eta Pirinioan euri etengabea espero da. Baztanen eta Bidasoan euria egun osoan zehar sakabanatuta egingo du, 35,6 litro inguru (herri batean gehienez 59,9) eta 81 km/h-ra arteko boladekin. Sakanan eta Aralarren 45,0 litro inguru bilduko dira (herri batean 58,7), haiek ere egun osoan banatuta, 80 km/h-ko boladekin. Ultzaman, Esteribarren eta Auritzen 47,2 litro inguru metatuko dira (gehienez 59,8), 74 km/h-ra arteko haizeekin. Erronkari eta Zaraitzuko Pirinioan euria batez ere goizean egingo du, 29,8 litro inguru (gehienez 46,7), 0,9 zentimetro elur eta 68 km/h-ko boladekin. Tenperatura baxuak: minimoak 2 eta 6 gradu artean, maximoak 4 eta 10 gradu artean.\n\nEuri moderatua erdialdean eta ekialdean. Iruñean eta Iruñerrian euri ahula egingo du, sakabanatuta, 28,8 litro inguru (gehienez 47,6), 87 km/h-ra arteko boladekin eta 8 graduko maximoekin. Pirinioaurrean (Agoitz, Irunberri, Zangoza) euri ahula egingo du, 20,2 litro inguru (gehienez 32,5) eta 78 km/h-ko boladekin. Lizarraldean euri ahula egingo du, 19,8 litro inguru (gehienez 48,1) eta 70 km/h-ko boladekin.\n\nEuri gutxiago hegoaldean eta Erribera aldean. Erdialdean zirimiria egingo du, 10,5 litro inguru (gehienez 25,9) eta 77 km/h-ko boladekin. Erribera Garaian zirimiria egingo du, 7,7 litro inguru (gehienez 11,0) eta haize moderatuagoekin, 58 km/h-koekin. Erriberan (Tutera, Bardeak) hodeiak eta eguzki-argia txandakatuko dira, 2,7 litro baino ez dira espero, euria batez ere arratsaldean eta gauean egingo du, eta boladak 73 km/h-koak izango dira. Maximoak 9 gradukoak izango dira Erribera Garaian eta 8 gradukoak Erdialdean.\n\nSan Miguelen izango da minimo baxuena (0 gradu), eta Doneztebek erregistratuko du maximo beroena (11 gradu).\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "a405d0f59e"
-   },
-   "corregida": "2026-12-22T05:26Z",
-   "rev": {
-    "t": "2026-12-22T05:26Z",
-    "q": ""
-   }
   },
   {
    "id": "e40ac8870381",
@@ -2346,49 +2380,7 @@
      "u": "https://www.europapress.es/navarra/noticia-policia-foral-activa-dispositivo-especial-vigilancia-carretera-puente-festivo-20261205091558.html"
     }
    ]
-  },
-  {
-   "id": "207fb71890a5",
-   "pub": "2026-12-05T12:11Z",
-   "titulo": "Detenido en Cendea de Galar tras huir en coche y esconderse",
-   "texto": "La Policía Foral ha detenido este sábado a un presunto fugitivo sobre el que recaía una orden judicial de ingreso penitenciario. El operativo se desarrolló en la Cendea de Galar, donde efectivos localizaron al buscado oculto en una vivienda tras una secuencia de huida y regreso al inmueble inicial.\n\nSegún informa la Policía Foral, todo comenzó con un dispositivo de vigilancia coordinado por agentes encubiertos y patrullas uniformadas de la Comisaría de Pamplona. Cuando el individuo abandonó la casa, temiendo estar siendo observado, se marchó a bordo de un vehículo. Los agentes le hicieron señales para detener la marcha, que fueron ignoradas. Minutos después regresó al domicilio y se atrincheró en su interior.\n\nAnte esa situación, se desplegó un operativo de mayor envergadura. Efectivos especializados del Grupo de Intervenciones Especiales, negociadores y del Grupo Operativo de Intervención acordonaron el perímetro. Con permiso del propietario, accedieron a la vivienda y hallaron al prófugo escondido, donde fue aprehendido sin incidentes.\n\nEl detenido acumula 26 antecedentes policiales y judiciales. La Policía Foral señala que incluyen infracciones viales, delitos contra personas, problemas en el ámbito doméstico, robos, delitos relacionados con drogas y desorden público, además de atentado y resistencia a la autoridad. Destaca su historial de fugas reiteradas en las que puso en peligro a terceros y comportamientos violentos contra agentes. Se sospechaba que portaba armas. Fue puesto a disposición de la autoridad judicial con atestado policial.",
-   "pueblo": "Cendea de Galar",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/05/detenida-persona-alta-peligrosidad-multiples-antecedentes-localidad-comarca-pamplona-844854-16.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-detenido-cendea-galar-hombre-multiples-antecedentes-requisitoria-ingreso-prision-20261205120717.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/detenido-en-la-cendea-de-galar-un-hombre-de-37-anos-con-orden-de-ingreso-en-prision-tras-huir-en-coche-y-ocultarse-en-una-vivienda/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "98d747f0fddd",
-   "pub": "2026-12-05T12:11Z",
-   "titulo": "Osasuna afronta una semana decisiva con Copa y Liga en apenas tres días",
-   "texto": "Osasuna se prepara para una semana de máxima exigencia. El equipo navarro, dirigido por Jagoba Arrasate, debe jugar dos encuentros en apenas tres días: la segunda ronda de la Copa del Rey contra el Amorebieta el próximo jueves 3 de diciembre, y la decimoquinta jornada de LaLiga frente al Elche el domingo 6 de diciembre a las 14:00 en El Sadar. Dos citas con objetivos y características muy distintas que medirán la capacidad del conjunto para mantener su rendimiento.\n\nEl último partido del equipo fue hace una semana, cuando empató 1-1 en Mestalla frente al Valencia. Rubén García puso por delante a los rojillos, aunque Hugo Duro logró el empate. Osasuna creía haber marcado un segundo tanto con Osambela en el tramo final, pero el VAR anuló el gol por una infracción previa. Arrasate valoró como justo el resultado y subrayó lo positivo de sumar puntos fuera del hogar.\n\nLa Copa del Rey llevará a Osasuna al campo municipal de Urritxe para enfrentarse al Amorebieta, un equipo de categoría inferior que afronta la eliminatoria sin la presión habitual de los conjuntos de Primera División. Esta competición de partido único obligará a Arrasate a encontrar un equilibrio delicado: mantener la estructura del equipo pero permitir rotaciones que descansen a los futbolistas más utilizados. Cualquier cambio deberá preservar la intensidad colectiva.\n\nTras resolver la Copa, Osasuna recibirá al Elche en un partido de liga crucial para seguir consolidando su posición. El regreso a El Sadar será una oportunidad para aprovechar el empuje de su afición. El equipo navarro llega a esta cita tras vencer al Málaga hace dos semanas gracias a un tanto de Ante Budimir. Para avanzar en la clasificación, el equipo deberá reforzar su defensa, mejorar el juego en transiciones y ser más preciso en las áreas.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/05/buen-horario-real-sociedad-osasuna-medio-vacaciones-navidenas-844847-32.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-afronta-una-semana-clave-entre-la-copa-y-laliga-para-encontrar-la-regularidad/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-22T12:57Z"
+ "t": "2026-12-22T13:05Z"
 }
