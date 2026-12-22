@@ -101,7 +101,7 @@ def horarios():
         with urllib.request.urlopen(urllib.request.Request(RAW + 'deporte/partidos.json', headers={'User-Agent': 'BasatiNA-avisos'}), timeout=60) as f:
             P = json.loads(f.read())['partidos']
         dias = [(a.date() + datetime.timedelta(days=d)).isoformat() for d in (1, 2)]
-        L = [x for x in P if x.get('comp') in ('Tercera Federación', 'Tercera Federación femenina', 'Regional Preferente') and x.get('f') in dias]
+        L = [x for x in P if x.get('dep') == 'futbol' and x.get('comp') in ('Tercera Federación', 'Tercera Federación femenina', 'Primera Autonómica', 'Primera Autonómica Femenina', 'Regional Preferente') and x.get('f') in dias]
         return ['fut:' + dias[1]] if L and sum(not x.get('h') for x in L) > len(L) / 2 else []
     except Exception:
         return None
