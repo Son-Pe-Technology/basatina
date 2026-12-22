@@ -446,6 +446,8 @@ def embalses_semana(ahora):
 BAL_DIAS = (0, 2, 4)                     # lunes, miércoles y viernes
 BAL_PRIMERO = "2026-12-19"               # el primero cuenta desde que llegó la borrasca Diane
 BAL_BORRASCA = "Diane"
+BAL_SIEMPRE = {"A159"}                   # el Arga en Burlada sale siempre, aunque otras estaciones suban más
+BAL_SIN = re.compile(r"NAGORE", re.I)    # Nagore es el dique de cola de Itoiz: está siempre lleno (102 %), no dice nada
 # Las comarcas de la app (web/tiempo-mapa.js, ZONAS; las mismas de tools/ia_tiempo.py): cada pueblo va a la más cercana
 ZONAS = [("Pirineo (Roncal y Salazar)", 42.86, -1.00), ("Baztan y Bidasoa", 43.17, -1.62), ("Sakana y Aralar", 42.92, -2.05),
          ("Ultzama, Esteribar y Auritz", 43.00, -1.50), ("Pamplona y Cuenca", 42.81, -1.64),
@@ -457,6 +459,22 @@ ZONAS = [("Pirineo (Roncal y Salazar)", 42.86, -1.00), ("Baztan y Bidasoa", 43.1
 def pct(antes, despues, minimo=0.0):
     """Cambio en %, o None si se parte de casi nada (un porcentaje sobre 0,1 no dice nada)."""
     return round((despues - antes) / antes * 100) if antes and antes >= max(minimo, 1e-9) else None
+
+
+def resta(a, b, n=1):
+    """Diferencia de los valores YA redondeados, para que al lector le salga la resta (144,6 → 147,4 = 2,8)."""
+    return round(round(b, n) - round(a, n), n)
+
+
+def tendencia(s, mx, antes):
+    """Cómo va ahora la estación: s = [(ms, valor)], mx = el máximo, antes = el valor al empezar."""
+    b, sube = s[-1][1], mx - antes
+    hace3 = next((v for t, v in reversed(s) if s[-1][0] - t >= 3 * 3600e3), s[0][1])
+    if sube > 0 and b - hace3 >= max(0.02 * abs(hace3), 0.02):
+        return "sigue subiendo"
+    if sube > 0 and mx - b >= 0.1 * sube and b < hace3:
+        return "ya está bajando"
+    return "estable"
 
 
 def lluvia_zonas(d0, d1):
@@ -498,25 +516,30 @@ def balance_rios(t0):
                 s["q"].append((foto["t"], q))
             s["lv"] = max(s["lv"], f[4] or 0)
     R = {}
-    for s in S.values():
+    for cod, s in S.items():
         e = {"sitio": s["n"], "aviso_maximo": AVISO.get(s["lv"])}
         orden = 0
         if len(s["m"]) >= 4:
             a, b, mx = s["m"][0][1], s["m"][-1][1], max(s["m"], key=lambda p: p[1])
             orden = mx[1] - a
-            e.update(nivel_antes_m=r2(a), nivel_maximo_m=r2(mx[1]), subida_m=r2(mx[1] - a), cuando_maximo=cuando(mx[0]), nivel_ahora_m=r2(b))
+            e.update(nivel_antes_m=r2(a), nivel_maximo_m=r2(mx[1]), subida_m=resta(a, mx[1], 2), cuando_maximo=cuando(mx[0]), nivel_ahora_m=r2(b),
+                     tendencia=tendencia(s["m"], mx[1], a))
         if len(s["q"]) >= 4:
             a, b, mx = s["q"][0], s["q"][-1][1], max(s["q"], key=lambda p: p[1])
             e.update(caudal_antes_m3s=r2(a[1], 1), caudal_maximo_m3s=r2(mx[1], 1), caudal_ahora_m3s=r2(b, 1),
                      caudal_subida_pct=pct(a[1], mx[1], 1.0), caudal_medido_desde=cuando(a[0]))
             if not s["m"]:
-                e["cuando_maximo"] = cuando(mx[0]); orden = (mx[1] - a[1]) / 100
-        if orden >= 0.10 or s["lv"]:
-            R.setdefault(ra.NOMBRE.get(s["r"], s["r"]), []).append((orden, {k: v for k, v in e.items() if v is not None}))
+                e["cuando_maximo"] = cuando(mx[0]); e["tendencia"] = tendencia(s["q"], mx[1], a[1]); orden = (mx[1] - a[1]) / 100
+        fijo = cod in BAL_SIEMPRE and len(e) > 2
+        if e.get("tendencia") == "sigue subiendo":
+            e.pop("cuando_maximo", None)                 # el pico aún no ha llegado: no se dice cuándo fue
+        if orden >= 0.10 or s["lv"] or fijo:
+            R.setdefault(ra.NOMBRE.get(s["r"], s["r"]), []).append((orden, {k: v for k, v in e.items() if v is not None}, fijo))
     for L in R.values():
-        L.sort(key=lambda x: -x[0]); del L[2:]                # las 2 estaciones que más subieron de cada río
+        L.sort(key=lambda x: -x[0])
+        L[2:] = [x for x in L[2:] if x[2]]                    # las 2 estaciones que más subieron de cada río, y Burlada
     orden = sorted(R, key=lambda r: -R[r][0][0])[:9]
-    return [{"rio": r, "estaciones": [e for _, e in R[r]]} for r in orden]
+    return [{"rio": r, "estaciones": [x[1] for x in R[r]]} for r in orden]
 
 
 def balance(E, ahora, ya=False):
@@ -536,15 +559,15 @@ def balance(E, ahora, ya=False):
     if len(H) >= 2 and ahora - H[-1]["t"] < 6 * 3600e3:
         a, b = H[0], H[-1]
         for c, (n, v1, p1) in b["e"].items():
-            if c in a["e"]:
+            if c in a["e"] and not BAL_SIN.search(n):
                 v0, p0 = a["e"][c][1], a["e"][c][2]
-                emb.append({k: v for k, v in {"embalse": n, "antes_hm3": r2(v0, 1), "ahora_hm3": r2(v1, 1), "cambio_hm3": r2(v1 - v0, 1),
+                emb.append({k: v for k, v in {"embalse": n, "antes_hm3": r2(v0, 1), "ahora_hm3": r2(v1, 1), "cambio_hm3": resta(v0, v1),
                             "cambio_pct": round((v1 - v0) / v0 * 100, 1) if v0 >= 1 else None,
                             "llenado_antes_pct": r2(p0, 1), "llenado_ahora_pct": r2(p1, 1)}.items() if v is not None})
         emb.sort(key=lambda x: -x["cambio_hm3"])
-        s0, s1 = sum(a["e"][c][1] for c in b["e"] if c in a["e"]), sum(b["e"][c][1] for c in b["e"] if c in a["e"])
+        s0, s1 = round(sum(x["antes_hm3"] for x in emb), 1), round(sum(x["ahora_hm3"] for x in emb), 1)
         if s0:
-            tot = {"antes_hm3": r2(s0, 1), "ahora_hm3": r2(s1, 1), "cambio_hm3": r2(s1 - s0, 1), "cambio_pct": round((s1 - s0) / s0 * 100, 1)}
+            tot = {"antes_hm3": r2(s0, 1), "ahora_hm3": r2(s1, 1), "cambio_hm3": resta(s0, s1), "cambio_pct": round((s1 - s0) / s0 * 100, 1)}
     rios = balance_rios(t0)
     ll = lluvia_zonas(d0, ayer) if ayer >= d0 else None
     if not emb and not rios and not ll:

@@ -42,7 +42,7 @@ TIPOS = {"agua": "Balance del agua en Navarra (sale los lunes, miércoles y vier
                  "1) la lluvia de cada comarca, de la que más a la que menos, con sus litros y las fechas (si hay comarcas sin dato, dilo); "
                  "2) los embalses, uno por uno: lo que han subido o bajado en hm³ y en porcentaje (cambio_pct) y cómo están de llenos "
                  "(llenado_ahora_pct), y el total; 3) los ríos: lo que subió cada uno en metros y, si viene, cuánto creció su caudal en "
-                 "porcentaje (caudal_subida_pct), y si ahora ya baja. Di desde cuándo se miden embalses y ríos "
+                 "porcentaje (caudal_subida_pct), y cómo va ahora (campo tendencia: si «sigue subiendo», no hables de máximo ni de pico). Nombra el río por el sitio de la estación: «Salazar en Aspurz» es el Salazar, aunque venga en el grupo del Irati. Di desde cuándo se miden embalses y ríos "
                  "(embalses_y_rios_medidos_desde), porque puede no ser el mismo día que la lluvia. No confundas cambio_pct (cuánta agua ha "
                  "ganado) con el llenado. Si viene el campo «borrasca», nómbrala. Aquí el texto puede tener hasta 9 párrafos cortos.",
          "borrasca": "Crónica de la crecida de los ríos tras la borrasca (lo que subió cada río, la lluvia del radar y lo que ganaron los embalses).",
