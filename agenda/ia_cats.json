@@ -3,114 +3,6 @@
 "cat": "expo",
 "pq": 0
 },
-"pafan26festivaldeanimedenavarra20261214": {
-"cat": "otros",
-"pq": 0
-},
-"paciclodeconciertoslapamplonesaunanavidadv20261220": {
-"cat": "concierto",
-"pq": 0
-},
-"pafestivalderemonte2012202620261220": {
-"cat": "otros",
-"pq": 0
-},
-"panavidadenlacalleactuaciondedonibanekogai20261220": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdesan20261220": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeortzadareuska20261220": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadenlacalleactuaciondesabornavarro020261220": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondetrampolinoork20261220": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociaciona20261220": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociaciong20261220": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacomparsadeg20261220": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacoralpolifo20261220": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelafanfarrezup20261220": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelcorodecamara20261220": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadconciertoauladecantodelconservato20261220": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadconciertocoralparroquiacorazondej20261220": {
-"cat": "coro",
-"pq": 0
-},
-"panavidadenlacalleactuaciondeiturramakoerr20261221": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeiturramakogai20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeoihartzunakga20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaacademiadeg20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionm20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacoralpolifo20261221": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaescueladejo20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelapiauniondea20261221": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelcorodecamara20261221": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelorfeonpamplo20261221": {
-"cat": "coro",
-"pq": 1
-},
 "panavidad2026conciertodenavidadbaluarte20261222": {
 "cat": "concierto",
 "pq": 0
@@ -222,10 +114,6 @@
 "paconciertoluzcasalbaluarte20261226": {
 "cat": "concierto",
 "pq": 0
-},
-"panavidad2026lanochedelbelenbaluarte20261226": {
-"cat": "otros",
-"pq": 1
 },
 "panavidadenlacalleactuaciondeoskiatxistula20261226": {
 "cat": "concierto",
@@ -385,26 +273,6 @@
 },
 "panavidad2026teatroeluniversodebrubujadisl20261226": {
 "cat": "teatro",
-"pq": 0
-},
-"panavidad2026ciclodemagiaeilusionismoinvie20261220": {
-"cat": "teatro",
-"pq": 0
-},
-"panavidad2026conciertovocesporlapaz20122620261220": {
-"cat": "concierto",
-"pq": 0
-},
-"paconciertojazzyleapbeatlesbaluarte20261220": {
-"cat": "concierto",
-"pq": 0
-},
-"padanzasarabarasbaluarte120261220": {
-"cat": "danza",
-"pq": 0
-},
-"padanzaellagodeloscisnesbaluarte120261221": {
-"cat": "danza",
 "pq": 0
 },
 "panavidad2026conciertovocesporlapaz22122620261222": {
@@ -699,10 +567,6 @@
 "cat": "concierto",
 "pq": 0
 },
-"panavidadconciertocoralsanfermin20261221": {
-"cat": "coro",
-"pq": 0
-},
 "panavidadconciertovocesahotsakgaztelu20261227": {
 "cat": "coro",
 "pq": 0
@@ -717,6 +581,142 @@
 },
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
+"pq": 1
+},
+"panavidad2026tallerinfantiladornospamploni20261223": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026olentzerodepamplona20261224": {
+"cat": "otros",
+"pq": 1
+},
+"panavidad2026tallerinfantilarboldenavidadc20261224": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026actividadeslanochedelbelenbal20261226": {
+"cat": "otros",
+"pq": 1
+},
+"panavidad2026ciclodemagiaeilusionismoinvie20261227": {
+"cat": "teatro",
+"pq": 2
+},
+"panavidad2026tallerinfantildiversilandia20261228": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026tallerinfantiltarjetanavidena20261229": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026teatrofamiliarunanochebuenamu20261229": {
+"cat": "teatro",
+"pq": 2
+},
+"patallercollagebibliotecadesanpedro20261230": {
+"cat": "taller",
+"pq": 0
+},
+"panavidad2026tallerinfantilvaritasmagicasd20261230": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026ciclodemagiaeilusionismoinvie20270103": {
+"cat": "teatro",
+"pq": 0
+},
+"panavidadenlacalleactuaciondeafosfillosdeb20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondeerrotazarkoga20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondelaescuelajota20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondelafanfarretxi20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondegaiterosezkab20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondesanduzelaikoe20270103": {
+"cat": "otros",
+"pq": 1
+},
+"panavidadenlacalleactuaciondesanduzelaikog20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondetxarangazirip20270103": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidad2026espectaculoinfantilmakusigabo20270103": {
+"cat": "teatro",
+"pq": 2
+},
+"panavidad2026tallerinfantildebelenismobalu20261214": {
+"cat": "taller",
+"pq": 2
+},
+"panavidad2026espaciotxikipampantiguaestaci20261222": {
+"cat": "otros",
+"pq": 2
+},
+"panavidad2026carruseltiovivobarrios20261223": {
+"cat": "otros",
+"pq": 1
+},
+"panavidad2026festivalotraslucestalleresdec20261228": {
+"cat": "taller",
+"pq": 2
+},
+"pafestivalsantaspascuas2026conciertorodrig20270104": {
+"cat": "concierto",
+"pq": 0
+},
+"pateatroeneuskeramokoteatrogayarre20270104": {
+"cat": "teatro",
+"pq": 0
+},
+"panavidadtallerderoboticacentinelasrobotic20270104": {
+"cat": "taller",
+"pq": 2
+},
+"panavidadcineeneuskeramuseoarenzaindariak20270104": {
+"cat": "cine",
+"pq": 2
+},
+"panavidadenlacalleactuaciondelaasociacionm20270104": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondeazgaitariakir20270104": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondefolkkiss20270104": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondegaiterosdesan20270104": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondegaiterosherma20270104": {
+"cat": "concierto",
+"pq": 1
+},
+"panavidadenlacalleactuaciondelauhaizefanfa20270104": {
+"cat": "concierto",
 "pq": 1
 }
 }
