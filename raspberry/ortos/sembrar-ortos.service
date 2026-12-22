@@ -8,7 +8,9 @@ RequiresMountsFor=/datos
 [Service]
 Type=simple
 User=basatina
-ExecStart=/usr/bin/python3 /home/basatina/ortos/sembrar_ortos.py
+# 22 dic. 2026: las 6 horas las cuenta «timeout» y no RuntimeMaxSec, porque systemd daba ese final por FALLO y saltaba el
+# aviso de salud cada mañana. 124 = «se ha acabado el tiempo», que aquí es lo normal.
+ExecStart=/usr/bin/timeout 6h /usr/bin/python3 /home/basatina/ortos/sembrar_ortos.py
+SuccessExitStatus=124
 # a las 6 horas se para sola (a las 7:00); la noche siguiente sigue por donde lo dejó
-RuntimeMaxSec=6h
 Nice=10
