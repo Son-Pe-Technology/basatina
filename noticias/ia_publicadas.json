@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "16be9dcf83a4",
+   "pub": "2026-12-22T12:49Z",
+   "titulo": "Una tatuadora de Pamplona abre su estudio en Ansoáin",
+   "texto": "Una artista pamplonesa ha inaugurado recientemente un espacio dedicado al tatuaje en la localidad de Ansoáin. El nuevo local, bautizado como Tanitattoo Studio y ubicado en la calle José María Jimeno Jurío, representa el culminación de un trayecto profesional que comenzó de forma inesperada durante la pandemia.\n\nAntes de dedicarse al tatuaje, esta profesional cursó una licenciatura en Biología por la Universidad de Navarra y trabajó en el Centro Nacional de Tecnología y Seguridad Alimentaria (CNTA). La crisis sanitaria marcó un punto de inflexión en su carrera: descubrió el mundo del arte manual y decidió adquirir una máquina de tatuar para aprender. Sus primeros ensayos fueron en frutas de su propia casa antes de pasar a la piel humana. En 2022 se incorporó a un estudio en la capital navarra, donde permaneció tres años perfeccionando su técnica hasta dar el salto empresarial.\n\nEl proyecto inicial contemplaba ubicarse en Pamplona, pero los trámites administrativos resultaron tan complicados que finalmente buscó alternativas. Encontró un local de 100 metros cuadrados en Ansoáin que adquirió en marzo de este año. Las reformas comenzaron en agosto, y el espacio ya atiende a clientes. La profesional se encargó personalmente de trabajos como la pintura de paredes y la colocación de baldosas, reflejando su compromiso con cada detalle del proyecto.\n\nLa artista se especializa en línea fina y microrealismo, dos estilos que, aunque a menudo se asocian con piezas pequeñas, permiten composiciones de gran tamaño. El diseño del estudio prioriza la intimidad y la comodidad: en lugar de un espacio abierto, ha optado por separar el local en diferentes salas para garantizar privacidad a quienes acuden a tatuarse. Su oferta va más allá del tatuaje convencional: también realiza minitatuajes en eventos especiales como bodas y participa en experiencias de tatuaje combinadas con degustaciones de vino en Olite.\n\nAunque actualmente trabaja en solitario, el estudio tiene ambiciones de crecimiento. A medio plazo, pretende incorporar servicios complementarios como piercing o láser, así como compartir el espacio con otros profesionales y recibir artistas invitados de otras ciudades. También planea desarrollar talleres y eventos propios. El logotipo del negocio, una hormiga, sintetiza su filosofía: pequeñas acciones sostenidas que construyen algo propio y duradero.",
+   "pueblo": "Ansoáin",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-tatuadora-pamplonesa-tania-irujo-abre-su-propio-estudio-en-ansoain/"
+    }
+   ]
+  },
+  {
    "id": "524c339a8e2e",
    "pub": "2026-12-22T12:35Z",
    "titulo": "Volotea abre ruta directa Pamplona-Málaga a partir de abril de 2027",
@@ -2358,20 +2372,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "afcc10163e1f",
-   "pub": "2026-12-05T08:20Z",
-   "titulo": "Muxunav, empresa navarra de tecnología, opera en más de 26 países",
-   "texto": "Muxunav, fundada en 2013 en Noáin por Antonio Torres, desarrolla soluciones tecnológicas para máquinas vending y sistemas de cobro en espacios sin personal, como lavanderías y aparcamientos. La compañía ha expandido su presencia a más de veintiséis países, principalmente europeos. Recientemente, Torres ha impulsado una alianza con Multiverse Computing para crear agentes de voz inteligentes destinados a sus sistemas de pago.",
-   "pueblo": "Noáin",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/del-piano-y-el-kung-fu-a-conquistar-mas-de-26-paises-con-tecnologia-navarra/"
-    }
-   ]
   }
  ],
  "t": "2026-12-22T12:35Z"
