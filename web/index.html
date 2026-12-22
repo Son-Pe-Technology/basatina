@@ -4444,6 +4444,10 @@ let DPDEP='',DPCOMP='',DPGRP='',DPED=null,DPGEN='';try{DPGEN=localStorage.getIte
    «fem» en la competición o en un equipo = femenino; «mixt» = mixto; lo demás = masculino. */
 const dpGen=x=>x.gen||(/mixt/i.test(x.comp||'')?'x':/f[eé]m/i.test((x.comp||'')+' '+(x.loc||'')+' '+(x.vis||''))?'f':'m');
 const dpIco=d=>(DP_DEPS.find(x=>x[0]===d)||DP_DEPS.find(x=>x[0]==='otros'))[2];
+let DPTM={t:0,m:{}};
+async function dpTiempo(){if(Date.now()-DPTM.t<10*60e3)return DPTM.m;DPTM.t=Date.now();
+  try{const c=new AbortController(),k=setTimeout(()=>c.abort(),4000),r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/lluvia/tiempo_partidos.json?t='+Math.floor(Date.now()/600000),{signal:c.signal});clearTimeout(k);
+    const j=r.ok?await r.json():null;DPTM.m=j&&Date.now()/1000-j.gen<24*3600?j.m||{}:{};}catch(e){DPTM.m={};}return DPTM.m;}
 async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
   const ds=document.getElementById('dpDep');const BNS={futbol:'s-futbol',sala:'s-sala',balonc:'s-basket',balonm:'s-balonmano',pelota:'s-pelota',voley:'s-voley','':'i-trofeo'},dIc=d=>isBna()&&BNS[d]?bnSvg(BNS[d],18):dpIco(d);
   ds.innerHTML=DP_DEPS.map(c=>`<button class="btn${c[0]===DPDEP?' on':''}" data-v="${c[0]}">${dIc(c[0])} ${c[1]}</button>`).join('');
@@ -4487,12 +4491,15 @@ async function dpRender(){const G=await jsLoad(DP_PATH,DP_DEF),hoy=hoyYmd();
   /* 22 dic. 2026: «ff» = último día (torneos de varios días) y «prov» = fecha provisional */
   const fCor=f=>new Date(f+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'}).replace('.','');
   const extra=x=>x.ff||x.prov?`<div class="s">${[x.ff?`Del ${fCor(x.f)} al ${fCor(x.ff)}`:'',x.prov?'Fecha provisional':''].filter(Boolean).join(' · ')}</div>`:'';
+  /* 22 dic. 2026: el tiempo durante el partido (Tercera y Preferente); lo calcula tools/deporte_tiempo.py */
+  const TP=await dpTiempo();
+  const tiempo=x=>{const t=TP[x.id];if(!t||x.res)return '';return `<div class="s dpTm">${wxIcon(t[0],+(x.h||'12').slice(0,2))} <b>${t[1]} °C</b> · lluvia ${t[2]} % · viento ${t[4]} km/h</div>`;};
   const filaB=x=>{const dt=new Date(x.f+'T12:00');return `<div class="dpm"><div class="dpd"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small></div>
-    <div class="dpt">${x.vis?eq(x.loc)+eq(x.vis):`<div class="dpn"><span class="dpe" style="background:${col(x.comp)}">${dpIco(x.dep)}</span><span><b>${esc(x.loc)}</b></span></div>`}${extra(x)}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
+    <div class="dpt">${x.vis?eq(x.loc)+eq(x.vis):`<div class="dpn"><span class="dpe" style="background:${col(x.comp)}">${dpIco(x.dep)}</span><span><b>${esc(x.loc)}</b></span></div>`}${extra(x)}${tiempo(x)}${x.lugar?`<div class="s">📍 ${esc(x.lugar)}</div>`:''}${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">Más información / clasificación ›</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div>
     ${x.res?`<div class="dph res">${esc(x.res)}<small>Final</small></div>`:x.ff&&!x.h?'':`<div class="dph">${x.h?esc(x.h):'--:--'}<small>${x.h?'hora':'pendiente'}</small></div>`}</div>`;};
   const fila=(x,conComp)=>isBna()?filaB(x):`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${dpIco(x.dep)} ${esc(x.loc)}${x.vis?' – '+esc(x.vis):''}</b>${x.res?` <b style="color:var(--acc)">${esc(x.res)}</b>`:''}
-    ${conComp?`<div class="s">${esc(x.comp||'')}</div>`:''}<div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':x.ff?'':' · Hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>${extra(x)}
+    ${conComp?`<div class="s">${esc(x.comp||'')}</div>`:''}<div class="s">📅 ${fLarga(x.f)}${x.h?' · '+esc(x.h)+' h':x.ff?'':' · Hora pendiente'}${x.lugar?' · 📍 '+esc(x.lugar):''}</div>${extra(x)}${tiempo(x)}
     ${urlOk(x.url)?`<div class="s"><a href="${esc(x.url)}" target="_blank">🔗 Más información / clasificación</a></div>`:''}${typeof dpMineBtns==='function'?dpMineBtns(x):''}
     ${TECH?`<div class="row"><button class="btn" data-ed="${esc(x.id)}">✏️ Editar / poner resultado</button></div>`:''}</div></div>`;
   const asc=(a,b)=>(a.f+(a.h||'99')).localeCompare(b.f+(b.h||'99')),desc=(a,b)=>asc(b,a);
