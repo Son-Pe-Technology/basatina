@@ -34,6 +34,7 @@ const st=document.createElement('style');st.textContent=`
 #iaPub .iaN{padding:10px 0;border-top:1px solid #eef2ec}#iaPub .iaN:first-of-type{border-top:none}
 #iaPub .iaDia{margin:14px 0 2px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#2e6b34}#iaPub .iaDia+.iaN{border-top:none}
 #iaPub .iaDest{background:#f3f8f0;border-radius:14px;padding:12px;border:1px solid #dbe8d3}#iaPub .iaDest .iaT{font-size:1.12em}
+#iaPub .iaN.iaTi{background:#e8f3fb;border:1px solid #b9dcf3!important;border-radius:16px;padding:12px;margin:8px 0 10px}#iaPub .iaN.iaTi+.iaN{border-top:none}
 #iaPub .iaCard{display:flex;gap:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 #iaPub .iaCard:active{opacity:.75}
 #iaPub .iaTh{flex:none;width:92px;height:92px;border-radius:14px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat;
@@ -138,10 +139,13 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
   // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
   // nuevas arriba) y cada una desaparece a los 5 días.
   const npC='Todo',CINCO=5*864e5;
-  const P=(PD.items||[]).filter(x=>{const t=Date.parse(x.pub);return !isNaN(t)&&Date.now()-t<CINCO;}).sort((a,b)=>String(b.pub).localeCompare(String(a.pub))),pub=$('iaPub');
+  const hd=new Date(),tiH=`tiempo-${hd.getFullYear()}-${String(hd.getMonth()+1).padStart(2,'0')}-${String(hd.getDate()).padStart(2,'0')}`;
+  // 22 dic. 2026 (Pedro): «El tiempo hoy», fija la primera todo el día y en su recuadro; la de otro día no se enseña
+  const P=(PD.items||[]).filter(x=>{const t=Date.parse(x.pub);return !isNaN(t)&&Date.now()-t<CINCO&&(!/^tiempo-/.test(x.id||'')||x.id===tiH);})
+    .sort((a,b)=>(b.id===tiH)-(a.id===tiH)||String(b.pub).localeCompare(String(a.pub))),pub=$('iaPub');
   pub.style.display=(P.length||npC!=='Todo')?'':'none';
   pub.innerHTML=`<b>📰 Noticias de BasatiNA</b>`+(P.length?'':'<div class="note" style="margin-top:6px">Ahora mismo no hay noticias de BasatiNA de los últimos 5 días.</div>')+P.map(x0=>{const x=iaEU(x0),c=iaCol(x.cat),f=iaFoto(x),par=iaParr(x.texto);
-    return `<div class="iaN" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
+    return `<div class="iaN${x.id===tiH?' iaTi':''}" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
