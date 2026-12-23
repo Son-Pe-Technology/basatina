@@ -75,6 +75,19 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
+def lugares():   # TEMPORAL: posiciones para situar los de las capturas de RÁPIDA
+    B = "(42.72,-1.68,42.84,-1.59)"
+    q = """[out:json][timeout:240];(nwr["name"~"Navarra Arena|Bomberos|Morea|Cruz Roja|San Mart[ií]n|Solchaga|Olaverri|Basic.?Fit|Chelsy|Aldave|Aspace|Amavir|Gestamp|Biopharma|3P|Salud P[uú]blica|Terminal|Aeropuerto|Casa de Cultura|Kultur|Ayuntamiento|Udal|CEIN|Tesicnor|Almameat|Club de Marketing|Leclerc|Leroy|MediaMarkt|Pompelo",i]BB;
+nwr["addr:housenumber"]["addr:street"~"Leyre|San Ferm[ií]n|Santa Marta|Queiles|Pintor Asarta|Iturrama|Bergam[ií]n|Aizagerria|Anaitasuna|Eguzki|Mochol[ií]|Elorz|Zaragoza",i]BB;
+way["highway"]["name"~"Leyre|San Ferm[ií]n|Santa Marta|Queiles|Pintor Asarta|Calle Iturrama|Iñigo Arista|Bergam[ií]n|Emilio Arrieta|Baja Navarra|Aizagerria|Anaitasuna|Eguzki|Mochol[ií]|R[ií]o Elorz|Meseta de Salinas|Amaya|Tajonar|Eladio Cilveti|Plaza CEIN|Avenida de Pamplona|Zugardia|Goroabe",i]BB;
+nwr["junction"="roundabout"]BB;nwr["amenity"~"fire_station|townhall|nursing_home|social_facility|clinic"]BB;);out tags center geom;""".replace("BB", B)
+    for s in SERVIDORES:
+        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 300)
+        try: json.loads(b)["elements"]
+        except Exception: continue
+        open("tools/desa_sitios.json", "wb").write(b); return
+
+
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -84,7 +97,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm(); L = list(A); P = pueblos()
+    A = idena(); B = osm(); lugares(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
