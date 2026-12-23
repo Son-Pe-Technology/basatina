@@ -1,6 +1,13 @@
 {
-"t": "2026-12-23T14:50Z",
+"t": "2026-12-23T15:20Z",
 "items": [
+{
+"t": "Del regreso al Tour de Francia a los grandes retos de 2027: el balance de Josemi Fernández en Caja Rural-Seguros RGA",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/regreso-tour-francia-grandes-retos-2027-balance-josemi-fernandez-caja-rural-seguros-rga-20261223_3499454.html",
+"f": "COPE",
+"d": "2026-12-23T14:54Z",
+"c": "Navarra"
+},
 {
 "t": "Detenido un joven de 31 años acusado de robar en 44 trasteros de Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/detenido-joven-31-anos-acusado-robar-44-trasteros-pamplona-846982-16.html",
@@ -450,13 +457,6 @@
 "c": "Navarra"
 },
 {
-"t": "Navidad en Pamplona: qué hacer hoy, 23 de diciembre de 2026",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/navidad-pamplona-hoy-23-diciembre-2026-846870-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El cabello de novia se prepara meses antes: las claves para lucir una melena espectacular el día de la boda",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/cabello-novia-prepara-meses-claves-lucir-melena-espectacular-dia-boda-846828-15.html",
 "f": "Diario de Navarra",
@@ -604,18 +604,11 @@
 "c": "Deportes"
 },
 {
-"t": "'Puedes verlo todo', la delgada línea entre realidad y ficción que arrasa en Estados Unidos",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/22/puedes-verlo-delgada-linea-realidad-ficcion-arrasa-estados-unidos-846860-104.html",
+"t": "Qué ver y hacer este miércoles 23 de diciembre en Pamplona y Navarra",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/22/ver-miercoles-23-diciembre-pamplona-navarra-846823-104.html",
 "f": "Diario de Navarra",
-"d": "2026-12-22T16:11Z",
+"d": "2026-12-22T14:41Z",
 "c": "Navarra"
-},
-{
-"t": "Pili, propietaria del bar de Asturias donde la Lotería de Navidad ha dejado 16 millones de euros: \"Tengo la pena de haber enterrado hace poco a un gran amigo que hoy estaría aquí\"",
-"u": "https://www.cope.es/emisoras/asturias/noticias/pili-propietaria-bar-asturias-loteria-navidad-dejado-16-millones-euros-pena-haber-enterrado-poco-gran-amigo-hoy-estaria-20261222_3498714.html",
-"f": "COPE",
-"d": "2026-12-22T14:43Z",
-"c": "Economía"
 },
 {
 "t": "Un décimo de un quinto, el único premio en Navarra en la Lotería de Navidad",
@@ -658,6 +651,13 @@
 "f": "COPE",
 "d": "2026-12-22T12:49Z",
 "c": "Sucesos"
+},
+{
+"t": "El hijastro de Oubiña distribuía la droga que Sito Miñanco introducía en Galicia",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/22/hijastro-oubina-distribuia-droga-sito-minanco-introducia-galicia-846839-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-22T12:18Z",
+"c": "Navarra"
 },
 {
 "t": "El Colegio de la Arquitectura Técnica de Navarra reconoce a ocho profesionales por sus 50 años de carrera",
@@ -818,20 +818,6 @@
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/21/sorpresas-amaia-gira-barcelona-vestido-cara-vallaflauta-e-invitados-especiales-846733-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-21T17:34Z",
-"c": "Navarra"
-},
-{
-"t": "'Hala Rojillos': \"Hemos pasado una semana en la que nos ha decepcionado toda la plantilla de Osasuna\"",
-"u": "https://cadenaser.com/navarra/2026/12/21/tertulia-hala-rojillos-tras-la-asamblea-de-socios-y-la-derrota-de-osasuna-ante-el-villarreal-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-21T15:06Z",
-"c": "Deportes"
-},
-{
-"t": "El nuevo atlas de aves de Pamplona revela la riqueza ornitológica de la comarca y sus grandes amenazas",
-"u": "https://www.cope.es/emisoras/navarra/noticias/nuevo-atlas-aves-pamplona-revela-riqueza-ornitologica-comarca-grandes-amenazas-20261221_3497788.html",
-"f": "COPE",
-"d": "2026-12-21T15:01Z",
 "c": "Navarra"
 }
 ]
