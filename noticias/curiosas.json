@@ -1,14 +1,7 @@
 {
-"t": "2026-12-23T11:25Z",
-"turno": "2026-12-23-m",
+"t": "2026-12-23T13:59Z",
+"turno": "2026-12-23-t",
 "dest": [
-{
-"k": "2026-12-19-t",
-"t": "Valladolid tiene una cita con la historia este sábado: convoca a 1.100 personas para comer polvorones a la vez y batir el récord Guinness",
-"u": "https://www.huffingtonpost.es/sociedad/valladolid-cita-historia-sabado-convoca-1100-personas-comer-polvorones-vez-batir-record-guinness-f202612.html",
-"f": "HuffPost",
-"d": "2026-12-19T09:56Z"
-},
 {
 "k": "2026-12-19-n",
 "t": "Donut, el gato sordo que ha batido un récord Guinness: su maullido es más potente que una aspiradora",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcHc2anJleGlEQ0IzQU5BeGgwX3dRSE1mZ3lmXzlldnA3eU5wb24zd041eEZscjlPbWVZVEJWbXROYW5UQWJBbDl0VWU0V2FTLXFtVWJ0b2NQRWh3eWhHZHp1Ny1RQk82dHptNkZTWFprRV9Bb2puV2JTY0NEVGFQa2xlTVFBbmxDY05iUF9seFBwVlN3Qlc3SERCc2FqYndPUkdkMmlBTkdxbG9HdnpNSHEtMDI2UUpMb3E1LTFYUjBmbGvSAcgBQVVfeXFMTm15ZjJpMXZvQnZ2OTVxTFdienRMcVZDcG1iT2xSeURLRlBSRVJ0bnVMY21rU3hqWjR3alJvY3NqcWM4UzFhUEZGX0hsZ002bG9VdFdpU0NURkxmZE5RTW9TSjdhczhqbGwwcXVmQWJMUEdGLXRpSEx1cDlMenFsT2hoU3VMNjZMT0FKdGE3QkxLUzdDUFFodTdlS25Lc2pmNWhneWpXa2ZSOGJKSVF1Y1JuVUNUTWx0V3dyak5icFlHWEtySTkyTjA?oc=5",
 "f": "El Debate",
 "d": "2026-12-22T10:30Z"
+},
+{
+"k": "2026-12-23-t",
+"t": "Shark se suma a un récord Guinness de polvorones en Valladolid para demostrar su capacidad de limpieza",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVgySktnWFZLM1BYNGRGSkhqNkJOcGM4Y3E3UTFiQWlnU2FsRWZ3TEJldHVDSkpxZ25tdno1YmZ4UlRCX2swa0NGQk50Ul9TR0cybkdHTUJaT1k3bUxXSXBnQV9zdldWREZfd2N3TDhIODZlRFZHV1kyZWtGdE41TENaSU9RVFh1SkViN0JUeXZQVURNcDJmYVM0WThNUE1mMzhsR2dR?oc=5",
+"f": "elpublicista.es",
+"d": "2026-12-23T09:55Z"
 }
 ],
 "items": [
@@ -96,18 +96,25 @@
 "p": 6
 },
 {
+"t": "Las anécdotas del rey Juan Carlos y Clint Eastwood: una divertida coincidencia y un consejo del director que el emérito nunca olvida",
+"u": "https://www.huffingtonpost.es/life/influencers-celebrities/las-anecdotas-rey-juan-carlos-clint-eastwood-divertida-coincidencia-consejo-director-emerito-nunca-olvida-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-23T13:14Z",
+"p": 5
+},
+{
 "t": "Productos gourmet de Galicia, panadería artesanal y un récord Guinness aterrizan en un local de Vigo",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejlYQU1XVUtzb3d0eThaMGcxd1ZvZFQ2bUxsVU5wWGQ1MU1JV1ZhVURrbDVzRlRzUkFtOE1uR21EYmxobFVRMFhQVFhDVW5XWXF2NTRDalJERGwwNy1obi1pelVET2d6VHJ6WTk2SV9WcUlQVHV2XzZXdWJUaW5zVTIyT3FCUEVvVHJMTGF2TWRhc01XY2hfNkx3RFJXaF9MbTVOc05uYTVUY2IwdnVyVjhrZktxVWZlMXBpVXMzemhtV2U5TFZhRUpYUGp2bHPSAdQBQVVfeXFMUG9CalVTM2RPNE96V0FoT1JBWXVudkpCNjRBTUxhdkhTeVhzT24yUTUtWHlteTdUX05wenU2ZHBnOUJEWmZINHFtNVdobXdpQzhyNWtvX0p4Y3lVQTh3VE91WUhIZzRfU3NzSUlnWDZhRjJsVHhFc2dZc3I1ckJRZ3FlRW5OY1NGMUlEVXdvTGdDNHZGTDBWTGVGeFhxSHF2Xy1tWUtoR19TQk9zMUhaTjJ4TFJ5Ry11ZTVIYVFfOHpmZHhFendmLS1ELTFTTEtTLXVqbHM?oc=5",
 "f": "Metropolitano.gal",
 "d": "2026-12-22T13:57Z",
-"p": 6
+"p": 5
 },
 {
 "t": "El pueblo perfecto para recorrer a pie y comer la mejor longaniza de España: un récord Guinness, una plaza de fachadas pintadas y Conjunto Histórico desde 1975",
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0ZnQWlJaEw3WWtMcm93aU84VE5pT1A5YzFPaXRPTGw2T19MQm83TWxGcVBLdW14dG5VMEJJenhaNEVlVzFrSEFoQzlMZFJWUnhHd19ZdEgtV1MwWDJLZEZ2eG5pR0pxeXNxY05pQS1Sa1ZvWmhwd3VJZTRvTy0tVkMzRFNOcWhPdEZJeUtWemZ6OGdEMVIzTtIBngFBVV95cUxPdk1LcUJuaHc4VThtTlgwcnFXOFVucUFJRHUwMWhDTTNaTFB6OC12YUJXZXZRQWF2VWJEY1NIZ1pvWV9SVmg2eE5rLWVZV09sYjVHMmw3cW5TTW9zQ2xfRlBwM2lqV2k4ZV90R0VJVjNNOGpMZkVmRTNMY2ROaVk2NkZjSU1UVkZCc2NSakdITkpQa3l2VWVEeWdkM3hPdw?oc=5",
 "f": "Viajar",
 "d": "2026-12-22T12:48Z",
-"p": 6
+"p": 5
 },
 {
 "t": "Valladolid hace historia a ritmo de polvorón con un nuevo récord Guinness muy navideño",
@@ -124,17 +131,17 @@
 "p": 5
 },
 {
+"t": "Un árbol de Navidad de 12,6 millones deslumbra en Nueva Delhi y aspira al récord mundial",
+"u": "https://www.20minutos.es/theluxonomist/lifestyle/arbol-navidad-12-millones-euros-deslumbra-nueva-delhi-aspira-record-mundial_7077098_0.html",
+"f": "20minutos",
+"d": "2026-12-23T11:03Z",
+"p": 4
+},
+{
 "t": "Salillas canta con Rosana para batir el récord mundial",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDlUS1p1Zml2TFY3MkVHdDF6ejFDZ0VDR1J3TjJqQWZjOGZYQ1p4OEVXclNXV1pObmZmV3FJdWJpN1dBU0VhRmtPZ3VvOERJb1JqQzEyZHJRLUNzUnFRUUFYbGdPQUM3TlVibEdjN2JfcElfdUdyWEl4c0thTEhYNjVfd0Y2bVZ4aU9iV1BrQW5Xa2QwdzFZSkhmQ3haVUhnSGhnWnljVjlGZlVkWUFnZElQQW81bTTSAbwBQVVfeXFMTjlKYjM2X0piNUtDR2VYSFY2S25KMU5XTGtLdzlZRFVMczRMenZJUVB6WlYwNE1lY25HNDVKQWdlamZBV0NiVnRKam1pUTBTQ0hnSV80Q3B0a2wwRloybkdTQ0w3dmFacFdObkJQN0ttcHF3SVYzNzVBbDlxMXMyeUdvUDc0b0xkekt6YkliakVqSHF4UllhMk1pR25oeWJlT05hTjBfQTVuOU1xZ01NRXhKM21nUHZmNlpmMm4?oc=5",
 "f": "El Periódico de Aragón",
 "d": "2026-12-23T10:50Z",
-"p": 4
-},
-{
-"t": "Los 10 secretos de Harry Potter que desaparecen al doblarse al español: \"Son juegos de palabras imposibles de traducir\"",
-"u": "https://www.telecinco.es/noticias/curioso/20261222/10-secretos-harry-potter-desaparecen-doblarse-espanol_18_021031235.html",
-"f": "Telecinco",
-"d": "2026-12-22T11:37Z",
 "p": 4
 },
 {
@@ -150,6 +157,27 @@
 "f": "20minutos",
 "d": "2026-12-21T09:41Z",
 "p": 4
+},
+{
+"t": "Laimer, jugador del Bayern, sobre las lesiones de su equipo: \"Es surrealista\"",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnpqZzViVEdQOVdMTmRlcmZQaUFjS0xoamRoLTNza3VqamJtMUducEVVQXMwYnE4Y1E3TXA4QjhNV1ZfZDhtMlp4UmNnOC1ULVoyNlVCZkR1MDFUcWkxM0JETktSYzkyYVpWY2JPaGhqeGNDZjBFa1MySEpUTkY4NVJ1dnNXbzZwY19GdElNaHlVWEd5V1NjSkVEeHRYdE9XNWd2RGZ1cl9tZ0M2TWtfNnh1Y3N4N1VFd3gxTktkaUhYNFRr0gHYAUFVX3lxTE0yNXVZUGN0TnBGN1h6YlRiWVBtMUM3S3IxUjJkRWJ3VEt2U2JxV2VGQzgxZlg2aFBKX2NCaXhSVXRNamxKeUs1d2F1T2pHYUNIYXlzYmlWa1dtZURINjg0d250bDk0QlZaRGJlanlESEJzUWkydUthUkprMlJMTFUzWk5UVURKXzFRbEJYdVp1SnM3Ri1xcy1jYTBkYXRzcGwzeUg4d1pTc3l6c2VWbG5CdkdyOTBtQnRGRms1SXQ0QUQ5NjRlLVMyTzlMakQ4R0dubUFCQ1RRMA?oc=5",
+"f": "Cadena SER",
+"d": "2026-12-23T12:40Z",
+"p": 3
+},
+{
+"t": "La curiosa felicitación de Matarazzo: Olentzero adelantado y el sol después de la lluvia",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG4tZl96QW5fY1dRbnRjTVNiM2E4OTR1Tk5qODV1eVpRaUM4and3SnMycU14NXlDVTA3UUpFMzJqX1YyQjJkZEc1Z2JTZFhKNElBdndycTRyaGJ5VGZXTVVweXZoNllEcDN0T040WjNRSzVydTBIUDA4aHZRTVYtaHpNdzBHMi1IOGdwZnFPZnA5U1VpM3hXZ0MtS19JRW9TSFNsbUotSEzSAa4BQVVfeXFMUGxJbWZUblN3MkdxelN5Ni1lbjlaSTFqV3psVzRCSC16cFlxUFlZRlFyM2lCblQtVmVTWjBkaXFJM3B4RGlJVDgtd3c0amxYUlhOX0pXcFNITlRPRDA4NmRlaXNuRS1TOXdZcEtER1hQTkowOUVYWi02NmFQMXdmcmxTaHh6cnVKV3BMaFIxVW83UmNvcVQwX0s2b1BsSzFTUEdSLUI3WFhvTjVaNkZn?oc=5",
+"f": "El Diario Vasco",
+"d": "2026-12-23T12:32Z",
+"p": 3
+},
+{
+"t": "Laimer califica la situación del Bayern con las lesiones de \"prácticamente surrealista\"",
+"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaHdvQVR2aGUyS19ZZFVKc2RsMU1MLW5ERkdXcFM2NjdsZHVpcEtrZ1ZkYWl5RHZHZFBrb2tDRWRCREp2dldfN2VxS2lVRUxsQV9nd3NiYmNiVEo3ZE9CR3NwUEVsa0wyZjI5QnlJYndmd3FyVXVVR09RTUNiNWpQQ0FjZDVjUThLNkxZS0tZcVJvbWk1WUNQNTQtN0g4T3FKUnl3WGxWY2NfVllBY3lSMXlYNC1VdjI3Qnd5cHlvRGV6Mk5xUkRFV0RseVBQZG1SMUl2dGlaZlB4VEt4?oc=5",
+"f": "Europa Press",
+"d": "2026-12-23T11:49Z",
+"p": 3
 },
 {
 "t": "Dalí y su surrealista manera de felicitar las navidades",
@@ -188,16 +216,9 @@
 },
 {
 "t": "El insólito regalo de Loles León para Raffaella Carrà y cómo lo llevó en su equipaje: \"Vengo a jugar al tenis\"",
-"u": "https://www.20minutos.es/television/insolito-regalo-loles-leon-para-raffaella-carra-como-llevo-su-equipaje-vengo-jugar-tenis_7076949_0.html",
-"f": "20minutos",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM28xUlhGNjlxSlRPX21DckF4YnhkeUVUQkRjSkl5eU5HNUlQYWN4c0ZuWDdVTW5QTzUxQU1UYWFZWTU0UnJiclJkSXVJOGtVSWpoN19DdWoxVVF3aGZjWDk5cFM0WDlQR20zLWpiNTZEbC1ham9IRktWSzQtNDdIcXFKbWxFcFEycFNsTmwxZXRnalgybVU2cDkweWg4ekhUeEd0bDR0MFBaNm93T0ZSWkZOdnJqS193a0luc1FsTnRvZkc4UWNjWkc3TmNFTGk3UV92N3pB?oc=5",
+"f": "20 Minutos",
 "d": "2026-12-23T00:28Z",
-"p": 3
-},
-{
-"t": "Películas navideñas 2026: amor, risas, terror y Papá Noel Terminator",
-"u": "https://www.elcorreo.com/pantallas/cine/peliculas-navidenas-2026-amor-risas-terror-papa-20261222002931-ntrc.html",
-"f": "El Correo",
-"d": "2026-12-22T23:32Z",
 "p": 3
 },
 {
@@ -250,38 +271,10 @@
 "p": 3
 },
 {
-"t": "La curiosa petición que la esposa de un presidente francés hizo a María Zambrano en 1986",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUUzakc3T3BHQkxES3lqOXBHczR6Yk5MZ0lQM21BcjRPbG9DaElSWjhobU1tblY3T25BV2dMWmp5WDN6Q0dyTldVVkp6bks5UHlwT0FQc25RalE0SmtGWElmQWIzVDVNVG1MekhDbjhNNGVjZXJqUDcyc1BmeWFnNWhtR1FfOW9wU2UtZU5Pa3dXaFRNRXlNTHFlUTd2YVhlQVR4bHNaMk8wOVFFRWtTamNuWm9wOTlGSDlsV1J0Mk7SAcYBQVVfeXFMTmxKMWhESmtWdG55RmVxMkpvQ2RDRy1KNjFVT3pfcmxKU0UzWnhpeTNXaHFuNW8xQm96eWIxMkpMMzRrcFBtNWN6M1lKZzRHM2hRU3FrZDEzNWZrb29tM0UzY0wyZzJYWjZwQmt4OG9pV2IxREw1bFRnMXVNUHpJU2FxZEpsdUhOZVR5RGhFSDRvTm9DYUp5bi1rWUxkbTVKamVCWWZOSkxJd09jblVrTnNreVpyeHVtdTM5X0dnVEdFemVTZVdR?oc=5",
-"f": "Diario Sur",
-"d": "2026-12-22T13:12Z",
-"p": 3
-},
-{
-"t": "La curiosa historia de \"los hermanos de la suerte\" en la Lotería de Navidad en Galicia, \"alegría inmensa\"",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWDhrZzV2ZVFMODBKZDdkNjYtNmI5OThXanROUmlMV3lXb0NxcDctY3lzT0hvcVdybm1lZ1l0MWpId2FrQ2ExR3NHSFhtUmc2bHFxWkE1ZDE2aDgzdWM3bUp6R0xkYVA3Wl9fd2FJVW13MmtjOTBob0RMVFdMeHBBQzlHNnJqUTMzZlo1a0E0XzNlRVRMS1FSRV9rclRQY3pWeTYwbEtHZWNOaXRhcXQzWXVtQ245RkUtM090bm9QNnB0RlBRTTk2czVXc3FLMDY50gHWAUFVX3lxTE1nc01EMVltekVYTW9ib05kV2YySWVsM3Blb3lUbDNqd2tVdy1adThBd1dBbGpSanZhdVQ2ZlVVT2hhallMQVdaaldJWmVvZjNhd0Q0bFNmRnV2RjZvS3FIUnpXdHQ2bkJnV1o5a2N5elpSS29XSkVfMFNhZXdxWVB1b0hMQWg1cXFwTkJlZmVONmpYa2VqcDdqdjE0ZzlpVnhpSEpNYTM2WHlqbmFOMDB0Z0RHcW9qNVBGdlg2S2tOM29SUjNxRTFHakpnaVN2TDNyaXQzVFE?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-12-22T12:11Z",
-"p": 3
-},
-{
-"t": "Este año el dato más curioso de la Lotería de Navidad no está en sus premios, sino en sus nuevas bolas: 3.500 horas de pura odisea",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRThkb01ZNW5FdHVwODZ3RHdkYzdjMTI4REVkWVpiYlpKckhCd1EyOVFxd2ttLWF3M1pXVG9YVHA0OV9FRldZdVV2UEY0d1JUODlQOXVnbkZBNHRrZ19XbTR3c05qZXNPbGVPdXcybGk3TzhjUXlpTDRXVUdRbEZyaHNvem5jV3VVcS1kVF82dUZvakVEcU51ckwtNHpwcDlqLUFFSmZuemFGWEp5WXR0dWRSQlYwQy1RLTZQSzZkN0FGcW12YXFVSTU3cW9GUdIB0wFBVV95cUxOVV9BM0lBYS1KcEczT1l3NXJseU5feGZTQWpJTHNoSXpwekZJbmJ6Q0ZXdkRuUGdmbGtRNktSeUM5ZkFSR2JjQlBqemluZTVVUUQ1bks5QmNlaGROQUMtckZxRXV0NEZWanhVSFItTFhZQVRRaEZyejRXaXV5TDFEeXhaX2FUMkpLd0hFb2lTbmdQQlR0UnAwUlI0aW5DdjZ3TDB5U3h1ZFY0MldhSnhKOXVuUVlGMnJ1Y0I1Y094cHVXWnBvbUo1RzBucGFUb0xOMU1v?oc=5",
-"f": "Xataka",
-"d": "2026-12-22T12:01Z",
-"p": 3
-},
-{
-"t": "El Gordo de la Lotería de Navidad deja un curioso precedente para el fútbol andaluz: ¿habrá un ascenso a Primera?",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalZ6QnhhMTBBQnZ2cmloTDRMVHB0Ui10TkhhTWh2SXYzZ2ltMm5hQ3htZTRQNWh1YVltMkFTd2h0bEhfZm5WelZuVWJoZDM1dXJReFotb3NZYjJNckhINm04azZWREE2Sldhc2JobDRPc0F1TWxWMllPS2U5NFVXQUVjNjVzbUZGaHlEOWVrZEhnM0E2VDIwNUVSX3AwcS1OUzV4bDlxZUtDWG9UazlBT1VsRWl5clpNOGR0RnNGeFlEaGV6NFdaTnJQUWYtM0dvYTV0Z2pPb0JkOWs?oc=5",
-"f": "El Pespunte",
-"d": "2026-12-22T12:01Z",
-"p": 3
-},
-{
-"t": "El vídeo viral que se ríe de la \"aberración\" de los sabores raros de turrón: \"El Pedro Pascal de los ingredientes\"",
-"u": "https://www.20minutos.es/gonzoo/video-viral-que-se-rie-aberracion-los-sabores-raros-turron-pistacho-pedro-pascal-los-ingredientes_7076690_0.html",
-"f": "20minutos",
-"d": "2026-12-22T11:47Z",
+"t": "Los 10 secretos de Harry Potter que desaparecen al doblarse al español: \"Son juegos de palabras imposibles de traducir\"",
+"u": "https://www.telecinco.es/noticias/curioso/20261222/10-secretos-harry-potter-desaparecen-doblarse-espanol_18_021031235.html",
+"f": "Telecinco",
+"d": "2026-12-22T11:37Z",
 "p": 3
 },
 {
@@ -320,6 +313,41 @@
 "p": 3
 },
 {
+"t": "La curiosa petición que la esposa de un presidente francés hizo a María Zambrano en 1986",
+"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUUzakc3T3BHQkxES3lqOXBHczR6Yk5MZ0lQM21BcjRPbG9DaElSWjhobU1tblY3T25BV2dMWmp5WDN6Q0dyTldVVkp6bks5UHlwT0FQc25RalE0SmtGWElmQWIzVDVNVG1MekhDbjhNNGVjZXJqUDcyc1BmeWFnNWhtR1FfOW9wU2UtZU5Pa3dXaFRNRXlNTHFlUTd2YVhlQVR4bHNaMk8wOVFFRWtTamNuWm9wOTlGSDlsV1J0Mk7SAcYBQVVfeXFMTmxKMWhESmtWdG55RmVxMkpvQ2RDRy1KNjFVT3pfcmxKU0UzWnhpeTNXaHFuNW8xQm96eWIxMkpMMzRrcFBtNWN6M1lKZzRHM2hRU3FrZDEzNWZrb29tM0UzY0wyZzJYWjZwQmt4OG9pV2IxREw1bFRnMXVNUHpJU2FxZEpsdUhOZVR5RGhFSDRvTm9DYUp5bi1rWUxkbTVKamVCWWZOSkxJd09jblVrTnNreVpyeHVtdTM5X0dnVEdFemVTZVdR?oc=5",
+"f": "Diario Sur",
+"d": "2026-12-22T13:12Z",
+"p": 2
+},
+{
+"t": "La curiosa historia de \"los hermanos de la suerte\" en la Lotería de Navidad en Galicia, \"alegría inmensa\"",
+"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWDhrZzV2ZVFMODBKZDdkNjYtNmI5OThXanROUmlMV3lXb0NxcDctY3lzT0hvcVdybm1lZ1l0MWpId2FrQ2ExR3NHSFhtUmc2bHFxWkE1ZDE2aDgzdWM3bUp6R0xkYVA3Wl9fd2FJVW13MmtjOTBob0RMVFdMeHBBQzlHNnJqUTMzZlo1a0E0XzNlRVRMS1FSRV9rclRQY3pWeTYwbEtHZWNOaXRhcXQzWXVtQ245RkUtM090bm9QNnB0RlBRTTk2czVXc3FLMDY50gHWAUFVX3lxTE1nc01EMVltekVYTW9ib05kV2YySWVsM3Blb3lUbDNqd2tVdy1adThBd1dBbGpSanZhdVQ2ZlVVT2hhallMQVdaaldJWmVvZjNhd0Q0bFNmRnV2RjZvS3FIUnpXdHQ2bkJnV1o5a2N5elpSS29XSkVfMFNhZXdxWVB1b0hMQWg1cXFwTkJlZmVONmpYa2VqcDdqdjE0ZzlpVnhpSEpNYTM2WHlqbmFOMDB0Z0RHcW9qNVBGdlg2S2tOM29SUjNxRTFHakpnaVN2TDNyaXQzVFE?oc=5",
+"f": "Metropolitano.gal",
+"d": "2026-12-22T12:11Z",
+"p": 2
+},
+{
+"t": "Este año el dato más curioso de la Lotería de Navidad no está en sus premios, sino en sus nuevas bolas: 3.500 horas de pura odisea",
+"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRThkb01ZNW5FdHVwODZ3RHdkYzdjMTI4REVkWVpiYlpKckhCd1EyOVFxd2ttLWF3M1pXVG9YVHA0OV9FRldZdVV2UEY0d1JUODlQOXVnbkZBNHRrZ19XbTR3c05qZXNPbGVPdXcybGk3TzhjUXlpTDRXVUdRbEZyaHNvem5jV3VVcS1kVF82dUZvakVEcU51ckwtNHpwcDlqLUFFSmZuemFGWEp5WXR0dWRSQlYwQy1RLTZQSzZkN0FGcW12YXFVSTU3cW9GUdIB0wFBVV95cUxOVV9BM0lBYS1KcEczT1l3NXJseU5feGZTQWpJTHNoSXpwekZJbmJ6Q0ZXdkRuUGdmbGtRNktSeUM5ZkFSR2JjQlBqemluZTVVUUQ1bks5QmNlaGROQUMtckZxRXV0NEZWanhVSFItTFhZQVRRaEZyejRXaXV5TDFEeXhaX2FUMkpLd0hFb2lTbmdQQlR0UnAwUlI0aW5DdjZ3TDB5U3h1ZFY0MldhSnhKOXVuUVlGMnJ1Y0I1Y094cHVXWnBvbUo1RzBucGFUb0xOMU1v?oc=5",
+"f": "Xataka",
+"d": "2026-12-22T12:01Z",
+"p": 2
+},
+{
+"t": "El Gordo de la Lotería de Navidad deja un curioso precedente para el fútbol andaluz: ¿habrá un ascenso a Primera?",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalZ6QnhhMTBBQnZ2cmloTDRMVHB0Ui10TkhhTWh2SXYzZ2ltMm5hQ3htZTRQNWh1YVltMkFTd2h0bEhfZm5WelZuVWJoZDM1dXJReFotb3NZYjJNckhINm04azZWREE2Sldhc2JobDRPc0F1TWxWMllPS2U5NFVXQUVjNjVzbUZGaHlEOWVrZEhnM0E2VDIwNUVSX3AwcS1OUzV4bDlxZUtDWG9UazlBT1VsRWl5clpNOGR0RnNGeFlEaGV6NFdaTnJQUWYtM0dvYTV0Z2pPb0JkOWs?oc=5",
+"f": "El Pespunte",
+"d": "2026-12-22T12:01Z",
+"p": 2
+},
+{
+"t": "El vídeo viral que se ríe de la \"aberración\" de los sabores raros de turrón: \"El Pedro Pascal de los ingredientes\"",
+"u": "https://www.20minutos.es/gonzoo/video-viral-que-se-rie-aberracion-los-sabores-raros-turron-pistacho-pedro-pascal-los-ingredientes_7076690_0.html",
+"f": "20minutos",
+"d": "2026-12-22T11:47Z",
+"p": 2
+},
+{
 "t": "La Virgen lotera vuelve hoy a las calles de Sevilla: la curiosa tradición que une devoción y Navidad",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2xSSTRmS0oyUWpYNHBSSThkVVlQTWY1bjBNVy1VV1h5NnFWc1ZnVlZBMm1lQ1czZHkxN2ZlZWU1UXRzcVc3alVyMTNnWWMzTEh5ZUJhU3ZtQmN5UUhCMllUNW9VRVNSZTBfWVJzVnZCLW9sd0NydmJZdmRkUG5ubDF0V29GT3lWUWJjT3QwSWcwU1JLdFUtektibEd0Sy1PMEpVdGZlemFJVXRIRDZ2UktEUjdZd2JCLW1oOUUzVUpLLVnSAcgBQVVfeXFMTm5PNEdWZEdQUlBZcUhYdmo2T2ZucjAtV1hEaktVeGlEcGVBZ3hiSm1MQnc3cHpIZ3ZzTzFNMXFKVWxGS2F5UjNUYWZuMlZramdFak8ycVFKbVZ5MjREOVF4UWt3bUxRTndFSW9PMERMUk5CQkxWR1B1Z3kzNjYzLURod0xNaTh1SGRONVVBZlVfY0ZTeG1HNG1VaUhQTGJUOWp3MFpqVzYzNmt5cVdHOVFBRjNLTllsS3JsUzIzV1QyY1cwX3l2U0k?oc=5",
 "f": "El Correo de Andalucía",
@@ -345,13 +373,6 @@
 "u": "https://www.lavanguardia.com/local/paisvasco/20261222/11714252/insolito-fenomeno-bertsolaris-ocho-horas-ingenio-improvisado-13-000-espectadores.html",
 "f": "La Vanguardia",
 "d": "2026-12-22T09:20Z",
-"p": 2
-},
-{
-"t": "Los reyes fueron agraciados con un premio de la Lotería: el número, las anécdotas y lo que hicieron con el dinero",
-"u": "https://www.20minutos.es/loterias/loteria-navidad/los-reyes-felipe-letizia-fueron-agraciados-con-un-premio-loteria-numero-las-anecdotas-que-hicieron-con-dinero_7076534_0.html",
-"f": "20minutos",
-"d": "2026-12-22T09:06Z",
 "p": 2
 },
 {
@@ -387,13 +408,6 @@
 "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzhXdUc2YjVUR01DOENEdWtHQldhV2ZKNTZCNWUwWEQ0R2dWdDZ2eWRCNnhRQWZiQUYtZ3BxMnlMZEd5RnFvTEZYYWlIOUQ5NjJNYzdjTjBrNUxuZGtNT2V6bU1kYlh0eWZ5RUtyRUhOSEo3WnRtYVFONXdQSkRzeFRKTHZOOXpOQmFNejl3Mi1nVkFMMGJOaXZnaVdKM0czQlR1cDN6LVZxYWwzeEFlelhJakRvVjk2dHRfTHRTUENBWFAzU0ZrV2tVVQ?oc=5",
 "f": "Time Out",
 "d": "2026-12-21T15:00Z",
-"p": 2
-},
-{
-"t": "Qué pasa cuando nadie compra el número del Gordo de la Lotería de Navidad: quién se queda el dinero del premio y el curioso caso de 1931",
-"u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFh2VGtNTG5vZ1NGNkpFUzdKY0kxQVYwWWtwVlJ1MHFkSTZNVjdqTEMwMHZxTU14bXRUcnpuMTJuTnEyVWY3azc1U0FpQlk3cjZFdmhoOGRiZFJuVWdQZGlLbTd0aVd3eGQtMm9HczJ0U0RXYmlCTmp0NUpvSVVaSHZCUHM0SzZlVW5jYWxjN1Y3czdvWEFFQ1RvaHpQT2RZcEpHbkR2U0M0cUlxN09rZUNNdU01V1Utb0dHRDBGdEpqY1ZLNVRvSEhTSkctVEpwTUNTT2NqVHMybHlzdUVNXzZmWVV6TWVCay1uejI4U3JvcmhodWdTQtIB_gFBVV95cUxPQWRtMzdDZWFLWE5Bd2hzOExSOFh3WEk2ZFBjMW1pUmpEZEYxS3RMWVlvekxBU1dOakhwWmV6WlM1RFBVS1E1U3djemlFY0N1YUhFcnY5X0kzRVR4VW1iWFBwaHlZY1ZiS040ZUdQSmVfZGJSTEJEVmozYUJkSVRNT0dfc3U3dkN6akxrckNjclNFX01hVUwyQl9reHpIcS13TzlSeVlQdllodl9nN0VUUEdBdnFOM3U5dl90bHNNOXozT1hROU5NaUk1WThYYkM5eTZsQ0x2U0pNR0lPc1ZrMDNxVUtvR3JGRkI4akNnZTZ0WUdSNXd6eW9GbzV4UQ?oc=5",
-"f": "Heraldo de Aragón",
-"d": "2026-12-21T11:36Z",
 "p": 2
 }
 ]
