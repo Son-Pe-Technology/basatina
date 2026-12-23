@@ -1,14 +1,7 @@
 {
-"t": "2026-12-23T17:25Z",
-"turno": "2026-12-23-t",
+"t": "2026-12-23T23:12Z",
+"turno": "2026-12-23-n",
 "dest": [
-{
-"k": "2026-12-19-n",
-"t": "Donut, el gato sordo que ha batido un récord Guinness: su maullido es más potente que una aspiradora",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXhpSHFGZlFVZTlWUWdyZ2J0UFZUTGkzWlF5NUNBSTVfdy0tQ2sydVVIWEMyd3RVczBlT1pRUlFxWmk3LS1fcFZGMENBeUNxRGZueHV0ZHJCb2NyU1FMNFZGelFkOHRyZERWZDNCU19obWE4WWxiZkFiSDg5TkZCYVNUeXZGdHExUTRRYkpGM0ZQajBCVmg1aF82WHZpcFFwanRCWFVqSmhsMjFYRXNwREJRb3lXWEZiZzBwNXNfNNIBxAFBVV95cUxNVTBUWGtmbFFGN1h3R01TZGszRzAxWmpleG1qRW5mZ1ZaOVBGdnpVVjVOMzVzZEV6U0dtTGZzYmlYYnpvVlRmZXhDSFU1LXQ5YWF1em1yRXA3bWRxVGs1clJocEd6VVB3YmpVTDNxSThyaFZOWVJSaEtNRDl1WDRfRGl5OGczSEpnSUZyWGF0MTNSS0RIZm5yNEp2Y1NRYUFFQzk1S2lnT09hMUJENHVVcUt6djF2blFNdUxZRVJNdXdOTGhs?oc=5",
-"f": "El Debate",
-"d": "2026-12-19T16:14Z"
-},
 {
 "k": "2026-12-20-m",
 "t": "\"Cruzar los ojos puede hacer que se queden así\": la explicación médica detrás del viejo mito",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVgySktnWFZLM1BYNGRGSkhqNkJOcGM4Y3E3UTFiQWlnU2FsRWZ3TEJldHVDSkpxZ25tdno1YmZ4UlRCX2swa0NGQk50Ul9TR0cybkdHTUJaT1k3bUxXSXBnQV9zdldWREZfd2N3TDhIODZlRFZHV1kyZWtGdE41TENaSU9RVFh1SkViN0JUeXZQVURNcDJmYVM0WThNUE1mMzhsR2dR?oc=5",
 "f": "elpublicista.es",
 "d": "2026-12-23T09:55Z"
+},
+{
+"k": "2026-12-23-n",
+"t": "Las anécdotas del rey Juan Carlos y Clint Eastwood: una divertida coincidencia y un consejo del director que el emérito nunca olvida",
+"u": "https://www.huffingtonpost.es/life/influencers-celebrities/las-anecdotas-rey-juan-carlos-clint-eastwood-divertida-coincidencia-consejo-director-emerito-nunca-olvida-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-23T13:14Z"
 }
 ],
 "items": [
@@ -152,10 +152,38 @@
 "p": 4
 },
 {
+"t": "Clase de meditación y relajación a lo 'Papá Noel' en Barcelona: la curiosa reunión frente al mar contemplando el amanecer",
+"u": "https://www.telecinco.es/noticias/catalunya/20261223/clase-meditacion-papa-noel-barcelona-curiosa-reunion-mar_18_021046917.html",
+"f": "Telecinco",
+"d": "2026-12-23T18:52Z",
+"p": 3
+},
+{
+"t": "En este país la Navidad no empieza hasta que sale el Pato Donald en la tele: la tradición más peculiar de Nochebuena en Europa",
+"u": "https://www.eldiario.es/spin/pais-navidad-no-empieza-sale-pato-donald-tele-tradicion-peculiar-nochebuena-europa-pm_1_13757198.html",
+"f": "elDiario.es",
+"d": "2026-12-23T17:46Z",
+"p": 3
+},
+{
+"t": "Valencia recibe un animal único en España: así es el peculiar cerdo africano que ya habita en Bioparc",
+"u": "https://www.telecinco.es/noticias/valencia/20261223/peculiar-cerdo-africano-peligro-extincion-bioparc_18_021000906.html",
+"f": "Telecinco",
+"d": "2026-12-23T17:30Z",
+"p": 3
+},
+{
 "t": "Oneka, un nombre que reina en Tudela: \"Conocíamos esta curiosa historia y el nombre nos gustaba\"",
 "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVno2aVJhdm9jSXlaUUhsOGZFX3h6NE1PeWt6bjNwSUNEVFdJT2toeThURmlmOXlEdnNacTFHTk1GSzBJQ082bGFWMnRGQ3NLX1ByZ192dk1XTU5VSTlJemhYTk9WX1E5bDR2b2ZsMUNDMmpHWGRfZHdSLVNMS2xvT3ppb3ZIb3BrR0RnXzZ1eVJ3NkU2RG5kZ1hOdkg5a1dlcWJBWDdtZWp1dWJpM0lmNjZydWJEQ0NVdjhsb01WMzktbVZrR2E0OUgxNERnUzEySVVEbEd2eW1lV0RNcFV2MDV1Z05hWjU2dmd5eE5ILW1sUVRuWjVaTV90eUk?oc=5",
 "f": "Diario de Navarra",
 "d": "2026-12-23T17:16Z",
+"p": 3
+},
+{
+"t": "El rey Juan Carlos I y sus anécdotas con Clint Eastwood",
+"u": "https://www.20minutos.es/gente/rey-juan-carlos-sus-anecdotas-con-clint-eastwood-compartir-politono-movil-copiar-sus-consejos-vida_7077256_0.html",
+"f": "20minutos",
+"d": "2026-12-23T14:25Z",
 "p": 3
 },
 {
@@ -180,17 +208,10 @@
 "p": 3
 },
 {
-"t": "Laimer califica la situación del Bayern con las lesiones de \"prácticamente surrealista\"",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaHdvQVR2aGUyS19ZZFVKc2RsMU1MLW5ERkdXcFM2NjdsZHVpcEtrZ1ZkYWl5RHZHZFBrb2tDRWRCREp2dldfN2VxS2lVRUxsQV9nd3NiYmNiVEo3ZE9CR3NwUEVsa0wyZjI5QnlJYndmd3FyVXVVR09RTUNiNWpQQ0FjZDVjUThLNkxZS0tZcVJvbWk1WUNQNTQtN0g4T3FKUnl3WGxWY2NfVllBY3lSMXlYNC1VdjI3Qnd5cHlvRGV6Mk5xUkRFV0RseVBQZG1SMUl2dGlaZlB4VEt4?oc=5",
-"f": "Europa Press",
-"d": "2026-12-23T11:49Z",
-"p": 3
-},
-{
-"t": "La historia viral en LaLiga vista por 10 millones de personas: \"Hubo beso para compensarlo\"",
-"u": "https://www.20minutos.es/deportes/futbol/historia-viral-laliga-que-ya-han-visto-mas-10-millones-personas-no-salimos-contentos-pero-hubo-beso-para-compensarlo_7077006_0.html",
-"f": "20minutos",
-"d": "2026-12-23T08:40Z",
+"t": "Torrejón de Ardoz celebra este domingo, 27 de diciembre, la II Milla Mágica, una divertida carrera popular, que aúna deporte, entretenimiento, color y magia en estas fiestas navideñas, convirtiendo su",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFVBS1pWb0U3YXdxTDhNX2pGNnFsdllwaDE0alNCUFlzbFljZmFtV0FDUmZFY0VTY2FIWWFkaW4wLW5GT01YR28xb3U5ZXdwWWtlU1U4MG1sRkxYRHNMREp5Z0lWYVg0dklJWWpMVFlkVzNxTjlJdElGT21Hb214eFpNN1ItOVM4QjhPcDhyRG0tYnNJekdrOGQ4LTUybUZjS0hhSWp4U0RqaEdaWmVnYXk2OUJWQ2R0UzVvbnlrUjB4ajQ?oc=5",
+"f": "Ayuntamiento de Torrejon",
+"d": "2026-12-23T12:31Z",
 "p": 3
 },
 {
@@ -212,41 +233,6 @@
 "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM28xUlhGNjlxSlRPX21DckF4YnhkeUVUQkRjSkl5eU5HNUlQYWN4c0ZuWDdVTW5QTzUxQU1UYWFZWTU0UnJiclJkSXVJOGtVSWpoN19DdWoxVVF3aGZjWDk5cFM0WDlQR20zLWpiNTZEbC1ham9IRktWSzQtNDdIcXFKbWxFcFEycFNsTmwxZXRnalgybVU2cDkweWg4ekhUeEd0bDR0MFBaNm93T0ZSWkZOdnJqS193a0luc1FsTnRvZkc4UWNjWkc3TmNFTGk3UV92N3pB?oc=5",
 "f": "20 Minutos",
 "d": "2026-12-23T00:28Z",
-"p": 3
-},
-{
-"t": "Loles León recrea en TVE su surrealista primera vez con Gonzalo Miró: \"Te metió la cabeza en las tetas\"",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3BwbGlvMXNpMElscmk2bHBubVVrdnFaN05BUkJQNllOSG4tYl85NkFZMU02ZndaU0ZHMHZhelR0U09ranprOWVNS1JnM2tvRnlITEJpVEhTUmtrY1RlbXkwMThITl9tNU1XRzBLM0lwaWhvc3drcFV0cmZURTJzaV9CZWxlYTVoWUtYTzcxVUJ5d242V1NoX3dNbXE5S0pfTmtvLTd6LWJmb1ZQa2dDNXFCX0FiZU1STGFld0ZTVkgyNVJV?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-22T23:11Z",
-"p": 3
-},
-{
-"t": "Dalí y su surrealista manera de felicitar las navidades",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDFaMWNFMGxMS3RUSEttUjQ5ajFnZzFNOUI0cUtVbm9xQ3Z5SzJXZXRkYVBESEJaeE1vcHktMFBZSDFmck9MSnVUWE5tUElRYkx4T3NMWnlSZWFsMlB3cjREQ1NlRzF5eGhyODhZMmR0MF85Q3BuN1B0WTI0Tm9tTkxEUFZPRGhVQkdhTi13VzFFRUNpTlB3M1RWNFQ1eDU4VFcySU9QM1PSAa4BQVVfeXFMT0xfWVg3ZVNIUktyaXFhN2c0cjFneGRleTl4V2l4VUt0eS1VdHZfckNBdFhPNFNEN3VPLUtlMjNBcEJlMzJlalhaTHBNZERlaEo2ajVrVTRDQlZZbVVDR3dYZlRYZEhuNmpLMlNRdTBKTEVfUUthMFozR083YnVzaEd2cWZ3X3dqaVlKVTBDTWY0YlowN00zbWRUMVk3ZExMbHUybkhaS2FHeVJzeWdn?oc=5",
-"f": "El Correo",
-"d": "2026-12-22T23:05Z",
-"p": 3
-},
-{
-"t": "Brad Pitt encabeza la adaptación del clásico de Scott Fitzgerald \"El curioso caso de Benjamin Button\"",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1pyNWgxbWZtTGlEOVFqZDM5TWRILWszbnc0dW01bG1IUmRLeDV3SFhpVWpYOEZnOGlodFpWX1pHTjZFV2J2MWN6SmluN0tGSHZjUE1vTk5idVB0Vld1TEo4dmpyUWpLR3hkZXh5LWhhUGxXTGFBVFgtamVIcDhBQXVzS041U3gzQm1CWFJ2VlpsLTZ0SENObGNn?oc=5",
-"f": "Canal Sur",
-"d": "2026-12-22T19:04Z",
-"p": 3
-},
-{
-"t": "El cumpleaños más afortunado, la lección de Índigo o una pedida de mano surrealista: historias de la Lotería que emocionan aunque no te haya tocado ni el reintegro",
-"u": "https://www.huffingtonpost.es/life/el-cumpleanos-mas-afortunado-leccion-indigo-pedida-mano-surrealista-historias-loteria-emocionan-te-haya-tocado-reintegro-f202612.html",
-"f": "HuffPost",
-"d": "2026-12-22T18:49Z",
-"p": 3
-},
-{
-"t": "La curiosa forma en la que a Sonsoles Ónega le ha tocado la Lotería",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3BOSXdDRXFNNHZia2NjdnNReko4UXV2c3JRUW4yelJCenF1UFJnb1l2RGx3SnpHT0hvalJNUUZhRmdDOUQzdjdsOEFuczRvRlNTdFNyNVUwOU1Ed2VnN1pZN2VYVkhpV0pyM3JjQ3JNcy1QMXZlUUktb2dHdU9sRHdBbkxYWEZtOE5BbTVYYTNXdTVTbzRNNk5yT09lWDRib0NuOG9LRENPTnBRTl95bWdtRElXR0liODZ1eDBTY9IB0wFBVV95cUxNLXhmTmI2V2o1bHFSSnp5cGR4UkRRNTVyU3BnY0VIcnBmaExRSHl2ZWlxVGZTd3E2X2pjQWFSN09Yc0dYeWxLUDkxREw0YTdKS0RUMEU0bmhCNUJEX0RpN2JZYjg1MGpTc2VpLXZHYzdId18wbnlOMGd0NzBfU3NrSTVZVElSTk5rdE5fTUIwVkJFazJwSmR4MHh0TmltMTBjaFV6YmNuZGVKa3pMUkotSk5Kc0pwQVhwQU9TcVpJTGxoOElCQW9OTVhUdGVSbjZFOTQ4?oc=5",
-"f": "La Razón",
-"d": "2026-12-22T18:15Z",
 "p": 3
 },
 {
@@ -283,6 +269,41 @@
 "f": "Telecinco",
 "d": "2026-12-21T04:30Z",
 "p": 3
+},
+{
+"t": "Loles León recrea en TVE su surrealista primera vez con Gonzalo Miró: \"Te metió la cabeza en las tetas\"",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3BwbGlvMXNpMElscmk2bHBubVVrdnFaN05BUkJQNllOSG4tYl85NkFZMU02ZndaU0ZHMHZhelR0U09ranprOWVNS1JnM2tvRnlITEJpVEhTUmtrY1RlbXkwMThITl9tNU1XRzBLM0lwaWhvc3drcFV0cmZURTJzaV9CZWxlYTVoWUtYTzcxVUJ5d242V1NoX3dNbXE5S0pfTmtvLTd6LWJmb1ZQa2dDNXFCX0FiZU1STGFld0ZTVkgyNVJV?oc=5",
+"f": "El Confidencial",
+"d": "2026-12-22T23:11Z",
+"p": 2
+},
+{
+"t": "Dalí y su surrealista manera de felicitar las navidades",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDFaMWNFMGxMS3RUSEttUjQ5ajFnZzFNOUI0cUtVbm9xQ3Z5SzJXZXRkYVBESEJaeE1vcHktMFBZSDFmck9MSnVUWE5tUElRYkx4T3NMWnlSZWFsMlB3cjREQ1NlRzF5eGhyODhZMmR0MF85Q3BuN1B0WTI0Tm9tTkxEUFZPRGhVQkdhTi13VzFFRUNpTlB3M1RWNFQ1eDU4VFcySU9QM1PSAa4BQVVfeXFMT0xfWVg3ZVNIUktyaXFhN2c0cjFneGRleTl4V2l4VUt0eS1VdHZfckNBdFhPNFNEN3VPLUtlMjNBcEJlMzJlalhaTHBNZERlaEo2ajVrVTRDQlZZbVVDR3dYZlRYZEhuNmpLMlNRdTBKTEVfUUthMFozR083YnVzaEd2cWZ3X3dqaVlKVTBDTWY0YlowN00zbWRUMVk3ZExMbHUybkhaS2FHeVJzeWdn?oc=5",
+"f": "El Correo",
+"d": "2026-12-22T23:05Z",
+"p": 2
+},
+{
+"t": "Brad Pitt encabeza la adaptación del clásico de Scott Fitzgerald \"El curioso caso de Benjamin Button\"",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1pyNWgxbWZtTGlEOVFqZDM5TWRILWszbnc0dW01bG1IUmRLeDV3SFhpVWpYOEZnOGlodFpWX1pHTjZFV2J2MWN6SmluN0tGSHZjUE1vTk5idVB0Vld1TEo4dmpyUWpLR3hkZXh5LWhhUGxXTGFBVFgtamVIcDhBQXVzS041U3gzQm1CWFJ2VlpsLTZ0SENObGNn?oc=5",
+"f": "Canal Sur",
+"d": "2026-12-22T19:04Z",
+"p": 2
+},
+{
+"t": "El cumpleaños más afortunado, la lección de Índigo o una pedida de mano surrealista: historias de la Lotería que emocionan aunque no te haya tocado ni el reintegro",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSTZtWWVsc3JzdldzblNLUlJKLU4tdnY5aEVrajJrNG5VN1JxUWJLdVh3NVczaFgxYTJTM254R2FuUFBvdzlyeE0yai1obFZCWFMySGJfcGtDNVFlNUFwX3lVTUlFWGlpd2VUdmI5Nm1NNkQ3ZHNrcVQ3Nk1POWlxOUV1S0pMYjFoUW9WNEpnRzJUeVB3REdTZ29hczVCQlVyalh2WTIyZEg0UndCNkpxNXZYa3pNZ1BaMVFrYjB2SDN1RnJCeEthX3J3TUxvOE5OLTBuVW9ST1FRdTV2NVVVYzdWQVpXVlMxdkI4ZGItTmpjcEZpWm9CSlRUbETSAZACQVVfeXFMT2NNelp5emtrUnhVM3Jia0lxX09sbnAtX3U5c0ZYc0dXekxLaTA4ekl4VEFWbjN5eTFFXzYwYkJ5blBRZzFkdnR5RjhhTDhrWVVXa292TUtKZkpEZi12dDhNelZhS080b1hzcXIyNGozQXlwUXhrMDZid01KQ3gwY2g2eWxlZTh2YzlRdERoNExJam9zNUFwV3dRZU9MMUZBUjRQYklzOVBDUTg4U1p5SUpwa1FyajVNU3pKM2NGTHJiNDBiMVp6bFlMS3ptZzBrYjhvVzNJM2Rka1ZXODY4RHIwb3RGWVhFVWZQZjVvTDREc1U0NlhBVk5PY0tRQmNfZjVLanRFc2pVQWhiX1dXeDA?oc=5",
+"f": "El HuffPost",
+"d": "2026-12-22T18:49Z",
+"p": 2
+},
+{
+"t": "La curiosa forma en la que a Sonsoles Ónega le ha tocado la Lotería",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3BOSXdDRXFNNHZia2NjdnNReko4UXV2c3JRUW4yelJCenF1UFJnb1l2RGx3SnpHT0hvalJNUUZhRmdDOUQzdjdsOEFuczRvRlNTdFNyNVUwOU1Ed2VnN1pZN2VYVkhpV0pyM3JjQ3JNcy1QMXZlUUktb2dHdU9sRHdBbkxYWEZtOE5BbTVYYTNXdTVTbzRNNk5yT09lWDRib0NuOG9LRENPTnBRTl95bWdtRElXR0liODZ1eDBTY9IB0wFBVV95cUxNLXhmTmI2V2o1bHFSSnp5cGR4UkRRNTVyU3BnY0VIcnBmaExRSHl2ZWlxVGZTd3E2X2pjQWFSN09Yc0dYeWxLUDkxREw0YTdKS0RUMEU0bmhCNUJEX0RpN2JZYjg1MGpTc2VpLXZHYzdId18wbnlOMGd0NzBfU3NrSTVZVElSTk5rdE5fTUIwVkJFazJwSmR4MHh0TmltMTBjaFV6YmNuZGVKa3pMUkotSk5Kc0pwQVhwQU9TcVpJTGxoOElCQW9OTVhUdGVSbjZFOTQ4?oc=5",
+"f": "La Razón",
+"d": "2026-12-22T18:15Z",
+"p": 2
 },
 {
 "t": "Así ha sido la divertida reacción de un agraciado con el Gordo de Navidad: \"He llamado a mi jefe, hoy no voy\"",
@@ -359,13 +380,6 @@
 "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRG9QMGxGWUxJVVZVYWFDWnR4WFpDVjNYdERJdDlPWFNGQlV4dTM2WlgwLTBwc1R6TnpuOUJjc2pqRmR0cHNvcHVBU0ZTWS0waTJDMmFGMGoyNk9fU2Z1UGhPSHd6U2lsMW1XcG1FSk1rN1E5dWRUQnJKZ2RqTFprc09LdFRURi01eWk1Um1FaWg4Skl6MUdoNm5fOFlCeUxxaDNWZGNWTHFqQWh4MWU3bWZ1SG5HY1BkTFBxUThua3VZZG5DdHZFVjdtVXdYRkdLMklnZUx0OWp2T0N5bHIwWUUxcFpibUY3RTR4VUNyONIB9AFBVV95cUxNSFU1VXNUTjU4LTlsOFpJR2ZSTGdVTDI5RG9aZkh5MjEwd1NFdTI5QzdEQTZWRG5iMzR5UUx0TFRvbXA4c0VxV3JKTGYzMzl6Qy1aWHZPbnFuZWVPRWpNenJDS184TlhtNlQ0RFBmQjNnSEIxSXoyNEsydlZETGhvVGlHandYcEN2MWJaLWMwZ1VOSUtmeHpSNzYtYjh2X2ROSFNDY2piejlXbUFrMmd6a25wdmNZYkdIVjJGeWNZVmNFU1RKcFE2UWd0bUxPTmxwVjQycDk3VDJ2NWNWTzR1ejZRYzFncnQ1ZVFBT2hEMFhMTDdZ?oc=5",
 "f": "The Objective",
 "d": "2026-12-22T08:14Z",
-"p": 2
-},
-{
-"t": "Carlos III se revuelve contra el plan laborista para abolir la Cámara de los Lores en un insólito rifirrafe",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZE5QV1M3TVBMMXlmc1R5Tk04VHd6MTFNNlg2VW9oWVVJZzlET3l0LUdTUEgxRzgtZG5iNlQ4eGlCTHpMMXFNb1ljM09nMFRuSFVlU0ZmSi1aZ1BhX1VHbmhpM1c1NDg0MzRwM3lHaGZTZ2lxVnBOaVN2NjlLMjBveGNKSGE4UDJyWWltSk1pVFBnQk04MjVOWWlrdWxvWjdiNDdYQ3RpM3dsYl9CS21xTUlWZGRWd1cxVkIxUS1KR1c2OE04NHfSAcsBQVVfeXFMT0YtWG8wZTlmbHZER1c1VkhtVVhRWEZraTJuVHhyVk10eGR5dzk4a0I4YjVVallUeHZsLW5NeHo5UWZkVkpwZkJmSGJlT3ZUdXRfQXB0Ujlac01leGlOYVdNbGFVUjhkSGF4ejd0T2tuWjJSOVNHQmZCRmRDVTMyNExCRE1xRmEtd2pCTm5BdFFVYnpWR0ptSmp4ZlJKRkJ4cVgwWmQtMUFnV1UxT2MzWWV2SXRNVkNGblFsbV9MekV6N1IyNEU1VVZaN3M?oc=5",
-"f": "elDiario.es",
-"d": "2026-12-21T21:01Z",
 "p": 2
 }
 ]
