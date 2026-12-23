@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ed556d76fa0b",
+   "pub": "2026-12-23T15:01Z",
+   "titulo": "Ocho aparejadores de Navarra reconocidos por 50 años de profesión",
+   "texto": "El Colegio Oficial de la Arquitectura Técnica de Navarra ha homenajeado a ocho colegiados por alcanzar cinco décadas de carrera profesional en su acto de clausura anual, celebrado el lunes en Pamplona. Los reconocidos fueron ocho profesionales que han dedicado medio siglo a la disciplina.\n\nLa institución también guardó un recuerdo para dos miembros fallecidos durante este año: uno que habría cumplido 25 años de afiliación, y otro que murió en 2026. El acto forma parte de las tradiciones anuales del colegio para reconocer trayectorias destacadas en el sector.\n\nDurante la misma jornada, el COAT decidió donar el 0,7 por ciento de su presupuesto a cuatro organizaciones sin ánimo de lucro. Los fondos beneficiarán iniciativas internacionales: un proyecto educativo en Uganda que ya está en construcción, otro de recuperación en Nepal tras una inundación, un programa de acceso a agua potable en Camerún y servicios de oftalmología en Mali.\n\nEl programa incluyó también un concurso de diseño de tarjetas navideñas para menores de las familias de los colegiados, dividido en tres categorías por edades. Se entregaron tres premios en las franjas de 3 a 6 años, 7 a 10 y 11 a 14. El Colegio, dirigido por María Turrillas, agrupa a los profesionales de la Arquitectura Técnica en la Comunidad foral.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/dos-reconocimientos-31-incorporaciones-colegio-abogados-pamplona-846895-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/los-aparejadores-navarros-homenajean-a-ocho-colegiados-por-sus-50-anos-de-profesion/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-colegio-de-la-arquitectura-tecnica-de-navarra-reconoce-a-ocho-profesionales-por-sus-50-anos-de-carrera/"
+    }
+   ]
+  },
+  {
    "id": "3b319a629bb8",
    "pub": "2026-12-23T15:01Z",
    "titulo": "Desmantelan una red de tráfico de drogas con 25 detenidos entre Navarra y La Rioja",
@@ -2435,24 +2457,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "e09212d0013e",
-   "pub": "2026-12-07T19:49Z",
-   "titulo": "Detenido en Tudela por amenazar con cuchillo tras una disputa vecinal",
-   "texto": "La Policía Local de Tudela arrestó el domingo pasado a un presunto agresor que esgrimía un arma blanca en el casco viejo. El incidente tuvo lugar poco antes de las 00:00 horas cuando los agentes recibieron una llamada de alerta desde esa zona.\n\nSegún el relato de quien contactó con la policía, había cuestionado el comportamiento de un individuo que vivía de forma irregular en un edificio. La conversación escaló cuando el presunto atacante sacó un cuchillo y lo amenazó. La víctima logró escapar del lugar antes de que llegaran los uniformados.\n\nLos agentes comenzaron una búsqueda inmediata en los alrededores y localizaron al sospechoso todavía portando el arma. Lo redujeron, lo inmovilizaron y lo pusieron bajo custodia. Posteriormente fue trasladado a las dependencias policiales a la espera de comparecer ante la autoridad judicial por un delito presunto de amenazas graves con arma blanca.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-en-tudela-por-amenazar-de-muerte-con-un-cuchillo-a-un-vecino-del-casco-viejo-tras-una-discusion/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/detenido-okupa-tudela-amenazar-muerte-cuchillo-vecino-20261207_3489371.html"
-    }
-   ]
   }
  ],
  "t": "2026-12-23T13:05Z"
