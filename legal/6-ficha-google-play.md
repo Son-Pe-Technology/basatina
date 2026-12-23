@@ -27,7 +27,7 @@ QUÉ TIENES EN BASATINA
 • Pueblos, comarcas, patrimonio, agenda cultural y fiestas.
 • Historia de un Reyno: la historia de Navarra contada tomo a tomo.
 • Modo Aitona eta Amonak: letra grande y pantalla sencilla para las personas mayores.
-• Terremotos, empleo, alertas de personas desaparecidas, deporte navarro y juegos.
+• Terremotos, alertas de personas desaparecidas, deporte navarro y juegos.
 • Cuadrilla BasatiNA: alertas ciudadanas revisadas cada día.
 
 FUENTES OFICIALES DE LOS DATOS PÚBLICOS (lista completa)
@@ -42,19 +42,18 @@ La app enlaza estas fuentes en cada pantalla y en «Fuentes oficiales»:
 8. Cultura Navarra (agenda): https://www.culturanavarra.es
 9. Ayuntamiento de Pamplona: https://www.pamplona.es
 10. Servicio Navarro de Empleo – ofertas: https://www.navarra.es/es/empleo
-11. Universidad Pública de Navarra – empleo público: https://www.unavarra.es
-12. Mancomunidad de la Comarca de Pamplona (transporte urbano): https://www.mcp.es
-13. DGT – tráfico en carreteras del Estado: https://www.dgt.es
-14. IGN – terremotos (Red Sísmica Nacional) y mapas: https://www.ign.es
-15. CNIG – modelos del terreno: https://centrodedescargas.cnig.es
-16. IGME-CSIC – fallas activas: https://www.igme.es
-17. MITECO – embalses, agua y medio ambiente: https://www.miteco.gob.es
-18. Geoportal de gasolineras – precios oficiales: https://geoportalgasolineras.es
-19. Centro Nacional de Desaparecidos (Ministerio del Interior) – alertas: https://cndes-web.ses.mir.es
-20. Euskalmet (Gobierno Vasco) – radar de Kapildui: https://www.euskalmet.euskadi.eus
-21. Red Eléctrica – datos de electricidad: https://www.ree.es
-22. Copernicus (UE) – calidad del aire, polen, ríos y relieve: https://www.copernicus.eu
-23. Meteoalarm – avisos meteorológicos europeos: https://www.meteoalarm.org
+11. Mancomunidad de la Comarca de Pamplona (transporte urbano): https://www.mcp.es
+12. DGT – tráfico en carreteras del Estado: https://www.dgt.es
+13. IGN – terremotos (Red Sísmica Nacional) y mapas: https://www.ign.es
+14. CNIG – modelos del terreno: https://centrodedescargas.cnig.es
+15. IGME-CSIC – fallas activas: https://www.igme.es
+16. MITECO – embalses, agua y medio ambiente: https://www.miteco.gob.es
+17. Geoportal de gasolineras – precios oficiales: https://geoportalgasolineras.es
+18. Centro Nacional de Desaparecidos (Ministerio del Interior) – alertas: https://cndes-web.ses.mir.es
+19. Euskalmet (Gobierno Vasco) – radar de Kapildui: https://www.euskalmet.euskadi.eus
+20. Red Eléctrica – datos de electricidad: https://www.ree.es
+21. Copernicus (UE) – calidad del aire, polen, ríos y relieve: https://www.copernicus.eu
+22. Meteoalarm – avisos meteorológicos europeos: https://www.meteoalarm.org
 
 OTRAS FUENTES (no oficiales)
 Open-Meteo, OpenStreetMap, EMSC, RainViewer, Wikipedia, Wikidata y Wikimedia Commons, GBIF, Pl@ntNet, TomTom y titulares con enlace a medios navarros (Diario de Navarra, Europa Press, Cadena SER, COPE, Pamplona Actual, Navarra Capital y Ayuntamiento de Pamplona).

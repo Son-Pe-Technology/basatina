@@ -9,7 +9,7 @@ Las ofertas están en una web pública del Gobierno de Navarra (no hace falta us
 La lista va de 10 en 10 (botón «Siguiente», que es un formulario de ASP.NET: se reenvía el formulario de la página).
 De cada oferta nueva se lee su ficha (puesto, pueblo, plazas, plazo, experiencia, estudios, carnet, contrato,
 jornada, horario y sueldo). Las fichas ya leídas se guardan, así cada vez solo se piden las nuevas.
-Los datos se enseñan TAL CUAL en la pantalla Empleo de la app (sin IA): para apuntarse, el botón lleva a la oferta oficial.
+La pantalla Empleo de la app se quitó el 23 dic. 2026: ahora estos datos solo alimentan la noticia (tools/ia_empleo.py).
 Son datos públicos de la Administración: se citan siempre («Fuente: Servicio Navarro de Empleo – Nafar Lansare»).
 """
 import html, http.cookiejar, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request

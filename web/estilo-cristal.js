@@ -130,7 +130,7 @@ PROPIA.cultura='foto-panel-ocio.webp';
 window.ecPropia=Object.assign({},PROPIA);   // la lupa de la cabecera: estas se amplían tal cual; las de abajo están recortadas y la lupa sigue enseñando la entera
 /* 21 dic. 2026 (Sonia: «sale una antes y luego otra»): estas enseñaban la pequeña difuminada mientras bajaban la grande de GitHub. Ahora TODAS las grandes van guardadas
    en el móvil y cada sección enseña una sola foto desde el principio. Para una sección nueva: su foto-fondo-*.webp en web/ y una línea aquí. */
-Object.assign(PROPIA,{clima:'foto-panel-tiempo.webp',deporte:'foto-panel-deporte.webp',vias3:'foto-panel-movilidad.webp',vivienda:'foto-panel-diaadia.webp',buzon:'foto-panel-cuadrilla.webp'});
+Object.assign(PROPIA,{clima:'foto-panel-tiempo.webp',deporte:'foto-panel-deporte.webp',vias3:'foto-panel-movilidad.webp',buzon:'foto-panel-cuadrilla.webp'});
 ['biodiversidad','cerca','cines','mascotas','nieve','prev','radar','sismo'].forEach(k=>{PROPIA[k]='foto-fondo-'+k+'.webp';});
 /* En la app las fotos ya están en el móvil: se van leyendo de una en una, con calma, para que al abrir la sección salgan al momento. En la web no (gastaría datos): solo las del grupo del menú que se abre */
 const LEIDAS={};const lee=u=>LEIDAS[u]||(LEIDAS[u]=new Promise(ok=>{const i=new Image();i.onload=i.onerror=()=>ok(i);i.src=u;}));

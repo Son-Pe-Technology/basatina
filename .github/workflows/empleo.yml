@@ -1,5 +1,5 @@
 # 💼 Ofertas del Servicio Navarro de Empleo (21 dic. 2026).
-#   tools/empleo_sne.py → lee las ofertas abiertas y publica ofertas.json en la rama «empleo» (la app lo enseña en Empleo)
+#   tools/empleo_sne.py → lee las ofertas abiertas y publica ofertas.json en la rama «empleo» (solo para la noticia: la pantalla Empleo se quitó el 23 dic. 2026)
 #   tools/ia_empleo.py  → los lunes, miércoles y viernes por la mañana, la noticia «Empleo en Navarra» (IA, cifras
 #                         comprobadas; sola si cuadra, si no a Borradores). El euskera lo pone después ia.yml.
 # Cada 3 horas (a las 7:17, 10:17, 13:17… hora de Madrid en invierno).

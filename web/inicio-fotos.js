@@ -33,7 +33,7 @@ const IF_ACC={tiempo:'foto-inicio-acc-tiempo.webp',caudal:'foto-inicio-acc-rios.
   monte:'foto-inicio-acc-pie.webp',deporte:'foto-inicio-acc-deporte.webp',cultura:'foto-inicio-acc-agenda.webp',natura:'foto-inicio-acc-recol.webp',
   // 23 nov. 2026: para los accesos que se pueden añadir con «Editar»
   mtiempo:'foto-inicio-acc-inicio.webp',noticias:'foto-inicio-acc-prensa.webp',curiosas:'foto-inicio-acc-prensa.webp',sismo:'foto-inicio-acc-sismo.webp',
-  gas:'foto-inicio-acc-gas.webp',pueblos:'foto-inicio-acc-localidades.webp',cocina:'foto-inicio-acc-comidas.webp',comer:'foto-inicio-acc-comidas.webp',vivienda:'foto-inicio-acc-vivienda.webp',empleo:'foto-inicio-acc-empleo.webp',salud:'foto-inicio-acc-salud.webp',farmacia:'foto-inicio-acc-salud.webp',centros:'foto-inicio-acc-salud.webp',voluntariado:'foto-inicio-acc-voluntariado.webp',
+  gas:'foto-inicio-acc-gas.webp',pueblos:'foto-inicio-acc-localidades.webp',cocina:'foto-inicio-acc-comidas.webp',comer:'foto-inicio-acc-comidas.webp',salud:'foto-inicio-acc-salud.webp',farmacia:'foto-inicio-acc-salud.webp',centros:'foto-inicio-acc-salud.webp',voluntariado:'foto-inicio-acc-voluntariado.webp',
   // 27 nov. 2026: fotos vuestras que ya estaban en la app, para los que no tenían
   temporada:'foto-temporada-miren.webp',semana:'foto-inicio-primavera.webp',psombras:'foto-cab2-astro.webp'};
 // río del carrusel (RZ_RIOS de novedades.js + arga) → foto
@@ -58,8 +58,6 @@ const IF_CRED=[
  ['Gasolineras: gasolinera de noche','Pedrito','foto propia',''],
  ['Localidades: pueblo al pie del monte','Pedrito','foto propia',''],
  ['Comidas: chistorra, morcilla y panceta','Embutidos Arrieta','foto cedida',''],
- ['Vivienda: grúas de obra junto a El Sadar, Pamplona','Pedrito','foto propia',''],
- ['Empleo: obra de viviendas, Pamplona','Pedrito','foto propia (retocada con IA)',''],
  ['Salud: cruz de farmacia y su sombra','[autor por confirmar]','[licencia por confirmar]',''],
  ['Voluntariado: recogiendo basura junto al agua','[autor por confirmar]','[licencia por confirmar]',''],
  ['Productos de temporada: campo de trigo','Miren I.G.','foto propia',''],
