@@ -1,6 +1,27 @@
 {
-"t": "2026-12-23T15:50Z",
+"t": "2026-12-23T16:20Z",
 "items": [
+{
+"t": "Ane Azkona, pamplonesa y capitana del Athletic Club: \"Ser deportista de élite es lo que siempre soñé\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/23/ane-azkona-pamplonesa-capitana-athletic-club-deportista-elite-siempre-sone-846991-31.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T16:07Z",
+"c": "Navarra"
+},
+{
+"t": "\"No se le puede poner ninguna pega a un 22-21, fue un partidazo, una maravilla\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/23/no-le-poner-ninguna-pega-22-21-partidazo-maravilla-846988-47.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T15:58Z",
+"c": "Navarra"
+},
+{
+"t": "Pamplona Actual y TV transmitirán la cabalgata de Olentzero en directo con Festaro.es",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-actual-y-pamplona-tv-volveran-a-retransmitir-en-directo-la-cabalgata-de-olentzero-gracias-a-festaroes/",
+"f": "Pamplona Actual",
+"d": "2026-12-23T15:51Z",
+"c": "Navarra"
+},
 {
 "t": "Empresas extranjeras buscan innovador dispositivo navarro para mejorar la claridad al hablar",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/empresas-extranjeras-se-interesan-por-un-dispositivo-navarro-que-ayuda-a-hablar-con-mayor-claridad/",
@@ -63,6 +84,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-23T14:12Z",
 "c": "Deportes"
+},
+{
+"t": "El ajedrez se hace fuerte en Sangüesa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/23/ajedrez-fuerte-sangueesa-dnexclusivo-846873-26.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T13:53Z",
+"c": "Navarra"
 },
 {
 "t": "Una nueva aventura de 'Jumanji' y 'Año Cero: El nacimiento de Cristo' llegan a las salas en Navidad",
@@ -168,13 +196,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-23T11:46Z",
 "c": "Navarra"
-},
-{
-"t": "Mueren los tres tripulantes de un helicóptero que se ha estrellado en Alt Àneu (Lleida)",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/23/mueren-tres-tripulantes-helicoptero-estrellado-alt-aneu-lleida-846959-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T11:43Z",
-"c": "Sucesos"
 },
 {
 "t": "Licitan la construcción de la mayor cocina escolar de Navarra: más de 4 millones para tres colegios públicos de una localidad de la comarca de Pamplona",
@@ -415,20 +436,6 @@
 "c": "Cultura"
 },
 {
-"t": "El pequeño comercio navarro lucha por mantenerse abierto pese a las adversidades",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-de-compras/el-pequeno-comercio-navarro-que-se-resiste-a-bajar-la-persiana/",
-"f": "Pamplona Actual",
-"d": "2026-12-23T07:46Z",
-"c": "Economía"
-},
-{
-"t": "Clint Eastwood fallece a los 96 años dejando un legado en el cine",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/muere-clint-eastwood-leyenda-del-cine-a-los-96-anos/",
-"f": "Pamplona Actual",
-"d": "2026-12-23T06:42Z",
-"c": "Sucesos"
-},
-{
 "t": "El gorrión y la luna",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/23/gorrion-luna.html",
 "f": "Diario de Navarra",
@@ -569,13 +576,6 @@
 "c": "Navarra"
 },
 {
-"t": "Peio y Martija dan otra paliza",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/22/peio-martija-dan-paliza-846908-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T22:36Z",
-"c": "Navarra"
-},
-{
 "t": "La cómica navarra Virginia Riezu anuncia en 'Zapeando' que está embarazada: \"Tengo un polvorón dentro\"",
 "u": "https://www.diariodenavarra.es/noticias/magazine/television/2026/12/22/comica-navarra-virginia-riezu-anuncia-zapeando-embarazada-polvoron-846907-107.html",
 "f": "Diario de Navarra",
@@ -602,13 +602,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-22T16:37Z",
 "c": "Navarra"
-},
-{
-"t": "El navarro Beñat Prados (Athletic Club) sufre la rotura del ligamento cruzado anterior de la rodilla derecha",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/2026/12/22/navarro-benat-prados-athletic-club-sufre-rotura-ligamento-cruzado-anterior-rodilla-derecha-846861-31.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T16:19Z",
-"c": "Deportes"
 },
 {
 "t": "Qué ver y hacer este miércoles 23 de diciembre en Pamplona y Navarra",
