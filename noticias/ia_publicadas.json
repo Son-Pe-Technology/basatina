@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-23",
+   "pub": "2026-12-23T13:06Z",
+   "titulo": "El tiempo esta tarde y noche: nublado y fresco en toda Navarra",
+   "texto": "Esta tarde se espera cielo nublado en todas las comarcas navarras. Las temperaturas máximas rondarán los 7 grados en el Pirineo, Ultzama, Esteribar y Auritz; 8 grados en Prepirineo; 9 grados en Sakana, Aralar, Pamplona y Cuenca, y Tierra Estella; 10 grados en Baztan y Bidasoa, Zona Media y Ribera Alta; y 11 grados en la Ribera. Las precipitaciones serán muy escasas o nulas en la mayor parte de Navarra. El Pirineo registrará unos 0,1 litros y Baztan, Bidasoa, Sakana, Aralar y Ultzama, Esteribar y Auritz apenas 0,2 litros. En el Pirineo se esperan rachas de viento de hasta 52 km/h, mientras que en la Ribera alcanzarán 54 km/h.\n\nDurante la noche, el cielo se despejará en Pamplona y Cuenca, Prepirineo, Tierra Estella, Zona Media y Ribera Alta. En cambio, Pirineo, Baztan y Bidasoa, Sakana, Aralar, y Ultzama, Esteribar y Auritz permanecerán nublados. Las temperaturas mínimas descenderán a 5 grados en Pirineo, Sakana, Aralar, Ultzama, Esteribar y Auritz, y Prepirineo; 6 grados en Baztan y Bidasoa, Pamplona y Cuenca, Tierra Estella y Zona Media; 8 grados en la Ribera, y 9 grados en Ribera Alta. Petilla de Aragón será el lugar más frío esta noche con 2 grados. No se prevén precipitaciones significativas, salvo unos 0,1 litros en Sakana y Aralar, y 0,2 litros en Ultzama, Esteribar y Auritz. En la Ribera se esperan rachas de viento de hasta 50 km/h.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "clave": "tiempo-2026-12-23-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: hodeitsua eta fresko Nafarroa osoan",
+    "texto": "Gaur arratsaldean zeru hodeitsua espero da Nafarroako eskualde guztietan. Gehienezko tenperaturak 7 gradu inguru izango dira Pirinioetan, Ultzaman, Esteribarren eta Auritzen; 8 gradu Pirinioaurrean; 9 gradu Sakanan, Aralarren, Iruña eta Iruñerrian, eta Lizarrerrian; 10 gradu Baztanen eta Bidasoan, Erdialdean eta Erribera Garaian; eta 11 gradu Erriberan. Euria oso urria izango da edo ez da egingo Nafarroako gehienean. Pirinioetan 0,1 litro inguru jasoko dira, eta Baztanen, Bidasoan, Sakanan, Aralarren eta Ultzaman, Esteribarren eta Auritzen 0,2 litro besterik ez. Pirinioetan haize boladak 52 km/h artekoak izango dira, eta Erriberan 54 km/h-ra iritsiko dira.\n\nGauean zerua ireki egingo du Iruña eta Iruñerrian, Pirinioaurrean, Lizarrerrian, Erdialdean eta Erribera Garaian. Aldiz, Pirinioetan, Baztanen eta Bidasoan, Sakanan, Aralarren, eta Ultzaman, Esteribarren eta Auritzen hodeitsu jarraituko du. Gutxieneko tenperaturak 5 gradura jaitsiko dira Pirinioetan, Sakanan, Aralarren, Ultzaman, Esteribarren eta Auritzen, eta Pirinioaurrean; 6 gradura Baztanen eta Bidasoan, Iruña eta Iruñerrian, Lizarrerrian eta Erdialdean; 8 gradura Erriberan, eta 9 gradura Erribera Garaian. Petilla de Aragón izango da gaur gauean lekurik hotzena, 2 gradurekin. Ez da euri esanguratsurik espero, Sakanan eta Aralarren 0,1 litro inguru eta Ultzaman, Esteribarren eta Auritzen 0,2 litro izan ezik. Erriberan haize boladak 50 km/h artekoak izango dira.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "8cf5bbeb4e"
+   }
+  },
+  {
+   "id": "f76e8ae8ad91",
+   "pub": "2026-12-23T13:05Z",
+   "titulo": "Los peajes de la AP-15 subirán un 4,655% a partir del 1 de enero",
+   "texto": "El Gobierno de Navarra ha aprobado este miércoles las nuevas tarifas de la Autopista de Navarra para 2027. La actualización de precios, que entra en vigor el 1 de enero, se sitúa en el 4,655%, cifra que representa el 95% del índice de precios al consumo nacional registrado entre noviembre de 2025 y octubre de 2026 (4,9%), según el acuerdo vigente con Audenasa, la concesionaria.\n\nLa medida más destacada es un incentivo para vehículos pesados en el peaje de Sarasa que utilicen tarjeta o Vía-T mientras se mantengan las restricciones de tráfico en la carretera N-121-A. Con esta bonificación, los camiones de categoría 1 pagarán 0,62 euros y los de categoría 2, 0,85 euros.\n\nPara los vehículos ligeros con descuento: 4,68 euros en Marcilla-Tronco, 2,39 en Marcilla-Enlace, 3,13 en Tiebas, 1,86 en Sarasa y 0,61 en Zuasti. Los precios base son de 7,20, 3,60, 4,75, 2,80 y 0,90 euros respectivamente. Los pesados 1 con bonificación pagarán 5 euros en Marcilla-Tronco, 2,70 en Marcilla-Enlace, 2,40 en Tiebas, 1,90 en Sarasa y 0,55 en Zuasti. Para pesados 2, los importes son 5,70, 3, 2,95, 2,20 y 0,75 euros.\n\nOtras ventajas incluyen retorno gratuito si el viaje de vuelta se realiza en menos de 72 horas, así como descuentos por uso continuado de la autopista.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/aprobadas-tarifas-peajes-autopista-navarra-ap-846960-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/los-peajes-de-la-ap-15-subiran-un-4655-en-2027-con-un-descuento-extra-para-camiones-en-sarasa/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "da6c956e0ffb",
    "pub": "2026-12-23T12:11Z",
    "titulo": "Zizur Mayor tendrá la mayor cocina escolar de Navarra por 4,1 millones",
@@ -172,34 +216,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2026-12-23",
-   "pub": "2026-12-23T04:40Z",
-   "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte, seco al sur",
-   "texto": "Miércoles de cielo nublado en toda Navarra. La lluvia llegará principalmente por la mañana, concentrada en el norte: Sakana y Aralar recibirán unos 4.1 litros, Baztan y Bidasoa alrededor de 2.4 litros, y el Pirineo de Roncal y Salazar unos 2 litros. Pamplona y Cuenca verán apenas 1.2 litros. El centro y sur permanecerán prácticamente secos: el Prepirineo solo 0.1 litros, Tierra Estella 0.7 litros, y la Ribera apenas 0.2 litros.\n\nLas temperaturas serán bajas en altura y más suaves en el valle. En el Pirineo de Roncal y Salazar se esperan mínimas de 3 grados y máximas de 7 grados. Sakana y Aralar registrarán mínimas de 6 grados y máximas de 9 grados, mientras que Baztan y Bidasoa tendrá mínimas de 6 grados y máximas de 10 grados. Pamplona y Cuenca alcanzará máximas de 9 grados con mínimas de 5 grados.\n\nEl sur será más cálido: Ribera Alta tendrá máximas de 11 grados, y la Ribera de Tudela y Bardenas llegará a 12 grados. Zona Media tocará máximas de 10 grados.\n\nEl viento soplará con rachas máximas de 57 kilómetros por hora en el Pirineo de Roncal y Salazar, 54 kilómetros por hora en Sakana y Aralar, y también 54 kilómetros por hora en la Ribera de Tudela y Bardenas.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Gaurko eguraldia Nafarroan: lainotua eta euria iparraldean, lehorra hegoaldean",
-    "texto": "Asteazkena hodeitsu iritsi da Nafarroa osoan. Euria batez ere goizean helduko da, iparraldean pilatuta: Sakanan eta Aralarren 4.1 litro inguru bilduko dira, Baztanen eta Bidasoan 2.4 litro inguru, eta Erronkari eta Zaraitzuko Pirinioetan 2 litro inguru. Iruñean eta Iruñerrian 1.2 litro besterik ez dira izango. Erdialdea eta hegoaldea ia lehor egongo dira: Pirinioaurrean 0.1 litro bakarrik, Lizarraldean 0.7 litro eta Erriberan 0.2 litro baino ez.\n\nTenperaturak baxuak izango dira altuera handieneko guneetan eta samurragoak haranean. Erronkari eta Zaraitzuko Pirinioetan 3 graduko minimoak eta 7 graduko maximoak espero dira. Sakanan eta Aralarren 6 graduko minimoak eta 9 graduko maximoak izango dira, eta Baztanen eta Bidasoan 6 graduko minimoak eta 10 graduko maximoak. Iruñean eta Iruñerrian 9 graduko maximoak izango dira, 5 graduko minimoekin.\n\nHegoaldea epelagoa izango da: Erribera Garaian 11 graduko maximoak izango dira, eta Tuterako Erribera eta Bardeetan 12 graduraino iritsiko da. Erdialdean 10 graduko maximoak izango dira.\n\nBizkar-haizea ere ibiliko da: boladarik indartsuenak 57 kilometro orduko izango dira Erronkari eta Zaraitzuko Pirinioetan, 54 kilometro orduko Sakanan eta Aralarren, eta 54 kilometro orduko Tuterako Erribera eta Bardeetan ere.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "5b7f712c51"
-   },
-   "rev": {
-    "t": "2026-12-23T13:04Z",
-    "q": ""
-   }
   },
   {
    "id": "e4e89ffa9224",
@@ -2450,22 +2466,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "5376bc88de5d",
-   "pub": "2026-12-07T15:54Z",
-   "titulo": "La bola negra logra siete nominaciones en los Globos de Oro 2027",
-   "texto": "El largometraje dirigido por Los Javis ha recibido siete candidaturas en los Globos de Oro, anunciadas este lunes por los actores Cara Delevingne y Mike Colter. La película competirá en las principales categorías de la ceremonia, incluida la de mejor drama, un logro poco habitual para una producción de estas características.\n\nLas nominaciones incluyen mejor película dramática, dirección, guion, película de habla no inglesa, banda sonora y canción original. Los directores Javier Calvo y Javier Ambrossi optan a las estatuillas de dirección y guion, este último compartido con Alberto Conejero. Guitarricadelafuente ha recibido dos candidaturas: como actor de reparto por el papel de Sebastián y como compositor de la canción 'La nieve', junto a Raül Refree y Lucas Durán. Refree también completa la nominación a mejor banda sonora.\n\nEn la categoría de mejor drama, la película se enfrentará a 'La odisea' de Christopher Nolan, además de 'Fjord', 'De repente', 'Un amor posible' y 'Club Kid'. En habla no inglesa, sus rivales serán 'Fatherland', 'Minotaur', 'All of a Sudden' y otras producciones internacionales.\n\nLos especialistas ven en estas siete nominaciones un paso importante de cara a los próximos Premios Óscar, ya que los Globos de Oro funcionan habitualmente como antesala de la gran ceremonia cinematográfica estadounidense. La gala de entrega tendrá lugar en enero en Los Ángeles.",
-   "pueblo": "Pamplona",
-   "cat": "Navarros por el mundo",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-bola-negra-hace-historia-en-los-globos-de-oro-con-siete-nominaciones/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-23T12:11Z"
+ "t": "2026-12-23T13:05Z"
 }
