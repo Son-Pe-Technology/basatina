@@ -41,7 +41,8 @@
      "u": "https://open-meteo.com/"
     }
    ],
-   "clave": "especial-olentzero-2026"
+   "clave": "especial-olentzero-2026",
+   "hasta": "2026-12-24T20:30Z"
   },
   {
    "id": "f6e51b6bb0aa",

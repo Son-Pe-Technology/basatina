@@ -54,6 +54,7 @@ const st=document.createElement('style');st.textContent=`
 #iaLec .lcBar span{font-weight:800;font-size:14px;color:#5b6660}
 #iaLec .lcBar span{flex:1}
 #iaLec .lcBar .lcLogo{width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.15);object-fit:contain;padding:3px;box-sizing:border-box}   /* 9 dic. 2026 (Pedro): el logo de BasatiNA en nuestras noticias */
+#iaLec .lcCi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}#iaLec .lcCi div{background:#eaf3ec;border-radius:13px;padding:9px 11px;min-width:0}#iaLec .lcCi b{display:block;font-size:20px;font-weight:900;line-height:1.15;color:#1f5f38}#iaLec .lcCi span{display:block;font-size:13px;line-height:1.3;color:#3b463f;margin-top:2px}
 #iaLec .lcFoto{position:relative;height:230px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover no-repeat}
 #iaLec .lcFoto small{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 #iaLec .lcIn{max-width:680px;margin:0 auto;padding:18px 20px 40px}
@@ -128,6 +129,7 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
    <div class="lcFoto"${f?` style="background-image:url('${X(f)}')"`:''}>${k?`<small>${X(k.txt)}</small>`:''}</div>
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
+    ${Array.isArray(x.cifras)&&x.cifras.length?`<div class="lcCi">${x.cifras.map(c=>`<div><b>${X(c[0])}</b><span>${X(c[1])}</span></div>`).join('')}</div>`:''}
     <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>`<p>${X(p)}</p>`).join('')}</div>
     <div class="lcRed">${fu.length?`<span class="lcFu">Fuentes: ${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)}</a>`).join(' · ')}</span><br>`:''}${X(iaFirma(x))}</div>
     <div class="lcPie">${iaDatos(x)?'':'La noticia completa está en cada medio. '}¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
@@ -240,7 +242,7 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
       if(a==='pub'){const it=((BR.d||{}).items||[]).find(y=>y.id===id);if(!it)throw new Error('No encuentro el borrador; recarga');
         // 1) se copia al archivo público (solo lo que se ve en la app)
         await jsEdit(PUB_PATH,PUB_DEF,d=>{d.items=(d.items||[]).filter(y=>y.id!==id);
-          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))},it.clave?{clave:it.clave}:{}));
+          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))},it.clave?{clave:it.clave}:{},it.cifras?{cifras:it.cifras}:{},it.hasta?{hasta:it.hasta}:{}));
           d.items=d.items.slice(0,120);},'IA: noticia publicada');}
       // 2) se marca en los borradores (privado)
       await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)return;it.titulo=t;it.texto=x;
