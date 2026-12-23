@@ -241,16 +241,18 @@ async function pintaAdm(){
   adm.querySelectorAll('.iaB button[data-a]').forEach(b=>b.onclick=async()=>{const c=b.closest('.iaB'),id=c.dataset.id,a=b.dataset.a;
     const t=c.querySelector('.iaIt').value.trim(),x=c.querySelector('.iaIx').value.trim();
     if(a==='des'&&!confirm('¿Descartar esta noticia?'))return;
+    // 23 dic. 2026 (Pedro): publicar a mano es dar el visto bueno; se guarda quién y cuándo (x.rev), igual que con «Revisada»
+    if(a==='pub'&&!confirm('¿La has leído entera y has comprobado los datos con las fuentes? Saldrá firmada como «Redacción BasatiNA» y quedará guardado quién la ha aprobado.'))return;
     b.disabled=true;
-    try{const pubF=new Date().toISOString().slice(0,16)+'Z';
+    try{const pubF=new Date().toISOString().slice(0,16)+'Z',rev={t:pubF,q:edName()||''};
       if(a==='pub'){const it=((BR.d||{}).items||[]).find(y=>y.id===id);if(!it)throw new Error('No encuentro el borrador; recarga');
         // 1) se copia al archivo público (solo lo que se ve en la app)
         await jsEdit(PUB_PATH,PUB_DEF,d=>{d.items=(d.items||[]).filter(y=>y.id!==id);
-          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u}))},it.clave?{clave:it.clave}:{},it.cifras?{cifras:it.cifras}:{},it.hasta?{hasta:it.hasta}:{}));
+          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u})),rev},it.clave?{clave:it.clave}:{},it.cifras?{cifras:it.cifras}:{},it.hasta?{hasta:it.hasta}:{}));
           d.items=d.items.slice(0,120);},'IA: noticia publicada');}
       // 2) se marca en los borradores (privado)
       await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)return;it.titulo=t;it.texto=x;
-        if(a==='pub'){it.estado='publicada';it.pub=pubF;}if(a==='des')it.estado='descartada';},
+        if(a==='pub'){it.estado='publicada';it.pub=pubF;it.rev=rev;}if(a==='des')it.estado='descartada';},
         a==='pub'?'IA: noticia publicada':a==='des'?'IA: noticia descartada':'IA: noticia corregida');
       toast(a==='pub'?'✅ Publicada':a==='des'?'🗑️ Descartada':'💾 Guardado');pinta(true);}
     catch(e){b.disabled=false;toast('❌ '+e.message);}});}
