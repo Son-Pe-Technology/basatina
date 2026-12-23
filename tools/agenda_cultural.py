@@ -4,7 +4,9 @@
 # Junta dos agendas públicas:
 #   · Cultura Navarra (Gobierno de Navarra): https://www.culturanavarra.es/es/agenda  (día a día, toda Navarra)
 #   · Ayuntamiento de Pamplona: https://www.pamplona.es/actualidad/eventos  (solo los del tema «Cultura»)
-# Los eventos que se meten a mano desde la app (id sin prefijo «cn»/«pa») se conservan siempre.
+#   · Red de Teatros de Navarra: https://redteatrosnavarra.com/es/agenda (23 dic. 2026, la encontró Pedro): teatros y casas de
+#     cultura de los pueblos, con sala, precio e idioma. Su robots.txt pide 10 segundos entre páginas y se respeta.
+# Los eventos que se meten a mano desde la app (id sin prefijo «cn»/«pa»/«rt») se conservan siempre.
 # Si una fuente falla, se quedan sus eventos anteriores.
 import html, json, os, re, sys, time, datetime, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -48,6 +50,7 @@ def ymd(d, m, y):
 # ---------------- Cultura Navarra ----------------
 def traer_cn():
     ev = {}
+    fallos = 0
     ok = 0
     d = HOY
     while d <= HASTA:
@@ -55,7 +58,9 @@ def traer_cn():
             h = get("https://www.culturanavarra.es/es/agenda/" + d.isoformat(), enc="cp1252")
             ok += 1
         except Exception as e:
-            print("cn", d, e); d += datetime.timedelta(days=1); continue
+            print("cn", d, e); d += datetime.timedelta(days=1); fallos += 1
+            if fallos >= 3 and not ok: break   # si rechaza tres días seguidos, no se insiste con los otros 42
+            continue
         for b in h.split('<div class="agenda_evento')[1:]:
             a = re.search(r'<h4><a href="([^"]+)">(.*?)</a>', b, re.S)
             if not a:
@@ -160,12 +165,76 @@ def traer_pa():
         time.sleep(0.3)
     return out
 
+# ---------------- Red de Teatros de Navarra ----------------
+RT = "https://redteatrosnavarra.com"
+RT_CAT = {"teatro": "teatro", "danza": "danza", "musica": "concierto", "música": "concierto", "lirico": "concierto", "lírico": "concierto", "cine": "cine"}
+RT_PUEBLO = {"Altsasu": "Alsasua", "Barañain": "Barañáin", "Berriain": "Beriáin"}
+SINOPSIS = {}   # solo para que la IA clasifique; el texto es de cada compañía y no se copia en la app (va el enlace)
+def rt_titulo(t):
+    t = t.strip(" .")
+    return t[:1] + t[1:].lower() if t == t.upper() and len(t) > 3 else t
+def traer_rt():
+    antes = {e["id"]: e for e in json.load(open(PATH)).get("eventos", []) if str(e.get("id", "")).startswith("rt")} if os.path.exists(PATH) else {}
+    ev = {}
+    for p in range(0, 15):
+        if p: time.sleep(10)
+        h = get(RT + "/es/agenda" + ("?page=%d" % p if p else ""))
+        B = re.split(r'<li class="views-fluid-grid-inline', h)[1:]
+        if not B:
+            if p == 0: raise RuntimeError("la agenda de la Red de Teatros sale vacía")
+            break
+        dias = []
+        for b in B:
+            a = re.search(r'views-field-title">.*?<a href="([^"]+)"[^>]*>(.*?)</a>', b, re.S)
+            n = re.search(r"-(\d+)$|/node/(\d+)$", a.group(1)) if a else None
+            if not n: continue
+            tipo = txt((re.search(r'vocabulary-iconos">\s*<h2>(.*?)</h2>', b, re.S) or [None, ""])[1])
+            pu = txt((re.search(r'localidad-navarra">\s*<div class="field-content">(.*?)</div>', b, re.S) or [None, ""])[1])
+            pu = re.sub(r"\s*\(.*?\)", "", pu).split(" / ")[0].strip(); pu = RT_PUEBLO.get(pu, pu)
+            idi = txt((re.search(r'idioma-evento">\s*<div class="field-content">(.*?)</div>', b, re.S) or [None, ""])[1]).replace("Función:", "").strip()
+            for f, hh in re.findall(r'content="(\d{4}-\d\d-\d\d)T(\d\d:\d\d)', b):
+                dias.append(f)
+                if not HOY.isoformat() <= f <= HASTA.isoformat(): continue
+                i = "rt" + (n[1] or n[2]) + "-" + f.replace("-", "")
+                ev[i] = {"id": i, "t": rt_titulo(txt(a.group(2))), "cat": RT_CAT.get(tipo.lower()) or cat_de(tipo), "f": f, "ff": "", "h": "" if hh == "00:00" else hh,
+                         "lugar": "", "pueblo": pu, "url": RT + a.group(1), "desc": "Función en " + idi.lower() if idi else "", "src": "Red de Teatros de Navarra"}
+        if dias and min(dias) > HASTA.isoformat(): break
+    # la ficha (sala, precio, si se cancela) se lee una vez; la de los próximos 3 días se repasa a diario por si se cancela
+    cerca = (HOY + datetime.timedelta(days=3)).isoformat(); leidas = 0
+    for i, e in sorted(ev.items(), key=lambda z: (z[1]["f"], z[1]["h"])):
+        v = antes.get(i)
+        if v and v.get("lugar"):
+            for k in ("lugar", "precio", "desc"):
+                if v.get(k): e[k] = v[k]
+            if e["f"] > cerca: continue
+        if leidas >= 60: continue   # unos 10 minutos; lo que falte, mañana
+        leidas += 1; time.sleep(10)
+        try:
+            h = get(e["url"])
+        except Exception as x:
+            print("rt ficha", e["url"], x); continue
+        c = lambda n: txt((re.search(r'field-name-field-%s .*?<div class="field-item even">(.*?)</div>' % n, h, re.S) or [None, ""])[1])
+        if c("espectaculo-cancelado-bool") or c("espectaculo-aplazado"):
+            print("rt cancelado o aplazado:", e["t"], e["f"]); e["fuera"] = 1; continue
+        e["lugar"] = c("recinto-escenico")
+        P = [float(x.replace(".", "").replace(",", ".")) for x in re.findall(r"[\d.,]+(?=€)", c("precio-anticipada") + " " + c("precio-taquilla"))]
+        idi = e["desc"].split(" · ")[0]
+        pr = ""
+        if P:
+            q = lambda x: ("%.2f" % x).rstrip("0").rstrip(".").replace(".", ",")
+            pr = "Gratis" if max(P) == 0 else "%s €" % q(max(P)) if min(P) == max(P) or min(P) == 0 else "%s € (en taquilla, %s €)" % (q(min(P)), q(max(P)))
+        if pr: e["precio"] = pr
+        e["desc"] = " · ".join(x for x in (idi, pr) if x)
+        SINOPSIS[i] = txt((re.search(r'field-name-field-sinopsis .*?<div class="field-item even">(.*?)</div>', h, re.S) or [None, ""])[1])[:220]
+    print("rt:", len(ev), "funciones ·", leidas, "fichas leídas")
+    return [e for e in ev.values() if not e.get("fuera")]
+
 # ---------------- juntar ----------------
 old = json.load(open(PATH)) if os.path.exists(PATH) else {"eventos": []}
 E = old.get("eventos", [])
-manual = [e for e in E if not str(e.get("id", "")).startswith(("cn", "pa"))]
+manual = [e for e in E if not str(e.get("id", "")).startswith(("cn", "pa", "rt"))]
 nuevos = {}
-for pre, fn in (("cn", traer_cn), ("pa", traer_pa)):
+for pre, fn in (("cn", traer_cn), ("pa", traer_pa), ("rt", traer_rt)):
     try:
         L = fn(); print(pre, len(L), "eventos")
     except Exception as x:
@@ -173,13 +242,13 @@ for pre, fn in (("cn", traer_cn), ("pa", traer_pa)):
     nuevos[pre] = L
 norm = lambda s: re.sub(r"[^a-z0-9]", "", html.unescape(s or "").lower().translate(str.maketrans("áéíóúüñ", "aeiouun")))
 # si un evento de Pamplona ya sale en Cultura Navarra (mismo día y título), se queda el de Cultura Navarra
-cnk = [(e["f"], norm(e["t"])) for e in nuevos["cn"]]
+cnk = [(e["f"], norm(e["t"])) for e in nuevos["cn"] + [x for x in nuevos["rt"] if x["pueblo"].startswith("Pamplona")]]
 pa = [e for e in nuevos["pa"] if not any(f == e["f"] and len(t) > 8 and (t in norm(e["t"]) or norm(e["t"]) in t) for f, t in cnk)]
 ayer = (HOY - datetime.timedelta(days=1)).isoformat()
-todo = [e for e in manual + nuevos["cn"] + pa if (e.get("ff") or e.get("f", "")) >= ayer]
+todo = [e for e in manual + nuevos["cn"] + pa + nuevos["rt"] if (e.get("ff") or e.get("f", "")) >= ayer]
 vis, uni = set(), []
 for e in todo:
-    k = (e.get("f"), norm(e.get("t")))
+    k = (e.get("f"), norm(e.get("t")), str(e.get("id", ""))[:2] == "rt" and e["id"])   # la misma obra puede ir a dos pueblos o tener dos pases
     if k not in vis:
         vis.add(k); uni.append(e)
 todo = uni
@@ -222,12 +291,12 @@ try:
     IAC = json.load(open(IA_PATH, encoding="utf-8"))
 except Exception:
     IAC = {}
-falta = [e for e in todo if str(e.get("id", "")).startswith(("cn", "pa")) and e["id"] not in IAC and e["id"] not in AJ]
+falta = [e for e in todo if str(e.get("id", "")).startswith(("cn", "pa", "rt")) and e["id"] not in IAC and e["id"] not in AJ]
 if falta and os.environ.get("ANTHROPIC_API_KEY"):
     from ia import llamar, json_de, IAError, avisar_error
     for i in range(0, len(falta), 40):
         lote = falta[i:i + 40]; ids = {e["id"] for e in lote}
-        texto = "\n".join(json.dumps({"id": e["id"], "t": (e.get("t") or "")[:160], "desc": (e.get("desc") or "")[:220],
+        texto = "\n".join(json.dumps({"id": e["id"], "t": (e.get("t") or "")[:160], "desc": (SINOPSIS.get(e["id"]) or e.get("desc") or "")[:220],
                                       "lugar": (e.get("lugar") or "")[:80]}, ensure_ascii=False) for e in lote)
         try:
             r = json_de(llamar(SIS_IA, texto, max_tokens=40 * len(lote) + 300))
@@ -252,4 +321,4 @@ for e in todo:
 todo.sort(key=lambda e: (e["f"], e.get("h") or "99", e["t"]))
 os.makedirs("agenda", exist_ok=True)
 json.dump({"eventos": todo, "act": time.strftime("%Y-%m-%d %H:%M")}, open(PATH, "w"), ensure_ascii=False, indent=1)
-print(len(todo), "eventos en total ·", len(manual), "a mano ·", len(nuevos["cn"]), "Cultura Navarra ·", len(pa), "Pamplona")
+print(len(todo), "eventos en total ·", len(manual), "a mano ·", len(nuevos["cn"]), "Cultura Navarra ·", len(pa), "Pamplona ·", len(nuevos["rt"]), "Red de Teatros")
