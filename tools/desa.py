@@ -75,6 +75,16 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
+def lugares():   # TEMPORAL: rotondas para situar los de las capturas de RÁPIDA
+    C = ["42.50,-1.71,42.55,-1.65", "42.45,-1.68,42.50,-1.62", "42.30,-1.77,42.35,-1.70", "42.16,-1.66,42.21,-1.57", "41.95,-1.47,42.01,-1.42", "41.97,-1.54,42.02,-1.48", "41.94,-1.66,42.02,-1.60", "41.97,-1.71,42.02,-1.65", "42.01,-1.68,42.12,-1.56", "42.10,-1.73,42.20,-1.64", "42.25,-1.77,42.30,-1.72", "42.28,-1.92,42.34,-1.85"]
+    q = "[out:json][timeout:240];(" + "".join('nwr["junction"~"roundabout|circular"](%s);way["highway"="mini_roundabout"](%s);nwr["leisure"~"sports_centre|stadium"](%s);nwr["name"~"Polideportivo|Termol|Piscina|IES |Instituto|Decathlon|Mercadona|Cruz Roja|Estación|Exkal|Alcampo|Jubilad|Faurecia|Oleofat|Centro de Salud|Casa de Cultura|UNED|Misericordia|Pádel|Molins|Pabell",i](%s);' % (c, c, c, c) for c in C) + ");out tags center geom;"
+    for s in SERVIDORES:
+        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 300)
+        try: json.loads(b)["elements"]
+        except Exception: continue
+        open("tools/desa_sitios.json", "wb").write(b); return
+
+
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -84,7 +94,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm(); L = list(A); P = pueblos()
+    A = idena(); B = osm(); lugares(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
