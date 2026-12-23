@@ -28,7 +28,7 @@ const M6_GRUPOS=[
  ['Tiempo y ríos','foto-esc-tiempo.webp',['tiempo','caudal','sismo']],
  ['Naturaleza y salidas','foto-biodiv-pedro.webp',['biodiversidad','monte','arte']],   /* 9 dic. 2026 (Sonia): + Cultura y arte (cultura-arte.js), que sustituye a Museos */
  ['Moverse','foto-moverse-tren.webp',['gps','incid','gas','bus']],   /* 28 nov. 2026: GPS (gps.js) · 5 dic. 2026: foto de la vía del tren, de Pedro (la que se ve la pone botones-mapas.js, MOV) */
- ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','vivienda','empleo','voluntariado','mascotas']],
+ ['Vivir en Navarra','foto-esc-pueblo.webp',['comer','super','salud','voluntariado','mascotas']],
  ['Ocio','foto-agenda-cabecera.webp',['cultura','deporte','juegos']],   /* 10 dic. 2026 (Pedro): Deporte sale de la Agenda y va aparte, con deporte adaptado, rural y pádel */
  /* 26 nov. 2026 (Pedro): la Cuadrilla sale de «Lo mío» y va al menú; para entrar hace falta cuenta con el correo confirmado (cuadrilla.js) */
  ['Cuadrilla BasatiNA','foto-menu-cuadrilla2.webp',['comunidad','fotos','buzon','refranes','enviar']]];
@@ -51,7 +51,7 @@ const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Pacc
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, Camino de Santiago, en bici, en moto, de picnic y en furgo'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
- salud:['Salud','Farmacias, centros y tiempo y salud'],vivienda:['Vivienda','Alquiler, venta e hipotecas'],empleo:['Empleo','Webs con ofertas en Navarra'],
+ salud:['Salud','Farmacias, centros y tiempo y salud'],
  voluntariado:['Voluntariado','Echa una mano en Navarra'],desa:['Puntos DESA','Desfibriladores cerca de ti'],mascotas:['Peludos','Veterinarios y sitios para ir con ellas'],
  cultura:['Agenda','Cultura, cine y peques'],deporte:['Deporte','Partidos, montaña y escalada, deporte adaptado y rural'],juegos:['Juegos','Todos los juegos y la clasificación'],
  comunidad:['Alertas ciudadanas','Avisos de la gente: árboles caídos, desprendimientos…'],fotos:['Fotos de la Cuadrilla','Las fotos de Navarra que manda la gente'],
@@ -314,7 +314,7 @@ function riadas(){const s=$('t-prev');if(!s||$('m6Riadas'))return;s.insertAdjace
 const ACC_DEF=['tiempo','caudal','incid','gas','cultura','monte'];
 const ACC_N=6;   // 27 nov. 2026: 6 accesos (2 filas de 3); antes eran 4
 const ACC_CORTO={mtiempo:'Inicio',noticias:'Noticias',cerca:'Cerca',tiempo:'El tiempo',caudal:'Ríos',sismo:'Terremotos',biodiversidad:'Flora y fauna',monte:'Escapadas',
- incid:'Carreteras',gas:'Gasolina',bus:'Transporte',pueblos:'Localidades',comer:'Comer',super:'Compras',salud:'Salud',vivienda:'Vivienda',empleo:'Empleo',
+ incid:'Carreteras',gas:'Gasolina',bus:'Transporte',pueblos:'Localidades',comer:'Comer',super:'Compras',salud:'Salud',
  voluntariado:'Voluntariado',mascotas:'Peludos',cultura:'Agenda',juegos:'Juegos'};
 const ACC_TODAS=Object.keys(ACC_CORTO);
 const lsJ=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v;}catch(e){return d;}};
@@ -366,7 +366,9 @@ new MutationObserver(()=>{const on=dr.classList.contains('on');if(on&&!abierto){
 })();
 /* 25 nov. 2026: Pedro quitó «Puertos de montaña» de la app (los puertos ya salen en Incidencias).
    Si algún acceso viejo (accesos directos, Mi espacio…) intenta abrirla, va a Incidencias. */
-(function(){const _s=showTab;showTab=function(t){if(t==='puertos'){arguments[0]='incid';}return _s.apply(this,arguments);};})();
+(function(){const _s=showTab;showTab=function(t){if(t==='puertos'){arguments[0]='incid';}
+  if(t==='empleo'||t==='vivienda'){arguments[0]='mtiempo';}   // 23 dic. 2026: Pedro quitó Empleo y Vivienda
+  return _s.apply(this,arguments);};})();
 /* 25 nov. 2026 (lo pidió Pedro): en los 7 grupos con foto, el icono y el nombre van abajo y más
    pequeños, para que se vea mejor la foto. La sombra oscura solo está en la franja de abajo. */
 (function(){const st=document.createElement('style');st.textContent=`

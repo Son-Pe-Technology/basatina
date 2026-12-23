@@ -39,8 +39,8 @@ nuevas del Servicio Navarro de Empleo – Nafar Lansare, con los DATOS que te pa
 - No digas nada de cómo es la empresa ni el trabajo más allá de los datos.
 - Titular de menos de 90 caracteres que empiece por «Empleo en Navarra:».
 - Texto de 3 a 6 párrafos cortos, separados con una línea en blanco.
-- Termina con: «Todas las ofertas, con sus requisitos y el botón para apuntarse, están en la pantalla Empleo de BasatiNA.
-  Fuente: Servicio Navarro de Empleo – Nafar Lansare.»
+- Termina con: «Todas las ofertas, con sus requisitos y el botón para apuntarse, están en la web del Servicio
+  Navarro de Empleo. Fuente: Servicio Navarro de Empleo – Nafar Lansare.»
 Responde SOLO con este JSON: {"titulo":"…","texto":"…"}"""
 
 
@@ -152,7 +152,7 @@ def main():
         print("A revisión: cifras raras", malos); return
     P["items"] = [y for y in P["items"] if not str(y.get("id", "")).startswith("empleo-")]
     P["items"].insert(0, {"id": idn, "pub": pub, "titulo": t, "texto": x, "pueblo": "Navarra", "cat": "Economía",
-                          "fuentes": fu, "auto": True, "ir": "empleo"})
+                          "fuentes": fu, "auto": True})
     P["items"] = P["items"][:120]
     json.dump(P, open(PUB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("✅ Publicada:", t)

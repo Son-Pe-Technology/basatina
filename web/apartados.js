@@ -4,8 +4,6 @@
    y solo se ve el elegido (así no salen todas las listas desplegadas una detrás de otra):
      🛒 Compras:      Supermercados · Mercados · Mercadillos · Productos de temporada
                       (Supermercados, por cadenas: hasta elegir una no sale la lista entera)
-     🏠 Vivienda:     Alquiler y compra · Simulador de hipotecas · Cambiar mi hipoteca · Ofertas · Vivienda pública · Antes de firmar
-     💼 Empleo:       los tipos de ofertas (Oficial, Portales, Empleo público…) · Buscar un trabajo · Consejos
      🤝 Voluntariado: los temas (Por dónde empezar, Personas mayores, Animales…) · Próximas jornadas · Antes de empezar
      🐾 Peludos:      Veterinarios · Zonas para perros · Protectoras · Tiendas · Consejos
    Lo de siempre no se borra: se esconde, y al elegir se «pulsa» el botón de siempre o se enseña su tarjeta.
@@ -61,33 +59,6 @@ function compras(){const S=$('t-super'),T=$('t-temporada'),seg=$('suSeg');if(!S|
 }}
 // si el desplegable de pestañas se vuelve a pintar, se vuelve a esconder
 function comprasTabs(){['t-super','t-temporada'].forEach(id=>{const s=$(id),m=s&&s.querySelector(':scope>.m6Tabs:not(.apOc)');if(m&&s.querySelector(':scope>.apRay')){oc(m,true);}});}
-
-/* ---------- 🏠 Vivienda: cada tarjeta, un apartado ---------- */
-function vivienda(){const S=$('t-vivienda');if(!S||S.dataset.ap)return;const C=[...S.querySelectorAll(':scope>.card')].filter(c=>titulo(c));if(C.length<2)return;S.dataset.ap='1';
-  const NOM={'Vivienda en Navarra':['Alquiler y compra','Pisos y casas en los portales'],'¿Me compensa cambiar mi hipoteca?':['Cambiar mi hipoteca','¿Me compensa?']};
-  const I=C.map((c,i)=>{const t=titulo(c),n=NOM[t];return [String(i),n?n[0]:t,n?n[1]:''];});
-  let A='0';const pon=k=>{A=k;C.forEach((c,i)=>oc(c,String(i)!==k));setTimeout(()=>window.dispatchEvent(new Event('resize')),60);};
-  rayas(S,'Vivienda',I,()=>A,pon);pon('0');}
-
-/* ---------- 💼 Empleo: tipos de ofertas + Buscar un trabajo + Consejos ---------- */
-function empleo(){const S=$('t-empleo'),emT=$('emT');if(!S||!emT||S.dataset.ap||!emT.querySelector('button'))return;S.dataset.ap='1';
-  const lista=emT.closest('.card'),C=[...S.querySelectorAll(':scope>.card')],buscar=C.find(c=>/Buscar un trabajo/.test(titulo(c))),cons=C.find(c=>/Consejos/.test(titulo(c)));
-  const cats=()=>[...emT.querySelectorAll('button')].map(b=>['c:'+(b.dataset.k||b.dataset.v||b.dataset.c||b.textContent.trim()),limpia(b.textContent),'Ofertas de trabajo'])
-    .filter(x=>!/^todo$/i.test(x[1]));
-  // 9 dic. 2026 (Pedro): «Buscar un trabajo» va dentro de Portales, y el botón grande del SNE solo en Oficial
-  const SUB={'c:ofi':'Servicio Navarro de Empleo y oposiciones','c:portal':'Indeed, InfoJobs, Jooble…','c:contacto':'Jóvenes, entidades sociales y emprender'};
-  const intro=C.find(c=>c.querySelector('#emSNE'));
-  const I=()=>[...cats().map(x=>[x[0],x[1],SUB[x[0]]||x[2]]),['consejos','Consejos','Currículum, carta y entrevista']];
-  let A=null;
-  const actual=()=>A||(()=>{const o=emT.querySelector('button.on');return o&&!/^todo$/i.test(limpia(o.textContent))?'c:'+(o.dataset.k||o.dataset.v||o.dataset.c||o.textContent.trim()):'';})();
-  const elige=k=>{A=k.startsWith('c:')?null:k;
-    [lista,buscar,cons].forEach(c=>oc(c,true));if(intro)oc(intro,k!=='c:ofi');if(buscar&&k==='c:portal')oc(buscar,false);
-    if(k==='consejos'&&cons)oc(cons,false);
-    else{oc(lista,false);const v=k.slice(2);const b=[...emT.querySelectorAll('button')].find(x=>(x.dataset.k||x.dataset.v||x.dataset.c||x.textContent.trim())===v);if(b)b.click();}};
-  oc(emT,true);
-  const f=rayas(S,'Empleo',I,actual,elige);new MutationObserver(()=>{oc(emT,true);f._pinta();}).observe(emT,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
-  // al entrar, el primer tipo de ofertas (el oficial)
-  const c0=cats()[0];if(c0)elige(c0[0]);setTimeout(()=>f._pinta(),50);}
 
 /* ---------- 🤝 Voluntariado: temas + Próximas jornadas + Antes de empezar ---------- */
 function voluntariado(){const S=$('t-voluntariado'),voT=$('voT');if(!S||!voT||S.dataset.ap||!voT.querySelector('button'))return;S.dataset.ap='1';
@@ -154,10 +125,10 @@ if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=f
 // radCard se crea y se vuelve a pintar más tarde (radares-ui.js): se vuelve a mirar
 (function(){const S=$('t-incid');if(S)new MutationObserver(()=>{clearTimeout(radares.t);radares.t=setTimeout(radares,60);}).observe(S,{childList:true});})();
 
-function repasa(){[compras,comprasTabs,vivienda,empleo,voluntariado,peludos,radares].forEach(fn=>{try{fn();}catch(e){}});}
+function repasa(){[compras,comprasTabs,voluntariado,peludos,radares].forEach(fn=>{try{fn();}catch(e){}});}
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){const r=_st.apply(this,arguments);[100,500,1500].forEach(ms=>setTimeout(repasa,ms));return r;};}
 repasa();setTimeout(repasa,1500);
-try{Object.assign(I18N.eu,{'Compras':'Erosketak','Vivienda':'Etxebizitza','Empleo':'Enplegua','Voluntariado':'Boluntariotza','Peludos':'Iletsuak','Cadena':'Katea'});
-  Object.assign(I18N.en,{'Compras':'Shopping','Vivienda':'Housing','Empleo':'Jobs','Voluntariado':'Volunteering','Peludos':'Pets','Cadena':'Chain'});
-  Object.assign(I18N.fr,{'Compras':'Courses','Vivienda':'Logement','Empleo':'Emploi','Voluntariado':'Bénévolat','Peludos':'Animaux','Cadena':'Enseigne'});}catch(e){}
+try{Object.assign(I18N.eu,{'Compras':'Erosketak','Voluntariado':'Boluntariotza','Peludos':'Iletsuak','Cadena':'Katea'});
+  Object.assign(I18N.en,{'Compras':'Shopping','Voluntariado':'Volunteering','Peludos':'Pets','Cadena':'Chain'});
+  Object.assign(I18N.fr,{'Compras':'Courses','Voluntariado':'Bénévolat','Peludos':'Animaux','Cadena':'Enseigne'});}catch(e){}
 })();
