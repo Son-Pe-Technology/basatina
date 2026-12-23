@@ -1,5 +1,29 @@
-Generado 2026-12-23 · 130 puntos DESA
+Generado 2026-12-23 · 371 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
-De la app RÁPIDA: 12
+Unido a RÁPIDA: Ayuntamiento de Leitza ← Informazio gunea (24 horas - 24 ordu)
+Unido a RÁPIDA: Centro de Salud de Leitza ← Osasun etxea (24 horas - 24 ordu)
+Unido a RÁPIDA: Cruz Roja Navarra ← Desfibrilador ()
+Unido a RÁPIDA: Ayuntamiento de Ezkurra ← Desfibrilador ()
+Unido a RÁPIDA: Fachada del Centro cívico San Juan ← Desfibrilador ()
+Unido a RÁPIDA: Plaza de la Fuente ← Desfibrilador ()
+Unido a RÁPIDA: Porches del Ayuntamiento de Puente la Reina ← Desfibrilador ()
+Unido a RÁPIDA: Ayuntamiento de Betelu ← Desfibrilador (Acceso libre)
+Unido a RÁPIDA: Avenida Central, 5 ← Desfibrilador (24 horas)
+Unido a RÁPIDA: Real Casa de Misericordia de Tudela ← Desfibrilador ()
+Unido a RÁPIDA: Hotel Sercotel Tudela Bardenas ← Desfibrilador (24 horas)
+Unido a RÁPIDA: Plaza de los Fueros de Tudela ← Desfibrilador (24 horas)
+Unido a RÁPIDA: Centro comercial Alcampo ← Desfibrilador ()
+Unido a RÁPIDA: Mercadona ← Desfibrilador ()
+Unido a RÁPIDA: UNED de Tudela ← Desfibrilador ()
+Unido a RÁPIDA: Complejo Deportivo Ribotas ← Desfibrilador ()
+Unido a RÁPIDA: Cruz Roja de Tudela ← Desfibrilador ()
+Unido a RÁPIDA: IES Benjamín de Tudela ← Desfibrilador ()
+Unido a RÁPIDA: Colegio Oficial de Enfermería de Navarra ← Desfibrilador (24 horas)
+Unido a RÁPIDA: Mutua Fraternidad Muprespa ← Desfibrilador ()
+Unido a RÁPIDA: Frontón municipal de Mezkiritz ← Desfibrilador (Acceso libre)
+Unido a RÁPIDA: Club de jubilados de Arguedas ← Desfibrilador (Acceso libre)
+Unido a RÁPIDA: Casa de las asociaciones ← Desfibrilador (Acceso libre)
+Unido a RÁPIDA: Bar-Sociedad de Metauten ← Desfibrilador ()
+De la app RÁPIDA: 277
 Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 16
