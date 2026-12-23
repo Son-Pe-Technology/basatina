@@ -8,5 +8,6 @@
  {"n": "Ciudad Deportiva Aranzadi", "m": "Pamplona", "d": "Calle Vuelta de Aranzadi, s/n", "h": "En horario de apertura", "pt": [42.82489, -1.64139]},
  {"n": "Colegio Miravalles-El Redín", "m": "Pamplona", "d": "Calle El Vergel, 8", "w": "En la conserjería, planta baja del edificio anexo a la puerta principal", "pt": [42.82314, -1.64083]},
  {"n": "Colegio de Educación Especial El Molino", "m": "Pamplona", "d": "Calle Vergel, 2", "w": "Dentro del edificio granate, en recepción, a mano derecha", "pt": [42.82229, -1.63898]},
- {"n": "IES Padre Moret-Irubide", "m": "Pamplona", "d": "Calle Lumbier, 2", "pt": [42.82394, -1.63558]}
+ {"n": "IES Padre Moret-Irubide", "m": "Pamplona", "d": "Calle Lumbier, 2", "pt": [42.82394, -1.63558]},
+ {"n": "Cooperativa de Viviendas El Salvador", "m": "Pamplona", "d": "Calle Bernardino Tirapu, 61", "h": "24 horas", "pt": [42.82693, -1.65286]}
 ]
