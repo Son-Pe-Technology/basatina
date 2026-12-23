@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "9706662e0552",
+   "pub": "2026-12-23T17:05Z",
+   "titulo": "Una persona resulta herida al salirse de la vía en la A-10 en Arakil",
+   "texto": "Una persona ha sufrido un accidente esta tarde en la autovía A-10 a su paso por Arakil. El siniestro ocurrió alrededor de las 15.11 horas en el kilómetro 4,8, en la zona de Satrustegi, cuando el vehículo se salió de la calzada en dirección a Vitoria.\n\nLa herida presentaba policontusiones y fue trasladada al Hospital Universitario de Navarra. Su pronóstico ha sido catalogado como reservado. En la asistencia participaron efectivos de bomberos de la zona, una unidad de emergencias con soporte vital avanzado, personal médico y agentes de la Policía Foral.",
+   "pueblo": "Arakil",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/una-mujer-trasladada-al-hospital-tras-una-salida-de-via-en-la-a-10-en-satrustegi-arakil/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/23/herida-mujer-42-anos-sufrir-salida-arakil-847002-25.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ca702674de53",
    "pub": "2026-12-23T15:05Z",
    "titulo": "Detenido por robos en 44 trasteros de Pamplona; investigan a dos más",
@@ -322,7 +341,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 20 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 7 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 12 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, entre 10 y 11 °C, 0 % de probabilidad de lluvia y viento de hasta 20 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 9 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
@@ -2436,26 +2455,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "88bb1381e310",
-   "pub": "2026-12-09T09:05Z",
-   "titulo": "Tudela cierra su programa de empleo con 26 personas insertadas laboralmente",
-   "texto": "El Ayuntamiento de Tudela ha dado por finalizado su programa de Empleo Social Protegido tras ocho meses y medio de funcionamiento. Entre el 16 de marzo y el 30 de noviembre de 2026, la iniciativa permitió contratar a 26 personas en situación de vulnerabilidad, combinando experiencia laboral con formación y seguimiento personalizado.\n\nDe los participantes, 19 trabajaron a tiempo completo y 7 a jornada reducida. El grupo estaba compuesto por 17 mujeres y 9 hombres, más del 60 % de los cuales percibían Renta Garantizada o Ingreso Mínimo Vital al incorporarse. El Ayuntamiento invirtió 472.748,85 euros en la iniciativa, cofinanciados por el Gobierno de Navarra y el Fondo Social Europeo Plus.\n\nLas tareas realizadas se distribuyeron según las necesidades de distintos departamentos municipales: Educación, Bienestar Social, Festejos, Juventud y Deportes. Entre los trabajos destaca la reforma integral de dos viviendas municipales para la bolsa de alojamiento social, mejoras en varios edificios públicos, limpieza y conservación de fachadas y zonas urbanas, y reparación de mobiliario como bancos y farolas.\n\nEl alcalde visitó a los participantes el 30 de noviembre, coincidiendo con el acto de clausura, para reconocer su contribución a la ciudad. El programa contó con un equipo técnico de cuatro profesionales: dos monitores especializados, una integradora social y una trabajadora social, encargados de la formación, supervisión y acompañamiento de los contratados mediante talleres y actividades orientadas al desarrollo personal y profesional.",
-   "pueblo": "Tudela",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-cierra-programa-empleo-social-26-contratados-reforma-viviendas-espacios-publicos-20261209_3490101.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/el-programa-de-empleo-social-protegido-de-tudela-concluye-tras-ocho-meses-y-medio-con-26-personas-contratadas/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-23T15:05Z"
+ "t": "2026-12-23T17:05Z"
 }
