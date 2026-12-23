@@ -1,5 +1,6 @@
-Generado 2026-12-23 · 130 puntos DESA
+Generado 2026-12-23 · 155 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
-De la app RÁPIDA: 12
+Sustituido por RÁPIDA: Desfibrilador (Just in front of the entrance)
+De la app RÁPIDA: 38
 Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 16
