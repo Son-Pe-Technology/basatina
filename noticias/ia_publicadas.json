@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "ca702674de53",
+   "pub": "2026-12-23T15:05Z",
+   "titulo": "Detenido por robos en 44 trasteros de Pamplona; investigan a dos más",
+   "texto": "La Policía Municipal de Pamplona detuvo a un varón acusado de múltiples robos con fuerza en trasteros de la ciudad. Según la policía, el detenido habría forzado un total de 44 de estos almacenes. Paralelamente, se investiga a otras dos personas por presunta receptación, es decir, por haber ocultado o aprovechado los efectos robados sin participar directamente en los delitos.\n\nLas investigaciones arrancaron en noviembre tras una denuncia por robo en un trastero del barrio de Ripagaina. A medida que transcurrían los días, nuevas denuncias llegaban desde Lezkairu, siempre con la misma forma de actuar. Ante esto, la policía reforzó la vigilancia en la zona. Durante la noche del 20 de diciembre, elementos de la Brigada de Proximidad sorprendieron a un varón montado en bicicleta frente a un trastero con la puerta forzada. Al intentar huir por la salida de emergencias, los agentes lo interceptaron e identificaron. Le ocuparon varios objetos que coincidían con lo denunciado.\n\nEn el registro del trastero, con los propietarios presentes, los agentes encontraron la bicicleta utilizada en los robos, lo que encaminó las sospechas hacia los dueños del almacén. Con autorización judicial, registraron su domicilio. Allí recuperaron numerosos bienes: una bicicleta eléctrica, televisión, maletas, mochilas, equipos de esquí, botas, cascos, instrumentos musicales, herramientas, patinetes, ordenadores portátiles, bebidas alcohólicas variadas, aceite, un telescopio y una cafetera, entre otros muchos artículos.\n\nLa policía prosigue la investigación porque algunos de los objetos hallados podrían vincularse con robos denunciados en otros barrios. El total de trasteros afectados podría ascender a 75. Las autoridades contactarán con todos los denunciantes para que recojan sus pertenencias de forma organizada en las oficinas policiales.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/detenido-joven-31-anos-acusado-robar-44-trasteros-pamplona-846982-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/policia-municipal-de-pamplona-detiene-una-persona-e-investiga-otras-dos-por"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "2d2f5268712e",
+   "pub": "2026-12-23T15:05Z",
+   "titulo": "Olentzero llega este jueves a Pamplona con parada en Plaza Consistorial",
+   "texto": "El carbonero visitará Pamplona este jueves 24 de diciembre a las 19:30 horas en la Plaza Consistorial, donde será recibido por el alcalde y miembros de la Corporación Municipal. En ese encuentro le entregarán el pañuelo de cuadros azules tradicional, bordado con la inscripción «Iruñeko Udala / Ayuntamiento de Pamplona Olentzero 2026». El coro Muthiko Alaiak acompañará al personaje durante todo su recorrido y proporcionará música en directo para el acto, que contará también con la banda municipal La Pamplonesa tocando desde las 19 horas.\n\nEl desfile comenzará a las 18 horas en la calle Iturralde y Suit, partiendo desde la Escuela de Arte y Superior de Diseño de Pamplona. El recorrido pasará por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, avenida de Carlos III, Plaza del Castillo, Chapitela, Mercaderes, Estafeta y Amaya, finalizando en el punto de partida. En esta ocasión, ni las carrozas ni los animales de la comitiva accederán a la plaza principal.\n\nEl Ayuntamiento mantendrá abierto el zaguán de la Casa Consistorial durante la tarde para que los ciudadanos puedan visitar el belén. También será la última ocasión para dejar al carbonero las misivas con peticiones personales. La parada en la Plaza Consistorial constituye un momento central en la celebración navideña pamplonesa, que marca el inicio oficial de las festividades.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/olentzero-llega-jueves-pamplona-recorrido-horario-desfile-846980-16.html"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/olentzero-acompanado-por-el-coro-muthiko-alaiak-llegara-este-jueves-las-1930"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "39a23d91efe8",
    "pub": "2026-12-23T15:04Z",
    "titulo": "Berriozar reabre la avenida Gipuzkoa tras revisar una maleta abandonada",
@@ -284,7 +322,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 12 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 19 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 7 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 12 °C, 0 % de probabilidad de lluvia y viento de hasta 1 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 20 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 7 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 12 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
@@ -2417,45 +2455,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "7bcc188d56d7",
-   "pub": "2026-12-08T21:05Z",
-   "titulo": "Dos jóvenes trasladados al hospital tras un accidente en Aranguren",
-   "texto": "Dos personas jóvenes resultaron con lesiones leves después de que su vehículo se saliera de la carretera NA-2310 en Aranguren. El suceso ocurrió alrededor de las 20:05 horas a la altura del kilómetro 11,5 de esta vía. Ambos fueron atendidos en el lugar y posteriormente trasladados al Hospital Universitario de Navarra para completar su evaluación médica.\n\nSegún informó la Policía Foral, una ambulancia de soporte vital avanzado se desplazó hasta la zona del incidente para prestar asistencia. Tras realizar las primeras valoraciones, se procedió a su evacuación hacia el centro hospitalario pamplonés.",
-   "pueblo": "Aranguren",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-aranguren/dos-jovenes-de-18-y-19-anos-trasladados-al-hun-con-heridas-leves-tras-una-salida-de-via-en-aranguren/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/08/herido-pronostico-reservado-salida-carcar-dos-jovenes-heridos-leves-accidente-aranguren-845185-15.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e94cc5ad16cf",
-   "pub": "2026-12-08T19:05Z",
-   "titulo": "Rescatado un senderista en helicóptero en Biescas",
-   "texto": "Un senderista fue evacuado este sábado desde la pista de Piedrafita de Jaca, en Biescas (Huesca), después de sufrir problemas de salud durante una actividad en montaña. Los servicios de emergencia de Aragón recibieron el aviso a las 13:30 horas y movilizaron inmediatamente el operativo de rescate.\n\nIntervino la Unidad Aérea de Huesca, que localizó al afectado en la zona y lo trasladó hasta su vehículo. También participaron el Grupo de Rescate e Intervención en Montaña (GREIM) de Panticosa y un médico del 061. La evacuación se completó sin complicaciones.\n\nEste tipo de intervenciones son frecuentes en las zonas de montaña del Pirineo, donde las condiciones pueden cambiar con rapidez y los senderistas pueden verse en dificultades. La respuesta rápida de los equipos de emergencia resultó clave para resolver la situación.",
-   "pueblo": "Biescas (Huesca)",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/rescatado-en-helicoptero-un-senderista-de-pamplona-en-biescas/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/08/rescatado-senderista-pamplona-pista-biescas-845158-16.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-23T13:05Z"
+ "t": "2026-12-23T15:05Z"
 }
