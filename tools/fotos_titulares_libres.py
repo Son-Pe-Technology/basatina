@@ -52,6 +52,7 @@ BUSCA = {
  "pamplona": ["Plaza del Castillo Pamplona", "Ayuntamiento de Pamplona", "Ciudadela de Pamplona"],
  "pueblo": ["pueblo Navarra", "Baztan pueblo", "Ochagavía", "Valle de Roncal pueblo"],
 }
+FIJOS = ("olentzero",)
 QUITAR = {   # fotos de Commons que no queremos (revisadas a mano el 26 nov. 2026: gente en primer plano, religión, fuera de Navarra, no pegan…)
  'File:(CHN-Hubei) Showcar Luxeed R7 No-plate rear 2024-12-04.jpg',
  'File:1908-10-17, Blanco y Negro, Concierto por la tarde en uno de los paseos de la Exposición, Coyne.jpg',
@@ -147,10 +148,11 @@ def main():
     jf = os.path.join(WEB, "titulares-fotos.json")
     D = json.load(open(jf, encoding="utf-8"))
     cred = D.get("creditos", {})
-    libres, info, usados = {}, [], set()
+    # 23 dic. 2026: temas con la foto elegida a mano: no se borran ni se buscan otra vez
+    libres, info, usados = {k: D["libres"][k] for k in FIJOS if D.get("libres", {}).get(k)}, [], set()
     # se borran las libres viejas: se vuelven a sacar todas (así QUITAR funciona)
     for f in os.listdir(WEB):
-        if re.match(r"tit-.+-c[0-9a-f]{10}\.webp$", f):
+        if re.match(r"tit-.+-c[0-9a-f]{10}\.webp$", f) and f not in sum(libres.values(), []):
             os.remove(os.path.join(WEB, f)); cred.pop(f, None)
     for tema, qs in BUSCA.items():
         L = []

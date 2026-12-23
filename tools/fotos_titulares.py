@@ -20,13 +20,14 @@ from PIL import Image, ImageOps
 # tema → palabras (en minúscula; la app quita tildes y signos; trozos de palabra valen: «inunda» cubre inundación…;
 # con espacios alrededor, palabra entera: « gol » no coge «golpe»). El orden importa: gana el primer tema que encaje.
 TEMAS = {
+ "olentzero": ["olentzero"],   # 23 dic. 2026: va el primero; antes salían gigantes de San Fermín
  "osasuna": ["osasuna", "el sadar", "rojillo", "budimir", "lisci"],
  "pelota": ["pelota", "pelotari", "frontón", "fronton", "mano parejas", "manomanista", "remonte"],
  "balonmano-baloncesto": ["balonmano", "baloncesto", "helvetia anaitasuna", "basket", " acb "],
  "ciclismo-carreras": ["ciclis", "ciclista", "vuelta a", "carrera popular", "maraton", "maratón", "san silvestre", "trail", "duatlon", "triatlon"],
  "deporte": ["futbol", "fútbol", " liga", "copa", "partido", " gol", "deport", "atleta", "campeon", "torneo", "tenis", "padel", "pádel", "pamplona-iruña", "ardoi", "mutilvera"],
  "sanfermines": ["sanfermin", "san fermin", "sanfermín", "san fermín", "encierro", "chupinazo", "pobre de mi", "pañuelico"],
- "fiestas-pueblo": ["fiestas", "fiesta", "gigantes", "comparsa", "verbena", "romeria", "romería", "carnaval", "olentzero", "cabalgata"],
+ "fiestas-pueblo": ["fiestas", "fiesta", "gigantes", "comparsa", "verbena", "romeria", "romería", "carnaval", "cabalgata"],
  "concierto": ["concierto", "festival", "musica", "música", "orquesta", "banda", "coro", "cantante", " gira ", "navarra arena", "gira"],
  "teatro": ["teatro", "baluarte", "gayarre", "obra de", "danza", "espectaculo", "espectáculo", "zarzuela", "cine"],
  "museo": ["museo", "exposicion", "exposición", "muestra", "patrimonio", " arte ", "pintur"],
