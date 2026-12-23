@@ -95,8 +95,14 @@ def main():
     # los que Sonia va pasando de la app RÁPIDA (Gobierno de Navarra), con su posición exacta: tools/desa_rapida.json
     # Si IDENA u OpenStreetMap tienen el mismo (a menos de 40 m), manda el de RÁPIDA, que trae horario y dónde está
     RAP = json.load(open("tools/desa_rapida.json", encoding="utf-8"))
-    for x in [x for x in L if any(km(r["pt"], x["pt"]) < 0.04 for r in RAP)]:
-        INFO.append("Sustituido por RÁPIDA: %s (%s)" % (x.get("n"), x.get("d") or x.get("w") or "")); L.remove(x)
+    # y conserva del otro lo que a RÁPIDA le falte (acceso, indicaciones y el horario, si el nuestro está sin confirmar)
+    for x in list(L):
+        r = min(RAP, key=lambda r: km(r["pt"], x["pt"]))
+        if km(r["pt"], x["pt"]) >= 0.04: continue
+        if x.get("h") and "24 horas" != r.get("h"): r["h"] = x["h"]
+        for k in ("w", "ac", "tp"):
+            if x.get(k) and not r.get(k): r[k] = x[k]
+        INFO.append("Unido a RÁPIDA: %s ← %s (%s)" % (r["n"], x.get("n"), x.get("h") or x.get("ac") or "")); L.remove(x)
     n0 = len(L)
     for r in RAP:
         L.append({"dentro": r.get("h") != "24 horas", **r, "f": "RAPIDA"})   # abierto 24 h y sin más datos: no se sabe si está dentro
