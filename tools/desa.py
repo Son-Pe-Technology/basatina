@@ -75,22 +75,16 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
-def calles():   # TEMPORAL: callejero para situar los de las capturas de RÁPIDA
+def calles():   # TEMPORAL
     import gzip
-    C = {"lesaka": (43.248, -1.704), "bera": (43.281, -1.683), "uharte": (42.919, -1.975), "arbizu": (42.916, -2.038), "alsasua": (42.896, -2.165), "alsasua2": (42.912, -2.155), "olazti": (42.877, -2.196), "arraitz": (43.010, -1.640), "larraintzar": (42.997, -1.655), "villava": (42.834, -1.609), "huarte": (42.830, -1.590), "itaroa": (42.836, -1.572), "eguesO": (42.822, -1.572), "egues": (42.832, -1.550), "gongora": (42.778, -1.545), "labiano": (42.768, -1.528), "gongora2": (42.795, -1.560)}
-    R = {}
-    for n, (y, x) in C.items():
-        c = "%.4f,%.4f,%.4f,%.4f" % (y - .015, x - .020, y + .015, x + .020)
-        e = '[!"nada"]' if n in ("bera", "arraitz", "larraintzar", "lesaka", "olazti") else '["name"]'
-        q = '[out:json][timeout:90];(way["highway"](%s);way["waterway"](%s);nwr["name"]["leisure"](%s);nwr["name"]["amenity"](%s);way["building"]%s(%s);nwr["name"]["shop"](%s);way["landuse"~"landfill|industrial"](%s););out tags center geom(%s);' % (c, c, c, c, e, c, c, c, c)
-        for s in SERVIDORES:
-            b = get(s, urllib.parse.urlencode({"data": q}).encode(), 100)
-            try: E = json.loads(b)["elements"]
-            except Exception: continue
-            R[n] = [[{k: v for k, v in e.get("tags", {}).items() if k in ("name", "highway", "waterway", "leisure", "amenity", "building", "shop", "landuse")}, [[round(g["lat"], 6), round(g["lon"], 6)] for g in e.get("geometry", []) if g] or [[(e.get("center") or e).get("lat"), (e.get("center") or e).get("lon")]]] for e in E]
-            break
-        print(n, len(R.get(n, [])), flush=True)
-    gzip.open("tools/desa_calles.gz", "wt").write(json.dumps(R, ensure_ascii=False, separators=(",", ":")))
+    c = "42.9880,-1.6950,43.0020,-1.6680"
+    q = '[out:json][timeout:90];(way["highway"](%s);way["building"](%s);nwr["name"]["leisure"](%s);nwr["name"]["amenity"](%s););out tags center geom;' % (c, c, c, c)
+    for s in SERVIDORES:
+        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 100)
+        try: E = json.loads(b)["elements"]
+        except Exception: continue
+        R = {"lar": [[e.get("tags", {}), [[round(g["lat"], 6), round(g["lon"], 6)] for g in e.get("geometry", []) if g] or [[(e.get("center") or e).get("lat"), (e.get("center") or e).get("lon")]]] for e in E]}
+        gzip.open("tools/desa_calles.gz", "wt").write(json.dumps(R, ensure_ascii=False)); return
 
 
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
