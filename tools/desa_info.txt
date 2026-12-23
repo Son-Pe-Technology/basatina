@@ -1,6 +1,6 @@
-Generado 2026-12-23 · 389 puntos DESA
+Generado 2026-12-23 · 384 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
-OSM (https://overpass-api.de/api/interpreter): 83
+OSM (https://overpass.private.coffee/api/interpreter): 74
 Unido a RÁPIDA: Ayuntamiento de Leitza ← Informazio gunea (24 horas - 24 ordu)
 Unido a RÁPIDA: Centro de Salud de Leitza ← Osasun etxea (24 horas - 24 ordu)
 Unido a RÁPIDA: Cruz Roja Navarra ← Desfibrilador ()
@@ -23,8 +23,5 @@ Unido a RÁPIDA: IES Benjamín de Tudela ← Desfibrilador ()
 Unido a RÁPIDA: Colegio Oficial de Enfermería de Navarra ← Desfibrilador (24 horas)
 Unido a RÁPIDA: Mutua Fraternidad Muprespa ← Desfibrilador ()
 Unido a RÁPIDA: Frontón municipal de Mezkiritz ← Desfibrilador (Acceso libre)
-Unido a RÁPIDA: Club de jubilados de Arguedas ← Desfibrilador (Acceso libre)
-Unido a RÁPIDA: Casa de las asociaciones ← Desfibrilador (Acceso libre)
-Unido a RÁPIDA: Bar-Sociedad de Metauten ← Desfibrilador ()
-De la app RÁPIDA: 296
+De la app RÁPIDA: 297
 Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 16
