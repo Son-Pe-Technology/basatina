@@ -14,7 +14,7 @@ concurrency: agenda-cultural
 jobs:
   agenda:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/agenda_cultural.py
@@ -25,7 +25,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add agenda/cultura.json agenda/ia_cats.json noticias/ia_gasto.json
-          git commit -m "Agenda cultural actualizada (Cultura Navarra y Ayuntamiento de Pamplona)" || exit 0
+          git commit -m "Agenda cultural actualizada (Pamplona, Red de Teatros y Cultura Navarra)" || exit 0
           for i in 1 2 3 4 5 6; do
             git pull --rebase -X theirs || true
             git push && break
