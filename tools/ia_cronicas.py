@@ -47,7 +47,11 @@ TIPOS = {"agua": "Balance del agua en Navarra (sale los lunes, miércoles y vier
                  "(llenado_ahora_pct), y el total; 3) los ríos: lo que subió cada uno en metros y, si viene, cuánto creció su caudal en "
                  "porcentaje (caudal_subida_pct), y cómo va ahora (campo tendencia: si «sigue subiendo», no hables de máximo ni de pico). Nombra el río por el sitio de la estación: «Salazar en Aspurz» es el Salazar, aunque venga en el grupo del Irati. Di desde cuándo se miden embalses y ríos "
                  "(embalses_y_rios_medidos_desde), porque puede no ser el mismo día que la lluvia. No confundas cambio_pct (cuánta agua ha "
-                 "ganado) con el llenado. Si viene el campo «borrasca», nómbrala. Aquí el texto puede tener hasta 9 párrafos cortos.",
+                 "ganado) con el llenado. Si viene el campo «borrasca», nómbrala. Aquí el texto puede tener hasta 8 párrafos cortos. "
+                 "FORMA (Pedro, 23 dic. 2026: que no sea un ladrillo de cifras): primero, una entradilla de una o dos frases con lo más importante. Después, un párrafo por tema, "
+                 "que empieza con su nombre y un punto: «Lluvia.», «Viento.», «Nieve.», «Temperaturas.», «Pantanos.», «Ríos.». Máximo 2.300 caracteres en total. De la lluvia, los sitios con más agua, "
+                 "Pamplona y dónde llovió menos; no recites todas las comarcas. De cada río, solo cuánto subió y dónde; los que ya bajan, juntos en una frase; los que siguen subiendo, aparte y con su nivel. "
+                 "Nada de «castigadas», «espectacular», «notable» ni «llena los embalses». El cambio en embalses y ríos es desde embalses_y_rios_medidos_desde: dilo.",
          "borrasca": "Crónica de la crecida de los ríos tras la borrasca (lo que subió cada río, la lluvia del radar y lo que ganaron los embalses).",
          "embalses": "Cómo están los embalses de Navarra esta semana y cuánto han subido o bajado en 7 días."}
 
@@ -136,6 +140,8 @@ def prepara(d, hoy=None):
     except Exception as e:
         print("  sin dato de nieve:", e)
     for r in d.get("rios") or []:
+        L = r["estaciones"]                                 # la que más subió de cada río, y las que siguen subiendo
+        r["estaciones"] = [e for i, e in enumerate(L) if i == 0 or e.get("tendencia") == "sigue subiendo"]
         for e in r["estaciones"]:
             e.pop("caudal_ahora_m3s", None)                 # la IA lo mezclaba con el porcentaje del máximo (23 dic. 2026)
             if e.get("tendencia") == "sigue subiendo" and e.get("nivel_maximo_m", 0) - e.get("nivel_ahora_m", 0) > 0.25 * e.get("subida_m", 0):
@@ -165,7 +171,7 @@ def fuera_de_sitio(texto, d):
     E = [(re.escape(e["embalse"]), e) for e in d.get("embalses") or []]
     E += [("|".join(re.escape(p) for p in re.split(r"[(),]| y ", z["comarca"]) if len(p.strip()) > 3), z)
           for z in (d.get("lluvia_por_comarcas_radar") or {}).get("comarcas") or []]
-    E += [(re.escape(r["rio"]) + "|" + "|".join(re.escape(e["sitio"]) for e in r["estaciones"]), r) for r in d.get("rios") or []]
+    E += [(re.escape(r["rio"]) + "|" + "|".join(re.escape(e["sitio"]) + "|" + re.escape(re.split(r" en | ", e["sitio"], maxsplit=1)[-1]) for e in r["estaciones"]), r) for r in d.get("rios") or []]
     M = d.get("medidas_estaciones") or {}
     E += [("|".join([re.escape(p.strip()) for p in re.split(r"[(),]| y ", z["comarca"]) if len(p.strip()) > 3] + [re.escape(e["estacion"]) for e in z["estaciones"]]), z)
           for z in M.get("lluvia_por_comarcas") or []]
