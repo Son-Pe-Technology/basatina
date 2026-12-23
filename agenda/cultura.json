@@ -3539,11 +3539,12 @@
    "f": "2027-01-31",
    "ff": "",
    "h": "18:30",
-   "lugar": "",
+   "lugar": "Casa de Cultura del Valle de Aranguren (Mutilva)",
    "pueblo": "Aranguren",
    "url": "https://redteatrosnavarra.com/eu/agenda/la-brubuja-disl%C3%A9xica-9835",
-   "desc": "Función en euskera",
+   "desc": "Función en euskera · 4 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "4 €",
    "pq": 2
   },
   {
@@ -3553,11 +3554,12 @@
    "f": "2027-01-31",
    "ff": "",
    "h": "19:00",
-   "lugar": "",
+   "lugar": "Salón de Actos del CP Francisco Arbeloa e IESO Reyno en Azagra",
    "pueblo": "Azagra",
    "url": "https://redteatrosnavarra.com/es/agenda/la-peon%C3%A1-9842",
-   "desc": "Función en castellano",
+   "desc": "Función en castellano · 7 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "7 €",
    "pq": 0
   },
   {
@@ -3567,11 +3569,12 @@
    "f": "2027-01-31",
    "ff": "",
    "h": "19:30",
-   "lugar": "",
+   "lugar": "Casa de Cultura de Villava",
    "pueblo": "Villava",
    "url": "https://redteatrosnavarra.com/es/agenda/trajea-el-traje-9687",
-   "desc": "Función en euskera",
+   "desc": "Función en euskera · 6 € (en taquilla, 7 €)",
    "src": "Red de Teatros de Navarra",
+   "precio": "6 € (en taquilla, 7 €)",
    "pq": 0
   },
   {
@@ -3581,11 +3584,12 @@
    "f": "2027-02-05",
    "ff": "",
    "h": "20:00",
-   "lugar": "",
+   "lugar": "Casa de Cultura del Valle de Aranguren (Mutilva)",
    "pueblo": "Aranguren",
    "url": "https://redteatrosnavarra.com/es/agenda/iru%C3%B1a-20-9836",
-   "desc": "Función en castellano",
+   "desc": "Función en castellano · 7 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "7 €",
    "pq": 0
   },
   {
@@ -3595,11 +3599,12 @@
    "f": "2027-02-05",
    "ff": "",
    "h": "20:00",
-   "lugar": "",
+   "lugar": "Casa de Cultura de Zizur Mayor",
    "pueblo": "Zizur Mayor",
    "url": "https://redteatrosnavarra.com/es/agenda/tuyo-cid-9802",
-   "desc": "Función en castellano",
+   "desc": "Función en castellano · 8 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "8 €",
    "pq": 0
   },
   {
@@ -3609,11 +3614,12 @@
    "f": "2027-02-05",
    "ff": "",
    "h": "20:30",
-   "lugar": "",
+   "lugar": "Centro Cultural de Noáin",
    "pueblo": "Noáin",
    "url": "https://redteatrosnavarra.com/es/agenda/cantando-bajo-las-balas-9780",
-   "desc": "Función en castellano",
+   "desc": "Función en castellano · 9 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "9 €",
    "pq": 0
   },
   {
@@ -3623,13 +3629,14 @@
    "f": "2027-02-06",
    "ff": "",
    "h": "17:00",
-   "lugar": "",
+   "lugar": "Casa de Cultura del Valle de Aranguren (Mutilva)",
    "pueblo": "Aranguren",
    "url": "https://redteatrosnavarra.com/es/agenda/el-laberinto-del-tiempo-9837",
-   "desc": "Función en castellano",
+   "desc": "Función en castellano · 4 €",
    "src": "Red de Teatros de Navarra",
+   "precio": "4 €",
    "pq": 0
   }
  ],
- "act": "2026-12-23 05:13"
+ "act": "2026-12-23 12:39"
 }
