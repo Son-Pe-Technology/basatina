@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "e3a87fb730c2",
+   "pub": "2026-12-23T14:57Z",
+   "titulo": "Policía Comunitaria de Pamplona se trasladará a nuevas instalaciones en 2027",
+   "texto": "El grupo de Policía Comunitaria de Pamplona tendrá un nuevo espacio de trabajo. La licitación de las obras para acondicionar un local municipal disponible en el edificio situado en la calle Monasterio de Irache, donde actualmente funciona esta unidad policial, ha sido aprobada por la Junta de Gobierno Local. El traslado responde a la necesidad de ampliar las dependencias desde las que desarrollan su actividad.\n\nLas reformas tendrán un presupuesto de 159.610,14 euros y se ejecutarán en de plazo 90 días naturales a partir de marzo del próximo año. El espacio a rehabilitar ocupa 81,67 metros cuadrados, se orienta hacia la calle Doctor López-Sanz y presenta una altura libre de 5,25 metros hasta el falso techo, además de grandes ventanas que van del suelo al techo. Actualmente se encuentra vacío, sin divisiones internas.\n\nLas obras incluirán el vaciado completo, aislamiento perimetral con lana de roca, creación de nuevas divisiones mediante mamparas de madera y vidrio, renovación del pavimento y del falso techo, e instalación de sistemas de ventilación y climatización. También se modernizarán las instalaciones eléctricas y de iluminación, y se dotará del mobiliario requerido para el funcionamiento diario de la oficina.\n\nLa adjudicación del contrato se realizará considerando varios criterios: la propuesta técnica ponderará el 50% de la puntuación total, la oferta económica el 35%, mientras que el criterio social y los aspectos medioambientales sumarán cada uno el 10% y el 5% respectivamente. Se valorará que las empresas licitadoras se comprometan a contratar la limpieza final con entidades de economía social, empresas de inserción o centros especiales de empleo. Las candidatas deberán presentar sus ofertas según lo establecido en el Portal de Contratación de Navarra.\n\nEl traslado forma parte de la remodelación interna del Área de Seguridad y Convivencia Ciudadana del Ayuntamiento. Las oficinas actuales de Policía Comunitaria se encuentran en el local anexo, que fue acondicionado en 2018 según un proyecto de esa fecha.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-policia-comunitaria-de-pamplona-ampliara-su-espacio-con-un-nuevo-local-en-monasterio-de-irache/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/la-oficina-del-grupo-de-policia-comunitaria-se-trasladara-el-proximo-ano-un"
+    }
+   ]
+  },
+  {
    "id": "tiempo-2026-12-23",
    "pub": "2026-12-23T13:06Z",
    "titulo": "El tiempo esta tarde y noche: nublado y fresco en toda Navarra",
@@ -2439,33 +2457,6 @@
      "u": "https://www.pamplona.es/actualidad/noticias/el-parque-de-las-pioneras-recuperara-el-arbolado-de-su-pradera-este-con-la"
     }
    ]
-  },
-  {
-   "id": "dc70ee625bdd",
-   "pub": "2026-12-07T19:02Z",
-   "titulo": "Pamplona ordena retirar lonas con mensajes discriminatorios hacia personas mayores",
-   "texto": "El Ayuntamiento de Pamplona ha requerido a la constructora VDR que quite o cubra de inmediato las lonas colocadas en el vallado de las obras junto a la Casa de Misericordia, que contienen frases consideradas discriminatorias hacia las personas mayores. La actuación municipal responde a una recomendación del Defensor del Pueblo, que tras recibir una consulta del Consistorio en octubre advirtió del carácter ofensivo de algunos de los textos estampados en esas láminas.\n\nAunque el Ayuntamiento asume que la empresa no pretendía menospreciar a ningún grupo, coincide con el Defensor en que las expresiones vierten mensajes discriminatorios. Un informe técnico municipal incorpora también la recomendación del Defensor y se ampara en la Ordenanza de Conductas Cívicas y Protección de Espacios Públicos para exigir la eliminación de esos elementos gráficos.\n\nLas lonas fueron instaladas en junio de este año. Incluían unas aberturas que funcionaban como \"ventanas\" y llevaban frases jocosas referidas a la edad, la memoria y la supuesta participación de las personas mayores en las tareas de la obra. Cuando el Ayuntamiento recibió en octubre el escrito del Defensor pidiendo información sobre los contenidos, remitió la consulta al área de Igualdad, responsable de políticas para ese colectivo, que confirmó el tono ofensivo de varios mensajes.\n\nEl requerimiento municipal busca cumplir con lo solicitado por el Defensor del Pueblo: impedir que mensajes discriminatorios u ofensivos se coloquen o propaguen en espacios públicos, o proceder a su retirada si ya están presentes.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/ayuntamiento-insta-retirar-u-ocultar-elementos-graficos-discriminatorios-personas-mayores-vallado-obras-casa-misericordia-845039-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-exige-retirar-u-ocultar-las-dos-lonas-ofensivas-haciamayores-en-las-obras-junto-a-la-casa-de-misericordia/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-insta-retirar-elementos-graficos-discriminatorios-personas-mayores-vallado-20261207121254.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-insta-retirar-u-ocultar-los-elementos-graficos-discriminatorios"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-23T13:05Z"
