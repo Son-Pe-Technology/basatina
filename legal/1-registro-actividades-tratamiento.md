@@ -70,9 +70,9 @@
 | Finalidad | Recibir sugerencias, errores y peticiones (incluidas las de derechos y las de contenido ilegal). |
 | Base jurídica | Consentimiento. |
 | Eventos para la Agenda (23 dic. 2026) | Qué es, pueblo, lugar, día, hora, enlace y detalles. Además del correo, se guardan en Firestore (`eventos_gente`) hasta publicarlos o descartarlos, sin quién los envió. `limites_ev` guarda la hora del último envío de cada cuenta (antiabuso). |
-| Datos | Tipo de mensaje y texto libre. Anónimo, salvo que la persona escriba algo que la identifique. |
+| Datos | Tipo de mensaje y texto libre. Sin nombre, correo ni cuenta, salvo que la persona escriba algo que la identifique. Web3Forms añade la dirección IP al correo y guarda IP, navegador y hora. |
 | Destinatarios | Encargado: Web3Forms → buzón participa@basatina.es (OVH, Zimbra, UE). |
-| Plazos | Se borran una vez atendidos (como máximo, 6 meses). |
+| Plazos | Correos: se borran una vez atendidos (como máximo, 6 meses). Copia de Web3Forms: 3 años si no se acorta en su panel (se puede bajar hasta 7 días; pendiente). |
 
 ## Tratamiento 3 bis · Refranes de tu pueblo (desde el 15 nov. 2026)
 
@@ -80,9 +80,9 @@
 |---|---|
 | Finalidad | Recibir refranes y dichos para publicarlos en la app. |
 | Base jurídica | Consentimiento (casillas de 14 años o más y sin datos personales). |
-| Datos | Refrán, significado (opcional) y pueblo. Anónimo: no se pide nombre ni correo. |
-| Destinatarios | Encargado: Web3Forms → participa@basatina.es. Si se publica, sale sin ningún dato de quien lo envió (`participa/refranes.json`). |
-| Plazos | Los correos se borran una vez revisados. El refrán publicado, mientras siga en la app. |
+| Datos | Refrán, significado (opcional) y pueblo. No se pide nombre ni correo. `limites_rf` guarda la hora del último envío de cada cuenta (antiabuso). |
+| Destinatarios | Encargado: Google (Cloud Firestore, Madrid), desde el 25 nov. 2026; antes, Web3Forms → participa@basatina.es. Si se publica, sale sin ningún dato de quien lo envió (copia antigua: `participa/refranes.json`). |
+| Plazos | Los no publicados se borran al revisarlos. El refrán publicado, mientras siga en la app. |
 
 ## Tratamiento 5 · GPS, rutas y buscador de direcciones (desde el 28 nov. 2026)
 
