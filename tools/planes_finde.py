@@ -34,10 +34,10 @@ def limpia(t):
     return re.sub(r'"([^"]+)"', r"«\1»", t).strip()
 def sitio(e):
     s = re.sub(r"\s+-\s+(Palacio de Congresos.*|Antigua Estación.*)$", "", e.get("lugar") or "")
-    if not s: return ""
+    if not s: return " en " + e["pueblo"] if e.get("pueblo") else ""
     art = "" if re.match(r"(Baluarte|Civivox|Zentral|Imagine|Golem)", s) else "la " if re.match(r"(Sala|Casa|Biblioteca|Iglesia|Plaza|Galer[ií]a|Ciudadela)", s) else "el " if re.match(r"(Teatro|Auditorio|Centro|Palacio|Museo|Parque|Navarra Arena)", s) else ""
     p = e.get("pueblo") or ""
-    return " en " + art + s + (" (%s)" % p if p and p != "Pamplona" and p not in s else "")
+    return " en " + art + s + (" (%s)" % p if p and p != "Pamplona" and p not in s else "")   # el pueblo, si la sala no lo dice
 
 def tiempo(dias, pt=(42.8125, -1.6458)):
     u = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&hourly=temperature_2m,precipitation_probability,wind_speed_10m"
@@ -115,9 +115,14 @@ def hacer(hoy):
         L = [e for e in L if not SOSO.match(e["t"])]
         # primero lo que tiene hora y sitio; como mucho cuatro por día, sin repetir más de dos del mismo tipo
         L.sort(key=lambda e: (not (e.get("h") and e.get("lugar")), not e.get("h"), e.get("h") or "99"))
-        C, S = Counter(), []
-        for e in L:
-            if len(S) < 4 and C[e["cat"]] < 2: S.append(e); C[e["cat"]] += 1
+        # 23 dic. 2026: repartido entre Pamplona (hasta 3) y los pueblos (hasta 4, uno por pueblo), con la Red de Teatros
+        C, S, vistos = Counter(), [], set()
+        pam = [e for e in L if (e.get("pueblo") or "Pamplona").startswith("Pamplona")]
+        for e in pam:
+            if sum(C.values()) < 3 and C[e["cat"]] < 2: S.append(e); C[e["cat"]] += 1
+        fuera = [e for e in L if e not in pam]
+        for e in sorted(fuera, key=lambda e: Counter(x["cat"] for x in fuera)[e["cat"]]):   # primero los tipos con menos actos
+            if len(vistos) < 4 and e["pueblo"] not in vistos: S.append(e); vistos.add(e["pueblo"])
         S.sort(key=lambda e: e.get("h") or "99")
         if not S: continue
         hay += len(S); usados += S
@@ -125,6 +130,7 @@ def hacer(hoy):
         for e in S:
             t = limpia(e["t"]); t = "«%s»" % t if "«" not in t and (e["cat"] == "cine" or PEQUES.search(e["t"])) else t   # los artistas, sin comillas
             tipo = "para ir en familia" if PEQUES.search(e["t"]) else "humor" if re.search("humor", e.get("desc") or "", re.I) else TIPO[e["cat"]]
+            tipo += ", " + e["precio"].split(" (")[0].replace("Gratis", "gratis") if e.get("precio") else ""
             fr.append("%s, %s (%s)%s." % ("A las " + e["h"] if e.get("h") else "Con la hora por confirmar", t, tipo, sitio(e)))
         parr.append("%s %d. %s" % (nd, d.day, " ".join(fr)))
     fc = []
