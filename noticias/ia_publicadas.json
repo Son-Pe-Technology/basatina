@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "f6e51b6bb0aa",
+   "pub": "2026-12-23T05:00Z",
+   "titulo": "El Palacio de Navarra recibirá a los Carteros Reales el 3 de enero por el centenario de la Cabalgata",
+   "texto": "La Cabalgata de Reyes de Pamplona cumple cien años y lo celebrará con un evento especial en el Palacio de Navarra. La presidenta del Gobierno foral, María Chivite, ha invitado a los Carteros Reales y a la comitiva de los Reyes Magos a visitar los jardines del Palacio el próximo 3 de enero, entre las 11:30 y las 13:30 horas. Durante esa franja horaria, los voluntarios recopilarán las cartas y los deseos que la ciudadanía quiera entregarles. El acto finalizará con una actuación de abanderados procedentes de Italia.\n\nChivite ha anunciado esta iniciativa en Baluarte, durante la inauguración de una exposición que conmemora el centenario. La jefa del Ejecutivo ha destacado que pocos actos concitan tanto consenso social, y ha vinculado el éxito de la Cabalgata a su capacidad de reunir a la gente en torno a la ilusión. «La noche de Reyes es especial porque tiene luz propia», ha expresado.\n\nLa muestra exhibida en Baluarte recorre cien años de historia mediante fotografías, vestuario, juguetes, carrozas y otros elementos representativos de la tradición. Los visitantes encontrarán además espacios lúdicos para menores, decoración navideña y sorpresas. La exposición permanecerá abierta hasta el 4 de enero de 11:00 a 14:00 y de 17:00 a 20:00 horas.\n\nDurante las tardes de Navidad, la exposición cobrará mayor dinamismo con actuaciones musicales, propuestas culturales y representaciones teatrales. Chivite ha aprovechado el acto para reconocer el trabajo de quienes organizan la Cabalgata, los voluntarios implicados, los patrocinadores y las organizaciones que han permitido que esta tradición se mantenga viva a lo largo de un siglo, además de destacar el respaldo del Gobierno foral a esta tarea.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/cabalgata-reyes-pamplona-siglo-exposicion-baluarte-te-cuenta-846882-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-palacio-de-navarra-abrira-sus-jardines-a-los-carteros-reales-por-el-centenario-de-la-cabalgata/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "tiempo-2026-12-23",
    "pub": "2026-12-23T04:40Z",
    "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte, seco al sur",
@@ -2381,29 +2400,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "52347a13c9de",
-   "pub": "2026-12-06T16:57Z",
-   "titulo": "Un incendio en chimenea daña el tejado de una casa en Artariain",
-   "texto": "Un fuego originado en la chimenea de una vivienda de Artariain ha provocado daños importantes en la cubierta del inmueble esta mañana. Según informó la Guardia Civil, el aviso llegó poco después de las 09:30 horas, cuando el fuego se declaró al encender la chimenea de leña y se propagó hacia el tejado.\n\nSeis personas se encontraban dentro de la casa en el momento del incidente. Al ver el humo que salía por distintas partes de la cubierta, todas ellas evacuaron el edificio de forma segura sin sufrir heridas.\n\nBomberos intervino con tres autobombas, un vehículo todoterreno y ocho efectivos para controlar y extinguir el fuego. Una patrulla de la Guardia Civil también colaboró en las labores de emergencia. El fuego afectó principalmente a la cubierta, mientras que la planta baja quedó en buen estado.\n\nLa situación fue controlada sin que se registrasen daños personales. La Guardia Civil ha asumido la investigación para determinar las causas exactas del incendio.",
-   "pueblo": "Artariain",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/un-fuego-en-la-chimenea-dana-el-tejado-de-una-vivienda-de-artariain/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/06/incendio-causa-importantes-danos-vivienda-artariain-844949-24.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-incendio-chimenea-calcina-tejado-vivienda-artariain-20261206130448.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-22T19:53Z"
+ "t": "2026-12-23T05:00Z"
 }
