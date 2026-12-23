@@ -96,7 +96,7 @@ def main():
     n0 = len(L)
     for r in json.load(open("tools/desa_rapida.json", encoding="utf-8")):
         if any(km(r["pt"], x["pt"]) < 0.04 for x in L[:n0]): continue
-        L.append({**r, "dentro": True, "f": "RAPIDA"})
+        L.append({**r, "dentro": r.get("h") != "24 horas", "f": "RAPIDA"})   # abierto 24 h: no se sabe si está dentro
     INFO.append("De la app RÁPIDA: %d" % (len(L) - n0))
     n = len(L)
     for nom, d, la, lo, w in OFICIALES:

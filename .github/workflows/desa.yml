@@ -1,8 +1,8 @@
-# ❤️ Puntos DESA (tools/desa.py → web/desa.js). Cada lunes, cuando cambia tools/desa.py o a mano desde la pestaña Actions.
+# ❤️ Puntos DESA (tools/desa.py → web/desa.js). Cada lunes, cuando cambian tools/desa.py o tools/desa_rapida.json, o a mano desde la pestaña Actions.
 name: Puntos DESA
 on:
   push:
-    paths: ['tools/desa.py']
+    paths: ['tools/desa.py', 'tools/desa_rapida.json']
   schedule:
     - cron: '37 4 * * 1'
   workflow_dispatch:
