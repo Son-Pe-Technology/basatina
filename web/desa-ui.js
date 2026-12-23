@@ -3,6 +3,8 @@
    Pantalla `desa` (Día a día en Navarra): dónde hay un desfibrilador, con «Cerca de mí» y mapa, para usarlo si hace falta.
    Datos: web/desa.js (tools/desa.py, cada lunes): IDENA (foro de entidades locales) + OpenStreetMap. No hay un registro
    oficial público con todos los de Navarra: puede faltar alguno (se puede avisar por el buzón).
+   23 dic. 2026 (Sonia): primero el recuadro del 112, luego el mapa con el aviso de que puede no estar disponible, y después
+   los desfibriladores cerca. Al tocar un punto del mapa, su ficha sale justo debajo del mapa (deSel).
    ===================================================================== */
 (function(){
 const $=id=>document.getElementById(id);
@@ -13,16 +15,17 @@ svSec('desa',`<div class="card" style="border-left:4px solid #009640"><b style="
   <div class="note">Dónde hay un desfibrilador (DESA) cerca. Se puede usar sin formación: el aparato te dice en voz alta qué hacer y solo da descarga si hace falta.</div>
   <div class="row" style="margin-top:8px"><a class="btn pri" href="tel:112" style="background:#c62828;border-color:#c62828;flex:1;justify-content:center">📞 Llama al 112</a></div>
   <div class="note" style="margin-top:8px;line-height:1.55">Si alguien cae y no responde ni respira bien:<br><b>1.</b> Llama al 112 (pon el altavoz: te van guiando).<br><b>2.</b> Empieza el masaje en el centro del pecho, fuerte y rápido.<br><b>3.</b> Que otra persona traiga el DESA más cercano, lo encienda y siga sus instrucciones.</div></div>
+ <div class="card" style="padding:6px"><div style="position:relative"><canvas id="dec" height="360"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="decIn">＋</button><button class="btn mtb" id="decOut">－</button></div></div>
+  <div class="note" style="margin:4px 4px 0">Toca un punto rojo para ver el desfibrilador.</div><div id="deSel"></div>
+  <div style="margin:8px 4px 4px;padding:10px 12px;border-radius:12px;background:#fff4d6;border:1px solid #e0b040;color:#4a3500;line-height:1.5"><b>⚠️ Puede que ahora no esté disponible.</b> Muchos están dentro de edificios y solo se pueden coger cuando están abiertos. Comprueba el horario antes de ir.</div></div>
  <div class="card"><b>📍 Desfibriladores cerca</b><div class="row" style="margin-top:6px"><button class="btn pri" id="deCerca">📍 Cerca de mí</button></div>
   <input class="town" id="deQ" type="search" placeholder="🔎 Buscar por pueblo o sitio (p. ej. polideportivo)" style="width:100%;box-sizing:border-box;margin-top:8px">
   <div id="deMsg" class="note"></div><div id="deL" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
- <div class="card" style="padding:6px"><div style="position:relative"><canvas id="dec" height="360"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="decIn">＋</button><button class="btn mtb" id="decOut">－</button></div></div>
-  <div class="note" style="margin:4px 4px 0">Toca un punto rojo para ver el desfibrilador.</div></div>
- <div class="card"><b>⚠️ Antes de ir</b><div class="note" style="line-height:1.55">Muchos están dentro de polideportivos, colegios o tiendas y solo se pueden coger cuando están abiertos: mira el horario. Puede faltar alguno o haber cambiado de sitio.<br>¿Conoces uno que no sale? <a href="#" id="deAvisa">Avísanos por el buzón</a>.</div></div>
+ <div class="card"><b>✍️ ¿Falta alguno?</b><div class="note" style="line-height:1.55">Puede faltar alguno, haber cambiado de sitio o estar fuera de servicio.<br>¿Conoces uno que no sale o que no funciona? <a href="#" id="deAvisa">Avísanos por el buzón</a>.</div></div>
  <div class="note" style="margin:0 6px 12px">Datos: IDENA, Gobierno de Navarra (CC BY 4.0), © colaboradores de OpenStreetMap (ODbL), Ayuntamiento de Pamplona, BOE y app RÁPIDA (Gobierno de Navarra).</div>`);
 try{window.amNuevo('desa','Servicios','❤️ Puntos DESA','pueblo','i-hosp','r');}catch(e){}
 const L=()=>(window.DESA&&DESA.p)||[];
-function fila(p,d){const h=[p.h,p.ac,p.dentro?'Está dentro de un edificio':''].filter(Boolean).join(' · ');
+function fila(p,d){const h=[p.h||'Horario sin confirmar',p.ac,p.dentro?'Está dentro de un edificio':''].filter(Boolean).join(' · ');
   return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>❤️ ${E(p.n)}</b><div class="s">📍 ${E([p.d,p.m].filter(Boolean).join(', ')||'Navarra')}</div>${p.w?`<div class="s">👀 ${E(p.w)}</div>`:''}${h?`<div class="s">🕐 ${E(h)}</div>`:''}${p.tp?`<div class="s">${E(p.tp)}</div>`:''}
    <div class="row" style="margin-top:4px"><a class="btn" href="${svMapa(p.pt[0],p.pt[1])}" target="_blank" rel="noopener">🧭 Cómo llegar</a></div></div>${d!=null?`<span class="note">${d<1?Math.round(d*1000)+' m':fmtN(d,1)+' km'}</span>`:''}</div>`;}
 function pinta(){const el=$('deL');if(!el)return;
@@ -39,7 +42,7 @@ function mapa(){if(!$('dec'))return;
         x.beginPath();x.arc(px,py,SEL===p?9:Math.max(4,Math.min(7,3+M.z*.3)),0,7);x.fillStyle='#c62828';x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();}
       if(POS){const [px,py]=P(POS.la,POS.lo);x.beginPath();x.arc(px,py,7,0,7);x.fillStyle='#1e88e5';x.fill();x.strokeStyle='#fff';x.lineWidth=3;x.stroke();}},
     (px,py,M)=>{let best=null,bd=20;for(const p of L()){const [x,y]=M.P(p.pt[0],p.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=p;}}SEL=best;M.draw();
-      if(best)$('deL').innerHTML=fila(best,POS?km(POS.la,POS.lo,best.pt[0],best.pt[1]):null);});
+      $('deSel').innerHTML=best?fila(best,POS?km(POS.la,POS.lo,best.pt[0],best.pt[1]):null):'';});
     mapBtns('dec',MAP);setTimeout(()=>{MAP.draw();MAP.base&&MAP.base();},60);}
   if(POS)MAP.fit(POS.la-.015,POS.la+.015,POS.lo-.02,POS.lo+.02);
   MAP.draw();}
