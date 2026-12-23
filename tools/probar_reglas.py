@@ -81,6 +81,14 @@ def refran(uid, tok, id_, estado='pendiente'):
         {'update': {'name': nom('limites_rf', uid), 'fields': {}}, 'updateTransforms': [{'fieldPath': 'ultimo', 'setToServerValue': 'REQUEST_TIME'}]}], tok)
 
 
+def evento(uid, tok, id_, estado='pendiente', **mas):
+    c = dict(t='Prueba automática de reglas', p='Prueba', l='Plaza', f='2030-01-01', h='', u='', d='', estado=estado); c.update(mas)
+    return commit([
+        {'update': {'name': nom('eventos_gente', id_), 'fields': {k: S(x) for k, x in c.items()}},
+         'currentDocument': {'exists': False}, 'updateTransforms': [{'fieldPath': 'creado', 'setToServerValue': 'REQUEST_TIME'}]},
+        {'update': {'name': nom('limites_ev', uid), 'fields': {}}, 'updateTransforms': [{'fieldPath': 'ultimo', 'setToServerValue': 'REQUEST_TIME'}]}], tok)
+
+
 def main():
     sa = os.environ.get('FIREBASE_SA')
     if not sa: print('Falta el secreto FIREBASE_SA.'); sys.exit(1)
@@ -100,10 +108,11 @@ def main():
             commit([{'update': {'name': nom('usuarios', uid), 'fields': {'apodo': S(ap), 'apodoK': S(ap.lower()), 'normas': I(2)}},
                      'updateTransforms': [{'fieldPath': 'creado', 'setToServerValue': 'REQUEST_TIME'}, {'fieldPath': 'cambiado', 'setToServerValue': 'REQUEST_TIME'}]},
                     {'update': {'name': nom('apodos', ap.lower()), 'fields': {'uid': S(uid)}}}], adm)
-            docs += [nom('usuarios', uid), nom('apodos', ap.lower()), nom('espacio', uid), nom('limites', uid), nom('limites_rf', uid)]
+            docs += [nom('usuarios', uid), nom('apodos', ap.lower()), nom('espacio', uid), nom('limites', uid), nom('limites_rf', uid), nom('limites_ev', uid)]
         j = pide(IT + 'signUp?key=' + KEY, {'returnSecureToken': True})
         U['anon'] = {'uid': j['localId'], 'tok': j['idToken']}
-        docs += [nom('limites', j['localId']), nom('limites_rf', j['localId'])]
+        docs += [nom('limites', j['localId']), nom('limites_rf', j['localId']), nom('limites_ev', j['localId'])]
+        docs += [nom('eventos_gente', 'pruebaEv%d' % i + R) for i in range(1, 6)]
         try: est_previo = pide(f'{FS}/estadisticas/{manana}', tok=adm).get('fields')
         except urllib.error.HTTPError: est_previo = None
         # 4 dic. 2026: el contador nuevo es un documento por día (contador/AAAA-MM-DD): se guarda cómo estaba para dejarlo igual
@@ -178,6 +187,16 @@ def main():
         prueba(42, 'Sin entrar, borra las secciones ya contadas', 'denegado', lambda: commit([{'update': {'name': nom('contador', manana), 'fields': {'v': {'mapValue': {}}}}, 'updateMask': {'fieldPaths': ['v']}}], None))
         prueba(43, 'Sin entrar, manda un lote a un día de hace un mes', 'denegado', lambda: lote('2026-01-01', [(f'v.`{SK}`', 1)]))
         prueba(44, 'Sin entrar, lee el contador del día', 'denegado', lambda: pide(f"{FS}/contador/{manana}"))
+
+        # --- 🎭 eventos para la Agenda (23 dic. 2026) ---
+        EV = ['pruebaEv%d' % i + R for i in range(1, 6)]
+        prueba(45, 'Anónimo manda un evento', 'denegado', lambda: evento(N['uid'], N['tok'], EV[0]))
+        prueba(46, 'B manda un evento ya publicado', 'denegado', lambda: evento(B['uid'], B['tok'], EV[1], 'publicado'))
+        prueba(47, 'B manda un evento con un campo de más', 'denegado', lambda: evento(B['uid'], B['tok'], EV[2], quien='B'))
+        prueba(48, 'A manda un evento (queda pendiente)', 'permitido', lambda: evento(A['uid'], A['tok'], EV[3]))
+        prueba(49, 'A manda otro enseguida (límite de 1 min)', 'denegado', lambda: evento(A['uid'], A['tok'], EV[4]))
+        prueba(50, 'B lee el evento pendiente', 'denegado', lambda: pide(f"{FS}/eventos_gente/{EV[3]}", tok=B['tok']))
+        prueba(51, 'A borra el evento pendiente', 'denegado', lambda: commit([{'delete': nom('eventos_gente', EV[3])}], A['tok']))
     finally:
         # --- limpiar SIEMPRE ---
         try:
