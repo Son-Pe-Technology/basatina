@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          for f in tools/desa_info.txt web/desa.js tools/desa_calles.gz; do [ -f "$f" ] && git add "$f"; done
+          for f in tools/desa_info.txt web/desa.js; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Puntos DESA actualizados" || exit 0
           B="${GITHUB_REF_NAME}"
           git pull --rebase -X theirs origin "$B"
