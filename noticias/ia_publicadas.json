@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-23",
+   "pub": "2026-12-23T04:40Z",
+   "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte, seco al sur",
+   "texto": "Miércoles de cielo nublado en toda Navarra. La lluvia llegará principalmente por la mañana, concentrada en el norte: Sakana y Aralar recibirán unos 4.1 litros, Baztan y Bidasoa alrededor de 2.4 litros, y el Pirineo de Roncal y Salazar unos 2 litros. Pamplona y Cuenca verán apenas 1.2 litros. El centro y sur permanecerán prácticamente secos: el Prepirineo solo 0.1 litros, Tierra Estella 0.7 litros, y la Ribera apenas 0.2 litros.\n\nLas temperaturas serán bajas en altura y más suaves en el valle. En el Pirineo de Roncal y Salazar se esperan mínimas de 3 grados y máximas de 7 grados. Sakana y Aralar registrarán mínimas de 6 grados y máximas de 9 grados, mientras que Baztan y Bidasoa tendrá mínimas de 6 grados y máximas de 10 grados. Pamplona y Cuenca alcanzará máximas de 9 grados con mínimas de 5 grados.\n\nEl sur será más cálido: Ribera Alta tendrá máximas de 11 grados, y la Ribera de Tudela y Bardenas llegará a 12 grados. Zona Media tocará máximas de 10 grados.\n\nEl viento soplará con rachas máximas de 57 kilómetros por hora en el Pirineo de Roncal y Salazar, 54 kilómetros por hora en Sakana y Aralar, y también 54 kilómetros por hora en la Ribera de Tudela y Bardenas.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Gaurko eguraldia Nafarroan: lainotua eta euria iparraldean, lehorra hegoaldean",
+    "texto": "Asteazkena hodeitsu iritsi da Nafarroa osoan. Euria batez ere goizean helduko da, iparraldean pilatuta: Sakanan eta Aralarren 4.1 litro inguru bilduko dira, Baztanen eta Bidasoan 2.4 litro inguru, eta Erronkari eta Zaraitzuko Pirinioetan 2 litro inguru. Iruñean eta Iruñerrian 1.2 litro besterik ez dira izango. Erdialdea eta hegoaldea ia lehor egongo dira: Pirinioaurrean 0.1 litro bakarrik, Lizarraldean 0.7 litro eta Erriberan 0.2 litro baino ez.\n\nTenperaturak baxuak izango dira altuera handieneko guneetan eta samurragoak haranean. Erronkari eta Zaraitzuko Pirinioetan 3 graduko minimoak eta 7 graduko maximoak espero dira. Sakanan eta Aralarren 6 graduko minimoak eta 9 graduko maximoak izango dira, eta Baztanen eta Bidasoan 6 graduko minimoak eta 10 graduko maximoak. Iruñean eta Iruñerrian 9 graduko maximoak izango dira, 5 graduko minimoekin.\n\nHegoaldea epelagoa izango da: Erribera Garaian 11 graduko maximoak izango dira, eta Tuterako Erribera eta Bardeetan 12 graduraino iritsiko da. Erdialdean 10 graduko maximoak izango dira.\n\nBizkar-haizea ere ibiliko da: boladarik indartsuenak 57 kilometro orduko izango dira Erronkari eta Zaraitzuko Pirinioetan, 54 kilometro orduko Sakanan eta Aralarren, eta 54 kilometro orduko Tuterako Erribera eta Bardeetan ere.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "5b7f712c51"
+   }
+  },
+  {
    "id": "e4e89ffa9224",
    "pub": "2026-12-22T19:53Z",
    "titulo": "Navarra registra un 29% de borracheras, 12 puntos por encima de España",
@@ -145,36 +169,6 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/los-olentzeros-de-los-colegios-toman-las-calles-de-pamplona/"
     }
    ]
-  },
-  {
-   "id": "tiempo-2026-12-22",
-   "pub": "2026-12-22T13:06Z",
-   "titulo": "El tiempo esta tarde y noche: lluvia en el norte, nubosidad en la Ribera",
-   "texto": "Avisos amarillos de AEMET por lluvia en la Vertiente cantábrica de Navarra (hasta las 17:59) y en el Pirineo navarro (hasta las 23:59), además de aviso por nieve y hielo en el Pirineo navarro durante todo el día.\n\nEsta tarde lluvia abundante en el norte y la zona central. En el Pirineo (Roncal y Salazar) se esperan unos 12,6 litros con máximas de 4 grados, rachas de hasta 65 km/h y nieve de 0,6 centímetros. En Baztan y Bidasoa lluvia con máximas de 9 grados y unos 12,2 litros. En Sakana y Aralar se registrarán unos 16,6 litros con máximas de 7 grados y rachas de 73 km/h. La zona de Ultzama, Esteribar y Auritz será la más lluviosa con unos 17,7 litros y máximas de 5 grados. En Pamplona y Cuenca, llovizna con unos 7 litros y máximas de 7 grados. El Prepirineo tendrá lluvia débil con unos 6,7 litros. En cambio, la Ribera se mantendrá nublada con apenas precipitación: unos 1,6 litros en Tudela y Bardenas con máximas de 9 grados.\n\nDurante la noche, Sakana y Aralar seguirá con lluvia (unos 10,3 litros) y rachas de 73 km/h. Baztan y Bidasoa tendrá nubosidad con unos 4,7 litros. El Pirineo se nublará con unos 3,6 litros. Las temperaturas mínimas descenderán: de 2 grados en el Pirineo, 3 grados en el Prepirineo y Ultzama, 4 grados en Pamplona y la Zona Media, 5 grados en Baztan, Tierra Estella y Ribera Alta, y 7 grados en la Ribera. Pikatua bajará de 0 grados con mínima de -1 grado.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "clave": "tiempo-2026-12-22-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: euria iparraldean, hodeiak Erribera aldean",
-    "texto": "AEMETek ohar horiak eman ditu euriagatik Nafarroako isurialde kantauriarrean (17:59ra arte) eta Nafarroako Pirinioetan (23:59ra arte). Horrez gain, elur eta izotz oharra dago Nafarroako Pirinioetan egun osoan.\n\nArratsaldean euri ugari egingo du iparraldean eta erdialdean. Pirinioetan (Erronkari eta Zaraitzu) 12,6 litro inguru espero dira, 4 graduko tenperatura maximoekin, 65 km/h-ra arteko boladekin eta 0,6 zentimetroko elur-geruzarekin. Baztan eta Bidasoan euria egingo du, 9 graduko maximoekin eta 12,2 litro inguru. Sakana eta Aralarren 16,6 litro inguru bilduko dira, 7 graduko maximoekin eta 73 km/h-ko boladekin. Ultzama, Esteribar eta Auritz aldea izango da euriztatuena, 17,7 litro inguru eta 5 graduko maximoekin. Iruñean eta Iruñerrian zirimiria egingo du, 7 litro inguru eta 7 graduko maximoekin. Pirinioaurrean euri ahula egingo du, 6,7 litro inguru. Erribera, berriz, hodeitsu egongo da eta ia prezipitaziorik gabe: 1,6 litro inguru Tuteran eta Bardeetan, 9 graduko maximoekin.\n\nGauean Sakana eta Aralarren euria egiten jarraituko du (10,3 litro inguru) eta 73 km/h-ko boladak izango dira. Baztan eta Bidasoan hodeitsu egongo da, 4,7 litro inguru. Pirinioak hodeituko dira, 3,6 litro inguru. Gutxieneko tenperaturak jaitsi egingo dira: 2 gradu Pirinioetan, 3 gradu Pirinioaurrean eta Ultzaman, 4 gradu Iruñean eta Erdialdean, 5 gradu Baztanen, Lizarrerrian eta Erribera Garaian, eta 7 gradu Erriberan. Pikatuan 0 gradutik behera egingo du, -1 graduko minimoarekin.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "c1af13cf3d"
-   },
-   "corregida": "2026-12-22T17:30Z",
-   "rev": {
-    "t": "2026-12-22T17:30Z",
-    "q": "Sonia"
-   }
   },
   {
    "id": "50e3f32eba37",
