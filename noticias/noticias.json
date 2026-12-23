@@ -1,6 +1,27 @@
 {
-"t": "2026-12-23T09:20Z",
+"t": "2026-12-23T09:50Z",
 "items": [
+{
+"t": "La policía desmantela red de droga en La Rioja y Navarra con 25 arrestos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/golpe-antes-de-navidad-a-la-droga-en-la-rioja-y-navarra-25-detenidos/",
+"f": "Pamplona Actual",
+"d": "2026-12-23T09:47Z",
+"c": "Sucesos"
+},
+{
+"t": "Una operación contra el tráfico de drogas en Navarra y La Rioja se salda con 25 detenidos",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/operacion-trafico-drogas-navarra-rioja-salda-25-detenidos-846936-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T09:33Z",
+"c": "Sucesos"
+},
+{
+"t": "Desmantelado un laboratorio de drogas sintéticas que eran ofertadas a través de aplicaciones de mensajería instantánea",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/desmantelado-laboratorio-drogas-sinteticas-ofertadas-traves-aplicaciones-mensajeria-instantanea-846934-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T09:33Z",
+"c": "Navarra"
+},
 {
 "t": "Interceptado en Tudela conduciendo en sentido contrario, positivo en drogas y sin carnet válido en España",
 "u": "https://www.europapress.es/navarra/noticia-interceptado-tudela-conduciendo-sentido-contrario-positivo-drogas-carnet-valido-espana-20261223095932.html",
@@ -28,20 +49,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-23T06:42Z",
 "c": "Sucesos"
-},
-{
-"t": "El gorrión y la luna",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/23/gorrion-luna.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T06:18Z",
-"c": "Navarra"
-},
-{
-"t": "Ante las medidas anunciadas por el Ayuntamiento",
-"u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/23/medidas-anunciadas-ayuntamiento.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T06:16Z",
-"c": "Navarra"
 },
 {
 "t": "Vamos cerrando este año...",
@@ -79,13 +86,6 @@
 "c": "Navarra"
 },
 {
-"t": "Volotea, en difícil situación financiera, vende ya billetes Pamplona-Málaga con el concurso del Gobierno aún abierto",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/volotea-dificil-situacion-financiera-vende-billetes-pamplona-malaga-concurso-gobierno-aun-abierto-846879-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Una localidad navarra se hermana con un pueblo de Francia famoso por su balneario",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/localidad-navarra-hermana-pueblo-francia-famoso-balneario-846890-15.html",
 "f": "Diario de Navarra",
@@ -114,11 +114,11 @@
 "c": "Navarra"
 },
 {
-"t": "Budimir acaba el año entre cracks mundiales y deja un récord en Osasuna que será difícil de batir",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/23/budimir-acaba-ano-cracks-mundiales-deja-record-osasuna-sera-dificil-batir-846880-32.html",
+"t": "Volotea, en difícil situación financiera, vende ya billetes Pamplona-Málaga con el concurso del Gobierno aún abierto",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/volotea-dificil-situacion-financiera-vende-billetes-pamplona-malaga-concurso-gobierno-aun-abierto-846879-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-23T04:00Z",
-"c": "Deportes"
+"c": "Navarra"
 },
 {
 "t": "El 56% de las navarras ocupadas con hijos menores de 10 años se siente estresada por falta de tiempo",
@@ -158,6 +158,13 @@
 {
 "t": "Un fichaje cuesta arriba para Osasuna",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/23/fichaje-cuesta-osasuna-846899-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T04:00Z",
+"c": "Deportes"
+},
+{
+"t": "Budimir acaba el año entre cracks mundiales y deja un récord en Osasuna que será difícil de batir",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/23/budimir-acaba-ano-cracks-mundiales-deja-record-osasuna-sera-dificil-batir-846880-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-23T04:00Z",
 "c": "Deportes"
@@ -392,20 +399,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-22T16:01Z",
 "c": "Cultura"
-},
-{
-"t": "El Burrito Sabanero y el Olentzero unen voces en un villancico de mariachi navarro",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/el-burrito-sabanero-se-encuentra-con-el-olentzero-en-un-villancico-lanzando-por-un-grupo-mariachi-navarro/",
-"f": "Pamplona Actual",
-"d": "2026-12-22T15:49Z",
-"c": "Navarra"
-},
-{
-"t": "La Farmacia Nerea Viedma triunfa en el concurso de escaparates navideños de Zizur Mayor",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/diez-anos-de-escaparates-que-llenan-de-vida-y-color-zizur-mayor-celebrada-la-gala-del-concurso-de-escaparates-navidenos/",
-"f": "Pamplona Actual",
-"d": "2026-12-22T15:33Z",
-"c": "Navarra"
 },
 {
 "t": "Un décimo de un quinto, el único premio en Navarra en la Lotería de Navidad",
@@ -854,20 +847,6 @@
 "f": "Ayuntamiento de Pamplona",
 "d": "2026-12-21T09:52Z",
 "c": "Cultura"
-},
-{
-"t": "Pamplona presenta su Plan Estratégico de Atención Integral al Sinhogarismo 2026-2030, centrado en la prevención, la vivienda, el empleo y el acompañamiento personalizado",
-"u": "https://www.pamplona.es/actualidad/noticias/pamplona-presenta-su-plan-estrategico-de-atencion-integral-al-sinhogarismo-2026",
-"f": "Ayuntamiento de Pamplona",
-"d": "2026-12-21T09:28Z",
-"c": "Economía"
-},
-{
-"t": "Las denuncias por violencia de género aumentan un 10,9% en el tercer trimestre en Navarra",
-"u": "https://cadenaser.com/navarra/2026/12/21/las-denuncias-por-violencia-de-genero-aumentan-un-109-en-el-tercer-trimestre-en-navarra-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-21T09:26Z",
-"c": "Navarra"
 }
 ]
 }
