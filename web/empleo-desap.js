@@ -1,15 +1,5 @@
 /* =====================================================================
-   💼 EMPLEO EN NAVARRA y 🔎 PERSONAS DESAPARECIDAS (21 nov. 2026) — se carga después de relax.js
-   Las dos pantallas van en el grupo «Servicios».
-
-   💼 `empleo`: dónde están las ofertas de trabajo abiertas en Navarra.
-     - Arriba: botón grande a las ofertas del Servicio Navarro de Empleo (SNE–Nafar Lansare) y un buscador
-       (palabra + pueblo) que abre la búsqueda en Indeed, Jooble o Google.
-     - Lista EM_L: portales y bolsas de empleo. Para añadir uno: una línea más en EM_L →
-         {n:'Nombre', c:['temas'], d:'Qué es', w:'web', t:'teléfono'}
-       Temas (EM_T): ofi (oficial), portal, publico (oposiciones), joven, social, emprende.
-       Si no hay web comprobada, no se pone `w`: sale «🔎 Buscar».
-
+   🔎 PERSONAS DESAPARECIDAS (21 nov. 2026; la pantalla Empleo se quitó el 23 dic. 2026, Pedro) — se carga después de relax.js
    🔎 `desaparecidos`: alertas de personas desaparecidas en Navarra.
      - Titulares de los últimos 15 días sobre desapariciones y localizaciones en Navarra: los saca el robot de
        Titulares (tools/noticias.py, cada 2 h) de los MISMOS canales RSS → noticias/desaparecidos.json
@@ -33,15 +23,6 @@ const svs=(id,h)=>(window.svSec?svSec:(i,x)=>{const s=document.createElement('se
 const hace=d=>{const m=Math.round((Date.now()-Date.parse(d))/60e3);if(!(m>=0))return '';if(m<60)return 'hace '+Math.max(1,m)+' min';const h=Math.round(m/60);if(h<24)return 'hace '+h+' h';const n=Math.round(h/24);return n===1?'ayer':'hace '+n+' días';};
 
 const st=document.createElement('style');st.textContent=`
-.emChips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px}.emChips button{flex:none;border:1px solid var(--line);background:none;color:inherit;border-radius:18px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
-.emChips button.on{background:#303f9f;color:#fff;border-color:transparent}
-.emCo{border-top:1px solid var(--line);padding:8px 0}.emCo>summary{cursor:pointer;font-weight:800;font-size:15px}.emCo .note{line-height:1.55;margin-top:6px}
-.emIt{padding:10px 0;border-top:1px solid var(--line)}.emIt:first-child{border-top:0}.emIt b{font-size:15.5px}
-.emIt .d{font-size:14px;line-height:1.45;margin-top:4px}.emIt .a{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
-.emIt .a button,.emIt .a a{border:1px solid var(--line);background:none;color:var(--acc);border-radius:10px;padding:5px 9px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
-.emBig{display:block;width:100%;margin-top:8px;border:0;border-radius:14px;padding:13px 12px;font:inherit;font-size:16px;font-weight:800;color:#fff;background:linear-gradient(150deg,#7986cb,#303f9f);cursor:pointer;text-align:left}
-.emBig small{display:block;font-size:12.5px;font-weight:500;opacity:.9;margin-top:2px}
-.emQ{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.emQ input{width:100%;box-sizing:border-box}
 .emQb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .dsIt{padding:9px 0;border-top:1px solid var(--line);cursor:pointer}.dsIt:first-child{border-top:0}
 .dsIt b{font-size:15px;line-height:1.35;display:block}.dsIt .m{font-size:12px;color:var(--mut);margin-top:3px}
@@ -56,87 +37,7 @@ const st=document.createElement('style');st.textContent=`
 document.head.appendChild(st);
 
 try{Object.assign(BNI,{
- 'i-maletin':'<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="5" y="11" width="22" height="15" rx="3" fill="currentColor" fill-opacity=".14"/><path d="M12 11V8.5A2.5 2.5 0 0 1 14.5 6h3A2.5 2.5 0 0 1 20 8.5V11M5 17h22"/></g>',
  'i-lupa':'<g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="14" cy="14" r="8" fill="currentColor" fill-opacity=".14"/><path d="M20 20l7 7"/><circle cx="14" cy="12" r="2.4"/><path d="M10 18.5c1-2 2.4-3 4-3s3 1 4 3"/></g>'});}catch(e){}
-
-/* =================== 💼 EMPLEO =================== */
-const SNE='https://administracionelectronica.navarra.es/EmpleoIntermediacion/listadodeofertas';
-// 9 dic. 2026 (Pedro): menos pestañas repetidas → Oficial, Portales, Contactos de interés y Consejos
-const EM_T=[['todo','✨ Todo'],['ofi','🏛️ Oficial'],['portal','🌐 Portales'],['contacto','📇 Contactos de interés']];
-const EM_L=[
- {n:'Servicio Navarro de Empleo – Nafar Lansare (SNE–NL)',c:['ofi'],d:'Las ofertas de trabajo de toda Navarra que gestiona el servicio público de empleo. En cada oferta pone cómo apuntarse (muchas, con el botón «Inscribirme»).',w:SNE},
- {n:'Agencia de Empleo de Tudela (SNE–NL)',c:['ofi','contacto'],d:'Ofertas, orientación y cursos para la Ribera. Calle Díaz Bravo, 20 (Tudela).',t:'948 82 18 70'},
- {n:'Indeed · empleo en Navarra',c:['portal'],d:'Buscador que junta ofertas de muchas webs y empresas.',w:'https://es.indeed.com/browsejobs/in/Navarra-provincia'},
- {n:'InfoJobs · ofertas en Navarra',c:['portal'],d:'El portal de empleo más usado en España. Hace falta cuenta para apuntarse a las ofertas.',w:'https://www.infojobs.net/ofertas-trabajo/navarra'},
- {n:'Jooble · Comunidad Foral de Navarra',c:['portal'],d:'Buscador de ofertas de muchas webs. Puedes recibir las nuevas en tu correo.',w:'https://es.jooble.org/trabajo/Comunidad-Foral-de-Navarra'},
- {n:'Cámara de Comercio de Navarra · ofertas de empleo',c:['portal'],d:'Ofertas que publican empresas navarras a través de la Cámara (también en pueblos como Andosilla).'},
- {n:'Empleo público del Gobierno de Navarra (oposiciones)',c:['ofi'],d:'Convocatorias de oposiciones y listas de contratación temporal de la Administración foral.'},
- {n:'Universidad Pública de Navarra (UPNA) · empleo público',c:['ofi'],d:'Convocatorias de plazas de la UPNA (personal técnico, de gestión y de servicios).',w:'https://www.unavarra.es/sede/tablon-electronico/empleo-publico/convocatorias-pas?submenu=yes&opcion=3'},
- {n:'Boletín Oficial de Navarra (BON) · oposiciones de ayuntamientos',c:['ofi'],d:'Ahí salen las convocatorias de ayuntamientos, mancomunidades y concejos de Navarra.'},
- {n:'Garantía Juvenil en Navarra (SEPE)',c:['contacto'],d:'Para jóvenes de 16 a 29 años: boletines con ofertas sin experiencia, escuelas taller y cursos con contrato.'},
- {n:'Escuelas taller (formación + contrato)',c:['contacto'],d:'Programas de 16 a 30 años en los que aprendes un oficio cobrando (hostelería en Tudela, comercio y almacén en Pamplona…).'},
- {n:'Red Navarra de Lucha contra la Pobreza · ofertas de entidades sociales',c:['contacto'],d:'Trabajo en el ámbito educativo y social: educadores, orientadores, atención directa…'},
- {n:'Navarra Emprende · Bolsa de relevo de negocios',c:['contacto'],d:'Negocios que buscan a alguien que los continúe, y asesoramiento gratis para emprender.'},
- {n:'Ruta 31 (CEIN)',c:['contacto'],d:'Programa gratuito para validar tu idea y poner en marcha tu negocio en Navarra.'}
-];
-let EMT='todo';
-svs('empleo',`<div class="card"><b>💼 Empleo en Navarra</b><div class="note">Ofertas de trabajo abiertas ahora mismo. BasatiNA no gestiona ofertas: te lleva a las webs donde se publican.</div>
- <button class="emBig" id="emSNE">🏛️ Ofertas del Servicio Navarro de Empleo<small>Todas las ofertas públicas de Navarra, al día</small></button></div>
-<div class="card" id="emOfC"><b>🆕 Ofertas del SNE abiertas ahora</b><div class="note" id="emOfN">Cargando…</div>
- <div class="emQ"><select id="emOfZ" class="town"><option value="">Toda Navarra</option></select><input id="emOfK" class="town" placeholder="Puesto o pueblo"></div>
- <div class="emQb"><label><input type="checkbox" id="emOfS"> Sin experiencia</label><label><input type="checkbox" id="emOfJ"> Jornada completa</label></div>
- <div id="emOfL" style="margin-top:6px"></div></div>
-<div class="card"><b>🔎 Buscar un trabajo</b><div class="emQ"><input id="emK" class="town" placeholder="¿De qué? (camarero, soldador…)"><input id="emP" class="town" placeholder="¿Dónde? (Navarra)"></div>
- <div class="emQb"><button class="btn pri" data-q="indeed">Buscar en Indeed</button><button class="btn" data-q="jooble">En Jooble</button><button class="btn" data-q="google">En Google</button></div></div>
-<div class="card"><div class="emChips" id="emT"></div><div id="emL" style="margin-top:6px"></div></div>
-<div class="card"><b>💡 Consejos</b><div class="note">Para el currículum, la carta y la entrevista. Toca cada apartado para abrirlo.</div>
- <details class="emCo"><summary>📄 El currículum</summary><div class="note">• Una página (dos como mucho si tienes mucha experiencia). Arriba: nombre, teléfono, correo y pueblo; la foto, opcional.<br>• Empieza por lo más reciente y pon lo que hiciste en cada trabajo, no solo el puesto: «atendía a 80 clientes al día», «llevaba el almacén»…<br>• Cámbialo un poco para cada oferta: pon arriba lo que más se parece a lo que piden y usa sus mismas palabras.<br>• Carnés (de conducir, de carretillero, manipulador de alimentos…), idiomas y programas que sabes usar, en su apartado.<br>• Sin faltas de ortografía: que lo lea otra persona antes. Guárdalo en PDF con tu nombre («CV-Ane-Goñi.pdf»).</div></details>
- <details class="emCo"><summary>✉️ La carta o el correo de presentación</summary><div class="note">• Corto: 5 o 6 líneas. Di a qué oferta te apuntas, por qué encajas (una o dos cosas concretas) y cuándo puedes empezar.<br>• Escribe a la empresa por su nombre: se nota cuando es una carta para todas.<br>• En el asunto del correo, el puesto y tu nombre: «Camarero fin de semana – Iker Ruiz».<br>• Si llevas el currículum en mano, pregunta por la persona que contrata y deja tu teléfono bien claro.</div></details>
- <details class="emCo"><summary>🗣️ La entrevista</summary><div class="note">• Antes: mira la web de la empresa y relee la oferta. Prepara 3 cosas que hayas hecho bien y cuéntalas con ejemplos.<br>• Preguntas que casi siempre salen: «háblame de ti», «por qué quieres este trabajo», «un punto fuerte y uno débil», «qué horario puedes hacer».<br>• Llega 10 minutos antes, con el móvil en silencio y ropa limpia y adecuada al puesto.<br>• Al final, pregunta tú algo (horario, cómo es el día a día, cuándo dirán algo): demuestra interés.<br>• Si es por videollamada: buena luz de frente, sin ruido y prueba la cámara antes.</div></details>
- <details class="emCo"><summary>🛡️ Ofertas falsas</summary><div class="note">• Ninguna oferta seria te pide dinero, los datos del banco o que llames a números de pago (los que empiezan por 803, 806 o 807).<br>• Desconfía de sueldos muy altos por poco trabajo y de las empresas que no dicen su nombre.<br>• No mandes copia del DNI hasta que te contraten.</div></details>
- <details class="emCo"><summary>✅ Antes de empezar a buscar</summary><div class="note">• Inscríbete como demandante de empleo en el SNE–NL: muchas ofertas lo piden y te pueden avisar a ti.<br>• Ten tu currículum en PDF en el móvil para enviarlo enseguida.<br>• Apúntate a las alertas de los portales con el puesto y la zona que buscas.<br>• ¿Conoces una bolsa de empleo navarra que falte? Cuéntanoslo en el <a href="#" id="emBuz">buzón de sugerencias</a>.</div></details></div>`);
-nuevo('empleo','Servicios','💼 Empleo','pueblo','i-maletin','b');
-
-function emRender(){
-  $('emT').innerHTML=EM_T.map(([k,l])=>`<button class="${k===EMT?'on':''}" data-k="${k}">${l}</button>`).join('');
-  $('emT').querySelectorAll('button').forEach(b=>b.onclick=()=>{EMT=b.dataset.k;emRender();});
-  const L=EM_L.filter(x=>EMT==='todo'||x.c.includes(EMT)),el=$('emL');
-  el.innerHTML=L.map((x,i)=>`<div class="emIt"><b>${E(x.n)}</b><div class="d">${E(x.d)}</div><div class="a">${x.w?`<button data-w="${E(x.w)}">🌐 Ver ofertas</button>`:`<button data-s="${i}">🔎 Buscar</button>`}${x.t?`<a href="tel:${E(x.t.replace(/\s/g,''))}">📞 ${E(x.t)}</a>`:''}</div></div>`).join('');
-  el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>abre(b.dataset.w));
-  el.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>abre('https://www.google.com/search?q='+encodeURIComponent(L[+b.dataset.s].n+' Navarra')));}
-$('emSNE').onclick=()=>abre(SNE);
-/* 🆕 21 dic. 2026 (Pedro): las ofertas del SNE dentro de la app. Las lee tools/empleo_sne.py cada 3 horas (rama «empleo»)
-   y aquí se enseñan TAL CUAL las publica el SNE, sin IA. Para apuntarse, el botón abre la oferta oficial. */
-const OF_URL='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/empleo/ofertas.json';
-let OF=null,OFn=30;
-const ofDia=s=>{const m=/(\d\d)\/(\d\d)\/(\d{4})/.exec(s||'');return m?new Date(+m[3],+m[2]-1,+m[1]):null;};
-async function ofCarga(){if(OF)return OF;try{const r=await fetch(OF_URL+'?t='+Math.floor(Date.now()/1800e3));if(r.ok)OF=await r.json();}catch(e){}return OF;}
-function ofPinta(){const J=OF,el=$('emOfL');if(!el)return;
-  if(!J||!(J.ofertas||[]).length){$('emOfN').textContent='Ahora no se pueden cargar las ofertas. Míralas en la web del SNE con el botón de arriba.';el.innerHTML='';return;}
-  const zs=[...new Set(J.ofertas.map(o=>o.z).filter(Boolean))].sort(),sel=$('emOfZ');
-  if(sel.options.length<2)sel.insertAdjacentHTML('beforeend',zs.map(z=>`<option>${E(z)}</option>`).join(''));
-  const z=sel.value,k=nrm($('emOfK').value.trim()),sin=$('emOfS').checked,com=$('emOfJ').checked,hoy=new Date();hoy.setHours(0,0,0,0);
-  const L=J.ofertas.filter(o=>{const f=o.f||{},h=ofDia(o.hasta);if(h&&h<hoy)return false;if(z&&o.z!==z)return false;
-    if(sin&&!/sin experiencia/i.test(f.exp||''))return false;if(com&&!/completa/i.test(f.jornada||''))return false;
-    return !k||nrm(o.t+' '+o.pueblo+' '+(f.cat||'')).includes(k);});
-  const hh=Math.round((Date.now()/1000-J.gen)/3600);
-  $('emOfN').innerHTML=`${L.length} de ${J.ofertas.length} ofertas · actualizado ${hh<1?'hace menos de una hora':'hace '+hh+' h'}. Toca una para ver los detalles. Fuente: Servicio Navarro de Empleo – Nafar Lansare.`;
-  const fila=(l,v)=>v?`<div><b style="font-size:13px">${l}:</b> ${E(v)}</div>`:'';
-  el.innerHTML=L.slice(0,OFn).map(o=>{const f=o.f||{};return `<details class="emIt"><summary><b>${E(o.t)}</b><div class="d">📍 ${E(o.pueblo)}${o.plazas>1?' · '+o.plazas+' plazas':''}${f.jornada?' · '+E(f.jornada):''}${o.hasta?' · hasta el '+E(o.hasta.slice(0,5)):''}</div></summary>
-    <div class="d">${fila('Sueldo',f.salario)}${fila('Horario',f.horario)}${fila('Experiencia',f.exp)}${fila('Estudios',f.est)}${fila('Contrato',f.contrato)}${fila('Duración',f.dur)}${fila('Carnet',f.carnet)}${fila('Vehículo propio',f.veh)}${fila('Funciones',f.func)}${fila('Otros requisitos',f.otros)}${fila('Empresa',f.empresa)}<div class="note">Oferta ${E(o.num)}</div></div>
-    <div class="a"><button data-of="${E(o.url)}">✍️ Ver y apuntarse en el SNE</button></div></details>`;}).join('')+
-    (L.length>OFn?`<button class="btn" id="emOfM" style="margin-top:8px">Ver ${Math.min(30,L.length-OFn)} más</button>`:'')+(L.length?'':'<div class="note">No hay ofertas con esos filtros.</div>');
-  el.querySelectorAll('[data-of]').forEach(b=>b.onclick=()=>abre(b.dataset.of));
-  const m=$('emOfM');if(m)m.onclick=()=>{OFn+=30;ofPinta();};}
-['emOfZ','emOfS','emOfJ'].forEach(i=>$(i).addEventListener('change',()=>{OFn=30;ofPinta();}));
-$('emOfK').addEventListener('input',()=>{OFn=30;ofPinta();});
-hook('empleo',async()=>{await ofCarga();ofPinta();});
-document.querySelectorAll('#t-empleo [data-q]').forEach(b=>b.onclick=()=>{const k=$('emK').value.trim(),p=$('emP').value.trim()||'Navarra';
-  const u={indeed:'https://es.indeed.com/jobs?q='+encodeURIComponent(k)+'&l='+encodeURIComponent(p),
-    jooble:'https://es.jooble.org/SearchResult?ukw='+encodeURIComponent(k)+'&rgns='+encodeURIComponent(p),
-    google:'https://www.google.com/search?q='+encodeURIComponent((k?k+' ':'')+'ofertas de empleo '+p)}[b.dataset.q];abre(u);});
-$('emBuz').onclick=e=>{e.preventDefault();showTab('buzon');};
-hook('empleo',emRender);
 
 /* =================== 🔎 PERSONAS DESAPARECIDAS =================== */
 const CNDES='https://cndes-web.ses.mir.es';
@@ -189,7 +90,5 @@ setInterval(()=>{if($('t-mtiempo')&&$('t-mtiempo').classList.contains('on'))dsHo
 
 /* ---------- fuentes en el pie de cada pantalla (oficial.js) ---------- */
 try{Object.assign(window.BNA_DATOS||{},{
-  empleo:'ofertas: Servicio Navarro de Empleo – Nafar Lansare (Gobierno de Navarra), tal cual se publican, cada 3 horas · enlaces a las webs de cada portal de empleo',
   desaparecidos:'titulares y enlaces de los medios de Titulares de Navarra · alertas oficiales: Centro Nacional de Desaparecidos (Ministerio del Interior)'});}catch(e){}
-window.EM_L=EM_L;
 })();

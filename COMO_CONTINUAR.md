@@ -422,3 +422,5 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 **⏱️ Peticiones con tope de tiempo (23 dic. 2026).** «Borradores de la IA» se quedaba en «Cargando…» si una petición a GitHub se colgaba. `conTope(ms)` (index.html) corta la espera en `jsLoad` y `brLoad`; los borradores se cargan aparte (`pintaAdm`) y, si fallan, sale el motivo y «Volver a probar».
 
 **🎅 Olentzero en la cabecera (23–25 dic. 2026, Pedro).** `ifOlen()` en `web/inicio-fotos.js`: el hayedo de siempre con el Olentzero dibujado; 23 y 24 viniendo, 25 marchándose. El 26 vuelve solo a la foto normal. Para otro año, cambiar el año en `ifOlen()`.
+
+**🗑️ Fuera Empleo y Vivienda (23 dic. 2026, Pedro).** Quitadas las dos pantallas del menú y su código (`web/vivienda.js`, `vivienda/hipotecas.json`, la parte de Empleo de `web/empleo-desap.js` y sus fotos). Lo que se cuenta más arriba de ellas ya no vale; para recuperarlas, están en el historial de git. Si un enlace viejo las abre, va al Inicio (`menu6.js`). `empleo-desap.js` sigue: lleva Desaparecidos. La noticia «Empleo en Navarra» (`empleo.yml`) también sigue y ahora manda a la web del SNE.

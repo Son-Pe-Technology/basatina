@@ -57,11 +57,10 @@ const CF={
  pueblos:['foto-cab2-localidades.webp','calle con balcones floridos',S,PR,''],   // 20 dic. 2026 (Sonia): foto-subcarpeta-localidades.jpg de Drive. Antes: 3 dic. 2026 (Pedro): que se vean las casas · 9 dic. 2026: la foto es de Sonia, no de Pedrito
  // 28 nov. 2026: Historia de un Reyno
  reyno:['foto-patrimonio-roncesvalles.webp','Real Colegiata de Roncesvalles',P,PR,''],
- // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero y Vivienda
+ // 3 dic. 2026 (Pedro): Tiempo en carretera, Índice setero
  vias3:['foto-cab2-vias3.webp','N-135 con niebla y lluvia',S,PR,''],
  setas:['foto-cab2-setas.webp','boletus entre el musgo','Alejandro P.',CE,''],   // 3 dic. 2026: la foto es de Alejandro P.
  comarcas:['foto-cab2-comarcas.webp','valle del Pirineo en otoño','Txus',CE,''],   // 3 dic. 2026: pestaña «Comarcas y valles» de Localidades · 9 dic. 2026 (Sonia): la foto es de Txus
- vivienda:['foto-cab2-vivienda.webp','grúas al atardecer',P,PR,'']
 };
 const st=document.createElement('style');st.textContent=`
 body.bna #pvSec.cfFoto{background:#1d2b36 center/cover no-repeat}
@@ -111,7 +110,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&typeof BN
    se enseña la de la cabecera. Para añadir una: guárdala en web/fotos-full/ y pon la sección en CF_FULL.
    ===================================================================== */
 (function(){
-const CF_FULL=new Set(['comarcas','vias3','setas','vivienda','biodiversidad','monte','pedalea','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
+const CF_FULL=new Set(['comarcas','vias3','setas','biodiversidad','monte','pedalea','cerca','radar','nieve','astro','energia','clima','emb','prev','ident','gas','sismo','cultura','cines','deporte','peques','pueblos','mascotas','camaras','transp','buzon']);
 const st=document.createElement('style');st.textContent='body.bna #pvSec.cfFoto{cursor:zoom-in}#pvSec.cfFoto .cfLupa{position:absolute;right:10px;top:8px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;pointer-events:none}#pvSec:not(.cfFoto) .cfLupa{display:none}';
 document.head.appendChild(st);
 function abre(){const el=document.getElementById('pvSec');if(!el||!el.classList.contains('cfFoto'))return;

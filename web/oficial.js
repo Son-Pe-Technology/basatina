@@ -34,7 +34,6 @@
     salud:['Salud Navarra','https://www.navarra.es','Centros de salud y farmacias'],
     sne:['Servicio Navarro de Empleo – Nafar Lansare','https://www.navarra.es/es/empleo','Ofertas de empleo públicas de Navarra'],
     cndes:['CNDES · Centro Nacional de Desaparecidos (Ministerio del Interior)','https://cndes-web.ses.mir.es','Alertas oficiales de personas desaparecidas'],
-    upna:['Universidad Pública de Navarra','https://www.unavarra.es','Convocatorias de empleo público de la UPNA'],
     mcp:['Mancomunidad de la Comarca de Pamplona','https://www.mcp.es','Transporte urbano comarcal (villavesas)'],
     igme:['IGME‑CSIC · Instituto Geológico y Minero de España','https://www.igme.es','Fallas activas (base QAFI)'],
     euskalmet:['Euskalmet · Gobierno Vasco','https://www.euskalmet.euskadi.eus','Radar meteorológico de Kapildui'],
@@ -53,7 +52,7 @@
     caza:['idena','lexnavarra'], pesca:['idena','lexnavarra'], natura:['lexnavarra','espacios'],
     monte:['idena','espacios'], energia:['idena','ree'], pueblos:['navarra','turismo'],
     patrimonio:['navarra','turismo'], arte:['navarra','turismo','idena'], cultura:['cultura'], agenda:['cultura','pamplona'], cerca:['salud','navarra'],
-    empleo:['sne','upna'], desaparecidos:['cndes','sos'], bus:['mcp','idena'], salud:['copernicus']
+    desaparecidos:['cndes','sos'], bus:['mcp','idena'], salud:['copernicus']
   };
   // 20 nov. 2026 (petición de Pedro): de dónde salen los datos que NO son oficiales (Open‑Meteo, OpenStreetMap…)
   // ya no se escribe en mitad de cada pantalla: va aquí, en el pie de fuentes, en letra pequeña.
