@@ -4320,14 +4320,17 @@ const _showTabFo=showTab;showTab=function(t){if(FO_PRIV.includes(t)&&!foPuede())
    en modo administrador, con la llave, se puede editar (ghPut).
    ===================================================================== */
 const JST={};   // path -> {d:datos, sha}
+// 23 dic. 2026: con mala cobertura una petición podía quedarse colgada y la pantalla en «Cargando…» para siempre: se corta a los pocos segundos
+function conTope(ms){try{const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal;}catch(e){return undefined;}}
 async function jsLoad(path,def,fresh){if(JST[path]&&!fresh)return JST[path].d;
-  try{if(TECH&&ghTok()){const r=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'},cache:'no-store'});
+  try{if(TECH&&ghTok())try{const r=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'},cache:'no-store',signal:conTope(fresh?25000:10000)});
       if(r.ok){const j=await r.json();let tx=j.content?ub64(j.content):'';
         // 22 dic. 2026: de los archivos de más de 1 MB (deporte/partidos.json) GitHub manda aquí el contenido vacío: se pide entero aparte
-        if(!tx){const q=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!q.ok)throw new Error('GitHub '+q.status);tx=await q.text();}
+        if(!tx){const q=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store',signal:conTope(25000)});if(!q.ok)throw new Error('GitHub '+q.status);tx=await q.text();}
         JST[path]={d:JSON.parse(tx),sha:j.sha};return JST[path].d;}
       if(r.status===404){JST[path]={d:JSON.parse(JSON.stringify(def)),sha:null};return JST[path].d;}}
-    const r=await fetch(GH_RAW+path+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});
+    catch(e){if(fresh)throw e;}   // para solo mirar vale la copia pública; para guardar, no
+    const r=await fetch(GH_RAW+path+'?t='+Math.floor(Date.now()/60000),{cache:'no-store',signal:conTope(15000)});
     JST[path]={d:r.ok?await r.json():JSON.parse(JSON.stringify(def)),sha:(JST[path]||{}).sha};}
   catch(e){JST[path]={d:JSON.parse(JSON.stringify(def)),sha:null};}
   return JST[path].d;}
@@ -5263,7 +5266,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="inicio-fotos.js?v=749d9960"></script>
 <script src="inicio-foto.js?v=722c85b3"></script>
 <script src="inicio-centro.js?v=d748e248"></script>
-<script src="ia-noticias.js?v=eed8bc55"></script>
+<script src="ia-noticias.js?v=53685d34"></script>
 <script src="inicio-vivo.js?v=4e7824a7"></script>
 <script src="noticias-pestanas.js?v=3c3a0d28"></script>
 <script src="noticias-hoy.js?v=e9c2c1d5"></script>
