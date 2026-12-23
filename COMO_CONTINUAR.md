@@ -412,3 +412,4 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 **Dibujo del Olentzero (23 dic. 2026).** Las noticias con «Olentzero» en el título llevan `web/tit-olentzero-dibujo.webp`, dibujo propio elegido por Pedro (no le gustaron las fotos libres). Original en `tools/dibujos/olentzero.svg`, recortado con viewBox 140 120 800 600.
 
 **Lo nuestro, debajo de «El tiempo hoy» (23 dic. 2026, Pedro).** En el Inicio (`web/inicio-vivo.js`), tras el recuadro del tiempo: (1) la crónica con datos propios publicada en las últimas 24 h (clave `agua-…` o `borrasca-…`), con hasta 4 cifras en grande si la noticia lleva `cifras: [[cifra, qué es],…]`; (2) el especial (clave `especial-…`) mientras no pase su `hasta` (fecha UTC). No rotan con «Últimas noticias». `cifras` y `hasta` se ponen en el borrador y pasan solas al publicar.
+  - El logo va al principio del titular en todo lo que escribe BasatiNA en el Inicio (`logo()` en inicio-vivo.js); los titulares de otros medios, sin él.
