@@ -1,5 +1,5 @@
 {
- "version": 1144,
+ "version": 1145,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -317,11 +317,11 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "f344704a51d0d69e854292e618e7ebbb1b9ed60f",
+  "index.html": "bcbdb74588a9a60d97870dcc1c2d6909f4b903fe",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
-  "inicio-vivo.js": "5611f5998e5566a97153be3a92eb943d2a41a102",
+  "inicio-vivo.js": "4e7824a7de0df8c1fbb897a075b7a36016b467b8",
   "jspdf.min.js": "d93ad20f62817f83e2f98822b1701a3024b55f3b",
   "juego-fijo.js": "5cd1df00d4ff6c20b12c406a27ff0fe3c00a04f9",
   "juegos-peques.js": "906c08436f2623ab4bf456637164886f9cf4eff8",
