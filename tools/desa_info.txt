@@ -1,4 +1,4 @@
-Generado 2026-12-23 · 390 puntos DESA
+Generado 2026-12-23 · 389 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
 Unido a RÁPIDA: Ayuntamiento de Leitza ← Informazio gunea (24 horas - 24 ordu)
@@ -26,5 +26,5 @@ Unido a RÁPIDA: Frontón municipal de Mezkiritz ← Desfibrilador (Acceso libre
 Unido a RÁPIDA: Club de jubilados de Arguedas ← Desfibrilador (Acceso libre)
 Unido a RÁPIDA: Casa de las asociaciones ← Desfibrilador (Acceso libre)
 Unido a RÁPIDA: Bar-Sociedad de Metauten ← Desfibrilador ()
-De la app RÁPIDA: 297
+De la app RÁPIDA: 296
 Oficiales añadidos a mano (Ayuntamiento de Pamplona y Policía Nacional): 16
