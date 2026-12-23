@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "589b9b81a531",
+   "pub": "2026-12-23T15:03Z",
+   "titulo": "Pamplona abre convocatoria de Bono Taxi 2027 con 267.000 euros",
+   "texto": "El Ayuntamiento de Pamplona ha puesto en marcha las solicitudes para las ayudas Bono Taxi destinadas a 2027, con una dotación de 267.000 euros. Este programa proporciona transporte adaptado a personas con discapacidad que encuentren dificultades graves para desplazarse usando los autobuses urbanos. La convocatoria comenzó este miércoles, 23 de diciembre, y permanecerá abierta hasta el 31 de octubre de 2027.\n\nLos interesados pueden presentar sus solicitudes a través de la plataforma digital municipal, en el Registro General del Ayuntamiento (Palacio del Condestable, calle Mayor 2, planta baja) y en sus registros auxiliares. Para acceder a esta subvención es obligatorio contar con un certificado oficial de discapacidad que indique un nivel mínimo del 33 %, siendo necesario que ese impedimento para usar transporte colectivo esté acreditado en al menos el 25 %. Los solicitantes deben estar registrados como residentes en Pamplona desde el 1 de enero de 2026 y conservar esa condición mientras reciban la ayuda.\n\nDesde el punto de vista económico, el patrimonio no puede alcanzar los 100.000 euros en casos de personas que viven solas o superar los 130.000 en familias de dos o más miembros, aunque se excluye la vivienda principal hasta 300.000 euros del cálculo. Las cantidades mensuales fluctúan entre 56 y 129 euros dependiendo del grado de movilidad reconocido y de otras circunstancias. Quienes tienen una valoración del 50 % o superior reciben 103 euros al mes, cantidad que se reduce a 93 si poseen tarjeta de aparcamiento para discapacitados. Con valoraciones inferiores al 50 %, la cantidad es de 62 euros, o 56 con tarjeta. En residencias asistidas, los montos oscilan entre 86 y 52 euros. Existe un incremento del 25 % (hasta 129 o 78 euros) cuando se prueba la necesidad diaria de taxi para ir al trabajo o estudios postobligatorios.\n\nEn la convocatoria de 2026, que cerró el 31 de octubre, se recibieron 819 solicitudes. Se aprobaron 631 ayudas por valor de 250.000 euros, se rechazaron 140 por no cumplir requisitos y quedaron 48 requerimientos de documentación sin respuesta.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-abre-las-ayudas-del-bono-taxi-2027-con-un-presupuesto-de-267000-euros/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-destina-267000-euros-la-nueva-convocatoria-de"
+    }
+   ]
+  },
+  {
    "id": "ed556d76fa0b",
    "pub": "2026-12-23T15:01Z",
    "titulo": "Ocho aparejadores de Navarra reconocidos por 50 años de profesión",
@@ -2435,25 +2453,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/08/mara-mara-llevara-circo-contemporaneo-ansoain-berriozar-burlada-navidades-845112-104.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "9334f19d19a0",
-   "pub": "2026-12-08T08:05Z",
-   "titulo": "Fuegos artificiales sorprenden a Pamplona en la madrugada del 8 de diciembre",
-   "texto": "Una sucesión de detonaciones ha despertado a residentes de Berriozar y localidades de la Comarca de Pamplona esta madrugada. Los estallidos, que comenzaron alrededor de las 7.30 horas, se prolongaron durante aproximadamente un cuarto de hora y procedían del monte Ezkaba, en zona militar.\n\nEl ruido fue escuchado en varios barrios pamploneses como San Jorge, Barañáin y Buztintxuri, según informaron vecinos sorprendidos. Los estallidos correspondieron a una actividad pirotécnica y no a ningún incidente de seguridad.\n\nLa iniciativa coincide con la celebración de la festividad de la Inmaculada, que este martes 8 de diciembre se conmemora como fiesta de la infantería militar. Esta conexión explica la realización de los actos pirotécnicos en el monte Ezkaba, dependencia del Ministerio de Defensa en Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berriozar/media-comarca-de-pamplona-se-despierta-alarmada-por-unas-detonaciones-en-el-monte-ezkaba/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/08/fuegos-artificiales-8-diciembre-parroquia-pamplona-845065-16.html"
     }
    ],
    "auto": true
