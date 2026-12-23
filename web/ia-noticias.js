@@ -15,8 +15,9 @@ const PUB_PATH='noticias/ia_publicadas.json',PUB_DEF={items:[]},HOY_PATH='notici
 const BR_REPO='https://api.github.com/repos/Son-Pe-Technology/basatina-borradores',BR_API=BR_REPO+'/contents/ia_borradores.json';
 const brH=()=>({Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'});
 let BR={d:{items:[]},sha:null};
-async function brLoad(){const r=await fetch(BR_API+'?t='+Date.now(),{headers:brH(),cache:'no-store'});
-  if(r.ok){const j=await r.json();BR={d:JSON.parse(ub64(j.content)),sha:j.sha};return BR.d;}
+async function brLoad(){let r,j;try{r=await fetch(BR_API+'?t='+Date.now(),{headers:brH(),cache:'no-store',signal:conTope(20000)});if(r.ok)j=await r.json();}
+  catch(e){throw new Error('GitHub no contesta. Mira la conexión y vuelve a probar.');}
+  if(r.ok){BR={d:JSON.parse(ub64(j.content)),sha:j.sha};return BR.d;}
   if(r.status===404){const q=await fetch(BR_REPO,{headers:brH(),cache:'no-store'});
     if(!q.ok)throw new Error('La llave de este móvil no tiene acceso al repositorio basatina-borradores');
     BR={d:{items:[]},sha:null};return BR.d;}
@@ -141,7 +142,7 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
 window.iaLeer=async id=>{if(!IA_PUB.length){try{IA_PUB=(await jsLoad(PUB_PATH,PUB_DEF)).items||[];}catch(e){}}iaLeer(id);};
 // botón «atrás» del móvil: cierra el lector
 window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
-async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
+async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
   try{if(window.tfListo)await tfListo;}catch(e){}   // 9 dic. 2026: esperar a la lista de fotos por temas
   // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
   // nuevas arriba) y cada una desaparece a los 5 días.
@@ -188,7 +189,9 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
         try{await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(it){it.titulo=t;it.texto=tx;}},'Noticia corregida a mano');}catch(x){}
         toast('✏️ Noticia corregida');pinta(true);}
       catch(x){e.target.disabled=false;m.textContent='❌ '+x.message;}};});
-  // administrador
+}
+// administrador: va aparte (23 dic. 2026) para que los borradores salgan aunque la lista pública tarde
+async function pintaAdm(){
   /* 8 dic. 2026 (Pedro): frases que se parecen a las de un medio, marcadas (la IA guarda en x.copias los trozos de
      8 palabras iguales, el medio y su frase). Se ve tu frase y la del medio con lo igual en amarillo, y se vuelve a
      comprobar mientras escribes: cuando ya no se parece, la frase sale en verde. */
@@ -218,7 +221,8 @@ async function pinta(fresh){if(!sitio())return;const PD=await jsLoad(PUB_PATH,PU
     .iaCpT mark{background:#ffe066;color:inherit;border-radius:3px;padding:0 1px}`;document.head.appendChild(st);}
   const adm=$('iaAdm');if(!adm)return;
   if(!(typeof TECH!=='undefined'&&TECH)||!ghTok()){adm.innerHTML='<b>🤖 Borradores de la IA</b><div class="note">Hace falta la llave de GitHub en este móvil.</div>';return;}
-  let D;try{D=await brLoad();}catch(e){adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">❌ ${X(e.message)}</div>`;return;}
+  let D;try{D=await brLoad();}catch(e){adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">❌ ${X(e.message)}</div><button class="btn" id="iaOtra" style="margin-top:8px">🔄 Volver a probar</button>`;
+    $('iaOtra').onclick=()=>{adm.innerHTML='<b>🤖 Borradores de la IA</b><div class="note">Cargando…</div>';pinta(true);};return;}
   const L=D.items||[],Pd=L.filter(x=>x.estado==='borrador'||x.estado==='duda');
   adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">${Pd.length?`${Pd.length} pendiente(s) de revisar. Corrige lo que haga falta y dale a Publicar. Las de sucesos, siempre revisadas a mano.`:'No hay borradores pendientes.'}${D.t?' · Última pasada del robot: '+X(cuando(D.t)):''}</div>`+
     Pd.map(x=>`<div class="iaB ${x.estado==='duda'?'duda':''}" data-id="${X(x.id)}">
