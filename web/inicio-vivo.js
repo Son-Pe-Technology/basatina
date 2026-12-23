@@ -66,6 +66,7 @@ const st=document.createElement('style');st.textContent=`
 #inNw .crK{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:900}
 #inNw .crK img{width:26px;height:26px;border-radius:50%;background:#fff;object-fit:contain;padding:2px;box-sizing:border-box;flex:none}
 #inNw .crK span *{color:inherit!important}
+#inNw .inLg{display:inline-block;width:1.25em;height:1.25em;border-radius:50%;background:#fff;object-fit:contain;padding:1px;box-sizing:border-box;margin-right:.35em;vertical-align:-.28em;box-shadow:0 0 0 1px rgba(29,45,35,.12)}
 #inNw .crT{font-size:18px;font-weight:900;line-height:1.24;margin-top:7px}
 #inNw .crG{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 #inNw .crG div{background:rgba(255,255,255,.13);border-radius:13px;padding:8px 10px;min-width:0}
@@ -192,7 +193,7 @@ const esTi=x=>/^tiempo-/.test((x&&x.id)||'');
 function tiempoHoy(){const x=((D||{}).items||[]).find(y=>window.tiVale&&tiVale(y));return x?(window.iaEU?window.iaEU(x):x):null;}
 function tiempoHTML(x){if(!x)return '';const i=x.titulo.indexOf(': '),k=i>0&&i<45?x.titulo.slice(0,i):'El tiempo hoy',t=i>0&&i<45?x.titulo.slice(i+2):x.titulo;
   return `<article class="inTi" data-ti="${X(x.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.5 3.3 3.3 0 0 1 17.5 15z"/><path d="M8 18l-1 2.5M12.5 18l-1 2.5M17 18l-1 2.5"/></g></svg>
-    <div class="tiK">${X(k)}</div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
+    <div class="tiK crK"><img src="logo.png" alt=""><span>${X(k)}</span></div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
 const esCro=x=>/^(agua|borrasca)-/.test((x&&x.clave)||'');
 function cronica(){const x=((D||{}).items||[]).find(y=>y&&y.titulo&&esCro(y)&&fresca(y.pub));return x?(window.iaEU?window.iaEU(x):x):null;}
 function cronicaHTML(x){if(!x)return '';const C=(Array.isArray(x.cifras)?x.cifras:[]).slice(0,4);
@@ -229,10 +230,12 @@ function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if
 /* 5 dic. 2026 (Pedro): al pasar de noticia parpadeaba también la lista de abajo, porque se volvía a pintar entera.
    Ahora la lista (las noticias 2 a 8) se pinta una sola vez y se queda quieta; al rotar solo cambia la grande de arriba,
    y en la lista se resalta la que está saliendo en grande. La lista solo se vuelve a pintar si llegan noticias nuevas. */
+/* 23 dic. 2026 (Pedro): el logo, al principio del titular en lo que escribe BasatiNA (los titulares de otros medios, sin él) */
+const logo=x=>x.med?'':'<img class="inLg" src="logo.png" alt="BasatiNA:">';
 function grande(x,n){const c=col(x.cat),f=foto(x);
   return `<article class="inL" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="inF${f?'':' sin'}"><i${f?` style="background-image:url('${X(f)}')"`:''}></i>
-     <div class="inTx"><span class="inChip"><span>${X(x.cat||'Navarra')}</span></span><div class="inT">${X(x.titulo)}</div><div class="inM">${meta(x)}</div></div></div>
+     <div class="inTx"><span class="inChip"><span>${X(x.cat||'Navarra')}</span></span><div class="inT">${logo(x)}${X(x.titulo)}</div><div class="inM">${meta(x)}</div></div></div>
     <div class="inX"><span>${x.med?'<span>Titular de</span> '+X(x.fuente||'un medio')+' ›':X(x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${n>1?'<div class="inBar"><i></i></div>':''}</article>`;}
 function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy(),CR=cronica(),ES=especial();
   if(!L.length&&!TI&&!CR&&!ES){el.style.display='none';return;}el.style.display='';
@@ -249,7 +252,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy(),C
    <div class="inLs">${L.slice(1).map((y,i)=>{const k=col(y.cat),g=foto(y);
      return `<div class="inR" data-id="${X(y.id)}" style="--c1:${k[0]};--c2:${k[1]};animation-delay:${150+i*110}ms">
       <span class="inMin"${g?` style="background-image:url('${X(g)}')"`:''}>${g?'':X((y.cat||'N')[0])}</span>
-      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${X(y.titulo)}</b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+([TI,CR,...L].some(y=>y&&y.auto&&!y.rev)?'<div class="inRed">Redacción BasatiNA. Algunas noticias están hechas con IA: lo pone al final de cada una</div>':'');
+      <div><div class="inK"><span>${X(y.cat||'Navarra')}</span></div><b>${logo(y)}<span>${X(y.titulo)}</span></b><small>${meta(y)}</small></div></div>`;}).join('')}</div>`+([TI,CR,...L].some(y=>y&&y.auto&&!y.rev)?'<div class="inRed">Redacción BasatiNA. Algunas noticias están hechas con IA: lo pone al final de cada una</div>':'');
     abreTi();
     el.querySelector('.inTodas').onclick=e=>{e.stopPropagation();showTab('noticias');};
     el.querySelectorAll('.inR[data-id]').forEach(n=>n.onclick=()=>abre(n.dataset.id));
