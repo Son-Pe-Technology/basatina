@@ -446,7 +446,7 @@ def embalses_semana(ahora):
 BAL_DIAS = (0, 2, 4)                     # lunes, miércoles y viernes
 BAL_PRIMERO = "2026-12-19"               # el primero cuenta desde que llegó la borrasca Diane
 BAL_BORRASCA = "Diane"
-BAL_SIEMPRE = {"A159"}                   # el Arga en Burlada sale siempre, aunque otras estaciones suban más
+BAL_SIEMPRE = {"A313"}                   # el Arga en Burlada sale siempre, aunque otras estaciones suban más
 BAL_SIN = re.compile(r"NAGORE", re.I)    # Nagore es el dique de cola de Itoiz: está siempre lleno (102 %), no dice nada
 # Las comarcas de la app (web/tiempo-mapa.js, ZONAS; las mismas de tools/ia_tiempo.py): cada pueblo va a la más cercana
 ZONAS = [("Pirineo (Roncal y Salazar)", 42.86, -1.00), ("Baztan y Bidasoa", 43.17, -1.62), ("Sakana y Aralar", 42.92, -2.05),
