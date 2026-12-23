@@ -73,7 +73,7 @@ const st=document.createElement('style');st.textContent=`
 body.bna.ifTop header{background:#dfe9ee var(--ifCab) center 62%/cover no-repeat!important;position:relative;overflow:hidden}
 body.bna.ifTop header:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.8) 34%,rgba(255,255,255,0) 66%)}
 /* con el Olentzero, el velo blanco deja un hueco para que se le vea (solo tapa el logo y la hora) */
-body.bna.ifTop.ifOl header:before{-webkit-mask-image:radial-gradient(ellipse 13% 78% at 54.6% 60%,transparent 50%,#000 100%);mask-image:radial-gradient(ellipse 13% 78% at 54.6% 60%,transparent 50%,#000 100%)}
+body.bna.ifTop.ifOl header:before{-webkit-mask-image:radial-gradient(ellipse 10% 42% at 14.3% 70%,transparent 50%,#000 100%);mask-image:radial-gradient(ellipse 10% 42% at 14.3% 70%,transparent 50%,#000 100%)}
 body.bna.ifTop .topbar{position:relative;z-index:1;padding-bottom:40px}
 body.bna.ifTop.ifIni .topbar{padding-bottom:64px}
 body.bna.ifTop .topbar:after{display:none}
