@@ -353,5 +353,17 @@
  {"n": "Consultorio Local de San Martín de Unx", "m": "San Martín de Unx", "d": "Plaza Miguel Sanz de la Fuente, 1", "h": "24 horas", "dentro": false, "pt": [42.52362, -1.56175]},
  {"n": "Consultorio Local de Murillo el Fruto", "m": "Murillo el Fruto", "d": "Plaza del Ayuntamiento, 1", "h": "24 horas", "dentro": false, "pt": [42.39251, -1.46188]},
  {"n": "Centro de Salud de Carcastillo", "m": "Carcastillo", "d": "Calle Pósito, s/n", "h": "24 horas", "dentro": false, "pt": [42.3807, -1.44381]},
- {"n": "Plaza de Petilla de Aragón", "m": "Petilla de Aragón", "d": "Plaza Navarra, 1", "h": "24 horas", "dentro": false, "pt": [42.46163, -1.09261]}
+ {"n": "Plaza de Petilla de Aragón", "m": "Petilla de Aragón", "d": "Plaza Navarra, 1", "h": "24 horas", "dentro": false, "pt": [42.46163, -1.09261]},
+ {"n": "Edificio del Concejo de Figarol", "m": "Figarol", "d": "Plaza de España, 1", "h": "24 horas", "dentro": false, "pt": [42.3515, -1.36785]},
+ {"n": "Polideportivo Frontón Erminea", "m": "Isaba", "d": "Barrio Bormapea, 2", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.85997, -0.92466]},
+ {"n": "Albergue de Peregrinos de Roncesvalles", "m": "Roncesvalles", "d": "Calle Nuestra Señora de Roncesvalles, 10", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.0103, -1.31922]},
+ {"n": "Real Colegiata de Santa María de Roncesvalles", "m": "Roncesvalles", "d": "N-135, 47", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.00974, -1.31959]},
+ {"n": "Ecointegra (Fundación Aspace)", "m": "Aoiz", "d": "Ampliación del Polígono de Aoiz, s/n", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "w": "En el vestíbulo de la entrada principal, en la pared izquierda según se entra en la planta", "dentro": true, "pt": [42.78337, -1.38473]},
+ {"n": "Campo de fútbol de la Ciudad Deportiva Sarriguren", "m": "Sarriguren", "d": "Avenida Jorge Oteiza, 2", "h": "Miércoles, de 18:00 a 22:00; otros días puede cambiar", "dentro": false, "pt": [42.81295, -1.5925]},
+ {"n": "Campo de fútbol del CD Amaya", "m": "Pamplona", "d": "Calle Beloso Alto, s/n", "h": "Miércoles, de 8:00 a 22:00; otros días puede cambiar", "w": "En el campo de fútbol", "dentro": false, "pt": [42.81918, -1.62615]},
+ {"n": "Polideportivo Larrabide", "m": "Pamplona", "d": "Calle Sangüesa, 34", "h": "Miércoles, de 7:40 a 21:50; otros días puede cambiar", "w": "En la entrada de la zona de vestuarios", "dentro": true, "pt": [42.80839, -1.63917]},
+ {"n": "Aquabide", "m": "Pamplona", "d": "Calle Sangüesa, 36, bajo", "h": "Miércoles, de 7:30 a 22:00; otros días puede cambiar", "w": "En el botiquín de la planta principal", "dentro": true, "pt": [42.80754, -1.63929]},
+ {"n": "Polideportivo San Ignacio", "m": "Pamplona", "d": "Calle Larrabide, 17", "h": "Miércoles, de 16:00 a 22:30; otros días puede cambiar", "w": "Dentro del pabellón, en la planta -1, bajando por las escaleras principales", "dentro": true, "pt": [42.80768, -1.63805]},
+ {"n": "Diario de Navarra", "m": "Cordovilla", "d": "Carretera de Zaragoza, 23", "h": "Miércoles, de 6:00 a 22:00; otros días puede cambiar", "w": "En la garita de seguridad, en la entrada", "dentro": true, "pt": [42.79282, -1.6398]},
+ {"n": "Club de Tenis Pamplona, sede social", "m": "Pamplona", "d": "Calle Monjardín, 1", "h": "Miércoles, de 7:00 a 23:00; otros días puede cambiar", "w": "En la recepción", "dentro": true, "pt": [42.80784, -1.63362]}
 ]
