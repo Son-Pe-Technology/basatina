@@ -1,5 +1,5 @@
 {
- "version": 1160,
+ "version": 1161,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -314,13 +314,13 @@
   "gps.js": "8cb0655e7f83ee9cba9a77532fdebd05d7530a5c",
   "guardias.js": "1ff1ed6c552253aa3a2ad5fa424ea25c60028901",
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
-  "ia-noticias.js": "53685d3404708d8ab99252998a7d0b7f8295b6cf",
+  "ia-noticias.js": "67609dd0205b61892e408c0b1fee8b4330ebb4fd",
   "icono-180.png": "68ef2e7f6fddad0a76063881ae028c79c5f38bfd",
   "icono-192.png": "9512a3ff26acc162a9f0fe116d654e832f30ab33",
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "c02c9a682d9f42a7729c49e3d214b509374d11be",
+  "index.html": "4f93123199291dff02f53ed609e1d80817467f4f",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "90161c450541fa7e134cbc95b570ebb8e975dc87",
