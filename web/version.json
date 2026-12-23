@@ -1,5 +1,5 @@
 {
- "version": 1146,
+ "version": 1149,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -60,6 +60,7 @@
   "especies.js": "b8e4a9ab402ae8a5bcfa2b5fe974dc9cfd0cbe61",
   "estilo-cristal.js": "00669da4619b34807b0dcf9692d5192654a245c3",
   "eu.js": "e39160a2f51b7f623f94a436ed97522188b79b90",
+  "eventos-gente.js": "4c90c94157e6ffc8bbb07e22ca94d7baf015d550",
   "filas-botones.js": "ef77c16c3d44fd2d137ae5d4ce27ab03fb422dd3",
   "filtros-chips.js": "e9124b1257314ebc5ad1923645fcb3c868bce1ce",
   "filtros-hamburguesa.js": "9cd67cd47b79ac4ca7e1162a8c87bf68f65c1c72",
@@ -317,7 +318,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "bcbdb74588a9a60d97870dcc1c2d6909f4b903fe",
+  "index.html": "ce0b7328d5b1b6410ea7e6e2dd75a1672e9095d2",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
@@ -422,7 +423,7 @@
   "sonpe2_ico.jpg": "9da2bcf822019ade2b5114a48b020d4586486325",
   "sonpe3.jpg": "0f31794604b30913105ca6205697811fa64826f7",
   "sonpe3_ico.jpg": "566285e1373e631847647a7a33c61e12b27b7ea4",
-  "superadmin.js": "5cdca71e96482f5474fc93992f0968938661efca",
+  "superadmin.js": "9874be95c8603acb01364b977ecf4b2f77b063b5",
   "sw-avisos.js": "3a83152f234b79d9c15bd0c8ea3077018d425977",
   "tarjeta-3d.js": "91c8ba510ff82ef200ae50f96de70d86619d6843",
   "temas.js": "4d9fa10c1dca53bacdac5aaaa71be97cc9e6c624",

@@ -69,6 +69,7 @@
 |---|---|
 | Finalidad | Recibir sugerencias, errores y peticiones (incluidas las de derechos y las de contenido ilegal). |
 | Base jurídica | Consentimiento. |
+| Eventos para la Agenda (23 dic. 2026) | Qué es, pueblo, lugar, día, hora, enlace y detalles. Además del correo, se guardan en Firestore (`eventos_gente`) hasta publicarlos o descartarlos, sin quién los envió. `limites_ev` guarda la hora del último envío de cada cuenta (antiabuso). |
 | Datos | Tipo de mensaje y texto libre. Anónimo, salvo que la persona escriba algo que la identifique. |
 | Destinatarios | Encargado: Web3Forms → buzón participa@basatina.es (OVH, Zimbra, UE). |
 | Plazos | Se borran una vez atendidos (como máximo, 6 meses). |
