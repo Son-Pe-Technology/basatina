@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "a829c198625d",
+   "pub": "2026-12-23T14:57Z",
+   "titulo": "Desmantelado en Pamplona un laboratorio clandestino de drogas sintéticas",
+   "texto": "La Policía Nacional ha desarticulado una operación de tráfico y producción de estupefacientes que funcionaba desde un domicilio pamplonés. Dos personas han sido detenidas como presuntas responsables de delitos relativos al comercio ilegal de drogas y suplantación de identidad. El principal investigado ha ingresado en prisión.\n\nLa investigación comenzó en mayo de 2026 tras detectar varios canales en aplicaciones de mensajería donde se ofertaban sustancias prohibidas, fármacos con restricción médica y componentes químicos. Los investigadores identificaron al gestor de estos espacios digitales, que comercializaban MDMA, ketamina, GHB, mefedrona, cocaína y anfetamina en sus distintas formas, además de precursores y material de laboratorio necesario para su elaboración.\n\nLos sospechosos utilizaban presuntamente sistemas de cifrado, herramientas para ocultar su identidad en internet y usurpación de datos personales para evitar ser localizados. El rastro de estos productos químicos llevó a los agentes hasta las instalaciones donde se producían.\n\nEl registro se ejecutó en noviembre pasado. En el lugar se incautaron más de 750 gramos de ketamina, aproximadamente 2,5 litros de anfetamina en forma líquida, 650 gramos de speed, unos 500 gramos de marihuana y cantidades variadas de MDMA y cocaína. También se hallaron 32 plantas de cannabis en desarrollo, un cultivo de hongos que presumiblemente contenía propiedades alucinógenas y el equipo completo para sintetizar drogas. Los agentes intervinieron además cerca de 18.000 euros en dinero en efectivo, medicamentos diversos, equipos informáticos y aparatos electrónicos.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/desmantelado-en-una-vivienda-de-pamplona-un-laboratorio-de-drogas-que-se-ofrecian-por-mensajeria/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/desmantelado-laboratorio-drogas-sinteticas-ofertadas-traves-aplicaciones-mensajeria-instantanea-846934-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-nacional-desmantela-laboratorio-drogas-sinteticas-eran-ofertadas-aplicaciones-mensajeria-20261223101932.html"
+    }
+   ]
+  },
+  {
    "id": "e3a87fb730c2",
    "pub": "2026-12-23T14:57Z",
    "titulo": "Policía Comunitaria de Pamplona se trasladará a nuevas instalaciones en 2027",
@@ -2437,24 +2459,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-plaza-del-castillo-acoge-estas-navidades-una-pista-de-patinaje-sobre-hielo/"
-    }
-   ]
-  },
-  {
-   "id": "8a77d99bbff4",
-   "pub": "2026-12-07T19:44Z",
-   "titulo": "Pamplona replanta 75 arces en el parque de las Pioneras para recuperar su pradera",
-   "texto": "El Consistorio de Pamplona ha puesto en marcha trabajos para recuperar la vegetación del parque de las Pioneras, en el barrio de Lezkairu. La actuación se concentra en la extensa zona de pradera al este del espacio verde, entre las vías Valle de Egüés, Monjardín y Fuente de la Teja, donde serán replantados 75 arces que no llegaron a prosperar tras su instalación inicial.\n\nSegún el Ayuntamiento, los árboles fueron colocados entre 2024 y 2025 por la constructora responsable de la obra del parque, pero no arraigaron debido a deficiencias tanto en la forma de plantar como en el cuidado posterior. Ahora, la empresa Eulen se encarga de esta reposición de ejemplares fallidos, mejorando también los puntos de plantación con excavación y sustancias orgánicas procedentes del Vivero Municipal de Miluce. El presupuesto para esta intervención es de 37.852,99 euros.\n\nLa reforestación incluirá tres variedades de arce: Acer campestre, Acer freemanii 'Autumn Blaze' y Acer pseudoplatanus. Simultáneamente, la administración local también corrige otros problemas detectados en la garantía de obra, como defectos en pavimentos y caminos peatonales. Esa intervención, adjudicada a Lacunza Hermanos por 122.422,61 euros, busca restablecer las condiciones de seguridad y funcionalidad previstas originalmente.\n\nAdemás, el Ayuntamiento está mejorando la red de riego del parque e instalando nuevos sistemas en zonas donde no llegó a implantarse. Tras el cierre del año, durante diciembre y enero proseguirán las tareas de plantación de más arbolado y arbustos, así como la siembra de nuevas praderas. En la calle Valle de Egüés también se reforzarán las medianas y rotondas para convertir toda la vía en una zona más arbolada con mayor cobertura vegetal.",
-   "pueblo": "Pamplona",
-   "cat": "Medio ambiente",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-lezkairu-santa-maria-la-real/el-parque-de-las-pioneras-recupera-el-arbolado-de-su-pradera-con-la-plantacion-de-75-arces/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-parque-de-las-pioneras-recuperara-el-arbolado-de-su-pradera-este-con-la"
     }
    ]
   }
