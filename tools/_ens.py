@@ -15,4 +15,4 @@ for n,(t,p) in enumerate(P.items()):
     try: open("ens2/%02d.jpg"%n,"wb").write(g(i.get("thumburl") or i["url"]))
     except Exception as e: print(t,e)
     time.sleep(.6)
-json.dump(R,open("ens2/r.json","w"),ens2ure_ascii=False,indent=1)
+json.dump(R,open("ens2/r.json","w"),ensure_ascii=False,indent=1)
