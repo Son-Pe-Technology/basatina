@@ -589,6 +589,34 @@
    "pq": 0
   },
   {
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "pueblo": "Ansoáin",
+   "url": "https://www.ansoain.es/eventos/bienvenida-a-olentzero-4/",
+   "src": "Ayuntamiento de Ansoáin",
+   "pq": 1,
+   "id": "mansoaingigantes20261224",
+   "t": "Gigantes txikis de Ansoáin",
+   "h": "11:30",
+   "lugar": "Harrobi",
+   "desc": "Navidad 2026"
+  },
+  {
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "pueblo": "Ansoáin",
+   "url": "https://www.ansoain.es/eventos/bienvenida-a-olentzero-4/",
+   "src": "Ayuntamiento de Ansoáin",
+   "pq": 1,
+   "id": "mansoainolentzero20261224",
+   "t": "Llegada de Olentzero y Mari Domingi a Ansoáin",
+   "h": "18:00",
+   "lugar": "Puente de la variante, junto a las piscinas",
+   "desc": "Reparto de castañas y, al final, sorteo de la cesta de la asociación de comerciantes"
+  },
+  {
    "id": "panavidad2026olentzerodepamplona20261224",
    "t": "Olentzero de Pamplona",
    "cat": "otros",
