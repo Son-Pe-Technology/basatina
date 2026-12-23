@@ -75,18 +75,6 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
-def calles():   # TEMPORAL
-    import gzip
-    c = "42.9880,-1.6950,43.0020,-1.6680"
-    q = '[out:json][timeout:90];(way["highway"](%s);way["building"](%s);nwr["name"]["leisure"](%s);nwr["name"]["amenity"](%s););out tags center geom;' % (c, c, c, c)
-    for s in SERVIDORES:
-        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 100)
-        try: E = json.loads(b)["elements"]
-        except Exception: continue
-        R = {"lar": [[e.get("tags", {}), [[round(g["lat"], 6), round(g["lon"], 6)] for g in e.get("geometry", []) if g] or [[(e.get("center") or e).get("lat"), (e.get("center") or e).get("lon")]]] for e in E]}
-        gzip.open("tools/desa_calles.gz", "wt").write(json.dumps(R, ensure_ascii=False)); return
-
-
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -96,7 +84,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm(); calles(); L = list(A); P = pueblos()
+    A = idena(); B = osm(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
