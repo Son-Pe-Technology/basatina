@@ -75,6 +75,14 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
+def osm_segura():
+    """Los servidores de reserva de OpenStreetMap a veces están incompletos: si llegan bastantes menos que la última vez buena, vale la copia."""
+    c = "tools/desa_osm.json"; B = osm()
+    try: V = json.load(open(c, encoding="utf-8"))
+    except Exception: V = []
+    if len(B) < len(V) * 0.95: INFO.append("OSM: llegan %d y la última vez había %d; se usa la copia guardada" % (len(B), len(V))); return V
+    open(c, "w", encoding="utf-8").write("[\n" + ",\n".join(json.dumps(o, ensure_ascii=False) for o in B) + "\n]\n"); return B
+
 def km(a, b): return math.hypot((a[0] - b[0]) * 111, (a[1] - b[1]) * 111 * math.cos(math.radians(a[0])))
 
 def pueblos():
@@ -84,7 +92,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm(); L = list(A); P = pueblos()
+    A = idena(); B = osm_segura(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
