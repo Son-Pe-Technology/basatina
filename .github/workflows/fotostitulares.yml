@@ -12,4 +12,4 @@ jobs:
       - run: |
           python3 tools/_ens.py
           git config user.name x; git config user.email x@x
-          git add -A ens && git commit -qm ens && git push
+          git add -A ens2 && git commit -qm ens && git push
