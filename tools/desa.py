@@ -75,23 +75,6 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
-def calles():   # TEMPORAL: callejero para situar los de las capturas de RÁPIDA
-    import gzip
-    C = {"beire": (42.453, -1.621, .008), "sesma": (42.478, -2.095, .016), "urdiain": (42.891, -2.135, .012), "berriozar": (42.840, -1.672, .012), "comarca": (42.833, -1.692, .012), "orkoien": (42.823, -1.692, .010), "iribarren": (42.811, -1.672, .012), "cima": (42.804, -1.660, .010), "echava": (42.803, -1.672, .008), "baran": (42.806, -1.684, .012), "ardoi": (42.795, -1.703, .012), "zizur": (42.786, -1.690, .010), "beriain": (42.735, -1.645, .012), "noain": (42.767, -1.636, .014), "esqui": (42.777, -1.662, .008)}
-    R = {}
-    for n, (y, x, d) in C.items():
-        c = "%.4f,%.4f,%.4f,%.4f" % (y - d, x - d * 1.35, y + d, x + d * 1.35)
-        q = '[out:json][timeout:90];(way["highway"](%s);nwr["name"]["leisure"](%s);nwr["name"]["amenity"](%s);way["building"]%s(%s);nwr["name"]["office"](%s);nwr["name"]["landuse"](%s););out tags center geom(%s);' % (c, c, c, "" if n in ("beire",) else '["name"]', c, c, c, c)
-        for s in SERVIDORES:
-            b = get(s, urllib.parse.urlencode({"data": q}).encode(), 120)
-            try: E = json.loads(b)["elements"]
-            except Exception: continue
-            R[n] = [[{k: v for k, v in e.get("tags", {}).items() if k in ("name", "highway", "leisure", "amenity", "building", "office", "landuse")}, [[round(g["lat"], 6), round(g["lon"], 6)] for g in e.get("geometry", []) if g] or [[(e.get("center") or e).get("lat"), (e.get("center") or e).get("lon")]]] for e in E]
-            break
-        print(n, len(R.get(n, [])), flush=True)
-    gzip.open("tools/desa_calles.gz", "wt").write(json.dumps(R, ensure_ascii=False, separators=(",", ":")))
-
-
 def osm_segura():
     """Los servidores de reserva de OpenStreetMap a veces están incompletos: si llegan bastantes menos que la última vez buena, vale la copia."""
     c = "tools/desa_osm.json"; B = osm()
@@ -109,7 +92,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm_segura(); calles(); L = list(A); P = pueblos()
+    A = idena(); B = osm_segura(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))
