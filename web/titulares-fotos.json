@@ -1,5 +1,8 @@
 {
  "temas": {
+  "olentzero": [
+   "olentzero"
+  ],
   "osasuna": [
    "osasuna",
    "el sadar",
@@ -72,7 +75,6 @@
    "romeria",
    "romería",
    "carnaval",
-   "olentzero",
    "cabalgata"
   ],
   "concierto": [
@@ -655,6 +657,9 @@
    "tit-pueblo-c82a2b61bec.webp",
    "tit-pueblo-c7a0cf8d575.webp",
    "tit-pueblo-c766c48723b.webp"
+  ],
+  "olentzero": [
+   "tit-olentzero-c761abd80e0.webp"
   ]
  },
  "creditos": {
@@ -1341,6 +1346,12 @@
    "l": "CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:Navarra,_pueblos_1990_02.jpg",
    "t": "Navarra, pueblos 1990 02.jpg"
+  },
+  "tit-olentzero-c761abd80e0.webp": {
+   "a": "Joanbanjo",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Olentzero_a_Pamplona.JPG",
+   "t": "Olentzero a Pamplona.JPG (recortada)"
   }
  },
  "_info": "Lo genera tools/fotos_titulares.py. Fotos propias por tema para los titulares."
