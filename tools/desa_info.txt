@@ -1,6 +1,6 @@
 Generado 2026-12-23 · 541 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
-OSM (https://maps.mail.ru/osm/tools/overpass/api/interpreter): 83
+OSM (https://overpass-api.de/api/interpreter): 83
 Unido a RÁPIDA: Polideportivo Municipal de Noáin ← Polideportivo Municipal (L-V: 08:30-22:00 / S: 09:00-14:00 y 17:30-22:00 / D: 09:00-14:00)
 Unido a RÁPIDA: Centro de Salud de Noáin ← Centro de Salud (Abierto 24 horas)
 Unido a RÁPIDA: Ayuntamiento de Leitza ← Informazio gunea (24 horas - 24 ordu)
