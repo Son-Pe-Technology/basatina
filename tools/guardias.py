@@ -29,9 +29,21 @@ def calle(s):
     s = nrm(s); n = re.findall(r"\b(\d+)\b", s)
     return set(w for w in s.split() if w not in VACIAS and not w.isdigit() and len(w) > 2), (n[0] if n else "")
 
+MARGEN = 2   # días de guardias guardadas por debajo de los cuales el fallo ya es serio y GitHub nos manda el correo
+def sin_datos(motivo):
+    """La fuente no responde o viene vacía: no se toca lo guardado. Solo es un fallo si quedan menos de MARGEN días (23 dic. 2026, Sonia)."""
+    try:
+        t = open("web/guardias.js", encoding="utf-8").read()
+        ult = max(x[0] for x in json.loads(t[t.index("{"):t.rindex("}") + 1])["g"])
+        quedan = (datetime.date.fromisoformat(ult) - datetime.date.today()).days
+    except Exception as e: print("::error::%s y no se puede leer web/guardias.js: %s" % (motivo, e)); sys.exit(1)
+    grave = quedan < MARGEN
+    print("::%s::%s. Seguimos con lo guardado, que llega hasta el %s (quedan %d días)" % ("error" if grave else "warning", motivo, ult, quedan))
+    sys.exit(1 if grave else 0)
+
 def main():
     b = get(URL)
-    if not b: print("No se pudo descargar"); sys.exit(1)
+    if not b: sin_datos("No se pudo descargar")
     filas = list(csv.DictReader(io.StringIO(b.decode("utf-8-sig", "replace"))))
     # posiciones: farmacias de IDENA (web/servicios.js)
     try:
@@ -60,6 +72,7 @@ def main():
         try: de, a = int(float(r.get("desde") or 0)), int(float(r.get("hasta") or 0))
         except Exception: de, a = 0, 0
         out.append([d.isoformat(), de, a, loc, r.get("grupo", "").strip(), dir_, r.get("farmacia", "").strip(), (r.get("telefono") or "").strip(), pt])
+    if not out: sin_datos("El fichero ha venido sin guardias")
     out.sort(key=lambda x: (x[0], x[4], x[3]))
     res = {"t": time.strftime("%Y-%m-%d %H:%M"), "g": out}
     open("web/guardias.js", "w", encoding="utf-8").write("// Farmacias de guardia de Navarra (© Gobierno de Navarra, datosabiertos.navarra.es, CC BY 4.0). Generado por tools/guardias.py\nwindow.GUARDIAS=" + json.dumps(res, ensure_ascii=False, separators=(",", ":")) + ";\n")
@@ -67,6 +80,5 @@ def main():
     INFO.insert(0, "Generado %s · %d filas leídas · %d guardadas · %d sin posición · días %s → %s" % (res["t"], len(filas), len(out), sin, fechas[0] if fechas else "-", fechas[-1] if fechas else "-"))
     INFO.append("zonas: " + ", ".join(sorted(set(x[4] for x in out))))
     open("tools/guardias_info.txt", "w", encoding="utf-8").write("\n".join(INFO) + "\n"); print(INFO[0])
-    if not out: sys.exit(1)
 
 if __name__ == "__main__": main()
