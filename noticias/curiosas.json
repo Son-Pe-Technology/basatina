@@ -1,5 +1,5 @@
 {
-"t": "2026-12-23T05:25Z",
+"t": "2026-12-23T11:25Z",
 "turno": "2026-12-23-m",
 "dest": [
 {
@@ -89,6 +89,13 @@
 ],
 "items": [
 {
+"t": "Shark se suma a un récord Guinness de polvorones en Valladolid para demostrar su capacidad de limpieza",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVgySktnWFZLM1BYNGRGSkhqNkJOcGM4Y3E3UTFiQWlnU2FsRWZ3TEJldHVDSkpxZ25tdno1YmZ4UlRCX2swa0NGQk50Ul9TR0cybkdHTUJaT1k3bUxXSXBnQV9zdldWREZfd2N3TDhIODZlRFZHV1kyZWtGdE41TENaSU9RVFh1SkViN0JUeXZQVURNcDJmYVM0WThNUE1mMzhsR2dR?oc=5",
+"f": "elpublicista.es",
+"d": "2026-12-23T09:55Z",
+"p": 6
+},
+{
 "t": "Productos gourmet de Galicia, panadería artesanal y un récord Guinness aterrizan en un local de Vigo",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejlYQU1XVUtzb3d0eThaMGcxd1ZvZFQ2bUxsVU5wWGQ1MU1JV1ZhVURrbDVzRlRzUkFtOE1uR21EYmxobFVRMFhQVFhDVW5XWXF2NTRDalJERGwwNy1obi1pelVET2d6VHJ6WTk2SV9WcUlQVHV2XzZXdWJUaW5zVTIyT3FCUEVvVHJMTGF2TWRhc01XY2hfNkx3RFJXaF9MbTVOc05uYTVUY2IwdnVyVjhrZktxVWZlMXBpVXMzemhtV2U5TFZhRUpYUGp2bHPSAdQBQVVfeXFMUG9CalVTM2RPNE96V0FoT1JBWXVudkpCNjRBTUxhdkhTeVhzT24yUTUtWHlteTdUX05wenU2ZHBnOUJEWmZINHFtNVdobXdpQzhyNWtvX0p4Y3lVQTh3VE91WUhIZzRfU3NzSUlnWDZhRjJsVHhFc2dZc3I1ckJRZ3FlRW5OY1NGMUlEVXdvTGdDNHZGTDBWTGVGeFhxSHF2Xy1tWUtoR19TQk9zMUhaTjJ4TFJ5Ry11ZTVIYVFfOHpmZHhFendmLS1ELTFTTEtTLXVqbHM?oc=5",
 "f": "Metropolitano.gal",
@@ -101,13 +108,6 @@
 "f": "Viajar",
 "d": "2026-12-22T12:48Z",
 "p": 6
-},
-{
-"t": "La divertida anécdota de un bético en el Teatro Real durante el sorteo de la Lotería",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcHc2anJleGlEQ0IzQU5BeGgwX3dRSE1mZ3lmXzlldnA3eU5wb24zd041eEZscjlPbWVZVEJWbXROYW5UQWJBbDl0VWU0V2FTLXFtVWJ0b2NQRWh3eWhHZHp1Ny1RQk82dHptNkZTWFprRV9Bb2puV2JTY0NEVGFQa2xlTVFBbmxDY05iUF9seFBwVlN3Qlc3SERCc2FqYndPUkdkMmlBTkdxbG9HdnpNSHEtMDI2UUpMb3E1LTFYUjBmbGvSAcgBQVVfeXFMTm15ZjJpMXZvQnZ2OTVxTFdienRMcVZDcG1iT2xSeURLRlBSRVJ0bnVMY21rU3hqWjR3alJvY3NqcWM4UzFhUEZGX0hsZ002bG9VdFdpU0NURkxmZE5RTW9TSjdhczhqbGwwcXVmQWJMUEdGLXRpSEx1cDlMenFsT2hoU3VMNjZMT0FKdGE3QkxLUzdDUFFodTdlS25Lc2pmNWhneWpXa2ZSOGJKSVF1Y1JuVUNUTWx0V3dyak5icFlHWEtySTkyTjA?oc=5",
-"f": "El Debate",
-"d": "2026-12-22T10:30Z",
-"p": 5
 },
 {
 "t": "Valladolid hace historia a ritmo de polvorón con un nuevo récord Guinness muy navideño",
@@ -124,25 +124,11 @@
 "p": 5
 },
 {
-"t": "El récord Guinness de comer polvorones lo tiene Valladolid",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYkhqQTlweTVwMEpobl9rQWFkaVE2R3Faa2NnZUE1RUV4MktMVG5kWnh0V2dHOWVEQnFDN0NSUEllR0RTdk1QaWFGeEJKbVl2azRWZFpJVmMzc1hZQW1TeXFLSjhqb21RQXUtQ3lmUzdNQWZQRUZpU2lfajhlZEs0OWRWMmFBZ3RvemVMR1hIRXRjeVBkdHBodEYzRmc1VkRRVFh2S2tFSlFxSnVfYTFNZGlQY3lUMW1vbm5tLVJSNl82OUhRdUdSS9IB5AFBVV95cUxPcmI4OXQ4YThXZVpoeHNBeTBZUFl1aVNoSE9ua1BDUWJHdXRyQ2Q1X3NmWGsxTG1INl8xT0FkOGpoWjhORW9jNlZpUmM2TWxRMVAwaldSRW95UTlIWDBfbTlKRHotT3ZLM1ZzbENfRGJ4NzN2encxaWhGUHVmZDdlRVl5UTNCQ1QyMFBJY1ZjUlA4eEFRaGt2eHFaRXIyQ1pOM0FGMTA4WkJ6dHZ0LWlWSFg5V3JEdUFrWXRXakozUzJlNC1ZTVlaZ2Utdm5hZ3U4eVowQXBMX0JLZWxoNC1DSDM2c0Q?oc=5",
-"f": "La Voz de Galicia",
-"d": "2026-12-20T10:51Z",
-"p": 5
-},
-{
-"t": "Carrera de Papá Noel de Madrid: la historia del intento por superar el récord Guinness",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN3ZWZnFUeUpLWnkwM3BVOG9iTTFTanhBVTlxdmRuaFBtOUxFeS1RU2VGNzQ4OFk2NEEzZkY4YjZVajRrRjlxbUhLdzB5Zy1zVUhKelE5d2JETzUtajFIVkxPOFRadTk4cVNBZl9oOW5xVTRZUVNtcWFxUHBfRXR2NERMa3dfemhpVzZ0S212bko5cTltMThKWmpkOWFVTGFIemQtVThDN1Bxa2czOVpNYmdDTEdpRlR5WVZFQWRCTdIBxAFBVV95cUxNUlRpTllyVmFFMWZnT0JqdlJTTG85cDFjVUdEUXBGWDdjWnpicnBPVVBMOVpCWFpkSThFekltT1J5Tk1DRGh2bkxZSXd6RFdkNGFYNW1ieUJBVVhvVVVBSnRxWTNRd1pjUmRnQ09IQTNOUm9VbnV0TUlmMllBZnpBUUdlN056SEVCaE5GSU9jYllCQ1J3bmY2WmotS3RBWmRRRHJpVU9NLUtWYTZlLU1EYjRuVEpwRnE3X2NzN3BHWld5cThk?oc=5",
-"f": "Demócrata",
-"d": "2026-12-20T08:56Z",
-"p": 5
-},
-{
-"t": "Valladolid bate el récord Guinness de personas comiendo un polvorón a la vez con 1.195 participantes",
-"u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSjNHQ3liV1N1Q2EwbF9vRmo1dzVJOUxtVmNRZnVzdzRqSm5EXzFTcFVaU3JzLV90ZGxDLW1JZlRxWm9zYk96Z2wtLWpFM0M1YlB2eFdhSW1PNC1DalZXYVpIclRfLXRtc3lJRjJHaW44UzJILVQxT3RLSUE4NzZ1QWJ4dW5WLXNGNS1DQmxQMFl2QjBFLUJhVER4eXJUTWFqU3VnSUMxR2hQbEh1cTBlX3hJZ1hWVXZLeUM4VzNFdU9neXRZM0o4aTNrd2x2Mi1pWFpmeHFTZE85c3dNU3YyRG14Vi1ZenhZNnZoNXJYTjlrVzV2VHR30gGLAkFVX3lxTE5pRjlOaUctRXBFMDVxRWt0bzVUaElqMUNMbFdDYUdSbFlrdUZ6UU0wZW55Q3V5R2c1bHhHa0VWbE50TWFRcnRfMHRjaGMzcHFmbF9QZGFTMmd2VWlTZ3F3THQtR1JSYnB4MkpXZ243NllvRjkwWU03MXQ0anlIdDNjRThHbjFPYzFzVHF4YTVHajBTTEVMY3RPYWx5WjZvNFA2TmpZQ1l1dEZBLUJhbldNQmE4bml0QnpVV3pMTUxOS1pwVWhzLVY4cFF2VzF5aFRvNGVOZlVIV0VnM0ctSTJGLW5GUEIyaXVvZEV3X2M5N1RRUmtVVzcxNnJjRF9jclQ5R28yVUlLMDR2Yw?oc=5",
-"f": "Cadena SER",
-"d": "2026-12-20T07:32Z",
-"p": 5
+"t": "Salillas canta con Rosana para batir el récord mundial",
+"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDlUS1p1Zml2TFY3MkVHdDF6ejFDZ0VDR1J3TjJqQWZjOGZYQ1p4OEVXclNXV1pObmZmV3FJdWJpN1dBU0VhRmtPZ3VvOERJb1JqQzEyZHJRLUNzUnFRUUFYbGdPQUM3TlVibEdjN2JfcElfdUdyWEl4c0thTEhYNjVfd0Y2bVZ4aU9iV1BrQW5Xa2QwdzFZSkhmQ3haVUhnSGhnWnljVjlGZlVkWUFnZElQQW81bTTSAbwBQVVfeXFMTjlKYjM2X0piNUtDR2VYSFY2S25KMU5XTGtLdzlZRFVMczRMenZJUVB6WlYwNE1lY25HNDVKQWdlamZBV0NiVnRKam1pUTBTQ0hnSV80Q3B0a2wwRloybkdTQ0w3dmFacFdObkJQN0ttcHF3SVYzNzVBbDlxMXMyeUdvUDc0b0xkekt6YkliakVqSHF4UllhMk1pR25oeWJlT05hTjBfQTVuOU1xZ01NRXhKM21nUHZmNlpmMm4?oc=5",
+"f": "El Periódico de Aragón",
+"d": "2026-12-23T10:50Z",
+"p": 4
 },
 {
 "t": "Los 10 secretos de Harry Potter que desaparecen al doblarse al español: \"Son juegos de palabras imposibles de traducir\"",
@@ -152,17 +138,10 @@
 "p": 4
 },
 {
-"t": "La curiosa historia del número de lotería que hizo ganar más de 26.000 euros a Felipe VI y Letizia el día de su boda",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kMkVLRU9yMk5naC1HM3MtZ2J5cUR4RFp2NjhDeUxZTHVlNEpnenIwX0pXWU02N0xXRzZ6NlVLdU9MQ05VcWhBYmpsTVJBNVExZ0lqSjd1TFRrUWlCdVg2aGtvYm54QnFkckZUc0YxN1hGdndlV2Vwa1ZrNWZYQQ?oc=5",
-"f": "Qué.es",
-"d": "2026-12-22T07:30Z",
-"p": 4
-},
-{
-"t": "El curioso truco del Teatro Real para que las bolas de la Lotería de Navidad no rueden si se caen",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVHQ4aDFMR00tS3AyUUZ5WFRiSHJDdDlscUx1YzdwaVFCbVNrTGNITVMxbThhTUpmTGZXUjQyMzM2MUM3S0VIOFBlWW5VQ1VLMzQtdVV1UTNVTVJhTDVOMV9BWFJyQklwb3lVcV9rNGlBcHB0eDB5VFQ1MElGdHpBalhDUUJvS05GTVc3cExTOG1mbktURlFidkh2UERSOXl5VzZVTndWVGh1LVp1M1k4MnQwRGFFX3NfREF3WVpGTnlVSXhwQ1BSSm5uQ3DSAdIBQVVfeXFMTkhMLVRCSXMxTUJkXy04N2hnV0M2Rmp1QmJhOXRKRHB4YmtEajc2OXZ4SlZlcHFJMW1YTkk0VUUxQkFXRWgtUXdqLUlZX1lwcVZROF9XSnU0S25HQnREUFJOTGJTMlFTZEx6RkgyUjI4SWdrWlhaUmdPb05ZNmpvYjhwc29KZVFkVVBKcU1TR0w2U0lXV1M0a3JrTVd5MDFyOE9IcmlzcTJMaFFkbnNPZlR5SVY1MXQxOXFCQk1PRk5iM2l5Qmw2d3RBQ0hCanBvZFJR?oc=5",
+"t": "La divertida anécdota de un bético en el Teatro Real durante el sorteo de la Lotería",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcHc2anJleGlEQ0IzQU5BeGgwX3dRSE1mZ3lmXzlldnA3eU5wb24zd041eEZscjlPbWVZVEJWbXROYW5UQWJBbDl0VWU0V2FTLXFtVWJ0b2NQRWh3eWhHZHp1Ny1RQk82dHptNkZTWFprRV9Bb2puV2JTY0NEVGFQa2xlTVFBbmxDY05iUF9seFBwVlN3Qlc3SERCc2FqYndPUkdkMmlBTkdxbG9HdnpNSHEtMDI2UUpMb3E1LTFYUjBmbGvSAcgBQVVfeXFMTm15ZjJpMXZvQnZ2OTVxTFdienRMcVZDcG1iT2xSeURLRlBSRVJ0bnVMY21rU3hqWjR3alJvY3NqcWM4UzFhUEZGX0hsZ002bG9VdFdpU0NURkxmZE5RTW9TSjdhczhqbGwwcXVmQWJMUEdGLXRpSEx1cDlMenFsT2hoU3VMNjZMT0FKdGE3QkxLUzdDUFFodTdlS25Lc2pmNWhneWpXa2ZSOGJKSVF1Y1JuVUNUTWx0V3dyak5icFlHWEtySTkyTjA?oc=5",
 "f": "El Debate",
-"d": "2026-12-22T07:19Z",
+"d": "2026-12-22T10:30Z",
 "p": 4
 },
 {
@@ -173,18 +152,32 @@
 "p": 4
 },
 {
-"t": "Una familia celebra las fiestas con sus hijos, sus perros y sus cabras, y su vídeo se hace viral",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEpSWGpWRV81X2JoRkhiYjIzYm5qTmRpWG9JS0xHMDFiSWJQR1diQ0NmUWFBVGh4S0lUSDRjQ0NPYjJEMWFCbTdpelhwS21HbXhIX3Zxb3JfQVVLZ0tpNmtvTzRqRGpUdUVFVXVvampWbVk1bzNkRjFmM2tud1VJNENoRmZndDBGV19jQmt3RXBrWUJjcUp0OEJTQ1dyQWtmdW9ZZ1poTFB3Vm9FRmxOWDVXTVJTcHJIcThrc0ZxVnJQcUdKWXc?oc=5",
-"f": "wamiz.es",
-"d": "2026-12-21T08:50Z",
-"p": 4
+"t": "Dalí y su surrealista manera de felicitar las navidades",
+"u": "https://www.elcorreo.com/culturas/arte/dali-surrealista-manera-felicitar-navidades-20261223194927-nt.html",
+"f": "El Correo",
+"d": "2026-12-23T09:20Z",
+"p": 3
 },
 {
-"t": "Un gato se subió al tejado de la cuadra y sorprendió a un semental curioso",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGJTcmhobEd3SWtKT2FTbmhiUnNIb1ljZnVJYVVfYzZsNDd4RW9DQnZ1OHl4U2R6dGJCbFNrNmMwTC0ySzhWTkNGOC0tcmR0eV9MQUZsUmxOUDk4NnN2aU9FQzFTVUVGc3o0TEZ2UFR5ZERqZHJVZ3ktQ1JpdkNpbjNRall4aWdXQmwtX1pDajJ4cHl1UHhLQVRxWEVZUUg0VWs4QzNxaDV0OWs?oc=5",
-"f": "wamiz.es",
-"d": "2026-12-21T06:27Z",
-"p": 4
+"t": "La historia viral en LaLiga vista por 10 millones de personas: \"Hubo beso para compensarlo\"",
+"u": "https://www.20minutos.es/deportes/futbol/historia-viral-laliga-que-ya-han-visto-mas-10-millones-personas-no-salimos-contentos-pero-hubo-beso-para-compensarlo_7077006_0.html",
+"f": "20minutos",
+"d": "2026-12-23T08:40Z",
+"p": 3
+},
+{
+"t": "Seis recomendaciones veterinarias para disfrutar de las Navidades con perros y gatos",
+"u": "https://www.20minutos.es/animaleros/seis-recomendaciones-veterinarias-para-disfrutar-las-navidades-con-perros-gatos_7074309_0.html",
+"f": "20minutos",
+"d": "2026-12-23T06:29Z",
+"p": 3
+},
+{
+"t": "\"Cuesta poquísimo esfuerzo crear un engaño, pero uno enorme desmentirlo una vez se viraliza\", el crecimiento de los deepfakes ya asusta",
+"u": "https://www.20minutos.es/tecnologia/cuesta-poquisimo-esfuerzo-crear-un-engano-pero-uno-enorme-desmentirlo-una-vez-se-viraliza-crecimiento-los-deepfakes-ya-asusta_7066380_0.html",
+"f": "20minutos",
+"d": "2026-12-23T06:00Z",
+"p": 3
 },
 {
 "t": "El curioso jardín asturiano con más de 900 especies de plantas decorado con 35.000 bombillas y material reciclado por Navidad",
@@ -215,10 +208,10 @@
 "p": 3
 },
 {
-"t": "Dalí y su surrealista manera de felicitar las navidades",
-"u": "https://www.elcorreo.com/culturas/arte/dali-surrealista-manera-felicitar-navidades-20261223194927-nt.html",
-"f": "El Correo",
-"d": "2026-12-22T23:05Z",
+"t": "Ahmed Darwich, formador de programadores: \"Reescribir sistemas Python, PHP o Ruby a lenguajes como Rust y Go no es solo por el meme\"",
+"u": "https://www.20minutos.es/software/ahmed-darwich-formador-programadores-reescribir-sistemas-python-php-ruby-lenguajes-como-rust-go-no-es-solo-por-meme_7076629_0.html",
+"f": "20minutos",
+"d": "2026-12-22T21:00Z",
 "p": 3
 },
 {
@@ -292,52 +285,17 @@
 "p": 3
 },
 {
-"t": "La Virgen lotera vuelve hoy a las calles de Sevilla: la curiosa tradición que une devoción y Navidad",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2xSSTRmS0oyUWpYNHBSSThkVVlQTWY1bjBNVy1VV1h5NnFWc1ZnVlZBMm1lQ1czZHkxN2ZlZWU1UXRzcVc3alVyMTNnWWMzTEh5ZUJhU3ZtQmN5UUhCMllUNW9VRVNSZTBfWVJzVnZCLW9sd0NydmJZdmRkUG5ubDF0V29GT3lWUWJjT3QwSWcwU1JLdFUtektibEd0Sy1PMEpVdGZlemFJVXRIRDZ2UktEUjdZd2JCLW1oOUUzVUpLLVnSAcgBQVVfeXFMTm5PNEdWZEdQUlBZcUhYdmo2T2ZucjAtV1hEaktVeGlEcGVBZ3hiSm1MQnc3cHpIZ3ZzTzFNMXFKVWxGS2F5UjNUYWZuMlZramdFak8ycVFKbVZ5MjREOVF4UWt3bUxRTndFSW9PMERMUk5CQkxWR1B1Z3kzNjYzLURod0xNaTh1SGRONVVBZlVfY0ZTeG1HNG1VaUhQTGJUOWp3MFpqVzYzNmt5cVdHOVFBRjNLTllsS3JsUzIzV1QyY1cwX3l2U0k?oc=5",
-"f": "El Correo de Andalucía",
-"d": "2026-12-22T11:15Z",
+"t": "La curiosa historia del número de lotería que hizo ganar más de 26.000 euros a Felipe VI y Letizia el día de su boda",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kMkVLRU9yMk5naC1HM3MtZ2J5cUR4RFp2NjhDeUxZTHVlNEpnenIwX0pXWU02N0xXRzZ6NlVLdU9MQ05VcWhBYmpsTVJBNVExZ0lqSjd1TFRrUWlCdVg2aGtvYm54QnFkckZUc0YxN1hGdndlV2Vwa1ZrNWZYQQ?oc=5",
+"f": "Qué.es",
+"d": "2026-12-22T07:30Z",
 "p": 3
 },
 {
-"t": "Sevilla: Adam Cohen llevará a INSÓLITO un homenaje al legado de su padre",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlpfSV9XbFJydzdwMDdGYk9MTUlCcUpIdWtHak82Vk5qdGQ1Ti1ORGlNdDhHTnpRNUplMzQtemFDNmp4ckpRaDY3Rkh2UzVvMHB1VGpPWTJoc19SbFlRSGxVTV9kazZVT09GSlAwb0tIenlTdE1OUEhsaU9mZ3Zadl9DNHJlVnRoa0VkLXJnTjd5WjJMdG5YU0VOZUpFczlrQlFfOC1pTUNZb3RHZjUwSFNrdXd3TUtXUjA4ZHlB0gHDAUFVX3lxTE4xejZlTGo3dkV5aFZrLVNRXzlfN0JmRlRwcGJoYXpvWWttelFkeXBWQ2d6OTlsaXNsSU1WVGUxbjZPWU5SczRwTF9adlo4U3lDbGsxMHRxS1ZlejFZWGFPZzI4ZS1PSVNoaE82ckFHSlpqRE9HUVV2ZlRHY0d4REE1bVBSaldabmM1R3h2SzdWMlFjeE1NTm5IckJlczhqbkpQakdIRjhGazEwVXhsRGZHd2FqN0VkNkxsd3ZSazFLSjdicw?oc=5",
-"f": "Diario Avanza",
-"d": "2026-12-22T11:07Z",
-"p": 3
-},
-{
-"t": "Les falta un tornillo, pero les sobran millones: la curiosa calle donde ha caído un quinto premio de Navidad",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnE2Z1M1QktfcmV4U1B4cDFlS1JtdWJQTGdkUzU2ZWtuYTZJUGZGTWpMcHhpSkRlV3FfNjBCWDdsSjJ0b0ZvVlUwQnFIdWVIbmhzaGhBaVRSQk5iYkNoN1ZJTndFOExnRGZaWXM4MTFCS19EXzVHclBGS19xZ09BZGRndWg2bWtUT3BzRFdST0ltVW8xWEtiUHpB0gGfAUFVX3lxTE0xQXptRlo4YmZRY0VVbF9fRS1FN3R1Q0RfTnF1dDUxNFRCTHJfQ2E1dzhIalVVQTZnT0txX1lQdVZFalNsNldHLUItUWhoTk5zTjlCZjVSX2tmTlRJUmxaRE1CNV9jY2N3dFhmbG9CUGt2ZFg5YXF6QzJ0LVE4MHlBQk9oYUVTWjRpVEtmdlRKeGtVM0tkbExMRDFZZ0lIQQ?oc=5",
-"f": "La Provincia",
-"d": "2026-12-22T11:05Z",
-"p": 3
-},
-{
-"t": "El insólito fenómeno de los 'bertsolaris': ocho horas de ingenio improvisado ante 13.000 espectadores",
-"u": "https://www.lavanguardia.com/local/paisvasco/20261222/11714252/insolito-fenomeno-bertsolaris-ocho-horas-ingenio-improvisado-13-000-espectadores.html",
-"f": "La Vanguardia",
-"d": "2026-12-22T09:20Z",
-"p": 3
-},
-{
-"t": "Los reyes fueron agraciados con un premio de la Lotería: el número, las anécdotas y lo que hicieron con el dinero",
-"u": "https://www.20minutos.es/loterias/loteria-navidad/los-reyes-felipe-letizia-fueron-agraciados-con-un-premio-loteria-numero-las-anecdotas-que-hicieron-con-dinero_7076534_0.html",
-"f": "20minutos",
-"d": "2026-12-22T09:06Z",
-"p": 3
-},
-{
-"t": "El Mundial de 2026 se cuela en el Sorteo de la Lotería de Navidad con una curiosa imagen",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHdkVHVRT1BNNVZ6enQ1V1VOVFZRUjNlU3dNdkVvNWdtV3htem1WdzVuX1laOV9YeHB2c0IxS2hxLVNzaUptSTFtdWNMRzFXWUdWN05GWDVyRWl0M25BT3pTd25CSGhBRC1rejhUbUx5dW1tNzFxeUtobWxYWGhXcWxrVzQyVGx4Wkd6MVBQZ0R3d2lKVlk0dk80OTNyb2ZHWjZ0aDBiRUFjLTNjdnFNb3hOeVo3QQ?oc=5",
-"f": "El Pespunte",
-"d": "2026-12-22T08:43Z",
-"p": 3
-},
-{
-"t": "¿De qué están hechas las bolas de la Lotería de Navidad? El curioso material que las hace únicas",
-"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRG9QMGxGWUxJVVZVYWFDWnR4WFpDVjNYdERJdDlPWFNGQlV4dTM2WlgwLTBwc1R6TnpuOUJjc2pqRmR0cHNvcHVBU0ZTWS0waTJDMmFGMGoyNk9fU2Z1UGhPSHd6U2lsMW1XcG1FSk1rN1E5dWRUQnJKZ2RqTFprc09LdFRURi01eWk1Um1FaWg4Skl6MUdoNm5fOFlCeUxxaDNWZGNWTHFqQWh4MWU3bWZ1SG5HY1BkTFBxUThua3VZZG5DdHZFVjdtVXdYRkdLMklnZUx0OWp2T0N5bHIwWUUxcFpibUY3RTR4VUNyONIB9AFBVV95cUxNSFU1VXNUTjU4LTlsOFpJR2ZSTGdVTDI5RG9aZkh5MjEwd1NFdTI5QzdEQTZWRG5iMzR5UUx0TFRvbXA4c0VxV3JKTGYzMzl6Qy1aWHZPbnFuZWVPRWpNenJDS184TlhtNlQ0RFBmQjNnSEIxSXoyNEsydlZETGhvVGlHandYcEN2MWJaLWMwZ1VOSUtmeHpSNzYtYjh2X2ROSFNDY2piejlXbUFrMmd6a25wdmNZYkdIVjJGeWNZVmNFU1RKcFE2UWd0bUxPTmxwVjQycDk3VDJ2NWNWTzR1ejZRYzFncnQ1ZVFBT2hEMFhMTDdZ?oc=5",
-"f": "The Objective",
-"d": "2026-12-22T08:14Z",
+"t": "El curioso truco del Teatro Real para que las bolas de la Lotería de Navidad no rueden si se caen",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVHQ4aDFMR00tS3AyUUZ5WFRiSHJDdDlscUx1YzdwaVFCbVNrTGNITVMxbThhTUpmTGZXUjQyMzM2MUM3S0VIOFBlWW5VQ1VLMzQtdVV1UTNVTVJhTDVOMV9BWFJyQklwb3lVcV9rNGlBcHB0eDB5VFQ1MElGdHpBalhDUUJvS05GTVc3cExTOG1mbktURlFidkh2UERSOXl5VzZVTndWVGh1LVp1M1k4MnQwRGFFX3NfREF3WVpGTnlVSXhwQ1BSSm5uQ3DSAdIBQVVfeXFMTkhMLVRCSXMxTUJkXy04N2hnV0M2Rmp1QmJhOXRKRHB4YmtEajc2OXZ4SlZlcHFJMW1YTkk0VUUxQkFXRWgtUXdqLUlZX1lwcVZROF9XSnU0S25HQnREUFJOTGJTMlFTZEx6RkgyUjI4SWdrWlhaUmdPb05ZNmpvYjhwc29KZVFkVVBKcU1TR0w2U0lXV1M0a3JrTVd5MDFyOE9IcmlzcTJMaFFkbnNPZlR5SVY1MXQxOXFCQk1PRk5iM2l5Qmw2d3RBQ0hCanBvZFJR?oc=5",
+"f": "El Debate",
+"d": "2026-12-22T07:19Z",
 "p": 3
 },
 {
@@ -345,13 +303,6 @@
 "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3dlZ2pSVmt1S1cycEI1ZFFkZUd0Nlowcm9HdnRKbFctU3dVV3BTQnJLaFM3MzdFb1JBRnpSWE5DSkxhWGczOFFmbzU3NHFHWmxSRFNFWjUteXRsWkJiZm1yM212YlFjQ0ZBY2JpQ04yX09heTRhYkxnUEQzREhwRFJ1cFgzaG9VaVBnZ01sSjhQTWM?oc=5",
 "f": "El Confidencial",
 "d": "2026-12-22T04:00Z",
-"p": 3
-},
-{
-"t": "La historia de Raphael y José Bono: una curiosa amistad que los convirtió en consuegros y que comenzó mucho antes de la boda de sus hijos",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkdUb3J3UFo1OUlqSUlTZjZpQUgtMkZDS0dxSElyRmpRT3pudHhpb0JrREtCbVl4QnBLWGRNbHIzUTdpOTFfVjZDcjJrSTNONEFaYzR5QnJTZWRSZXFHMzRJQVRiZGJvR3Ryc0ZOX05VREhnRUlubnhUWGI5LUp0dUZLM25Ua3BxSEtrVkdPbFhrdms1ckIzcWNZaVlXOUR20gGmAUFVX3lxTFA4Ujc2MGlHYWlucHhXVUppNDZ1R0RHNU9fZHVTTTZjSmlTV05uX1lCV0FTd0RQVFV1Sl9yNkRESGdRcjI2SktqRXFKa2xIelJxOE9yTF9Bc1pBQ1ZjdnZBR0ZsU0pRRzJYbDNpd3ZZeXRFRXkwalhuUUZqckRkUmotOFl6YS1GUHpaWWs0OHhkV3BRU3dwSWZtMnV6VlRCVjkzREM3amc?oc=5",
-"f": "The Objective",
-"d": "2026-12-21T06:30Z",
 "p": 3
 },
 {
@@ -367,6 +318,55 @@
 "f": "Telecinco",
 "d": "2026-12-20T15:49Z",
 "p": 3
+},
+{
+"t": "La Virgen lotera vuelve hoy a las calles de Sevilla: la curiosa tradición que une devoción y Navidad",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2xSSTRmS0oyUWpYNHBSSThkVVlQTWY1bjBNVy1VV1h5NnFWc1ZnVlZBMm1lQ1czZHkxN2ZlZWU1UXRzcVc3alVyMTNnWWMzTEh5ZUJhU3ZtQmN5UUhCMllUNW9VRVNSZTBfWVJzVnZCLW9sd0NydmJZdmRkUG5ubDF0V29GT3lWUWJjT3QwSWcwU1JLdFUtektibEd0Sy1PMEpVdGZlemFJVXRIRDZ2UktEUjdZd2JCLW1oOUUzVUpLLVnSAcgBQVVfeXFMTm5PNEdWZEdQUlBZcUhYdmo2T2ZucjAtV1hEaktVeGlEcGVBZ3hiSm1MQnc3cHpIZ3ZzTzFNMXFKVWxGS2F5UjNUYWZuMlZramdFak8ycVFKbVZ5MjREOVF4UWt3bUxRTndFSW9PMERMUk5CQkxWR1B1Z3kzNjYzLURod0xNaTh1SGRONVVBZlVfY0ZTeG1HNG1VaUhQTGJUOWp3MFpqVzYzNmt5cVdHOVFBRjNLTllsS3JsUzIzV1QyY1cwX3l2U0k?oc=5",
+"f": "El Correo de Andalucía",
+"d": "2026-12-22T11:15Z",
+"p": 2
+},
+{
+"t": "Sevilla: Adam Cohen llevará a INSÓLITO un homenaje al legado de su padre",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQlpfSV9XbFJydzdwMDdGYk9MTUlCcUpIdWtHak82Vk5qdGQ1Ti1ORGlNdDhHTnpRNUplMzQtemFDNmp4ckpRaDY3Rkh2UzVvMHB1VGpPWTJoc19SbFlRSGxVTV9kazZVT09GSlAwb0tIenlTdE1OUEhsaU9mZ3Zadl9DNHJlVnRoa0VkLXJnTjd5WjJMdG5YU0VOZUpFczlrQlFfOC1pTUNZb3RHZjUwSFNrdXd3TUtXUjA4ZHlB0gHDAUFVX3lxTE4xejZlTGo3dkV5aFZrLVNRXzlfN0JmRlRwcGJoYXpvWWttelFkeXBWQ2d6OTlsaXNsSU1WVGUxbjZPWU5SczRwTF9adlo4U3lDbGsxMHRxS1ZlejFZWGFPZzI4ZS1PSVNoaE82ckFHSlpqRE9HUVV2ZlRHY0d4REE1bVBSaldabmM1R3h2SzdWMlFjeE1NTm5IckJlczhqbkpQakdIRjhGazEwVXhsRGZHd2FqN0VkNkxsd3ZSazFLSjdicw?oc=5",
+"f": "Diario Avanza",
+"d": "2026-12-22T11:07Z",
+"p": 2
+},
+{
+"t": "Les falta un tornillo, pero les sobran millones: la curiosa calle donde ha caído un quinto premio de Navidad",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnE2Z1M1QktfcmV4U1B4cDFlS1JtdWJQTGdkUzU2ZWtuYTZJUGZGTWpMcHhpSkRlV3FfNjBCWDdsSjJ0b0ZvVlUwQnFIdWVIbmhzaGhBaVRSQk5iYkNoN1ZJTndFOExnRGZaWXM4MTFCS19EXzVHclBGS19xZ09BZGRndWg2bWtUT3BzRFdST0ltVW8xWEtiUHpB0gGfAUFVX3lxTE0xQXptRlo4YmZRY0VVbF9fRS1FN3R1Q0RfTnF1dDUxNFRCTHJfQ2E1dzhIalVVQTZnT0txX1lQdVZFalNsNldHLUItUWhoTk5zTjlCZjVSX2tmTlRJUmxaRE1CNV9jY2N3dFhmbG9CUGt2ZFg5YXF6QzJ0LVE4MHlBQk9oYUVTWjRpVEtmdlRKeGtVM0tkbExMRDFZZ0lIQQ?oc=5",
+"f": "La Provincia",
+"d": "2026-12-22T11:05Z",
+"p": 2
+},
+{
+"t": "El insólito fenómeno de los 'bertsolaris': ocho horas de ingenio improvisado ante 13.000 espectadores",
+"u": "https://www.lavanguardia.com/local/paisvasco/20261222/11714252/insolito-fenomeno-bertsolaris-ocho-horas-ingenio-improvisado-13-000-espectadores.html",
+"f": "La Vanguardia",
+"d": "2026-12-22T09:20Z",
+"p": 2
+},
+{
+"t": "Los reyes fueron agraciados con un premio de la Lotería: el número, las anécdotas y lo que hicieron con el dinero",
+"u": "https://www.20minutos.es/loterias/loteria-navidad/los-reyes-felipe-letizia-fueron-agraciados-con-un-premio-loteria-numero-las-anecdotas-que-hicieron-con-dinero_7076534_0.html",
+"f": "20minutos",
+"d": "2026-12-22T09:06Z",
+"p": 2
+},
+{
+"t": "El Mundial de 2026 se cuela en el Sorteo de la Lotería de Navidad con una curiosa imagen",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHdkVHVRT1BNNVZ6enQ1V1VOVFZRUjNlU3dNdkVvNWdtV3htem1WdzVuX1laOV9YeHB2c0IxS2hxLVNzaUptSTFtdWNMRzFXWUdWN05GWDVyRWl0M25BT3pTd25CSGhBRC1rejhUbUx5dW1tNzFxeUtobWxYWGhXcWxrVzQyVGx4Wkd6MVBQZ0R3d2lKVlk0dk80OTNyb2ZHWjZ0aDBiRUFjLTNjdnFNb3hOeVo3QQ?oc=5",
+"f": "El Pespunte",
+"d": "2026-12-22T08:43Z",
+"p": 2
+},
+{
+"t": "¿De qué están hechas las bolas de la Lotería de Navidad? El curioso material que las hace únicas",
+"u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRG9QMGxGWUxJVVZVYWFDWnR4WFpDVjNYdERJdDlPWFNGQlV4dTM2WlgwLTBwc1R6TnpuOUJjc2pqRmR0cHNvcHVBU0ZTWS0waTJDMmFGMGoyNk9fU2Z1UGhPSHd6U2lsMW1XcG1FSk1rN1E5dWRUQnJKZ2RqTFprc09LdFRURi01eWk1Um1FaWg4Skl6MUdoNm5fOFlCeUxxaDNWZGNWTHFqQWh4MWU3bWZ1SG5HY1BkTFBxUThua3VZZG5DdHZFVjdtVXdYRkdLMklnZUx0OWp2T0N5bHIwWUUxcFpibUY3RTR4VUNyONIB9AFBVV95cUxNSFU1VXNUTjU4LTlsOFpJR2ZSTGdVTDI5RG9aZkh5MjEwd1NFdTI5QzdEQTZWRG5iMzR5UUx0TFRvbXA4c0VxV3JKTGYzMzl6Qy1aWHZPbnFuZWVPRWpNenJDS184TlhtNlQ0RFBmQjNnSEIxSXoyNEsydlZETGhvVGlHandYcEN2MWJaLWMwZ1VOSUtmeHpSNzYtYjh2X2ROSFNDY2piejlXbUFrMmd6a25wdmNZYkdIVjJGeWNZVmNFU1RKcFE2UWd0bUxPTmxwVjQycDk3VDJ2NWNWTzR1ejZRYzFncnQ1ZVFBT2hEMFhMTDdZ?oc=5",
+"f": "The Objective",
+"d": "2026-12-22T08:14Z",
+"p": 2
 },
 {
 "t": "Carlos III se revuelve contra el plan laborista para abolir la Cámara de los Lores en un insólito rifirrafe",
@@ -394,34 +394,6 @@
 "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORFh2VGtNTG5vZ1NGNkpFUzdKY0kxQVYwWWtwVlJ1MHFkSTZNVjdqTEMwMHZxTU14bXRUcnpuMTJuTnEyVWY3azc1U0FpQlk3cjZFdmhoOGRiZFJuVWdQZGlLbTd0aVd3eGQtMm9HczJ0U0RXYmlCTmp0NUpvSVVaSHZCUHM0SzZlVW5jYWxjN1Y3czdvWEFFQ1RvaHpQT2RZcEpHbkR2U0M0cUlxN09rZUNNdU01V1Utb0dHRDBGdEpqY1ZLNVRvSEhTSkctVEpwTUNTT2NqVHMybHlzdUVNXzZmWVV6TWVCay1uejI4U3JvcmhodWdTQtIB_gFBVV95cUxPQWRtMzdDZWFLWE5Bd2hzOExSOFh3WEk2ZFBjMW1pUmpEZEYxS3RMWVlvekxBU1dOakhwWmV6WlM1RFBVS1E1U3djemlFY0N1YUhFcnY5X0kzRVR4VW1iWFBwaHlZY1ZiS040ZUdQSmVfZGJSTEJEVmozYUJkSVRNT0dfc3U3dkN6akxrckNjclNFX01hVUwyQl9reHpIcS13TzlSeVlQdllodl9nN0VUUEdBdnFOM3U5dl90bHNNOXozT1hROU5NaUk1WThYYkM5eTZsQ0x2U0pNR0lPc1ZrMDNxVUtvR3JGRkI4akNnZTZ0WUdSNXd6eW9GbzV4UQ?oc=5",
 "f": "Heraldo de Aragón",
 "d": "2026-12-21T11:36Z",
-"p": 2
-},
-{
-"t": "El cultivo de marihuana más insólito de Almería: 560 plantas ocultas bajo una cama",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjRZMlFILW1oVlBBZjBLYXZWbUNtVzdNTEhpbjZMTktkRmZ6RllKRnNDTGdscEtxaThrZGhuX0NzWDlsNnMxUFFOMUh2ZWlxQmZxM25YdFc4aGJXd0VEcVp1cmdKZUwxTnVseGJ3ODRNc1NRNVc5OHhFQmswNGZhempQdTR3UTg3ODZvVkFFOFRfd1E2SnFxZl9fcTlLOXVGZ2twSw?oc=5",
-"f": "Diario de Almería",
-"d": "2026-12-21T09:14Z",
-"p": 2
-},
-{
-"t": "El vídeo de una joven cantando en una iglesia de Granada se hace viral en Navidad 9 años después",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaWdMTmFDN3dHVWdiQ2VyUk0ySVY0T0N1d2lLUzNRU3lFSmhXaXQzbGNENUJDRko3ZUJwUTc0djJSUE9melE1TU5FNEE1UHctLXJYbHFOTzY5TFpscFhsSUg1SEhaQW1VX2VZaXRhY0U2T1JTbFlCQ3FvdjB1TG9uNVJWWWpuMnlrTk1fMDhfeVllVXFCNEk3OTVEeV9pZVRBTzVYWNIBqgFBVV95cUxQaWhjRi1ZcVdNc3ZKSUJiMzlWbkJpdmNOUUtZa3kzNS1RX2lZcUNncVZpZkd0a1NtbGhRaVdNdy1ZMW1tYlc2bE5kZUNiTGxrdWZDX0hqOTQwZU91UC1iSlFpOUoyU2R2b2h3VUwzVHhhR0JSbEhPZXBmQ1RUSFZBVEprdUtxdmFOdkx2eWUtRER6Ml9wRmhPMGRhbm05enprV0JaT2ZNZnNXZw?oc=5",
-"f": "Ideal",
-"d": "2026-12-21T08:46Z",
-"p": 2
-},
-{
-"t": "Divertida barahúnta",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXdmZGtOMHBTNllSemdwSk9paVY5ZXJyR01BaFl1a2VGLXFxaGEtRXV0aEZYclhqdGxtdDRjUDZXQ3Z0MDZhcGlKdFJVWjhXakp6ajBLTlR4anZPZWNLX1Z2cnU3X1dHU191ekNsenlJLXJRdmlmUXJBOEt5T2Z5SFV2dW52UGczai11MG5tS1loRVNsUkdF0gGcAUFVX3lxTE5DeVZpSUdFM19DQXJ1dTgzWkwyaGM2WkhoclVxTllHaVo2RENoZHpiRHRETGJLUVlUWjI4cGJlYldKOTNwellUNjlQMC1hSTVDU3JCZ1lqNHBZN1ZBUkVaZlJ1M0lfUXR3NkxCSkp6dEdNRHZEZ0tpMWszeXAtUWVqa2VhdWY1bU0xMUtDZmNCSUkyYVNaODNiR2s2Rg?oc=5",
-"f": "El Periódico Extremadura",
-"d": "2026-12-21T06:01Z",
-"p": 2
-},
-{
-"t": "La compañía extremeña La Escalera de Tijera representa el miércoles en el MEIAC el espectáculo 'Qué curioso este museo'",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlFkajFGNU54LUo1Rms0SThPdTlkZEZFSVM5bkVONDVhelVxTU52ZFhUVDNqUkljZV9UQnNQaWEwcUlHc1FJY0RHemQ5ejNad0MwRFAwOFFqUEQ2NmFJVUl2aEFVd0ZVTVN4VjJsSFRXRU9mNzBJSXpLZU1uN0UzTGtmVTFYTy0tLTk4VGRjaHo3OV9RRmlKRHczcTZJMlYxcU9YZU4zdEJSYXZHQzVFdExGZlV1ckxEbjIxOEZEQWI2Q3VRRzgzdmo5ZU5TOUNPdndtYUd3UE40QzBHbE5mM3g2SVdIUDdwTEE?oc=5",
-"f": "Europa Press",
-"d": "2026-12-20T10:58Z",
 "p": 2
 }
 ]
