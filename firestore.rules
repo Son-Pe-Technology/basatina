@@ -302,6 +302,35 @@ service cloud.firestore {
         && request.time > resource.data.ultimo + duration.value(1, 'm');
     }
 
+    // ---------- 🎭 eventos para la Agenda que manda la gente (23 dic. 2026, lo pidió Pedro) ----------
+    // Salen del Buzón (web/eventos-gente.js), que solo se abre con cuenta confirmada. Quedan «pendiente» y solo los ven
+    // los administradores, que los publican en agenda/cultura.json o los borran. No se guarda quién lo mandó.
+    match /eventos_gente/{id} {
+      allow create: if cuenta() && !bloqueado()
+        && request.resource.data.keys().hasOnly(['t', 'p', 'l', 'f', 'h', 'u', 'd', 'estado', 'creado'])
+        && request.resource.data.keys().hasAll(['t', 'p', 'l', 'f', 'h', 'u', 'd', 'estado', 'creado'])
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.t is string && request.resource.data.t.size() >= 3 && request.resource.data.t.size() <= 120
+        && request.resource.data.p is string && request.resource.data.p.size() >= 2 && request.resource.data.p.size() <= 60
+        && request.resource.data.l is string && request.resource.data.l.size() >= 2 && request.resource.data.l.size() <= 100
+        && request.resource.data.f is string && request.resource.data.f.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}')
+        && request.resource.data.h is string && request.resource.data.h.matches('([0-9]{2}:[0-9]{2})?')
+        && request.resource.data.u is string && request.resource.data.u.size() <= 300
+        && request.resource.data.d is string && request.resource.data.d.size() <= 400
+        && request.resource.data.creado == request.time
+        // como mucho un evento por minuto y cuenta
+        && getAfter(doc('limites_ev', request.auth.uid)).data.ultimo == request.time;
+    }
+    match /limites_ev/{uid} {
+      allow create: if usuario() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ultimo'])
+        && request.resource.data.ultimo == request.time;
+      allow update: if usuario() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ultimo'])
+        && request.resource.data.ultimo == request.time
+        && request.time > resource.data.ultimo + duration.value(1, 'm');
+    }
+
     // ---------- 📱 avisos de lluvia en el iPhone (18 dic. 2026, web/lluvia-web.js) ----------
     // pushweb/{código}: el «buzón» de avisos de un iPhone (la dirección que le da Apple), su celda y sus ajustes.
     // El código es al azar (32 letras) y solo lo sabe ese iPhone: con él crea, cambia o borra su documento.

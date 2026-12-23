@@ -22,6 +22,10 @@ const IF_ACC_ON=true;   // 23 nov. 2026 (noche): vuelven las fotos de los acceso
 // 1 dic. 2026 (Pedro): foto fija arriba en la portada, sea la estación que sea (hayedo en otoño). Para volver a las
 // fotos de cada estación, dejar IF_CAB_FIJA=''.
 const IF_CAB_FIJA='foto-inicio-hayedo.webp';
+// 🎅 23 dic. 2026 (Pedro): el mismo hayedo con el Olentzero dibujado: 23 y 24 de diciembre, viniendo; el viernes 25, marchándose.
+// Después vuelve sola la foto de siempre.
+const ifOlen=()=>{const d=new Date();if(d.getFullYear()!==2026||d.getMonth()!==11)return '';const n=d.getDate();
+  return n===23||n===24?'foto-inicio-olentzero-viene.webp':n===25?'foto-inicio-olentzero-va.webp':'';};
 const IF_CAB={otono:'foto-inicio-otono.webp',invierno:'foto-inicio-invierno.webp',primavera:'foto-inicio-primavera.webp',verano:'foto-inicio-verano.webp'};
 const ifEst=()=>{const m=new Date().getMonth()+1;return m>=3&&m<=5?'primavera':m>=6&&m<=8?'verano':m>=9&&m<=11?'otono':'invierno';};
 // clave del acceso directo (BNL de index.html) → foto
@@ -37,6 +41,7 @@ const IF_RIO={arga:'foto-inicio-rio-arga.webp',irati:'foto-inicio-rio-irati.webp
 const IF_CRED=[
  ['Titulares de hoy: niño vendedor de periódicos (foto antigua)','foto libre','dominio público',''],
  ['Cabecera: hayedo en otoño (1 dic. 2026)','Pedrito','foto propia',''],
+ ['Cabecera del 23 al 25 dic. 2026: el Olentzero en el hayedo','Pedrito','foto propia, con el Olentzero dibujado por BasatiNA',''],
  ['Cabecera de otoño: hayedo','Pedrito','foto propia',''],
  ['Cabecera de invierno: nevada en el parque','Pedrito','foto propia',''],
  ['Cabecera de primavera: doble arcoíris','Pedrito','foto propia',''],
@@ -67,6 +72,8 @@ const st=document.createElement('style');st.textContent=`
 /* 1. cabecera con paisaje (solo en el Inicio) */
 body.bna.ifTop header{background:#dfe9ee var(--ifCab) center 62%/cover no-repeat!important;position:relative;overflow:hidden}
 body.bna.ifTop header:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.8) 34%,rgba(255,255,255,0) 66%)}
+/* con el Olentzero, el velo blanco deja un hueco para que se le vea (solo tapa el logo y la hora) */
+body.bna.ifTop.ifOl header:before{-webkit-mask-image:radial-gradient(ellipse 10% 42% at 14.3% 70%,transparent 50%,#000 100%);mask-image:radial-gradient(ellipse 10% 42% at 14.3% 70%,transparent 50%,#000 100%)}
 body.bna.ifTop .topbar{position:relative;z-index:1;padding-bottom:40px}
 body.bna.ifTop.ifIni .topbar{padding-bottom:64px}
 body.bna.ifTop .topbar:after{display:none}
@@ -102,7 +109,8 @@ document.head.appendChild(st);
 const enIni=()=>typeof isBna==='function'&&isBna()&&(typeof BNTAB==='undefined'||BNTAB==='mtiempo');
 // 22 nov. 2026: la barra de arriba (logo y hora) lleva el paisaje de la estación en TODAS las pantallas (más baja fuera del Inicio)
 function ifCab(){const on=enIni(),top=typeof isBna==='function'&&isBna();document.body.classList.toggle('ifIni',on);document.body.classList.toggle('ifTop',top&&(IF_FOTOS||(IF_CAB_INI&&on)));
-  if(top)document.body.style.setProperty('--ifCab',`url("${IF_CAB_FIJA||IF_CAB[ifEst()]}")`);}
+  const ol=ifOlen();document.body.classList.toggle('ifOl',!!ol);
+  if(top)document.body.style.setProperty('--ifCab',`url("${ol||IF_CAB_FIJA||IF_CAB[ifEst()]}")`);}
 // 27 nov. 2026: si el acceso no tiene foto en IF_ACC, coge la de la cabecera de su sección (cabeceras-fotos.js)
 // y si tampoco hay cabecera, una foto libre provisional (accesos-libres.js, robot tools/fotos_accesos_libres.py)
 const ifLib=k=>(window.ACC_LIBRES&&ACC_LIBRES[k])||null;
@@ -131,6 +139,7 @@ if(typeof rzDraw==='function'){const _rz=rzDraw;window.rzDraw=rzDraw=function(){
 const _st=showTab;showTab=function(){_st.apply(this,arguments);ifTodo();};
 const H=$('bnaHome');if(H)new MutationObserver(()=>{ifAcc();ifRio();try{if(enIni())ifCred();}catch(e){}}).observe(H,{childList:true,subtree:true});
 const T=$('t-mtiempo');if(T)new MutationObserver(()=>ifPar()).observe(T,{childList:true});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)try{ifCab();}catch(e){}});   // si cambia el día con la app abierta
 ifTodo();setTimeout(ifTodo,600);setTimeout(ifTodo,2500);
 try{Object.assign(window.BNA_DATOS||{},{fotosInicio:'fotos del Inicio: Wikimedia Commons (autores al final del Inicio) y Pedrito'});}catch(e){}
 })();

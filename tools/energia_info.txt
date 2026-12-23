@@ -37,12 +37,8 @@
 - GEOM_PERI: 84 · [('4233.54', 1), ('661.12', 1), ('859.45', 1), ('326.75', 1), ('587.83', 1), ('1893.77', 1), ('3123.37', 1), ('1047.39', 1)]
 - BEGINLIFE: 1 · [('29/10/2026', 84)]
 overpass https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
-overpass https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
-overpass https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)
-overpass https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
-overpass https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
 
-## OSM centrales: Counter({'hydro': 98, 'solar': 74, 'wind': 53, 'biomass': 3, 'gas': 3, 'biogas': 2, '?': 2})
+## OSM centrales: Counter({'hydro': 100, 'solar': 74, 'wind': 53, 'biomass': 3, 'gas': 3, 'biogas': 2, '?': 2})
  * {'src': 'hydro', 'n': 'Electra Cárcar', 'mw': '', 'op': '', 'pt': [42.4615, -2.338], 'w': ''}
  * {'src': 'hydro', 'n': '', 'mw': 'yes', 'op': '', 'pt': [43.1417, -1.6071], 'w': ''}
  * {'src': 'hydro', 'n': '', 'mw': 'yes', 'op': '', 'pt': [42.3583, -2.0527], 'w': ''}
@@ -150,6 +146,8 @@ overpass https://overpass.private.coffee/api/interpreter Expecting value: line 1
  * {'src': 'hydro', 'n': 'Central hidroeléctrica Morentín', 'mw': '0.6 MW', 'op': 'Ayuntamiento de Oteiza', 'pt': [42.5937, -1.9855], 'w': ''}
  * {'src': 'hydro', 'n': 'Central hidroeléctrica San Miguel', 'mw': '0.59 MW', 'op': '', 'pt': [42.5779, -1.8426], 'w': ''}
  * {'src': 'hydro', 'n': 'Central Hidráulica de Oronzo-Mugairi', 'mw': 'yes', 'op': '', 'pt': [43.1417, -1.607], 'w': ''}
+ * {'src': 'hydro', 'n': '', 'mw': 'yes', 'op': '', 'pt': [42.6822, -2.0498], 'w': ''}
+ * {'src': 'hydro', 'n': '', 'mw': 'yes', 'op': 'Electra Irun-Endara', 'pt': [42.7771, -2.1299], 'w': ''}
  * {'src': 'hydro', 'n': 'Central hidroeléctrica de Andión', 'mw': '0.9 MW', 'op': 'Sociedad Corralizas y Electra', 'pt': [42.5987, -1.8542], 'w': ''}
 
 ## REE meses 92 ['2019-01'] ['2026-08'] ['Hidráulica', 'Ciclo combinado', 'Eólica', 'Solar fotovoltaica', 'Biocombustibles', 'Cogeneración', 'Generación total']
@@ -157,6 +155,7 @@ REE fallo generacion/estructura-generacion?start_date=2026-10-01T00:00&end_date=
 ## REE días: 0
 REE fallo generacion/potencia-instalada?start_date=2025-01-01T00:00&end_date=2025-12-31T23:59&time_t HTTP Error 404: Not Found
 ## REE potencia instalada: {}
+open-meteo reintento 0 <urlopen error _ssl.c:1063: The handshake operation timed out>
 ## calibración eólica {'eol': 1.034, 'eolMW': 1775.2} [('2025-12', 155101, 215047.6), ('2026-01', 292132, 310122.9), ('2026-02', 294375, 266250.0), ('2026-03', 359444, 301917.5), ('2026-04', 258566, 240368.8), ('2026-05', 162121, 169512.7), ('2026-06', 201179, 206508.3), ('2026-07', 250218, 261649.7), ('2026-08', 163556, 237102.1), ('2026-09', 211222, None), ('2026-10', 175775, None), ('2026-11', 234838, None)]
 open-meteo reintento 0 <urlopen error _ssl.c:1063: The handshake operation timed out>
 open-meteo reintento 0 <urlopen error _ssl.c:1063: The handshake operation timed out>

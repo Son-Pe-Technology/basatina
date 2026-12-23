@@ -716,7 +716,7 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
  <label class="note" style="display:flex;gap:8px;align-items:flex-start;margin-top:8px"><input type="checkbox" class="bzOk" style="margin-top:3px"><span>Mi mensaje <b>no incluye datos personales</b> míos ni de otras personas.</span></label>
  <div class="row" style="margin-top:10px"><button class="btn pri" id="bzS" style="flex:1">📨 Enviar</button></div>
  <div class="note" id="bzMsg"></div>
- <div class="note" style="margin-top:8px">Los mensajes se envían a través del servicio Web3Forms. No guardamos ningún dato que te identifique y borramos los mensajes una vez leídos.</div>
+ <div class="note" style="margin-top:8px">Los mensajes se envían a través del servicio Web3Forms, que añade la dirección IP de tu conexión. Nosotros no la usamos para saber quién eres y borramos los correos una vez atendidos. Más detalles, en la política de privacidad.</div>
 </div>
 <div class="card tech" style="display:none"><b>🔧 Clave del buzón (Web3Forms)</b>
  <div class="note">Créala gratis en web3forms.com poniendo participa@basatina.es: la clave llega a ese correo (los mensajes del buzón y los avisos de fotos llegarán ahí). Al guardarla se envía un mensaje de prueba.</div>
@@ -733,7 +733,7 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
 <b>Ubicación:</b> solo se usa en el momento y en tu móvil, para enseñarte lo que tienes cerca o el tiempo de donde estás. No la guardamos ni la recogemos: cuando pides el tiempo o lo que hay cerca, al servicio que da el dato solo le llegan las coordenadas del punto consultado, sin nada que te identifique.<br>
 <b>Cámara:</b> solo para hacer la foto que tú decidas (identificar plantas o enviar una foto).<br>
 <b>Al consultar datos</b> (tiempo, radar, tráfico, mapas, ríos…), el móvil se conecta directamente con esos servicios (Open‑Meteo, AEMET, TomTom, IGN, Gobierno de Navarra, GitHub…), que, como cualquier web, ven la dirección IP de tu conexión. Nosotros no la recogemos.<br>
-<b>Buzón de sugerencias:</b> es anónimo: solo envía el tipo de mensaje y lo que escribas, a través de Web3Forms. Borramos los mensajes una vez atendidos.<br>
+<b>Buzón de sugerencias:</b> no pide nombre ni correo. El mensaje se envía a través de Web3Forms, que añade la dirección IP de tu conexión. Borramos los correos una vez atendidos.<br>
 <b>Envía tu foto:</b> es la única parte en la que nos das datos (foto, alias, comentario y, si quieres, tu correo y el sitio aproximado). Lo explicamos en sus condiciones, que aceptas antes de enviarla.<br>
 <b>Tus derechos:</b> puedes pedirnos ver, corregir o borrar tus datos por el buzón o en participa@basatina.es, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).<br>
 <b>Textos completos:</b> <a href="#" onclick="foOpenUrl('https://basatina.es/privacidad.html');return false" style="color:var(--acc)">Política de privacidad</a> · <a href="#" onclick="foOpenUrl('https://basatina.es/normas-comunidad.html');return false" style="color:var(--acc)">Normas de la comunidad</a> · <a href="#" onclick="foOpenUrl('https://basatina.es/aviso-legal.html');return false" style="color:var(--acc)">Aviso legal</a></div></div>
@@ -1066,7 +1066,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <div id="agcLista"></div>
 <div class="card agcCal"><div style="display:flex;align-items:center;gap:8px"><button class="btn" id="agPrev">◀</button><b id="agMes" style="flex:1;text-align:center"></b><button class="btn" id="agNext">▶</button></div><div id="agCal" style="margin-top:8px"></div></div>
 <div class="card agcCal" id="agDia"></div>
-<div class="card"><b>📨 ¿Conoces un evento que no sale?</b><div class="note">Mándanoslo por el buzón (qué es, dónde, cuándo y un enlace si lo hay). Lo revisamos y, si encaja, lo publicamos.</div><div class="row"><button class="btn pri" onclick="bzIr('Evento cultural','Evento: \nDónde: \nCuándo (día y hora): \nEnlace: ')">📨 Avisar de un evento</button></div></div>
+<div class="card"><b>📨 ¿Conoces un evento que no sale?</b><div class="note">Dinos qué es, dónde y cuándo. Lo revisamos y, si encaja, lo publicamos.</div><div class="row"><button class="btn pri" onclick="bzIr('Evento cultural','')">📨 Avisar de un evento</button></div></div>
 <div class="card"><b>🔗 Más agendas</b><div class="note">Agendas oficiales de donde sacamos los eventos. Mira también la web de tu ayuntamiento o casa de cultura.</div><div class="row agMas" style="margin-top:8px"><a class="btn" href="https://www.culturanavarra.es" target="_blank" rel="noopener">🎭 Cultura Navarra ↗</a><a class="btn" href="https://redteatrosnavarra.com/es/agenda" target="_blank" rel="noopener">🎟️ Red de Teatros ↗</a><a class="btn" href="https://www.pamplona.es" target="_blank" rel="noopener">🏛️ Ayuntamiento de Pamplona ↗</a></div></div>
 <div class="card tech" style="display:none;border:2px solid #8e24aa" id="agAdm"></div>
 </section>
@@ -4320,14 +4320,17 @@ const _showTabFo=showTab;showTab=function(t){if(FO_PRIV.includes(t)&&!foPuede())
    en modo administrador, con la llave, se puede editar (ghPut).
    ===================================================================== */
 const JST={};   // path -> {d:datos, sha}
+// 23 dic. 2026: con mala cobertura una petición podía quedarse colgada y la pantalla en «Cargando…» para siempre: se corta a los pocos segundos
+function conTope(ms){try{const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal;}catch(e){return undefined;}}
 async function jsLoad(path,def,fresh){if(JST[path]&&!fresh)return JST[path].d;
-  try{if(TECH&&ghTok()){const r=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'},cache:'no-store'});
+  try{if(TECH&&ghTok())try{const r=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github+json'},cache:'no-store',signal:conTope(fresh?25000:10000)});
       if(r.ok){const j=await r.json();let tx=j.content?ub64(j.content):'';
         // 22 dic. 2026: de los archivos de más de 1 MB (deporte/partidos.json) GitHub manda aquí el contenido vacío: se pide entero aparte
-        if(!tx){const q=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store'});if(!q.ok)throw new Error('GitHub '+q.status);tx=await q.text();}
+        if(!tx){const q=await fetch(GH_API+path+'?ref=main&t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store',signal:conTope(25000)});if(!q.ok)throw new Error('GitHub '+q.status);tx=await q.text();}
         JST[path]={d:JSON.parse(tx),sha:j.sha};return JST[path].d;}
       if(r.status===404){JST[path]={d:JSON.parse(JSON.stringify(def)),sha:null};return JST[path].d;}}
-    const r=await fetch(GH_RAW+path+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});
+    catch(e){if(fresh)throw e;}   // para solo mirar vale la copia pública; para guardar, no
+    const r=await fetch(GH_RAW+path+'?t='+Math.floor(Date.now()/60000),{cache:'no-store',signal:conTope(15000)});
     JST[path]={d:r.ok?await r.json():JSON.parse(JSON.stringify(def)),sha:(JST[path]||{}).sha};}
   catch(e){JST[path]={d:JSON.parse(JSON.stringify(def)),sha:null};}
   return JST[path].d;}
@@ -5260,17 +5263,17 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="filtros-chips.js?v=e9124b12"></script>
 <script src="tiempo-ahora.js?v=74b4b6c6"></script>
 <script src="accesos-libres.js?v=e8294e54"></script>
-<script src="inicio-fotos.js?v=749d9960"></script>
+<script src="inicio-fotos.js?v=90161c45"></script>
 <script src="inicio-foto.js?v=722c85b3"></script>
 <script src="inicio-centro.js?v=d748e248"></script>
-<script src="ia-noticias.js?v=3c543481"></script>
-<script src="inicio-vivo.js?v=7e1e1137"></script>
+<script src="ia-noticias.js?v=53685d34"></script>
+<script src="inicio-vivo.js?v=4e7824a7"></script>
 <script src="noticias-pestanas.js?v=3c3a0d28"></script>
 <script src="noticias-hoy.js?v=e9c2c1d5"></script>
 <script src="cultura-arte.js?v=f89e2cce"></script>
 <script src="menu6.js?v=1ed7efca"></script>
 <script src="cuadrilla.js?v=e1a9d1fe"></script>
-<script src="superadmin.js?v=5cdca71e"></script>
+<script src="superadmin.js?v=9874be95"></script>
 <script src="perfil-foto.js?v=71e8c3d6"></script>
 <script src="fotos-propias.js?v=90281991"></script>
 <script src="cabeceras-fotos.js?v=23d0741f"></script>
@@ -5326,6 +5329,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="bienvenida.js?v=5cd14996"></script>
 <script src="menu-cristal.js?v=abf948b9"></script>
 <script src="estilo-cristal.js?v=00669da4"></script>
+<script src="eventos-gente.js?v=4c90c941"></script>
 <script src="agenda-cultural.js?v=d39be194"></script>
 <script src="comunicado.js?v=8ca910ed"></script>
 <script src="tiempo-cuadros.js?v=485bdaa0"></script>
