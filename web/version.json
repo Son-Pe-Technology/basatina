@@ -1,5 +1,5 @@
 {
- "version": 1155,
+ "version": 1156,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -227,6 +227,8 @@
   "foto-inicio-acc-voluntariado.webp": "ccce6b2da0aa9457921a9c769c07678f2d5d1ca7",
   "foto-inicio-hayedo.webp": "01a3e9cf73081827980c4a1f4d6b726cba011fa3",
   "foto-inicio-invierno.webp": "c4557e657f90452f517b09b364ba4a32a619afcc",
+  "foto-inicio-olentzero-va.webp": "9bf3c9c39b59f3c0517ebdea4b8a6329d6f5ea77",
+  "foto-inicio-olentzero-viene.webp": "69fd7f923cac7c3d7b8fe4f2f41fe6496df46812",
   "foto-inicio-otono.webp": "db0493bd8c8f06ab99643d88a6031fea3396dba1",
   "foto-inicio-primavera.webp": "d6e842b2810ae4635910c68d39e603a2a5543bd5",
   "foto-inicio-rio-aragon.webp": "a86fa9f4f34f56aedf9e1bb22560a668a8111fd8",
@@ -318,10 +320,10 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "26bbf40676ac0efd56693eb7f80b6d64a8c94b4a",
+  "index.html": "aca61a69648174b7a9cb0cbd74a0ddc3095c2d4c",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
-  "inicio-fotos.js": "749d9960e9ccc737c3ee761d5340a38ea43b3bef",
+  "inicio-fotos.js": "7686cdd7db059a7835d37feb82c182f3c5936af6",
   "inicio-vivo.js": "4e7824a7de0df8c1fbb897a075b7a36016b467b8",
   "jspdf.min.js": "d93ad20f62817f83e2f98822b1701a3024b55f3b",
   "juego-fijo.js": "5cd1df00d4ff6c20b12c406a27ff0fe3c00a04f9",
