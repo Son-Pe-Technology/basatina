@@ -6,8 +6,14 @@ def g(u,d=None):
         try:return b.decode('utf-8')
         except: return b.decode('latin1')
     except Exception as e: print('##',u,'ERR',e);return ''
-t=g('https://meteo.navarra.es/estaciones/descargardatos_estacion.cfm?IDEstacion=25')
-i=t.find('<form');print('FORM',re.sub(r'\s+',' ',t[i-200:i+9000]))
+L=lambda t:re.sub(r'\s+',' ',re.sub(r'(?s)<style.*?</style>','',t))
 E='https://meteo.navarra.es/estaciones/'
-for u in ('estacion_datos_m.cfm?IDEstacion=25&fecha_desde=19/12/2026&fecha_hasta=22/12/2026','estacion_datos.cfm?IDEstacion=25&p_10=1&p_10=2&p_10=3&p_10=7&p_10=8&p_10=9&p_10=10&p_10=11&fecha_desde=19/12/2026&fecha_hasta=22/12/2026&dl=csv','resumenesdiarios.cfm','mapasdatosprecipitacion.cfm'):
-    t=g(E+u);print('PAG',u,len(t));print(re.sub(r'\s+',' ',re.sub(r'(?s)<script.*?</script>|<style.*?</style>|<[^>]+>',' ',t))[-3500:])
+t=L(g(E+'resumenesdiarios.cfm'));i=t.find('<h1');print('RES',t[i:i+5500])
+t=L(g(E+'estacion.cfm?IDEstacion=405'));t=L(g(E+'mapadeestaciones.cfm'))
+ID=re.findall(r"doLayer1\((\d+),(\d),'AUTO','[^']*','([^']*)'",t);print('IDS',ID)
+for n in ('Belagua','Abodi','Pamplona'):
+    for a,_,m in ID:
+        if n in m:
+            t=L(g(E+'estacion.cfm?IDEstacion='+a));i=t.find('<form');print('EST',m,re.findall(r'(?i)<input[^>]*name="?(p_\d+)"?[^>]*value="?(\d+)"?[^>]*>([^<]{0,90})',t));print(re.findall(r'(?i).{90}nieve.{90}',t)[:4]); 
+            if n=='Belagua':print(t[i:i+7000])
+t=L(g(E+'mapasdatosdiaspasados.cfm'));i=t.find('<h1');print('MAPD',re.findall(r'<option[^>]*>[^<]*',t)[:80],re.findall(r'(?i)<form[^>]*>|<input[^>]*>',t)[:30])
