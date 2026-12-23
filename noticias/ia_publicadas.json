@@ -1,6 +1,71 @@
 {
  "items": [
   {
+   "id": "da6c956e0ffb",
+   "pub": "2026-12-23T12:11Z",
+   "titulo": "Zizur Mayor tendrá la mayor cocina escolar de Navarra por 4,1 millones",
+   "texto": "El Departamento de Educación ha recibido autorización este miércoles para licitar las obras de una nueva cocina central que servirá a tres colegios públicos de Zizur Mayor: Camino de Santiago, Catalina de Foix y Erreniega. La inversión ronda los 4,16 millones de euros y supondrá el equipamiento más grande de este tipo en toda Navarra.\n\nLos tres centros educativos atienden conjuntamente a 1.267 alumnos este curso, de los cuales 1.140 utilizan las instalaciones de comedor. El nuevo edificio permitirá abandonar el sistema actual de catering en línea caliente para pasar a preparar los menús directamente en la cocina, usando productos frescos, de agricultura ecológica y de procedencia local.\n\nLa construcción se levantará en la zona escolar compartida por los tres colegios, ocupando el espacio donde actualmente está la Casa del Conserje. El proyecto ha sido posible gracias a un acuerdo entre el departamento de Educación y el Ayuntamiento de Zizur Mayor. Con una superficie de 662 metros cuadrados construidos, contará con almacenes, cámaras de frío, espacios de cocina, zona de preparación de dietas especiales, lavaderos, distribución, vestuarios, aseos para exteriores y un depósito municipal con acceso independiente.\n\nLas obras comenzarían en el segundo trimestre de 2027 con una duración máxima de catorce meses. El presupuesto se financiará con 1,85 millones en los presupuestos de 2027 y 2,32 millones en los de 2028. Este proyecto responde a la normativa foral de 2024 que integra los comedores escolares en la educación pública. Desde hace cinco años se han puesto en marcha otras once cocinas de este tipo en instalaciones comarcales, que este curso distribuirán 1,2 millones de menús en Navarra.\n\nSimultáneamente, Educación ha abierto licitación para reformar la cafetería y comedor del Centro Integrado de Formación Profesional de Burlada, con un presupuesto de 499.470 euros. Los trabajos afectarán a 235 metros cuadrados y buscan eliminar obstáculos arquitectónicos que dificulten el acceso al comedor y los servicios higiénicos.",
+   "pueblo": "Zizur Mayor",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/23/licitan-construccion-mayor-cocina-escolar-navarra-4-millones-tres-colegios-publicos-localidad-comarca-pamplona-846957-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/zizur-mayor-tendra-la-mayor-cocina-escolar-de-navarra-con-una-inversion-de-casi-42-millones/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "49e2026dbac6",
+   "pub": "2026-12-23T12:11Z",
+   "titulo": "Pamplona inicia obras para reabirir el paseo de San Juan tras 13 años cerrado",
+   "texto": "El Ayuntamiento ha puesto en marcha la recuperación de un tramo de paseo peatonal junto a la Agrupación Deportiva San Juan que lleva inhabilitado desde 2013 por problemas de estabilidad del terreno. Los trabajos comenzaron la semana pasada y serán ejecutados por Excavaciones Fermín Osés con un presupuesto de 497.447,94 euros y una duración estimada de ocho meses. La ingeniería ALINEA S.L. asume la supervisión técnica del proyecto.\n\nEl paseo discurre sobre un «muro verde» construido en 2004, una estructura de suelo reforzado que posteriormente sufrió movimientos geológicos que deformaron el pavimento y otros elementos. Estos desplazamientos lentos del terreno, aun sin señales de freno, hicieron necesario clausurar el acceso por seguridad. Desde entonces, el Ayuntamiento ha realizado múltiples estudios geotécnicos, sondeos y controles topográficos. El último informe, de enero de 2024, confirmó que la ladera seguía experimentando movimientos y requería intervención. El proyecto fue aprobado el 5 de febrero de 2025.\n\nLa solución prevista incluye varias fases. Primero se colocará un relleno estabilizador en la base que mejore la compactación y permita la circulación de maquinaria. Después se construirán cinco contrafuertes de hormigón reforzado con micropilotes que llegarán hasta la roca madre, reforzando así el muro existente. Una vez asegurada la estabilidad, se renovará el pavimento, se reinstalará la iluminación y se colocará una barandilla nueva. Los trabajos concluirán con la revegetación de la ladera para evitar erosión.\n\nEl acceso principal de vehículos de obra será desde la carretera del Cementerio por una vía provisional. Se dispondrá señalización y control de tráfico para limitar molestias, en particular en los accesos al cementerio. No se esperan impactos directos en las instalaciones de la Agrupación Deportiva porque la intervención se ejecuta desde la base del muro. Una vez terminada, Pamplona recuperará un itinerario peatonal y mirador en el barrio de San Juan tras más de una década de cierre.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/obras-recuperar-paseo-peatonal-detras-agrupacion-deportiva-san-juan-846948-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ermitanaga-mendebaldea/comienzan-las-obras-en-el-talud-de-san-juan-para-reabrir-un-paseo-cerrado-desde-2013/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-realiza-obras-de-estabilizacion-del-talud-de-san"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "113b8a1074d8",
+   "pub": "2026-12-23T12:11Z",
+   "titulo": "Pamplona adelanta el cierre de la zona azul a las 18 h en Nochebuena y Nochevieja",
+   "texto": "El Ayuntamiento de Pamplona ha aprobado anticipar dos horas el final de la regulación de estacionamiento en tres fechas señaladas: Nochebuena (24 de diciembre), Nochevieja (31 de diciembre) y la víspera de Reyes (5 de enero). En esos días, el aparcamiento controlado dejará de funcionar a las 18:00 en lugar de a las 20:00. Se trata de una medida que se repite respecto al año anterior.\n\nEsta modificación afecta a las plazas de estacionamiento limitado y restringido distribuidas por toda la ciudad. Después de las 18:00 horas, solo los vecinos que posean la correspondiente acreditación de residencia podrán utilizar esas plazas en las áreas que combinen regulación azul con verde, o roja con verde.\n\nUna excepción importante es la zona ubicada junto a la estación de ferrocarril, en la calle del Muelle. Con aproximadamente 450 plazas disponibles, mantiene su funcionamiento habitual sin cambios en las tarifas ni en los horarios. Este espacio funciona con un sistema de tarificación de 24 horas para estancias prolongadas, donde solo se contabiliza el tiempo dentro del horario ordinario de regulación, sin restricción máxima de permanencia.\n\nLa medida responde a la intención del Ayuntamiento de facilitar la circulación y el aparcamiento durante las jornadas festivas de fin de año, cuando la ciudad experimenta una actividad especial por las celebraciones.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/recortan-horario-zona-azul-nochebuena-nochevieja-hora-hay-pagar-846947-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-zona-azul-de-pamplona-terminara-a-las-18-horas-en-tres-dias-senalados-estas-navidades/"
+    },
+    {
+     "f": "Ayuntamiento de Pamplona",
+     "u": "https://www.pamplona.es/actualidad/noticias/el-horario-del-estacionamiento-regulado-finalizara-en-nochebuena-nochevieja-y"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "8cfc6e4f5453",
    "pub": "2026-12-23T07:17Z",
    "titulo": "Diane, en cifras: 148 km/h en Gorramendi y 37 hectómetros más en los pantanos",
@@ -2396,67 +2461,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "2b88d48fa596",
-   "pub": "2026-12-07T15:54Z",
-   "titulo": "Cien músicos y cantantes llevan la habanera al escenario de Tudela",
-   "texto": "El Teatro Gaztambide de Tudela acogerá este sábado, 12 de diciembre, a las 20:00 horas, un espectáculo dedicado a la habanera en Navarra. Alrededor de cien integrantes de cuatro coros —Fernando Remacha, Caparroso, Andosilla y el Grupo Municipal de Danzas de Tudela— actuarán durante 75 minutos, acompañados por instrumentistas.\n\nEl programa incluirá tanto piezas tradicionales del género como obras de compositores navarros. El espectáculo mostrará cómo la habanera se convirtió en parte de la identidad musical de la Comunidad foral. Las melodías evocará historias de viajes, despedidas, puertos y celebraciones locales, ritmos que han acompañado a varias generaciones.\n\nLas actuaciones irán acompañadas de presentaciones y material audiovisual que situará cada pieza en su contexto histórico y mostrará cómo este género musical evolucionó en Navarra desde sus orígenes hasta hoy.\n\nLas entradas se venden en la web tudelacultura.com, en las oficinas del Servicio de Atención Ciudadana del Ayuntamiento y en la taquilla del teatro una hora antes del comienzo.",
-   "pueblo": "Tudela",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/el-teatro-gaztambide-acoge-este-sabado-el-canto-de-la-habanera-en-navarra-un-espectaculo-que-reune-sobre-el-escenario-a-cerca-de-un-centenar-de-voces-y-musicos/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-rinde-ritmo-nostalgico-habanera-centenar-voces-sobre-escenario-20261207_3489482.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "40e1abfdce7a",
-   "pub": "2026-12-07T15:54Z",
-   "titulo": "Cierre de un carril en la Cuesta de Beloso desde el miércoles por mantenimiento",
-   "texto": "El Ayuntamiento de Pamplona cortará al tráfico uno de los dos carriles de salida de la Cuesta de Beloso a partir del miércoles 9 de diciembre. Las obras de reparación y limpieza se prolongarán entre cinco y siete días, dependiendo de las condiciones meteorológicas. Seguirá disponible el segundo carril de salida y los dos de acceso a la ciudad.\n\nLos trabajos se centrarán en la cuneta adyacente al talud, en un tramo de aproximadamente 700 metros. Los equipos retirarán la vegetación acumulada, sellarán posibles grietas y aplicarán un revestimiento impermeabilizante. Aunque según el Ayuntamiento las fisuras detectadas no son graves, esta vía forma parte del calendario anual de conservación.\n\nEl sellado y la impermeabilización son operaciones que dependen de la ausencia de lluvia y de los tiempos de secado de los materiales, por lo que el calendario final quedará condicionado por la meteorología.\n\nEstos trabajos se enmarcan en el contrato de mantenimiento de pavimentos y espacios públicos que el Ayuntamiento adjudicó en mayo a Construcciones y Excavaciones Erri Berri SL por 2,7 millones de euros anuales durante tres años. De esta cantidad, 1,52 millones se destinan al mantenimiento de pavimentos, elementos de contención, escaleras, cunetas, taludes, solares y limpieza de vías, así como a acciones del plan de vialidad invernal. Se reservan otros 900.000 euros para reformas, ampliaciones y mejoras. El contrato también contempla 250.000 euros para personal especializado que apoye a las brigadas de mantenimiento y 30.000 euros adicionales para la limpieza y desbroce programado de cunetas, que se ejecutarán varias veces al año, con dos períodos fijados en junio y noviembre.",
-   "pueblo": "Pamplona",
-   "cat": "Pamplona",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-realizaran-miercoles-trabajos-mantenimiento-cuesta-beloso-limpiar-reparar-talud-20261207153750.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/dos-carriles-cuesta-beloso-cerrado-partir-miercoles-845054-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-erripagana-beloso-bidezar/la-cuesta-de-beloso-sera-objeto-de-actuaciones-de-mantenimiento-a-partir-de-este-miercoles-para-limpiar-y-reparar-la/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/la-cuesta-de-beloso-sera-objeto-de-actuaciones-de-mantenimiento-partir-de-este"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "2ccc8c3ac137",
-   "pub": "2026-12-07T15:31Z",
-   "titulo": "Un navarro crea Viciam, firma de zapatillas para cross training tras 15 años en Adidas",
-   "texto": "Víctor Chamarro ha puesto en marcha Viciam, una empresa navarra de calzado deportivo especializado en entrenamiento funcional, después de dejar su puesto en la multinacional alemana Adidas. El proyecto arrancará con la comercialización de sus primeros modelos en 2027 y ya ha generado interés entre posibles financiadores.\n\nChamarro pasó una década y media en Adidas trabajando en distintos puestos de gestión comercial. Comenzó como responsable de grandes cuentas de Reebok en la Península Ibérica —colaboraba con cadenas como El Corte Inglés o Sprinter—, y posteriormente fue ascendido a Alemania para coordinar relaciones comerciales a nivel europeo. Durante su etapa también participó en áreas de desarrollo empresarial, estrategia y cadena de suministro. Su carrera en la compañía le permitió trabajar con figuras como Leo Messi y Jürgen Klopp, además de selecciones nacionales e equipos de élite.\n\nTras varios años viviendo en el extranjero con su familia, Chamarro decidió regresar a España cuando Adidas ofreció un plan de bajas voluntarias. Su esposa había encontrado una oportunidad profesional en Pamplona, lo que facilitó la mudanza. Durante su tiempo en la industria, Chamarro había participado en el lanzamiento de las Reebok Nano, consideradas las primeras zapatillas creadas específicamente para cross training. Este conocimiento le llevó a identificar una oportunidad de mercado: tras la salida de Reebok del grupo Adidas, el segmento perdió competidores, mientras Nike concentraba su oferta en un único modelo. Chamarro detectó una demanda no cubierta: zapatillas que combinasen estabilidad para levantamiento de pesas con flexibilidad para movimientos dinámicos como carreras cortas o saltos.\n\nViciam, seleccionada por la aceleradora Digitech de CEIN, funciona desde Hirugarrena desde septiembre. Chamarro trabaja acompañado de un diseñador y desarrollador de producto. Los prototipos estarán listos en seis u ocho semanas, seguidos de pruebas con usuarios para ajustes finales. La venta anticipada comenzará entre febrero y marzo de 2027, con entregas posteriores ese mismo año.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/de-la-central-de-adidas-en-alemania-a-fundar-una-firma-de-zapatillas-de-cross-training-en-navarra/"
-    }
-   ]
   }
  ],
- "t": "2026-12-23T05:00Z"
+ "t": "2026-12-23T12:11Z"
 }
