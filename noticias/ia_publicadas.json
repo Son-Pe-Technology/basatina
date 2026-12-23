@@ -1,6 +1,82 @@
 {
  "items": [
   {
+   "id": "a500f37377f0",
+   "pub": "2026-12-23T19:05Z",
+   "titulo": "Tres heridos leves en un accidente con vuelco en Bera",
+   "texto": "Un vehículo se salió de la carretera y volcó el miércoles por la tarde en Bera, en la NA-8304 a la altura del kilómetro 2,5. El suceso dejó tres ocupantes con lesiones leves que fueron trasladados al Hospital Comarcal del Bidasoa en Hondarribia.\n\nEl Centro de Gestión de Emergencias recibió el aviso a las 17:56 horas. Acudieron al lugar efectivos de bomberos desde Oronoz, dos vehículos de ambulancia de soporte vital básico, personal médico desde Lesaka y agentes de la Guardia Civil.\n\nLos tres ocupantes presentaban contusiones leves. Según la Guardia Civil, se han iniciado las investigaciones para determinar qué causó el siniestro.",
+   "pueblo": "Bera",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/tres-heridos-leves-al-volcar-un-coche-tras-salirse-de-la-carretera-en-bera/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/23/tres-personas-trasladadas-salida-bera-847015-25.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "55241fa946ae",
+   "pub": "2026-12-23T19:05Z",
+   "titulo": "Un hombre resulta herido al ser atropellado por una furgoneta en Pamplona",
+   "texto": "Un hombre fue atropellado este miércoles por la tarde en la avenida de Bayona de Pamplona mientras circulaba en patinete eléctrico. El suceso ocurrió hacia las 16.40 horas en las proximidades del número 48 de la vía.\n\nSegún la Policía Municipal, el conductor de una furgoneta impactó contra el joven, quien sufrió policontusiones. Los servicios de emergencia trasladaron al herido al Hospital Universitario de Navarra con pronóstico reservado.\n\nAl lugar acudieron recursos de atención prehospitalaria y agentes municipales para atender la emergencia y hacer el levantamiento del acta del accidente.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/atropellado-avenida-bayona-joven-29-anos-circulaba-patinete-847014-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-san-juan/un-hombre-de-29-anos-atropellado-cuando-circulaba-en-patinete-electrico-por-la-avenida-de-bayona/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "46e65f34ac58",
+   "pub": "2026-12-23T19:05Z",
+   "titulo": "Una persona es atropellada por un vehículo en Estella",
+   "texto": "Una persona ha sido atropellada por un vehículo este miércoles en Estella. El suceso ocurrió a las 11.01 horas, según informó la Policía Municipal de Estella-Lizarra.\n\nLa peatona fue trasladada al Hospital García Orcoyen de Estella. Los servicios de emergencia acudieron al lugar con una ambulancia de soporte vital avanzado.",
+   "pueblo": "Estella",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/una-mujer-de-70-anos-herida-en-la-cabeza-tras-ser-atropellada-en-estella/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/23/trasladada-pronostico-reservado-mujer-70-anos-atropellada-vehiculo-estella-846998-19.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "18d1a6499469",
+   "pub": "2026-12-23T19:05Z",
+   "titulo": "El Torneo Interescolar de Osasuna arranca con 231 goles y sin tarjetas",
+   "texto": "La cuadragésima cuarta edición del Torneo Interescolar de Navidad de la CA Osasuna comenzó este miércoles con la disputa de cuarenta y seis encuentros en la categoría infantil. La jornada inaugural reunió a sesenta y cinco colegios y mil ciento noventa y tres participantes.\n\nEn la rama mixta se jugaron treinta y dos partidos con ciento cincuenta y seis goles, mientras que en la femenina hubo catorce con setenta y cinco dianas. La competición se caracterizó por la ausencia de tarjetas amonestadoras en toda la jornada.\n\nSiete colegios lograron ganar en ambas categorías: Catalina de Foix, San Pedro, Lizarra, Liceo Monjardín, Mater Dei, Patxi Larrainzar y Sagrado Corazón. El marcador más abultado llegó en la rama femenina, cuando Catalina de Foix venció doce a cero a su rival. Otros resultados destacados incluyeron victorias amplias, como la de Liceo Monjardín que ganó ocho a cero sin recibir tantos.\n\nAunque predominaron las goleadas, también hubo duelos muy cerrados. Iturrama superó por un gol ajustado a Azpilagaña en un partido que terminó cuatro a tres. Solo cuatro encuentros finalizaron en empate: en la mixta, varios equipos igualaron a cuatro, uno y cero goles, mientras que en la femenina también hubo paridad en algunos encuentros.\n\nLa siguiente ronda de la competición está programada para el próximo sábado, veintiseis de diciembre, cuando proseguirá la fase de grupos.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/el-interescolar-de-osasuna-arranca-con-231-goles-en-46-partidos-y-sin-una-sola-tarjeta/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/23/fotos-primera-jornada-torneo-interescolar-osasuna.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "9706662e0552",
    "pub": "2026-12-23T17:05Z",
    "titulo": "Una persona resulta herida al salirse de la vía en la A-10 en Arakil",
@@ -341,7 +417,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, entre 10 y 11 °C, 0 % de probabilidad de lluvia y viento de hasta 20 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 9 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 3 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
@@ -2365,97 +2441,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-ansoain/detenido-un-joven-de-18-anos-en-ansoain-por-robar-en-el-interior-de-ocho-autocaravanas/"
     }
    ]
-  },
-  {
-   "id": "283c3f6becf2",
-   "pub": "2026-12-09T13:05Z",
-   "titulo": "Pamplona presenta la novela francesa de Murail traducida al euskera",
-   "texto": "Marie-Aude Murail llega a las librerías en lengua vasca este jueves con «Aurrez ordua hartuta», versión en euskera de su obra «Sauveur et fils». La presentación pública tendrá lugar a las 19:00 en el salón de actos de la Escuela Oficial de Idiomas de Pamplona, con participación del director municipal de Cultura, Fiestas y Deporte Iñigo Gómez Eguíluz, representantes de EIZIE (Asociación de Traductores Vascos) y del editor Iñigo Satrustegi. También estará presente quien realizó el trabajo de traducción.\n\nLa novelista francesa, ganadora del Premio Hans Christian Andersen 2022 por el conjunto de su obra, presenta aquí el primer volumen de una serie de humor centrada en las situaciones que vive un psicólogo infantil en su consulta. Se trata de una de las sagas más populares de la literatura juvenil francesa. El libro tiene 291 páginas, edición rústica de Txalaparta, y el Ayuntamiento de Pamplona ha comprado cien copias para bibliotecas y promoción local.\n\nLa iniciativa se debe a la beca Minaberri, programa impulsado por EIZIE junto al Ayuntamiento, CEDRO y Txalaparta que busca enriquecer el catálogo de literatura juvenil en euskera con traducciones de obras internacionales de calidad. El nombre rinde homenaje a Marijane Minaberri, escritora y traductora bajonavarra. Cada año se elige una obra significativa y se otorga una dotación de 3.000 euros al traductor o traductora ganador.\n\nEsta es la segunda edición del programa, adjudicada en 2025. La persona elegida realizó un máster en Traducción por la Universidad de Granada y cuenta actualmente con formación en Estudios Vascos e experiencia en traducción y revisión de textos. Contó con el acompañamiento de Xabier Olarra Lizaso como mentor en el proceso de trasposición lingüística.\n\nEn la primera edición (2024) se seleccionó otro texto para traducir al euskera, mientras que en la tercera, anunciada en marzo, se ha premiado una nueva propuesta para trabajar con una obra de un autor suizo. El objetivo del programa es que cada año salga al mercado una novela juvenil traducida, sumando referencias internacionales al acervo literario vasco.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/aurrez-ordua-hartuta-la-novela-juvenil-de-marie-aude-murail-en-euskera-se-presenta-este-jueves-en-pamplona/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/pamplona-presenta-el-libro-aurrez-ordua-hartuta-la-traduccion-euskera-de-la"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e169a03a2be3",
-   "pub": "2026-12-09T12:19Z",
-   "titulo": "Anna Ferrer Perry galardonada con el Premio Navarra a la Solidaridad",
-   "texto": "El Gobierno de Navarra y Laboral Kutxa han distinguido esta mañana a Anna Ferrer Perry con el Premio Internacional Navarra a la Solidaridad, dotado con 25.000 euros. La presidenta María Chivite y Adolfo Plaza, presidente de Laboral Kutxa, entregaron el galardón en el Palacio de Navarra. Visha Ferrer, directora del Programa de Igualdad de Género de la Fundación Vicente Ferrer, recogió el premio en representación de Perry, quien no asistió al acto.\n\nLa distinción reconoce cinco décadas y media de trabajo en la India de esta cooperante británica. Desde 1969, Perry ha impulsado iniciativas orientadas a combatir la exclusión social, con especial énfasis en fortalecer a las mujeres pertenecientes a las castas más marginadas y en la incorporación laboral de personas con discapacidad. Su trayectoria abarca desde los primeros proyectos junto a Vicente Ferrer en Anantapur hasta la consolidación de un modelo de intervención basado en el desarrollo comunitario.\n\nLa Fundación Vicente Ferrer, que preside Perry, opera en más de 3.600 poblaciones del sur de India y ha beneficiado a millones de habitantes a través de programas que abarcan vivienda, instrucción, atención médica, paridad de género e inclusión de personas con discapacidad. El jurado destacó cómo la labor de la organización se alinea con ocho de los Objetivos de Desarrollo Sostenible de la Agenda 2030.\n\nChivite subrayó que el trabajo de Perry encarna «valores que compartimos» en momentos en que la cooperación internacional resulta «más necesaria que nunca». Durante la ceremonia, Visha Ferrer remarcó que Perry siempre ha apostado por «reconocer la dignidad de las mujeres» y permitirles «definir su propio futuro». En esta edición, el premio ha recibido 31 candidaturas, de las cuales diez fueron preseleccionadas. La candidatura ganadora fue propuesta por EnRedaRSE.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/navarra-premia-a-anna-ferrer-perry-por-57-anos-de-trabajo-en-la-india-con-mujeres-y-personas-con-discapacidad/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/09/premio-navarra-solidaridad-reconoce-generosidad-infinita-anna-ferrer-perry-845230-15.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/09/anna-ferrer-recibe-el-premio-internacional-navarra-a-la-solidaridad-por-su-labor-en-la-india-radio-pamplona/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-anna-ferrer-recibe-premio-navarra-solidaridad-labor-dar-vida-digna-igualdad-india-20261209103634.html"
-    }
-   ]
-  },
-  {
-   "id": "a17454728c5a",
-   "pub": "2026-12-09T12:18Z",
-   "titulo": "Pamplona acogerá los CrossFit Games 2027, primer evento fuera de EE.UU.",
-   "texto": "Pamplona será la sede de los CrossFit Games 2027, una competición que, desde su nacimiento hace 21 años, nunca se ha celebrado fuera de Estados Unidos. El evento tendrá lugar del 29 de julio al 1 de agosto en el Navarra Arena, con capacidad para 14.000 espectadores. La decisión se anunció este miércoles en rueda de prensa por la consejera de Cultura, Deporte y Turismo del Gobierno de Navarra, Rebeca Esnaola, acompañada por representantes de CrossFit Games y de Velites, la empresa navarra que impulsó la candidatura.\n\nLa organización espera recibir alrededor de 8.000 visitantes durante el fin de semana, de los cuales aproximadamente el 80 % procederá del extranjero, con una presencia importante de público estadounidense. A la competición accederán los 40 atletas hombres y 40 mujeres con mejores resultados tras un riguroso proceso de clasificación mundial que comienza en febrero con el Open y cuenta con más de 300.000 inscritos en su primera fase. Solo el 25 % de los mejores avanza a las siguientes rondas: cuarterfinales, semifinales y finales.\n\nVelites, fundada en 2015 y con sede en Navarra, ha sido el puente clave entre la organización estadounidense y las instituciones locales para traer este evento a Europa. Desde 2025, la empresa es partner oficial de los CrossFit Games en las categorías de ropa, calzado y accesorios deportivos. Durante más de un año, Velites negoció con la organización internacional mientras el equipo técnico de CrossFit visitaba Pamplona en dos ocasiones, finalmente eligiendo la ciudad sobre candidaturas de París y Berlín.\n\nNavarra reúne condiciones que atrajeron a los organizadores: más del 57 % de la población practica deporte regularmente, Pamplona alberga uno de los mayores números de centros de CrossFit por habitante en Europa, y España es el cuarto país mundial con más gimnasios afiliados, tras Estados Unidos, Francia y Reino Unido. Además, la comunidad foral cuenta con infraestructuras deportivas de calidad, entornos naturales variados, oferta gastronómica y una ubicación estratégica con conexiones aéreas a Madrid, Barcelona, Bilbao y otros centros europeos.\n\nEl Navarra Arena será el centro neurálgico del evento, aunque la organización estudia desplazar algunas competiciones a espacios al aire libre e incluso a zonas de la ciudad. Los detalles de las pruebas se revelarán más adelante, manteniéndose en secreto hasta la fecha del evento, como es habitual. La cita pasa a formar parte del calendario de grandes eventos dentro de la designación de Navarra como Región Europea del Deporte 2027 y se desarrollará poco después de que finalicen las fiestas de San Fermín.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/pamplona-acogera-los-crossfit-games-2027-la-primera-edicion-fuera-de-eeuu-en-21-anos-de-historia/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/09/los-crossfit-games-2027-llegan-a-pamplona-radio-pamplona/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/pamplona-atraera-hasta-9-000-visitantes-durante-los-primeros-crossfit-games-lejos-de-estados-unidos/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/09/navarra-hara-historia-acoger-2027-primeros-crossfit-games-fuera-estados-unidos-845144-30.html"
-    }
-   ]
-  },
-  {
-   "id": "1870dce2df39",
-   "pub": "2026-12-09T11:05Z",
-   "titulo": "Navarra colaborará con Ubtech en tres pilotos de robótica humanoide",
-   "texto": "Nasertic, la sociedad pública navarra, y la empresa Ubtech Robotics han firmado un Memorando de Entendimiento para desarrollar tres proyectos experimentales con robots humanoides en la Comunidad foral. El acuerdo contempla iniciativas en tres áreas: aplicaciones industriales, asistencia sanitaria y social, y ámbito educativo.\n\nEl primer proyecto analizará cómo integrar sistemas robóticos en empresas navarras para tareas como la manipulación de materiales, inspección, mantenimiento o labores repetitivas que requieran colaboración entre máquinas y trabajadores. La segunda línea explorará robots orientados a mejorar la calidad de vida de personas mayores, con discapacidad o en situación de soledad, utilizando el Centro ViDAAs como espacio de prueba. En el tercer ámbito se busca acercar estas tecnologías y la inteligencia artificial al sistema educativo mediante formación STEM, iniciación a la programación y retos de innovación para alumnado, docentes y profesionales.\n\nEl acuerdo surgió de una misión comercial e institucional que Navarra realizó en Shenzhen en junio de 2026, en la que se conocieron los avances de la empresa y se identificaron posibles líneas de trabajo. Los tres pilotos se presentarán el 8 de enero en una jornada en el Polo IRIS Navarra, donde se explicarán los detalles de cada iniciativa tras un período de constitución de comités de seguimiento e identificación de participantes.\n\nEl memorando tiene carácter preliminar y no vinculante. Cada piloto deberá formalizarse después mediante acuerdos específicos que concreten recursos, financiación, seguridad de datos y propiedad intelectual. El objetivo compartido es que Navarra se consolide como referencia europea para validar la adopción responsable de robótica humanoide, generando conocimiento y capacidades que beneficien al ecosistema local más allá de simples demostraciones tecnológicas.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/09/navarra-firma-acuerdo-ubtech-impulsar-robotica-humanoide-industria-cuidados-formacion-845232-84.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-china-ubtech-robotics-preve-desarrollar-tres-proyectos-piloto-de-robotica-en-navarra/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-23T17:05Z"
+ "t": "2026-12-23T19:05Z"
 }
