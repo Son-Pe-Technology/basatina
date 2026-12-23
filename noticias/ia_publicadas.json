@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "39a23d91efe8",
+   "pub": "2026-12-23T15:04Z",
+   "titulo": "Berriozar reabre la avenida Gipuzkoa tras revisar una maleta abandonada",
+   "texto": "La avenida Gipuzkoa de Berriozar estuvo cortada este miércoles por la mañana tras el hallazgo de una maleta junto a una sucursal bancaria. El incidente se resolvió sin consecuencias y la vía volvió a la normalidad tras las comprobaciones.\n\nLa Guardia Civil recibió el aviso sobre las 09:18 horas. Patrullas de la benemérita se desplazaron al lugar y acordonaron la zona mientras llegaban los especialistas. El GEDEX, grupo de desactivación de explosivos, se encargó de los protocolos de seguridad. Para inspeccionar el objeto, utilizaron el robot Miura 37 y posteriormente un agente equipado con traje antiexplosivos se aproximó para revisar su contenido.\n\nEn la operación participaron también efectivos de la Policía Municipal de Berriozar. Durante el tiempo que duraron las verificaciones, la circulación estuvo bloqueada en un sector importante de la avenida. Los especialistas concluyeron que no había riesgo alguno, por lo que levantaron el cordón y reabrieron el paso.",
+   "pueblo": "Berriozar",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/cortan-avenida-guipuzcoa-berriozar-maleta-sospechosa-846942-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berriozar/reabierta-la-avenida-gipuzkoa-de-berriozar-tras-una-falsa-alarma-por-un-bulto-sospechoso/"
+    }
+   ]
+  },
+  {
    "id": "589b9b81a531",
    "pub": "2026-12-23T15:03Z",
    "titulo": "Pamplona abre convocatoria de Bono Taxi 2027 con 267.000 euros",
@@ -2434,25 +2452,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/08/rescatado-senderista-pamplona-pista-biescas-845158-16.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "8d722c90872c",
-   "pub": "2026-12-08T09:05Z",
-   "titulo": "Mara Mara: siete artistas crean un circo nuevo para las Navidades",
-   "texto": "El Circo de Invierno Mara Mara Neguko Zirkua llega a su séptima edición con un espectáculo que reúne a siete intérpretes de distintas disciplinas en un proceso de creación colectiva. Impulsado por El Punto Gunea y la compañía La Trapecionista, el proyecto busca fortalecer la presencia del circo como disciplina artística independiente en Navarra. Las funciones tendrán lugar el 30 de diciembre en Ansoáin (19:00 horas), el 2 de enero en Berriozar (18:00 horas) y el 3 de enero en Burlada (18:00 horas).\n\nEl trabajo creativo se desarrolla entre hoy y el 8 de diciembre en El Punto Gunea, bajo la dirección de Maitane Azpiroz. Se parte de números circenses elegidos mediante convocatoria abierta, y cada artista aporta sus técnicas y recursos personales. Durante los ensayos, la directora adapta la estructura inicial descubriendo las capacidades del grupo, lo que a veces implica abandonar ideas previas para explorar nuevas posibilidades. El objetivo es crear un espectáculo cohesionado, no una mera colección de actos.\n\nEntre los intérpretes figura Marta Rojo, clown navarra que hará de maestra de ceremonias. También participan María Vilar García (trapecio fijo y mini volante, formada en la escuela FLIC de Turín), Marine de Grandmaison (rueda Cyr), Alain Flores (escalera y platos, con trayectoria desde 2009 en circo y artes de calle), el Duo Acranela (Sebastián Serna y Reyes Lulu Zhu, con telas aéreas, acrobacia en pareja y danza) y Unai Gorri (artista aéreo formado en la Escuela de Circo de Lyon, que trabaja con cuerda lisa). Las técnicas abarcan acrobacia, manipulación de objetos, danza y clown.\n\nDurante la residencia, los artistas participan en un taller coordinado por Iraia Elias Muniain y Amancay Gaztañaga Sagarzazu que explora el cuerpo como instrumento de expresión mediante el juego y la experimentación. Esta formación permite a cada participante expandir sus recursos expresivos y facilita el diálogo entre disciplinas distintas.\n\nTras siete ediciones, Mara Mara se ha consolidado como espacio de encuentro entre profesionales y oportunidad para creación conjunta. Los organizadores subrayan que el circo sigue teniendo escasa visibilidad en el ámbito de las artes escénicas, particularmente en Navarra. La iniciativa pretende poner el circo en el centro de la creación artística como disciplina autónoma, combinando trabajo profesional con acceso público durante las fiestas navideñas para espectadores de todas las edades.",
-   "pueblo": "Ansoáin, Berriozar, Burlada",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/circo-creacion-colectiva-y-fiestas-navidenas-la-septima-edicion-de-mara-mara-reunira-a-siete-artistas-en-ansoain-berriozar-y-burlada/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/08/mara-mara-llevara-circo-contemporaneo-ansoain-berriozar-burlada-navidades-845112-104.html"
     }
    ],
    "auto": true
