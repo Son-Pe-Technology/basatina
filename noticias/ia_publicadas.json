@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "id": "993cd3ee68bd",
+   "pub": "2026-12-23T14:58Z",
+   "titulo": "Peio Arbeloa toma la dirección de Mahou San Miguel",
+   "texto": "El navarro Peio Arbeloa se ha convertido en nuevo director general de Mahou San Miguel, relevando a Alberto Rodríguez-Toquero en el cargo. El cambio, que fue anunciado en mayo de 2026, se ha consumado tras varios meses de transición en los que ambos trabajaron juntos para garantizar la continuidad de la compañía.\n\nRodríguez-Toquero despidió su etapa con palabras de confianza hacia su sucesor. Destacó que Arbeloa es \"un gran profesional y una persona de extraordinaria calidad humana\", y le animó a seguir transformando la empresa \"cuestionando todo lo que hemos hecho\" bajo su liderazgo, siempre preservando los valores que definen a Mahou San Miguel.\n\nArbeloa expresó que afronta esta responsabilidad \"con mucha ilusión\" y reconoció el apoyo recibido de Rodríguez-Toquero y los órganos de gobierno de la compañía. Antes de llegar a la dirección general, había coordinado la unidad de negocio de España durante más de una década. Hace aproximadamente un año, pasó a dirigir la dirección general de Negocios, un departamento que supervisa todas las áreas: España, negocio internacional, Mahou USA, aguas, distribución propia y servicios logísticos.\n\nArbeloa acumula experiencia en grandes grupos del sector alimentario y de bebidas, habiendo trabajado en Nestlé, PepsiCo y Findus. Su trayectoria le ha permitido aparecer en varias ocasiones en rankings de profesionales con influencia en el sector.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-relevo-al-frente-de-mahou-san-miguel-se-consuma-el-navarro-peio-arbeloa-nuevo-director-general/"
+    }
+   ]
+  },
+  {
    "id": "a829c198625d",
    "pub": "2026-12-23T14:57Z",
    "titulo": "Desmantelado en Pamplona un laboratorio clandestino de drogas sintéticas",
@@ -2437,28 +2451,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-universidad-navarra-impartira-nuevo-grado-matematicas-partir-curso-2027-28-20261207132112.html"
-    }
-   ]
-  },
-  {
-   "id": "ade7f9481979",
-   "pub": "2026-12-07T19:46Z",
-   "titulo": "Pamplona abre su pista de patinaje navideña en Plaza del Castillo",
-   "texto": "La Plaza del Castillo acoge una vez más una pista de patinaje sobre hielo durante las fiestas navideñas, que funcionará hasta el 6 de enero. La instalación, pensada para todas las edades, puede albergar simultáneamente a 200 personas y se ha consolidado como uno de los atractivos invernales de referencia en la capital navarra.\n\nEl precio de entrada es de nueve euros por sesión de una hora. El consistorio ofrece rebajas que oscilan entre el 20 y el 100 % para diversos colectivos: familias monoparentales y numerosas, personas con discapacidad, estudiantes, jubilados mayores de 65 años, desempleados y participantes que accedan a través de acuerdos con asociaciones comerciales locales o entidades sociales.\n\nLas dimensiones totales de la pista alcanzan 390 metros cuadrados de superficie helada. Su ubicación en la plaza principal permite una mayor visibilidad y complementa otras iniciativas festivas como la Feria de Navidad, el Txikipamp y diversos eventos culturales programados. Multiocio Gestión gestiona la instalación con personal especializado que supervisa y asesora a los patinadores. Además, el Club de Hielo de Huarte realizará varias demostraciones para acercar el deporte a los visitantes.\n\nEl horario ordinario funciona de 11 a 15 y luego de 16 a 22 horas todos los días. En Nochebuena (24 de diciembre) y Nochevieja (31 de diciembre), el cierre es más temprano: cierra a las 19 horas tras la jornada matinal. Navidad y Año Nuevo cierran una hora más tarde en la mañana, de 12 a 15 horas.\n\nLa temporada anterior registró 22.134 visitantes, un 16 % más que en 2024. De ellos, 18.636 accedieron con entrada ordinaria, 2.626 con descuentos y 263 sin coste; además acudieron 609 escolares. Para este año los centros educativos han incluido la pista en su calendario de actividades, lo que presagia un aumento en la participación.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/07/vuelve-pista-hielo-plaza-castillo-pamplona-horarios-precios-descuentos-845052-16.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-plaza-castillo-acoge-enero-pista-patinaje-hielo-capacidad-200-personas-20261207123454.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-plaza-del-castillo-acoge-estas-navidades-una-pista-de-patinaje-sobre-hielo/"
     }
    ]
   }
