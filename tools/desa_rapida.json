@@ -299,7 +299,7 @@
  {"n": "Hospital San Juan de Dios", "m": "Pamplona", "d": "Calle Beloso Alto, 3", "h": "24 horas", "dentro": false, "pt": [42.81635, -1.6231]},
  {"n": "Campo de fútbol municipal de Erripagaña", "m": "Pamplona", "d": "Polígono Ripagaina, 395", "h": "24 horas", "dentro": false, "pt": [42.81731, -1.61654]},
  {"n": "Ayuntamiento de Burlada", "m": "Burlada", "d": "Plaza de las Eras, s/n", "h": "24 horas", "dentro": false, "pt": [42.82343, -1.614]},
- {"n": "Gráficas Ulzama", "m": "Huarte", "d": "Calle Altzutzate, 51", "h": "24 horas", "dentro": false, "pt": [42.82102, -1.60422]},
+ {"n": "Gráficas Ulzama", "m": "Huarte", "d": "Calle Altzutzate, 51", "h": "24 horas", "dentro": false, "pt": [42.82102, -1.60422], "w": "En la puerta principal, en la misma rotonda"},
  {"n": "Acciona Energía", "m": "Sarriguren", "d": "Avenida Ciudad de la Innovación, 5", "h": "24 horas", "dentro": false, "pt": [42.81503, -1.60148]},
  {"n": "Soportales del Ayuntamiento del Valle de Egüés", "m": "Sarriguren", "d": "Calle Garajonay, 1", "h": "24 horas", "dentro": false, "pt": [42.81151, -1.59413]},
  {"n": "Caidis Las Hayas", "m": "Sarriguren", "d": "Calle Elizmendi, 12", "h": "24 horas", "dentro": false, "pt": [42.80624, -1.58834]},
@@ -356,11 +356,11 @@
  {"n": "Plaza de Petilla de Aragón", "m": "Petilla de Aragón", "d": "Plaza Navarra, 1", "h": "24 horas", "dentro": false, "pt": [42.46163, -1.09261]},
  {"n": "Edificio del Concejo de Figarol", "m": "Figarol", "d": "Plaza de España, 1", "h": "24 horas", "dentro": false, "pt": [42.3515, -1.36785]},
  {"n": "Polideportivo Frontón Erminea", "m": "Isaba", "d": "Barrio Bormapea, 2", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.85997, -0.92466]},
- {"n": "Albergue de Peregrinos de Roncesvalles", "m": "Roncesvalles", "d": "Calle Nuestra Señora de Roncesvalles, 10", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.0103, -1.31922]},
- {"n": "Real Colegiata de Santa María de Roncesvalles", "m": "Roncesvalles", "d": "N-135, 47", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.00974, -1.31959]},
- {"n": "Ecointegra (Fundación Aspace)", "m": "Aoiz", "d": "Ampliación del Polígono de Aoiz, s/n", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "w": "En el vestíbulo de la entrada principal, en la pared izquierda según se entra en la planta", "dentro": true, "pt": [42.78337, -1.38473]},
+ {"n": "Albergue de Peregrinos de Roncesvalles", "m": "Roncesvalles", "d": "Calle Nuestra Señora de Roncesvalles, 10", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.01025, -1.31921]},
+ {"n": "Real Colegiata de Santa María de Roncesvalles", "m": "Roncesvalles", "d": "N-135, 47", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.00984, -1.31961]},
+ {"n": "Ecointegra (Fundación Aspace)", "m": "Aoiz", "d": "Ampliación del Polígono de Aoiz, s/n", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "w": "En el vestíbulo de la entrada principal, en la pared izquierda según se entra en la planta", "dentro": true, "pt": [42.78337, -1.38481]},
  {"n": "Campo de fútbol de la Ciudad Deportiva Sarriguren", "m": "Sarriguren", "d": "Avenida Jorge Oteiza, 2", "h": "Miércoles, de 18:00 a 22:00; otros días puede cambiar", "dentro": false, "pt": [42.81295, -1.5925]},
- {"n": "Campo de fútbol del CD Amaya", "m": "Pamplona", "d": "Calle Beloso Alto, s/n", "h": "Miércoles, de 8:00 a 22:00; otros días puede cambiar", "w": "En el campo de fútbol", "dentro": false, "pt": [42.81918, -1.62615]},
+ {"n": "Campo de fútbol del CD Amaya", "m": "Pamplona", "d": "Calle Beloso Alto, s/n", "h": "Miércoles, de 8:00 a 22:00; otros días puede cambiar", "w": "En el campo de fútbol", "dentro": false, "pt": [42.8192, -1.62628]},
  {"n": "Polideportivo Larrabide", "m": "Pamplona", "d": "Calle Sangüesa, 34", "h": "Miércoles, de 7:40 a 21:50; otros días puede cambiar", "w": "En la entrada de la zona de vestuarios", "dentro": true, "pt": [42.80839, -1.63917]},
  {"n": "Aquabide", "m": "Pamplona", "d": "Calle Sangüesa, 36, bajo", "h": "Miércoles, de 7:30 a 22:00; otros días puede cambiar", "w": "En el botiquín de la planta principal", "dentro": true, "pt": [42.80754, -1.63929]},
  {"n": "Polideportivo San Ignacio", "m": "Pamplona", "d": "Calle Larrabide, 17", "h": "Miércoles, de 16:00 a 22:30; otros días puede cambiar", "w": "Dentro del pabellón, en la planta -1, bajando por las escaleras principales", "dentro": true, "pt": [42.80768, -1.63805]},
@@ -455,5 +455,6 @@
  {"n": "Zucami", "m": "Beriáin", "d": "Polígono Morea Norte, calle C, 4", "h": "Miércoles, de 6:00 a 22:00; otros días puede cambiar", "w": "En el interior del taller, al lado de la puerta de entrada peatonal. Cierra en San Fermín y dos semanas en agosto", "dentro": true, "pt": [42.73526, -1.63414]},
  {"n": "Vicarli Recicling", "m": "Noáin", "d": "Merindad de Tudela, 4, bajo", "h": "Miércoles, de 6:00 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.76446, -1.63194]},
  {"n": "Polideportivo Municipal de Noáin", "m": "Noáin", "d": "Avenida de la Lostra, 1", "h": "Miércoles, de 8:30 a 22:00; otros días puede cambiar", "w": "En el interior, en el botiquín", "dentro": true, "pt": [42.75941, -1.63299]},
- {"n": "Polideportivo Municipal de Esquíroz", "m": "Esquíroz", "d": "Calle del Soto, 22", "h": "Miércoles, de 8:45 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.77705, -1.65809]}
+ {"n": "Polideportivo Municipal de Esquíroz", "m": "Esquíroz", "d": "Calle del Soto, 22", "h": "Miércoles, de 8:45 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.77705, -1.65809]},
+ {"n": "Club deportivo Amaya", "m": "Pamplona", "d": "Calle Beloso Alto, s/n", "dentro": false, "pt": [42.81813, -1.62575]}
 ]
