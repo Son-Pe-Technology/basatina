@@ -75,6 +75,17 @@ OFICIALES = [("Polideportivo Arrosadia", "Calle Tajonar", 42.8035, -1.63589, A1)
     ("Policía Nacional, Beloso Alto", "Calle Beloso Alto, 5", 42.81757, -1.62238, PN), ("Oficina del DNI y pasaporte", "Calle Pascual Madoz, 4", 42.81123, -1.63229, PN),
     ("Policía Nacional, documentación de extranjeros", "Avenida Guipúzcoa, 40", 42.82971, -1.66359, PN)]
 
+def calles():   # TEMPORAL
+    import gzip
+    q = '[out:json][timeout:90];node["place"]["name"="Pitillas"](42.3,-1.8,42.6,-1.4)->.f;(way["highway"](around.f:900);way["building"](around.f:900);nwr["name"]["amenity"](around.f:900););out tags center geom;'
+    for s in SERVIDORES:
+        b = get(s, urllib.parse.urlencode({"data": q}).encode(), 100)
+        try: E = json.loads(b)["elements"]
+        except Exception: continue
+        if not E: continue
+        gzip.open("tools/desa_calles.gz", "wt").write(json.dumps({"pit": [[e.get("tags", {}), [[round(g["lat"], 6), round(g["lon"], 6)] for g in e.get("geometry", []) if g] or [[(e.get("center") or e).get("lat"), (e.get("center") or e).get("lon")]]] for e in E]}, ensure_ascii=False)); return
+
+
 def osm_segura():
     """Los servidores de reserva de OpenStreetMap a veces están incompletos: si llegan bastantes menos que la última vez buena, vale la copia."""
     c = "tools/desa_osm.json"; B = osm()
@@ -92,7 +103,7 @@ def pueblos():
     except Exception as e: INFO.append("sin servicios.js: %s" % e); return []
 
 def main():
-    A = idena(); B = osm_segura(); L = list(A); P = pueblos()
+    A = idena(); B = osm_segura(); calles(); L = list(A); P = pueblos()
     for o in B:
         if not o.get("m") and P:
             pt, m = min(P, key=lambda x: km(o["pt"], x[0]))

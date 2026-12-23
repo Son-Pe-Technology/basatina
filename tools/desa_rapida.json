@@ -353,7 +353,7 @@
  {"n": "Consultorio Local de San Martín de Unx", "m": "San Martín de Unx", "d": "Plaza Miguel Sanz de la Fuente, 1", "h": "24 horas", "dentro": false, "pt": [42.52362, -1.56175]},
  {"n": "Consultorio Local de Murillo el Fruto", "m": "Murillo el Fruto", "d": "Plaza del Ayuntamiento, 1", "h": "24 horas", "dentro": false, "pt": [42.39251, -1.46188]},
  {"n": "Centro de Salud de Carcastillo", "m": "Carcastillo", "d": "Calle Pósito, s/n", "h": "24 horas", "dentro": false, "pt": [42.3807, -1.44381]},
- {"n": "Plaza de Petilla de Aragón", "m": "Petilla de Aragón", "d": "Plaza Navarra, 1", "h": "24 horas", "dentro": false, "pt": [42.46163, -1.09261]},
+ {"n": "Plaza de Petilla de Aragón", "m": "Petilla de Aragón", "d": "Plaza Navarra, 1", "h": "24 horas", "dentro": false, "pt": [42.46163, -1.09261], "w": "En los porches"},
  {"n": "Edificio del Concejo de Figarol", "m": "Figarol", "d": "Plaza de España, 1", "h": "24 horas", "dentro": false, "pt": [42.3515, -1.36785]},
  {"n": "Polideportivo Frontón Erminea", "m": "Isaba", "d": "Barrio Bormapea, 2", "h": "Miércoles, de 7:00 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.85997, -0.92466]},
  {"n": "Albergue de Peregrinos de Roncesvalles", "m": "Roncesvalles", "d": "Calle Nuestra Señora de Roncesvalles, 10", "h": "Miércoles, de 10:00 a 22:00; otros días puede cambiar", "w": "Dentro de la recepción", "dentro": true, "pt": [43.01025, -1.31921]},
