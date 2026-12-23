@@ -141,8 +141,9 @@ def prepara(d, hoy=None):
         print("  sin dato de nieve:", e)
     for r in d.get("rios") or []:
         L = r["estaciones"]                                 # la que más subió de cada río, y las que siguen subiendo
-        r["estaciones"] = [e for i, e in enumerate(L) if i == 0 or e.get("tendencia") == "sigue subiendo"]
+        r["estaciones"] = [e for i, e in enumerate(L) if i == 0 or "Burlada" in e["sitio"] or e.get("tendencia") == "sigue subiendo"]
         for e in r["estaciones"]:
+            e.pop("caudal_medido_desde", None)
             e.pop("caudal_ahora_m3s", None)                 # la IA lo mezclaba con el porcentaje del máximo (23 dic. 2026)
             if e.get("tendencia") == "sigue subiendo" and e.get("nivel_maximo_m", 0) - e.get("nivel_ahora_m", 0) > 0.25 * e.get("subida_m", 0):
                 e["tendencia"] = "por debajo de su máximo"  # tuvo dos subidas: no se puede decir que siga subiendo sin más
