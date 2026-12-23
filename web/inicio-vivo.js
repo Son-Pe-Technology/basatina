@@ -53,7 +53,9 @@ const st=document.createElement('style');st.textContent=`
 #inNw .inTi{position:relative;overflow:hidden;border-radius:20px;padding:13px 15px 14px;margin:4px 0 14px;color:#fff;cursor:pointer;
   background:linear-gradient(135deg,#01426e,#01579b 45%,#1f7fc0);box-shadow:0 6px 20px -6px rgba(1,66,110,.5)}
 #inNw .inTi:active{transform:scale(.985)}
-#inNw .inTi>svg{position:absolute;right:-10px;top:-14px;width:112px;height:112px;color:#fff;opacity:.13}
+/* 23 dic. 2026 (Sonia): la nube, detrás del texto y transparente. La transparencia va en el color y no en «opacity»,
+   porque con «Quitar animaciones» en el móvil la regla de abajo (prefers-reduced-motion) pone opacity:1 y salía blanca encima */
+#inNw .inTi>svg{position:absolute;z-index:0;right:-10px;top:-14px;width:112px;height:112px;color:rgba(255,255,255,.15);pointer-events:none}
 #inNw .inTi .tiK{position:relative;font-size:13px;font-weight:900;opacity:.95}
 #inNw .inTi .tiT{position:relative;font-size:18px;font-weight:900;line-height:1.24;margin-top:4px}
 #inNw .inTi .tiX{position:relative;font-size:14px;line-height:1.42;margin-top:6px;opacity:.96;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
