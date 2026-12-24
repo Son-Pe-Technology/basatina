@@ -1,4 +1,4 @@
-Generado 2026-12-23 · 542 puntos DESA
+Generado 2026-12-24 · 542 puntos DESA
 IDENA: 19 (campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'LUGAR', 'TIPO', 'TITULAR', 'ACCESO', 'BEGINLIFE'])
 OSM (https://overpass-api.de/api/interpreter): 83
 Unido a RÁPIDA: Polideportivo Municipal de Noáin ← Polideportivo Municipal (L-V: 08:30-22:00 / S: 09:00-14:00 y 17:30-22:00 / D: 09:00-14:00)
