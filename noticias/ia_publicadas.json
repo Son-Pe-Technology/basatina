@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "c9ad5bc1bbf6",
+   "pub": "2026-12-24T11:05Z",
+   "titulo": "Pamplona instala un aseo autolimpiable junto al campo de fútbol de San Jorge",
+   "texto": "El Ayuntamiento de Pamplona ha puesto en marcha un nuevo servicio higiénico en las proximidades del campo de fútbol municipal de San Jorge, dentro del parque fluvial del Arga. Las instalaciones funcionarán entre las 7:00 y las 23:00 horas y estarán disponibles para los asistentes a partidos y entrenamientos.\n\nEl aseo no es una construcción nueva, sino que procede de las reformas realizadas en el paseo de Sarasate hace unos meses. Al encontrarse en perfecto estado, el Ayuntamiento decidió trasladarlo a esta ubicación en lugar de desmantelarlo. La obra ha requerido una inversión de 39.000 euros, que ha cubierto la cimentación, las conexiones de servicios y el desplazamiento. Dos empresas se han encargado de los trabajos: Erri Berri SL realizó los trabajos de cimentación y acometidas, mientras que Servicios Generales Urbanos Seruk SL llevó a cabo el desplazamiento y conexión final.\n\nEsta medida responde a una demanda formulada en el foro de barrio de San Jorge celebrado en mayo. Con este nuevo equipamiento, la zona suma tres aseos autolimpiables, ya que se suman a los existentes en el paseo Sandúa y el parque del antiguo patinódromo. En total, Pamplona cuenta con más de treinta instalaciones de este tipo repartidas por toda la ciudad.\n\nOtras ubicaciones con estos servicios en el parque fluvial del Arga incluyen el puente de la Magdalena, los parques del Runa y de Aranzadi, además del antiguo patinódromo.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/nuevo-bano-autolimpiable-paseo-arga-847085-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-san-jorge/san-jorge-estrena-un-aseo-autolimpiable-junto-al-campo-de-futbol-municipal-en-el-parque-fluvial-del-arga/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "a7614281b2be",
+   "pub": "2026-12-24T11:05Z",
+   "titulo": "Un trabajador herido al chocar con un quad contra un árbol en Ultzama",
+   "texto": "Un trabajador resultó herido este jueves en un accidente laboral en las instalaciones de Guerendiain, en el valle de Ultzama. El vehículo todo terreno que conducía impactó contra un árbol. El aviso de emergencia se recibió a las 09:17 horas.\n\nTras el choque, el trabajador acudió por su cuenta hasta el centro de salud local, donde recibió una primera valoración médica. Desde allí fue trasladado en ambulancia a una mutua para proseguir con la evaluación de sus lesiones. Según el informe médico inicial, presenta un traumatismo craneoencefálico cuya evolución requiere observación.\n\nLa Guardia Civil también intervino en el lugar y levantó acta del suceso laboral.",
+   "pueblo": "Ultzama",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herido-un-joven-de-24-anos-al-chocar-con-un-quad-contra-un-arbol-en-el-campo-de-golf-de-ultzama/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/24/herido-chocar-quad-arbol-campo-golf-ultzama-847077-25.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "tiempo-2026-12-24",
    "pub": "2026-12-24T04:40Z",
    "titulo": "El tiempo hoy en Navarra: cielo nublado en el norte y despejado en el sur",
@@ -2408,44 +2446,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "c28df0dc37a1",
-   "pub": "2026-12-09T15:05Z",
-   "titulo": "Pamplona adjudica 28,3 millones para mantener parques y árboles hasta 2031",
-   "texto": "El Ayuntamiento de Pamplona ha formalizado la adjudicación de un contrato para los trabajos de limpieza y cuidado de zonas verdes, fuentes y estanques de la ciudad durante cuatro años. El importe total es de 28.321.336,52 euros, cifra inferior al presupuesto inicial en 510.466 euros. El servicio comenzará el 1 de febrero de 2027 y se prolongará hasta el 31 de enero de 2031.\n\nEl acuerdo cubre el mantenimiento de más de 3,6 millones de metros cuadrados de espacios verdes y abarca el cuidado de más de 65.500 árboles distribuidos en los barrios de la capital navarra. Las tareas incluyen el mantenimiento de rutina, el programado y trabajos de mejora, así como la limpieza y conservación de fuentes y depósitos ornamentales. El contrato se divide en tres lotes según zonas geográficas.\n\nTalher SA se encargará de las zonas del norte —entre ellas Txantrea-Magdalena, Rochapea, San Jorge, Landaben, Santa Lucía, Buztintxuri, San Juan, Trinitarios, Ermitagaña, Mendebaldela y Etxabakoitz— por 13.603.954,40 euros. Eulen SA gestionará el sur, donde están la Ciudadela y la Taconera, además de Iturrama, Donapea, Azpilagaña, Casco Antiguo, Ensanche, Mendillorri, Lezkairu, Beloso, Aranzadi y Erripagaña, por 13.059.956,12 euros. Talleres Auxiliares de Subcontratación Industria Navarra SA optará a las labores básicas de Milagrosa y Santa María la Real, incluida la limpieza de papeleras en toda la ciudad, por 1.657.426 euros. Este último lote está reservado a entidades de empleo especial.\n\nEl presupuesto anual se eleva en más del 22 % respecto a 2023, cuando se pagaban 5,77 millones al año. Esta vez la cantidad anual ronda los 7,08 millones. El incremento permitirá atender más superficie, con la incorporación de espacios nuevos como el parque de las Pioneras, además de tareas adicionales como la eliminación de plantas invasoras en las murallas. En enero de este año se firmó el primer acuerdo de jardinería con las empresas contratadas, que incluye mejoras en salarios y jornada laboral, reflejadas en los costes finales.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-adjudica-por-283-millones-el-mantenimiento-de-zonas-verdes-y-fuentes-durante-cuatro-anos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/adjudicados-por-283-millones-de-euros-los-trabajos-de-conservacion-de-zonas"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "8a74d8422f9c",
-   "pub": "2026-12-09T13:43Z",
-   "titulo": "Detenido en Ansoáin por robos en ocho autocaravanas",
-   "texto": "La Policía Foral ha detenido a un joven como presunto responsable de múltiples robos en vehículos de recreo estacionados en Ansoáin. Los hechos ocurrieron el pasado domingo alrededor de las 08:15, cuando saltó la alarma de una autocaravana en la calle Larrazko.\n\nAl llegar los agentes, vieron a un individuo huyendo del lugar. Lo persiguieron y lo atraparon cuando intentaba esconderse entre otros vehículos en la calle Carretera de Ansoáin. En el registro de sus efectos personales, encontraron artículos de procedencia sospechosa: un teléfono de gama elevada, cargadores, iluminación portátil, una batería auxiliar y una cantidad notable de monedas.\n\nTras este hallazgo, la Policía Foral inspeccionó la zona y comprobó que nueve autocaravanas presentaban daños: puertas y ventanas forzadas, con sus interiores desordenados. Según la Policía Foral, el detenido tiene varios antecedentes policiales previos por delitos similares.\n\nTrasladado a comisaría, se instruyeron los trámites iniciales para su comparecencia ante la autoridad judicial.",
-   "pueblo": "Ansoáin",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenido-ansoain-sorprendido-robando-interior-ocho-autocaravanas-845237-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-ansoain/detenido-un-joven-de-18-anos-en-ansoain-por-robar-en-el-interior-de-ocho-autocaravanas/"
-    }
-   ]
   }
  ],
- "t": "2026-12-23T19:05Z"
+ "t": "2026-12-24T11:05Z"
 }
