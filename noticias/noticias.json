@@ -1,11 +1,25 @@
 {
-"t": "2026-12-24T13:50Z",
+"t": "2026-12-24T14:20Z",
 "items": [
+{
+"t": "Así son las felicitaciones de políticos, instituciones y entidades navarras esta Navidad: mensajes con carga social, alusiones a una gestión, imágenes religiosas, humor...",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/24/asi-son-felicitaciones-politicos-instituciones-entidades-navarras-navidad-mensajes-carga-social-alusiones-gestion-imagenes-religiosas-humor-847066-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T14:14Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos del Concurso de Olentzeros y Nacimientos de Lesaka 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/24/fotos-concurso-olentzeros-nacimientos-lesaka-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T14:05Z",
+"c": "Navarra"
+},
 {
 "t": "Peralta viaja 2.000 años en el tiempo: así es el Belén Viviente que transforma un pueblo entero en Judea",
 "u": "https://www.cope.es/emisoras/navarra/noticias/peralta-viaja-2-000-anos-asi-belen-viviente-transforma-pueblo-entero-judea-20261224_3499896.html",
 "f": "COPE",
-"d": "2026-12-24T13:28Z",
+"d": "2026-12-24T14:03Z",
 "c": "El tiempo"
 },
 {
@@ -111,20 +125,6 @@
 "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-convoca-pruebas-selectivas-dos-listas-contratacion-arquitecto-20261224120237.html",
 "f": "Europa Press",
 "d": "2026-12-24T11:02Z",
-"c": "Navarra"
-},
-{
-"t": "Pamplona convoca pruebas a partir de enero para dos listas de contratación de arquitecto, de nivel A",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/pamplona-convoca-pruebas-partir-enero-dos-listas-contratacion-arquitecto-nivel-847087-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T10:53Z",
-"c": "Navarra"
-},
-{
-"t": "Nuevo baño autolimpiable en el paseo del Arga",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/nuevo-bano-autolimpiable-paseo-arga-847085-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T10:40Z",
 "c": "Navarra"
 },
 {
@@ -338,13 +338,6 @@
 "c": "Navarra"
 },
 {
-"t": "Dubasin despierta interés de clubes que aspiran al ascenso",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/dubasin-despierta-interes-clubes-aspiran-ascenso-847033-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El descenso de público en El Sadar: \"Es un problema\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/descenso-publico-sadar-problema-847025-32.html",
 "f": "Diario de Navarra",
@@ -354,6 +347,13 @@
 {
 "t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Dubasin despierta interés de clubes que aspiran al ascenso",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/dubasin-despierta-interes-clubes-aspiran-ascenso-847033-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "Navarra"
@@ -693,27 +693,6 @@
 "f": "COPE",
 "d": "2026-12-22T14:43Z",
 "c": "Economía"
-},
-{
-"t": "Un décimo de un quinto, el único premio en Navarra en la Lotería de Navidad",
-"u": "https://cadenaser.com/navarra/2026/12/22/un-decimo-de-un-quinto-premio-el-unico-agraciado-en-navarra-en-la-loteria-de-navidad-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-22T14:15Z",
-"c": "Navarra"
-},
-{
-"t": "Tertulión rojillo: de la endeblez atrás al 'no' de los socios, los problemas que acorralan a Osasuna a final de año",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/tertulion-rojillo-endeblez-no-socios-problemas-acorralan-osasuna-final-ano-20261222_3498700.html",
-"f": "COPE",
-"d": "2026-12-22T14:05Z",
-"c": "Deportes"
-},
-{
-"t": "En el hogar de Youssef también se vive la Navidad",
-"u": "https://cadenaser.com/navarra/2026/12/22/en-el-hogar-de-youssef-tambien-se-vive-la-navidad-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-22T13:51Z",
-"c": "Navarra"
 }
 ]
 }
