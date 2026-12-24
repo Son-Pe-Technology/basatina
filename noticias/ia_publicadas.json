@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-24",
+   "pub": "2026-12-24T04:40Z",
+   "titulo": "El tiempo hoy en Navarra: cielo nublado en el norte y despejado en el sur",
+   "texto": "Este jueves 24 de diciembre se espera un día seco en toda Navarra sin lluvia ni nieve. El norte, con comarcas como Baztan y Bidasoa, Sakana y Aralar, así como la zona pirenaica, amanecerá nublado. Las temperaturas mínimas rondarán los 2 grados en el Pirineo (Roncal y Salazar), y los máximos alcanzarán 14 grados en Baztan y Bidasoa.\n\nEn el Prepirineo, Tierra Estella, la Zona Media y la Ribera, el cielo será despejado durante toda la jornada. Las temperaturas máximas se esperan entre 12 y 14 grados según la comarca, con mínimas de 4 a 5 grados. Pamplona y Cuenca tendrá un máximo de 13 grados y un mínimo de 5 grados, con nubosidad.\n\nLa localidad más fría será Petilla de Aragón con 1 grado de mínima, mientras que Irati registrará la máxima más alta con 16 grados. No se prevén cambios significativos de viento.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Nafarroako eguraldia: hodeitsu iparraldean eta zerua garbi hegoaldean",
+    "texto": "Gaur, abenduaren 24an, osteguna, egun lehorra espero da Nafarroa osoan, euririk eta elurrik gabe. Iparraldeak, Baztan eta Bidasoa, Sakana eta Aralar bezalako eskualdeekin eta Pirinioetako eremuarekin, hodeitsu esnatuko dira. Tenperatura minimoak 2 gradu inguruan ibiliko dira Pirinioetan (Erronkari eta Zaraitzu), eta maximoak 14 graduraino iritsiko dira Baztan eta Bidasoan.\n\nPirinioaurrean, Lizarrerrian, Erdialdean eta Erriberan, zerua garbi egongo da egun osoan. Tenperatura maximoak 12 eta 14 gradu artekoak izango dira eskualdearen arabera, eta minimoak 4 eta 5 gradu artekoak. Iruñerrian, gehienez 13 gradu eta gutxienez 5 gradu izango dira, hodeiekin.\n\nLeku hotzena Petilla de Aragón izango da, 1 graduko minimoarekin, eta Iratin erregistratuko da maximorik altuena, 16 gradukoa. Ez da haizean aldaketa nabarmenik espero.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bildutakoak.",
+    "h": "1f21dc47bb"
+   }
+  },
+  {
    "id": "a500f37377f0",
    "pub": "2026-12-23T19:05Z",
    "titulo": "Tres heridos leves en un accidente con vuelco en Bera",
@@ -264,31 +288,6 @@
    ]
   },
   {
-   "id": "tiempo-2026-12-23",
-   "pub": "2026-12-23T13:06Z",
-   "titulo": "El tiempo esta tarde y noche: nublado y fresco en toda Navarra",
-   "texto": "Esta tarde se espera cielo nublado en todas las comarcas navarras. Las temperaturas máximas rondarán los 7 grados en el Pirineo, Ultzama, Esteribar y Auritz; 8 grados en Prepirineo; 9 grados en Sakana, Aralar, Pamplona y Cuenca, y Tierra Estella; 10 grados en Baztan y Bidasoa, Zona Media y Ribera Alta; y 11 grados en la Ribera. Las precipitaciones serán muy escasas o nulas en la mayor parte de Navarra. El Pirineo registrará unos 0,1 litros y Baztan, Bidasoa, Sakana, Aralar y Ultzama, Esteribar y Auritz apenas 0,2 litros. En el Pirineo se esperan rachas de viento de hasta 52 km/h, mientras que en la Ribera alcanzarán 54 km/h.\n\nDurante la noche, el cielo se despejará en Pamplona y Cuenca, Prepirineo, Tierra Estella, Zona Media y Ribera Alta. En cambio, Pirineo, Baztan y Bidasoa, Sakana, Aralar, y Ultzama, Esteribar y Auritz permanecerán nublados. Las temperaturas mínimas descenderán a 5 grados en Pirineo, Sakana, Aralar, Ultzama, Esteribar y Auritz, y Prepirineo; 6 grados en Baztan y Bidasoa, Pamplona y Cuenca, Tierra Estella y Zona Media; 8 grados en la Ribera, y 9 grados en Ribera Alta. Petilla de Aragón será el lugar más frío esta noche con 2 grados. No se prevén precipitaciones significativas, salvo unos 0,1 litros en Sakana y Aralar, y 0,2 litros en Ultzama, Esteribar y Auritz. En la Ribera se esperan rachas de viento de hasta 50 km/h.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "clave": "tiempo-2026-12-23-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: hodeitsua eta fresko Nafarroa osoan",
-    "texto": "Gaur arratsaldean zeru hodeitsua espero da Nafarroako eskualde guztietan. Gehienezko tenperaturak 7 gradu inguru izango dira Pirinioetan, Ultzaman, Esteribarren eta Auritzen; 8 gradu Pirinioaurrean; 9 gradu Sakanan, Aralarren, Iruña eta Iruñerrian, eta Lizarrerrian; 10 gradu Baztanen eta Bidasoan, Erdialdean eta Erribera Garaian; eta 11 gradu Erriberan. Euria oso urria izango da edo ez da egingo Nafarroako gehienean. Pirinioetan 0,1 litro inguru jasoko dira, eta Baztanen, Bidasoan, Sakanan, Aralarren eta Ultzaman, Esteribarren eta Auritzen 0,2 litro besterik ez. Pirinioetan haize boladak 52 km/h artekoak izango dira, eta Erriberan 54 km/h-ra iritsiko dira.\n\nGauean zerua ireki egingo du Iruña eta Iruñerrian, Pirinioaurrean, Lizarrerrian, Erdialdean eta Erribera Garaian. Aldiz, Pirinioetan, Baztanen eta Bidasoan, Sakanan, Aralarren, eta Ultzaman, Esteribarren eta Auritzen hodeitsu jarraituko du. Gutxieneko tenperaturak 5 gradura jaitsiko dira Pirinioetan, Sakanan, Aralarren, Ultzaman, Esteribarren eta Auritzen, eta Pirinioaurrean; 6 gradura Baztanen eta Bidasoan, Iruña eta Iruñerrian, Lizarrerrian eta Erdialdean; 8 gradura Erriberan, eta 9 gradura Erribera Garaian. Petilla de Aragón izango da gaur gauean lekurik hotzena, 2 gradurekin. Ez da euri esanguratsurik espero, Sakanan eta Aralarren 0,1 litro inguru eta Ultzaman, Esteribarren eta Auritzen 0,2 litro izan ezik. Erriberan haize boladak 50 km/h artekoak izango dira.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "8cf5bbeb4e"
-   }
-  },
-  {
    "id": "f76e8ae8ad91",
    "pub": "2026-12-23T13:05Z",
    "titulo": "Los peajes de la AP-15 subirán un 4,655% a partir del 1 de enero",
@@ -422,7 +421,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 9 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 8 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 9 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 9 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero. Si el tuyo no sale aquí, mira el programa de tu ayuntamiento.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
