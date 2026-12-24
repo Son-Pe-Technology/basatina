@@ -1,11 +1,25 @@
 {
-"t": "2026-12-24T19:50Z",
+"t": "2026-12-24T20:20Z",
 "items": [
 {
-"t": "Papá Noel y Olentzero llegan de las alturas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/24/papa-noel-olentzero-llegan-alturas-847117-22.html",
+"t": "El Rey Felipe VI comparte su mensaje navideño 2026 en directo",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/en-directo-mensaje-de-navidad-de-sm-el-rey-2026/",
+"f": "Pamplona Actual",
+"d": "2026-12-24T19:55Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos de la comitiva de Olentzero por Estella",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tierra-estella/2026/12/24/fotos-comitiva-olentzero-estella.html",
 "f": "Diario de Navarra",
-"d": "2026-12-24T19:32Z",
+"d": "2026-12-24T19:41Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos con la llegada de Mari Domingi y Olentzero a Tudela",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/24/fotos-llegada-mari-domingi-olentzero-tudela.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T19:30Z",
 "c": "Navarra"
 },
 {
@@ -16,7 +30,7 @@
 "c": "Navarra"
 },
 {
-"t": "Olentzero se dejó el calor en la sierra",
+"t": "Olentzero se dejó el frío en la sierra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/olentzero-dejo-calor-sierra-847113-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T19:02Z",
@@ -415,13 +429,6 @@
 "c": "Navarra"
 },
 {
-"t": "Iruña Premium, la tienda outlet del Casco Viejo de marcas de lujo",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/iruna-premium-tienda-outlet-casco-viejo-marcas-lujo-847017-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "El descenso de público en El Sadar: \"Es un problema\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/descenso-publico-sadar-problema-847025-32.html",
 "f": "Diario de Navarra",
@@ -429,8 +436,8 @@
 "c": "Deportes"
 },
 {
-"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
+"t": "Iruña Premium, la tienda outlet del Casco Viejo de marcas de lujo",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/iruna-premium-tienda-outlet-casco-viejo-marcas-lujo-847017-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "Navarra"
@@ -441,6 +448,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "El tiempo"
+},
+{
+"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Se alquila un local completamente reformado en una de las zonas comerciales más transitadas de Pamplona",
@@ -546,13 +560,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-23T17:16Z",
 "c": "Navarra"
-},
-{
-"t": "Tres mujeres heridas, una con pronóstico reservado, tras una salida de vía en Fitero",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/23/tres-mujeres-heridas-pronostico-reservado-salida-fitero-847003-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T16:40Z",
-"c": "Sucesos"
 },
 {
 "t": "Herida una mujer de 42 años al sufrir una salida de vía en Arakil",
