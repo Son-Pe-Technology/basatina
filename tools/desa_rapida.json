@@ -456,6 +456,6 @@
  {"n": "Vicarli Recicling", "m": "Noáin", "d": "Merindad de Tudela, 4, bajo", "h": "Miércoles, de 6:00 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.76446, -1.63194]},
  {"n": "Polideportivo Municipal de Noáin", "m": "Noáin", "d": "Avenida de la Lostra, 1", "h": "Miércoles, de 8:30 a 22:00; otros días puede cambiar", "w": "En el interior, en el botiquín", "dentro": true, "pt": [42.75941, -1.63299]},
  {"n": "Polideportivo Municipal de Esquíroz", "m": "Esquíroz", "d": "Calle del Soto, 22", "h": "Miércoles, de 8:45 a 22:00; otros días puede cambiar", "dentro": true, "pt": [42.77705, -1.65809]},
- {"n": "Club deportivo Amaya", "m": "Pamplona", "d": "Calle Beloso Alto, s/n", "dentro": false, "pt": [42.81813, -1.62575]},
+ {"n": "Ciudad Deportiva Amaya", "m": "Pamplona", "d": "Beloso Bajo, s/n", "h": "En horario de apertura", "w": "Bajando las escaleras principales del acceso, a la derecha", "dentro": true, "pt": [42.81866, -1.62431]},
  {"n": "Consultorio médico de Pitillas", "m": "Pitillas", "d": "Calle Murillo el Cuende, 2", "h": "En horario de consulta", "dentro": true, "pt": [42.4195, -1.62395]}
 ]
