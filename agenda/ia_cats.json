@@ -1,44 +1,4 @@
 {
-"paexposicionjosejacasado020261201": {
-"cat": "expo",
-"pq": 0
-},
-"panavidad2026conciertodenavidadbaluarte20261222": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadenlacalleactuaciondegaiterosescue20261222": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelauhaizefanfa20261222": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261222": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionm20261222": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelcorosantamar20261222": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupodedanza20261222": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadconciertocoraldecamaradenavarra20261222": {
-"cat": "coro",
-"pq": 0
-},
-"panavidadteatrodetiteresbambiunavidaenelbo20261222": {
-"cat": "teatro",
-"pq": 2
-},
 "paconciertosinfoniettabaluarte20261223": {
 "cat": "concierto",
 "pq": 0
@@ -273,10 +233,6 @@
 },
 "panavidad2026teatroeluniversodebrubujadisl20261226": {
 "cat": "teatro",
-"pq": 0
-},
-"panavidad2026conciertovocesporlapaz22122620261222": {
-"cat": "concierto",
 "pq": 0
 },
 "panavidad2026conciertovocesporlapaz23122620261223": {
@@ -984,6 +940,14 @@
 "pq": 0
 },
 "rt9837-20270206": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9858-20270117": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9821-20270207": {
 "cat": "teatro",
 "pq": 0
 }
