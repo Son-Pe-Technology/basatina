@@ -1,12 +1,82 @@
 {
-"t": "2026-12-24T10:20Z",
+"t": "2026-12-24T10:50Z",
 "items": [
+{
+"t": "Nuevo baño autolimpiable en el paseo del Arga",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/nuevo-bano-autolimpiable-paseo-arga-847085-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:40Z",
+"c": "Navarra"
+},
+{
+"t": "Ciclista de 68 años sufre accidente en Villava-Atarrabia al ser atropellado por un coche",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-villava/un-ciclista-de-68-anos-herido-tras-ser-atropellado-por-un-coche-en-villava-atarrabia/",
+"f": "Pamplona Actual",
+"d": "2026-12-24T10:40Z",
+"c": "Deportes"
+},
+{
+"t": "Joven de 24 años sufre accidente en quad en campo de golf de Ultzama",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herido-un-joven-de-24-anos-al-chocar-con-un-quad-contra-un-arbol-en-el-campo-de-golf-de-ultzama/",
+"f": "Pamplona Actual",
+"d": "2026-12-24T10:37Z",
+"c": "Sucesos"
+},
+{
+"t": "San Jorge inaugura aseo autolimpiable en el parque fluvial del Arga junto al campo de fútbol",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-san-jorge/san-jorge-estrena-un-aseo-autolimpiable-junto-al-campo-de-futbol-municipal-en-el-parque-fluvial-del-arga/",
+"f": "Pamplona Actual",
+"d": "2026-12-24T10:34Z",
+"c": "Deportes"
+},
+{
+"t": "Nacho Moyano seguirá como entrenador de Anaitasuna",
+"u": "https://www.diariodenavarra.es/noticias/deportes/balonmano/2026/12/24/nacho-moyano-seguira-entrenador-anaitasuna-847076-45.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:30Z",
+"c": "Navarra"
+},
+{
+"t": "Trasladado un trabajador tras un quedar atrapado entre dos palés en una empresa de Salinas de Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/trasladado-trabajador-quedar-atrapado-dos-pales-empresa-salinas-pamplona-847080-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:29Z",
+"c": "Economía"
+},
+{
+"t": "Herido tras chocar con un quad contra un árbol en un campo de golf de Ultzama",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/24/herido-chocar-quad-arbol-campo-golf-ultzama-847077-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:23Z",
+"c": "Sucesos"
+},
+{
+"t": "Trasladado un hombre de 68 años tras una colisión entre un coche y una bicicleta en Villava",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/trasladado-hombre-68-anos-colision-coche-bicicleta-villava-847075-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:21Z",
+"c": "Navarra"
+},
 {
 "t": "Trabajador de 57 años sufre accidente atrapado entre palés en Salinas de Pamplona",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/herido-un-trabajador-de-57-anos-al-quedar-atrapado-entre-dos-pales-en-salinas-de-pamplona/",
 "f": "Pamplona Actual",
 "d": "2026-12-24T10:14Z",
 "c": "Sucesos"
+},
+{
+"t": "Trasladada una mujer de 63 años por inhalar humo en un incendio originado por quemar el aceite de la sartén",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/24/trasladada-mujer-63-anos-inhalar-humo-incendio-originado-quemarse-aceite-sarten-847074-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T10:12Z",
+"c": "Sucesos"
+},
+{
+"t": "De cómo dos huevos fritos acabaron con el Alcázar de Madrid la Nochebuena de 1734",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/24/dos-huevos-fritos-acabaron-alcazar-madrid-nochebuena-1734-847071-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T09:49Z",
+"c": "Navarra"
 },
 {
 "t": "Estudiantes de la FP Navarra, premiados por mejorar la eficacia empresarial",
@@ -35,13 +105,6 @@
 "f": "Europa Press",
 "d": "2026-12-24T09:04Z",
 "c": "Navarra"
-},
-{
-"t": "Cinco detenidos en Sevilla en un control en la A-66 con 1,2 toneladas de cocaína oculta entre paneles solares",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/24/cinco-detenidos-sevilla-control-66-1-2-toneladas-cocaina-oculta-paneles-solares-847063-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T08:54Z",
-"c": "Sucesos"
 },
 {
 "t": "La red de atención integral para mujeres que viven situaciones de violencia sigue operativa durante las fiestas navideñas",
@@ -296,20 +359,6 @@
 "c": "Navarra"
 },
 {
-"t": "Qué ver y hacer este jueves 24 de diciembre en Pamplona y Navarra",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/24/ver-jueves-24-diciembre-pamplona-navarra-846962-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Javier Quintero, psiquiatra: \"La Navidad también es echar de menos. Si simplemente no te gusta, también vale\"",
-"u": "https://www.diariodenavarra.es/noticias/actualidad/nacional/2026/12/24/javier-quintero-psiquiatra-navidad-echar-simplemente-no-te-gusta-vale-846688-28.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Fotocopistería Imax, otro comercio de la calle San Antón de Pamplona que echa el cierre",
 "u": "https://navarracapital.es/fotocopisteria-imax-otro-comercio-de-la-calle-san-anton-de-pamplona-que-echa-el-cierre/",
 "f": "Navarra Capital",
@@ -394,27 +443,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Navarra establece días inhábiles de 2027 con fines de semana y once festivos incluidos",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/navarra-fija-los-dias-inhabiles-de-2027-todos-los-fines-de-semana-y-once-festivos/",
-"f": "Pamplona Actual",
-"d": "2026-12-23T17:01Z",
-"c": "Navarra"
-},
-{
-"t": "La Policía Foral refuerza vigilancia en 3.900 km de carreteras por nieve y hielo en Navarra",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-vigila-mas-de-3900-kilometros-de-carreteras-ante-la-nieve-y-el-hielo-en-navarra/",
-"f": "Pamplona Actual",
-"d": "2026-12-23T16:55Z",
-"c": "El tiempo"
-},
-{
-"t": "Mujer hospitalizada tras accidente en la A-10 cerca de Satrustegi en Arakil",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/una-mujer-trasladada-al-hospital-tras-una-salida-de-via-en-la-a-10-en-satrustegi-arakil/",
-"f": "Pamplona Actual",
-"d": "2026-12-23T16:48Z",
-"c": "Sucesos"
-},
-{
 "t": "Tres mujeres heridas, una con pronóstico reservado, tras una salida de vía en Fitero",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/23/tres-mujeres-heridas-pronostico-reservado-salida-fitero-847003-22.html",
 "f": "Diario de Navarra",
@@ -441,20 +469,6 @@
 "f": "COPE",
 "d": "2026-12-23T15:33Z",
 "c": "Navarra"
-},
-{
-"t": "Rescatada una persona atrapada en un alud en la estación de Astún",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/23/rescatada-persona-atrapada-alud-estacion-astun-846985-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T15:29Z",
-"c": "Sucesos"
-},
-{
-"t": "Detenido un joven de 31 años acusado de robar en 44 trasteros de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/detenido-joven-31-anos-acusado-robar-44-trasteros-pamplona-846982-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T14:37Z",
-"c": "Sucesos"
 },
 {
 "t": "Olentzero llega este jueves a Pamplona: este es el recorrido y el horario del desfile",
@@ -583,13 +597,6 @@
 "c": "Navarra"
 },
 {
-"t": "Obras para recuperar el paseo peatonal por detrás de la Agrupación Deportiva San Juan",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/23/obras-recuperar-paseo-peatonal-detras-agrupacion-deportiva-san-juan-846948-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T10:56Z",
-"c": "Navarra"
-},
-{
 "t": "El horario del estacionamiento regulado finalizará en Nochebuena, Nochevieja y víspera de Reyes a las 18 horas",
 "u": "https://www.europapress.es/navarra/noticia-horario-estacionamiento-regulado-finalizara-nochebuena-nochevieja-vispera-reyes-18-horas-20261223114456.html",
 "f": "Europa Press",
@@ -651,13 +658,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-22T17:20Z",
 "c": "Economía"
-},
-{
-"t": "La gasolinera de Esquíroz reabre de la mano de una conocida firma 'low cost'",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/gasolinera-esquiroz-reabre-mano-conocida-firma-low-cost-846862-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T16:37Z",
-"c": "Navarra"
 },
 {
 "t": "Pili, propietaria del bar de Asturias donde la Lotería de Navidad ha dejado 16 millones de euros: \"Tengo la pena de haber enterrado hace poco a un gran amigo que hoy estaría aquí\"",
