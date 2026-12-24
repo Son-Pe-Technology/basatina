@@ -743,6 +743,20 @@
    "pq": 1
   },
   {
+   "id": "mol26olentzeroencortes",
+   "t": "Olentzero en Cortes",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Frontón Retegui",
+   "pueblo": "Cortes",
+   "url": "https://www.plazanueva.com/event/agenda/navidad-cortes-2026/20261211182634335228.html",
+   "desc": "",
+   "src": "Plaza Nueva",
+   "pq": 1
+  },
+  {
    "id": "mol26olentzeroymaridomingienelizondo",
    "t": "Olentzero y Mari Domingi en Elizondo",
    "cat": "otros",
@@ -782,6 +796,20 @@
    "url": "https://www.noticiasdenavarra.com/navarra/2026/12/21/txikis-sartaguda-dan-color-llegada-11880161.html",
    "desc": "Castañada a las 17:30 y salida a las 18:00",
    "src": "Diario de Noticias",
+   "pq": 1
+  },
+  {
+   "id": "mol26olentzeroencascante",
+   "t": "Olentzero en Cascante",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Antiguo colegio",
+   "pueblo": "Cascante",
+   "url": "https://www.plazanueva.com/event/agenda/navidad-cascante-2026/20261218142613336761.html",
+   "desc": "",
+   "src": "Plaza Nueva",
    "pq": 1
   },
   {
@@ -1079,6 +1107,20 @@
    "pq": 1
   },
   {
+   "id": "mol26olentzeroymaridomingienayegui",
+   "t": "Olentzero y Mari Domingi en Ayegui",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza del Rebote",
+   "pueblo": "Ayegui",
+   "url": "https://www.revistacallemayor.es/documentos/revistas/850.pdf",
+   "desc": "Organiza la asociación de padres y madres Fuentecerrada",
+   "src": "Revista Calle Mayor",
+   "pq": 1
+  },
+  {
    "id": "mol26olentzeroymaridomingienbaranain",
    "t": "Olentzero y Mari Domingi en Barañáin",
    "cat": "otros",
@@ -1202,6 +1244,20 @@
    "url": "https://www.sanguesa.es/eventos/navidad-3/",
    "desc": "Chocolatada en Las Arcadas y kalejira por la calle Mayor · Horario de 2025, sin confirmar este año: míralo con tu ayuntamiento",
    "src": "",
+   "pq": 1
+  },
+  {
+   "id": "mol26olentzeroymaridomingiensartaguda",
+   "t": "Olentzero y Mari Domingi en Sartaguda",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Kalejira hasta la plaza",
+   "pueblo": "Sartaguda",
+   "url": "https://www.noticiasdenavarra.com/navarra/2026/12/21/txikis-sartaguda-dan-color-llegada-11880161.html",
+   "desc": "Al llegar, reparto de regalos, castañas y vino",
+   "src": "Diario de Noticias",
    "pq": 1
   },
   {
@@ -1331,6 +1387,20 @@
    "pq": 1
   },
   {
+   "id": "mol26olentzeroenlosarcos",
+   "t": "Olentzero en Los Arcos",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "De La Tejería a la plaza Santa María",
+   "pueblo": "Los Arcos",
+   "url": "https://www.revistacallemayor.es/documentos/revistas/850.pdf",
+   "desc": "Con la comparsa de gigantes, cabezudos y dantzaris",
+   "src": "Revista Calle Mayor",
+   "pq": 1
+  },
+  {
    "id": "mol26olentzeroenmaneru",
    "t": "Olentzero en Mañeru",
    "cat": "otros",
@@ -1342,6 +1412,20 @@
    "url": "",
    "desc": "Horario sin confirmar: míralo con tu ayuntamiento",
    "src": "",
+   "pq": 1
+  },
+  {
+   "id": "mol26olentzeroenvillatuerta",
+   "t": "Olentzero en Villatuerta",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Plaza del Nogal",
+   "pueblo": "Villatuerta",
+   "url": "https://www.revistacallemayor.es/documentos/revistas/850.pdf",
+   "desc": "Organiza la Agrupación Olentzero",
+   "src": "Revista Calle Mayor",
    "pq": 1
   },
   {
@@ -1384,6 +1468,34 @@
    "url": "https://www.lavozdelaribera.es/navidad-ablitas-2026-2027-programa/",
    "desc": "Organizan Amigos del Olentzero y Ayuntamiento",
    "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "mol26olentzeroenmarcilla",
+   "t": "Olentzero en Marcilla",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Plaza de España",
+   "pueblo": "Marcilla",
+   "url": "https://www.plazanueva.com/event/agenda/navidad-marcilla-2026/20261130135758333129.html",
+   "desc": "",
+   "src": "Plaza Nueva",
+   "pq": 1
+  },
+  {
+   "id": "mol26olentzeroymaridomingienazagra",
+   "t": "Olentzero y Mari Domingi en Azagra",
+   "cat": "otros",
+   "f": "2026-12-24",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Calles de Azagra",
+   "pueblo": "Azagra",
+   "url": "https://www.noticiasdenavarra.com/navarra/2026/12/21/txikis-sartaguda-dan-color-llegada-11880161.html",
+   "desc": "Mira el punto exacto con tu ayuntamiento",
+   "src": "Diario de Noticias",
    "pq": 1
   },
   {
