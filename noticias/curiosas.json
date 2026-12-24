@@ -1,5 +1,5 @@
 {
-"t": "2026-12-24T14:03Z",
+"t": "2026-12-24T17:25Z",
 "turno": "2026-12-24-t",
 "dest": [
 {
@@ -138,17 +138,24 @@
 "p": 4
 },
 {
+"t": "La IA revoluciona las felicitaciones navideñas con vídeos e imágenes surrealistas: \"Prefiero las de toda la vida\"",
+"u": "https://www.telecinco.es/noticias/ciencia-y-tecnologia/ia/20261224/revoluciona-felicitaciones-navidenas-videos-imagenes-surrealistas_18_021049933.html",
+"f": "Telecinco",
+"d": "2026-12-24T15:13Z",
+"p": 3
+},
+{
 "t": "El Baskonia, aferrado a una hazaña: 14 victorias en 19 jornadas",
 "u": "https://www.elcorreo.com/baskonia/baskonia-aferrado-gesta-nunca-vista-euroliga-victorias-jornadas-20261224140022-nt.html",
 "f": "El Correo",
-"d": "2026-12-24T13:01Z",
+"d": "2026-12-24T15:06Z",
 "p": 3
 },
 {
 "t": "Loles León y Gonzalo Miró revelan la surrealista escena con la que se conocieron",
 "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFVUVjREWEU3VklTTDFjZ1JhdTRXdWdrWVpYZDZxc2hoRVBJaDg3TnNUYXlxMlA0RTZ0eFI0c25BSkFqalFvazRVOElnTjhPbWNwM18yblBLVXhQcGtrazdYVF8zNm1qV2FfeEZ3a0VRdF9uSDY5VURmQXcwemJnam1SVDd3b3QwVHVfTTNLR3g0Q2xWMXJkVG1qSHVLVkF3M29QYmxGYVl6X2VFdkVBN0cwSndfVkE0YlBSdDFCQzl0NkVjMkww?oc=5",
 "f": "Diez Minutos ES",
-"d": "2026-12-24T11:48Z",
+"d": "2026-12-24T11:47Z",
 "p": 3
 },
 {
@@ -166,7 +173,7 @@
 "p": 3
 },
 {
-"t": "10 años sin George Michael en 10 fotos curiosas del icónico cantante",
+"t": "Diez años sin George Michael en diez fotos curiosas del icónico cantante",
 "u": "https://www.20minutos.es/gente/10-anos-sin-george-michael-10-fotos-curiosas-iconico-cantante_7074339_1.html",
 "f": "20minutos",
 "d": "2026-12-24T08:48Z",
@@ -208,13 +215,6 @@
 "p": 3
 },
 {
-"t": "Oneka, un nombre que reina en Tudela: \"Conocíamos esta curiosa historia y el nombre nos gustaba\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/23/oneka-nombre-reina-tudela-conociamos-curiosa-historia-nombre-gustaba-dnexclusivo-846508-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T17:16Z",
-"p": 3
-},
-{
 "t": "Salillas canta con Rosana para batir el récord mundial",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDlUS1p1Zml2TFY3MkVHdDF6ejFDZ0VDR1J3TjJqQWZjOGZYQ1p4OEVXclNXV1pObmZmV3FJdWJpN1dBU0VhRmtPZ3VvOERJb1JqQzEyZHJRLUNzUnFRUUFYbGdPQUM3TlVibEdjN2JfcElfdUdyWEl4c0thTEhYNjVfd0Y2bVZ4aU9iV1BrQW5Xa2QwdzFZSkhmQ3haVUhnSGhnWnljVjlGZlVkWUFnZElQQW81bTTSAbwBQVVfeXFMTjlKYjM2X0piNUtDR2VYSFY2S25KMU5XTGtLdzlZRFVMczRMenZJUVB6WlYwNE1lY25HNDVKQWdlamZBV0NiVnRKam1pUTBTQ0hnSV80Q3B0a2wwRloybkdTQ0w3dmFacFdObkJQN0ttcHF3SVYzNzVBbDlxMXMyeUdvUDc0b0xkekt6YkliakVqSHF4UllhMk1pR25oeWJlT05hTjBfQTVuOU1xZ01NRXhKM21nUHZmNlpmMm4?oc=5",
 "f": "El Periódico de Aragón",
@@ -227,6 +227,13 @@
 "f": "Telecinco",
 "d": "2026-12-22T11:37Z",
 "p": 3
+},
+{
+"t": "Oneka, un nombre que reina en Tudela: \"Conocíamos esta curiosa historia y el nombre nos gustaba\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/23/oneka-nombre-reina-tudela-conociamos-curiosa-historia-nombre-gustaba-dnexclusivo-846508-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-23T17:16Z",
+"p": 2
 },
 {
 "t": "Rufián, sobre los pinganillos: \"Es curioso que los que van de patriotas, lo primero que hagan es atentar contra las lenguas cooficiales\"",
@@ -303,20 +310,6 @@
 "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3BOSXdDRXFNNHZia2NjdnNReko4UXV2c3JRUW4yelJCenF1UFJnb1l2RGx3SnpHT0hvalJNUUZhRmdDOUQzdjdsOEFuczRvRlNTdFNyNVUwOU1Ed2VnN1pZN2VYVkhpV0pyM3JjQ3JNcy1QMXZlUUktb2dHdU9sRHdBbkxYWEZtOE5BbTVYYTNXdTVTbzRNNk5yT09lWDRib0NuOG9LRENPTnBRTl95bWdtRElXR0liODZ1eDBTY9IB0wFBVV95cUxNLXhmTmI2V2o1bHFSSnp5cGR4UkRRNTVyU3BnY0VIcnBmaExRSHl2ZWlxVGZTd3E2X2pjQWFSN09Yc0dYeWxLUDkxREw0YTdKS0RUMEU0bmhCNUJEX0RpN2JZYjg1MGpTc2VpLXZHYzdId18wbnlOMGd0NzBfU3NrSTVZVElSTk5rdE5fTUIwVkJFazJwSmR4MHh0TmltMTBjaFV6YmNuZGVKa3pMUkotSk5Kc0pwQVhwQU9TcVpJTGxoOElCQW9OTVhUdGVSbjZFOTQ4?oc=5",
 "f": "La Razón",
 "d": "2026-12-22T18:15Z",
-"p": 2
-},
-{
-"t": "Así ha sido la divertida reacción de un agraciado con el Gordo de Navidad: \"He llamado a mi jefe, hoy no voy\"",
-"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVFCYkpJMlRweDNKcHZXem1Zc3pZTDM2ZUJEU2dad3l2dFpHZ2tyWFdxUEJUVElVa0ZKODRCd1hCY0JQTXJGUFFudE5ZM3piQlZ0a3V0VWxDZUQ2MlhqVlgyVDQ1cDVpQzlGdEVIckZwNzdLc2RnVWU2VkJLaXI1aDJJbF9YNkJLSlFNV19tRTNjME54U3dDMjB1UV9zcUpJc2wwQWdKbzFWVFNYblR5cFdsUWtENUJEempZM0poOExObGJqYjdNUlg2OUpEOFlUN3ZhTVNPZ0M4TkNwczBuc0JYU3VvSE3SAecBQVVfeXFMUDZMZ2UtUlljazlMZ0F0R3ZhN180NEtlOXd3dkdQVTQ3R2E0bjlyX1AzcllMOVAzOUhHZ1VjeER0WUFpQmJVd1pPWHNPVnc3QkdMOXlmSl9VLThmbHlzZU1wOXFjbEdSSXhLSmphaG9STm9vRF9YUXJVZ0NoSFRpNDFRRlV6MVpUT084RHpJM2RWLUpMbUpGRVNEUlZpUkxKVHhLZC02ZlduM19rNXhCVE5qRTFwT2xZQmNsT01kc0JCU09hTVJWY2dBREdMb0VuNXd6VDBoUDN3VnRjNGZ5elMxWHNzb25z?oc=5",
-"f": "Antena 3 Noticias",
-"d": "2026-12-22T16:40Z",
-"p": 2
-},
-{
-"t": "La sobremesa de la Navidad será más divertida con estos juegos para el móvil o la tablet",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUhHR1hIajFnZGl3TW9ZR2l5QjdSeTVLb1ItVXZyVDE5dy0tOEJyeVlCaWdKb2pzT05RWWJYcFpvdVVDTHZkZG9hM1RneUhsZUVENWh0VGZEX0VCeHoxZW4xZXFkbkI0UUU1TTdFZVV1Y1RlTlMtR3cxZFpqR1kxdVZoSWtkcGprUTFhVGNRY1NzRHNGazU0RElDYm00NXd3?oc=5",
-"f": "Blog de Lenovo",
-"d": "2026-12-22T16:36Z",
 "p": 2
 },
 {
