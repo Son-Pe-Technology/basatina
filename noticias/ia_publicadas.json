@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "2256460c09ad",
+   "pub": "2026-12-24T17:05Z",
+   "titulo": "Setenta y dos estudiantes de FP navarra ganan premios por innovar en sostenibilidad",
+   "texto": "El jueves se celebró en Baluarte el tercer Hackathon de Formación Profesional de Navarra, una jornada de 12 horas en la que cerca de setenta estudiantes de distintos ciclos formativos trabajaron en equipo para resolver desafíos reales planteados por empresas locales. Los retos se centraban en la sostenibilidad: Orekan-Gestión Ambiental propuso mejorar la reutilización de vasos en actos públicos, NICDO presentó un proyecto sobre eficiencia en sus eventos, y Autocares Fonseca pidió optimizar los recorridos sin carga de sus autobuses. También participaron Areté Activa y Florette con desafíos sobre uso del agua y movilidad responsable.\n\nEl equipo que se llevó el primer premio diseñó el sistema de devolución y reutilización de vasos para Orekan. En segunda posición quedó el grupo que desarrolló una herramienta tecnológica dirigida al reto de NICDO, mientras que el tercero abordó la solución de desplazamientos para Autocares Fonseca. Cada uno de estos equipos estaba formado por seis participantes procedentes de centros educativos diferentes.\n\nAdemás de los tres premios principales, el evento incluyó dinámicas paralelas: una sobre creatividad y otra sobre trabajo en equipo. Los equipos Comiruña y Gráficas Cems ganaron en estas categorías especiales. Los ganadores recibieron entradas para actividades de ocio, dinero en efectivo y portátiles destinados a sus centros de estudio.\n\nUna novedad de esta edición fue la composición de los grupos, que reunió a estudiantes de distintos ciclos formativos y procedencias para enriquecer la variedad de puntos de vista. Durante las doce horas de trabajo, los participantes pasaron desde la lluvia de ideas hasta prototipos funcionales, que defendieron ante un jurado en presentaciones de tres minutos. El evento contó con el respaldo de Carlos Gimeno Gurpegui, consejero de Educación, y Esther Monterrubio Ariznabarreta, secretaria general de Formación Profesional.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/estudiantes-de-fp-premiados-por-crear-soluciones-de-sostenibilidad-para-orekan-nicdo-y-autobuses-fonseca/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/formacion/2026/12/24/estudiantes-fp-navarra-premiados-mejorar-eficacia-empresarial-847070-93.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "29f41b5c3b60",
    "pub": "2026-12-24T14:09Z",
    "titulo": "Navarra mantiene su red de atención a víctimas de violencia durante Navidad",
@@ -549,7 +568,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 3 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 9 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero: mira los que tenemos, con su hora y su lugar, en la Agenda cultural de BasatiNA. ¿Falta el tuyo? Mándanoslo desde la propia Agenda, en «Avisar de un evento» (necesitas tener cuenta en la app), y lo añadimos.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 4 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 9 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero: mira los que tenemos, con su hora y su lugar, en la Agenda cultural de BasatiNA. ¿Falta el tuyo? Mándanoslo desde la propia Agenda, en «Avisar de un evento» (necesitas tener cuenta en la app), y lo añadimos.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
@@ -2440,25 +2459,7 @@
      "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenidos-hombre-mujer-san-juan-golpear-tres-policias-mediaron-pelea-845219-16.html"
     }
    ]
-  },
-  {
-   "id": "bea2ee072726",
-   "pub": "2026-12-09T17:35Z",
-   "titulo": "Alrededor de treinta y cinco proyectos de la Ribera optan a 780.000 euros en ayudas Leader",
-   "texto": "Consorcio EDER ha recibido más de treinta propuestas para su cuarta convocatoria de ayudas Leader, dotada con cerca de 780.000 euros. Las iniciativas planteadas por empresas, entidades locales y otros promotores aspiran a financiar inversiones que superan los 3,2 millones de euros en la zona de la Ribera navarra. El anuncio se produjo en una rueda de prensa celebrada hace poco en la que la entidad presentó los resultados de esta convocatoria, que forma parte de la Estrategia de Desarrollo Local Participativo cofinanciada por la Unión Europea y el Gobierno de Navarra.\n\nSegún Consorcio EDER, trece de las solicitudes corresponden a proyectos de carácter productivo, que suman aproximadamente 2,09 millones de inversión prevista. Las otras veintiuna propuestas son iniciativas sin ánimo de lucro, con un presupuesto cercano a 1,12 millones. Entre estas últimas destacan acciones dedicadas a conservar el patrimonio natural y a gestionar riesgos climáticos. Uno de ellos es un proyecto de colaboración entre tres ayuntamientos de la zona. Los proyectos productivos priorizan el incremento del valor añadido, la innovación y la sostenibilidad empresarial.\n\nLas propuestas afectan a veinte municipios: Arguedas, Azagra, Buñuel, Cabanillas, Cadreita, Cascante, Cintruénigo, Corella, Cortes, Fitero, Fontellas, Funes, Fustiñana, Marcilla, Murchante, Peralta, Ribaforada, San Adrián, Tudela y Villafranca. Las solicitudes cubren siete de las diez líneas de financiación disponibles, que abarcan desde iniciativas económicas hasta sostenibilidad, proyectos de conservación del patrimonio y mejora de servicios en entornos rurales. Por cada euro disponible, se han recibido propuestas por valor de 4,13 euros de inversión.\n\nTodas las solicitudes están en fase de evaluación. Consorcio EDER las valorará según los criterios de las bases reguladoras y la disponibilidad presupuestaria. Una vez finalizado este proceso, se harán públicos los proyectos seleccionados y las cuantías asignadas. En la rueda de prensa, la entidad reunió a representantes de cuatro empresas que ya han recibido financiación en convocatorias anteriores, quienes explicaron cómo les ayudó a poner en marcha nuevas iniciativas y modernizar instalaciones.\n\nEn el período 2023-2027, las tres primeras convocatorias Leader aprobaron ochenta proyectos en veintitrés municipios, con ayudas por valor de aproximadamente 2,89 millones. Estas iniciativas contemplan movilizar más de 6,6 millones en inversión total. Con la cuarta convocatoria, el programa Leader en la Ribera navarra suma más de 3,6 millones entre las ayudas ya concedidas y los recursos presupuestados ahora.",
-   "pueblo": "Ribera de Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/cerca-de-35-proyectos-de-la-ribera-navarra-optan-a-los-780-000-euros-de-las-ayudas-leader/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/ribera-mira-futuro-nueva-convocatoria-leader-atrae-proyectos-valor-3-2-millones-euros-20261209_3490444.html"
-    }
-   ]
   }
  ],
- "t": "2026-12-24T13:05Z"
+ "t": "2026-12-24T17:05Z"
 }
