@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-24",
+   "pub": "2026-12-24T13:06Z",
+   "titulo": "El tiempo esta tarde y noche: cielo nublado en toda Navarra sin lluvia",
+   "texto": "Esta tarde se espera cielo nublado en toda Navarra sin precipitaciones. Las temperaturas máximas rondarán entre los 12 y 14 grados según la comarca. Orbaizetako Ola alcanzará los 17 grados esta tarde, mientras que el Prepirineo será la zona más fresca con máximas de 12 grados. En el resto de comarcas se prevén máximas de 13 a 14 grados.\n\nDurante la noche el cielo seguirá nublado sin lluvia en ninguna zona. Las temperaturas mínimas descenderán de forma notable. Contiendas registrará la mínima más baja de Navarra con 1 grado esta noche. En el Pirineo, la Zona Media y la Ribera Alta se prevén mínimas de 2 grados, mientras que en el Prepirineo bajarán a 3 grados. Sakana y Aralar, Ultzama, Esteribar y Auritz, Pamplona y Cuenca, y Tierra Estella registrarán mínimas de 4 grados. Baztan y Bidasoa será la zona más templada con mínima de 6 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "clave": "tiempo-2026-12-24-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: hodeiak Nafarroa osoan, euririk gabe",
+    "texto": "Arratsalde honetan hodeitsu egongo da Nafarroa osoan, eta ez da euririk egingo. Goiko tenperaturak 12 eta 14 gradu artekoak izango dira, eskualdearen arabera. Orbaizetako Olak 17 gradu izango ditu arratsalde honetan, eta Pirinioaurrea izango da eremurik freskoena, 12 graduko goiko tenperaturarekin. Gainerako eskualdeetan 13 eta 14 gradu arteko goiko tenperaturak iragarri dituzte.\n\nGauean ere hodeitsu jarraituko du zeruak, eta ez da euririk egingo inon. Beheko tenperaturak nabarmen jaitsiko dira. Contiendasek izango du Nafarroako minimorik baxuena gauean, 1 gradu. Pirinioetan, Erdialdean eta Erribera Garaian 2 graduko minimoak iragarri dituzte, eta Pirinioaurrean 3 graduraino jaitsiko da. Sakana eta Aralarren, Ultzaman, Esteribar eta Auritzen, Iruñerrian eta Lizarrerrian 4 graduko minimoak izango dira. Baztan eta Bidasoa izango da eremurik epelena, 6 graduko minimoarekin.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "89308e96ae"
+   }
+  },
+  {
+   "id": "9d797be4f2f3",
+   "pub": "2026-12-24T13:05Z",
+   "titulo": "Pamplona convoca oposiciones para dos plazas de arquitecto de nivel A",
+   "texto": "El Ayuntamiento de Pamplona ha convocado un proceso de oposición para cubrir dos plazas de arquitecto de categoría A: una destinada a empleados municipales en formación y otra para incorporación temporal. Los interesados tienen de plazo hasta el jueves 7 de enero para presentar sus candidaturas a través de la Sede Electrónica, abonando una cuota de 13 euros.\n\nPara acceder a la lista de formación interna, los candidatos deben ser personal fijo del Ayuntamiento o de sus entes autónomos con mínimo tres años de trabajo efectivo en su puesto actual, pertenecer a nivel A o inferior, poseer la titulación universitaria de Arquitectura o equivalente, y no haber completado previamente el período máximo de formación permitido. Quedan excluidos quienes estén en excedencia voluntaria o forzosa.\n\nLa convocatoria para la lista temporal exige tener cumplidos 16 años, nacionalidad española o de algún país miembro de la Unión Europea (o incluido en tratados internacionales firmados por la UE y ratificados por España), y el título de Arquitectura o equivalente, que deberá adjuntarse con la solicitud.\n\nLa prueba tendrá lugar a partir de enero de 2027 y será única para ambas listas. Consistirá en un cuestionario con 40 preguntas de respuesta múltiple sobre los diez temas del programa. La puntuación máxima es de 40 puntos, con eliminación automática de quienes no alcancen 20 puntos. El ranking final se establecerá conforme a las calificaciones; en caso de puntuación idéntica, se aplicará un sorteo como criterio de desempate. Los resultados se harán públicos en el sitio web municipal.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-ayuntamiento-de-pamplona-convoca-pruebas-para-crear-dos-listas-de-contratacion-de-arquitectos/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-convoca-pruebas-selectivas-dos-listas-contratacion-arquitecto-20261224120237.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/pamplona-convoca-pruebas-partir-enero-dos-listas-contratacion-arquitecto-nivel-847087-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "c9ad5bc1bbf6",
    "pub": "2026-12-24T11:05Z",
    "titulo": "Pamplona instala un aseo autolimpiable junto al campo de fútbol de San Jorge",
@@ -37,30 +85,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2026-12-24",
-   "pub": "2026-12-24T04:40Z",
-   "titulo": "El tiempo hoy en Navarra: cielo nublado en el norte y despejado en el sur",
-   "texto": "Este jueves 24 de diciembre se espera un día seco en toda Navarra sin lluvia ni nieve. El norte, con comarcas como Baztan y Bidasoa, Sakana y Aralar, así como la zona pirenaica, amanecerá nublado. Las temperaturas mínimas rondarán los 2 grados en el Pirineo (Roncal y Salazar), y los máximos alcanzarán 14 grados en Baztan y Bidasoa.\n\nEn el Prepirineo, Tierra Estella, la Zona Media y la Ribera, el cielo será despejado durante toda la jornada. Las temperaturas máximas se esperan entre 12 y 14 grados según la comarca, con mínimas de 4 a 5 grados. Pamplona y Cuenca tendrá un máximo de 13 grados y un mínimo de 5 grados, con nubosidad.\n\nLa localidad más fría será Petilla de Aragón con 1 grado de mínima, mientras que Irati registrará la máxima más alta con 16 grados. No se prevén cambios significativos de viento.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Nafarroako eguraldia: hodeitsu iparraldean eta zerua garbi hegoaldean",
-    "texto": "Gaur, abenduaren 24an, osteguna, egun lehorra espero da Nafarroa osoan, euririk eta elurrik gabe. Iparraldeak, Baztan eta Bidasoa, Sakana eta Aralar bezalako eskualdeekin eta Pirinioetako eremuarekin, hodeitsu esnatuko dira. Tenperatura minimoak 2 gradu inguruan ibiliko dira Pirinioetan (Erronkari eta Zaraitzu), eta maximoak 14 graduraino iritsiko dira Baztan eta Bidasoan.\n\nPirinioaurrean, Lizarrerrian, Erdialdean eta Erriberan, zerua garbi egongo da egun osoan. Tenperatura maximoak 12 eta 14 gradu artekoak izango dira eskualdearen arabera, eta minimoak 4 eta 5 gradu artekoak. Iruñerrian, gehienez 13 gradu eta gutxienez 5 gradu izango dira, hodeiekin.\n\nLeku hotzena Petilla de Aragón izango da, 1 graduko minimoarekin, eta Iratin erregistratuko da maximorik altuena, 16 gradukoa. Ez da haizean aldaketa nabarmenik espero.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bildutakoak.",
-    "h": "1f21dc47bb"
-   }
   },
   {
    "id": "a500f37377f0",
@@ -459,7 +483,7 @@
    "id": "57be1460b5a5",
    "pub": "2026-12-23T06:11Z",
    "titulo": "Olentzero en Navarra: a qué hora sale en cada pueblo",
-   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 9 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 3 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero: mira los que tenemos, con su hora y su lugar, en la Agenda cultural de BasatiNA. ¿Falta el tuyo? Mándanoslo desde la propia Agenda, en «Avisar de un evento» (necesitas tener cuenta en la app), y lo añadimos.",
+   "texto": "Olentzero y Mari Domingi recorren esta semana Navarra. La mayoría de los pueblos los reciben el jueves 24 por la tarde, aunque Sarriguren, Corella y el barrio pamplonés de Azpilagaña se adelantan al miércoles 23.\n\nMiércoles 23. En Sarriguren, a las 18:45, desde la bajada de Badostáin hasta la calle 25 de Noviembre. En Corella, a las 19:30, recibimiento en la plaza de España y desfile hasta la Casa de Cultura.\n\nEse mismo miércoles, en Pamplona. A las 18:00, Olentzero visita el TxikiPamp, en la antigua estación de autobuses. A las 18:15, en Azpilagaña, los dantzaris de Oberena bailan la ezpata-dantza del barrio y después arranca la kalejira con Olentzero y Mari Domingi. Si vives en otro barrio, mira el programa del tuyo.\n\nJueves 24, en Pamplona. La comitiva sale a las 18:00 de la calle Iturralde y Suit y pasa por la plaza de la Libertad, Paulino Caballero, Cortes de Navarra, Carlos III, la plaza del Castillo y Chapitela. A las 19:30, el Ayuntamiento recibe a Olentzero en la plaza Consistorial. La vuelta es por Mercaderes, Estafeta y Amaya.\n\nJueves 24, en la Comarca de Pamplona. Por la mañana, a las 11:30, salen los gigantes txikis de Ansoáin, en Harrobi. Ya por la tarde, a las 17:30, en Mutilva (aparcamiento del cementerio de Mutilva Baja) y Zizur Mayor (detrás de la plaza de los Fueros de Navarra). A las 18:00, en Ansoáin (puente de la variante, junto a las piscinas), Barañáin (el lago), Berriozar (Lantzeluze), Burlada (El Soto) y Noáin (cruce de las calles Real y San Miguel). A las 18:15, en Beriáin, con final en la plaza Sierra de Izaga.\n\nJueves 24, en la Cendea de Olza. Olentzero recorre los pueblos de la Cendea y la jornada termina a las 19:00 con un festival en el polideportivo de Ororbia.\n\nJueves 24, en Lesaka. El concurso de Olentzeros y belenes es por la mañana, a las 11:30, en la plaza Zaharra.\n\nEl tiempo para la calle: el miércoles en Pamplona y Sarriguren, de 18:00 a 20:00, 8 °C, 0 % de probabilidad de lluvia y viento de hasta 13 km/h; el miércoles en Corella, de 19:00 a 21:00, 11 °C, 0 % de probabilidad de lluvia y viento de hasta 21 km/h; el jueves en Pamplona y la Comarca, de 17:00 a 20:00, entre 10 y 14 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h; el jueves en Lesaka, de 11:00 a 13:00, entre 9 y 13 °C, 0 % de probabilidad de lluvia y viento de hasta 2 km/h.\n\nEl jueves, si vas al centro de Pamplona, deja el coche en casa. Entre las 17:30 y las 21:00, más o menos, habrá calles cortadas, paradas anuladas y cambios en la mayoría de las villavesas.\n\nHay muchos más pueblos con Olentzero: mira los que tenemos, con su hora y su lugar, en la Agenda cultural de BasatiNA. ¿Falta el tuyo? Mándanoslo desde la propia Agenda, en «Avisar de un evento» (necesitas tener cuenta en la app), y lo añadimos.",
    "pueblo": "Navarra",
    "cat": "Cultura",
    "fuentes": [
@@ -2427,26 +2451,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/el-ini-eleva-al-1074-su-participacion-en-azkoyen-con-una-nueva-compra-de-acciones/"
     }
    ]
-  },
-  {
-   "id": "d2d38e3876c9",
-   "pub": "2026-12-09T15:05Z",
-   "titulo": "Pamplona suma 39 espacios de ocio comprometidos contra la violencia sexista",
-   "texto": "El Ayuntamiento de Pamplona ha entregado este miércoles acreditaciones a 25 locales y espacios que se adhieren al protocolo municipal para prevenir y actuar contra la violencia sexista en lugares de diversión y entretenimiento. Con esta nueva remesa y tres renovaciones de bares ya adheridos, el programa alcanza ahora los 39 espacios inscritos. La concejala de Igualdad, Zaloa Basabe Gutiérrez, presidió la ceremonia de reconocimiento.\n\nLos establecimientos reciben documentación con sus compromisos, carteles identificativos y pegatinas para que sus clientes vean fácilmente que forman parte de la iniciativa. También se entregan brazaletes a quienes han completado la formación, permitiendo que las personas sepan a quién acudir si sufren una agresión. Las acreditaciones tienen validez de dos años.\n\nEntre los nuevos adheridos hay salas de conciertos como DLC Kultur, festivales como Iruña Rock, Bizi Fest, Dantz Point y elektrAV, espacios culturales, cines y catorce peñas tradicionales de la ciudad. Los tres locales que renuevan son Sala Zentral, La Antigua Farmacia y Herriko Taberna. Pueden unirse desde bares permanentes hasta organizadores de eventos puntuales.\n\nEl consistorio financia sesiones formativas para preparar al personal de estos espacios en la detección de comportamientos sexistas y el apoyo a víctimas. Este año ha realizado tres encuentros en mayo, junio y noviembre, donde participaron 84 personas, sumándose a las 83 que recibieron formación en 2025. Quien desee adherirse puede contactar a través del correo ociolibredeviolenciasexista@pamplona.es o consultar la web municipal.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/otros-25-locales-y-eventos-se-suman-al-protocolo-contra-la-violencia-sexista-en-el-ocio-de-pamplona-que-ya-reune-39-espacios/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-protocolo-para-la-prevencion-de-la-violencia-sexista-en-los-espacios-de-ocio"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-24T11:05Z"
+ "t": "2026-12-24T13:05Z"
 }
