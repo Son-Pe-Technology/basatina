@@ -1,6 +1,13 @@
 {
-"t": "2026-12-24T10:50Z",
+"t": "2026-12-24T11:20Z",
 "items": [
+{
+"t": "Cáritas apela al poder de los pequeños gestos con su campaña de Navidad 'Todo empieza en alguien'",
+"u": "https://www.cope.es/emisoras/navarra/noticias/caritas-apela-pequenos-gestos-campana-navidad-empieza-alguien-20261224_3499819.html",
+"f": "COPE",
+"d": "2026-12-24T11:06Z",
+"c": "Navarra"
+},
 {
 "t": "Nuevo baño autolimpiable en el paseo del Arga",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/nuevo-bano-autolimpiable-paseo-arga-847085-16.html",
@@ -58,6 +65,20 @@
 "c": "Navarra"
 },
 {
+"t": "Trasladado un trabajador tras un accidente en una empresa de Salinas de Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-trasladado-trabajador-accidente-empresa-salinas-pamplona-20261224112105.html",
+"f": "Europa Press",
+"d": "2026-12-24T10:21Z",
+"c": "Sucesos"
+},
+{
+"t": "Herido tras chocar con un quad contra un árbol en Ultzama",
+"u": "https://www.europapress.es/navarra/noticia-herido-chocar-quad-contra-arbol-ultzama-20261224111633.html",
+"f": "Europa Press",
+"d": "2026-12-24T10:16Z",
+"c": "Sucesos"
+},
+{
 "t": "Trabajador de 57 años sufre accidente atrapado entre palés en Salinas de Pamplona",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/herido-un-trabajador-de-57-anos-al-quedar-atrapado-entre-dos-pales-en-salinas-de-pamplona/",
 "f": "Pamplona Actual",
@@ -70,6 +91,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T10:12Z",
 "c": "Sucesos"
+},
+{
+"t": "Trasladado tras una colisión entre un coche y una bicicleta en Villava",
+"u": "https://www.europapress.es/navarra/noticia-trasladado-colision-coche-bicicleta-villava-20261224111134.html",
+"f": "Europa Press",
+"d": "2026-12-24T10:11Z",
+"c": "Navarra"
 },
 {
 "t": "De cómo dos huevos fritos acabaron con el Alcázar de Madrid la Nochebuena de 1734",
@@ -129,9 +157,9 @@
 },
 {
 "t": "Una comitiva de 700 personas y 200 animales acompañará a Olentzero en las calles de Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-comitiva-700-personas-200-animales-acompanara-olentzero-calles-pamplona-20261224092431.html",
-"f": "Europa Press",
-"d": "2026-12-24T08:24Z",
+"u": "https://cadenaser.com/navarra/2026/12/24/una-comitiva-de-700-personas-y-200-animales-acompanara-a-olentzero-en-las-calles-de-pamplona-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-24T08:35Z",
 "c": "Navarra"
 },
 {
@@ -531,20 +559,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/23/el-horario-del-estacionamiento-regulado-finalizara-en-nochebuena-nochevieja-y-vispera-de-reyes-a-las-18-horas-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-23T12:29Z",
-"c": "Navarra"
-},
-{
-"t": "Productores de leche de oveja latxa advierten de su \"difícil situación\", con precios de venta que no cubren sus costes",
-"u": "https://www.europapress.es/navarra/noticia-productores-leche-oveja-latxa-advierten-dificil-situacion-precios-venta-no-cubren-costes-20261223131702.html",
-"f": "Europa Press",
-"d": "2026-12-23T12:17Z",
-"c": "Economía"
-},
-{
-"t": "Aprobadas las tarifas y peajes de la Autopista de Navarra (AP-15) para 2027",
-"u": "https://www.europapress.es/navarra/noticia-aprobadas-tarifas-peajes-autopista-navarra-ap-15-2027-20261223124558.html",
-"f": "Europa Press",
-"d": "2026-12-23T11:45Z",
 "c": "Navarra"
 },
 {
