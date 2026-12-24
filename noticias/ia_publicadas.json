@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "29f41b5c3b60",
+   "pub": "2026-12-24T14:08Z",
+   "titulo": "Navarra mantiene su red de atención a víctimas de violencia durante Navidad",
+   "texto": "El Gobierno de Navarra garantiza que todos sus servicios especializados para mujeres que sufren violencia machista funcionarán sin interrupción durante las fiestas navideñas. A través del Instituto Navarro para la Igualdad, el Ejecutivo foral ha recordado que la atención es gratuita y está disponible sin necesidad de haber interpuesto denuncia previa ni de acreditar situación administrativa alguna.\n\nLa asistencia abarca múltiples áreas: profesionales de trabajo social, psicología, educación y derecho acompañan a las mujeres que lo soliciten. El dispositivo incluye el Centro de Atención Integral a las Violencias Sexuales, los Equipos de Atención Integral a Víctimas de Violencia contra las Mujeres y los Recursos de Acogida. Según el INAI, el acceso a estos servicios no implica compromiso alguno con ninguna decisión inmediata: la función es escuchar, orientar y respetar los ritmos y necesidades individuales de cada persona.\n\nPara situaciones de peligro inmediato, existe el 112. Las mujeres también pueden contactar con el 016, línea telefónica gratuita y disponible ininterrumpidamente durante todo el año para víctimas de violencia de género. Este periodo festivo se considera especialmente sensible, ya que estadísticamente se observa un aumento de episodios violentos en estos meses.\n\nDesde la Administración foral se hace un llamamiento a familias, amigos y comunidades para que conozcan y difundan estos recursos, facilitando que la información llegue a quienes la necesiten. Esta acción da continuidad a la campaña que se desarrolló el 25 de noviembre bajo el lema \"No estamos solas. Tenemos una red especializada preparada para acompañarnos cuando lo decidamos\".",
+   "pueblo": "Navarra",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/24/red-atencion-integral-mujeres-viven-situaciones-violencia-sigue-operativa-fiestas-navidenas-847061-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-recuerda-que-las-victimas-de-violencia-machista-en-navarra-tienen-atencion-especializada-tambien-durante-la-navidad/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-24T14:08Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "4d6ca4ee06e6",
    "pub": "2026-12-24T14:07Z",
    "titulo": "Tres karatecas navarros en la preselección para el Europeo",
@@ -2436,25 +2458,6 @@
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/ribera-mira-futuro-nueva-convocatoria-leader-atrae-proyectos-valor-3-2-millones-euros-20261209_3490444.html"
     }
    ]
-  },
-  {
-   "id": "a6d21b708a35",
-   "pub": "2026-12-09T17:05Z",
-   "titulo": "Atropellada una mujer en Pamplona",
-   "texto": "Una mujer resultó herida este miércoles al ser embestida por un vehículo en Pamplona. Fue trasladada al Hospital Universitario de Navarra para recibir atención médica.\n\nLa herida presenta un traumatismo en una extremidad inferior, según informaron los sanitarios que acudieron al lugar. Su estado ha sido calificado como de pronóstico reservado por los médicos.\n\nLa Policía Municipal de Pamplona y una ambulancia de soporte vital avanzado se desplazaron hasta la zona tras recibir el aviso. El personal sanitario prestó los primeros auxilios en el sitio antes de proceder al traslado hospitalario.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/herida-joven-18-anos-atropellada-vehiculo-pamplona-845269-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-milagrosa-arrosadia/una-joven-de-18-anos-trasladada-al-hun-tras-sufrir-un-atropello-en-la-calle-arrosadia-de-pamplona/"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-24T13:05Z"
