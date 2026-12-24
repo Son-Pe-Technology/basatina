@@ -2,11 +2,10 @@
 #   tools/empleo_sne.py → lee las ofertas abiertas y publica ofertas.json en la rama «empleo» (solo para la noticia: la pantalla Empleo se quitó el 23 dic. 2026)
 #   tools/ia_empleo.py  → los lunes, miércoles y viernes por la mañana, la noticia «Empleo en Navarra» (IA, cifras
 #                         comprobadas; sola si cuadra, si no a Borradores). El euskera lo pone después ia.yml.
-# Cada 3 horas (a las 7:17, 10:17, 13:17… hora de Madrid en invierno).
+# APAGADO el 24 dic. 2026 (Pedro): ya no se lanza solo. Para recuperarlo, volver a poner en «on»:
+#   schedule: - cron: '17 */3 * * *'
 name: "Empleo: ofertas del SNE"
 on:
-  schedule:
-    - cron: '17 */3 * * *'
   workflow_dispatch:
 permissions:
   contents: write
