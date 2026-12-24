@@ -1,6 +1,6 @@
 /* =====================================================================
    🎄 NAVIDAD EN EL INICIO: nieve y luces (24 dic. 2026, lo pidió Pedro)
-   - Una tira de luces de colores, como las de los pinos, debajo de la cabecera: se encienden y se apagan por turnos.
+   - Una tira de luces de colores, como las de los pinos, entre la cabecera y los titulares: se encienden y se apagan por turnos.
    - Copos que caen por la pantalla. Solo en el Inicio, para no estorbar en los mapas ni en los avisos.
    - No tapan nada: los toques pasan a través. Con el botón ❄️ de la tira se quita y se pone la nieve, y se recuerda.
    - Para gastar poca batería: pocos copos, 30 imágenes por segundo, y parada fuera del Inicio o con la app tapada.
@@ -17,12 +17,12 @@ const quieto=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)'
 let nieve=true;try{nieve=localStorage.getItem('bnaNieve')!=='0';}catch(e){}
 
 const css=document.createElement('style');css.textContent=`
-#nvLuces{position:relative;height:42px;margin:0 0 4px}
+#nvLuces{position:relative;height:42px;margin:4px 0 2px}
 #nvLuces svg{display:block;width:100%;height:42px;overflow:visible;pointer-events:none}
 #nvLuces .l{animation:nvLuz 2.4s ease-in-out infinite}
 #nvLuces .g1{animation-delay:-.8s}#nvLuces .g2{animation-delay:-1.6s}
 @keyframes nvLuz{0%,38%{opacity:1}55%,82%{opacity:.12}100%{opacity:1}}
-#nvBot{position:absolute;right:0;top:4px;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 1px 5px rgba(0,0,0,.28);font-size:18px;line-height:36px;text-align:center}
+#nvBot{position:absolute;right:14px;top:4px;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 1px 5px rgba(0,0,0,.28);font-size:18px;line-height:36px;text-align:center}
 #nvBot.no{opacity:.6;filter:grayscale(1)}
 #nvNieve{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;max-width:none!important}
 @media (prefers-reduced-motion:reduce){#nvLuces .l{animation:none}}`;
@@ -33,13 +33,13 @@ const caja=document.createElement('div');caja.id='nvLuces';
 const COL=['#e5262f','#ffc21a','#20a84a','#1f8fe0','#ff7a1a'];
 let ancho=0;
 function luces(){const w=Math.round(caja.clientWidth);if(!w||w===ancho)return;ancho=w;
-  const util=w-(quieto?0:44),n=Math.max(3,Math.round(util/100)),t=util/n,y0=5,c=13;let cable=`M0 ${y0}`,b='',k=0;
+  const util=w-(quieto?0:58),n=Math.max(3,Math.round(util/100)),t=util/n,y0=5,c=13;let cable=`M0 ${y0}`,b='',k=0;
   for(let i=0;i<n;i++){const x=i*t;cable+=` Q${(x+t/2).toFixed(1)} ${y0+c*2} ${(x+t).toFixed(1)} ${y0}`;
     [.17,.5,.83].forEach(u=>{const px=x+t*u,py=y0+4*c*u*(1-u),q=COL[k%5];
       b+=`<g transform="translate(${px.toFixed(1)} ${py.toFixed(1)})"><path d="M0 4C5 8 5 14 0 18C-5 14-5 8 0 4Z" fill="${q}" opacity=".3"/><g class="l g${k%3}"><circle cy="11" r="11" fill="${q}" opacity=".24"/><path d="M0 4C5 8 5 14 0 18C-5 14-5 8 0 4Z" fill="${q}"/><ellipse cx="-1.4" cy="9.5" rx="1.1" ry="2.2" fill="#fff" opacity=".75"/></g><rect x="-2.5" y="-1" width="5" height="6" rx="1.2" fill="#23502f"/></g>`;k++;});}
   const v=caja.querySelector('svg');v.setAttribute('viewBox',`0 0 ${w} 42`);v.innerHTML=`<path d="${cable}" fill="none" stroke="#23502f" stroke-width="2"/>${b}`;}
 caja.innerHTML='<svg aria-hidden="true"></svg>'+(quieto?'':'<button id="nvBot" type="button">❄️</button>');
-sec.insertBefore(caja,sec.firstChild);
+sec.parentNode.insertBefore(caja,sec);   // fuera de la pantalla de Inicio, para que siempre quede encima de los titulares
 
 /* ---------- nieve ---------- */
 const cv=document.createElement('canvas');cv.id='nvNieve';cv.setAttribute('aria-hidden','true');cv.style.display='none';
@@ -56,9 +56,8 @@ function pinta(t){raf=requestAnimationFrame(pinta);const dt=t-ant;if(dt<32)retur
   x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);
   for(let i=0;i<F.length;i++){const f=F[i];f.y+=f.v*s;f.o+=s*.9;if(f.y>H+20){F[i]=nuevo(true);continue;}
     const l=f.t?f.r*1.3:f.r*2;x.save();x.globalAlpha=f.p;x.translate(f.x+Math.sin(f.o)*f.a,f.y);x.rotate(f.o*f.g);x.drawImage(DB[f.t],-l/2,-l/2,l,l);x.restore();}}
-const enInicio=()=>caja.offsetParent!==null;
-let sube=6;   // otras tarjetas se ponen arriba al cargar: la tira vuelve a subir, unas pocas veces
-function mira(){if(sube&&sec.firstElementChild!==caja){sube--;sec.insertBefore(caja,sec.firstChild);}if(enInicio())luces();
+const enInicio=()=>sec.offsetParent!==null;
+function mira(){const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
   const si=!quieto&&nieve&&!document.hidden&&enInicio()&&!document.body.classList.contains('aitona')&&toca();
   if(si&&!raf){if(!cv.isConnected)document.body.appendChild(cv);cv.style.display='';if(!F.length||W!==innerWidth||H!==innerHeight)mide();ant=performance.now();raf=requestAnimationFrame(pinta);}
   else if(!si&&raf){cancelAnimationFrame(raf);raf=0;cv.style.display='none';}}
