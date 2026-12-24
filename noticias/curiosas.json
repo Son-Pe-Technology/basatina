@@ -1,14 +1,7 @@
 {
-"t": "2026-12-24T11:25Z",
-"turno": "2026-12-24-m",
+"t": "2026-12-24T14:03Z",
+"turno": "2026-12-24-t",
 "dest": [
-{
-"k": "2026-12-20-t",
-"t": "Donut, el gato sordo que ha conseguido un récord Guinness por gritar sin darse cuenta",
-"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPakRmeERnekp3U3lmTWdWMVJPVkhiQXVfeXFfMlJ1SndRMTBYWWg5S0FXbzhVWjk5bHNGSGJQNEVialRZcGNxdkh2OERfWnNUQnFId2FuQ3V4UHdzMnNyeXNENDhCRno5bEtsXzlCYlhRQWlXa0h2SXhQUjNueC1ydmZfSUVqUXZUUFliRXdybldDa19YanQ4NXprTGhBbm9RSHloQlE0UW9WYm4wRzRYdUMzTk1PdnRJZ2JQWDZXQmNuS2lPN2l2VGJQSnBISkxMa3dMbHExNlRaU2JxX3hrTUpvM1lPbVNBSmhfdzdLTzkxOTlfYk9ETmFOeU1HTkxKNTJ0bWczb25mSHM1Mk9r0gGPAkFVX3lxTE1uLTY4WHhGdXN1M0J6MlFqbjZfRHpkTnRicWtUbXFuYVZ4eXczb2RXcndFX2RTLWhyOUluMEVtcmkyMC1zZUVuSTF5ZE1rY1VldmpLdkVkQU5VTzczWGRjUkhfX1lUN3RNSkhnOS1HYXE2QXNOdDJkQW90aTlCSldIaDA2UkNkS202OF9tNUFIQUtERF8zZjdxYzdWdHA2QTV6NUFEczBkemhiRmxSY2F2dnEwUVVWZnBmOTBFSE44azVzNTF2NUh3bHdZM3VaWXh2TC15MGNPMWVQU3VFTGU3cVpUNFlFYmh6WDZqTVRwOTN0ejExR2tkS1gyYmtXTTQ3WmI0VURFd0lvT0F2a1U?oc=5",
-"f": "Onda Cero",
-"d": "2026-12-19T16:10Z"
-},
 {
 "k": "2026-12-20-n",
 "t": "El récord Guinness de comer polvorones lo tiene Valladolid",
@@ -85,16 +78,16 @@
 "u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
 "f": "Telecinco",
 "d": "2026-12-24T04:00Z"
+},
+{
+"k": "2026-12-24-t",
+"t": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
+"u": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
+"f": "elDiario.es",
+"d": "2026-12-24T13:30Z"
 }
 ],
 "items": [
-{
-"t": "Las anécdotas del rey Juan Carlos y Clint Eastwood: una divertida coincidencia y un consejo del director que el emérito nunca olvida",
-"u": "https://www.huffingtonpost.es/life/influencers-celebrities/las-anecdotas-rey-juan-carlos-clint-eastwood-divertida-coincidencia-consejo-director-emerito-nunca-olvida-f202612.html",
-"f": "HuffPost",
-"d": "2026-12-23T13:14Z",
-"p": 5
-},
 {
 "t": "Shark se suma a un récord Guinness de polvorones en Valladolid para demostrar su capacidad de limpieza",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVgySktnWFZLM1BYNGRGSkhqNkJOcGM4Y3E3UTFiQWlnU2FsRWZ3TEJldHVDSkpxZ25tdno1YmZ4UlRCX2swa0NGQk50Ul9TR0cybkdHTUJaT1k3bUxXSXBnQV9zdldWREZfd2N3TDhIODZlRFZHV1kyZWtGdE41TENaSU9RVFh1SkViN0JUeXZQVURNcDJmYVM0WThNUE1mMzhsR2dR?oc=5",
@@ -117,11 +110,46 @@
 "p": 5
 },
 {
+"t": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
+"u": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
+"f": "elDiario.es",
+"d": "2026-12-24T13:30Z",
+"p": 4
+},
+{
+"t": "Dos astronautas de la NASA, un supuesto ovni y la felicitación de Navidad más curiosa de la historia",
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNnBqWmh0Tk1QdWRPYmpNbWFCbzdRSXItTlppRXRfNkVGTUhjVHZ5VnRWU2hlQVdtcWdKMGY2b1VBY3BXQ2h4WmQ3OWZFWWtvOS1OX0xsbXVlbkdpYW1KZlZTT3FXdHhoMU9MLXJMdW1KNU5pZEFINFNvdHpZZUdiRm42Qlp4ZlV1Ql9TN2owT1ZZLURRNmh1VVgzOFdyTWR0eXptbFBhWnA2b3ZJQjdNbUdSVlRSMEVJOWh2bnVTenVieGhLYlFsSGRBTkVham8?oc=5",
+"f": "El Nacional.cat",
+"d": "2026-12-24T12:09Z",
+"p": 4
+},
+{
 "t": "El \"terrorífico\" origen del 'Santa Claus ibérico', según un investigador de mitología en España: \"Antiguamente el Olentzero tenía poco de amable\"",
 "u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
 "f": "Telecinco",
 "d": "2026-12-24T04:00Z",
 "p": 4
+},
+{
+"t": "Las anécdotas del rey Juan Carlos y Clint Eastwood: una divertida coincidencia y un consejo del director que el emérito nunca olvida",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObi1wWUpuUkhTUld0c0swV1pUWm9raV9scTktSjZuMl9QWDJNOFNyVlZZQ0J4dHpSZ3JINjJWc3VxSExzU1d4T0N0ZTJfMUtlcElvS1ZLd0x6ZGtNdlplSGlZSFh6TVdteWc5eEhTV29ZcHFPOGN4aFpRYjZmcDV6bXR4Vi1DbHM5eHA0VklneHdlZG95WWt4d0N2U2JXVmVHYXdHRnhvM2l3Zk5TNG5XR1NQRVExMHY3V1FGbW1pZ3FhLVpKX2VRejdjd05rRHNIc2dBaVJvWmRzQXBVa0FwMVQyQ25ZNkxzRGFYQzR2WG9TaTRYYXA1azBWMV96MVlxZ3Ztb0dQWWHSAZwCQVVfeXFMTWV6WEZmekM2OGRFUTExT3dUSERsTkwxTUc0TGxtdk9xODdwRFAyanZTMnFpamkxRGZ1Q2F4TDJKclllbnY2Qk95QS13Tl9xamtnTFhmemx1cFN5WDFlcGlicDBFaVdqZ3lFZERHLWNtODhqNWwyR0FiZ1VuTDg0UjFMdTlucU84eXV3Qk85QmNFZHlDWDVjYjRSWGFqQWQyZ04zY1M1RG1iN2h5dFRiNzQzRF91NGZ0VzRnUjc1SGZPS3h5WndTd1lZaUxjaWlIai02bGpIb1JmV2JmQXo4bG1DdFZKRURKNS04Tnc5R3Q3V2ZwZEpDYmt1MDJhTnJ1a2NNNm5QTloxTG5EWmtlSGdvZk9VNG85SWl5LVo?oc=5",
+"f": "El HuffPost",
+"d": "2026-12-23T13:14Z",
+"p": 4
+},
+{
+"t": "El Baskonia, aferrado a una hazaña: 14 victorias en 19 jornadas",
+"u": "https://www.elcorreo.com/baskonia/baskonia-aferrado-gesta-nunca-vista-euroliga-victorias-jornadas-20261224140022-nt.html",
+"f": "El Correo",
+"d": "2026-12-24T13:01Z",
+"p": 3
+},
+{
+"t": "Loles León y Gonzalo Miró revelan la surrealista escena con la que se conocieron",
+"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFVUVjREWEU3VklTTDFjZ1JhdTRXdWdrWVpYZDZxc2hoRVBJaDg3TnNUYXlxMlA0RTZ0eFI0c25BSkFqalFvazRVOElnTjhPbWNwM18yblBLVXhQcGtrazdYVF8zNm1qV2FfeEZ3a0VRdF9uSDY5VURmQXcwemJnam1SVDd3b3QwVHVfTTNLR3g0Q2xWMXJkVG1qSHVLVkF3M29QYmxGYVl6X2VFdkVBN0cwSndfVkE0YlBSdDFCQzl0NkVjMkww?oc=5",
+"f": "Diez Minutos ES",
+"d": "2026-12-24T11:48Z",
+"p": 3
 },
 {
 "t": "¡Feliz Navidad 2026! 400 frases y mensajes cortos, originales, bonitos y divertidos para enviar por WhatsApp",
@@ -152,7 +180,7 @@
 "p": 3
 },
 {
-"t": "El Olentzero, el Apalpador... la historia de los peculiares 'Papás Noel' que recorren España",
+"t": "El Olentzero, el Apalpador, Esteru... la historia y el origen de todos los peculiares 'Papás Noel' que hay en España",
 "u": "https://www.20minutos.es/nacional/historia-origen-olentzero-apalpador-esteru-todos-los-peculiares-papas-noel-que-hay-espana_6912920_0.html",
 "f": "20minutos",
 "d": "2026-12-24T06:30Z",
@@ -187,34 +215,6 @@
 "p": 3
 },
 {
-"t": "Rufián, sobre los pinganillos: \"Es curioso que los que van de patriotas, lo primero que hagan es atentar contra las lenguas cooficiales\"",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjhTaVhDeE94dmZnN0ppNzNSMDdRMXI1blN6b1dScG9BWHROT1BhZ3JSVFZxMmp1VmRsZG5SU3FkSFowTFU2SXhFdzZOeW1FclA4UGVMTGNlZnBEOFdZZTd3TUozaUNtc3ZYMTVoR1p6VzNZOGRJNktmNHFjRmUtX1ZGN0pPamFPWWlwOFFpUFg4UW02S0JMOTQtb0RSUzZkVTFvdG9LYnAxdXp4ZUFQOEFzY0RYNkFXUk5hYkZoM3JBRmM3OXfSAcsBQVVfeXFMTzhFVUtqZjMzSGVOYk43c001V1dDR01UVGtBV1k2MnIwUklsazNMdmtwb0xPaFVjVWo5UmlmT3R5dTVVc3B1NTVNeDY4T3F0ZnhWbWtkVk16aDhUT3ZwSnZYTHByemEwREFuSE14UGw2MDBIMjl6NEVna1ZocnpBQVRJd19xY2V0Ym5YSzFVVllCTjktdzRzY1dFODAxLTI1UXNzbmJxV21nRFg3QUxUQ2Zld2FjYUZyUHhTR0JhNzBLdlRUeWZUcXNoT00?oc=5",
-"f": "Diario Público",
-"d": "2026-12-23T13:54Z",
-"p": 3
-},
-{
-"t": "Laimer, jugador del Bayern, sobre las lesiones de su equipo: \"Es surrealista\"",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnpqZzViVEdQOVdMTmRlcmZQaUFjS0xoamRoLTNza3VqamJtMUducEVVQXMwYnE4Y1E3TXA4QjhNV1ZfZDhtMlp4UmNnOC1ULVoyNlVCZkR1MDFUcWkxM0JETktSYzkyYVpWY2JPaGhqeGNDZjBFa1MySEpUTkY4NVJ1dnNXbzZwY19GdElNaHlVWEd5V1NjSkVEeHRYdE9XNWd2RGZ1cl9tZ0M2TWtfNnh1Y3N4N1VFd3gxTktkaUhYNFRr0gHYAUFVX3lxTE0yNXVZUGN0TnBGN1h6YlRiWVBtMUM3S3IxUjJkRWJ3VEt2U2JxV2VGQzgxZlg2aFBKX2NCaXhSVXRNamxKeUs1d2F1T2pHYUNIYXlzYmlWa1dtZURINjg0d250bDk0QlZaRGJlanlESEJzUWkydUthUkprMlJMTFUzWk5UVURKXzFRbEJYdVp1SnM3Ri1xcy1jYTBkYXRzcGwzeUg4d1pTc3l6c2VWbG5CdkdyOTBtQnRGRms1SXQ0QUQ5NjRlLVMyTzlMakQ4R0dubUFCQ1RRMA?oc=5",
-"f": "Cadena SER",
-"d": "2026-12-23T12:40Z",
-"p": 3
-},
-{
-"t": "La curiosa felicitación de Matarazzo: Olentzero adelantado y el sol después de la lluvia",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG4tZl96QW5fY1dRbnRjTVNiM2E4OTR1Tk5qODV1eVpRaUM4and3SnMycU14NXlDVTA3UUpFMzJqX1YyQjJkZEc1Z2JTZFhKNElBdndycTRyaGJ5VGZXTVVweXZoNllEcDN0T040WjNRSzVydTBIUDA4aHZRTVYtaHpNdzBHMi1IOGdwZnFPZnA5U1VpM3hXZ0MtS19JRW9TSFNsbUotSEzSAa4BQVVfeXFMUGxJbWZUblN3MkdxelN5Ni1lbjlaSTFqV3psVzRCSC16cFlxUFlZRlFyM2lCblQtVmVTWjBkaXFJM3B4RGlJVDgtd3c0amxYUlhOX0pXcFNITlRPRDA4NmRlaXNuRS1TOXdZcEtER1hQTkowOUVYWi02NmFQMXdmcmxTaHh6cnVKV3BMaFIxVW83UmNvcVQwX0s2b1BsSzFTUEdSLUI3WFhvTjVaNkZn?oc=5",
-"f": "El Diario Vasco",
-"d": "2026-12-23T12:32Z",
-"p": 3
-},
-{
-"t": "Torrejón de Ardoz celebra este domingo, 27 de diciembre, la II Milla Mágica, una divertida carrera popular, que aúna deporte, entretenimiento, color y magia en estas fiestas navideñas, convirtiendo su",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFVBS1pWb0U3YXdxTDhNX2pGNnFsdllwaDE0alNCUFlzbFljZmFtV0FDUmZFY0VTY2FIWWFkaW4wLW5GT01YR28xb3U5ZXdwWWtlU1U4MG1sRkxYRHNMREp5Z0lWYVg0dklJWWpMVFlkVzNxTjlJdElGT21Hb214eFpNN1ItOVM4QjhPcDhyRG0tYnNJekdrOGQ4LTUybUZjS0hhSWp4U0RqaEdaWmVnYXk2OUJWQ2R0UzVvbnlrUjB4ajQ?oc=5",
-"f": "Ayuntamiento de Torrejon",
-"d": "2026-12-23T12:31Z",
-"p": 3
-},
-{
 "t": "Salillas canta con Rosana para batir el récord mundial",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDlUS1p1Zml2TFY3MkVHdDF6ejFDZ0VDR1J3TjJqQWZjOGZYQ1p4OEVXclNXV1pObmZmV3FJdWJpN1dBU0VhRmtPZ3VvOERJb1JqQzEyZHJRLUNzUnFRUUFYbGdPQUM3TlVibEdjN2JfcElfdUdyWEl4c0thTEhYNjVfd0Y2bVZ4aU9iV1BrQW5Xa2QwdzFZSkhmQ3haVUhnSGhnWnljVjlGZlVkWUFnZElQQW81bTTSAbwBQVVfeXFMTjlKYjM2X0piNUtDR2VYSFY2S25KMU5XTGtLdzlZRFVMczRMenZJUVB6WlYwNE1lY25HNDVKQWdlamZBV0NiVnRKam1pUTBTQ0hnSV80Q3B0a2wwRloybkdTQ0w3dmFacFdObkJQN0ttcHF3SVYzNzVBbDlxMXMyeUdvUDc0b0xkekt6YkliakVqSHF4UllhMk1pR25oeWJlT05hTjBfQTVuOU1xZ01NRXhKM21nUHZmNlpmMm4?oc=5",
 "f": "El Periódico de Aragón",
@@ -227,6 +227,34 @@
 "f": "Telecinco",
 "d": "2026-12-22T11:37Z",
 "p": 3
+},
+{
+"t": "Rufián, sobre los pinganillos: \"Es curioso que los que van de patriotas, lo primero que hagan es atentar contra las lenguas cooficiales\"",
+"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjhTaVhDeE94dmZnN0ppNzNSMDdRMXI1blN6b1dScG9BWHROT1BhZ3JSVFZxMmp1VmRsZG5SU3FkSFowTFU2SXhFdzZOeW1FclA4UGVMTGNlZnBEOFdZZTd3TUozaUNtc3ZYMTVoR1p6VzNZOGRJNktmNHFjRmUtX1ZGN0pPamFPWWlwOFFpUFg4UW02S0JMOTQtb0RSUzZkVTFvdG9LYnAxdXp4ZUFQOEFzY0RYNkFXUk5hYkZoM3JBRmM3OXfSAcsBQVVfeXFMTzhFVUtqZjMzSGVOYk43c001V1dDR01UVGtBV1k2MnIwUklsazNMdmtwb0xPaFVjVWo5UmlmT3R5dTVVc3B1NTVNeDY4T3F0ZnhWbWtkVk16aDhUT3ZwSnZYTHByemEwREFuSE14UGw2MDBIMjl6NEVna1ZocnpBQVRJd19xY2V0Ym5YSzFVVllCTjktdzRzY1dFODAxLTI1UXNzbmJxV21nRFg3QUxUQ2Zld2FjYUZyUHhTR0JhNzBLdlRUeWZUcXNoT00?oc=5",
+"f": "Diario Público",
+"d": "2026-12-23T13:54Z",
+"p": 2
+},
+{
+"t": "Laimer, jugador del Bayern, sobre las lesiones de su equipo: \"Es surrealista\"",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnpqZzViVEdQOVdMTmRlcmZQaUFjS0xoamRoLTNza3VqamJtMUducEVVQXMwYnE4Y1E3TXA4QjhNV1ZfZDhtMlp4UmNnOC1ULVoyNlVCZkR1MDFUcWkxM0JETktSYzkyYVpWY2JPaGhqeGNDZjBFa1MySEpUTkY4NVJ1dnNXbzZwY19GdElNaHlVWEd5V1NjSkVEeHRYdE9XNWd2RGZ1cl9tZ0M2TWtfNnh1Y3N4N1VFd3gxTktkaUhYNFRr0gHYAUFVX3lxTE0yNXVZUGN0TnBGN1h6YlRiWVBtMUM3S3IxUjJkRWJ3VEt2U2JxV2VGQzgxZlg2aFBKX2NCaXhSVXRNamxKeUs1d2F1T2pHYUNIYXlzYmlWa1dtZURINjg0d250bDk0QlZaRGJlanlESEJzUWkydUthUkprMlJMTFUzWk5UVURKXzFRbEJYdVp1SnM3Ri1xcy1jYTBkYXRzcGwzeUg4d1pTc3l6c2VWbG5CdkdyOTBtQnRGRms1SXQ0QUQ5NjRlLVMyTzlMakQ4R0dubUFCQ1RRMA?oc=5",
+"f": "Cadena SER",
+"d": "2026-12-23T12:40Z",
+"p": 2
+},
+{
+"t": "La curiosa felicitación de Matarazzo: Olentzero adelantado y el sol después de la lluvia",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNG4tZl96QW5fY1dRbnRjTVNiM2E4OTR1Tk5qODV1eVpRaUM4and3SnMycU14NXlDVTA3UUpFMzJqX1YyQjJkZEc1Z2JTZFhKNElBdndycTRyaGJ5VGZXTVVweXZoNllEcDN0T040WjNRSzVydTBIUDA4aHZRTVYtaHpNdzBHMi1IOGdwZnFPZnA5U1VpM3hXZ0MtS19JRW9TSFNsbUotSEzSAa4BQVVfeXFMUGxJbWZUblN3MkdxelN5Ni1lbjlaSTFqV3psVzRCSC16cFlxUFlZRlFyM2lCblQtVmVTWjBkaXFJM3B4RGlJVDgtd3c0amxYUlhOX0pXcFNITlRPRDA4NmRlaXNuRS1TOXdZcEtER1hQTkowOUVYWi02NmFQMXdmcmxTaHh6cnVKV3BMaFIxVW83UmNvcVQwX0s2b1BsSzFTUEdSLUI3WFhvTjVaNkZn?oc=5",
+"f": "El Diario Vasco",
+"d": "2026-12-23T12:32Z",
+"p": 2
+},
+{
+"t": "Torrejón de Ardoz celebra este domingo, 27 de diciembre, la II Milla Mágica, una divertida carrera popular, que aúna deporte, entretenimiento, color y magia en estas fiestas navideñas, convirtiendo su",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFVBS1pWb0U3YXdxTDhNX2pGNnFsdllwaDE0alNCUFlzbFljZmFtV0FDUmZFY0VTY2FIWWFkaW4wLW5GT01YR28xb3U5ZXdwWWtlU1U4MG1sRkxYRHNMREp5Z0lWYVg0dklJWWpMVFlkVzNxTjlJdElGT21Hb214eFpNN1ItOVM4QjhPcDhyRG0tYnNJekdrOGQ4LTUybUZjS0hhSWp4U0RqaEdaWmVnYXk2OUJWQ2R0UzVvbnlrUjB4ajQ?oc=5",
+"f": "Ayuntamiento de Torrejon",
+"d": "2026-12-23T12:31Z",
+"p": 2
 },
 {
 "t": "El curioso jardín asturiano con más de 900 especies de plantas decorado con 35.000 bombillas y material reciclado por Navidad",
@@ -292,24 +320,17 @@
 "p": 2
 },
 {
-"t": "La curiosa petición que la esposa de un presidente francés hizo a María Zambrano en 1986",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUUzakc3T3BHQkxES3lqOXBHczR6Yk5MZ0lQM21BcjRPbG9DaElSWjhobU1tblY3T25BV2dMWmp5WDN6Q0dyTldVVkp6bks5UHlwT0FQc25RalE0SmtGWElmQWIzVDVNVG1MekhDbjhNNGVjZXJqUDcyc1BmeWFnNWhtR1FfOW9wU2UtZU5Pa3dXaFRNRXlNTHFlUTd2YVhlQVR4bHNaMk8wOVFFRWtTamNuWm9wOTlGSDlsV1J0Mk7SAcYBQVVfeXFMTmxKMWhESmtWdG55RmVxMkpvQ2RDRy1KNjFVT3pfcmxKU0UzWnhpeTNXaHFuNW8xQm96eWIxMkpMMzRrcFBtNWN6M1lKZzRHM2hRU3FrZDEzNWZrb29tM0UzY0wyZzJYWjZwQmt4OG9pV2IxREw1bFRnMXVNUHpJU2FxZEpsdUhOZVR5RGhFSDRvTm9DYUp5bi1rWUxkbTVKamVCWWZOSkxJd09jblVrTnNreVpyeHVtdTM5X0dnVEdFemVTZVdR?oc=5",
-"f": "Diario Sur",
-"d": "2026-12-22T13:12Z",
-"p": 2
-},
-{
-"t": "El Gordo de la Lotería de Navidad deja un curioso precedente para el fútbol andaluz: ¿habrá un ascenso a Primera?",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalZ6QnhhMTBBQnZ2cmloTDRMVHB0Ui10TkhhTWh2SXYzZ2ltMm5hQ3htZTRQNWh1YVltMkFTd2h0bEhfZm5WelZuVWJoZDM1dXJReFotb3NZYjJNckhINm04azZWREE2Sldhc2JobDRPc0F1TWxWMllPS2U5NFVXQUVjNjVzbUZGaHlEOWVrZEhnM0E2VDIwNUVSX3AwcS1OUzV4bDlxZUtDWG9UazlBT1VsRWl5clpNOGR0RnNGeFlEaGV6NFdaTnJQUWYtM0dvYTV0Z2pPb0JkOWs?oc=5",
-"f": "El Pespunte",
-"d": "2026-12-22T12:01Z",
-"p": 2
-},
-{
 "t": "El vídeo viral que se ríe de la \"aberración\" de los sabores raros de turrón: \"El Pedro Pascal de los ingredientes\"",
 "u": "https://www.20minutos.es/gonzoo/video-viral-que-se-rie-aberracion-los-sabores-raros-turron-pistacho-pedro-pascal-los-ingredientes_7076690_0.html",
 "f": "20minutos",
 "d": "2026-12-22T11:47Z",
+"p": 2
+},
+{
+"t": "Les falta un tornillo, pero les sobran millones: la curiosa calle donde ha caído un quinto premio de Navidad",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnE2Z1M1QktfcmV4U1B4cDFlS1JtdWJQTGdkUzU2ZWtuYTZJUGZGTWpMcHhpSkRlV3FfNjBCWDdsSjJ0b0ZvVlUwQnFIdWVIbmhzaGhBaVRSQk5iYkNoN1ZJTndFOExnRGZaWXM4MTFCS19EXzVHclBGS19xZ09BZGRndWg2bWtUT3BzRFdST0ltVW8xWEtiUHpB0gGfAUFVX3lxTE0xQXptRlo4YmZRY0VVbF9fRS1FN3R1Q0RfTnF1dDUxNFRCTHJfQ2E1dzhIalVVQTZnT0txX1lQdVZFalNsNldHLUItUWhoTk5zTjlCZjVSX2tmTlRJUmxaRE1CNV9jY2N3dFhmbG9CUGt2ZFg5YXF6QzJ0LVE4MHlBQk9oYUVTWjRpVEtmdlRKeGtVM0tkbExMRDFZZ0lIQQ?oc=5",
+"f": "La Provincia",
+"d": "2026-12-22T11:05Z",
 "p": 2
 },
 {
