@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "b99800e1d22d",
+   "pub": "2026-12-24T21:34Z",
+   "titulo": "Olentzero recorre tres pueblos navarros en la Nochebuena de 2026",
+   "texto": "El carbonero legendario protagoniza este jueves la celebración navideña en Pamplona, Berriozar y Zizur Mayor, llevando la tradición a miles de personas en la comarca. Las tres localidades han organizado desfiles y encuentros con el personaje mitológico vasco, acompañado en algunos casos por Mari Domingi, su pareja en la mitología popular.\n\nEn Pamplona, la comitiva partirá a las 18:00 desde la calle Iturralde y Suit. La Asociación de Amigos de Olentzero de Iruñea espera congregar entre 60.000 y 75.000 espectadores en un recorrido que atravesará el centro de la capital. Aproximadamente 700 a 750 personas y unos 200 animales integran la procesión. Una novedad es la presencia de la Asociación Saray junto al coro Muthiko. Pasadas las 19:30, el desfile se desviará hacia la plaza Consistorial, donde el alcalde impondrá el pañuelo festivo al carbonero. Festaro TV y otros canales retransmitirán en directo los principales momentos del acto.\n\nBerriozar también recibirá a Olentzero y Mari Domingi a las 18:00 desde el parque Lantzeluze. El recorrido discurrirá por diversas calles del municipio hasta llegar al parque Ilargi alrededor de las 19:00, donde ambos personajes saludarán al público familiar. La iniciativa corre a cargo de Zulo Alai Elkartea con apoyo municipal.\n\nEn Zizur Mayor, la recepción está prevista a las 17:30 en la plaza de los Fueros de Navarra. Tras un breve recorrido, la actividad se trasladará a las 18:55 al Frontón Mediano para saludos y un sorteo de productos. El municipio complementa la Nochebuena con una amplia programación navideña: visita de los Pajes Reales el 27, actividades en familia durante las vacaciones escolares y la I Sansil Zizur, una carrera infantil y para adultos el 31 de diciembre. La Cabalgata de Reyes llegará el 5 de enero.",
+   "pueblo": "Pamplona, Berriozar, Zizur Mayor",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/olentzero-dejo-calor-sierra-847113-16.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/24/lesaka-canta-rinde-tributo-olentzero-pueblo-reune-torno-tradicion-847105-25.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/en-directo-retransmision-de-la-cabalgata-de-olentzero-de-pamplona-2026-12-24/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/24/una-comitiva-de-700-personas-y-200-animales-acompanara-a-olentzero-en-las-calles-de-pamplona-radio-pamplona/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berriozar/olentzero-y-mari-domingi-volveran-fieles-a-su-cita-a-berriozar-esta-nochebuena-2026-desde-lantzeluze/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/olentzero-y-mari-domingi-recorreran-esta-nochebuena-las-calles-de-zizur-mayor/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-24T21:34Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "2256460c09ad",
    "pub": "2026-12-24T17:05Z",
    "titulo": "Setenta y dos estudiantes de FP navarra ganan premios por innovar en sostenibilidad",
@@ -2439,24 +2477,6 @@
     {
      "f": "COPE",
      "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/joven-agrede-dos-policias-ciudadano-tudela-detencion-20261209_3490388.html"
-    }
-   ]
-  },
-  {
-   "id": "93b278141f20",
-   "pub": "2026-12-09T18:56Z",
-   "titulo": "Detenidos tras agredir a tres policías durante una pelea en San Juan",
-   "texto": "La Policía Municipal de Pamplona ha arrestado a dos personas tras golpear a agentes que intervinieron en una reyerta entre ellos en la madrugada del martes 8 de diciembre. Los hechos ocurrieron alrededor de las 6:30 horas en el barrio de San Juan, en las cercanías de un establecimiento de ocio.\n\nSegún informó el cuerpo policial, ambos individuos agredieron a los tres efectivos que se personaron en el lugar para mediar en su disputa. Los policías resultaron con heridas leves y recibieron asistencia médica. Las detenciones se realizaron horas después de los hechos, acusados de agredir a la autoridad.\n\nParalelamente, durante este fin de semana largo de la Inmaculada, se registró otro incidente de gravedad en la zona de Agustinos. Un hombre sufrió un paro cardiorrespiratorio dentro de un comercio y fue necesario aplicarle un desfibrilador semiautomático. Posteriormente fue trasladado al Hospital Universitario de Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/detenidos-un-hombre-y-una-mujer-por-agredir-a-tres-policias-municipales-que-mediaban-en-una-pelea-en-san-juan/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/09/detenidos-hombre-mujer-san-juan-golpear-tres-policias-mediaron-pelea-845219-16.html"
     }
    ]
   }
