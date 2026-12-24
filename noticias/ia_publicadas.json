@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "b9013bf18019",
+   "pub": "2026-12-24T14:05Z",
+   "titulo": "Un ciclista resulta herido tras caerse en la avenida Aróstegui de Pamplona",
+   "texto": "Un hombre sufrió una caída con su bicicleta en la avenida Aróstegui de Pamplona, en la zona del número 40, en la mañana de hoy jueves. El incidente se comunicó a emergencias a las 10:37 horas.\n\nLa Policía Foral acudió al lugar junto con personal sanitario. Según Pamplona Actual, el ciclista presentaba una posible fractura de cadera y fue llevado al Hospital Universitario de Navarra para ser evaluado y descartar otras lesiones internas.\n\nNo se han facilitado detalles sobre las causas que provocaron la caída.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/trasladado-un-ciclista-de-49-anos-tras-sufrir-una-caida-en-la-avenida-arostegui-de-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/trasladado-ciclista-49-anos-sufrir-caida-pamplona-847098-16.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-trasladado-ciclista-sufrir-caida-pamplona-20261224131832.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-24T14:05Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "tiempo-2026-12-24",
    "pub": "2026-12-24T13:06Z",
    "titulo": "El tiempo esta tarde y noche: cielo nublado en toda Navarra sin lluvia",
@@ -2423,32 +2449,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/napike-premia-a-la-plataforma-salvemos-el-beti-jai-por-tres-decadas-de-defensa-del-fronton-madrileno/"
-    }
-   ]
-  },
-  {
-   "id": "32646bf886c9",
-   "pub": "2026-12-09T15:20Z",
-   "titulo": "Navarra eleva su participación en Azkoyen al 17,3% con nuevas compras de acciones",
-   "texto": "El Instituto Navarro de Inversiones (INI) y la sociedad mixta Cenit Navarra han ampliado esta semana su presencia accionarial en Grupo Azkoyen, ubicado en Peralta. Según anunció el INI el miércoles, ambas entidades públicas suman ya el 17,3% del capital de la empresa navarra, en plena Oferta Pública de Adquisición (OPA) lanzada por la firma vasca Ohmnia.\n\nEl INI controla el 10,74% tras adquirir un segundo lote de acciones equivalente al 5,64% hace pocos días. Esta compra se produce menos de un mes después de que el organismo público se hiciera con un primer paquete del 5,1%. Cenit Navarra, integrada por Fundación Caja Navarra, Caja Rural de Navarra e INI, posee ahora el 6,56% tras acumular compras desde octubre: el 1,04% en esa fecha, el 4,16% el 20 de noviembre y el 1,36% en las últimas dos semanas.\n\nDesde la Administración foral defienden la inversión por razones estratégicas. Azkoyen representa para Navarra un valor fundamental por su peso en empleo, producción industrial, tecnología e innovación, además de su proyección internacional. Con esta operación, el INI busca posicionarse como accionista relevante que participe en las decisiones sobre el futuro de la compañía, manteniendo el enfoque en largo plazo que combine rentabilidad con conservación de su base productiva y tecnológica en territorio navarro.\n\nMientras tanto, la CNMV autorizó el 25 de noviembre la OPA de Ohmnia, que valora toda la empresa en 244,5 millones de euros. La oferta alcanza 10 euros por acción en efectivo. Ohmnia, en alianza con Clerbil y otros inversores, planea integrar Azkoyen antes del 31 de diciembre de 2027 mediante una fusión inversa que mantendría la cotización en bolsa. La firma vasca garantiza conservar el empleo, los centros productivos navarros y la actividad industrial de Azkoyen en sus ubicaciones actuales, mientras sitúa su holding en Bizkaia.",
-   "pueblo": "Peralta",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/navarra-vuelve-a-comprar-acciones-de-azkoyen-y-ya-posee-el-173/"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-instituto-navarro-inversiones-amplia-1074-participacion-grupo-azkoyen-20261209152736.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/09/el-sector-publico-navarro-tiene-ya-el-18-por-ciento-del-accionariado-de-azkoyen-radio-pamplona/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/el-ini-eleva-al-1074-su-participacion-en-azkoyen-con-una-nueva-compra-de-acciones/"
     }
    ]
   }
