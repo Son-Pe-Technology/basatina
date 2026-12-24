@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "4d6ca4ee06e6",
+   "pub": "2026-12-24T14:07Z",
+   "titulo": "Tres karatecas navarros en la preselección para el Europeo",
+   "texto": "El kárate navarro cosechó éxitos en la Gran Final de la Liga Nacional, disputada hace poco en Guadalajara. Dos deportistas de la región subieron al podio: una atleta del club AD San Juan logró la medalla de plata en la categoría femenina de kumite, mientras que otro competidor del Torii Done Bikendi se llevó el bronce en la misma disciplina.\n\nLa cita de Guadalajara reunió a la élite estatal: únicamente los ocho mejores de cada modalidad de kumite y los doce primeros clasificados en kata de toda España tuvieron acceso a participar. Ambos navarros demostraron el nivel del kárate local al conquistar podios en un torneo de máxima exigencia.\n\nLa noticia más destacada llega desde la Real Federación Española de Karate, que ha convocado a tres deportistas navarros para la preselección del próximo Campeonato Europeo de categorías Cadete, Júnior y Sub-21. Junto a la medallista de plata, otros dos karatecas de la región han sido llamados por la federación nacional. El viaje deportivo proseguirá en Armenia: la competición continental está fijada para el 5 al 7 de febrero de 2027 en Ereván, donde estos tres atletas tendrán la ocasión de pelear por un puesto en la delegación española.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/naroa-ayerdi-y-urko-primicia-logran-plata-y-bronce-en-la-gran-final-de-la-liga-nacional-de-karate/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-24T14:07Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "b9013bf18019",
    "pub": "2026-12-24T14:05Z",
    "titulo": "Un ciclista resulta herido tras caerse en la avenida Aróstegui de Pamplona",
@@ -2437,20 +2455,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "bb587a724c29",
-   "pub": "2026-12-09T15:20Z",
-   "titulo": "Napike premia a Salvemos el Beti Jai por tres décadas defendiendo el frontón",
-   "texto": "La Asociación Napike ha otorgado el II Premio Pilota Jokoak a la Plataforma Salvemos el Beti Jai en reconocimiento a su trabajo durante 30 años por recuperar y proteger el histórico frontón madrileño. La ceremonia de entrega tendrá lugar el lunes 14 de diciembre a las 12:00 en Civivox Condestable, en Pamplona.\n\nEl premio nació hace un año con el objetivo de distinguir a personas, grupos u organizaciones que hayan contribuido significativamente a mantener viva, difundir y promover la pelota vasca como patrimonio cultural, deportivo y social. La Plataforma ha llevado a cabo durante tres décadas una labor de defensa y conservación del Beti Jai, que fue inaugurado en 1894 y tuvo gran importancia durante la época de máximo esplendor de este deporte en Madrid.\n\nDesde Napike destacan que el trabajo de la Plataforma fortalece la identidad del patrimonio pelotero vasco y recupera su historia y tradiciones. Con este galardón, la asociación quiere animar a que continúe su tarea de reivindicación para que el frontón vuelva a ser un espacio activo, con vida cultural y deportiva.\n\nEl reconocimiento se suma al Premio Nacional de Restauración que el Beti Jai recibió el año pasado, que puso de relieve su valor arquitectónico y patrimonial. El objetivo de la Plataforma es devolver al frontón el protagonismo y la función que tuvo desde sus orígenes, cuando era uno de los principales referentes de la pelota vasca en la capital española.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/napike-premia-a-la-plataforma-salvemos-el-beti-jai-por-tres-decadas-de-defensa-del-fronton-madrileno/"
-    }
-   ]
   }
  ],
  "t": "2026-12-24T13:05Z"
