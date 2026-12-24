@@ -1,6 +1,13 @@
 {
-"t": "2026-12-24T11:50Z",
+"t": "2026-12-24T12:20Z",
 "items": [
+{
+"t": "Diego Rico lleva la camiseta de Osasuna a la NBA",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/diego-rico-lleva-camiseta-osasuna-nba-847093-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T11:47Z",
+"c": "Deportes"
+},
 {
 "t": "Cáritas apela al poder de los pequeños gestos con su campaña de Navidad 'Todo empieza en alguien'",
 "u": "https://www.cope.es/emisoras/navarra/noticias/caritas-apela-pequenos-gestos-campana-navidad-empieza-alguien-20261224_3499819.html",
@@ -247,13 +254,6 @@
 "c": "El tiempo"
 },
 {
-"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Iruña Premium, la tienda outlet del Casco Viejo de marcas de lujo",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/iruna-premium-tienda-outlet-casco-viejo-marcas-lujo-847017-16.html",
 "f": "Diario de Navarra",
@@ -275,11 +275,11 @@
 "c": "Deportes"
 },
 {
-"t": "El precio de los carburantes en todas las estaciones de Navarra: busca la gasolina más barata",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/24/precio-carburantes-todas-estaciones-navarra-busca-gasolina-barata-847000-15.html",
+"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
-"c": "Economía"
+"c": "Navarra"
 },
 {
 "t": "Una primera oleoteca del Casco Antiguo de Pamplona tendrá sabor extremeño",
@@ -357,6 +357,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "El tiempo"
+},
+{
+"t": "El precio de los carburantes en todas las estaciones de Navarra: busca la gasolina más barata",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/24/precio-carburantes-todas-estaciones-navarra-busca-gasolina-barata-847000-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T04:00Z",
+"c": "Economía"
 },
 {
 "t": "Los bonos navideños llenan también la cesta de la compra en Estella",
@@ -667,13 +674,6 @@
 "c": "Navarra"
 },
 {
-"t": "'El Pirata' Padilla regresa a Pamplona como empresario y dedica unas bonitas palabras a un céntrico hotel de la ciudad",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/pirata-padilla-regresa-pamplona-empresario-dedica-bonitas-palabras-centrico-hotel-ciudad-846869-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-22T17:20Z",
-"c": "Economía"
-},
-{
 "t": "Pili, propietaria del bar de Asturias donde la Lotería de Navidad ha dejado 16 millones de euros: \"Tengo la pena de haber enterrado hace poco a un gran amigo que hoy estaría aquí\"",
 "u": "https://www.cope.es/emisoras/asturias/noticias/pili-propietaria-bar-asturias-loteria-navidad-dejado-16-millones-euros-pena-haber-enterrado-poco-gran-amigo-hoy-estaria-20261222_3498714.html",
 "f": "COPE",
@@ -721,27 +721,6 @@
 "f": "COPE",
 "d": "2026-12-22T12:49Z",
 "c": "Sucesos"
-},
-{
-"t": "El Colegio de la Arquitectura Técnica de Navarra reconoce a ocho profesionales por sus 50 años de carrera",
-"u": "https://navarracapital.es/el-colegio-de-la-arquitectura-tecnica-de-navarra-reconoce-a-ocho-profesionales-por-sus-50-anos-de-carrera/",
-"f": "Navarra Capital",
-"d": "2026-12-22T12:15Z",
-"c": "Deportes"
-},
-{
-"t": "Volotea conectará Pamplona y Málaga con dos vuelos directos a la semana",
-"u": "https://navarracapital.es/volotea-conectara-pamplona-y-malaga-con-dos-vuelos-directos-a-la-semana/",
-"f": "Navarra Capital",
-"d": "2026-12-22T12:04Z",
-"c": "Navarra"
-},
-{
-"t": "Joxi Jáuregui, el cocinero que recupera el cerdo Pío Negro y lo lleva a la alta cocina: \"Al igual que un buen salmón o un rodaballo, la calidad del cerdo se mide por su grasa, un atributo que en el Eu",
-"u": "https://www.cope.es/emisoras/navarra/noticias/joxi-jauregui-cocinero-recupera-cerdo-pio-negro-lleva-alta-cocina-igual-buen-salmon-rodaballo-calidad-cerdo-mide-grasa-atributo-euskal-txerri-ve-potenciado-genetica-alimentacion-20261222_3498518.html",
-"f": "COPE",
-"d": "2026-12-22T11:50Z",
-"c": "Cultura"
 }
 ]
 }
