@@ -192,6 +192,7 @@ let GDD=0,GDPOS=null;
 const gdYmd=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 /* las guardias de un día: en Pamplona, Tudela y Estella son diarias; en el resto de zonas vale la del primer día de la semana */
 function gdDelDia(n){const G=(window.GUARDIAS&&GUARDIAS.g)||[],D=gdYmd(n),z={};
+  if(!G.some(r=>r[0]>=D))return [];   // 25 dic. 2026: se han acabado los días publicados: mejor nada que enseñar como de guardia las de la semana pasada
   G.forEach(r=>{if(r[0]>D)return;const dd=(new Date(D+'T12:00')-new Date(r[0]+'T12:00'))/864e5;if(dd>6)return;const k=r[4];if(!z[k]||r[0]>z[k].f)z[k]={f:r[0],L:[]};if(z[k].f===r[0])z[k].L.push(r);});
   return Object.values(z).flatMap(x=>x.L);}
 /* 22 dic. 2026 (Sonia): la misma farmacia venía dos veces (turno de día y turno de noche): una sola ficha con sus turnos juntos.
