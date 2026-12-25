@@ -1,12 +1,40 @@
 {
-"t": "2026-12-25T12:20Z",
+"t": "2026-12-25T12:50Z",
 "items": [
+{
+"t": "Los 400 repartidores llamados a la huelga en Navarra piden que no se hagan pedidos a domicilio durante esta jornada",
+"u": "https://cadenaser.com/navarra/2026/12/25/los-400-repartidores-llamados-a-la-huelga-en-navarra-piden-que-no-se-hagan-pedidos-a-domicilio-durante-esta-jornada-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-25T12:42Z",
+"c": "Navarra"
+},
+{
+"t": "Una multitud recibió a Olentzero en Estella",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/25/multitud-recibio-olentzero-estella-847134-19.html",
+"f": "Diario de Navarra",
+"d": "2026-12-25T12:31Z",
+"c": "Navarra"
+},
+{
+"t": "Papá Noel y Olentzero llegan de las alturas en Tudela",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/25/papa-noel-olentzero-llegan-alturas-tudela-847133-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-25T12:28Z",
+"c": "Navarra"
+},
 {
 "t": "De Vengadores a Gollum, Scorsese, Sean Baker o Greta Gerwig: 22 títulos de cine para 2027",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/25/vengadores-gollum-scorsese-sean-baker-greta-gerwig-22-titulos-cine-2027-847130-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-25T12:06Z",
 "c": "Cultura"
+},
+{
+"t": "Hallados restos arqueológicos de la Edad del Hierro en la cima de Murelu de Zubiri",
+"u": "https://www.europapress.es/navarra/noticia-hallados-restos-arqueologicos-edad-hierro-cima-murelu-zubiri-20261225130448.html",
+"f": "Europa Press",
+"d": "2026-12-25T12:04Z",
+"c": "Navarra"
 },
 {
 "t": "La OCU revela los roscones de Reyes de supermercado más valorados",
@@ -219,13 +247,6 @@
 "c": "Navarra"
 },
 {
-"t": "Papá Noel y Olentzero llegan de las alturas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/24/papa-noel-olentzero-llegan-alturas-847117-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T19:32Z",
-"c": "Navarra"
-},
-{
 "t": "Fotos con la llegada de Mari Domingi y Olentzero a Tudela",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/24/fotos-llegada-mari-domingi-olentzero-tudela.html",
 "f": "Diario de Navarra",
@@ -420,13 +441,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T11:47Z",
 "c": "Deportes"
-},
-{
-"t": "Ópera de Cámara de Navarra ofrece esta Navidad una versión renovada de 'Alí Babá y los cuarenta ladrones'",
-"u": "https://www.europapress.es/navarra/noticia-opera-camara-navarra-ofrece-navidad-version-renovada-ali-baba-cuarenta-ladrones-20261224123632.html",
-"f": "Europa Press",
-"d": "2026-12-24T11:36Z",
-"c": "Navarra"
 },
 {
 "t": "Cáritas apela al poder de los pequeños gestos con su campaña de Navidad 'Todo empieza en alguien'",
@@ -646,13 +660,6 @@
 "c": "Navarra"
 },
 {
-"t": "Fotos de la primera jornada del Torneo Interescolar de Osasuna",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/23/fotos-primera-jornada-torneo-interescolar-osasuna.html",
-"f": "Diario de Navarra",
-"d": "2026-12-23T14:12Z",
-"c": "Deportes"
-},
-{
 "t": "Cortes celebra una Navidad volcada con la tradición y la vista puesta en un 2027 lleno de proyectos",
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/cortes-celebra-navidad-volcada-tradicion-vista-puesta-2027-lleno-proyectos-20261223_3499291.html",
 "f": "COPE",
@@ -679,27 +686,6 @@
 "f": "COPE",
 "d": "2026-12-23T12:58Z",
 "c": "Economía"
-},
-{
-"t": "Tudela rinde un emotivo homenaje a sus 18 trabajadores jubilados por toda una vida de servicio",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/tudela-rinde-emotivo-homenaje-18-trabajadores-jubilados-toda-vida-servicio-20261223_3499266.html",
-"f": "COPE",
-"d": "2026-12-23T12:43Z",
-"c": "Economía"
-},
-{
-"t": "Policía Nacional desmantela un laboratorio de drogas sintéticas en Pamplona",
-"u": "https://cadenaser.com/navarra/2026/12/23/policia-nacional-desmantela-un-laboratorio-de-drogas-sinteticas-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-23T12:41Z",
-"c": "Sucesos"
-},
-{
-"t": "El horario en Pamplona del estacionamiento regulado finalizará en Nochebuena, Nochevieja y víspera de Reyes a las 18 horas",
-"u": "https://cadenaser.com/navarra/2026/12/23/el-horario-del-estacionamiento-regulado-finalizara-en-nochebuena-nochevieja-y-vispera-de-reyes-a-las-18-horas-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-23T12:29Z",
-"c": "Navarra"
 }
 ]
 }
