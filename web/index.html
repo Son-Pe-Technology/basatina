@@ -1674,7 +1674,11 @@ function wxRender(){const d=new Date();document.getElementById('wxClock').textCo
   let t=null,c=null;if(WX){t=WX.t;c=WX.c;}else if(FC&&FC.temp&&FC.t0){const i=Math.max(0,Math.min(FC.temp.length-1,Math.floor((d-new Date(FC.t0))/3600e3)));t=FC.temp[i];
       c=(FC.code&&FC.code[i]!=null)?FC.code[i]:((FC.snow&&FC.snow[i]>0.05)?73:(FC.rain&&FC.rain[i]>0.1)?61:null);if(c==null&&FC.code==null)c=d.getHours()>=8&&d.getHours()<19?1:0;}
   document.getElementById('wxIco').innerHTML=wxIcon(c,d.getHours());document.getElementById('wxT').textContent=t!=null?Math.round(t)+'°':'';}
-async function wxFetch(){if(!APP)return;const r=await netGet('https://api.open-meteo.com/v1/forecast?latitude=42.82&longitude=-1.64&current=temperature_2m,weather_code&timezone=Europe%2FMadrid');
+async function wxFetch(){
+  // 25 dic. 2026 (Sonia): la cabecera pedía siempre el tiempo de Pamplona y la tarjeta el del pueblo elegido (4° y 6° a la vez).
+  // Ahora los dos salen de la misma consulta: pvLoad pinta la tarjeta y la cabecera (pvToma)
+  try{if(isBna()){await pvLoad();return;}}catch(e){}
+  if(!APP)return;const r=await netGet('https://api.open-meteo.com/v1/forecast?latitude=42.82&longitude=-1.64&current=temperature_2m,weather_code&timezone=Europe%2FMadrid');
   try{const j=JSON.parse(r.body);WX={t:j.current.temperature_2m,c:j.current.weather_code};}catch(e){}wxRender();}
 setInterval(wxRender,15000);setTimeout(wxRender,50);if(APP){setTimeout(wxFetch,800);setInterval(wxFetch,15*60e3);}
 
@@ -5020,12 +5024,16 @@ function pvBuild(){const S=document.getElementById('t-mtiempo');if(!S||document.
     <div class="pvChips"></div></div></div>`);   /* 9 dic. 2026 (Pedro): sin «Ver previsión ›»: el botón va debajo del mapa */
   document.getElementById('pvBox').onclick=()=>showTab('tiempo');}
 async function pvLoad(){const T=TOWNS[TOWN]||TOWNS[0];const lb=document.querySelector('#pvBox .pvLoc span');if(lb)lb.textContent=T[0]+' · ahora';const bx=document.getElementById('pvBox');if(bx)bx.setAttribute('aria-label','El tiempo ahora en '+T[0]+'. Toca para ver la previsión');
-  const j=await getJSON(`${OM}?latitude=${T[1]}&longitude=${T[2]}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,relative_humidity_2m,cloud_cover&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&forecast_days=1${TZ}`);
-  if(!j||!j.current){setTimeout(()=>{if(!PVD)pvLoad();},30e3);return;}const c=j.current,dl=j.daily||{};
-  PVD={t:c.temperature_2m,st:c.apparent_temperature,c:c.weather_code,w:c.wind_speed_10m,wd:c.wind_direction_10m,h:c.relative_humidity_2m,cc:c.cloud_cover,
-    tx:dl.temperature_2m_max&&dl.temperature_2m_max[0],tn:dl.temperature_2m_min&&dl.temperature_2m_min[0],
-    sr:dl.sunrise?new Date(dl.sunrise[0]).getTime():null,ss:dl.sunset?new Date(dl.sunset[0]).getTime():null};
-  pvPaint();}
+  const j=await getJSON(`${OM}?latitude=${T[1]}&longitude=${T[2]}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,relative_humidity_2m,cloud_cover&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max&forecast_days=1${TZ}`);
+  if((TOWNS[TOWN]||TOWNS[0])!==T)return;   // se cambió de pueblo mientras llegaba
+  if(!j||!j.current){setTimeout(()=>{if(!PVD)pvLoad();},30e3);return;}
+  try{if(TW&&TW.town===T[0]&&TW.j&&TW.j.current)Object.assign(TW.j.current,j.current);}catch(e){}   // «El tiempo» ya abierto: lo mismo que la tarjeta
+  pvToma(j,T);}
+// 25 dic. 2026: un solo «ahora» para la tarjeta del Inicio, la cabecera y la pantalla El tiempo (la llama también tiempo-detalle.js)
+function pvToma(j,T){const c=j.current,dl=j.daily||{},i=Math.max(0,(dl.time||[]).indexOf(ymd(new Date()))),dd=k=>dl[k]?dl[k][i]:null,ms=x=>x?new Date(x).getTime():null;
+  PVD={n:T[0],t:c.temperature_2m,st:c.apparent_temperature,c:c.weather_code,w:c.wind_speed_10m,wd:c.wind_direction_10m,h:c.relative_humidity_2m,cc:c.cloud_cover,
+    tx:dd('temperature_2m_max'),tn:dd('temperature_2m_min'),pr:dd('precipitation_probability_max'),sr:ms(dd('sunrise')),ss:ms(dd('sunset'))};
+  WX={t:PVD.t,c:PVD.c};wxRender();pvPaint();}
 function pvDemo(code,hora){if(code==null){PVF=null;}else{PVF={c:code,h:hora==null?new Date().getHours():hora};}pvPaint();}
 function pvPaint(){const B=document.getElementById('pvBox');if(!B)return;const D=PVD||{t:null,c:1,w:5,cc:20};
   let now=new Date();if(PVF){now=new Date();now.setHours(PVF.h,PVF.h%1?30:0,0,0);}
@@ -5055,7 +5063,7 @@ function pvPaint(){const B=document.getElementById('pvBox');if(!B)return;const D
   B.querySelector('.pvD').textContent=wDesc(code)+(PVF?' (prueba)':'');
   B.querySelector('.pvM').textContent=D.tx!=null&&!PVF?`Máx ${Math.round(D.tx)}° · Mín ${Math.round(D.tn)}°`+(D.st!=null&&Math.abs(D.st-D.t)>=2?` · Sensación ${Math.round(D.st)}°`:''):'';
   const hm=x=>new Date(x).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
-  B.querySelector('.pvChips').innerHTML=PVF?'':[D.sr?(dia?`🌇 ${hm(ss)}`:`🌅 ${hm(sr+(now>ss?864e5:0))}`):'',D.w!=null?`💨 ${Math.round(D.w)} km/h`:'',D.h!=null?`💧 ${Math.round(D.h)} %`:''].filter(Boolean).map(x=>`<span>${x}</span>`).join('');
+  B.querySelector('.pvChips').innerHTML=PVF?'':[D.sr?(dia?`🌇 ${hm(ss)}`:`🌅 ${hm(sr+(now>ss?864e5:0))}`):'',D.w!=null?`💨 ${Math.round(D.w)} km/h`:'',D.pr!=null?`☔ ${Math.round(D.pr)} %`:'',D.h!=null?`💧 ${Math.round(D.h)} %`:''].filter(Boolean).map(x=>`<span>${x}</span>`).join('');
   B.style.color=k==='niebla'&&ph!=='noche'?'#1D2B33':'#fff';
   PVfx={k,ph,wind:D.w||0,dia};pvFxInit();}
 // partículas: lluvia, nieve, estrellas, pájaros y rayos
@@ -5186,7 +5194,7 @@ function pvsTick(t){PVSraf=0;const S=PVS,el=document.getElementById('pvSec');if(
   PVSfr++;if(PVSfr%2===0&&!PVLOW){PVSraf=requestAnimationFrame(pvsTick);return;}   // ~30 imágenes por segundo: suficiente y gasta menos batería
   const cv=el.querySelector('canvas'),x=cv.getContext('2d'),W=el.clientWidth,H=el.clientHeight;try{pvsDraw(S,x,W,H,t/1000);}catch(e){console.log(e);}
   if(!PVLOW)PVSraf=requestAnimationFrame(pvsTick);}
-function pvsChip(k,esc){const c=[];if(esc==='cielo'&&PVD&&PVD.t!=null)c.push(`${wxIcon(PVD.c,new Date().getHours())} ${Math.round(PVD.t)}° Pamplona`);
+function pvsChip(k,esc){const c=[];if(esc==='cielo'&&PVD&&PVD.t!=null)c.push(`${wxIcon(PVD.c,new Date().getHours())} ${Math.round(PVD.t)}° ${PVD.n||'Pamplona'}`);
   if(esc==='agua'){try{const r=typeof cauRefQ==='function'&&CAU?cauRefQ():null;if(r)c.push(`🌊 Arga ${fmtN(r.v,1)} m³/s`);}catch(e){}}
   if(esc==='energia'&&PVD&&PVD.w!=null)c.push(`💨 ${Math.round(PVD.w)} km/h`);
   if(esc==='carretera'||esc==='pueblo'||esc==='bosque'){const L=pvsNow();c.push({dia:'☀️ De día',alba:'🌅 Amanece',ocaso:'🌇 Atardece',noche:'🌙 De noche'}[L.ph]);}
@@ -5302,7 +5310,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=5781b12d"></script>
 <script src="vista3d.js?v=6218ec5d"></script>
-<script src="tiempo-detalle.js?v=c82ba79f"></script>
+<script src="tiempo-detalle.js?v=a8625ca9"></script>
 <script src="tiempo-mapa.js?v=21deb063"></script>
 <script src="relieve-inicio.js?v=b3fadec7"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>

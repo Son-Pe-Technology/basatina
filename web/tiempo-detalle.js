@@ -134,7 +134,9 @@ tiempoFetch=async function(){const t=TOWNS[TOWN]||TOWNS[0],now=$('tNow');if(!TW)
   const ua=`${OM}?latitude=${t[1]}&longitude=${t[2]}&hourly=${AR_V.join(',')}&models=${AR_M.join(',')}&forecast_hours=48${TZ}`;
   const [j,ja]=await Promise.all([getJSON(u),getJSON(ua,0)]);if(!j||!j.current){now.innerHTML='<div class="note">❌ No se pudo cargar el tiempo ahora. Prueba en un rato.</div>';return;}
   const ar=arome(j,ja);
-  TW={j,town:t[0],la:t[1],ar};tiempoRender();extraRender();};
+  TW={j,town:t[0],la:t[1],ar};tiempoRender();
+  try{if(TOWNS[TOWN]===t&&isBna())pvToma(j,t);}catch(e){}   // la tarjeta del Inicio y la cabecera, con el mismo dato
+  extraRender();};
 
 /* ---------- 4 · lo que se pinta ---------- */
 function tarjetas(){let a=$('tdAhora'),h=$('tdHoras');const sec=$('t-tiempo');if(!sec)return;
