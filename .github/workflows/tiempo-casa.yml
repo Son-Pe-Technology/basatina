@@ -9,6 +9,13 @@ name: El tiempo de los pueblos y en 3D (Open-Meteo)
 on:
   schedule:
     - cron: '9,39 * * * *'
+  # 25 dic. 2026: GitHub se salta casi todas las pasadas de arriba (salían 4 al día en vez de 48 y el archivo caducaba).
+  # Sale también detrás del robot del radar, que el despertador del HP lanza puntual cada 30 minutos.
+  # Si se cambia el «name» de radar.yml, hay que cambiarlo aquí.
+  workflow_run:
+    workflows: ['Radar Rainbow (caché central)']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths: ['raspberry/pueblos/tiempo_pueblos.py', 'raspberry/tiempo3d/tiempo3d.py', '.github/workflows/tiempo-casa.yml']
