@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "478c1b1002cd",
+   "pub": "2026-12-25T11:02Z",
+   "titulo": "Un ganadero de 24 años perpetúa la tradición quesera de su familia en Lizarraga",
+   "texto": "Oier Berastegi lleva dos años trabajando como ganadero joven en Lizarraga, donde gestiona un rebaño de más de 600 ovejas. Con la leche que producen anualmente —unos 53.000 litros—, su padre elabora queso en Etxe Txuri, la quesería familiar que abrió en 1990. El negocio no distribuye en tiendas ni supermercados: los clientes acuden directamente a las instalaciones del pueblo para adquirir el producto.\n\nLa historia del queso en la familia Berastegi comenzó décadas atrás, cuando el abuelo de Oier lo elaboraba en casa para consumo propio. Su hijo Miguel decidió dar un paso más y convertir aquella costumbre doméstica en un proyecto comercial, manteniendo la misma receta y filosofía. Desde entonces, la tradición ha pasado de generación en generación sin abandonar sus orígenes.\n\nOier creció entre animales: su abuelo y su padre también fueron ganaderos, así que desde pequeño supo que seguiría sus pasos. Describe su trabajo como exigente pero gratificante. «Es una profesión muy sacrificada», comenta. «Hay que estar pendiente de los animales cada día, sin festivos ni vacaciones, independientemente del tiempo». Sus jornadas incluyen alimentación del rebaño, vigilancia del estado sanitario, asistencia en los partos y cuidados generales.\n\nMás allá de mantener el negocio actual, Oier contempla un futuro donde asumir también la elaboración del queso. Cuando su padre decida retirarse, se plantea reducir el número de ovejas y tomar las riendas de la quesería, permitiendo compatibilizar ambas tareas. De momento, prefiere continuar aprendiendo en esta etapa, acompañado por su perro Chispas y los balidos del rebaño como banda sonora diaria.\n\nEn el sector ganadero navarro hay otros ejemplos similares. Leire Etxeberria y Jon Ruiz, vecinos y amigos de Oier, también abandonaron sus profesiones anteriores por la ganadería. Según ellos, el apoyo mutuo entre ganaderos es fundamental para mantener la ilusión y seguir adelante en un contexto donde el futuro del sector no siempre ofrece perspectivas optimistas.",
+   "pueblo": "Lizarraga",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-joven-ganadero-que-mantiene-vivo-el-legado-quesero-de-su-familia-en-lizarraga/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T11:02Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "b2da3581417a",
    "pub": "2026-12-25T11:00Z",
    "titulo": "El Pirineo acumula 69 litros de lluvia; los embalses ganan 21 hectómetros cúbicos",
@@ -2483,25 +2501,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-decide-este-domingo-las-fechas-de-sus-fiestas-en-una-votacion-popular-con-tres-opciones/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "07d4279436d9",
-   "pub": "2026-12-09T21:05Z",
-   "titulo": "Un herido en Corella tras un choque múltiple provocado por jabalíes",
-   "texto": "Un accidente de tráfico ocurrido el miércoles por la tarde en la NA-161 ha dejado a una persona herida. El siniestro sucedió a las 19:17 horas en las proximidades de Corella, en el punto kilométrico 7,5, cuando una piara de jabalíes cruzaba la carretera. Un vehículo atropelló a uno de los animales, lo que desencadenó una serie de colisiones entre tres turismos.\n\nEn total viajaban doce personas distribuidas en los tres coches implicados. Solo una de ellas precisó atención hospitalaria, siendo trasladada al Hospital Reina Sofía de Tudela en ambulancia con soporte vital avanzado. La persona presentaba lesiones en la espalda, aunque según los informes su pronóstico se mantenía en situación de incertidumbre.\n\nLa respuesta de los servicios de emergencia fue inmediata. Acudieron al lugar los Bomberos de Tudela, equipos médicos de Corella, tres ambulancias de asistencia básica, la ambulancia de soporte avanzado y la Guardia Civil. El despliegue permitió atender a los accidentados y controlar la situación en la vía.\n\nEste tipo de incidentes por invasión de fauna en carreteras es recurrente en la zona. La presencia de jabalíes en la NA-161 representa un riesgo importante para la seguridad vial, especialmente en horas de baja visibilidad o tránsito intenso.",
-   "pueblo": "Corella",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-herido-tras-una-colision-en-cadena-con-tres-vehiculos-implicados-tras-el-atropello-de-un-jabali-en-corella/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/09/herido-chocar-tres-vehiculos-irrupcion-piara-jabalies-carretera-corella-845307-22.html"
     }
    ],
    "auto": true
