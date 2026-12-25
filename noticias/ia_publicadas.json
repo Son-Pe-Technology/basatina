@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "e46a5c5f2ad7",
+   "pub": "2026-12-25T15:25Z",
+   "titulo": "Una bailarina venezolana lleva la terapia de danza a 320 mujeres en Pamplona",
+   "texto": "Desde marzo de 2026, Erika Piñeiro imparte clases de bailoterapia en Pamplona, una actividad que mezcla movimiento al ritmo de salsa, merengue, bachata, samba y otros géneros con ejercicio aeróbico. Lo que comenzó como una sesión gratuita se ha convertido en una comunidad de más de 320 participantes que se reúnen para ejercitarse, divertirse y crear vínculos entre ellas.\n\nPiñeiro llegó a Navarra en 2020 procedente de Venezuela, donde dirigía su propia academia de danza. Tras trabajar en hostelería durante la pandemia, sintió la necesidad de retomar su pasión por el baile. Sus amigas la animaron a ofrecer clases, y en marzo organizó la primera sesión gratuita de bailoterapia. Desde entonces, el proyecto ha crecido por recomendación de boca a boca.\n\nUna de las características principales es que las clases se imparten en una sala con zona infantil, permitiendo que las madres puedan ejercitarse mientras sus hijos están atendidos. En noviembre se celebró el evento «Morning Glow», que incluyó nutrición y bailoterapia, y el pasado domingo tuvo lugar «Energy Fest», donde participaron unas 70 mujeres con fitboot, defensa personal y danza. Piñeiro mantiene clara su posición: las clases son un espacio pensado específicamente para mujeres.\n\nLa iniciativa ha generado repercusión en redes sociales: Piñeiro acumula más de 5.000 seguidores en Instagram y sus vídeos en TikTok superan las 31.800 visualizaciones. Según afirma, no buscaba popularidad, sino mostrar el trabajo del grupo, porque para ella lo más impactante es la energía y la fuerza natural.\n\nLas participantes reportan beneficios más allá del ejercicio físico: pérdida de peso, aumento de confianza personal y mejora del bienestar emocional. Piñeiro se está preparando en disciplinas adicionales como jumping, aeróbic y fitbox danza para enriquecer su oferta de actividades.\n\nA partir de 2027, las clases tendrán sede fija en Es-Cool de Mendillorri, con horarios los lunes, miércoles y jueves. No se requiere experiencia previa ni haber asistido a sesiones anteriores.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-venezolana-que-ha-convertido-el-baile-en-una-terapia-para-mas-de-320-mujeres-en-pamplona/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T15:25Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "tiempo-2026-12-25",
    "pub": "2026-12-25T13:05Z",
    "titulo": "El tiempo esta tarde y noche: cielo nublado en Navarra sin lluvia",
@@ -2487,24 +2505,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "39b6958dac03",
-   "pub": "2026-12-10T14:15Z",
-   "titulo": "Condenado a 3 años por intentar meter cocaína y hachís en la cárcel de Pamplona",
-   "texto": "Un hombre ha sido condenado a tres años de prisión y 850 euros de multa por tratar de introducir drogas en el centro penitenciario de Pamplona el pasado 5 de febrero. La Sección Primera de la Audiencia de Navarra dictó la sentencia tras un acuerdo entre la Fiscalía y la defensa, considerándolo autor de un delito vinculado a la comercialización de sustancias ilícitas. El tribunal reconoció la atenuante de drogadicción en su caso.\n\nLos hechos sucedieron alrededor de las 11.00 horas, durante el horario autorizado de visitas íntimas. Cuando llegó al recinto, se encontró con un control de seguridad que la Guardia Civil había montado de forma aleatoria, con perro detector incluido. Al verlo, solicitó al personal que lo dejara salir. Una vez en el exterior, dejó caer en unas zarzas un paquete rojo que contenía un preservativo con dos tipos de drogas: tres bellotas de resina de cannabis (38,18 gramos, con pureza del 28,4%) y cocaína (11,19 gramos, pureza del 58%). Las autoridades valoraron el hachís en 259,14 euros y la cocaína en 844,41.\n\nEl tribunal estimó acreditado que el condenado pretendía distribuir esas sustancias entre otros internos y que en ese momento su estado psicofísico estaba ligeramente comprometido por el consumo de estupefacientes. La Audiencia ha decidido suspender la pena de cárcel siempre que no cometa nuevos delitos en los próximos cuatro años, pague la multa a plazos y mantenga el programa de desintoxicación que actualmente sigue hasta completarlo o recibir el alta médica.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/condenado-a-tres-anos-por-intentar-introducir-cocaina-y-hachis-en-la-prision-de-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/10/audiencia-navarra-condena-3-anos-prision-varon-intento-introducir-drogas-carcel-pamplona-845375-15.html"
-    }
-   ]
   }
  ],
  "t": "2026-12-25T12:04Z"
