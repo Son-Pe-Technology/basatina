@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-25",
+   "pub": "2026-12-25T04:40Z",
+   "titulo": "El tiempo hoy en Navarra: cielo nublado y temperaturas suaves sin lluvia",
+   "texto": "Este viernes de Navidad en Navarra se espera un día nublado en la mayor parte del territorio, con ausencia total de precipitaciones. Las temperaturas serán suaves para la época, con mínimas que rondarán los 2 a 5 grados en la mayoría de comarcas, aunque en Mélida podrían descender hasta los 0 grados. Las máximas se prevén entre 13 y 16 grados en general.\n\nEl norte de Navarra, incluidos Pirineo, Baztan y Bidasoa, Sakana y Aralar, así como las zonas de Ultzama, Esteribar y Auritz, tendrá cielo nublado con máximas de 14 a 15 grados. En el Pirineo de Roncal y Salazar se esperan rachas de viento de hasta 58 kilómetros por hora.\n\nDesde Pamplona y Cuenca hacia el sur, el cielo permanecerá nublado en el Prepirineo, Tierra Estella y Zona Media, donde las máximas alcanzarán 14 a 16 grados. La Ribera Alta y los alrededores de Tafalla y Olite también verán cielo nublado con máximas de 16 grados.\n\nLa Ribera, con Tudela y las Bardenas, disfrutará de un cielo casi despejado con máximas de 13 grados y mínimas de 2 grados. En Milagro se prevé la temperatura más cálida de Navarra, con máximas de 18 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Gaur Nafarroan: zerua hodeitsu eta tenperatura epelak, euririk gabe",
+    "texto": "Gabonetako ostiral honetan egun hodeitsua espero da Nafarroako lurralde gehienean, eta ez da euririk egingo batere. Tenperaturak epelak izango dira urte sasoirako: minimoak 2 eta 5 gradu inguruan ibiliko dira eskualde gehienetan, nahiz eta Mélidan 0 graduraino jaitsi daitezkeen. Maximoak, oro har, 13 eta 16 gradu artean egongo dira.\n\nNafarroako iparraldean, Pirinioetan, Baztanen eta Bidasoan, Sakanan eta Aralarren, baita Ultzama, Esteribar eta Auritz aldeetan ere, zerua hodeitsu egongo da, eta maximoak 14 eta 15 gradu artekoak izango dira. Erronkari eta Zaraitzuko Pirinioetan, orduko 58 kilometrora arteko haize-boladak espero dira.\n\nIruñetik eta Iruñerritik hegoaldera, zerua hodeitsu egongo da Pirinioaurrean, Lizarraldean eta Erdialdean, eta maximoak 14 eta 16 gradu artean iritsiko dira. Erribera Garaian eta Tafalla eta Erriberri inguruan ere zerua hodeitsu egongo da, 16 graduko maximoekin.\n\nErriberan, Tutera eta Bardeekin, zerua ia garbi egongo da, 13 graduko maximoekin eta 2 graduko minimoekin. Milagron izango da Nafarroako tenperaturarik beroena, 18 graduko maximoekin.\n\nOpen-Meteoren iragarpena eta AEMETen abisuak, BasatiNAk bilduta.",
+    "h": "4f1f2c30cb"
+   }
+  },
+  {
    "id": "b99800e1d22d",
    "pub": "2026-12-24T21:34Z",
    "titulo": "Olentzero recorre tres pueblos navarros en la Nochebuena de 2026",
@@ -121,31 +145,6 @@
    "rev": {
     "t": "2026-12-24T14:05Z",
     "q": "Sonia"
-   }
-  },
-  {
-   "id": "tiempo-2026-12-24",
-   "pub": "2026-12-24T13:06Z",
-   "titulo": "El tiempo esta tarde y noche: cielo nublado en toda Navarra sin lluvia",
-   "texto": "Esta tarde se espera cielo nublado en toda Navarra sin precipitaciones. Las temperaturas máximas rondarán entre los 12 y 14 grados según la comarca. Orbaizetako Ola alcanzará los 17 grados esta tarde, mientras que el Prepirineo será la zona más fresca con máximas de 12 grados. En el resto de comarcas se prevén máximas de 13 a 14 grados.\n\nDurante la noche el cielo seguirá nublado sin lluvia en ninguna zona. Las temperaturas mínimas descenderán de forma notable. Contiendas registrará la mínima más baja de Navarra con 1 grado esta noche. En el Pirineo, la Zona Media y la Ribera Alta se prevén mínimas de 2 grados, mientras que en el Prepirineo bajarán a 3 grados. Sakana y Aralar, Ultzama, Esteribar y Auritz, Pamplona y Cuenca, y Tierra Estella registrarán mínimas de 4 grados. Baztan y Bidasoa será la zona más templada con mínima de 6 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "clave": "tiempo-2026-12-24-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: hodeiak Nafarroa osoan, euririk gabe",
-    "texto": "Arratsalde honetan hodeitsu egongo da Nafarroa osoan, eta ez da euririk egingo. Goiko tenperaturak 12 eta 14 gradu artekoak izango dira, eskualdearen arabera. Orbaizetako Olak 17 gradu izango ditu arratsalde honetan, eta Pirinioaurrea izango da eremurik freskoena, 12 graduko goiko tenperaturarekin. Gainerako eskualdeetan 13 eta 14 gradu arteko goiko tenperaturak iragarri dituzte.\n\nGauean ere hodeitsu jarraituko du zeruak, eta ez da euririk egingo inon. Beheko tenperaturak nabarmen jaitsiko dira. Contiendasek izango du Nafarroako minimorik baxuena gauean, 1 gradu. Pirinioetan, Erdialdean eta Erribera Garaian 2 graduko minimoak iragarri dituzte, eta Pirinioaurrean 3 graduraino jaitsiko da. Sakana eta Aralarren, Ultzaman, Esteribar eta Auritzen, Iruñerrian eta Lizarrerrian 4 graduko minimoak izango dira. Baztan eta Bidasoa izango da eremurik epelena, 6 graduko minimoarekin.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "89308e96ae"
    }
   },
   {
