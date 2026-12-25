@@ -1,5 +1,5 @@
 {
-"t": "2026-12-25T16:20Z",
+"t": "2026-12-25T16:39Z",
 "items": [
 {
 "t": "Investigadores de Tecnun-Universidad de Navarra crean un modelo de IA que predice el impacto económico de inundaciones",
@@ -597,13 +597,6 @@
 "c": "Deportes"
 },
 {
-"t": "Se alquila un local completamente reformado en una de las zonas comerciales más transitadas de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/24/venta-local-completamente-reformado-zonas-comerciales-transitadas-pamplona-846976-101.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Dubasin despierta interés de clubes que aspiran al ascenso",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/24/dubasin-despierta-interes-clubes-aspiran-ascenso-847033-32.html",
 "f": "Diario de Navarra",
@@ -676,6 +669,13 @@
 {
 "t": "Una primera oleoteca del Casco Antiguo de Pamplona tendrá sabor extremeño",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/primera-oleoteca-casco-antiguo-pamplona-tendra-sabor-extremeno-847001-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-24T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Se alquila un local completamente reformado en una de las zonas comerciales más transitadas de Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-inmo/2026/12/24/venta-local-completamente-reformado-zonas-comerciales-transitadas-pamplona-846976-101.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "Navarra"
