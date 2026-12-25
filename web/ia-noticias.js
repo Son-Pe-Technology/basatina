@@ -103,6 +103,10 @@ const iaDatos=x=>/^(tiempo|empleo)-/.test(x.id||'')||!!x.clave;   // hecha con d
 function iaFirma(x){const F=[...new Set((x.fuentes||[]).map(g=>g.f))],lista=F.length>1?F.slice(0,-1).join(', ')+' y '+F[F.length-1]:F[0]||'';
   return 'Redacción BasatiNA'+(iaSola(x)?', hecha con IA'+(iaDatos(x)?(lista?', con datos de '+lista:''):', contrastada con varios medios'):x.titulo_es?' · traducida al euskera con IA':'');}
 window.iaSola=iaSola;
+/* 25 dic. 2026 (Pedro): el logo de BasatiNA, solo en las noticias que publica el equipo (a mano o con «Revisada») o que
+   retoca con «Corregir». Las que salen solas y nadie ha tocado, sin logo. La firma con IA no cambia: va por iaSola. */
+const iaNuestra=x=>!!x&&!x.med&&(!iaSola(x)||!!x.corregida);
+window.iaNuestra=iaNuestra;
 function sitio(){const sec=$('t-noticias'),nc=$('nwC');if(!sec||!nc)return null;const ref=nc.closest('.card')||sec.querySelector('.card');
   if(!$('iaPub')){ref.insertAdjacentHTML('beforebegin','<div class="card" id="iaPub" style="display:none"></div><div class="card tech" id="iaAdm"><b>🤖 Borradores de la IA</b><div class="note">Cargando…</div></div>');}
   return true;}
@@ -126,7 +130,7 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
   const c=iaCol(x.cat),f=iaFoto(x),k=f&&window.tfCred?tfCred(f):null;
   const fu=(x.fuentes||[]).filter((g,i,a)=>a.findIndex(y=>y.f===g.f)===i);
   const L=document.createElement('div');L.id='iaLec';L.style.cssText=`--c1:${c[0]};--c2:${c[1]}`;
-  L.innerHTML=`<div class="lcBar"><button aria-label="Volver">‹</button><span>Noticias de BasatiNA</span><img class="lcLogo" src="logo.png" alt="BasatiNA" onerror="this.style.display='none'"></div>
+  L.innerHTML=`<div class="lcBar"><button aria-label="Volver">‹</button><span>Noticias de BasatiNA</span>${iaNuestra(x)?`<img class="lcLogo" src="logo.png" alt="BasatiNA" onerror="this.style.display='none'">`:''}</div>
    <div class="lcFoto"${f?` style="background-image:url('${X(f)}')"`:''}>${k?`<small>${X(k.txt)}</small>`:''}</div>
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>

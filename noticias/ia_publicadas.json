@@ -1,6 +1,69 @@
 {
  "items": [
   {
+   "id": "478c1b1002cd",
+   "pub": "2026-12-25T11:02Z",
+   "titulo": "Un ganadero de 24 años perpetúa la tradición quesera de su familia en Lizarraga",
+   "texto": "Oier Berastegi lleva dos años trabajando como ganadero joven en Lizarraga, donde gestiona un rebaño de más de 600 ovejas. Con la leche que producen anualmente —unos 53.000 litros—, su padre elabora queso en Etxe Txuri, la quesería familiar que abrió en 1990. El negocio no distribuye en tiendas ni supermercados: los clientes acuden directamente a las instalaciones del pueblo para adquirir el producto.\n\nLa historia del queso en la familia Berastegi comenzó décadas atrás, cuando el abuelo de Oier lo elaboraba en casa para consumo propio. Su hijo Miguel decidió dar un paso más y convertir aquella costumbre doméstica en un proyecto comercial, manteniendo la misma receta y filosofía. Desde entonces, la tradición ha pasado de generación en generación sin abandonar sus orígenes.\n\nOier creció entre animales: su abuelo y su padre también fueron ganaderos, así que desde pequeño supo que seguiría sus pasos. Describe su trabajo como exigente pero gratificante. «Es una profesión muy sacrificada», comenta. «Hay que estar pendiente de los animales cada día, sin festivos ni vacaciones, independientemente del tiempo». Sus jornadas incluyen alimentación del rebaño, vigilancia del estado sanitario, asistencia en los partos y cuidados generales.\n\nMás allá de mantener el negocio actual, Oier contempla un futuro donde asumir también la elaboración del queso. Cuando su padre decida retirarse, se plantea reducir el número de ovejas y tomar las riendas de la quesería, permitiendo compatibilizar ambas tareas. De momento, prefiere continuar aprendiendo en esta etapa, acompañado por su perro Chispas y los balidos del rebaño como banda sonora diaria.\n\nEn el sector ganadero navarro hay otros ejemplos similares. Leire Etxeberria y Jon Ruiz, vecinos y amigos de Oier, también abandonaron sus profesiones anteriores por la ganadería. Según ellos, el apoyo mutuo entre ganaderos es fundamental para mantener la ilusión y seguir adelante en un contexto donde el futuro del sector no siempre ofrece perspectivas optimistas.",
+   "pueblo": "Lizarraga",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/el-joven-ganadero-que-mantiene-vivo-el-legado-quesero-de-su-familia-en-lizarraga/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T11:02Z",
+    "q": "Sonia"
+   }
+  },
+  {
+   "id": "b2da3581417a",
+   "pub": "2026-12-25T11:00Z",
+   "titulo": "El Pirineo acumula 69 litros de lluvia; los embalses ganan 21 hectómetros cúbicos",
+   "texto": "Entre el miércoles 23 y el jueves 24 de diciembre, Navarra ha recibido lluvia desigual según la comarca, con el Pirineo como principal receptor de agua. Los embalses aprovechan la aportación y suben en conjunto un 5,6 %, mientras que el Ebro tuvo su pico de caudal el jueves por la mañana y ahora baja.\n\nLluvia. La comarca del Pirineo (Roncal y Salazar) encabeza las mediciones con Abodi en 69 litros por metro cuadrado, seguida por Erremendia con 35 litros por metro cuadrado y Belagua con 11 litros por metro cuadrado. Sakana y Aralar registraron 43 litros por metro cuadrado en Aralar. El Prepirineo recibió menos, con Arangoiti en 24 litros por metro cuadrado. Baztan y Bidasoa tuvieron precipitaciones modestas, entre 10 y 12 litros por metro cuadrado. En cambio, Pamplona apenas superó 1 litro por metro cuadrado y la Ribera no registró lluvia: Tudela, Bardenas y la Ribera Alta permanecieron sin precipitación.\n\nViento. Las rachas más fuertes se midieron el miércoles 23 de diciembre. Belagua alcanzó 86 km/h, Arangoiti 76 km/h y Bardenas (Loma Negra) 65 km/h.\n\nTemperaturas y nieve. La máxima se registró en Estella el jueves 24 con 16,4 grados. La mínima cayó a -4,4 grados en Erremendia, también el jueves 24.\n\nPantanos. Los embalses navarros ganaron en conjunto 21,1 hectómetros cúbicos (5,6 %) desde el miércoles 23 a las 07:00. Yesa subió 8,2 hm³ (5,0 %) y se sitúa en 38,1 % de llenado. Itoiz ganó 7,5 hm³ (4,6 %) y alcanza 40,4 %. Alloz tuvo el mayor crecimiento porcentual: 12,2 %, sumando 2,9 hm³ y llegando a 41,0 %. Eugui ganó 1,5 hm³ (9,5 %) y está en 77,3 %. Irabia subió 0,8 hm³ (6,8 %) y va al 80,8 %. Urdalur creció 0,2 hm³ (5,5 %) y llega a 74,2 %. Mairaga apenas varió: 0,0 hm³ (1,3 %) y se mantiene en 76,7 %. El total de los siete embalses pasó de 379,1 a 400,2 hm³.\n\nRíos. Desde el miércoles 23 a las 07:00, el Ebro en Mendavia subió 0,53 metros y su caudal creció un 64 %, alcanzando un máximo de 2,63 metros el jueves 24 a las 02:00 con 415,0 metros cúbicos por segundo. Ahora ya está bajando y se sitúa en 1,85 metros. El Arga en Burlada no registró cambio (0,0 metros de subida) desde el miércoles y permanece estable en 0,71 metros con un caudal sin variación.\n\nDatos: Meteo Navarra (Gobierno de Navarra), SAIH Ebro (Confederación Hidrográfica del Ebro), Gobierno de Navarra (ríos del norte).",
+   "pueblo": "Navarra",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Meteo Navarra (Gobierno de Navarra)",
+     "u": "https://meteo.navarra.es"
+    },
+    {
+     "f": "SAIH Ebro (Confederación Hidrográfica del Ebro)",
+     "u": "https://www.saihebro.com"
+    },
+    {
+     "f": "Gobierno de Navarra (ríos del norte)",
+     "u": "https://basatina.es"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T11:00Z",
+    "q": "Sonia"
+   },
+   "clave": "agua-2026-12-25",
+   "cifras": [
+    [
+     "69 litros",
+     "por metro cuadrado, en Abodi"
+    ],
+    [
+     "+21,1 hm³",
+     "de agua en los pantanos"
+    ],
+    [
+     "86 km/h",
+     "la racha más fuerte, en Belagua"
+    ],
+    [
+     "−4,4 °C",
+     "la mínima, en Erremendia"
+    ]
+   ]
+  },
+  {
    "id": "tiempo-2026-12-25",
    "pub": "2026-12-25T04:40Z",
    "titulo": "El tiempo hoy en Navarra: cielo nublado y temperaturas suaves sin lluvia",
@@ -2441,43 +2504,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "07d4279436d9",
-   "pub": "2026-12-09T21:05Z",
-   "titulo": "Un herido en Corella tras un choque múltiple provocado por jabalíes",
-   "texto": "Un accidente de tráfico ocurrido el miércoles por la tarde en la NA-161 ha dejado a una persona herida. El siniestro sucedió a las 19:17 horas en las proximidades de Corella, en el punto kilométrico 7,5, cuando una piara de jabalíes cruzaba la carretera. Un vehículo atropelló a uno de los animales, lo que desencadenó una serie de colisiones entre tres turismos.\n\nEn total viajaban doce personas distribuidas en los tres coches implicados. Solo una de ellas precisó atención hospitalaria, siendo trasladada al Hospital Reina Sofía de Tudela en ambulancia con soporte vital avanzado. La persona presentaba lesiones en la espalda, aunque según los informes su pronóstico se mantenía en situación de incertidumbre.\n\nLa respuesta de los servicios de emergencia fue inmediata. Acudieron al lugar los Bomberos de Tudela, equipos médicos de Corella, tres ambulancias de asistencia básica, la ambulancia de soporte avanzado y la Guardia Civil. El despliegue permitió atender a los accidentados y controlar la situación en la vía.\n\nEste tipo de incidentes por invasión de fauna en carreteras es recurrente en la zona. La presencia de jabalíes en la NA-161 representa un riesgo importante para la seguridad vial, especialmente en horas de baja visibilidad o tránsito intenso.",
-   "pueblo": "Corella",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-herido-tras-una-colision-en-cadena-con-tres-vehiculos-implicados-tras-el-atropello-de-un-jabali-en-corella/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/09/herido-chocar-tres-vehiculos-irrupcion-piara-jabalies-carretera-corella-845307-22.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "f06ebd84273e",
-   "pub": "2026-12-09T19:17Z",
-   "titulo": "Detenido en Tudela tras agredir a policías durante una intervención",
-   "texto": "La Policía Local de Tudela detuvo el martes 8 de diciembre, alrededor de las once de la mañana, a un hombre acusado de agredir a dos agentes y de varios delitos conexos. Los hechos sucedieron en la avenida de Zaragoza después de que cruzara la calzada de forma repentina mientras circulaba una patrulla.\n\nLa conductora del vehículo policial tuvo que frenar con brusquedad para evitar un atropello. Cuando los agentes le pidieron que se identificara, se negó a colaborar. Los policías también observaron que consumía drogas en la vía pública. Al intentar marcharse del lugar sin obedecer los requerimientos, la agente procedió a su detención.\n\nSegún la Policía Local, el detenido respondió con violencia contra ella y su compañero, originándose un forcejeo en el suelo donde los golpeó. Dos patrullas acudieron como refuerzo. Durante el incidente, un viandante que presenciaba la escena intervino para ayudar a los policías, aunque también resultó golpeado en el pecho y en una mano.\n\nTras la llegada de las dotaciones adicionales, se consumó la detención y fue trasladado a las dependencias de la Policía Foral. Tanto los dos agentes como el ciudadano que colaboró sufrieron lesiones. La Policía Local expresó su reconocimiento público hacia la ayuda prestada por el testigo.",
-   "pueblo": "Tudela",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/detenido-un-joven-de-23-anos-por-agredir-a-dos-agentes-de-la-policia-local-en-tudela-tras-ser-requerido-para-identificarse/"
-    },
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/joven-agrede-dos-policias-ciudadano-tudela-detencion-20261209_3490388.html"
-    }
-   ]
   }
  ],
  "t": "2026-12-24T17:05Z"
