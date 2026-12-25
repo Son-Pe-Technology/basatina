@@ -58,10 +58,25 @@ def todas(tipo):
         L += a; p += 1
         if len(L) >= tot: break
         time.sleep(1)
-    INFO.append("tipo %s: %d de %d" % (tipo, len(L), tot)); return L
+    INFO.append("tipo %s: %d de %d" % (tipo, len(L), tot)); return L, tot
+
+MARGEN = 10   # días que aguantamos con lo guardado; si pasan más sin poder leer la web, el fallo ya es serio y GitHub nos manda el correo
+def sin_datos(motivo):
+    """La web no responde o viene a medias: no se toca lo guardado. Solo es un fallo si lo guardado tiene más de MARGEN días (25 dic. 2026, Sonia)."""
+    try:
+        t = open("web/voluntariado-datos.js", encoding="utf-8").read()
+        de = json.loads(t[t.index("{"):t.rindex("}") + 1])["t"]
+        dias = (datetime.date.today() - datetime.date.fromisoformat(de)).days
+    except Exception as e: print("::error::%s y no se puede leer web/voluntariado-datos.js: %s" % (motivo, e)); sys.exit(1)
+    grave = dias > MARGEN
+    print("::%s::%s. Seguimos con lo guardado, que es del %s (hace %d días)" % ("error" if grave else "warning", motivo, de, dias))
+    sys.exit(1 if grave else 0)
 
 def main():
-    T = todas("-1"); P = {x["id"] for x in todas("1")}
+    T, tot = todas("-1")
+    if not T: sin_datos("Navarra+Voluntaria no responde")
+    if len(T) < tot: sin_datos("Navarra+Voluntaria se ha cortado a medias (%d de %d)" % (len(T), tot))
+    P = {x["id"] for x in todas("1")[0]}
     hoy = datetime.date.today().isoformat(); vistos = set(); out = []
     for x in T:
         if x["id"] in vistos or not x["t"]: continue
@@ -76,8 +91,8 @@ def main():
     res = {"t": time.strftime("%Y-%m-%d"), "a": out}
     INFO.insert(0, "Generado %s · %d acciones (%d jornadas de un mes o menos)" % (res["t"], len(out), sum(1 for x in out if x.get("p"))))
     INFO.append("ámbitos: " + ", ".join(sorted(set(x.get("c", "") for x in out))))
+    if not out: sin_datos("Navarra+Voluntaria ha venido sin acciones abiertas")
     open("tools/voluntariado_info.txt", "w", encoding="utf-8").write("\n".join(INFO) + "\n"); print("\n".join(INFO))
-    if not out: sys.exit(1)
     open("web/voluntariado-datos.js", "w", encoding="utf-8").write("// Acciones de voluntariado (Navarra+Voluntaria, Gobierno de Navarra). Generado por tools/voluntariado.py\nwindow.VOLUNT=" + json.dumps(res, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
 if __name__ == "__main__": main()

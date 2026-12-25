@@ -1,5 +1,5 @@
 {
- "version": 1192,
+ "version": 1193,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -314,7 +314,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "5b58dc7b49222d173f837b137e24fd33c3d2fb2e",
+  "index.html": "69f2fd3f16feab9d74a819e5f2c9e1f0faed4e83",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -577,7 +577,7 @@
   "vista3d.js": "6218ec5d345b764087d0735dee391ad568ec08ef",
   "voces.js": "9d250c31598261768e2c13b754d4e6b12760e84a",
   "voluntariado-datos.js": "a55e87567ddf7a65c36a3b52509cc6f3c72adf4b",
-  "voluntariado.js": "87ebb670444fb08084aaff8b7badb0f1236d0503",
+  "voluntariado.js": "5a719f1a0e5f3dcf818079082f3266785cea2725",
   "zorionak.js": "a9fec4e16eb8f929e914a46858b916ce90040fc1"
  },
  "apkUrl": "https://github.com/Son-Pe-Technology/basatina/releases/latest/download/BasatiNA.apk"
