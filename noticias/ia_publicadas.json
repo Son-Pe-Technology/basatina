@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "239630b00ea8",
+   "pub": "2026-12-25T21:24Z",
+   "titulo": "TAKEN presenta 'Tanabata', primer adelanto de su próximo álbum",
+   "texto": "La banda pamplonesa TAKEN ha lanzado el sencillo «Tanabata» con videoclip, marcando el inicio de una nueva etapa tras una década de silencio discográfico. El tema será el primer avance del álbum que el grupo de power metal sacará a la luz en 2027.\n\nLa canción bebe de una antigua historia oriental sobre dos personajes celestiales que logran encontrarse una única noche cada año. «Tanabata» incluye versos cantados en japonés y mantiene los rasgos característicos del sonido TAKEN: melodías potentes, ritmos veloces y estribillos que buscan impactar. El videoclip, creado por Rodamos Films, ya está disponible en YouTube, mientras que la pista se puede escuchar en Spotify y Apple Music.\n\nEsta producción ha contado nuevamente con Iker Piedrafita, el productor que trabajó con TAKEN en su anterior lanzamiento, «Unchained». El grupo navarro ha publicado dos discos hasta ahora: «TAKEN» en 2016 y «Unchained» en 2019, con los que estableció su posición dentro del género del power metal.\n\nEl regreso discográfico llega después de siete años desde el último trabajo de estudio. Los detalles sobre el próximo álbum, como fecha exacta de lanzamiento y número de canciones, aún no se han desvelado.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-banda-pamplonesa-taken-regresa-con-tanabata-y-anuncia-nuevo-album-para-2027/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T21:24Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "ec96d6bc9164",
    "pub": "2026-12-25T21:22Z",
    "titulo": "La Guardia Civil de Navarra despide a una agente fallecida",
@@ -2491,25 +2509,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/nace-linea-villavesa-estacion-autobuses-pamplona-aeropuerto-845358-16.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "a840e020dfcb",
-   "pub": "2026-12-10T15:05Z",
-   "titulo": "Diecisiete personas se gradúan en cuidados de demencia a domicilio",
-   "texto": "Un grupo de diecisiete personas ha terminado esta mañana en Pamplona un programa de capacitación para atender en casa a enfermos de demencia. La formación, que se desarrolló a lo largo de octubre y noviembre, contó con 136 horas de duración y fue impartida en las instalaciones del Equipo de Incorporación Sociolaboral (EISOL) en la Rochapea. Los participantes, derivados de servicios de Atención Primaria y Especializada del área municipal de Acción Social, recibieron sus diplomas acreditativos en un acto de clausura al que asistieron el concejal delegado de Acción Social, Txema Mauleón, y la vicepresidenta de la Asociación de Familiares de Personas con Alzheimer y otras demencias de Navarra (AFAN), Dolores Villar.\n\nEl programa combinó componentes teóricos y prácticos, abordando aspectos como el comportamiento de las personas con demencia, cómo la enfermedad afecta al entorno familiar, técnicas básicas de cuidados sanitarios y el perfil profesional que debe tener quien se dedique a estas labores. La Fundación Koine Equalitas enriqueció el currículo con módulos sobre el sector doméstico y aptitudes generales aplicables a cualquier empleo. Además, los alumnos completaron veinte horas de prácticas en colaboración con el Servicio de Atención a Domicilio municipal, en las que aprendieron sobre los recursos disponibles en torno a esta problemática de salud.\n\nLa iniciativa nace de un acuerdo firmado en 2014 entre el Ayuntamiento y AFAN. En su decimotercera edición, el curso demuestra mantener relevancia debido a la creciente demanda de profesionales cualificados en este ámbito y la necesidad de proporcionar mejor atención tanto a los enfermos como a sus familias. El municipio ha invertido 6.000 euros en esta convocatoria.\n\nEl programa no termina en la formación. El Servicio Municipal de Intermediación Laboral de EISOL acompañará a los graduados en su búsqueda de empleo, realizando el seguimiento necesario para enlazarlos con oportunidades laborales que se ajusten a su nuevo perfil. El sector de la atención domiciliaria mantiene una demanda continua de personal capacitado.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/diecisiete-personas-se-forman-en-pamplona-para-atender-a-domicilio-a-personas-con-demencia/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/quince-mujeres-y-dos-hombres-han-recibido-durante-dos-meses-formacion"
     }
    ],
    "auto": true
