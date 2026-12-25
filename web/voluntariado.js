@@ -176,7 +176,7 @@ function voRender(){
    (tools/voluntariado.py → voluntariado-datos.js, cada día) y, debajo, las de la Agenda cultural */
 let VOAS='',VOAC='';   // '' = jornadas si las hay; si no, todas
 const voF=d=>{if(!d)return'';const [y,m,dd]=d.split('-');return +dd+' '+['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m-1]+(y!==String(new Date().getFullYear())?' '+y:'');};
-function voAcc(){const L0=(window.VOLUNT&&VOLUNT.a)||[],hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10);
+function voAcc(){const hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10),L0=((window.VOLUNT&&VOLUNT.a)||[]).filter(x=>!x.a||x.a>=hoy);   // las terminadas no salen, aunque el robot lleve días sin poder actualizar
   const sel=$('voAC'),C=[...new Set(L0.map(x=>x.c).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
   if(sel.options.length-1!==C.length)sel.innerHTML='<option value="">Todos los ámbitos</option>'+C.map(c=>`<option${c===VOAC?' selected':''}>${E(c)}</option>`).join('');
   if(!VOAS)VOAS=L0.some(x=>x.p)?'p':'t';$('voAS').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===VOAS));
