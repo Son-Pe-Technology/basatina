@@ -1,5 +1,5 @@
 {
-"t": "2026-12-25T11:20Z",
+"t": "2026-12-25T11:50Z",
 "items": [
 {
 "t": "La OCU revela los roscones de Reyes de supermercado más valorados",
@@ -13,6 +13,13 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-un-joven-de-23-anos-tras-la-muerte-de-un-hombre-en-una-pelea-en-igualada/",
 "f": "Pamplona Actual",
 "d": "2026-12-25T11:03Z",
+"c": "Navarra"
+},
+{
+"t": "La Asociación Casco Antiguo de Pamplona reparte premios hasta el 4 de enero en su campaña navideña",
+"u": "https://www.europapress.es/navarra/noticia-asociacion-casco-antiguo-pamplona-reparte-premios-enero-campana-navidena-20261225120249.html",
+"f": "Europa Press",
+"d": "2026-12-25T11:02Z",
 "c": "Navarra"
 },
 {
@@ -443,13 +450,6 @@
 "c": "Deportes"
 },
 {
-"t": "Joven de 24 años sufre accidente en quad en campo de golf de Ultzama",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herido-un-joven-de-24-anos-al-chocar-con-un-quad-contra-un-arbol-en-el-campo-de-golf-de-ultzama/",
-"f": "Pamplona Actual",
-"d": "2026-12-24T10:37Z",
-"c": "Sucesos"
-},
-{
 "t": "Nacho Moyano seguirá como entrenador de Anaitasuna",
 "u": "https://www.diariodenavarra.es/noticias/deportes/balonmano/2026/12/24/nacho-moyano-seguira-entrenador-anaitasuna-847076-45.html",
 "f": "Diario de Navarra",
@@ -700,20 +700,6 @@
 "f": "Cadena SER",
 "d": "2026-12-23T12:29Z",
 "c": "Navarra"
-},
-{
-"t": "Piensos Saioa, de Ultzama, crece año tras año y se convierte en un grupo de cuatro empresas",
-"u": "https://navarracapital.es/piensos-saioa-de-ultzama-crece-ano-tras-ano-y-se-convierte-en-un-grupo-de-cuatro-empresas/",
-"f": "Navarra Capital",
-"d": "2026-12-23T11:40Z",
-"c": "Economía"
-},
-{
-"t": "Symphony llega a Tudela: un viaje de realidad virtual al corazón de la música con Gustavo Dudamel",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/symphony-llega-tudela-viaje-realidad-virtual-corazon-musica-gustavo-dudamel-20261223_3499160.html",
-"f": "COPE",
-"d": "2026-12-23T11:27Z",
-"c": "Cultura"
 }
 ]
 }
