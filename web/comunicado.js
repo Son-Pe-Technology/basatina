@@ -8,10 +8,7 @@
    ===================================================================== */
 (function(){
 const CM_LISTA=[
-  {id:'gracias-andrea-rne',desde:'2026-12-20',hasta:'2026-12-27',ic:'📻',ti:'¡Gracias, Andrea!',
-   tx:['Queremos dar las gracias a Andrea, de RNE Navarra, por dar voz a BasatiNA.',
-       'Por tu cercanía y por convertir unos nervios en una charla entre amigos.',
-       'Eskerrik asko!']}
+  // Ejemplo: {id:'aviso-1',desde:'2027-01-01',hasta:'2027-01-07',ic:'📣',ti:'Título',tx:['Una frase.','Otra frase.']}
 ];
 const hoy=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');})();
 const st=document.createElement('style');st.textContent=`
