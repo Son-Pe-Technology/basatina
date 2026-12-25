@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-25",
+   "pub": "2026-12-25T13:05Z",
+   "titulo": "El tiempo esta tarde y noche: cielo nublado en Navarra sin lluvia",
+   "texto": "Esta tarde el cielo será nublado en toda Navarra y sin precipitaciones. En el Pirineo (Roncal y Salazar) se esperan máximas de 14 grados con rachas de viento de hasta 59 km/h. Baztan y Bidasoa alcanzarán 13 grados, mientras que Sakana, Aralar, Ultzama, Esteribar, Auritz y Pamplona llegarán a 14 grados. El Prepirineo tendrá 13 grados, Tierra Estella y la Zona Media 15 grados cada una, y la Ribera Alta 16 grados. En la Ribera (Tudela y Bardenas) el cielo estará despejado con 13 grados. La máxima más alta se prevé en Roncal, con 18 grados esta tarde.\n\nDurante la noche el cielo seguirá nublado sin lluvia en toda la región. Las temperaturas bajarán progresivamente. El Pirineo registrará mínimas de 4 grados con rachas de hasta 60 km/h, mientras que Baztan y Bidasoa también bajarán a 4 grados. Sakana, Aralar, Ultzama, Esteribar, Auritz y Pamplona se quedarán en 6 grados. El Prepirineo llegará a 5 grados y la Zona Media a 4 grados. Tierra Estella y la Ribera Alta serán algo más templadas, con mínimas de 7 y 8 grados respectivamente. En la Ribera el cielo permanecerá despejado con mínima de 5 grados. La temperatura más baja se espera en Burgui esta noche, con 1 grado.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "clave": "tiempo-2026-12-25-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: hodeitsu Nafarroan, euririk gabe",
+    "texto": "Arratsaldean zerua hodeitsu egongo da Nafarroa osoan, eta ez da euririk izango. Pirinioan (Erronkari eta Zaraitzu) gehienez 14 gradu izango dira, eta haize-bolada indartsuenak 59 km/h-ra helduko dira. Baztanen eta Bidasoan 13 gradu izango dira, eta Sakanan, Aralarren, Ultzaman, Esteribarren, Aurizen eta Iruñean 14 gradu. Pirinioaurrean 13 gradu izango dira, Lizarraldean eta Erdialdean 15 gradu bakoitzean, eta Erribera Garaian 16 gradu. Erriberan (Tutera eta Bardeak) zerua zabalik egongo da, 13 graduko tenperaturarekin. Goreneko tenperatura Erronkarin izango da, 18 gradu arratsalde honetan.\n\nGauean zerua hodeitsu jarraituko du eskualde osoan, euririk gabe. Tenperaturak apurka-apurka jaitsiko dira. Pirinioan gutxienez 4 gradu izango dira, eta haize-boladak 60 km/h-ra helduko dira; Baztanen eta Bidasoan ere 4 gradura jaitsiko da tenperatura. Sakanan, Aralarren, Ultzaman, Esteribarren, Aurizen eta Iruñean 6 graduan geratuko dira. Pirinioaurrean 5 gradu izango dira eta Erdialdean 4 gradu. Lizarraldea eta Erribera Garaia apur bat epelagoak izango dira, 7 eta 8 graduko gutxieneko tenperaturekin, hurrenez hurren. Erriberan zerua zabalik jarraituko du, eta gutxienez 5 gradu izango dira. Tenperatura txikiena Burgin espero da gau honetan, gradu bat.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "a700178982"
+   }
+  },
+  {
    "id": "1049d20e5556",
    "pub": "2026-12-25T12:04Z",
    "titulo": "Más de 3.000 alumnos visitan la exposición de belenes en Baluarte",
@@ -81,30 +106,6 @@
      "la mínima, en Erremendia"
     ]
    ]
-  },
-  {
-   "id": "tiempo-2026-12-25",
-   "pub": "2026-12-25T04:40Z",
-   "titulo": "El tiempo hoy en Navarra: cielo nublado y temperaturas suaves sin lluvia",
-   "texto": "Este viernes de Navidad en Navarra se espera un día nublado en la mayor parte del territorio, con ausencia total de precipitaciones. Las temperaturas serán suaves para la época, con mínimas que rondarán los 2 a 5 grados en la mayoría de comarcas, aunque en Mélida podrían descender hasta los 0 grados. Las máximas se prevén entre 13 y 16 grados en general.\n\nEl norte de Navarra, incluidos Pirineo, Baztan y Bidasoa, Sakana y Aralar, así como las zonas de Ultzama, Esteribar y Auritz, tendrá cielo nublado con máximas de 14 a 15 grados. En el Pirineo de Roncal y Salazar se esperan rachas de viento de hasta 58 kilómetros por hora.\n\nDesde Pamplona y Cuenca hacia el sur, el cielo permanecerá nublado en el Prepirineo, Tierra Estella y Zona Media, donde las máximas alcanzarán 14 a 16 grados. La Ribera Alta y los alrededores de Tafalla y Olite también verán cielo nublado con máximas de 16 grados.\n\nLa Ribera, con Tudela y las Bardenas, disfrutará de un cielo casi despejado con máximas de 13 grados y mínimas de 2 grados. En Milagro se prevé la temperatura más cálida de Navarra, con máximas de 18 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Gaur Nafarroan: zerua hodeitsu eta tenperatura epelak, euririk gabe",
-    "texto": "Gabonetako ostiral honetan egun hodeitsua espero da Nafarroako lurralde gehienean, eta ez da euririk egingo batere. Tenperaturak epelak izango dira urte sasoirako: minimoak 2 eta 5 gradu inguruan ibiliko dira eskualde gehienetan, nahiz eta Mélidan 0 graduraino jaitsi daitezkeen. Maximoak, oro har, 13 eta 16 gradu artean egongo dira.\n\nNafarroako iparraldean, Pirinioetan, Baztanen eta Bidasoan, Sakanan eta Aralarren, baita Ultzama, Esteribar eta Auritz aldeetan ere, zerua hodeitsu egongo da, eta maximoak 14 eta 15 gradu artekoak izango dira. Erronkari eta Zaraitzuko Pirinioetan, orduko 58 kilometrora arteko haize-boladak espero dira.\n\nIruñetik eta Iruñerritik hegoaldera, zerua hodeitsu egongo da Pirinioaurrean, Lizarraldean eta Erdialdean, eta maximoak 14 eta 16 gradu artean iritsiko dira. Erribera Garaian eta Tafalla eta Erriberri inguruan ere zerua hodeitsu egongo da, 16 graduko maximoekin.\n\nErriberan, Tutera eta Bardeekin, zerua ia garbi egongo da, 13 graduko maximoekin eta 2 graduko minimoekin. Milagron izango da Nafarroako tenperaturarik beroena, 18 graduko maximoekin.\n\nOpen-Meteoren iragarpena eta AEMETen abisuak, BasatiNAk bilduta.",
-    "h": "4f1f2c30cb"
-   }
   },
   {
    "id": "b99800e1d22d",
