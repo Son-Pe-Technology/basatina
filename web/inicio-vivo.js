@@ -195,15 +195,15 @@ const esTi=x=>/^tiempo-/.test((x&&x.id)||'');
 function tiempoHoy(){const x=((D||{}).items||[]).find(y=>window.tiVale&&tiVale(y));return x?(window.iaEU?window.iaEU(x):x):null;}
 function tiempoHTML(x){if(!x)return '';const i=x.titulo.indexOf(': '),k=i>0&&i<45?x.titulo.slice(0,i):'El tiempo hoy',t=i>0&&i<45?x.titulo.slice(i+2):x.titulo;
   return `<article class="inTi" data-ti="${X(x.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.5 3.3 3.3 0 0 1 17.5 15z"/><path d="M8 18l-1 2.5M12.5 18l-1 2.5M17 18l-1 2.5"/></g></svg>
-    <div class="tiK crK"><img src="logo.png" alt=""><span>${X(k)}</span></div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
+    <div class="tiK crK">${logoK(x)}<span>${X(k)}</span></div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
 const esCro=x=>/^(agua|borrasca)-/.test((x&&x.clave)||'');
 function cronica(){const x=((D||{}).items||[]).find(y=>y&&y.titulo&&esCro(y)&&fresca(y.pub));return x?(window.iaEU?window.iaEU(x):x):null;}
 function cronicaHTML(x){if(!x)return '';const C=(Array.isArray(x.cifras)?x.cifras:[]).slice(0,4);
-  return `<article class="inCro" data-cr="${X(x.id)}"><div class="crK"><img src="logo.png" alt=""><span>Crónica de BasatiNA</span></div><div class="crT">${X(x.titulo)}</div>
+  return `<article class="inCro" data-cr="${X(x.id)}"><div class="crK">${logoK(x)}<span>Crónica de BasatiNA</span></div><div class="crT">${X(x.titulo)}</div>
     ${C.length?`<div class="crG">${C.map(c=>`<div><b>${X(c[0])}</b><span>${X(c[1])}</span></div>`).join('')}</div>`:''}<div class="crM"><span>Todos los datos, en la noticia completa</span> ›</div></article>`;}
 function especial(){const x=((D||{}).items||[]).find(y=>y&&y.titulo&&/^especial-/.test(y.clave||'')&&Date.parse(y.hasta||'')>Date.now());return x?(window.iaEU?window.iaEU(x):x):null;}
 function especialHTML(x){if(!x)return '';const c=col(x.cat),f=foto(x),k=f&&window.tfCred?tfCred(f):null;
-  return `<article class="inEsp" data-es="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">${f?`<div class="esF" style="background-image:url('${X(f)}')"></div>`:''}<div class="esX"><div class="crK"><img src="logo.png" alt=""><span>Especial de BasatiNA</span></div><div class="crT">${X(x.titulo)}</div><div class="crM"><span>Horas y lugares, en la noticia completa</span> ›</div></div>${k?`<div class="inCr" style="color:#fff;margin:0">${X(k.txt)}</div>`:''}</article>`;}
+  return `<article class="inEsp" data-es="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">${f?`<div class="esF" style="background-image:url('${X(f)}')"></div>`:''}<div class="esX"><div class="crK">${logoK(x)}<span>Especial de BasatiNA</span></div><div class="crT">${X(x.titulo)}</div><div class="crM"><span>Horas y lugares, en la noticia completa</span> ›</div></div>${k?`<div class="inCr" style="color:#fff;margin:0">${X(k.txt)}</div>`:''}</article>`;}
 function lista(){const cro=cronica(),esp=especial();
   const ia=((D||{}).items||[]).filter(x=>x&&x.titulo&&!esTi(x)&&!(cro&&x.id===cro.id)&&!(esp&&x.id===esp.id)&&fresca(x.pub)).map(x=>window.iaEU?window.iaEU(x):x);   // en euskera si la tiene
   // 8 dic. 2026 (Pedro): la primera, la más importante = la que cuentan más medios (3 o más), y que no sea un Suceso
@@ -232,8 +232,11 @@ function sitio(){const H=$('bnaHome');const now=H&&H.querySelector('.bnaNow');if
 /* 5 dic. 2026 (Pedro): al pasar de noticia parpadeaba también la lista de abajo, porque se volvía a pintar entera.
    Ahora la lista (las noticias 2 a 8) se pinta una sola vez y se queda quieta; al rotar solo cambia la grande de arriba,
    y en la lista se resalta la que está saliendo en grande. La lista solo se vuelve a pintar si llegan noticias nuevas. */
-/* 23 dic. 2026 (Pedro): el logo, al principio del titular en lo que escribe BasatiNA (los titulares de otros medios, sin él) */
-const logo=x=>x.med?'':'<img class="inLg" src="logo.png" alt="BasatiNA:">';
+/* 25 dic. 2026 (Pedro): el logo, solo en las noticias que publica el equipo o que retoca para corregir (iaNuestra, en
+   ia-noticias.js). Las que salen solas y los titulares de otros medios, sin él. */
+const nuestra=x=>!!(window.iaNuestra&&iaNuestra(x));
+const logo=x=>nuestra(x)?'<img class="inLg" src="logo.png" alt="BasatiNA:">':'';
+const logoK=x=>nuestra(x)?'<img src="logo.png" alt="">':'';
 function grande(x,n){const c=col(x.cat),f=foto(x);
   return `<article class="inL" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="inF${f?'':' sin'}"><i${f?` style="background-image:url('${X(f)}')"`:''}></i>
@@ -243,7 +246,7 @@ function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy(),C
   if(!L.length&&!TI&&!CR&&!ES){el.style.display='none';return;}el.style.display='';
   const abreTi=()=>{const b=el.querySelector('.inTi');if(b)b.onclick=()=>abre(b.dataset.ti);const c=el.querySelector('.inCro');if(c)c.onclick=()=>abre(c.dataset.cr);const s=el.querySelector('.inEsp');if(s)s.onclick=()=>abre(s.dataset.es);};
   if(!L.length){el.dataset.sig='';el.innerHTML=tiempoHTML(TI)+cronicaHTML(CR)+especialHTML(ES);abreTi();return;}
-  LI=LI%L.length;const x=L[LI],sig=(TI?TI.id+(TI.pub||'')+TI.titulo+TI.texto.length+(TI.rev?'r':''):'')+'|'+(CR?CR.id+CR.titulo+JSON.stringify(CR.cifras||''):'')+'|'+(ES?ES.id+ES.titulo+(foto(ES)||''):'')+'|'+L.map(y=>y.id).join('|');
+  LI=LI%L.length;const x=L[LI],sig=(TI?TI.id+(TI.pub||'')+TI.titulo+TI.texto.length+(nuestra(TI)?'r':''):'')+'|'+(CR?CR.id+CR.titulo+JSON.stringify(CR.cifras||''):'')+'|'+(ES?ES.id+ES.titulo+(foto(ES)||''):'')+'|'+L.map(y=>y.id+(nuestra(y)?'+':'')).join('|');
   if(el.dataset.sig===sig&&el.querySelector('.inLs')&&el.querySelector('.inL')){
     // solo la grande: la lista no se toca
     el.querySelector('.inL').outerHTML=grande(x,L.length);
