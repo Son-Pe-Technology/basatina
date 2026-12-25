@@ -1,6 +1,27 @@
 {
-"t": "2026-12-25T10:50Z",
+"t": "2026-12-25T11:20Z",
 "items": [
+{
+"t": "La OCU revela los roscones de Reyes de supermercado más valorados",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/estos-son-los-roscones-de-reyes-de-supermercado-que-mejor-valora-la-ocu/",
+"f": "Pamplona Actual",
+"d": "2026-12-25T11:13Z",
+"c": "Navarra"
+},
+{
+"t": "Joven de 23 años arrestado por mortal pelea en Igualada",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-un-joven-de-23-anos-tras-la-muerte-de-un-hombre-en-una-pelea-en-igualada/",
+"f": "Pamplona Actual",
+"d": "2026-12-25T11:03Z",
+"c": "Navarra"
+},
+{
+"t": "Javier Lozano, de joyería Lozano en Tudela: \"No hay mejor enseñanza que la que te enseñan tus familiares\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/25/javier-lozano-joyeria-lozano-tudela-no-hay-mejor-ensenanza-te-ensenan-tus-familiares-847013-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-25T10:49Z",
+"c": "Navarra"
+},
 {
 "t": "Navarra aplasta a Asturias 5-1 en su esperado regreso tras nueve años",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/navarra-golea-a-asturias-5-1-en-su-regreso-a-casa-nueve-anos-despues/",
@@ -98,6 +119,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-25T08:54Z",
 "c": "Sucesos"
+},
+{
+"t": "El coro de góspel Cada Día en Su Presencia ofrece este viernes un concierto navideño en la Plaza Consistorial",
+"u": "https://www.europapress.es/navarra/noticia-coro-gospel-cada-dia-presencia-ofrece-viernes-concierto-navideno-plaza-consistorial-20261225095047.html",
+"f": "Europa Press",
+"d": "2026-12-25T08:50Z",
+"c": "Cultura"
 },
 {
 "t": "La despedida de Chuchín Ibáñez o el Gran Concierto de Año Nuevo, en la programación navideña del Teatro Gayarre",
@@ -422,13 +450,6 @@
 "c": "Sucesos"
 },
 {
-"t": "San Jorge inaugura aseo autolimpiable en el parque fluvial del Arga junto al campo de fútbol",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-san-jorge/san-jorge-estrena-un-aseo-autolimpiable-junto-al-campo-de-futbol-municipal-en-el-parque-fluvial-del-arga/",
-"f": "Pamplona Actual",
-"d": "2026-12-24T10:34Z",
-"c": "Deportes"
-},
-{
 "t": "Nacho Moyano seguirá como entrenador de Anaitasuna",
 "u": "https://www.diariodenavarra.es/noticias/deportes/balonmano/2026/12/24/nacho-moyano-seguira-entrenador-anaitasuna-847076-45.html",
 "f": "Diario de Navarra",
@@ -457,13 +478,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Trabajador de 57 años sufre accidente atrapado entre palés en Salinas de Pamplona",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-galar/herido-un-trabajador-de-57-anos-al-quedar-atrapado-entre-dos-pales-en-salinas-de-pamplona/",
-"f": "Pamplona Actual",
-"d": "2026-12-24T10:14Z",
-"c": "Sucesos"
-},
-{
 "t": "Trasladada una mujer de 63 años por inhalar humo en un incendio originado por quemar el aceite de la sartén",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/24/trasladada-mujer-63-anos-inhalar-humo-incendio-originado-quemarse-aceite-sarten-847074-22.html",
 "f": "Diario de Navarra",
@@ -471,25 +485,11 @@
 "c": "Sucesos"
 },
 {
-"t": "Trasladado tras una colisión entre un coche y una bicicleta en Villava",
-"u": "https://www.europapress.es/navarra/noticia-trasladado-colision-coche-bicicleta-villava-20261224111134.html",
-"f": "Europa Press",
-"d": "2026-12-24T10:11Z",
-"c": "Navarra"
-},
-{
 "t": "Movilidad por Nochebuena en Pamplona: el consejo de la Policía Municipal",
 "u": "https://cadenaser.com/navarra/2026/12/24/movilidad-por-nochebuena-en-pamplona-el-consejo-de-la-policia-municipal-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-24T09:42Z",
 "c": "Sucesos"
-},
-{
-"t": "Lili Moda mantiene su conexión especial con el barrio a través de sus diseños únicos",
-"u": "https://pamplonaactual.com/negocios-al-dia/lili-moda-la-ilusion-de-una-madre-por-seguir-cerca-de-sus-clientes-y-vestir-a-todo-el-barrio/",
-"f": "Pamplona Actual",
-"d": "2026-12-24T08:39Z",
-"c": "Navarra"
 },
 {
 "t": "La Policía Foral apela a la precaución ante la operación salida de Navidad",
@@ -539,13 +539,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "Deportes"
-},
-{
-"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "Se alquila un local completamente reformado en una de las zonas comerciales más transitadas de Pamplona",
@@ -618,8 +611,8 @@
 "c": "Navarra"
 },
 {
-"t": "Iruña Premium, la tienda outlet del Casco Viejo de marcas de lujo",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/iruna-premium-tienda-outlet-casco-viejo-marcas-lujo-847017-16.html",
+"t": "Adiós al carnicero de la calle Amaya: \"Creas un vínculo difícil de borrar\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/24/adios-carnicero-calle-amaya-creas-vinculo-dificil-borrar-846966-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-24T04:00Z",
 "c": "Navarra"
@@ -721,20 +714,6 @@
 "f": "COPE",
 "d": "2026-12-23T11:27Z",
 "c": "Cultura"
-},
-{
-"t": "El relevo al frente de Mahou San Miguel se consuma: el navarro Peio Arbeloa, nuevo director general",
-"u": "https://navarracapital.es/el-relevo-al-frente-de-mahou-san-miguel-se-consuma-el-navarro-peio-arbeloa-nuevo-director-general/",
-"f": "Navarra Capital",
-"d": "2026-12-23T11:13Z",
-"c": "Navarra"
-},
-{
-"t": "El Pacto de Persona Mayor de San Juan-Donibane reparte su calendario 2027",
-"u": "https://cadenaser.com/navarra/2026/12/23/el-pacto-de-persona-mayor-de-san-juan-donibane-reparte-su-calendario-2027-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-23T11:06Z",
-"c": "Navarra"
 }
 ]
 }
