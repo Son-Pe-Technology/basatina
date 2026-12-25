@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ec96d6bc9164",
+   "pub": "2026-12-25T21:22Z",
+   "titulo": "La Guardia Civil de Navarra despide a una agente fallecida",
+   "texto": "El Instituto Armado en Navarra ha publicado un emotivo mensaje en redes sociales para recordar a una compañera que ha fallecido recientemente por motivos de salud. El comunicado subraya el impacto que ha dejado su partida entre los efectivos del cuerpo, describiendo la sensación de un vacío difícil de llenar.\n\nLa agente trabajó en el Puesto Principal de Pamplona dentro del área de Seguridad Ciudadana y posteriormente se incorporó a los equipos VioGén, que se dedican a asistir a personas víctimas de violencia de género. Sus compañeros han destacado su dedicación a grupos en situación de vulnerabilidad, su participación en actividades de prevención en colegios e instituciones geriátricas, y su capacidad para conectar con quienes la rodeaban. La Guardia Civil ha resaltado no solo su profesionalismo y compromiso con el servicio público, sino también sus cualidades personales: su capacidad para escuchar y proteger, y su carácter que transmitía serenidad a los demás.\n\nEn el mensaje, el cuerpo expresa su cercanía hacia la familia de la agente, dirigiéndose de forma especial a su marido, también miembro de la Guardia Civil en Navarra, y a su hija. La publicación ha recibido decenas de muestras de apoyo y solidaridad desde distintos perfiles en redes sociales.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/la-guardia-civil-de-navarra-despide-con-emocion-a-la-agente-aroa-era-luz-dulzura-y-bondad/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/25/guardia-civil-navarra-llora-muerte-agente-aroa-rodriguez-44-anos-847152-15.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-25T21:22Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "e46a5c5f2ad7",
    "pub": "2026-12-25T15:25Z",
    "titulo": "Una bailarina venezolana lleva la terapia de danza a 320 mujeres en Pamplona",
@@ -2488,25 +2510,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/quince-mujeres-y-dos-hombres-han-recibido-durante-dos-meses-formacion"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5379458dd6dd",
-   "pub": "2026-12-10T15:05Z",
-   "titulo": "Navascués abre Casa Ascunce como espacio público tras invertir 740.000 euros",
-   "texto": "El municipio de Navascués ha completado la primera fase de transformación de Casa Ascunce en un centro para actividades comunitarias. La obra, que ha costado cerca de 740.000 euros, fue financiada por fondos europeos del Programa de Rehabilitación de Edificios Públicos (PIREP) y por el Gobierno de Navarra. El consejero de Cohesión Territorial, Óscar Chivite, visitó las instalaciones este jueves junto al alcalde y el director general de Administración Local y Despoblación.\n\nEl inmueble, construido en 1950, se abrirá para acoger encuentros de asociaciones, actividades culturales, cursos, jornadas y otras reuniones. La planta baja ha sido acondicionada como espacio polivalente de uso público. Las intervenciones realizadas incluyeron consolidación de la estructura, rehabilitación del tejado y fachadas, y mejora del acceso.\n\nLos trabajos también comprendieron refuerzo del aislamiento térmico, cambio de puertas y ventanas, y actualización de redes de agua, electricidad, calefacción, iluminación, desagües e instalaciones contra incendios. El consejero destacó que estos proyectos ayudan a fortalecer la cohesión territorial y la calidad de vida en zonas de baja densidad poblacional como el Pirineo navarro.\n\nEl alcalde expresó su gratitud por la colaboración entre administraciones e insistió en que iniciativas como esta deben completarse con compromisos duraderos sobre vivienda, servicios básicos, conectividad y apoyo a actividades agrarias y ganaderas en municipios de pequeño tamaño.\n\nEl Gobierno foral tiene programada una segunda fase de mejora para 2027, con un presupuesto máximo superior a 325.000 euros. En ella se acondicionará la planta superior con salas multiusos, se completará el equipamiento de la planta baja y se urbanizará la parcela exterior con nuevos pavimentos, zonas verdes, iluminación y mobiliario.",
-   "pueblo": "Navascués",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/10/concluyen-obras-primera-fase-rehabilitacion-casa-ascunce-navascues-845372-26.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-sangesa-y-pirineos/navascues-recupera-casa-ascunce-como-espacio-de-encuentro-tras-una-inversion-de-740000-euros/"
     }
    ],
    "auto": true
