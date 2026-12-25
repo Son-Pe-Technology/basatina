@@ -1,5 +1,5 @@
 {
- "version": 1189,
+ "version": 1190,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -56,7 +56,7 @@
   "efemerides.js": "b4dea96ea7390c02d0e634b7f745f9f463bdba7a",
   "empleo-desap.js": "220d18efe067f2394df9fb7431c827958456f56f",
   "en-furgo.js": "f8318cde7406ded2c77c938ac15d415875da5390",
-  "energia.js": "e7eee6098aec3197ac9281b0ffc815e84e9e9de8",
+  "energia.js": "018d718d6d1c7acb17ec175132326cdd9153e228",
   "especies.js": "b8e4a9ab402ae8a5bcfa2b5fe974dc9cfd0cbe61",
   "estilo-cristal.js": "90cf8f402db37aa2b652924a6ad48cd6ba2f0ecd",
   "eu.js": "e39160a2f51b7f623f94a436ed97522188b79b90",
