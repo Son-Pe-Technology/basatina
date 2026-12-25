@@ -1,52 +1,4 @@
 {
-"paconciertosinfoniettabaluarte20261223": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadenlacalleactuaciondeafosfillosdeb20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterostxiba20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdelez20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondehaizaldigaite20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondetrampolinoork20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacomparsadeg20261223": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacoraloberen20261223": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaescuelajota20261223": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadconciertosinfoniettadepamplona20261223": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadescaperoomelcodiceperdido20261223": {
-"cat": "otros",
-"pq": 0
-},
 "panavidadenlacalleactuaciondeazgaitariakir20261224": {
 "cat": "concierto",
 "pq": 1
@@ -219,24 +171,8 @@
 "cat": "teatro",
 "pq": 2
 },
-"patalleresregalosbuynothingcasadelajuventu20261217": {
-"cat": "otros",
-"pq": 0
-},
-"patallerdescubrelaesgrimacasadelajuventud20261222": {
-"cat": "otros",
-"pq": 0
-},
-"panavidadenlacalleactuaciondetxistularismu20261223": {
-"cat": "concierto",
-"pq": 1
-},
 "panavidad2026teatroeluniversodebrubujadisl20261226": {
 "cat": "teatro",
-"pq": 0
-},
-"panavidad2026conciertovocesporlapaz23122620261223": {
-"cat": "concierto",
 "pq": 0
 },
 "panavidad2026nochebuenaenfamiliatelefonode20261224": {
@@ -538,10 +474,6 @@
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"panavidad2026tallerinfantiladornospamploni20261223": {
-"cat": "taller",
-"pq": 2
 },
 "panavidad2026olentzerodepamplona20261224": {
 "cat": "otros",
