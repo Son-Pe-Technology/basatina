@@ -1,5 +1,5 @@
 {
-"t": "2026-12-25T05:25Z",
+"t": "2026-12-25T11:25Z",
 "turno": "2026-12-25-m",
 "dest": [
 {
@@ -124,13 +124,6 @@
 "p": 5
 },
 {
-"t": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
-"u": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
-"f": "elDiario.es",
-"d": "2026-12-24T13:30Z",
-"p": 4
-},
-{
 "t": "Dos astronautas de la NASA, un supuesto ovni y la felicitación de Navidad más curiosa de la historia",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNnBqWmh0Tk1QdWRPYmpNbWFCbzdRSXItTlppRXRfNkVGTUhjVHZ5VnRWU2hlQVdtcWdKMGY2b1VBY3BXQ2h4WmQ3OWZFWWtvOS1OX0xsbXVlbkdpYW1KZlZTT3FXdHhoMU9MLXJMdW1KNU5pZEFINFNvdHpZZUdiRm42Qlp4ZlV1Ql9TN2owT1ZZLURRNmh1VVgzOFdyTWR0eXptbFBhWnA2b3ZJQjdNbUdSVlRSMEVJOWh2bnVTenVieGhLYlFsSGRBTkVham8?oc=5",
 "f": "El Nacional.cat",
@@ -148,7 +141,56 @@
 "t": "El \"frare amagat\", la curiosa figura que se esconde en algunos belenes mallorquines",
 "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkpzVHBUT1pJb2tLRlF3YklmMFFPR0lhZ3VUdmFxNFI4cExOXzRqaUktN2JneEM4cVhMR3JvV2VjV0ZnV3ktQ0JGQ0dSd3AtQTVwMHV6Qlg1WjZYaVpiMzRSSE0wdlJlR2d4ckhYTHhSQUl2ZDFqWFVkdmhyMU5qSk9aSWY0Q3lvemthSGM3OFpwMXFQaEtaNjY0ZHJjMDEwdG1V0gGoAUFVX3lxTFBrQnNvQ184MEoxMWQ5YjdITUpWRTAxcXpUMnd2NzllQXladEQ3cXRwMmZ3ZW5JWEZ0ZW9FS0xNamo0eTM2RFBTWlRwU2FHMml5M18tQmxFR29TSVE0aWVTUGgtMGFFam1SZXpfbXg2NlM1c0R0bEx6RThxYnRkNGtnVGFxQjVnUnVGamVSU0JYLUMtN3oxYUYwUjVYREJySG55MmoyR2pBMA?oc=5",
 "f": "Diario de Mallorca",
-"d": "2026-12-25T05:01Z",
+"d": "2026-12-25T09:49Z",
+"p": 3
+},
+{
+"t": "De verso de Machado a obra de arte: la curiosa exposición de Soria hecha con doce panderetas",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmhkRHFVRWptUVdNLXg5d3JuOW1PdHdaUGk5YVZnZ2xHblY0dm9zMVFIMHU2MU9YQWF4eFhGZlh0Qk5KclAweE1BT1ZPeDd4MVpYUk9NcUNNN04xS1liRXllZDdlT0Q2WTg0d0xveWctbEdNNVl4MFkwOTRQczVQQVllZkVpV1FPZDE1emg4SkJLTTBuOWJKY1ZQN3BXU2VyWWtzSGN4TUt2bUZxbGhFbkptMXctRXhub05Z0gHAAUFVX3lxTE1DZjJvaUtVa1BzV1Qway1IZmctZWdHWHBnM0RfeUZHVm5aQ1hNOTdPSURkaUN6VlNGUi1rZ3hmV2Q0MWxCem1fYmpsZGhMcXZMYm9nZmEzVEdvME96MVVYQ21vM0NRR1lobk5ZdVYyaHByRWxsSzB3SWd5NDRybG1uaUc3Qlp3ejZBOWdDSkxrWk9CVVZyODdMSkVMaUt1YVhnMWpJQVJSZDNRMHFTNzhVOEhvMWlTVUN3TzdYT01Sdg?oc=5",
+"f": "Heraldo-Diario de Soria",
+"d": "2026-12-25T09:05Z",
+"p": 3
+},
+{
+"t": "El curioso motivo por el que la familia real británica no abre sus regalos el día de Navidad",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZkx0dEFNR3BwazhQRFFuTFRycV9sTnF1ZFJHY2MyeEp4VF92Ti1iUklLb2V2eFlBUzFjWWhOZl9yTFM5aFRWUW5ZN3NGM2VnNzlzcndKeGhKRWFlTFBpSGJScjlkOEVDUkJHcGQtM1ZlcVluc1gza1VhcmhGUkE5TGQ3ZzNYRDZYNnZTRnJCa1ByUnlNaF8wcUVIY1BQX0RZMnE0dGVWcTJTQzRvUUN4WFU5emhfbHk3T0dPaVlLQlcwdkpiRFRNZG5JTXZGU2FpMGw0YmY3WGhBd9IB7gFBVV95cUxQa3d3U1N1N3oyMERsdE9teU92OU9wcUt6R0NZdG9EZWtMX3pqYW5VRDFGajZ0Vm1GMXRVUmhqUHFpeWo3REJRSl9ZZm42U3ZEV3c3Rl9mN1MwcExJMi1YY1U1RkR6TEdwT180N2JuVEVOb1VVeEhqN19kdEdUdEJNNlo1UUU1cVByUWJweXhfUGVWQmVNeXRpY0hrT3lfSWQ2Q3dkRGpGeHFyZm5yclpTWEthUFlYT2NCN3hhQ3Y1U1FuTVdFaUswZ2lxa3l4dThnZVQxd3RRNl81YWpxRzVHT3JPYnNYM2VXOVJXNTZ3?oc=5",
+"f": "La Razón",
+"d": "2026-12-25T09:00Z",
+"p": 3
+},
+{
+"t": "El curioso antojo nocturno de Lamine Yamal: unas galletas de madrugada",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFc0YS04aDZ2Z0NKbmNlUGJHaUROdUJmNWVSQjc0NGhlN0cyaVZUV191WXRLRHVyZVdUbXQwVjJCS0JKR3VTTDJjRC1ER3huREtJWmZNellfMkFxOU9xUHprUklGT2tHS292eWU1VmVfWVJZOW11SHhrajFWZGpnX3BoZDNjVDE0c2VaZ2Q0TnhMRnU2RG8xQzBwVlZaZnVBdjBOVmxYWDNXNG01aHpzVGdfSFlFNUEyTVFJSmpJaVp1VmfSAdcBQVVfeXFMTXRrVW94T05Nb0p0SXpHSEM0WDc4VlRQUzBQQVRVeHY3SmswaDlzaHc5el9Va19XNU51VThLYzNZRXMtaHd3VFJCeHdrOHhaYnRaWjJ0M2Z1aDR2d2FwbVRLOW5BVFBuRFlnWFRRYVRyQVNhTExqdjkyUUt1YjF1NFpnV0hpcTBqSERqZFB2ZGlXdEViYUFjMTJHRUM3eFZGUjBGVGYzUnFSWVBrdDJZQ2QzaDFTRWs3bTlPQnE3VWdobDM4emg0c01Qb2c3SEhjckd5V3otT1E?oc=5",
+"f": "La Razón",
+"d": "2026-12-25T08:30Z",
+"p": 3
+},
+{
+"t": "Los síntomas en la piel de perros y gatos que no pueden esperar: cuándo tienes que ir a urgencias",
+"u": "https://www.20minutos.es/animaleros/los-sintomas-piel-perros-gatos-que-no-pueden-esperar-una-veterinaria-explica-cuando-acudir-urgencias_7069866_0.html",
+"f": "20minutos",
+"d": "2026-12-25T07:32Z",
+"p": 3
+},
+{
+"t": "Desvelan el curioso origen de los canelones de San Esteban y la tradición del besugo en Nochebuena",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN0wtMjNyUVpHZXlpbmNoaEtYTF9tNnlsSzROZDNmaVQ4RVdrYVUtOGhOWG1HbzBhcEY3c2ZVUjF1Zi05dlFMU0ZMYUFnVUV5cjBfX3VjTUZGaG9zMXV3UGlJWG5EdjdFa1JuTm9vRVBuWWd0SVl3SlJpTFpMZU8tbHdUZkhIdHpKSjFoY1FqelcwdDJkR0hvMjk1WmtiMkpFOUZtQ3JRall5VkIyM0dsekYwX1Q3Rl9LRGF4Z00ySXRjVWltYWh5VDByV0NoTDg4OWVqbUpxRlNfMGfSAeABQVVfeXFMTm5iUUhaeU56V0YtT0JVZ2s4Q3RKYmZ3ZDZGdUtyR2ctSThhVVZISjBweGUtMHFYN2t6Y1VlTXE5VFllUkV3cW50V2dfQlFrRHllQ2wzd2JwcFV0MS0xMXdqN3hybGwzWWtrYjR6R3k2T2k3MF92MldLc1NPYTdvYkxUVVJvM2xJT05EQ0xEdUhONnk1alNOS1N1QlZFRDNJRlFRUlEzdDdpcW9OeW9Idl9YQmxwMUVQdnlEU0E5cmd5dVNvNnVIUWtZNVBUZ1ZWamo3N2lOM3ZwcThmOE0tdUo?oc=5",
+"f": "COPE",
+"d": "2026-12-25T07:15Z",
+"p": 3
+},
+{
+"t": "'Sucederá esta noche': la película que cuenta la historia de amor más tierna y divertida que puedes ver esta Navidad para desconectar",
+"u": "https://www.huffingtonpost.es/life/cultura/sucedera-esta-noche-la-pelicula-que-cuenta-la-historia-de-amor-mas-tierna-y-divertida-que-puedes-ver-esta-navidad-para-desconectar-f202612.html",
+"f": "HuffPost",
+"d": "2026-12-25T07:01Z",
+"p": 3
+},
+{
+"t": "'Un padre en apuros': la mejor comedia navideña de Arnold Schwarzenegger en 30 curiosidades",
+"u": "https://www.20minutos.es/cinemania/noticias/un-padre-apuros-cumple-30-anos-mejor-comedia-navidena-arnold-schwarzenegger-30-curiosidades_7076801_0.html",
+"f": "20minutos",
+"d": "2026-12-25T04:00Z",
 "p": 3
 },
 {
@@ -194,27 +236,6 @@
 "p": 3
 },
 {
-"t": "¡Feliz Navidad 2026! 400 frases y mensajes cortos, originales, bonitos y divertidos para enviar por WhatsApp",
-"u": "https://www.huffingtonpost.es/sociedad/feliz-navidad-2026-400-frases-mensajes-cortos-originales-bonitos-divertidos-enviar-whatsapp-f202612.html",
-"f": "HuffPost",
-"d": "2026-12-24T11:09Z",
-"p": 3
-},
-{
-"t": "El divertido juego entre Sancet, Nico Williams y Maroan: «¡Qué mentirosos!»",
-"u": "https://www.elcorreo.com/athletic/divertido-juego-sancet-nico-williams-maroan-mentirosos-20261224103912-nt.html",
-"f": "El Correo",
-"d": "2026-12-24T09:40Z",
-"p": 3
-},
-{
-"t": "Diez años sin George Michael en diez fotos curiosas del icónico cantante",
-"u": "https://www.20minutos.es/gente/10-anos-sin-george-michael-10-fotos-curiosas-iconico-cantante_7074339_1.html",
-"f": "20minutos",
-"d": "2026-12-24T08:48Z",
-"p": 3
-},
-{
 "t": "El \"terrorífico\" origen del 'Santa Claus ibérico', según un investigador de mitología en España: \"Antiguamente el Olentzero tenía poco de amable\"",
 "u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
 "f": "Telecinco",
@@ -234,6 +255,13 @@
 "f": "Telecinco",
 "d": "2026-12-22T11:37Z",
 "p": 3
+},
+{
+"t": "Diez años sin George Michael en diez fotos curiosas del icónico cantante",
+"u": "https://www.20minutos.es/gente/10-anos-sin-george-michael-10-fotos-curiosas-iconico-cantante_7074339_1.html",
+"f": "20minutos",
+"d": "2026-12-24T08:48Z",
+"p": 2
 },
 {
 "t": "La divertida clase de cocina de la 'güela' Eulària para preparar salsa de Nadal en Ibiza",
@@ -296,20 +324,6 @@
 "u": "https://www.20minutos.es/gonzoo/video-viral-que-se-rie-aberracion-los-sabores-raros-turron-pistacho-pedro-pascal-los-ingredientes_7076690_0.html",
 "f": "20minutos",
 "d": "2026-12-22T11:47Z",
-"p": 2
-},
-{
-"t": "Les falta un tornillo, pero les sobran millones: la curiosa calle donde ha caído un quinto premio de Navidad",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnE2Z1M1QktfcmV4U1B4cDFlS1JtdWJQTGdkUzU2ZWtuYTZJUGZGTWpMcHhpSkRlV3FfNjBCWDdsSjJ0b0ZvVlUwQnFIdWVIbmhzaGhBaVRSQk5iYkNoN1ZJTndFOExnRGZaWXM4MTFCS19EXzVHclBGS19xZ09BZGRndWg2bWtUT3BzRFdST0ltVW8xWEtiUHpB0gGfAUFVX3lxTE0xQXptRlo4YmZRY0VVbF9fRS1FN3R1Q0RfTnF1dDUxNFRCTHJfQ2E1dzhIalVVQTZnT0txX1lQdVZFalNsNldHLUItUWhoTk5zTjlCZjVSX2tmTlRJUmxaRE1CNV9jY2N3dFhmbG9CUGt2ZFg5YXF6QzJ0LVE4MHlBQk9oYUVTWjRpVEtmdlRKeGtVM0tkbExMRDFZZ0lIQQ?oc=5",
-"f": "La Provincia",
-"d": "2026-12-22T11:05Z",
-"p": 2
-},
-{
-"t": "El insólito fenómeno de los 'bertsolaris': ocho horas de ingenio improvisado ante 13.000 espectadores",
-"u": "https://www.lavanguardia.com/local/paisvasco/20261222/11714252/insolito-fenomeno-bertsolaris-ocho-horas-ingenio-improvisado-13-000-espectadores.html",
-"f": "La Vanguardia",
-"d": "2026-12-22T09:20Z",
 "p": 2
 }
 ]
