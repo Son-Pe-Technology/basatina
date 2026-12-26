@@ -184,6 +184,7 @@ async function tiempo(soloPinta){const el=$('btW');if(!el)return;
     ${!luzOk?`<div class="btAv r">🌙 Volverías de noche: anochece a las ${HH(ss)}. Sal antes o lleva luces potentes.</div>`:luzJ?`<div class="btAv">🌇 Vas justo de luz (anochece a las ${HH(ss)}). Lleva luces por si acaso.</div>`:''}
     ${W.cara>.35?`<div class="btAv">💨 Llevarás el viento de cara en ${F(W.cara*100)} % de la ruta.</div>`:''}
     ${best&&best.h!==S.hora?`<div class="btAv v">⏰ Mejor hora para salir ese día: <b>${best.h}:00</b> <button class="btn" id="btBest" style="margin-left:6px">Ponerla</button></div>`:best?'<div class="btAv v">⏰ Es la mejor hora para salir ese día.</div>':'<div class="btAv">⏰ Ese día no da tiempo a hacerla entera con luz desde ahora.</div>'}
+    ${typeof ruHoras==='function'&&d[0].daily.time[dIdx]?`<div style="margin-top:12px"><b>🕐 Hora a hora en la salida</b><div class="note">En verde, las horas que vas a estar en ruta.</div>${ruHoras(a,d[0].daily.time[dIdx],S.hora,S.hora+S.dur)}</div>`:''}
     <div class="note" style="margin-top:4px">Fuente: Open‑Meteo (modelos AROME y ECMWF) en el punto exacto${top?' y a su altitud':''}. Duración ${S.r.dur?'oficial':'estimada por distancia y desnivel'}.</div>`;
   const bb=$('btBest');if(bb)bb.onclick=()=>{S.hora=best.h;$('btH').value=best.h;$('btHv').textContent=best.h+':00';tiempo(true);};
   prepara();}
