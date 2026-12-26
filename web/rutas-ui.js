@@ -92,9 +92,13 @@ document.head.insertAdjacentHTML('beforeend', `<style>
 .ruWp>div{display:flex;align-items:center;gap:10px;padding:7px 2px;border-top:1px solid var(--line);cursor:pointer}.ruWp>div:first-child{border-top:0}
 .ruWp .i{font-size:20px;width:26px;text-align:center;flex:none}.ruWp .n{flex:1;min-width:0;font-size:14px;color:var(--txt)}.ruWp .n small{display:block;font-size:11.5px;color:var(--mut)}
 .ruWp .k{font-size:12.5px;font-weight:700;color:var(--txt);white-space:nowrap}
-.ruWx{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0 10px}
-.ruWx>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 2px;text-align:center;font-size:12px;color:var(--txt)}
-.ruWx .i{font-size:22px;display:block}
+.ruDet summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;color:var(--txt)}.ruDet summary::-webkit-details-marker{display:none}
+.ruDt{flex:1;min-width:0}.ruDt b{display:block;font-size:16px}.ruDt small{display:block;font-size:12.5px;color:var(--mut);line-height:1.35;margin-top:2px}
+.ruDf{flex:none;width:30px;height:30px;border-radius:15px;background:rgba(46,125,50,.12);color:#2e7d32;display:flex;align-items:center;justify-content:center;font-style:normal;transition:transform .2s}.ruDet[open] .ruDf{transform:rotate(180deg)}
+.ruDh{display:flex;align-items:center;gap:8px;margin:12px 0 8px}.ruDh input{flex:1;min-width:0}
+.ruDg{display:grid;grid-template-columns:1fr 1fr;gap:6px;color:var(--txt)}.ruDg>div{background:rgba(127,127,127,.09);border-radius:10px;padding:7px 9px}.ruDg b{display:block;font-size:17px}.ruDg .note{font-size:12px;display:block}
+.ruDa{border-left:4px solid #ffb020;padding:7px 9px;margin-top:7px;background:rgba(255,176,32,.09);border-radius:6px;font-size:13.5px;color:var(--txt)}
+.ruDa.r{border-color:#d32f2f;background:rgba(211,47,47,.08)}.ruDa.v{border-color:#2e7d32;background:rgba(46,125,50,.08)}
 .ruHs{display:flex;gap:7px;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;margin-top:8px;padding-bottom:6px;position:relative}
 .ruHs>div{flex:none;width:68px;box-sizing:border-box;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:7px 2px;text-align:center;font-size:12px;line-height:1.35;color:var(--txt)}
 .ruHs span,.ruHs b{display:block}.ruHs .i{font-size:23px;line-height:1.25}.ruHs .t{font-size:17px}.ruHs .mm,.ruHs .pp{white-space:nowrap}
@@ -245,6 +249,7 @@ function ruFicha(r) {
   const C = [['Senda', '#5d8c3a'], ['Pista', '#c49a5a'], ['Asfalto', '#6b7075']];
   fi.innerHTML = `<button class="btn ruVol" id="ruVolver">${ruI('arrow-left', 16)} ${ruT('Volver a las rutas')}</button>
    <div class="card" id="ruHorasC"><h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo por horas')}</h3><div class="note">${ruT('Cargando la previsión…')}</div></div>
+   <details class="card ruDet" id="ruDet" style="display:none"><summary><span class="ruDt"><b>${ruT('El tiempo en la ruta')}</b><small>${ruT('Según la hora a la que salgas: sensación térmica, lluvia, viento, luz y mejor hora')}</small></span><i class="ruDf" aria-hidden="true">▾</i></summary><div id="ruDetC"></div></details>
    <div class="ruMapBox"><canvas id="ruMapa" height="320"></canvas>
     <div class="ruMapBtn"><button class="btn mtb" id="ruIn">＋</button><button class="btn mtb" id="ruOut">－</button><button class="btn mtb" id="ruAll">⤢</button></div>
     ${window.bnFondoChips ? '' : `<div class="ruBase">${[['topo', 'Topo'], ['mapa', 'Mapa'], ['sat', 'Satélite']].map(([k, t]) => `<button class="btn${RU.base === k ? ' on' : ''}" data-b="${k}">${ruT(t)}</button>`).join('')}</div>`}</div>
@@ -276,7 +281,6 @@ function ruFicha(r) {
    <div class="card"><h3 class="ruSec">${ruI('sneaker-move')} ${ruT('La ruta')}</h3><div style="font-size:14.5px;line-height:1.55;color:var(--txt)">${ruE(ruDesc(r))}</div>
     ${r.destaca ? `<div class="note" style="margin-top:6px">${ruT('Destacado')}: ${ruE(r.destaca)}</div>` : ''}
     ${r.pasa && r.pasa.length ? `<div class="note" style="margin-top:8px">${ruT('Pueblos por los que pasa:')}</div><div class="ruPasa">${r.pasa.map(p => `<span>${ruE(p)}</span>`).join('')}</div>` : ''}</div>
-   <div class="card" id="ruTiempo"><h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo en el recorrido')}</h3><div class="note">${ruT('Cargando la previsión…')}</div></div>
    <div class="card" style="border-color:#ffb020"><div class="note" style="display:flex;gap:8px"><span style="color:#d89b00">${ruI('warning')}</span><span>${r.mide ? ruT('Tiempo orientativo sin paradas (método MIDE: 4 km/h en llano, 400 m/h subiendo, 600 m/h bajando). Alturas y pendientes con el modelo del terreno de 5 m del IGN. La dificultad sale de la distancia, el desnivel y la escala SAC de los tramos: infórmate antes de salir, mira los avisos y lleva agua, ropa de abrigo y el móvil cargado. Emergencias: 112.') : ruT('Tiempo orientativo sin paradas (norma DIN 33466: 4 km/h en llano, 300 m/h subiendo, 500 m/h bajando). La dificultad está calculada con la distancia y el desnivel, no con el terreno: infórmate antes de salir, mira los avisos y lleva agua, ropa de abrigo y el móvil cargado. Emergencias: 112.')}</span></div></div>`;
   const $ = id => document.getElementById(id);
   $('ruVolver').onclick = () => {if (history.state && history.state.ruta) history.back(); else ruCerrar();};
@@ -406,22 +410,59 @@ function ruGpx(r) {
   setTimeout(() => {URL.revokeObjectURL(a.href); a.remove();}, 1000);
 }
 
-// ---------- el tiempo en el recorrido: salida, punto más alto y llegada ----------
+// ---------- el tiempo de la ruta: salida, punto más alto y llegada ----------
 async function ruTiempo(r) {
-  const el = document.getElementById('ruTiempo'); if (!el) return;
   const L = r.lin, k = r.pf.indexOf(r.mx), cima = ruPunto(r, k / (r.pf.length - 1));
   const P = [[ruT('Salida') + ' · ' + r.pueblo, L[0], r.pf[0]]];
   if (k > 2 && k < r.pf.length - 3 && r.mx - Math.max(r.pf[0], r.pf[r.pf.length - 1]) > 80) P.push([ruT('Punto más alto'), cima, r.mx]);
   if (!r.circ && ruKm(L[0], L[L.length - 1]) > 2) P.push([ruT('Llegada') + ' · ' + r.fin, L[L.length - 1], r.pf[r.pf.length - 1]]);
-  const J = await Promise.all(P.map(([, q, alt]) => getJSON(`${OM}?latitude=${q[0].toFixed(4)}&longitude=${q[1].toFixed(4)}&elevation=${alt}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&hourly=temperature_2m,precipitation,precipitation_probability,weather_code&forecast_days=4${TZ}`)));
-  if (RU.sel !== r || !document.getElementById('ruTiempo')) return;
-  ruHorasCard(J, P);
-  if (J.every(j => !j || !j.daily)) {el.innerHTML = `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo en el recorrido')}</h3><div class="note">${ruT('No se pudo cargar la previsión ahora.')}</div>`; return;}
-  const h = new Date().getHours();
-  el.innerHTML = `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo en el recorrido')}</h3>` + P.map(([t, , alt], n) => {const j = J[n]; if (!j || !j.daily) return ''; const d = j.daily;
-    return `<div style="margin-top:8px;font-size:13.5px;color:var(--txt)"><b>${ruE(t)}</b> <span class="note">(${alt} m) · ${ruT('ahora')} ${wxIcon(j.current.weather_code, h)} ${Math.round(j.current.temperature_2m)}°</span></div>
-     <div class="ruWx">${d.time.map((x, i) => {const dt = new Date(x + 'T12:00'); return `<div><b>${i ? DOW[dt.getDay()] + ' ' + dt.getDate() : ruT('Hoy')}</b><span class="i">${wxIcon(d.weather_code[i], 12)}</span>
-      <b>${Math.round(d.temperature_2m_max[i])}°</b> <span class="note">${Math.round(d.temperature_2m_min[i])}°</span><br><span class="note">${d.precipitation_sum[i] > 0.1 ? '💧' + ruF(d.precipitation_sum[i]) + ' mm' : '☀️ ' + ruT('seco')}</span><br><span class="note">💨 ${Math.round(d.wind_speed_10m_max[i])} km/h</span></div>`;}).join('')}</div>`;}).join('');
+  const J = await Promise.all(P.map(([, q, alt]) => getJSON(`${OM}?latitude=${q[0].toFixed(4)}&longitude=${q[1].toFixed(4)}&elevation=${alt}&daily=sunrise,sunset&hourly=temperature_2m,apparent_temperature,precipitation,precipitation_probability,weather_code,wind_speed_10m,wind_gusts_10m,wind_direction_10m&forecast_days=4${TZ}`)));
+  const det = document.getElementById('ruDet'); if (RU.sel !== r || !det) return;
+  if (!J[0] || !J[0].hourly || !J[0].daily) {ruHorasCard(J, P); return;}
+  const n = new Date(), S = {dia: n.getHours() >= 20 ? 1 : 0, hora: null};
+  const pinta = () => {const n = new Date(), min = S.dia ? 5 : Math.min(21, Math.max(5, n.getHours()));
+    const hora = Math.max(min, S.hora != null ? S.hora : S.dia ? 9 : Math.min(17, Math.max(8, n.getHours() + 1))), dur = r.h > 12 ? 8 : r.h;
+    // con el detalle abierto, las horas en ruta salen en verde en los recuadros de arriba
+    ruHorasCard(J, P, null, null, Object.assign({dia: S.dia, alDia: i => {S.dia = i; pinta();}}, det.open ? {de: hora, a: hora + dur} : {}));
+    if (det.open) ruDetalle(r, J, P, S, hora, dur, min, pinta);};
+  det.style.display = ''; det.ontoggle = pinta; pinta();
+}
+// 26 dic. 2026 (Pedro): el mismo detalle que en bici, plegado: según la hora de salida, temperatura abajo y arriba, sensación, lluvia, viento, luz y mejor hora
+const RU_VTO = ['del norte', 'del nordeste', 'del este', 'del sudeste', 'del sur', 'del suroeste', 'del oeste', 'del noroeste'];
+function ruDetalle(r, J, P, S, hora, dur, min, pinta) {
+  const el = document.getElementById('ruDetC'), A = J[0], a = A.hourly, x = A.daily.time[S.dia]; if (!el || !x) return;
+  let c = el.querySelector('.ruDc');
+  if (!c) {el.innerHTML = `<div class="ruDh"><span class="note">${ruT('Salgo a las')}</span><input type="range" min="5" max="21" step="1" aria-label="${ruT('Salgo a las')}"><b></b></div><div class="ruDc"></div>`; c = el.querySelector('.ruDc');}
+  const sl = el.querySelector('input'); sl.min = min; sl.value = hora; sl.oninput = () => {S.hora = +sl.value; pinta();}; el.querySelector('.ruDh b').textContent = hora + ':00';
+  // el punto más alto de los que tenemos, si está al menos 80 m por encima de la salida
+  let t = 0; P.forEach((p, i) => {if (J[i] && J[i].hourly && p[2] > P[t][2]) t = i;}); if (P[t][2] - P[0][2] < 80) t = 0;
+  const T = J[t].hourly, F = a.time.map(s => new Date(s)), dia = new Date(x + 'T00:00'), en = h => {const d = new Date(dia); d.setHours(h, 0, 0, 0); return d;};
+  const sr = new Date(A.daily.sunrise[S.dia]), ss = new Date(A.daily.sunset[S.dia]), HH = d => String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  const tramo = s => {const e = +s + dur * 36e5; return F.map((f, i) => i).filter(i => F[i] >= s && F[i] < e);};
+  const ini = en(hora), fin = new Date(+ini + dur * 36e5), I = tramo(ini);
+  const v = (H, k) => I.map(i => H[k][i]).filter(z => z != null), mx = L => L.length ? Math.max(...L) : null, mn = L => L.length ? Math.min(...L) : null, N = (z, d = 0) => z == null ? '—' : ruF(z, d);
+  if (!I.length || a.temperature_2m[I[0]] == null) {c.innerHTML = `<div class="note">${ruT('No hay previsión por horas para ese día.')}</div>`; return;}
+  const los2 = k => t ? v(a, k).concat(v(T, k)) : v(a, k);
+  const pp = mx(los2('precipitation_probability')), mm = Math.max(...[a, T].map(H => v(H, 'precipitation').reduce((q, z) => q + z, 0)));
+  const vto = mx(v(T, 'wind_speed_10m')), ra = mx(los2('wind_gusts_10m')), dir = T.wind_direction_10m[I[Math.floor(I.length / 2)]], largo = r.h > 12;
+  // mejor hora: poca lluvia, sin rachas, ni mucho frío ni mucho calor, y que dé tiempo a acabar con luz
+  let best = null;
+  for (let h = 5; h <= 20; h++) {const s = en(h), e = +s + dur * 36e5; if (s < +sr - 30 * 6e4 || e > +ss + 15 * 6e4 || s < Date.now()) continue; const ii = tramo(s); if (!ii.length) continue;
+    const M = k => Math.max(...ii.map(i => Math.max(a[k][i] || 0, T[k][i] || 0))), te = ii.map(i => a.apparent_temperature[i]);
+    const p = M('precipitation_probability') * 1.2 + Math.max(0, M('wind_gusts_10m') - 30) * 1.5 + te.reduce((q, z) => q + Math.max(0, 8 - z) * 3 + Math.max(0, z - 27) * 3, 0) / te.length; if (!best || p < best.p) best = {h, p};}
+  const cel = (tt, b, n) => `<div><span class="note">${tt}</span><b>${b}</b><span class="note">${n}</span></div>`;
+  c.innerHTML = `<div class="ruDg">
+    ${cel(ruT('En la salida') + ` (${hora}:00)`, N(a.temperature_2m[I[0]]) + '°', `<span>${ruE(wDesc(a.weather_code[I[0]]))}</span>`)}
+    ${t ? cel(ruT('Arriba') + ` (${P[t][2]} m)`, N(mn(v(T, 'temperature_2m'))) + '°', ruT('la más baja mientras andas')) : cel(ruT('Máxima en la ruta'), N(mx(v(a, 'temperature_2m'))) + '°', ruT('mientras andas'))}
+    ${cel(ruT('Sensación térmica'), ruT('{a}° a {b}°', {a: N(mn(los2('apparent_temperature'))), b: N(mx(los2('apparent_temperature')))}), ruT('con el viento'))}
+    ${cel(ruT('Lluvia'), N(pp) + ' %', mm >= 0.2 ? ruT('{n} mm en esas horas', {n: N(mm, 1)}) : pp >= 30 ? ruT('poca cantidad') : ruT('casi seco'))}
+    ${cel(ruT(t ? 'Viento arriba' : 'Viento'), N(vto) + ' km/h', (dir == null ? '' : ruT(RU_VTO[Math.round(dir / 45) % 8])) + (ra > vto + 10 ? ' · ' + ruT('rachas de {n}', {n: N(ra)}) : ''))}
+    ${largo ? cel(ruT('Luz del día'), HH(sr) + ' – ' + HH(ss), ruT('ruta muy larga: datos de las primeras 8 horas')) : cel(ruT(r.circ ? 'Vuelta prevista' : 'Llegada prevista'), HH(fin), `${ruH(r.h)} ${ruT('sin paradas')} · ${ruT('anochece a las {h}', {h: HH(ss)})}`)}</div>
+    ${largo ? '' : fin > ss ? `<div class="ruDa r">🌙 ${ruT('Acabarías de noche: anochece a las {h}. Sal antes o lleva frontal.', {h: HH(ss)})}</div>` : fin > +ss - 60 * 6e4 ? `<div class="ruDa">🌇 ${ruT('Vas justo de luz: anochece a las {h}. Lleva frontal por si acaso.', {h: HH(ss)})}</div>` : ''}
+    ${ra >= 50 ? `<div class="ruDa${ra >= 70 ? ' r' : ''}">💨 ${ruT('Rachas de {n} km/h: evita crestas y zonas despejadas.', {n: N(ra)})}</div>` : ''}
+    ${largo ? '' : best && best.h !== hora ? `<div class="ruDa v">⏰ ${ruT('Mejor hora para salir ese día:')} <b>${best.h}:00</b> <button class="btn ruDb" style="margin-left:6px">${ruT('Ponerla')}</button></div>` : best ? `<div class="ruDa v">⏰ ${ruT('Es la mejor hora para salir ese día.')}</div>` : `<div class="ruDa">⏰ ${ruT('Ese día ya no da tiempo a hacerla entera con luz.')}</div>`}
+    <div class="note" style="margin-top:7px">${ruT('Previsión de Open-Meteo para la altitud de cada punto.')}</div>`;
+  const b = c.querySelector('.ruDb'); if (b) b.onclick = () => {S.hora = best.h; pinta();};
 }
 // 26 dic. 2026 (Pedro): arriba de la ficha, desplegable de día (y de punto, si hay varios) y las horas en recuadros, de izquierda a derecha.
 // La usan todas las pantallas de Rutas y Escapadas. J = respuestas de Open-Meteo; P = [[nombre del punto],…]; c = tarjeta; nom = nombre de la ruta o sitio;
