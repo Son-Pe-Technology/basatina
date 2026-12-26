@@ -1,18 +1,32 @@
 {
-"t": "2026-12-26T10:50Z",
+"t": "2026-12-26T11:20Z",
 "items": [
+{
+"t": "Alerta por una nueva estafa mediante SMS con falsos premios detectada en Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/alerta-nueva-estafa-mediante-sms-falsos-premios-detectada-navarra-847206-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T11:17Z",
+"c": "Navarra"
+},
+{
+"t": "La Guardia Civil detecta estafa de SMS con falsos premios en Navarra",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/la-guardia-civil-alerta-de-una-nueva-estafa-en-navarra-mediante-sms-con-falsos-premios/",
+"f": "Pamplona Actual",
+"d": "2026-12-26T11:07Z",
+"c": "Sucesos"
+},
+{
+"t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/incidencia-gripe-continua-alza-navarra-78-hospitalizados-semana-previa-navidad-847205-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T10:58Z",
+"c": "Navarra"
+},
 {
 "t": "'Cali weed': la marihuana de alta potencia que inunda Europa y promete \"una subida mental alegre o creativa\"",
 "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/26/cali-weed-marihuana-alta-potencia-inunda-europa-promete-subida-mental-alegre-creativa-847202-122.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T10:33Z",
-"c": "Navarra"
-},
-{
-"t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
-"u": "https://www.europapress.es/navarra/noticia-incidencia-gripe-continua-alza-navarra-78-hospitalizados-semana-previa-navidad-20261226110001.html",
-"f": "Europa Press",
-"d": "2026-12-26T10:00Z",
 "c": "Navarra"
 },
 {
@@ -142,6 +156,13 @@
 "c": "Navarra"
 },
 {
+"t": "Pablo y Rafa, dos hermanos de Barañáin y un sueño común: \"Al final, todo es fruto del esfuerzo\"",
+"u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/26/pablo-rafa-dos-hermanos-baranain-sueno-comun-final-fruto-esfuerzo-847101-30.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Navarra"
+},
+{
 "t": "La adjudicación de la empresa mixta de vivienda sigue pendiente más de un año después de su licitación",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/adjudicacion-empresa-mixta-vivienda-sigue-pendiente-ano-licitacion-845914-15.html",
 "f": "Diario de Navarra",
@@ -156,29 +177,8 @@
 "c": "Deportes"
 },
 {
-"t": "Pablo y Rafa, dos hermanos de Barañáin y un sueño común: \"Al final, todo es fruto del esfuerzo\"",
-"u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/26/pablo-rafa-dos-hermanos-baranain-sueno-comun-final-fruto-esfuerzo-847101-30.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Voluntariado católico de Km 0",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/voluntariado-catolico-km-0-847163-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Andar, leer y ayudar a otros: así cambia el día a día de los navarros a partir de los 55 años",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/andar-leer-ayudar-otros-asi-cambia-dia-dia-navarros-partir-55-anos-846283-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "La indignación médica sale a la calle",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/indignacion-medica-sale-calle-847131-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Navarra"
@@ -200,6 +200,20 @@
 {
 "t": "La actividad en Tajonar no se detiene",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/26/actividad-tajonar-no-detiene-847165-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "La indignación médica sale a la calle",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/indignacion-medica-sale-calle-847131-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Andar, leer y ayudar a otros: así cambia el día a día de los navarros a partir de los 55 años",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/andar-leer-ayudar-otros-asi-cambia-dia-dia-navarros-partir-55-anos-846283-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Navarra"
@@ -443,13 +457,6 @@
 "c": "Navarra"
 },
 {
-"t": "Un peatón de 72 años trasladado al hospital tras ser atropellado por un coche en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/25/peaton-72-anos-trasladado-hospital-atropellado-coche-pamplona-847123-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-25T09:23Z",
-"c": "Sucesos"
-},
-{
 "t": "El Rey apoya una España diversa y aboga por mantener la conexión común",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/el-rey-defiende-una-espana-plural-y-diversa-y-llama-a-preservar-lo-que-nos-conecta/",
 "f": "Pamplona Actual",
@@ -471,13 +478,6 @@
 "c": "Navarra"
 },
 {
-"t": "Hombre de 72 años atropellado en plena Nochebuena en la avenida Juan Pablo II de Pamplona",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/herido-un-hombre-de-72-anos-tras-ser-atropellado-la-tarde-de-nochebuena-en-la-avenida-juan-pablo-ii-de-pamplona/",
-"f": "Pamplona Actual",
-"d": "2026-12-25T08:54Z",
-"c": "Sucesos"
-},
-{
 "t": "La despedida de Chuchín Ibáñez o el Gran Concierto de Año Nuevo, en la programación navideña del Teatro Gayarre",
 "u": "https://www.europapress.es/navarra/noticia-despedida-chuchin-ibanez-gran-concierto-ano-nuevo-programacion-navidena-teatro-gayarre-20261225090548.html",
 "f": "Europa Press",
@@ -494,13 +494,6 @@
 {
 "t": "Sopla dos veces, da el doble de la tasa de alcohol permitida y recurre la multa en Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/25/sopla-dos-veces-da-doble-tasa-alcohol-permitida-recurre-multa-pamplona-846969-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-25T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "¿Tiene algo que ver cuánto ganas con a quién votas? Así se vota en Navarra según el nivel de renta",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/25/ver-ganas-votas-asi-vota-navarra-nivel-renta-847069-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-25T04:00Z",
 "c": "Navarra"
@@ -601,13 +594,6 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/gigante-egoista-llega-baranain-opera-sobre-amistad-transformador-arte-20261224_3499908.html",
 "f": "COPE",
 "d": "2026-12-24T12:23Z",
-"c": "Navarra"
-},
-{
-"t": "Cáritas apela al poder de los pequeños gestos con su campaña de Navidad 'Todo empieza en alguien'",
-"u": "https://www.cope.es/emisoras/navarra/noticias/caritas-apela-pequenos-gestos-campana-navidad-empieza-alguien-20261224_3499819.html",
-"f": "COPE",
-"d": "2026-12-24T11:06Z",
 "c": "Navarra"
 }
 ]
