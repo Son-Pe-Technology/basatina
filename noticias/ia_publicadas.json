@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "92246c3111c2",
+   "pub": "2026-12-26T19:05Z",
+   "titulo": "Controlado un incendio de vegetación en Goizueta",
+   "texto": "Este sábado se declaró un incendio en el paraje de Loitzate, en Goizueta, que afectó a matorrales y monte bajo. La zona presenta compleja accesibilidad. Los bomberos recibieron el aviso a las 12.09 horas y lograron extinguir el fuego a lo largo del día.\n\nEn las labores de extinción participaron efectivos del parque de Cordovilla, bomberos voluntarios de la zona, un helicóptero especializado, agentes de la Policía Foral y personal de Medio Ambiente. No hubo personas afectadas ni fue necesario realizar traslados a centros sanitarios.",
+   "pueblo": "Goizueta",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/controlado-un-incendio-de-vegetacion-en-una-zona-de-dificil-acceso-de-goizueta/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-controlado-incendio-vegetacion-goizueta-20261226172000.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "5bc31931d90b",
+   "pub": "2026-12-26T19:05Z",
+   "titulo": "Se desprende la fachada de una vivienda en ruinas en Oteiza",
+   "texto": "Parte de la fachada de una vivienda abandonada se derrumbó este sábado en Oteiza, en la carretera de Tafalla, sin causar heridos. El incidente fue reportado a las 15:58 horas.\n\nLos escombros cayeron sobre la vía pública. Bomberos del parque de Estella, agentes de la Policía Foral y autoridades municipales acudieron al lugar. Según los primeros datos, no había personas en la zona afectada.\n\nLas tareas de limpieza se realizaron con maquinaria pesada. La carretera permanece acordonada mientras se realiza una evaluación técnica de la estructura.",
+   "pueblo": "Oteiza",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/desprendida-parte-de-la-fachada-de-una-vivienda-en-ruinas-en-oteiza/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/26/desprendimiento-oteiza-moviliza-bomberos-policias-847231-19.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "080a1d81c569",
    "pub": "2026-12-26T18:28Z",
    "titulo": "Berriozar y Barañáin celebran San Esteban con actos tradicionales",
@@ -2464,39 +2502,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-movimiento-de-pensionistas-de-iruna-sobre-las-polemicas-lonas-en-una-obra-junto-a-la-misericordia-no-solo-no-nos-gusta-no-nos-hace-ni-punetera-gracia/"
     }
    ]
-  },
-  {
-   "id": "a7c13e310a4f",
-   "pub": "2026-12-10T22:37Z",
-   "titulo": "Un herido leve en una colisión de dos coches en el polígono de Arazuri",
-   "texto": "Dos vehículos chocaron este jueves en el Polígono Industrial de Arazuri, en la Cendea de Olza, dejando a un hombre con lesiones leves. El suceso se registró alrededor de las 14:04 horas y movilizó a varios efectivos de emergencia hasta la zona.\n\nEl Servicio de Emergencias activó a los bomberos del parque de Cordovilla, agentes de la Policía Foral y una ambulancia de soporte vital básico. Según los datos facilitados, el herido sufrió una contusión de carácter leve y fue trasladado al Hospital Universitario de Navarra para recibir atención médica.\n\nNo se han facilitado más detalles sobre las circunstancias del accidente, el estado actual del herido ni el número de ocupantes de los vehículos implicados.",
-   "pueblo": "Arazuri",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/herido-leve-hombre-37-anos-choque-dos-vehiculos-arazuri-845412-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/herido-leve-un-hombre-de-37-anos-tras-una-colision-entre-dos-vehiculos-en-el-poligono-de-arazuri/"
-    }
-   ]
-  },
-  {
-   "id": "efd26701ee19",
-   "pub": "2026-12-10T22:36Z",
-   "titulo": "Un profesor navarro colabora en «Evolution», finalista a los Premios Forqué",
-   "texto": "Andrés Muñoz, docente de Creanavarra especializado en Animación 3D, Efectos Visuales y Videojuegos, ha participado en el desarrollo de «Evolution», un largometraje de animación que ha logrado colarse entre los cuatro finalistas de los Premios Forqué 2026 en la categoría de Mejor Largometraje de Animación. El film es una coproducción del estudio bilbaíno The Thinklab, con distribución de Beta Fiction Spain.\n\nMuñoz trabajó en diferentes aspectos del universo visual del proyecto: diseño de espacios, vehículos, elementos de utilería y definición del esquema cromático. Su labor contribuyó a conformar una película que mezcla técnica de animación 3D con una trama de aventura y comedia dirigida a público familiar. Los directores del film son Julio Soto Gúrpide y Zayra Muñoz Domínguez.\n\nLa historia gira en torno a un personaje llamado Zoe. Un agente extraterrestre desconocido fusiona su material genético con el de sus mascotas exóticas, provocando metamorfosis inesperadas: los seres humanos adquieren rasgos de animales y estos últimos comienzan a comportarse como personas. La trama se desarrolla como una aventura cómica en la que los protagonistas deben aprender a coexistir y colaborar para restaurar la normalidad.\n\nLa selección de «Evolution» como finalista supone un reconocimiento a la industria audiovisual española. Los Premios Forqué, organizados por EGEDA, eligieron esta película y tres más —«Tadeo Jones y la lámpara maravillosa», «La violinista», y «Winnipeg, el barco de la esperanza»— entre ocho opciones en competencia. La ceremonia de entrega tendrá lugar el 19 de diciembre en Madrid.\n\nDesde Creanavarra subrayan que contar con profesores que trabajan activamente en proyectos audiovisuales de nivel nacional aporta valor diferencial a la formación del alumnado. Según la institución, esta vinculación directa con la industria permite que los estudiantes accedan a herramientas, metodologías y procesos reales del sector creativo, trasladando el aprendizaje del aula a las dinámicas profesionales.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/un-profesor-de-creanavarra-participa-en-evolution-pelicula-de-animacion-espanola-finalista-a-los-premios-forque/"
-    }
-   ]
   }
  ],
- "t": "2026-12-26T17:05Z"
+ "t": "2026-12-26T19:05Z"
 }
