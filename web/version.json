@@ -1,5 +1,5 @@
 {
- "version": 1198,
+ "version": 1199,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -314,7 +314,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "58d4920f6c2b3d75ad3fbbba0bd82110e0ad70ac",
-  "index.html": "3f40f1e4469fda71198b32d8581a9c00d72f278f",
+  "index.html": "dac0a1265a3412246d992fb260c160c341485aca",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -387,7 +387,7 @@
   "retoques-28nov.js": "d335f34fb3ec7cb3b7e03c8367c3f696588be827",
   "reyno-cinzel-400.woff2": "0be240fb634956022a5ec7f9cbe0c5ed25991cff",
   "reyno-cinzel-700.woff2": "e30aae05f7c2fe1671c2c65688424c7c68827ecb",
-  "reyno-datos.js": "ffbf55d279eb524e8e90bef674259baf9ea6a496",
+  "reyno-datos.js": "9f5087e43bab09c5500640229fac8e8a383a165f",
   "reyno-fell-it.woff2": "a50b0f7926ac8484172554e2469f36297d224723",
   "reyno-fell.woff2": "967e40d3a745dee1c8a0604c597669386c098fe1",
   "reyno-garamond-600.woff2": "cedad1a1152bd819c76f3f6cf29fc8b8f4f36334",
