@@ -2430,12 +2430,9 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
 /* 26 dic. 2026 · el tiempo por horas en las rutas (rutas-ui.js y btt-plus.js) [euskera, inglés, francés] */
 (function () {
   const T = {
-    'Hora a hora': ['Orduz ordu', 'Hour by hour', 'Heure par heure'], 'Hora': ['Ordua', 'Time', 'Heure'], 'Cielo': ['Zerua', 'Sky', 'Ciel'],
-    'Temp.': ['Tenp.', 'Temp.', 'Temp.'], 'Lluvia': ['Euria', 'Rain', 'Pluie'], 'Prob. lluvia': ['Euri prob.', 'Rain prob.', 'Prob. pluie'],
-    'Toca otro día arriba para ver sus horas.': ['Ukitu goiko beste egun bat haren orduak ikusteko.', 'Tap another day above to see its hours.', 'Touchez un autre jour ci-dessus pour voir ses heures.'],
-    'No hay previsión por horas para ese día.': ['Ez dago orduz orduko iragarpenik egun horretarako.', 'No hourly forecast for that day.', 'Pas de prévisions horaires pour ce jour.'],
-    '🕐 Hora a hora en la salida': ['🕐 Orduz ordu irteeran', '🕐 Hour by hour at the start', '🕐 Heure par heure au départ'],
-    'En verde, las horas que vas a estar en ruta.': ['Berdez, ibilbidean egongo zaren orduak.', 'In green, the hours you will be on the route.', 'En vert, les heures où vous serez sur le parcours.']
+    'El tiempo por horas': ['Eguraldia orduz ordu', 'Weather by the hour', 'La météo heure par heure'], 'Mañana': ['Bihar', 'Tomorrow', 'Demain'], 'Día': ['Eguna', 'Day', 'Jour'], 'Punto de la ruta': ['Ibilbideko puntua', 'Point on the route', 'Point du parcours'],
+    'mm: lluvia que caería en esa hora · 💧: probabilidad de que llueva': ['mm: ordu horretan egingo lukeen euria · 💧: euria egiteko probabilitatea', 'mm: rain expected in that hour · 💧: chance of rain', 'mm : pluie prévue dans l’heure · 💧 : probabilité de pluie'],
+    'No hay previsión por horas para ese día.': ['Ez dago orduz orduko iragarpenik egun horretarako.', 'No hourly forecast for that day.', 'Pas de prévisions horaires pour ce jour.']
   };
   const R = window.I18N_RU = window.I18N_RU || {}, I = window.I18N || {};
   ['eu', 'en', 'fr'].forEach((l, k) => {R[l] = R[l] || {}; for (const s in T) {if (!(s in R[l])) R[l][s] = T[s][k]; if (I[l] && !(s in I[l])) I[l][s] = T[s][k];}});
