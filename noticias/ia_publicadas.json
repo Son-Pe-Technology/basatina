@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "080a1d81c569",
+   "pub": "2026-12-26T18:28Z",
+   "titulo": "Berriozar y Barañáin celebran San Esteban con actos tradicionales",
+   "texto": "Berriozar organiza este sábado 26 de diciembre un amplio programa de Fiestas Txikis dedicadas a San Esteban, con actividades repartidas entre la mañana en el Casco Antiguo y la tarde en diferentes puntos del municipio.\n\nLa jornada arranca a las 10.30 con las auroras de la Coral Elkarrekin y el bandeo y repique de campanas. A partir de las 11.00, un tren turístico conectará la parada del frontón Lantzeluze con el Casco Antiguo, priorizando el transporte de personas mayores. La función religiosa de San Esteban, que cantará la Coral Elkarrekin, comienza a las 12.00 horas. Después, a las 12.45, tiene lugar el baile de los mayordomos, con actuaciones de Hulargi y Txori Zuri, y la distribución tradicional de torrijas y moscatel para quien lleve su vaso. Los Gaiteros de Berriozar cerrarán este momento con danzas populares.\n\nPor la tarde, a las 15.00 se sirve comida popular en el colegio Mendialdea, con animación de los acordeonistas Xabi y Ander durante el tiempo de sobremesa. Entre las 17.00 y 19.30, el tren turístico volverá a conectar desde la calle Etxaburua, junto al Ayuntamiento, hacia Mendialdea. De 18.00 a 20.00, el Kulturgune acogerá talleres de Circus Park para menores de 12 años, mientras que la Banda de Música Doinua actuará en el Auditorio (entrada a 3 euros).\n\nLa Txaranga Jaia protagonizará la bajada desde Mendialdea a las 19.30 horas. El evento concluye a las 20.30 en la plaza Euskal Herria con el torico de fuego. Según Diario de Navarra, Barañáin también celebra San Esteban este sábado, aunque no especifica el programa de actividades.",
+   "pueblo": "Berriozar",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/26/san-esteban-dia-presumir-baranain-847218-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-berriozar/berriozar-celebra-este-sabado-san-esteban-con-auroras-torrijas-y-torico-de-fuego/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-26T18:28Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "efb4efbce9df",
    "pub": "2026-12-26T17:05Z",
    "titulo": "Dos mujeres heridas tras atropello en Pamplona",
@@ -2474,25 +2496,6 @@
      "u": "https://pamplonaactual.com/pamplona-actual/un-profesor-de-creanavarra-participa-en-evolution-pelicula-de-animacion-espanola-finalista-a-los-premios-forque/"
     }
    ]
-  },
-  {
-   "id": "785b7ace69d7",
-   "pub": "2026-12-10T17:20Z",
-   "titulo": "Pamplona aprueba presupuesto de 14,9 millones para escuelas infantiles en 2027",
-   "texto": "El organismo autónomo de Escuelas Infantiles de Pamplona ha elevado a Pleno su proyecto presupuestario para 2027, dotado con 14,9 millones de euros. Esto representa un crecimiento del 15,6% respecto a 2026. La aprobación definitiva ocurrirá el 17 de diciembre. Los doce centros municipales acogen a más de mil menores de entre cero y tres años.\n\nLa mayor inversión corresponde a retribuciones y costes laborales, con 13,1 millones. Esta partida aumenta un 17,1% debido a varios factores: una revisión salarial del 5% prevista para el próximo año, incrementos por antigüedad y cambios de categoría profesional, además de seguros, cursos de formación y ayudas sociales para la plantilla.\n\nLos gastos de funcionamiento descienden a 1,6 millones, un 3,6% menos. Esta reducción responde al ajuste conforme a lo ejecutado en 2026 y a que el mantenimiento de inmuebles pasará a depender del contrato general municipal desde septiembre, buscando eficiencia. Las inversiones alcanzan 267.500 euros para trabajos de conservación, acondicionamiento de espacios exteriores y valla protectora en la Escuela Infantil Mendillorri, adaptaciones frente a olas de calor, y renovación de equipos y mobiliario.\n\nLos ingresos proceden de las tasas pagadas por usuarios, comedor del personal y fondos municipales por importe de 13,8 millones, además de los 267.500 euros para inversión. El servicio de comedor público genera ingresos estimados en 880.000 euros. El Departamento de Educación del Gobierno de Navarra financia aproximadamente el 60% de los gastos de personal y funcionamiento.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/pamplona-destinara-14-9-millones-euros-escuelas-infantiles-845398-16.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-de-presupuesto-de-escuelas-infantiles-para-el-ano-que-viene"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-26T17:05Z"
