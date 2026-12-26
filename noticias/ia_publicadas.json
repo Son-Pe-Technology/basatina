@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "a011491b496b",
+   "pub": "2026-12-26T11:05Z",
+   "titulo": "Dos heridas leves en un accidente de tráfico en Corella",
+   "texto": "Un vehículo se salió de la carretera en Corella el viernes, día de Navidad, dejando dos heridas con lesiones leves. El suceso ocurrió sobre las 7.00 horas en la NA-6920, en el kilómetro 4 de esa vía, cuando el turismo impactó contra un elemento de la calzada tras abandonarla.\n\nLos servicios de emergencia acudieron al lugar con efectivos del parque de bomberos de Tudela y un equipo de emergencias sanitarias. Las dos ocupantes del vehículo sufrieron contusiones en la zona cervical de carácter leve y fueron evacuadas hacia el Hospital Reina Sofía de Tudela para su valoración y tratamiento.",
+   "pueblo": "Corella",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/26/dos-heridas-leves-accidente-trafico-corella-847195-22.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/dos-mujeres-heridas-leves-en-una-salida-de-via-en-corella/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "tiempo-2026-12-26",
    "pub": "2026-12-26T04:40Z",
    "titulo": "El tiempo hoy en Navarra: cielo nublado y rachas fuertes en la zona media",
@@ -2488,30 +2507,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "a7727d70cc28",
-   "pub": "2026-12-10T15:05Z",
-   "titulo": "Villavesa reanuda el servicio de autobús entre Pamplona y el aeropuerto de Noáin",
-   "texto": "El aeropuerto de Noáin vuelve a conectarse con la estación de autobuses de Pamplona mediante la línea A desde este viernes, 11 de diciembre. Los autobuses funcionarán con horarios sincronizados con los vuelos que despegan o llegan a la terminal, que opera conexiones hacia Madrid, Barcelona, Tenerife, Las Palmas y Sevilla.\n\nEl proyecto surge de la colaboración entre la Mancomunidad de la Comarca de Pamplona, las direcciones generales de Transporte y Turismo del Gobierno de Navarra y la gestión del aeropuerto. Hacia el aeródromo, los autobuses partirán aproximadamente hora y media antes de cada despegue, harán parada en la avenida de Zaragoza número 72 —donde conectan con las líneas 5, 16 y 19— y cubrirán el trayecto en unos veinticinco minutos, dejando a los pasajeros con sesenta y cinco minutos de margen. En el regreso, iniciarán la marcha cuarenta y cinco minutos después del aterrizaje de cada avión, se detendrán en la misma avenida y terminarán en Yanguas y Miranda, frente a la estación.\n\nLa oferta inicial comprenderá veinticinco servicios semanales de salida hacia el aeropuerto y veintiocho de regreso, con mayor número de salidas los domingos y menor concentración los miércoles. El primer autobús de la semana hacia el aeródromo partirá el lunes a las siete de la mañana; los últimos saldrán a las veinte horas veinticinco desde lunes a domingo. En sentido inverso, el más temprano será a las ocho cuarenta y cinco también los lunes, y el último circulará diariamente a las diez de la noche. La única salida sin cobertura será el vuelo madrileño de las seis cuarenta y cinco; para esa franja sigue disponible el taxi a demanda desde las cinco treinta, al coste de noventa céntimos por persona. Los horarios podrán modificarse si cambia la operativa del aeropuerto.\n\nEsta no es la primera vez que Villavesa intenta llegar al aeropuerto. En 2007 estableció una conexión que se suprimió en diciembre de 2010 por escasa demanda. Luego, entre 2017 y 2019, funcionó otra línea A que finalmente se retiró cuando se implantó el servicio de taxi. La información sobre horarios está disponible en postes, marquesinas, en la web tuvillavesa.es y en la aplicación Tu Villavesa.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-noain-beriain/nace-la-linea-a-las-villavesas-vuelven-al-aeropuerto-de-pamplona-noain-con-horarios-adaptados-a-los-vuelos/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/10/la-villavesa-al-aeropuerto-de-noain-pamplona-comienza-a-funcionar-este-viernes-radio-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/10/nace-linea-villavesa-estacion-autobuses-pamplona-aeropuerto-845358-16.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-25T12:04Z"
+ "t": "2026-12-26T11:05Z"
 }
