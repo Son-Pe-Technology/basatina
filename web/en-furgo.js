@@ -31,9 +31,12 @@ function fuRender(){const el=$('fuList');$('fuSeg').querySelectorAll('button').f
         return `<div class="st" style="align-items:flex-start"><div style="font-size:24px">${ic}</div><div style="flex:1;min-width:0"><b>${esc(s[1]||tn)}</b>
           <div class="s">📍 ${esc(s[4])}${k!=null?` · <b>${fmtN(k,k<10?1:0)} km</b>`:''} · ${esc(tn)}${s[5]===1?' · de pago':s[5]===0?' · gratis':''}${s[6]?' · '+esc(s[6])+' plazas':''}</div>
           ${sv?`<div class="s">${sv}</div>`:''}${s[10]?`<div class="s">🕒 ${esc(s[10])}</div>`:''}
-          <div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMapsPt(s[2],s[3]))}">🧭 Cómo llegar</button>${s[8]?`<button class="btn" data-url="${esc(s[8])}">🌐 Web</button>`:''}${s[9]?`<button class="btn" data-url="tel:${esc(String(s[9]).replace(/\s/g,''))}">📞 Llamar</button>`:''}</div></div></div>`;}).join('')+
+          <div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMapsPt(s[2],s[3]))}">🧭 Cómo llegar</button><button class="btn" data-fuw="${s[2]},${s[3]}" data-n="${esc(s[1]||tn)} · ${esc(s[4])}" aria-expanded="false">🌦️ El tiempo</button>${s[8]?`<button class="btn" data-url="${esc(s[8])}">🌐 Web</button>`:''}${s[9]?`<button class="btn" data-url="tel:${esc(String(s[9]).replace(/\s/g,''))}">📞 Llamar</button>`:''}</div></div></div><div class="fuW" style="display:none;padding:4px 0 10px"></div>`;}).join('')+
       (L.length>FUN?`<div class="row"><button class="btn" id="fuMas">Ver más (${fmtN(L.length-FUN,0)})</button></div>`:'')+
       `<div class="note" style="margin-top:6px">Datos: © colaboradores de OpenStreetMap (ODbL) · actualizado ${esc(F.t||'')}</div>`;
+    // 26 dic. 2026 (Pedro): el tiempo por horas de cada sitio; se pide solo al tocar el botón (son muchos sitios)
+    el.querySelectorAll('[data-fuw]').forEach(b=>b.onclick=()=>{const c=b.closest('.st').nextElementSibling,ab=c.style.display==='none';c.style.display=ab?'':'none';b.classList.toggle('on',ab);b.setAttribute('aria-expanded',ab);
+      if(ab&&typeof ruHorasLugar==='function'){const [la,lo]=b.dataset.fuw.split(',');ruHorasLugar(c,[[b.dataset.n,la,lo]],b.dataset.n);}});
     try{abBtns(el);}catch(e){}const mb=$('fuMas');if(mb)mb.onclick=()=>{FUN+=40;fuRender();};});}
 $('fuSeg').querySelectorAll('button').forEach(b=>b.onclick=()=>{FUV=b.dataset.v;FUN=40;fuRender();});
 $('fuQ').oninput=e=>{FUQ=e.target.value;FUN=40;clearTimeout(fuRender.t);fuRender.t=setTimeout(fuRender,250);};

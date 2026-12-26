@@ -423,17 +423,29 @@ async function ruTiempo(r) {
      <div class="ruWx">${d.time.map((x, i) => {const dt = new Date(x + 'T12:00'); return `<div><b>${i ? DOW[dt.getDay()] + ' ' + dt.getDate() : ruT('Hoy')}</b><span class="i">${wxIcon(d.weather_code[i], 12)}</span>
       <b>${Math.round(d.temperature_2m_max[i])}°</b> <span class="note">${Math.round(d.temperature_2m_min[i])}°</span><br><span class="note">${d.precipitation_sum[i] > 0.1 ? '💧' + ruF(d.precipitation_sum[i]) + ' mm' : '☀️ ' + ruT('seco')}</span><br><span class="note">💨 ${Math.round(d.wind_speed_10m_max[i])} km/h</span></div>`;}).join('')}</div>`;}).join('');
 }
-// 26 dic. 2026 (Pedro): arriba de la ficha, desplegable de día (y de punto, si hay varios) y las horas en recuadros, de izquierda a derecha
-function ruHorasCard(J, P) {
-  const c = document.getElementById('ruHorasC'); if (!c) return;
-  const ok = J.map((j, n) => n).filter(n => J[n] && J[n].daily && J[n].hourly), tit = `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo por horas')}</h3>`;
+// 26 dic. 2026 (Pedro): arriba de la ficha, desplegable de día (y de punto, si hay varios) y las horas en recuadros, de izquierda a derecha.
+// La usan todas las pantallas de Rutas y Escapadas. J = respuestas de Open-Meteo; P = [[nombre del punto],…]; c = tarjeta; nom = nombre de la ruta o sitio;
+// o (opcional) = {dia, de, a, alDia}: día elegido (0 = hoy), horas en ruta (en verde) y aviso al cambiar de día.
+function ruHorasCard(J, P, c, nom, o) {
+  c = c || document.getElementById('ruHorasC'); if (!c) return; o = o || {};
+  const ok = J.map((j, n) => n).filter(n => J[n] && J[n].daily && J[n].hourly), tit = ruHorasTit(nom == null ? (RU.sel ? RU.sel.n : '') : nom);
   if (!ok.length) {c.innerHTML = tit + `<div class="note">${ruT('No se pudo cargar la previsión ahora.')}</div>`; return;}
-  const D = J[ok[0]].daily.time, dia = (x, i) => {const d = new Date(x + 'T12:00'); return (i === 0 ? ruT('Hoy') + ' · ' : i === 1 ? ruT('Mañana') + ' · ' : '') + DOW[d.getDay()] + ' ' + d.getDate();};
-  c.innerHTML = `${tit}<div class="note">${ruE(RU.sel ? RU.sel.n : '')}</div><div class="ruHSel"><select class="town" id="ruHD" aria-label="${ruT('Día')}">${D.map((x, i) => `<option value="${x}">${dia(x, i)}</option>`).join('')}</select>
-    ${ok.length > 1 ? `<select class="town" id="ruHP" aria-label="${ruT('Punto de la ruta')}">${ok.map(n => `<option value="${n}">${ruE(P[n][0].split(' · ')[0])}</option>`).join('')}</select>` : ''}</div><div id="ruHT"></div>`;
-  const sd = document.getElementById('ruHD'), sp = document.getElementById('ruHP'), pinta = () => ruHorasPon(document.getElementById('ruHT'), J[sp ? +sp.value : ok[0]].hourly, sd.value);
-  if (new Date().getHours() >= 20 && D[1]) sd.value = D[1];   // si ya es tarde, de entrada mañana
-  sd.onchange = pinta; if (sp) sp.onchange = pinta; pinta();
+  const n0 = new Date(), hoy = `${n0.getFullYear()}-${String(n0.getMonth() + 1).padStart(2, '0')}-${String(n0.getDate()).padStart(2, '0')}`;
+  const D = J[ok[0]].daily.time.filter(x => x >= hoy), dia = (x, i) => {const d = new Date(x + 'T12:00'); return (i === 0 ? ruT('Hoy') + ' · ' : i === 1 ? ruT('Mañana') + ' · ' : '') + DOW[d.getDay()] + ' ' + d.getDate();};
+  c.innerHTML = `${tit}<div class="ruHSel"><select class="town ruHD" aria-label="${ruT('Día')}">${D.map((x, i) => `<option value="${x}">${dia(x, i)}</option>`).join('')}</select>
+    ${ok.length > 1 ? `<select class="town ruHP" aria-label="${ruT('Punto de la ruta')}">${ok.map(n => `<option value="${n}">${ruE(P[n][0].split(' · ')[0])}</option>`).join('')}</select>` : ''}</div><div class="ruHT"></div>`;
+  const sd = c.querySelector('.ruHD'), sp = c.querySelector('.ruHP'), pinta = () => ruHorasPon(c.querySelector('.ruHT'), J[sp ? +sp.value : ok[0]].hourly, sd.value, o.de, o.a);
+  const i0 = o.dia != null ? o.dia : n0.getHours() >= 20 ? 1 : 0; if (D[i0]) sd.value = D[i0];   // si ya es tarde, de entrada mañana
+  if (sp && ok.includes(c._pt)) sp.value = c._pt;
+  sd.onchange = () => {if (o.alDia) o.alDia(D.indexOf(sd.value)); else pinta();}; if (sp) sp.onchange = () => {c._pt = +sp.value; pinta();}; pinta();
+}
+const ruHorasTit = nom => `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo por horas')}</h3>${nom ? `<div class="note">${ruE(nom)}</div>` : ''}`;
+// la misma tarjeta para cualquier sitio: pide ella la previsión. pts = [[nombre, latitud, longitud],…] (moto, picnic y furgo)
+async function ruHorasLugar(c, pts, nom) {
+  if (!c || !pts.length) return;
+  c.innerHTML = ruHorasTit(nom) + `<div class="note" style="min-height:190px">${ruT('Cargando la previsión…')}</div>`;
+  const j = await getJSON(`${OM}?latitude=${pts.map(p => (+p[1]).toFixed(4)).join(',')}&longitude=${pts.map(p => (+p[2]).toFixed(4)).join(',')}&daily=weather_code&hourly=temperature_2m,precipitation,precipitation_probability,weather_code&forecast_days=4${TZ}`);
+  if (c.isConnected) ruHorasCard(Array.isArray(j) ? j : [j], pts, c, nom);
 }
 // Recuadros por horas de un día («AAAA-MM-DD»): cielo, temperatura, lluvia (mm) y probabilidad. Están las 24 h y se empieza a ver
 // por las 7; si es hoy, desde la hora actual. de/a (opcional): horas en ruta, en verde (se empieza por ahí). La usa también btt-plus.js.
