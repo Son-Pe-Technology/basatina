@@ -1,6 +1,27 @@
 {
-"t": "2026-12-26T12:20Z",
+"t": "2026-12-26T12:50Z",
 "items": [
+{
+"t": "El Ministerio de Cultura adquiere el fondo de la escritora Ana María Matute por 130.000 euros",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/ministerio-cultura-adquiere-fondo-escritora-ana-maria-matute-130-000-euros-847213-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T12:38Z",
+"c": "Economía"
+},
+{
+"t": "CGT defienden las pensiones públicas como un \"derecho colectivo\" y rechaza discursos que \"cuestionan su sostenibilidad\"",
+"u": "https://www.europapress.es/navarra/noticia-cgt-defienden-pensiones-publicas-derecho-colectivo-rechaza-discursos-cuestionan-sostenibilidad-20261226132819.html",
+"f": "Europa Press",
+"d": "2026-12-26T12:28Z",
+"c": "Navarra"
+},
+{
+"t": "'Last Christmas' logra un récord histórico en las listas británicas 10 años después de la muerte de George Michael",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/last-christmas-logra-record-historico-listas-britanicas-10-anos-muerte-george-michael-847211-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T12:22Z",
+"c": "Navarra"
+},
 {
 "t": "Fascinante, perversa y brillante, así es 'Puedes verlo todo', la película de la que todo el mundo habla",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/fascinante-perversa-brillante-asi-puedes-verlo-pelicula-mundo-habla-847210-104.html",
@@ -23,6 +44,13 @@
 "c": "Sucesos"
 },
 {
+"t": "La Guardia Civil alerta de tentativas de estafa mediante SMS con falsos premios",
+"u": "https://www.europapress.es/navarra/noticia-guardia-civil-alerta-tentativas-estafa-sms-falsos-premios-20261226122046.html",
+"f": "Europa Press",
+"d": "2026-12-26T11:20Z",
+"c": "Sucesos"
+},
+{
 "t": "Alerta por una nueva estafa mediante SMS con falsos premios detectada en Navarra",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/alerta-nueva-estafa-mediante-sms-falsos-premios-detectada-navarra-847206-15.html",
 "f": "Diario de Navarra",
@@ -41,6 +69,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/incidencia-gripe-continua-alza-navarra-78-hospitalizados-semana-previa-navidad-847205-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T10:58Z",
+"c": "Navarra"
+},
+{
+"t": "Un proyecto piloto busca combatir la soledad no deseada de personas mayores con diversas capacidades",
+"u": "https://www.europapress.es/navarra/noticia-proyecto-piloto-busca-combatir-soledad-no-deseada-personas-mayores-diversas-capacidades-20261226114748.html",
+"f": "Europa Press",
+"d": "2026-12-26T10:47Z",
 "c": "Navarra"
 },
 {
@@ -170,13 +205,6 @@
 "c": "Navarra"
 },
 {
-"t": "Resultados “positivos” del comedor para mayores de Echavacoiz",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/26/resultados-positivos-comedor-mayores-echavacoiz-847160-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Pablo y Rafa, dos hermanos de Barañáin y un sueño común: \"Al final, todo es fruto del esfuerzo\"",
 "u": "https://www.diariodenavarra.es/noticias/deportes/2026/12/26/pablo-rafa-dos-hermanos-baranain-sueno-comun-final-fruto-esfuerzo-847101-30.html",
 "f": "Diario de Navarra",
@@ -184,18 +212,18 @@
 "c": "Navarra"
 },
 {
-"t": "La adjudicación de la empresa mixta de vivienda sigue pendiente más de un año después de su licitación",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/adjudicacion-empresa-mixta-vivienda-sigue-pendiente-ano-licitacion-845914-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Economía"
-},
-{
 "t": "Anai Morales, el último ejemplo de las cesiones trampolín en Osasuna",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/26/anai-morales-ultimo-ejemplo-cesiones-trampolin-osasuna-847083-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Deportes"
+},
+{
+"t": "Resultados “positivos” del comedor para mayores de Echavacoiz",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/26/resultados-positivos-comedor-mayores-echavacoiz-847160-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Navarra"
 },
 {
 "t": "Voluntariado católico de Km 0",
@@ -226,6 +254,13 @@
 "c": "Navarra"
 },
 {
+"t": "La adjudicación de la empresa mixta de vivienda sigue pendiente más de un año después de su licitación",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/adjudicacion-empresa-mixta-vivienda-sigue-pendiente-ano-licitacion-845914-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Economía"
+},
+{
 "t": "La indignación médica sale a la calle",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/indignacion-medica-sale-calle-847131-15.html",
 "f": "Diario de Navarra",
@@ -252,20 +287,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Cultura"
-},
-{
-"t": "'Asesinato en el Museo', una novela en homenaje a Mª Ángeles Mezquíriz",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/asesinato-museo-novela-homenaje-ma-angeles-mezquiriz-847156-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Cultura"
-},
-{
-"t": "Jotta Mateo, el comercial de Cárcar que se ha lanzado a escribir",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/jotta-mateo-comercial-carcar-lanzado-escribir-847169-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "Corella registra accidente con dos mujeres heridas leves tras salida de vía",
@@ -329,13 +350,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-25T17:36Z",
 "c": "Sucesos"
-},
-{
-"t": "Integrantes del centro ocupacional El Molino elaboran los regalos navideños que la UN ha entregado a sus empleados",
-"u": "https://www.europapress.es/navarra/noticia-integrantes-centro-ocupacional-molino-elaboran-regalos-navidenos-entregado-empleados-20261225160247.html",
-"f": "Europa Press",
-"d": "2026-12-25T15:02Z",
-"c": "Navarra"
 },
 {
 "t": "La ‘app’ navarra que permite organizar por adelantado los menús para grupos en restaurantes",
@@ -574,34 +588,6 @@
 "f": "COPE",
 "d": "2026-12-24T14:03Z",
 "c": "El tiempo"
-},
-{
-"t": "Fotos de la llegada de Papa Noel a Tudela rapelando desde un edificio de 50 metros",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/24/fotos-llegada-papa-noel-tudela-rapelando-edificio-50-metros.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T12:39Z",
-"c": "Navarra"
-},
-{
-"t": "Esteban Moneo presenta 'La partida', un thriller sobre los secretos que se ocultan en Tudela: \"Lo que no quería es que la gente esté buscando al asesino\"",
-"u": "https://www.cope.es/emisoras/navarra/noticias/esteban-moneo-presenta-partida-thriller-sobre-secretos-ocultan-tudela-no-queria-gente-buscando-asesino-20261224_3499905.html",
-"f": "COPE",
-"d": "2026-12-24T12:27Z",
-"c": "Navarra"
-},
-{
-"t": "La emotiva reflexión de José Luis Marco en Nochebuena que nos recuerda lo que de verdad importa",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/emotiva-reflexion-jose-luis-marco-nochebuena-recuerda-verdad-importa-20261224_3499917.html",
-"f": "COPE",
-"d": "2026-12-24T12:24Z",
-"c": "Navarra"
-},
-{
-"t": "El gigante egoísta llega a Barañáin: una ópera sobre la amistad y el poder transformador del arte",
-"u": "https://www.cope.es/emisoras/navarra/noticias/gigante-egoista-llega-baranain-opera-sobre-amistad-transformador-arte-20261224_3499908.html",
-"f": "COPE",
-"d": "2026-12-24T12:23Z",
-"c": "Navarra"
 }
 ]
 }
