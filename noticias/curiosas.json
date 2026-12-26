@@ -1,14 +1,7 @@
 {
-"t": "2026-12-26T11:25Z",
-"turno": "2026-12-26-m",
+"t": "2026-12-26T13:25Z",
+"turno": "2026-12-26-t",
 "dest": [
-{
-"k": "2026-12-22-t",
-"t": "Productos gourmet de Galicia, panadería artesanal y un récord Guinness aterrizan en un local de Vigo",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPejlYQU1XVUtzb3d0eThaMGcxd1ZvZFQ2bUxsVU5wWGQ1MU1JV1ZhVURrbDVzRlRzUkFtOE1uR21EYmxobFVRMFhQVFhDVW5XWXF2NTRDalJERGwwNy1obi1pelVET2d6VHJ6WTk2SV9WcUlQVHV2XzZXdWJUaW5zVTIyT3FCUEVvVHJMTGF2TWRhc01XY2hfNkx3RFJXaF9MbTVOc05uYTVUY2IwdnVyVjhrZktxVWZlMXBpVXMzemhtV2U5TFZhRUpYUGp2bHPSAdQBQVVfeXFMUG9CalVTM2RPNE96V0FoT1JBWXVudkpCNjRBTUxhdkhTeVhzT24yUTUtWHlteTdUX05wenU2ZHBnOUJEWmZINHFtNVdobXdpQzhyNWtvX0p4Y3lVQTh3VE91WUhIZzRfU3NzSUlnWDZhRjJsVHhFc2dZc3I1ckJRZ3FlRW5OY1NGMUlEVXdvTGdDNHZGTDBWTGVGeFhxSHF2Xy1tWUtoR19TQk9zMUhaTjJ4TFJ5Ry11ZTVIYVFfOHpmZHhFendmLS1ELTFTTEtTLXVqbHM?oc=5",
-"f": "Metropolitano.gal",
-"d": "2026-12-22T13:57Z"
-},
 {
 "k": "2026-12-22-n",
 "t": "El pueblo perfecto para recorrer a pie y comer la mejor longaniza de España: un récord Guinness, una plaza de fachadas pintadas y Conjunto Histórico desde 1975",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVp6Ui1fR3doTzdPVDF2X2FvWHZaUXhOZzE3RTRlTlktM0FjWkdRWXBoVFVQMnlSTldWT0IzVnJqRVdKQzFCdU9kV01pY01aM3Q0VGk2NVFXU0xyZjdTNHRaMFhPSS1qSWpoQ2pVaWNVcWp0dl9lRU1DeEtpSzlrTHlaSjdjMHBrM3Q1MzU3cVdTSUU1YUlmTGdjcXRveTdlZHpMbzJWcHVnMzZTR1FnNE96cGx2ZXZnaFVqUHQ5TnlUZF9rTHhYdmlKQdIBywFBVV95cUxOMmc1WU1nczFTdU1iQ3V5a2xBaHB6aVJXam9nWDFUU3Zwal9QSVBVUnFoVW00a3psUEY5N3pxaUs4UEhSN3lyS1RUa2xPbldSMXJWc1cyUG03azJSazlsYlhBM3FqcDF0d2k0Uy1QOWI5ZjN2UHRDU1U2dVR1Yk1RcGxoeFBTMTJHSTNHYnh0emhZWTBXajY0YWZrRVhMczhxLWF1S0llTkVMUDlXWENobzltZzlMdnBHbFBiV29UTjdPR2I2OWw0bmluNA?oc=5",
 "f": "Ultima Hora",
 "d": "2026-12-26T03:47Z"
+},
+{
+"k": "2026-12-26-t",
+"t": "El muérdago bate un récord insólito: su ADN alcanzaría los 60 metros si se pudiera estirar",
+"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVKcFhCbXFOU003SFR6ZjJwWVB6cUJqejlIUWRMcnMyTUNmSElXUmZsSDAtN1VBZWFObUdiQ01td3kzNzFMdWdvd3FsS0tWYzhOOUloMllIN3U5RmcxSTJyeTRkQk04N0lrMGhGTTFMdDJkWjRWY1VnZVQtaTZkUGxOODlsQThOWUZzQXNvTzV0NkZJbmt1N0l4SU0tZU80N0JFNFlMSE52NFJxcG9qX2w5OHllTTNoLVJHVm1wSG5EQdIBxwFBVV95cUxONllMc1VyenlGWTc4WEdMZE9iM0RlUF8wMUZJTG9EOGtjVXIwbHFOb1RoZTdVRlg0dHRhX0dnYU9YTlVQbEpzUW5wUmFERTl4azBFOGJsTUt4ZVRWT3JNZ1N0ckRsZndlcWNlem5CN29ZZ05WQUNtNy0yYUV6OW1KYnFfTkRKb3BEMFlFRmlUd3VlSWYza3BUWFo4cjF6enVMVHBHeF9rT05hWTJvWktidGpWZ2lRUWtoTEtPMV9WYzgtSDQzckM0?oc=5",
+"f": "El Debate",
+"d": "2026-12-26T10:44Z"
 }
 ],
 "items": [
@@ -100,7 +100,7 @@
 "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDNOcjhLRGtEUVhKbjViRHIwNFRsckZfNkJEV3pzOFV6dmFYZGR3aGd3TC1sWHRfYTNNSHpuV3RKYXI1UzRpTE80d2ZNRTNCa2ZTbWd0NmpjcHRtZ0t2X3U5bDdnVERPXzVzMUE0c2ZNaFBHNnhuWG9HN0NLbEhVN042NnZacVppLThWdnJjYVNGQVQ0MDBFMlZrMG14VHl1UlNNWTNTUjlVaEFRUTQ3bXRkS19uc3JiN3g1WDVqMUh4bG9na2JIQ1ltV3ZlWXlCbk1IbjFQbw?oc=5",
 "f": "El Confidencial",
 "d": "2026-12-25T12:20Z",
-"p": 6
+"p": 5
 },
 {
 "t": "El muérdago bate un récord insólito: su ADN alcanzaría los 60 metros si se pudiera estirar",
@@ -115,6 +115,13 @@
 "f": "Telecinco",
 "d": "2026-12-26T09:00Z",
 "p": 4
+},
+{
+"t": "Canelones de pollo, manzana y foie con salsa gorgonzola: una receta diferente y divertida para celebrar el día de San Esteban",
+"u": "https://www.20minutos.es/gastronomia/recetas/canelones-pollo-manzana-foie-salsa-gorgonzola-receta-diferente-divertida-celebrar-dia-san-esteban_7075173_0.html",
+"f": "20minutos",
+"d": "2026-12-26T11:00Z",
+"p": 3
 },
 {
 "t": "El divertido baile de Almudena Cid y su padre para celebrar la Navidad",
@@ -180,32 +187,25 @@
 "p": 3
 },
 {
+"t": "El \"terrorífico\" origen del 'Santa Claus ibérico', según un investigador de mitología en España: \"Antiguamente el Olentzero tenía poco de amable\"",
+"u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
+"f": "Telecinco",
+"d": "2026-12-24T04:00Z",
+"p": 3
+},
+{
 "t": "El curioso detalle de Youssouf Fofana con un exjugador del Sevilla FC",
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBFSVllTjgtNFNiaklESEFOS2t2cFhmYXNoQXFmT0tJR203aC0wSm9DX2U0SlZreFhua1lkQWdSVFpva1U5a1ltQm5SdzQxMjlEUFVoRVd3SlozTW9JVks2dHBGUnI5elk0TWpiT2F2MmhvVlBRNzQwTGtVd2NWQW0xSTlzSUhCMkVuMUJqSjMydjk4WWRZZ0tiQjlSYmUxdXkzb09XYmY1UnNP?oc=5",
 "f": "Diario de Sevilla",
 "d": "2026-12-25T13:07Z",
-"p": 3
+"p": 2
 },
 {
 "t": "El curioso negocio inmobiliario de Kyle Wiltjer",
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3ktWDh3VWYzS1BRVkRkS3dIWGFRZmdCUGt4UnFZRmNaT3pLbFlHaG04WW9EYmVwQWJ1NVdXV1RxM2gwRjVtcTBYZWo0LUN1dzhLcUNUTGJhNFZ3bldraTcxbUpVU0VsOXBBUEp2TkxOQkNHSGtIbDhwU290ZmFKRUI5c3lmYjExWXdjWkhhR2VsY1Bzaklv?oc=5",
 "f": "Málaga Hoy",
 "d": "2026-12-25T11:55Z",
-"p": 3
-},
-{
-"t": "Dos astronautas de la NASA, un supuesto ovni y la felicitación de Navidad más curiosa de la historia",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNnBqWmh0Tk1QdWRPYmpNbWFCbzdRSXItTlppRXRfNkVGTUhjVHZ5VnRWU2hlQVdtcWdKMGY2b1VBY3BXQ2h4WmQ3OWZFWWtvOS1OX0xsbXVlbkdpYW1KZlZTT3FXdHhoMU9MLXJMdW1KNU5pZEFINFNvdHpZZUdiRm42Qlp4ZlV1Ql9TN2owT1ZZLURRNmh1VVgzOFdyTWR0eXptbFBhWnA2b3ZJQjdNbUdSVlRSMEVJOWh2bnVTenVieGhLYlFsSGRBTkVham8?oc=5",
-"f": "El Nacional.cat",
-"d": "2026-12-24T12:09Z",
-"p": 3
-},
-{
-"t": "El \"terrorífico\" origen del 'Santa Claus ibérico', según un investigador de mitología en España: \"Antiguamente el Olentzero tenía poco de amable\"",
-"u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
-"f": "Telecinco",
-"d": "2026-12-24T04:00Z",
-"p": 3
+"p": 2
 },
 {
 "t": "De verso de Machado a obra de arte: la curiosa exposición de Soria hecha con doce panderetas",
@@ -254,13 +254,6 @@
 "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVVhQbUdVYldldHNGNEdyV0w4dFktVFJpVWFUV29hbzA1bGNUQ3BvWi1PWEJlc1R0bXFlQkdnZ2hkNWE0RDc2UUFXbzJ0RDNfYnJhYnlCdENTbXVYWHV0bldyeW5ST1VYNUNkSTlWTUZWTUVoV0hQRVlZN1h3Q2ZNUDJFdWtIV0Roc04ydWFSVGVodmxndEHSAZsBQVVfeXFMTWhmSTFiRUVTMGtyQWlIb3hZczFoS3BPYVQ5OUN6S1pWSmctSDEtTWg4ZWhkbURycmpqZmZWLVAwSVFvTEVJc3V3WDVmaTFiQ29WaEF0anVUZXhkdk1xdW1vTHZIQWZ2endaT3pDZVAxQ2ZLZmpPZnpVTTA5d01iV3NNY3NRSkd5QkkzY0o1ZjB2Uk1IejBaOUtBNVE?oc=5",
 "f": "La Nueva España",
 "d": "2026-12-24T18:50Z",
-"p": 2
-},
-{
-"t": "Loles León y Gonzalo Miró revelan la surrealista escena con la que se conocieron",
-"u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdFVUVjREWEU3VklTTDFjZ1JhdTRXdWdrWVpYZDZxc2hoRVBJaDg3TnNUYXlxMlA0RTZ0eFI0c25BSkFqalFvazRVOElnTjhPbWNwM18yblBLVXhQcGtrazdYVF8zNm1qV2FfeEZ3a0VRdF9uSDY5VURmQXcwemJnam1SVDd3b3QwVHVfTTNLR3g0Q2xWMXJkVG1qSHVLVkF3M29QYmxGYVl6X2VFdkVBN0cwSndfVkE0YlBSdDFCQzl0NkVjMkww?oc=5",
-"f": "Diez Minutos ES",
-"d": "2026-12-24T11:47Z",
 "p": 2
 },
 {
