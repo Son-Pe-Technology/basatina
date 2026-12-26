@@ -1,5 +1,5 @@
 {
- "version": 1203,
+ "version": 1204,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -314,7 +314,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "1485fdef5cd605d129ed0274f8f24d17abd274aa",
-  "index.html": "1c6c1b22ab4a40725446241b455abff47eab65f8",
+  "index.html": "545982ce9c75591c32549c8f9ff1be94cb7b85dd",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -345,7 +345,7 @@
   "mejoras-sonia.js": "2c7a18641e4dbc80d832efa62854929c5732f5c0",
   "mejoras.js": "a17799873662017132cc2718c515760a0a666e55",
   "menu-botones.js": "fb5e090b7e09c00501785c8c386c1686e0a472e5",
-  "menu-cristal.js": "dffe8bd5e28a0f464aecc77ec014a84a40a4f7dd",
+  "menu-cristal.js": "3c140733dabbf1da58bcfb46cedff7a911e11b2f",
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "8859a5719b5cf314507c63b82e544be3579d0778",
   "menu6.js": "3161248ec8c0c381ffec9a5e9ee92ea268c7b3cd",

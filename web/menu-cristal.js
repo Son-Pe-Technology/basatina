@@ -267,6 +267,15 @@ if(grid)new MutationObserver(ms=>{if(!dr.classList.contains('on'))return;
   const g=grid.querySelector('.dgroup.m6G.open');if(!g)return;g.classList.remove('open');if(ULT)abre(ULT);})
   .observe(grid,{attributes:true,subtree:true,attributeFilter:['class']});
 window.mcRepinta=pinta;
+/* 26 dic. 2026 (Pedro): los grupos que van directos a su pantalla (Para los peques) no tienen panel y les faltaba la X.
+   Se pone dentro de la propia sección, igual que la de los paneles, y vuelve al menú. */
+(()=>{const cs=document.createElement('style');cs.textContent=`
+html body section>button.mcXS{position:absolute!important;top:12px;right:16px;z-index:5!important;width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:0!important;margin:0!important;cursor:pointer;
+  border-radius:14px!important;background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.45)!important;box-shadow:none!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html body section.mcSolo.mcSolo.ecOn>#pvSec .cfLupa{top:19px!important;right:70px!important}`;document.head.appendChild(cs);
+  GRUPOS.filter(g=>typeof g[3]==='string'&&g[3].startsWith(SOLO)).forEach(g=>{const s=$('t-'+g[3].slice(SOLO.length));if(!s||s.querySelector(':scope>.mcXS'))return;
+    const b=document.createElement('button');b.type='button';b.className='mcXS';b.setAttribute('aria-label','Cerrar y volver al menú');b.innerHTML=CRUZ;
+    b.onclick=()=>{ULT=null;try{menu(true);}catch(e){}};s.classList.add('mcSolo');s.appendChild(b);});})();
 /* para estilo-cristal.js: la foto del grupo de cada apartado (la usan las secciones que no tienen foto propia) */
 window.mcFotoDe=t=>{for(const g of GRUPOS){const L=g[3]===DEP?DEP_PROPIOS.map(x=>x[0]).concat(['deporte']):typeof g[3]==='string'?[g[3].replace(SOLO,'')]:g[3];
   if(L.includes(t))return fotoDe(g);}return null;};
