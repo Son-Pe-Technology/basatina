@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "f86cb162ef26",
+   "pub": "2026-12-26T11:36Z",
+   "titulo": "La Guardia Civil alerta de estafas por SMS con premios falsos",
+   "texto": "La Guardia Civil ha puesto en aviso a la población navarra sobre un fraude que se propaga mediante mensajes de texto. Los delincuentes envían SMS donde aseguran que el destinatario ha ganado un premio y lo invitan a hacer clic en un enlace para reclamarlo, haciéndose pasar por un servicio de atención al cliente.\n\nEste tipo de estafa, conocida como \"smishing\", busca que los usuarios accedan a páginas web falsificadas para capturar información sensible: datos personales, números de cuenta bancaria, contraseñas o códigos de acceso. La Guardia Civil advierte que los ciberdelincuentes aprovechan períodos como las actuales fechas navideñas, cuando proliferan los sorteos y promociones comerciales, para aumentar sus posibilidades de éxito engañando con la promesa de ganancias inexistentes.\n\nLa institución recomienda una serie de medidas preventivas: no abrir enlaces de remitentes desconocidos, desconfiar de premios de concursos en los que no se ha participado, no compartir nunca datos personales, bancarios, claves o códigos de verificación, y no realizar pagos para supuestamente cobrar un premio. Asimismo, sugiere verificar cualquier información relevante directamente en los canales oficiales de las empresas.\n\nSi alguien ha facilitado datos de su cuenta, debe avisar inmediatamente a su banco. Las víctimas de estafa deben guardar los SMS y cualquier otra prueba y presentar una denuncia ante la Guardia Civil. Para consultas o sospechas, está disponible el teléfono 062.",
+   "pueblo": "Navarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/alerta-nueva-estafa-mediante-sms-falsos-premios-detectada-navarra-847206-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/la-guardia-civil-alerta-de-una-nueva-estafa-en-navarra-mediante-sms-con-falsos-premios/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "a011491b496b",
    "pub": "2026-12-26T11:05Z",
    "titulo": "Dos heridas leves en un accidente de tráfico en Corella",
@@ -2484,30 +2503,7 @@
      "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/reyno-gourmet-celebrara-20o-aniversario-reivindicando-navarra-gourmet-cotidiano-845348-84.html"
     }
    ]
-  },
-  {
-   "id": "3df5d4eaf555",
-   "pub": "2026-12-10T15:05Z",
-   "titulo": "Navarra apuesta por el sector aeroespacial con 40 millones en 2027",
-   "texto": "El Gobierno foral presentó este jueves un plan estratégico para impulsar el sector aeroespacial navarro durante 2027-2029, con un presupuesto cercano a los 40 millones de euros. El sector, que agrupa a 35 empresas y entidades navarras en los subsectores de espacio, aeronáutica y drones, genera en torno a 950 empleos directos y una facturación agregada de unos 500 millones de euros.\n\nEn el último año, el sector ha crecido significativamente: la facturación ha aumentado entre 100 y 140 millones respecto a 2025, mientras que el empleo se ha incrementado entre 200 y 250 puestos. De la facturación total, 185 millones corresponden de forma directa a actividad aeroespacial. El crecimiento anual del sector se sitúa entre el 8% y el 20% según el subsector, lo que sitúa a Navarra ante una oportunidad importante de diversificación económica.\n\nLa estrategia se estructura en tres ejes: impulsar el crecimiento de empresas actuales mediante apoyo a licitaciones públicas, financiación y desarrollo de talento; ampliar la cadena de valor identificando proyectos estratégicos y atrayendo nuevas empresas en nichos competitivos; y reforzar el posicionamiento internacional de Navarra con espacios de prueba, misiones empresariales y desarrollo del Polo Aeroespacial de Estella.\n\nEl plan cuenta con actuaciones transversales para reforzar el ecosistema, como mantener un catálogo empresarial actualizado, adecuar convocatorias públicas y monitorizar la evolución del sector. El Gobierno foral destaca que las ayudas a inversión para grandes empresas y pymes, junto con el apoyo financiero de Sodena, serán instrumentos clave para impulsar el crecimiento y la internacionalización.\n\nLa implementación se apoya en la colaboración entre AIN, NAITEC, Tracasa Global y Sodena, que coordinan grupos de trabajo especializados en cada subsector. Sodena coordina el despliegue general de la estrategia mientras que las otras tres entidades lideran los trabajos en aeronáutica, drones y espacio respectivamente.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/las-empresas-navarras-que-operan-en-el-sector-aeroespacial-preven-facturar-hasta-140-millones-mas-que-en-2025/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/10/navarra-impulsa-apuesta-aeroespacial-presupuesto-cercano-40-millones-2027-845374-84.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-gobierno-foral-ve-sector-aeroespacial-oportunidad-consolidarse-diversificar-economia-navarra-20261210133805.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-26T11:05Z"
+ "t": "2026-12-26T11:36Z"
 }
