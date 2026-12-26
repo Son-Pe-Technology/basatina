@@ -2430,7 +2430,7 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
 /* 26 dic. 2026 · el tiempo por horas en las rutas (rutas-ui.js y btt-plus.js) [euskera, inglés, francés] */
 (function () {
   const T = {
-    'El tiempo por horas': ['Eguraldia orduz ordu', 'Weather by the hour', 'La météo heure par heure'], 'Mañana': ['Bihar', 'Tomorrow', 'Demain'], 'Día': ['Eguna', 'Day', 'Jour'], 'Punto de la ruta': ['Ibilbideko puntua', 'Point on the route', 'Point du parcours'],
+    'El tiempo por horas': ['Eguraldia orduz ordu', 'Weather by the hour', 'La météo heure par heure'], 'Mañana': ['Bihar', 'Tomorrow', 'Demain'], 'Día': ['Eguna', 'Day', 'Jour'], '🌦️ El tiempo': ['🌦️ Eguraldia', '🌦️ Weather', '🌦️ Météo'], 'Punto de la ruta': ['Ibilbideko puntua', 'Point on the route', 'Point du parcours'],
     'mm: lluvia que caería en esa hora · 💧: probabilidad de que llueva': ['mm: ordu horretan egingo lukeen euria · 💧: euria egiteko probabilitatea', 'mm: rain expected in that hour · 💧: chance of rain', 'mm : pluie prévue dans l’heure · 💧 : probabilité de pluie'],
     'No hay previsión por horas para ese día.': ['Ez dago orduz orduko iragarpenik egun horretarako.', 'No hourly forecast for that day.', 'Pas de prévisions horaires pour ce jour.']
   };

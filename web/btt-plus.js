@@ -64,15 +64,17 @@ window.btPlus=function(r,M){const host=$('peF');if(!host)return;
   S={r,M,ini,dur,traza:tieneTraza,dia:ahora.getHours()>=16?1:0,hora:h0,P:null,ele:null,top:null,ex:[],sel:null};
   const div=document.createElement('div');div.id='btX';
   div.innerHTML=`<div class="card"><b>🌦️ El tiempo en la ruta</b><div class="note">Para el día y la hora a la que sales. Previsión en el punto exacto de salida${tieneTraza?' y en lo más alto, a su altitud':''}.</div>
-      <select class="town" id="btD" aria-label="Día" style="width:100%;margin:6px 0 0"></select><div id="btHs"></div><div class="btHora"><span class="note">Salgo a las</span><input type="range" id="btH" min="6" max="20" step="1"><b id="btHv"></b></div>
+      <select class="town" id="btD" aria-label="Día" style="width:100%;margin:6px 0 0"></select><div class="btHora"><span class="note">Salgo a las</span><input type="range" id="btH" min="6" max="20" step="1"><b id="btHv"></b></div>
       <div id="btW" class="note">Cargando previsión…</div></div>
     ${tieneTraza?`<div class="card"><b>⛰️ Perfil de la ruta</b><div id="btPerI" class="note">Calculando altitudes…</div><canvas class="btPer" id="btPer"></canvas>
       <div class="btLey"><span>🟩 &lt;4 %</span><span>🟨 4‑8 %</span><span>🟧 8‑12 %</span><span>🟥 &gt;12 %</span><span>· toca el perfil para verlo en el mapa</span></div></div>`:''}
     <div class="card"><b>🎒 Cómo prepararte</b><div id="btP" class="note">…</div></div>
     ${tieneTraza?'<div class="card"><b>📍 Por el camino</b><div id="btC" class="note">…</div></div>':''}`;
   host.appendChild(div);
-  const dias=['Hoy','Mañana','Pasado'],wd=['dom.','lun.','mar.','mié.','jue.','vie.','sáb.'];
-  $('btD').innerHTML=dias.map((t,i)=>{const d=new Date(Date.now()+i*864e5);return `<option value="${i}"${i===S.dia?' selected':''}>${t} · ${wd[d.getDay()]} ${d.getDate()}</option>`;}).join('');
+  // 26 dic. 2026 (Pedro): el tiempo por horas, arriba del todo, como en las rutas a pie (rutas-ui.js)
+  if(typeof ruHorasCard==='function'){const hc=document.createElement('div');hc.className='card';hc.id='btHr';hc.innerHTML=ruHorasTit(r.n)+'<div class="note" style="min-height:190px">Cargando la previsión…</div>';host.prepend(hc);}
+  const dias=['Hoy','Mañana','Pasado',''],wd=['dom.','lun.','mar.','mié.','jue.','vie.','sáb.'];
+  $('btD').innerHTML=dias.map((t,i)=>{const d=new Date(Date.now()+i*864e5);return `<option value="${i}"${i===S.dia?' selected':''}>${t?t+' · ':''}${wd[d.getDay()]} ${d.getDate()}</option>`;}).join('');
   $('btD').onchange=()=>{S.dia=+$('btD').value;tiempo();};
   const H=$('btH');H.value=S.hora;$('btHv').textContent=S.hora+':00';H.oninput=()=>{S.hora=+H.value;$('btHv').textContent=S.hora+':00';tiempo(true);};
   if(tieneTraza)mapaExtra();
@@ -146,11 +148,12 @@ async function tiempo(soloPinta){const el=$('btW');if(!el)return;
   if(!soloPinta||!S.w){const top=S.top&&S.top[2]-(S.ele?Math.min(...S.ele):0)>150?S.top:null;   // solo si arriba hay 150 m más que abajo
     const ini=[S.ini[0],S.ini[1],S.ele?S.ele[0]:''];const pts=top?[ini,top]:[ini];
     if(S.traza&&!S.ele&&$('btPerI')&&/Calculando/.test($('btPerI').textContent))return;   // espera a tener el perfil
-    try{const d=await prevision(pts);S.w=d;S.wTop=!!top;}catch(e){el.textContent='No se ha podido cargar la previsión ahora.';return;}}
+    try{const d=await prevision(pts);S.w=d;S.wTop=!!top;}catch(e){if($('btHr'))ruHorasCard([],[],$('btHr'),S.r.n);el.textContent='No se ha podido cargar la previsión ahora.';return;}}
   const d=S.w,a=d[0].hourly,t0=new Date();t0.setHours(0,0,0,0);const dia=new Date(+t0+S.dia*864e5),ds=dia.toISOString().slice(0,10);
   const fecha=a.time.map(s=>new Date(s)),dIdx=d[0].daily.time.indexOf(new Date(+dia+12*36e5).toISOString().slice(0,10));
   const sr=new Date(d[0].daily.sunrise[dIdx]),ss=new Date(d[0].daily.sunset[dIdx]);
   const ini=new Date(+dia+S.hora*36e5),fin=new Date(+ini+S.dur*36e5);
+  if($('btHr'))ruHorasCard(d,[['Salida'],['Punto más alto']],$('btHr'),S.r.n,{dia:S.dia,de:S.hora,a:S.hora+S.dur,alDia:i=>{S.dia=i;$('btD').value=i;tiempo(true);}});   // en verde, las horas en ruta
   const idx=fecha.map((f,i)=>[f,i]).filter(([f])=>f>=new Date(+ini-36e5+1)&&f<fin).map(x=>x[1]);if(!idx.length){el.textContent='Sin previsión para ese día.';return;}
   const vals=(D,k)=>idx.map(i=>D.hourly[k][i]).filter(v=>v!=null);
   const tIni=a.temperature_2m[idx[0]],top=S.wTop?d[1].hourly:null;
@@ -185,7 +188,6 @@ async function tiempo(soloPinta){const el=$('btW');if(!el)return;
     ${W.cara>.35?`<div class="btAv">💨 Llevarás el viento de cara en ${F(W.cara*100)} % de la ruta.</div>`:''}
     ${best&&best.h!==S.hora?`<div class="btAv v">⏰ Mejor hora para salir ese día: <b>${best.h}:00</b> <button class="btn" id="btBest" style="margin-left:6px">Ponerla</button></div>`:best?'<div class="btAv v">⏰ Es la mejor hora para salir ese día.</div>':'<div class="btAv">⏰ Ese día no da tiempo a hacerla entera con luz desde ahora.</div>'}
     <div class="note" style="margin-top:4px">Fuente: Open‑Meteo (modelos AROME y ECMWF) en el punto exacto${top?' y a su altitud':''}. Duración ${S.r.dur?'oficial':'estimada por distancia y desnivel'}.</div>`;
-  if(typeof ruHorasPon==='function'&&d[0].daily.time[dIdx])ruHorasPon($('btHs'),a,d[0].daily.time[dIdx],S.hora,S.hora+S.dur);   // recuadros por horas en la salida; en verde, las horas en ruta
   const bb=$('btBest');if(bb)bb.onclick=()=>{S.hora=best.h;$('btH').value=best.h;$('btHv').textContent=best.h+':00';tiempo(true);};
   prepara();}
 

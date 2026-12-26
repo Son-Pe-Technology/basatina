@@ -59,7 +59,7 @@ function moRender(){const O=window.OCIO,el=$('moL');if(!O||!O.moto||!O.moto.leng
     <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,0)} km</b></div><div><span class="note">Tiempo</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>${r.mx!=null?`<div><span class="note">Punto más alto</span><b>${r.mx} m</b></div>`:''}</div>
     <div class="note" style="margin-top:4px">${esc(r.via.join(' → '))}</div></div>`).join('');
   el.querySelectorAll('[data-id]').forEach(c=>c.onclick=()=>{MOSEL=c.dataset.id;moRender();window.scrollTo(0,0);});}
-function moFicha(r){$('moF').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:17px">🏍️ ${esc(r.n)}</b><button class="btn" id="moX">✕</button></div>
+function moFicha(r){$('moF').innerHTML=`<div class="card" id="moHr"></div><div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:17px">🏍️ ${esc(r.n)}</b><button class="btn" id="moX">✕</button></div>
    <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div><div><span class="note">Tiempo (sin paradas)</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>
    ${r.up!=null?`<div><span class="note">Subida acumulada</span><b>${fmtN(r.up,0)} m</b></div>`:''}${r.mx!=null?`<div><span class="note">Altitud</span><b>${r.mn}–${r.mx} m</b></div>`:''}</div>
    <canvas id="moMap" class="amMap" style="margin-top:8px"></canvas>${perfil(r.alt)}<div style="margin-top:6px">${esc(r.txt)}</div>
@@ -68,6 +68,8 @@ function moFicha(r){$('moF').innerHTML=`<div class="card"><div class="row" style
   $('moL').innerHTML='';$('moX').onclick=()=>{MOSEL=null;MOM=null;moRender();};
   MOM=NavMap('moMap',(x,P)=>{x.lineCap='round';x.lineJoin='round';ring(x,P,r.line);x.strokeStyle='#fff';x.lineWidth=7;x.stroke();ring(x,P,r.line);x.strokeStyle='#d35400';x.lineWidth=4;x.stroke();
     (r.wp||[]).forEach((p,i)=>{const [px,py]=P(p[0],p[1]);x.beginPath();x.arc(px,py,6,0,7);x.fillStyle=i===0?'#2e7d32':i===r.wp.length-1?'#c62828':'#fff';x.fill();x.strokeStyle='#000';x.lineWidth=1.5;x.stroke();});},()=>{});
+  // 26 dic. 2026 (Pedro): el tiempo por horas arriba, en cada pueblo o puerto de la ruta (rutas-ui.js)
+  if(typeof ruHorasLugar==='function')ruHorasLugar($('moHr'),(r.wp||[]).map((p,i)=>[(r.via||[])[i]||'',p[0],p[1]]).filter((p,i,L)=>p[0]&&L.findIndex(q=>q[0]===p[0])===i),r.n);else $('moHr').remove();
   const b=bboxOf([r.line]);setTimeout(()=>MOM.fit(b.s,b.n,b.w,b.e),30);
   $('moGo').onclick=()=>{const w=r.wp||[];if(w.length<2)return;const o=w[0],d=w[w.length-1],v=w.slice(1,-1).map(p=>p.join(',')).join('|');abre(`https://www.google.com/maps/dir/?api=1&origin=${o.join(',')}&destination=${d.join(',')}&travelmode=driving${v?'&waypoints='+encodeURIComponent(v):''}`);};
   $('moGpx').onclick=()=>gpx('BasatiNA moto - '+r.n,r.line);
@@ -136,13 +138,14 @@ function piRender(){if(!window.MONTE_GEO){$('piL').innerHTML=falta('Los merender
   window.__piV=L;PIM.draw();
   $('piL').innerHTML=`<div class="card"><b>${L.length} sitios</b>${L.slice(0,120).map((p,i)=>`<div class="st" data-i="${i}" style="cursor:pointer"><div><b>${p.k==='a'?'🌳':'🧺'} ${esc(p.n)}</b><div class="s">${[p.p,p.dem,p.barb?'🔥 barbacoa':'',p.dk!=null?fmtN(p.dk,1)+' km':''].filter(Boolean).map(esc).join(' · ')}</div></div><span>›</span></div>`).join('')}${L.length>120?'<div class="note">Busca un pueblo o usa «Cerca de mí» para ver más.</div>':''}</div>`;
   $('piL').querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{const p=L[+d.dataset.i];PISEL=p;PIM.fit(p.pt[0]-.02,p.pt[0]+.02,p.pt[1]-.03,p.pt[1]+.03);piFicha(p);});}
-function piFicha(p){$('piF').innerHTML=`<div class="card" style="border-color:${p.k==='a'?'#2e7d32':'#ef6c00'}"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">${p.k==='a'?'🌳':'🧺'} ${esc(p.n)}</b><button class="btn" id="piX">✕</button></div>
+function piFicha(p){$('piF').innerHTML=`<div class="card" id="piHr"></div><div class="card" style="border-color:${p.k==='a'?'#2e7d32':'#ef6c00'}"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">${p.k==='a'?'🌳':'🧺'} ${esc(p.n)}</b><button class="btn" id="piX">✕</button></div>
   ${p.p?`<div class="note">📍 ${esc(p.p)}</div>`:''}${p.barb?'<div class="st"><b>🔥 Barbacoa</b><span>Sí</span></div>':''}${p.veg?`<div class="st"><b>🌳 Vegetación</b><span style="text-align:right">${esc(p.veg)}</span></div>`:''}
   ${p.eq?`<div class="st"><b>🪑 Equipamiento</b><span style="text-align:right">${esc(p.eq)}</span></div>`:''}${p.park?`<div class="st"><b>🅿️ Aparcamiento</b><span style="text-align:right">${esc(p.park)}</span></div>`:''}${p.pais?`<div class="st"><b>🏞️ Paisaje</b><span>${esc(p.pais)}</span></div>`:''}
   <div class="row"><button class="btn pri" id="piGo">🧭 Cómo llegar</button><button class="btn" id="piWx">🌦️ ¿Qué tiempo hará?</button></div><div id="piW"></div></div>`;
   $('piX').onclick=()=>{$('piF').innerHTML='';PISEL=null;PIM.draw();};$('piGo').onclick=()=>abre(`https://www.google.com/maps/dir/?api=1&destination=${p.pt[0]},${p.pt[1]}`);
   $('piWx').onclick=async()=>{const j=await getJSON(`${OM}?latitude=${p.pt[0]}&longitude=${p.pt[1]}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=4${TZ}`);if(!j||!j.daily)return;
     $('piW').innerHTML='<div class="row" style="margin-top:6px">'+j.daily.time.map((d,i)=>`<div style="flex:1;text-align:center"><div class="note">${i?new Date(d+'T12:00').toLocaleDateString(LOC,{weekday:'short'}):'Hoy'}</div><div style="font-size:24px">${wxIcon(j.daily.weather_code[i],12)}</div><b>${Math.round(j.daily.temperature_2m_max[i])}°</b><div class="note">☔ ${j.daily.precipitation_probability_max[i]}%</div></div>`).join('')+'</div>';};
+  if(typeof ruHorasLugar==='function')ruHorasLugar($('piHr'),[[p.n,p.pt[0],p.pt[1]]],[p.n,p.p].filter(Boolean).join(' · '));else $('piHr').remove();
   $('piF').scrollIntoView({behavior:'smooth',block:'nearest'});}
 (function(){['piB','piS'].forEach(i=>$(i).onchange=piRender);$('piQ').oninput=piRender;
   $('piYo').onclick=async()=>{try{await myPos();PIYO=true;piRender();PIM.fit(MYPOS.la-.12,MYPOS.la+.12,MYPOS.lo-.16,MYPOS.lo+.16);}catch(e){toast(e.message);}};})();
