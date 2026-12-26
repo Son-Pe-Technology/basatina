@@ -1,5 +1,5 @@
 {
-"t": "2026-12-26T08:20Z",
+"t": "2026-12-26T08:45Z",
 "items": [
 {
 "t": "CIVICAN programa más de 70 actividades gratuitas centradas en el silencio este invierno",
@@ -7,6 +7,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-26T08:20Z",
 "c": "Navarra"
+},
+{
+"t": "Dos heridas leves en un accidente de tráfico en Corella",
+"u": "https://www.europapress.es/navarra/noticia-dos-heridas-leves-accidente-trafico-corella-20261226091147.html",
+"f": "Europa Press",
+"d": "2026-12-26T08:11Z",
+"c": "Sucesos"
 },
 {
 "t": "La Joven Orquesta de Pamplona presenta Tango & Rebelión en el Teatro Gayarre",
@@ -562,13 +569,6 @@
 "c": "Navarra"
 },
 {
-"t": "La mayoría de los clientes solicitan llevarse las sobras del restaurante a casa",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-consumo/dos-de-cada-tres-consumidores-ya-piden-en-el-restaurante-llevarse-a-casa-la-comida-que-sobra/",
-"f": "Pamplona Actual",
-"d": "2026-12-24T15:39Z",
-"c": "Navarra"
-},
-{
 "t": "Siete decisiones para pagar menos IRPF en Navarra que debes tomar antes de fin de año",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/24/siete-decisiones-pagar-irpf-navarra-debes-tomar-ano-dnexclusivo-846876-15.html",
 "f": "Diario de Navarra",
@@ -644,20 +644,6 @@
 "f": "Cadena SER",
 "d": "2026-12-24T09:42Z",
 "c": "Sucesos"
-},
-{
-"t": "La Policía Foral pide precaución en los desplazamientos por carretera en Navidad",
-"u": "https://cadenaser.com/navarra/2026/12/24/la-policia-foral-apela-a-la-precaucion-ante-la-operacion-salida-de-navidad-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-24T08:37Z",
-"c": "Sucesos"
-},
-{
-"t": "Una comitiva de 700 personas y 200 animales acompañará a Olentzero en las calles de Pamplona",
-"u": "https://cadenaser.com/navarra/2026/12/24/una-comitiva-de-700-personas-y-200-animales-acompanara-a-olentzero-en-las-calles-de-pamplona-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-24T08:35Z",
-"c": "Navarra"
 }
 ]
 }
