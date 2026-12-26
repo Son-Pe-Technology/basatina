@@ -5204,7 +5204,7 @@ function pvsShow(t){const el0=document.getElementById('pvSec');if(!isBna()||t===
   let el=el0;if(!el){el=document.createElement('div');el.id='pvSec';el.innerHTML='<canvas></canvas><div class="pvsC"></div><div class="pvsT"></div>';}
   if(el.parentNode!==sec)sec.insertBefore(el,sec.firstChild);
   const tit=(TITLES[t]||'').replace(typeof EMO!=='undefined'?EMO:/^\W+/,'').replace(/^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+/,'').trim()||'BasatiNA';
-  el.querySelector('.pvsT').innerHTML=`${bnTile(t,24,46)}<div><b>${esc==='aurora'&&!TITLES[t]?'BasatiNA':arEsc(tit)}</b><small>${PVS_SUB[esc]}</small></div>`;el.querySelector('.pvsC').innerHTML=pvsChip(t,esc);
+  el.querySelector('.pvsT').innerHTML=`${bnTile(t,24,46)}<div><b>${esc==='aurora'&&!TITLES[t]?'BasatiNA':arEsc(tit)}</b><small>${t==='peques'?'Planes para ir con niños':PVS_SUB[esc]}</small></div>`;el.querySelector('.pvsC').innerHTML=pvsChip(t,esc);
   const cv=el.querySelector('canvas'),dpr=Math.min(2,window.devicePixelRatio||1),W=el.clientWidth||360,H=el.clientHeight||150;cv.width=W*dpr;cv.height=H*dpr;cv.getContext('2d').setTransform(dpr,0,0,dpr,0,0);
   if(!PVS||PVS.esc!==esc||PVS.W!==W)PVS=Object.assign(pvsInit(esc,W,H),{W});
   if(!PVSraf)PVSraf=requestAnimationFrame(pvsTick);}
