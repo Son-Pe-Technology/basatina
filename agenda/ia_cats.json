@@ -1,20 +1,4 @@
 {
-"panavidadenlacalleactuaciondeazgaitariakir20261224": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondefolkkiss020261224": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261224": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadtallerdeartesescenicaspamplonaena20261224": {
-"cat": "teatro",
-"pq": 2
-},
 "pafestivalsantaspascuas2026conciertokiliki20261225": {
 "cat": "concierto",
 "pq": 0
@@ -173,10 +157,6 @@
 },
 "panavidad2026teatroeluniversodebrubujadisl20261226": {
 "cat": "teatro",
-"pq": 0
-},
-"panavidad2026nochebuenaenfamiliatelefonode20261224": {
-"cat": "otros",
 "pq": 0
 },
 "paespectaculodehumorgonzalojimenezbaluarte20261226": {
@@ -474,14 +454,6 @@
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"panavidad2026olentzerodepamplona20261224": {
-"cat": "otros",
-"pq": 1
-},
-"panavidad2026tallerinfantilarboldenavidadc20261224": {
-"cat": "taller",
-"pq": 2
 },
 "panavidad2026actividadeslanochedelbelenbal20261226": {
 "cat": "otros",
