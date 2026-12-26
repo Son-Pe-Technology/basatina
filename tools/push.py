@@ -13,7 +13,7 @@ tools/cuentas_limpieza.py). Sin el secreto no hace nada (y no falla).
 Los temas deben ser iguales que PushService.TEMAS (Java) y PU_T (web/push.js).
 Con --prueba (o PUSH_PRUEBA=1) se manda al tema «<tema>-prueba»: así se puede probar sin molestar a nadie.
 """
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.request
 
 PROYECTO = "basatina-9a8b5"
 TEMAS = ("desaparecidos", "avisos", "admin")   # admin: solo Pedro y Sonia (tools/admin_pendientes.py)
@@ -25,6 +25,25 @@ def _token(sa):
     c = service_account.Credentials.from_service_account_info(sa, scopes=["https://www.googleapis.com/auth/firebase.messaging"])
     c.refresh(google.auth.transport.requests.Request())
     return c.token
+
+
+def _cola_iphone(sa, tema, titulo, texto, tab):
+    """26 dic. 2026: los iPhone no entienden de temas de Firebase. Se deja el aviso en Firestore («cola_push») y el
+    servidor de casa (raspberry/avisos/avisos_iphone.py) se lo manda a los apuntados. Si falla, no pasa nada con Android."""
+    try:
+        from google.oauth2 import service_account
+        import google.auth.transport.requests
+        c = service_account.Credentials.from_service_account_info(sa, scopes=["https://www.googleapis.com/auth/datastore"])
+        c.refresh(google.auth.transport.requests.Request())
+        S = lambda v: {"stringValue": v}
+        f = {"tema": S(tema), "titulo": S(titulo), "texto": S(texto), "tab": S(tab or ""), "t": {"integerValue": str(int(time.time() * 1000))}}
+        r = urllib.request.Request("https://firestore.googleapis.com/v1/projects/%s/databases/(default)/documents/cola_push" % PROYECTO,
+                                   data=json.dumps({"fields": f}).encode(), method="POST",
+                                   headers={"Authorization": "Bearer " + c.token, "Content-Type": "application/json"})
+        urllib.request.urlopen(r, timeout=30).read()
+        print("Aviso dejado también para los iPhone.")
+    except Exception as e:
+        print("No se pudo dejar el aviso para los iPhone:", e)
 
 
 def enviar(tema, titulo, texto, tab="", prueba=None):
@@ -51,6 +70,8 @@ def enviar(tema, titulo, texto, tab="", prueba=None):
                                    headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
         with urllib.request.urlopen(r, timeout=30) as f:
             print("Aviso enviado a «%s»: %s" % (destino, json.loads(f.read()).get("name", "")))
+        if not prueba and tema != "admin":
+            _cola_iphone(json.loads(sa), tema, titulo, texto, tab)
         return True
     except Exception as e:
         cuerpo = getattr(e, "read", lambda: b"")()

@@ -1,0 +1,10 @@
+# Cada 5 minutos, a y 4, a y 9… (un poco después del vigilante de la lluvia)
+[Unit]
+Description=BasatiNA: los demás avisos para los iPhone, cada 5 minutos
+
+[Timer]
+OnCalendar=*:04/5
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

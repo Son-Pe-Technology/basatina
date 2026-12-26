@@ -197,6 +197,21 @@ def main():
         prueba(49, 'A manda otro enseguida (límite de 1 min)', 'denegado', lambda: evento(A['uid'], A['tok'], EV[4]))
         prueba(50, 'B lee el evento pendiente', 'denegado', lambda: pide(f"{FS}/eventos_gente/{EV[3]}", tok=B['tok']))
         prueba(51, 'A borra el evento pendiente', 'denegado', lambda: commit([{'delete': nom('eventos_gente', EV[3])}], A['tok']))
+        # --- avisos de los iPhone (26 dic. 2026) ---
+        PAID = (R * 6)[:32]
+        docs += [nom('pushavisos', PAID)]
+        def pa(id_=PAID, **mas):
+            f = {'ep': S('https://web.push.apple.com/prueba'), 'k': S('x'), 'a': S('x'), 'cfg': S('{}'), 'on': {'booleanValue': False},
+                 't': I(int(datetime.datetime.now().timestamp() * 1000)), 'v': I(1)}
+            f.update(mas)
+            return pide(f'{FS}/pushavisos/{id_}?key={KEY}', {'fields': f}, metodo='PATCH')
+        prueba(52, 'Sin entrar, un iPhone apunta sus avisos', 'permitido', lambda: pa())
+        prueba(53, 'Sin entrar, lee los avisos de un iPhone', 'denegado', lambda: pide(f'{FS}/pushavisos/{PAID}?key={KEY}'))
+        prueba(54, 'Dirección de avisos que no es de Apple, Google…', 'denegado', lambda: pa(ep=S('https://malo.example.com/x')))
+        prueba(55, 'Con una fecha de hace un día', 'denegado', lambda: pa(t=I(int(datetime.datetime.now().timestamp() * 1000) - 86400000)))
+        prueba(56, 'Con un campo de más', 'denegado', lambda: pa(nombre=S('x')))
+        prueba(57, 'Sin entrar, deja un aviso para todos en la cola', 'denegado', lambda: pide(f'{FS}/cola_push?key={KEY}', {'fields': {'tema': S('avisos')}}))
+        prueba(58, 'Sin entrar, el iPhone borra lo suyo', 'permitido', lambda: pide(f'{FS}/pushavisos/{PAID}?key={KEY}', metodo='DELETE'))
     finally:
         # --- limpiar SIEMPRE ---
         try:
