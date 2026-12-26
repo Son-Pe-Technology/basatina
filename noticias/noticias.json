@@ -1,8 +1,15 @@
 {
-"t": "2026-12-26T13:50Z",
+"t": "2026-12-26T14:20Z",
 "items": [
 {
-"t": "Detenido tras apuñalar a tres personas, una de ellas herida de gravedad, en el Parque Etxebarria de Bilbao",
+"t": "Herido un hombre en Jaén tras ser recogido por el camión de la basura al encontrarse dentro de un contenedor",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/26/herido-hombre-jaen-recogido-camion-basura-encontrarse-contenedor-847219-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T14:16Z",
+"c": "Sucesos"
+},
+{
+"t": "Detenido tras apuñalar a tres ancianos, uno de ellos herido de gravedad, en el Parque Etxebarria de Bilbao",
 "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/26/detenido-apunalar-tres-personas-resultado-herida-gravedad-parque-etxebarria-bilbao-847217-122.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T13:46Z",
@@ -14,13 +21,6 @@
 "f": "Cadena SER",
 "d": "2026-12-26T13:22Z",
 "c": "El tiempo"
-},
-{
-"t": "El Ministerio de Cultura adquiere el fondo de la escritora Ana María Matute por 130.000 euros",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/ministerio-cultura-adquiere-fondo-escritora-ana-maria-matute-130-000-euros-847213-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T12:38Z",
-"c": "Economía"
 },
 {
 "t": "CGT defienden las pensiones públicas como un \"derecho colectivo\" y rechaza discursos que \"cuestionan su sostenibilidad\"",
@@ -90,13 +90,6 @@
 "u": "https://www.europapress.es/navarra/noticia-proyecto-piloto-busca-combatir-soledad-no-deseada-personas-mayores-diversas-capacidades-20261226114748.html",
 "f": "Europa Press",
 "d": "2026-12-26T10:47Z",
-"c": "Navarra"
-},
-{
-"t": "'Cali weed': la marihuana de alta potencia que inunda Europa y promete \"una subida mental alegre o creativa\"",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/26/cali-weed-marihuana-alta-potencia-inunda-europa-promete-subida-mental-alegre-creativa-847202-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T10:33Z",
 "c": "Navarra"
 },
 {
@@ -233,15 +226,15 @@
 "c": "Deportes"
 },
 {
-"t": "Resultados “positivos” del comedor para mayores de Echavacoiz",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/26/resultados-positivos-comedor-mayores-echavacoiz-847160-16.html",
+"t": "Voluntariado católico de Km 0",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/voluntariado-catolico-km-0-847163-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Voluntariado católico de Km 0",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/voluntariado-catolico-km-0-847163-15.html",
+"t": "Resultados “positivos” del comedor para mayores de Echavacoiz",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/26/resultados-positivos-comedor-mayores-echavacoiz-847160-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Navarra"
@@ -291,6 +284,13 @@
 {
 "t": "Chuchín Ibáñez se echa un “último trago” en el Teatro Gayarre",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/chuchin-ibanez-echa-ultimo-trago-teatro-gayarre-847161-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T04:00Z",
+"c": "Cultura"
+},
+{
+"t": "'Asesinato en el Museo', una novela en homenaje a Mª Ángeles Mezquíriz",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/asesinato-museo-novela-homenaje-ma-angeles-mezquiriz-847156-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Cultura"
@@ -581,20 +581,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-24T15:04Z",
 "c": "Navarra"
-},
-{
-"t": "Fotos del Concurso de Olentzeros y Nacimientos de Lesaka 2026",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/zona-norte/2026/12/24/fotos-concurso-olentzeros-nacimientos-lesaka-2026.html",
-"f": "Diario de Navarra",
-"d": "2026-12-24T14:05Z",
-"c": "Navarra"
-},
-{
-"t": "Peralta viaja 2.000 años en el tiempo: así es el Belén Viviente que transforma un pueblo entero en Judea",
-"u": "https://www.cope.es/emisoras/navarra/noticias/peralta-viaja-2-000-anos-asi-belen-viviente-transforma-pueblo-entero-judea-20261224_3499896.html",
-"f": "COPE",
-"d": "2026-12-24T14:03Z",
-"c": "El tiempo"
 }
 ]
 }
