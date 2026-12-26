@@ -4388,7 +4388,7 @@ const agEnDia=(e,d)=>e.f===d||(e.ff&&e.f<=d&&e.ff>=d);
 const agLargo=e=>!!(e.ff&&e.ff!==e.f&&(Date.parse(e.ff)-Date.parse(e.f))/864e5>7);
 // una fila de la agenda (la usan el calendario y las listas por tipo)
 const agFila=e=>`<div class="st fbFila" style="align-items:flex-start"><div class="noFB" style="flex:1"><b>${agIco(e.cat)} ${esc(e.t)}</b>
-    <div class="s">${e.ff&&e.ff!==e.f?'Del '+foFecha(e.f)+' al '+foFecha(e.ff):fLarga(e.f)}${e.h?' · '+esc(e.h)+' h':''}</div>
+    <div class="s">${e.ff&&e.ff!==e.f?'Del '+foFecha(e.f)+' al '+foFecha(e.ff):fLarga(e.f)+(e.f.slice(0,4)!==hoyYmd().slice(0,4)?' de '+e.f.slice(0,4):'')}${e.h?' · '+esc(e.h)+' h':''}</div>
     <div class="s">📍 ${esc(e.lugar||'')}${e.pueblo?(e.lugar?', ':'')+esc(e.pueblo):''}</div>${e.desc?`<div class="s">${esc(e.desc)}</div>`:''}
     ${urlOk(e.url)?`<div class="s"><a href="${esc(e.url)}" target="_blank">🔗 Más información / entradas</a></div>`:''}
     ${+e.pq===1?'<div class="s">🧸 También en Para los peques</div>':''}
