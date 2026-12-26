@@ -1,4 +1,4 @@
-Noticias curiosas 2026-12-26T06:00 (turno 2026-12-26-m)
+Noticias curiosas 2026-12-26T06:25 (turno 2026-12-26-m)
 Telecinco           30 leídos ·   1 curiosas · https://www.telecinco.es/noticias/curioso/rss.xml
 Telecinco           30 leídos ·   0 curiosas · https://www.telecinco.es/noticias/rss.xml
 Cuatro              30 leídos ·   0 curiosas · https://www.cuatro.com/noticias/rss.xml
@@ -10,10 +10,10 @@ COPE                50 leídos ·   0 curiosas · https://www.cope.es/rss/actual
 ABC                 25 leídos ·   0 curiosas · https://www.abc.es/rss/2.0/sociedad/
 La Vanguardia      100 leídos ·   0 curiosas · https://www.lavanguardia.com/rss/vida.xml
 HuffPost            31 leídos ·   1 curiosas · https://www.huffingtonpost.es/feeds/index.xml
-elDiario.es        103 leídos ·   1 curiosas · https://www.eldiario.es/rss/
+elDiario.es         91 leídos ·   1 curiosas · https://www.eldiario.es/rss/
 Cadena SER         100 leídos ·   0 curiosas · https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
 El Correo          100 leídos ·   0 curiosas · https://www.elcorreo.com/rss/2.0/?section=
 Diario de Navarra  113 leídos ·   0 curiosas · https://www.diariodenavarra.es/rss/contenidos.xml
-Google Noticias    285 leídos ·  18 curiosas · 5 búsquedas (15 medios)
-Total: 26
+Google Noticias    287 leídos ·  19 curiosas · 5 búsquedas (16 medios)
+Total: 27
 Noticia del turno: Ultima Hora · Sale a la luz un curioso reglamento de la sección de fútbol del Veloz Sport Balear
