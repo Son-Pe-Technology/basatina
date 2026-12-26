@@ -73,7 +73,8 @@ async function activar(){
   catch(e){aviso('No se han podido activar los avisos: '+(e&&e.message||e));}
   pinta();}
 async function desactivar(){const l=L();l.on=false;CFG.lluvia=l;try{cfgSave();}catch(e){}
-  try{const r=await navigator.serviceWorker.getRegistration('/');const s=r&&await r.pushManager.getSubscription();if(s)await s.unsubscribe();}catch(e){}
+  try{const r=await navigator.serviceWorker.getRegistration('/');const s=r&&await r.pushManager.getSubscription();
+    if(s&&!(window.bnAvisosWeb&&window.bnAvisosWeb.activos()))await s.unsubscribe();}catch(e){}   // 26 dic. 2026: el buzón lo comparten los demás avisos (avisos-iphone.js)
   await borra();aviso('Avisos de lluvia desactivados en este móvil');pinta();}
 async function probar(){try{const r=await registro();
   await r.showNotification('🌧️ [Prueba] Lluvia moderada en unos 15 min',{body:'En '+((sitio()||[])[2]||'tu zona')+'. Así te llegará el aviso cuando venga lluvia de verdad.',icon:'icono-192.png',badge:'icono-192.png',tag:'lluvia'});}
@@ -81,7 +82,8 @@ async function probar(){try{const r=await registro();
 
 // al abrir BasatiNA: si cambió el sitio o los ajustes (o hace más de 7 días), se pone al día
 let sincroYa=false;
-async function sincro(forzar){if(sincroYa||!PUEDE)return;const l=L();if(!l.on||Notification.permission!=='granted')return;sincroYa=true;
+async function sincro(forzar){if(sincroYa||!PUEDE||!lsG('bnPushH'))return;   // bnPushH: la lluvia se activó aquí a propósito (el permiso puede venir de avisos-iphone.js)
+  const l=L();if(!l.on||Notification.permission!=='granted')return;sincroYa=true;
   try{const k=await clavePub();if(!k)return;const r=await registro(),s=await buzon(r,k),p=sitio();
     const h=JSON.stringify([s.endpoint,p?celda(+p[0],+p[1]):null,l.ant,l.min,l.silOn?l.sil:0,k]);
     if(forzar||h!==lsG('bnPushH')||Date.now()-(+lsG('bnPushT')||0)>7*864e5)await guarda(s,k);}catch(e){}finally{sincroYa=false;}}
@@ -97,7 +99,7 @@ function pinta(){const el=$('llWeb');if(!el)return;const l=L();
       <div style="margin-top:6px">Hace falta iOS 16.4 o más nuevo. Apple no deja mandar avisos a una web abierta en Safari, solo a la que está en la pantalla de inicio.</div></div>`
       :'<div class="note" style="margin-top:6px">Este navegador no admite avisos. En Android, instala la app de BasatiNA desde Google Play.</div>';
     return;}
-  const perm=Notification.permission,on=l.on&&perm==='granted';
+  const perm=Notification.permission,on=l.on&&perm==='granted'&&!!lsG('bnPushH');
   if(perm==='denied'){el.innerHTML=`<div class="note" style="margin-top:8px;padding:10px;border-radius:12px;background:rgba(211,47,47,.08)">🔕 <b>Has bloqueado los avisos de BasatiNA.</b> Para permitirlos: ${IOS?'<b>Ajustes</b> del iPhone → <b>Notificaciones</b> → <b>BasatiNA</b> → <b>Permitir notificaciones</b>':'en los ajustes del navegador, permite las notificaciones de basatina.es'}. Después vuelve aquí.</div>`;return;}
   if(!on){el.innerHTML=`<div class="note" style="margin-top:8px">Te avisa en el móvil <b>cuántos minutos faltan</b> para que llueva donde estás, aunque tengas BasatiNA cerrada. Lo vigila el servidor de BasatiNA con el radar cada 5 minutos.</div>
     <div class="row" style="margin-top:10px"><button class="btn pri" id="lwAct">🔔 Activar avisos de lluvia</button></div>`;
@@ -117,6 +119,7 @@ function pinta(){const el=$('llWeb');if(!el)return;const l=L();
   $('lwPr').onclick=probar;$('lwOff').onclick=desactivar;}
 
 if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRender=ajustesRender=function(){const r=_aj.apply(this,arguments);try{pinta();}catch(e){}return r;};}
+window.bnWP={PUEDE,IOS,INST,FBK,base,clavePub,registro,buzon,sitio,posAhora};   // piezas comunes para avisos-iphone.js
 // al volver de los ajustes del iPhone (por si dio permiso allí)
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){try{pinta();}catch(e){}setTimeout(()=>sincro(false),4000);}});
 setTimeout(()=>sincro(false),6000);   // después de que lluvia-aviso.js haya mirado la ubicación

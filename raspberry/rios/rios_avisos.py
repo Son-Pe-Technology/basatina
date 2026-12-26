@@ -47,6 +47,7 @@ REGISTRO = os.path.join(DATOS, "registro.log")
 CASA = os.path.expanduser("~/rios")
 ESTADO = os.path.join(CASA, "rios_estado.json")
 TOKEN = os.path.join(CASA, ".google_token.json")
+COLA_IPHONE = os.path.join(CASA, "cola_iphone.json")   # 26 dic. 2026: los mismos avisos, para los iPhone (raspberry/avisos)
 SA = "/etc/basatina/firebase-sa.json"
 PROYECTO = "basatina-9a8b5"
 UA = {"User-Agent": "BasatiNA-rios/1.0 (+https://basatina.es)"}
@@ -294,6 +295,22 @@ def envia(tok, rio, datos, ttl=3 * 3600):
         return False
 
 
+def cola_iphone(avisos):
+    """Deja los avisos en una cola: avisos_iphone.py los manda a los iPhone apuntados a cada río. Se guardan 3 horas."""
+    try:
+        try:
+            C = json.load(open(COLA_IPHONE, encoding="utf-8"))
+        except Exception:
+            C = []
+        C = [e for e in C if time.time() - e["t"] < 3 * 3600]
+        C += [dict(id="%s-%d" % (rio, d["t"]), t=d["t"], rio=rio, titulo=d["titulo"], texto=d["texto"]) for rio, d in avisos]
+        with open(COLA_IPHONE + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(C, f, ensure_ascii=False)
+        os.replace(COLA_IPHONE + ".tmp", COLA_IPHONE)
+    except Exception as e:
+        apunta("no se pudo dejar el aviso para los iPhone: %s" % e)
+
+
 # ---------------------------------------------------------------- una pasada
 def carga_estado():
     try:
@@ -478,6 +495,7 @@ def pasada():
         for rio, d in avisos:
             apunta("%s %s · %s" % ("(sin enviar)" if SIN_ENVIAR else "→ rio_" + rio, d["titulo"], d["texto"].replace("\n", " | ")))
         if not SIN_ENVIAR:
+            cola_iphone(avisos)
             try:
                 tok = token_fcm()
                 ok = sum(envia(tok, rio, d) for rio, d in avisos)

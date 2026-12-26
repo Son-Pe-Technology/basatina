@@ -32,6 +32,7 @@
 <li><b>Responsable:</b> Pedro Iglesias Goñi · ${mail}.</li>
 <li><b>Solo nos llega lo que tú envías:</b> tu cuenta (correo, apodo y Mi Espacio, con tu foto de perfil si pones una: solo la ves tú), tus alertas ciudadanas, las fotos, sugerencias y refranes que nos mandes.</li>
 <li><b>Ubicación, cámara y fotos:</b> solo cuando tú las usas, y no las guardamos. Para calcular una ruta, el GPS envía la salida y el destino a nuestro servidor en Navarra (o, si falla, a OpenRouteService, en Alemania); no guardamos las rutas.</li>
+<li><b>Avisos en el iPhone:</b> si los activas, guardamos la dirección de avisos que da Apple a tu móvil, los avisos que eliges y, para los del tiempo, tu zona aproximada (1 km). Sin nombre ni cuenta. Se borra al quitarlos.</li>
 <li><b>Reloj:</b> las pulsaciones y los pasos se quedan solo en el reloj.</li>
 <li><b>Noticias de BasatiNA:</b> se redactan con inteligencia artificial a partir de los medios, sin usar datos de nadie de la app; cada una dice si la ha revisado una persona.</li>
 <li><b>Personas desaparecidas:</b> solo titulares y enlaces que ya han publicado los medios y las alertas oficiales, para ayudar a encontrar a la persona; se quitan a los 15 días, o antes si la persona o su familia nos lo piden en ${mail}.</li>

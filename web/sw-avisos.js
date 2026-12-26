@@ -35,7 +35,7 @@ function duracion(d, yaLlueve) {
 }
 
 function textos(d) {
-  // aviso genérico (por si más adelante el servidor manda otros avisos): {t: título, b: texto}
+  // avisos ya escritos por el servidor (raspberry/avisos/avisos_iphone.py): {t: título, b: texto, tag, url}
   if (d.t) return {tit: d.t, txt: d.b || ''};
   const nv = d.nv ? 1 : 0, n = Math.max(1, Math.min(4, +d.n || 1)), sitio = d.s || 'tu zona';
   const ll = (+d.ll || Date.now() / 1000) * 1000, mins = Math.round((ll - Date.now()) / 60000);
@@ -69,7 +69,8 @@ self.addEventListener('notificationclick', e => {
   e.notification.close();
   const url = (e.notification.data && e.notification.data.url) || '/';
   e.waitUntil(self.clients.matchAll({type: 'window', includeUncontrolled: true}).then(l => {
-    for (const c of l) if ('focus' in c) return c.focus();
+    const ver = (url.match(/[?&]ver=([\w-]+)/) || [])[1];   // 26 dic. 2026: pantalla del aviso (avisos-iphone.js la abre)
+    for (const c of l) if ('focus' in c) { if (ver) c.postMessage({ver}); return c.focus(); }
     return self.clients.openWindow(url);
   }));
 });
