@@ -2426,3 +2426,17 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
  "Los satélites europeos Sentinel-2 hacen fotos con mucho más detalle (10 m por punto), pero pasan cada pocos días. Juntamos lo más limpio de nubes de las últimas semanas.":["Europako Sentinel-2 sateliteek askoz xehetasun handiagoko argazkiak egiten dituzte (10 m puntuko), baina egun gutxitan behin pasatzen dira. Azken asteetako hodeirik gabeko zatiak elkartzen ditugu.","The European Sentinel-2 satellites take much more detailed photos (10 m per pixel), but only pass every few days. We combine the least cloudy parts of the last few weeks.","Les satellites européens Sentinel-2 prennent des photos bien plus détaillées (10 m par point), mais ne passent que tous les quelques jours. Nous assemblons le moins nuageux des dernières semaines."],
  "La Tierra entera, vista desde el satélite DSCOVR, a 1,5 millones de kilómetros (cuatro veces más lejos que la Luna). Hace unas 13 fotos al día, mientras la Tierra gira. Llegan con uno o dos días de retraso.":["Lurra osoa, DSCOVR satelitetik ikusita, 1,5 milioi kilometrora (Ilargia baino lau aldiz urrunago). Egunean 13 bat argazki egiten ditu, Lurrak biratu ahala. Egun bat edo biko atzerapenarekin iristen dira.","The whole Earth, seen from the DSCOVR satellite, 1.5 million km away (four times farther than the Moon). It takes about 13 photos a day as the Earth turns. They arrive one or two days late.","La Terre entière, vue depuis le satellite DSCOVR, à 1,5 million de km (quatre fois plus loin que la Lune). Il prend environ 13 photos par jour pendant que la Terre tourne. Elles arrivent avec un ou deux jours de retard."]};
  Object.entries(T).forEach(([k,[eu,en,fr]])=>{window.I18N.eu[k]=window.I18N.eu[k]||eu;window.I18N.en[k]=window.I18N.en[k]||en;window.I18N.fr[k]=window.I18N.fr[k]||fr;});})();
+
+/* 26 dic. 2026 · el tiempo por horas en las rutas (rutas-ui.js y btt-plus.js) [euskera, inglés, francés] */
+(function () {
+  const T = {
+    'Hora a hora': ['Orduz ordu', 'Hour by hour', 'Heure par heure'], 'Hora': ['Ordua', 'Time', 'Heure'], 'Cielo': ['Zerua', 'Sky', 'Ciel'],
+    'Temp.': ['Tenp.', 'Temp.', 'Temp.'], 'Lluvia': ['Euria', 'Rain', 'Pluie'], 'Prob. lluvia': ['Euri prob.', 'Rain prob.', 'Prob. pluie'],
+    'Toca otro día arriba para ver sus horas.': ['Ukitu goiko beste egun bat haren orduak ikusteko.', 'Tap another day above to see its hours.', 'Touchez un autre jour ci-dessus pour voir ses heures.'],
+    'No hay previsión por horas para ese día.': ['Ez dago orduz orduko iragarpenik egun horretarako.', 'No hourly forecast for that day.', 'Pas de prévisions horaires pour ce jour.'],
+    '🕐 Hora a hora en la salida': ['🕐 Orduz ordu irteeran', '🕐 Hour by hour at the start', '🕐 Heure par heure au départ'],
+    'En verde, las horas que vas a estar en ruta.': ['Berdez, ibilbidean egongo zaren orduak.', 'In green, the hours you will be on the route.', 'En vert, les heures où vous serez sur le parcours.']
+  };
+  const R = window.I18N_RU = window.I18N_RU || {}, I = window.I18N || {};
+  ['eu', 'en', 'fr'].forEach((l, k) => {R[l] = R[l] || {}; for (const s in T) {if (!(s in R[l])) R[l][s] = T[s][k]; if (I[l] && !(s in I[l])) I[l][s] = T[s][k];}});
+})();

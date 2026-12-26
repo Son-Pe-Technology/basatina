@@ -95,6 +95,11 @@ document.head.insertAdjacentHTML('beforeend', `<style>
 .ruWx{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0 10px}
 .ruWx>div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 2px;text-align:center;font-size:12px;color:var(--txt)}
 .ruWx .i{font-size:22px;display:block}
+.ruWx>div[data-i]{cursor:pointer}.ruWx>div.on{border-color:#2e7d32;box-shadow:inset 0 0 0 1px #2e7d32;background:rgba(46,125,50,.10)}
+.ruHr{width:100%;border-collapse:collapse;font-size:14px;color:var(--txt);margin-top:6px;table-layout:fixed}
+.ruHr th{font-size:11.5px;font-weight:600;color:var(--mut);padding:6px 2px;text-align:center}
+.ruHr td{padding:5px 2px;text-align:center;border-top:1px solid var(--line);white-space:nowrap}
+.ruHr tr.ll td.mm{color:#1565c0;font-weight:700}.ruHr tr.en td{background:rgba(46,125,50,.10)}
 .ruBtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 /* ---- ficha «profesional» (27 nov. 2026) ---- */
 .ruI{display:inline-block;vertical-align:-3px;flex:none}
@@ -407,14 +412,37 @@ async function ruTiempo(r) {
   const P = [[ruT('Salida') + ' · ' + r.pueblo, L[0], r.pf[0]]];
   if (k > 2 && k < r.pf.length - 3 && r.mx - Math.max(r.pf[0], r.pf[r.pf.length - 1]) > 80) P.push([ruT('Punto más alto'), cima, r.mx]);
   if (!r.circ && ruKm(L[0], L[L.length - 1]) > 2) P.push([ruT('Llegada') + ' · ' + r.fin, L[L.length - 1], r.pf[r.pf.length - 1]]);
-  const J = await Promise.all(P.map(([, q, alt]) => getJSON(`${OM}?latitude=${q[0].toFixed(4)}&longitude=${q[1].toFixed(4)}&elevation=${alt}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&forecast_days=4${TZ}`)));
+  const J = await Promise.all(P.map(([, q, alt]) => getJSON(`${OM}?latitude=${q[0].toFixed(4)}&longitude=${q[1].toFixed(4)}&elevation=${alt}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&hourly=temperature_2m,precipitation,precipitation_probability,weather_code&forecast_days=4${TZ}`)));
   if (RU.sel !== r || !document.getElementById('ruTiempo')) return;
   if (J.every(j => !j || !j.daily)) {el.innerHTML = `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo en el recorrido')}</h3><div class="note">${ruT('No se pudo cargar la previsión ahora.')}</div>`; return;}
   const h = new Date().getHours();
   el.innerHTML = `<h3 class="ruSec">${ruI('cloud-sun')} ${ruT('El tiempo en el recorrido')}</h3>` + P.map(([t, , alt], n) => {const j = J[n]; if (!j || !j.daily) return ''; const d = j.daily;
     return `<div style="margin-top:8px;font-size:13.5px;color:var(--txt)"><b>${ruE(t)}</b> <span class="note">(${alt} m) · ${ruT('ahora')} ${wxIcon(j.current.weather_code, h)} ${Math.round(j.current.temperature_2m)}°</span></div>
-     <div class="ruWx">${d.time.map((x, i) => {const dt = new Date(x + 'T12:00'); return `<div><b>${i ? DOW[dt.getDay()] + ' ' + dt.getDate() : ruT('Hoy')}</b><span class="i">${wxIcon(d.weather_code[i], 12)}</span>
-      <b>${Math.round(d.temperature_2m_max[i])}°</b> <span class="note">${Math.round(d.temperature_2m_min[i])}°</span><br><span class="note">${d.precipitation_sum[i] > 0.1 ? '💧' + ruF(d.precipitation_sum[i]) + ' mm' : '☀️ ' + ruT('seco')}</span><br><span class="note">💨 ${Math.round(d.wind_speed_10m_max[i])} km/h</span></div>`;}).join('')}</div>`;}).join('');
+     <div class="ruWx">${d.time.map((x, i) => {const dt = new Date(x + 'T12:00'); return `<div data-n="${n}" data-i="${i}" role="button" tabindex="0"><b>${i ? DOW[dt.getDay()] + ' ' + dt.getDate() : ruT('Hoy')}</b><span class="i">${wxIcon(d.weather_code[i], 12)}</span>
+      <b>${Math.round(d.temperature_2m_max[i])}°</b> <span class="note">${Math.round(d.temperature_2m_min[i])}°</span><br><span class="note">${d.precipitation_sum[i] > 0.1 ? '💧' + ruF(d.precipitation_sum[i]) + ' mm' : '☀️ ' + ruT('seco')}</span><br><span class="note">💨 ${Math.round(d.wind_speed_10m_max[i])} km/h</span></div>`;}).join('')}</div>`;}).join('') + '<div id="ruHoras"></div>';
+  // 26 dic. 2026 (Pedro): al tocar un día sale su previsión por horas en ese punto. De entrada, hoy (o mañana si ya es tarde)
+  const n0 = J.findIndex(j => j && j.daily && j.hourly); if (n0 < 0) return;
+  const cs = [...el.querySelectorAll('.ruWx>div[data-i]')];
+  const elige = (n, i) => {const j = J[n], caja = document.getElementById('ruHoras'); if (!caja || !j || !j.hourly) return;
+    cs.forEach(c => {const s = +c.dataset.n === n && +c.dataset.i === i; c.classList.toggle('on', s); c.setAttribute('aria-pressed', s);});
+    const x = j.daily.time[i], dt = new Date(x + 'T12:00');
+    caja.innerHTML = `<h3 class="ruSec" style="margin-top:12px">${ruI('clock')} ${ruT('Hora a hora')}</h3>
+     <div style="font-size:13.5px;color:var(--txt)"><b>${i ? DOW[dt.getDay()] + ' ' + dt.getDate() : ruT('Hoy')}</b> · ${ruE(P[n][0])} <span class="note">(${P[n][2]} m)</span></div>
+     <div class="note">${ruT('Toca otro día arriba para ver sus horas.')}</div>${ruHoras(j.hourly, x)}`;};
+  cs.forEach(c => {const f = () => elige(+c.dataset.n, +c.dataset.i); c.onclick = f; c.onkeydown = e => {if (e.key === 'Enter' || e.key === ' ') {e.preventDefault(); f();}};});
+  elige(n0, h >= 20 && J[n0].daily.time.length > 1 ? 1 : 0);
+}
+// tabla por horas de un día («AAAA-MM-DD»): cielo, temperatura, lluvia (mm) y probabilidad. De 5 a 22 h; si es hoy, desde la hora actual.
+// de/a (opcional): horas que se marcan en verde (las que se está en ruta). La usa también btt-plus.js (rutas en bici).
+function ruHoras(H, dia, de, a) {
+  const n = new Date(), hoy = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
+  let f = '';
+  H.time.forEach((t, i) => {if (t.slice(0, 10) !== dia) return; const h = +t.slice(11, 13);
+    if (h < 5 || h > 22 && !(dia === hoy && n.getHours() > 22) || dia === hoy && h < n.getHours()) return;
+    const T = H.temperature_2m[i], mm = H.precipitation[i], pp = H.precipitation_probability[i]; if (T == null) return;
+    f += `<tr class="${mm >= 0.1 ? 'll' : ''}${de != null && h >= de && h < a ? ' en' : ''}"><td><b>${String(h).padStart(2, '0')}:00</b></td><td style="font-size:18px">${wxIcon(H.weather_code[i], h)}</td><td><b>${Math.round(T)}°</b></td><td class="mm">${mm == null ? '—' : ruF(mm >= 0.1 ? mm : 0, mm >= 0.1 ? 1 : 0) + ' mm'}</td><td>${pp == null ? '—' : Math.round(pp) + ' %'}</td></tr>`;});
+  return f ? `<table class="ruHr"><thead><tr>${['Hora', 'Cielo', 'Temp.', 'Lluvia', 'Prob. lluvia'].map(x => `<th>${ruT(x)}</th>`).join('')}</tr></thead><tbody>${f}</tbody></table>`
+    : `<div class="note">${ruT('No hay previsión por horas para ese día.')}</div>`;
 }
 
 window.addEventListener('popstate', e => {if (RU.sel && !(e.state && e.state.ruta)) ruCerrar();});
