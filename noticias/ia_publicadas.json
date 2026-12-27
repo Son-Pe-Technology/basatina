@@ -21,7 +21,12 @@
     "t": "2026-12-27T13:52Z",
     "q": "Sonia"
    },
-   "clave": "tiempo-2026-12-27-tarde"
+   "clave": "tiempo-2026-12-27-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: euria iparraldean, lehorra hegoaldean",
+    "texto": "Gaur arratsaldea hezea izango da Nafarroako iparraldean, zirimiri orokortuarekin. Erronkari eta Zaraitzuko Pirinioan gehienez 7 gradu izango dira, 4,8 litro inguru eta 53 km/h-ra arteko haize-boladak. Baztan eta Bidasoan gehienez 11 gradu izango dira, 6,3 litro inguruko euriarekin. Sakana eta Aralarren 8 gradura helduko da, 5,0 litro inguru eta 50 km/h-ko boladekin. Ultzama, Esteribar eta Auritzen ere 8 gradu izango dira, 5,0 litro inguru eta 60 km/h-ko boladekin.\n\nErdialdean eta hegoaldean zerua hodeitsuago egongo da, ia euririk gabe. Iruñean eta Iruñerrian gehienez 9 gradu izango dira, 0,5 litro baino ez. Pirinioaurrean 9 gradura helduko da, 0,2 litro inguruko euriarekin. Lizarrerria eta Nafarroa Erdialdea ia lehor egongo dira, gehienez 9 eta 10 gradukin hurrenez hurren. Erribera izango da eremurik beroena, Tuteran eta Bardeetan, gehienez 12 gradukin eta prezipitaziorik gabe.\n\nGauean, zirimiriak iparraldean jarraituko du. Erronkari eta Zaraitzuko Pirinioan haize-boladak 65 km/h-ra arte igoko dira, 3,4 litro inguru aurreikusita. Baztan eta Bidasoan zirimiri etengabea egingo du, 4,5 litro inguru eta gutxienez 10 gradukin. Sakana eta Aralarren 5,2 litro inguru bilduko dira, 58 km/h-ko boladekin. Ultzama, Esteribar eta Auritz izango da iparraldeko eremurik euritsuena, 6,0 litro inguru eta 59 km/h-ko boladekin, gutxienez 8 gradukin.\n\nErdialdean eta hegoaldean gaua lasaiagoa izango da. Iruñean eta Iruñerrian zirimiri ahula egingo du, 1,0 litro besterik ez, eta gutxienez 9 gradu izango dira. Pirinioaurrea, Lizarrerria eta Nafarroa Erdialdea hodeitsu egongo dira, ia euririk gabe, eta gutxieneko tenperaturak 8 eta 9 gradu artean ibiliko dira. Erribera prezipitazio nabarmenik gabe jarraituko du, urteko garairako gau epel batekin.\n\nTenperatura muturrekoenak Pikatuan izango dira, gauean gutxienez 4 gradu espero baitira; Cortesen, berriz, 13 graduraino helduko da gaur arratsaldean.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "038ace401e"
+   }
   },
   {
    "id": "8b488fec8acd",
