@@ -443,5 +443,6 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Robots: `tools/especies.py` (Navarra, día 9 de cada mes) y `tools/especies_mundo.py` (España y mundo, día 16; `docs/especies/mundo.json` y `docs/especies/m/`). Comparten `tools/especies_media.py`. Tardan más de una hora la primera vez; después solo renuevan una sexta parte cada mes. Para probar en una rama con pocas especies: poner `[prueba]` en el mensaje del commit.
 - **Nombres mal puestos**: se corrigen en `tools/especies_nombres.json` («científico»: «nombre») y salen la próxima vez que pase el robot.
 - **Licencias**: fotos y sonidos con autor y licencia en cada ficha. Los de uso **no comercial** llevan `"nc": 1`: si BasatiNA llegara a ganar dinero, hay que quitarlos.
+- Botones Navarra / España / Mundo: `docs/especies/mundo.json` se pide a basatina.es al tocarlos. El robot del mundo trabaja por tandas (3,5 h como mucho). Para añadir una especie concreta de fuera: lista `FAMOSAS` de `tools/especies_mundo.py`.
 - Fotos de casa en las fichas: constante `CASA` de `flora-fauna.js`.
 - Dentro de `#ffFicha` no usar la etiqueta `<section>`: la app esconde todas las `section` que no están abiertas.

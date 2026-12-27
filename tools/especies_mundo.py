@@ -27,6 +27,19 @@ GR = [("Aves", "Fauna", "Aves", 420, 2500), ("Mamíferos", "Fauna", "Mammalia", 
       ("Plantas con flor", "Flora", "Magnoliopsida", 3000, 2500), ("Plantas con flor", "Flora", "Liliopsida", 900, 1000),
       ("Coníferas", "Flora", "Pinopsida", 60, 250), ("Helechos", "Flora", "Polypodiopsida", 80, 150), ("Musgos", "Flora", "Bryophyta", 80, 80),
       ("Setas", "Setas", "Agaricomycetes", 600, 400), ("Setas", "Setas", "Pezizomycetes", 50, 40), ("Líquenes", "Setas", "Lecanoromycetes", 100, 80)]
+# especies que todo el mundo busca y que no salen entre las más observadas (se ven poco en libertad)
+FAMOSAS = {"Mamíferos": ["Giraffa camelopardalis", "Gorilla gorilla", "Gorilla beringei", "Pan troglodytes", "Pan paniscus", "Ailuropoda melanoleuca", "Ailurus fulgens", "Acinonyx jubatus", "Bison bonasus", "Bison bison", "Bos grunniens", "Bos mutus", "Vicugna vicugna", "Vicugna pacos", "Osphranter rufus", "Monodon monoceros", "Okapia johnstoni", "Helarctos malayanus", "Melursus ursinus", "Heterocephalus glaber", "Mesocricetus auratus", "Cavia porcellus", "Chinchilla lanigera", "Equus africanus", "Equus przewalskii"],
+  "Aves": ["Aptenodytes forsteri", "Apteryx mantelli", "Strigops habroptila", "Psittacus erithacus", "Harpia harpyja", "Balaeniceps rex"],
+  "Reptiles": ["Ophiophagus hannah", "Aldabrachelys gigantea"],
+  "Anfibios": ["Ambystoma mexicanum", "Phyllobates terribilis", "Dendrobates tinctorius", "Andrias japonicus"],
+  "Peces": ["Paracanthurus hepatus", "Betta splendens", "Pygocentrus nattereri", "Electrophorus electricus", "Hippoglossus hippoglossus", "Latimeria chalumnae"],
+  "Cangrejos": ["Maja squinado", "Macrocheira kaempferi", "Nephrops norvegicus"],
+  "Pulpos y calamares": ["Nautilus pompilius"],
+  "Mariposas y polillas": ["Attacus atlas", "Morpho peleides", "Bombyx mori"],
+  "Escarabajos": ["Dynastes hercules", "Goliathus goliatus"],
+  "Arañas y escorpiones": ["Theraphosa blondi", "Pandinus imperator"],
+  "Plantas con flor": ["Victoria amazonica", "Rafflesia arnoldii", "Amorphophallus titanum", "Dionaea muscipula", "Strelitzia reginae", "Vanilla planifolia", "Camellia sinensis", "Citrus limon", "Oryza sativa", "Leontopodium nivale", "Welwitschia mirabilis", "Bougainvillea glabra", "Jacaranda mimosifolia"]}
+ENES = {"Lynx pardinus", "Capra pyrenaica", "Genetta genetta", "Herpestes ichneumon", "Macaca sylvanus", "Monachus monachus", "Orcinus orca", "Physeter macrocephalus", "Delphinus delphis", "Tursiops truncatus", "Aquila adalberti", "Serinus canaria", "Chamaeleo chamaeleon", "Caretta caretta", "Dermochelys coriacea", "Mola mola", "Thunnus thynnus", "Hippocampus hippocampus", "Hippocampus guttulatus", "Salmo salar", "Sardina pilchardus", "Engraulis encrasicolus", "Merluccius merluccius", "Dicentrarchus labrax", "Sparus aurata", "Epinephelus marginatus", "Xiphias gladius", "Cetorhinus maximus", "Prionace glauca", "Scyliorhinus canicula", "Torpedo marmorata", "Isurus oxyrinchus", "Homarus gammarus", "Cancer pagurus", "Maja squinado", "Palinurus elephas", "Nephrops norvegicus", "Necora puber", "Sepia officinalis", "Loligo vulgaris", "Graellsia isabellae", "Acherontia atropos", "Buthus occitanus", "Pinus pinea", "Abies pinsapo", "Dracaena draco", "Phoenix canariensis", "Phoenix dactylifera", "Ceratonia siliqua", "Crocus sativus"}
 IUCN = {"Q219127": "CR", "Q96377276": "EN", "Q11394": "EN", "Q278113": "VU", "Q719675": "NT", "Q239509": "EW", "Q237350": "EX"}
 
 def recuento(tid, lugar, lim):
@@ -56,6 +69,14 @@ def main():
                 if n.lower() in nav or t["id"] in C0: continue
                 C0[t["id"]] = {"s": n, "g": g, "tipo": tipo, "es": int(t["id"] in enes), "c": c, "ext": t.get("extinct")}
         INFO.append("%s (%s): España %d · mundo %d" % (g, tax, len(a), len(b)))
+    TIPO = {g: t for g, t, *_ in GR}; ya = {o["s"] for o in C0.values()}
+    for g, L in FAMOSAS.items():
+        for n in (L[:1] if PRUEBA else L):
+            if n in ya or n.lower() in nav: continue
+            j = em.inat_get("taxa?rank=species&per_page=5&q=" + urllib.parse.quote(n), get)
+            t = next((t for t in (j or {}).get("results", []) if t.get("name") == n), None)
+            if t: C0[t["id"]] = {"s": n, "g": g, "tipo": TIPO[g], "es": int(n in ENES), "c": t.get("observations_count") or 1, "ext": None}
+            else: INFO.append("Famosa sin encontrar en iNaturalist: " + n)
     INFO.append("Candidatas: %d · %d s" % (len(C0), time.time() - t0)); print("\n".join(INFO), flush=True)
     # Wikidata: clave de GBIF, amenaza, solo con artículo en la Wikipedia en español
     lista = {}; C = {}; cache = {}

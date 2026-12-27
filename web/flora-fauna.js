@@ -163,7 +163,7 @@ function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)retur
   L._de=E;
   P={};L.forEach(o=>{if(o.k)P[o.k]=o;const c=CASA[o.s];if(c){o.ph=c[0];o.cl=c[2];o.casa=c;}});return L;}
 // las de fuera de Navarra: {t, e} de mundo.json, una vez por visita
-const CONMU=false;   // true cuando docs/especies/mundo.json ya está publicado
+const CONMU=true;    // docs/especies/mundo.json ya está publicado (27 dic. 2026)
 let MU=null,MUp=null;
 function mundo(){if(MU)return Promise.resolve(MU);if(MUp)return MUp;MUp=(async()=>{for(const b of BASES){try{const r=await fetch(b+'mundo.json');if(r.ok){const j=await r.json();j.e.forEach(o=>{o.w=1;o.z=[];if(!P[o.k])P[o.k]=o;});return MU=j;}}catch(e){}}MUp=null;return null;})();return MUp;}
 const ambito=()=>{const A=lista();if(S.amb==='na'||!MU)return A;return S.amb==='es'?A.concat(MU.e.filter(o=>o.es)):A.concat(MU.e);};
@@ -232,6 +232,8 @@ function muro(R,caja){let i=0;const C=[0,0],D=caja.children;
   if(R.length>40&&'IntersectionObserver'in window){const p=document.createElement('div');p.style.height='1px';caja.after(p);OBS=new IntersectionObserver(E=>{if(E.some(x=>x.isIntersecting)&&i<R.length){mete();OBS.unobserve(p);if(i<R.length)OBS.observe(p);}},{rootMargin:'900px'});OBS.observe(p);}
   else while(i<R.length)mete();}
 const MURO='<div class="ffMu"><div></div><div></div></div>';
+// al buscar: primero el nombre exacto, luego el que empieza por la palabra entera, luego el resto
+const punt=(o,q)=>{const n=N(o.n),s=N(o.s);return n===q||s===q?4:n.startsWith(q+' ')||s.startsWith(q+' ')?3:(' '+n+' ').includes(' '+q+' ')?2:n.startsWith(q)?1:0;};
 function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...new Set(B.map(o=>o.g))].sort((a,b)=>a.localeCompare(b,'es')),Z=S.amb!=='na'?[]:[...new Set(B.flatMap(o=>o.z.map(z=>z[0])))].sort((a,b)=>a.localeCompare(b,'es'));
   const op=(v,t,s)=>`<option value="${X(v)}"${v===s?' selected':''}>${X(T(t))}</option>`;
   pon(cab(g?g[1]:'Todas las especies')+bus()+bAmb()+`<div class="ffFil">${subs.length>1?`<label class="todo">${X(T('Grupo'))}<select id="ffS">${op('','Todos',S.sub)}${subs.map(s=>op(s,s,S.sub)).join('')}</select></label>`:''}
@@ -243,7 +245,7 @@ function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...n
     if(S.ord==='canto')F=F.filter(o=>o.au);
     if(S.ord==='mes')F=F.filter(o=>o.m&&o.m[mes]>0&&o.m[mes]>=Math.max(...o.m)*.25).sort((a,b)=>b.m[mes]-a.m[mes]);
     else if(S.ord==='az')F.sort((a,b)=>(a.n===a.s)-(b.n===b.s)||a.n.localeCompare(b.n,'es'));
-    else F.sort((a,b)=>(a.w||0)-(b.w||0)&&S.amb==='es'?(a.w||0)-(b.w||0):q?(N(b.n).startsWith(q)-N(a.n).startsWith(q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
+    else F.sort((a,b)=>!q&&(a.w||0)-(b.w||0)&&S.amb==='es'?(a.w||0)-(b.w||0):q?(punt(b,q)-punt(a,q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
     $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`+(CONMU&&q&&S.amb!=='mu'?`<button class="ffBt ambar" id="ffFu">${X(T('Buscar en todo el mundo'))}</button>`:'');
     if($('ffFu'))$('ffFu').onclick=()=>{const b=root.querySelector('[data-amb="mu"]');if(b)b.click();};
     if(F.length)muro(F,$('ffR').querySelector('.ffMu'));};

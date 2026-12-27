@@ -8,7 +8,7 @@ Fotos, textos largos y cantos para las fichas de Flora y fauna (lo usa tools/esp
   · Nombres: iNaturalist (los que se usan en España) y Wikidata.
 Todo se guarda en la caché («md») y se renueva por sextas partes cada mes.
 """
-import re, time, json, html, threading, urllib.request, urllib.parse, concurrent.futures as cf
+import re, time, json, html, threading, urllib.request, urllib.error, urllib.parse, concurrent.futures as cf
 
 UA = {"User-Agent": "BasatiNA/1.0 (https://basatina.es; participa@basatina.es) app gratuita sobre Navarra"}
 VER = 1
@@ -215,7 +215,7 @@ except Exception as e: print("especies_nombres.json:", e)
 def nombre(n, sci):
     """Deja el nombre común limpio; si en realidad es un nombre científico, devuelve el científico de la ficha."""
     if NOMBRES.get(sci): return NOMBRES[sci]
-    n = re.sub(r"\s+", " ", str(n or "")).strip().strip('"«»').split(";")[0].strip()
+    n = re.sub(r"\bde el\b", "del", re.sub(r"\s+", " ", str(n or "").replace("\u00ad", ""))).strip().strip('"«»').split(";")[0].strip()
     if "," in n and not re.search(r"\bde\b.*,", n): n = n.split(",")[0].strip()
     if not n or AMERICA.search(n): return sci
     w, c = n.lower().split(" "), sci.lower().split(" ")
@@ -243,7 +243,12 @@ def color(u, bajo_tierra=None):
         import io, colorsys
         from PIL import Image
         q = urllib.request.Request(u.replace("/500px-", "/120px-").replace("/medium.", "/small."), headers=UA)
-        im = Image.open(io.BytesIO(urllib.request.urlopen(q, timeout=30).read())).convert("RGB")
+        for i in range(5):      # Wikimedia frena si se piden muchas seguidas: se espera y se repite
+            try: b = urllib.request.urlopen(q, timeout=30).read(); break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or i == 4: raise
+                time.sleep(5 * (i + 1))
+        im = Image.open(io.BytesIO(b)).convert("RGB")
         w, h = im.size; im = im.crop((int(w * .22), int(h * .2), int(w * .78), int(h * .8))).resize((60, 60))
         H = {}
         for (r, g, b) in im.getdata():
