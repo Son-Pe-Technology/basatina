@@ -1,5 +1,5 @@
 {
-"t": "2026-12-27T06:50Z",
+"t": "2026-12-27T07:20Z",
 "items": [
 {
 "t": "El 56% del personal fijo del Servicio Navarro de Salud supera los 55 años, y solo un 4% no ha cumplido los 40",
@@ -37,13 +37,6 @@
 "c": "Deportes"
 },
 {
-"t": "Una exjugadora de baloncesto de Bielorrusia imparte talleres de bordado japonés en Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/exjugadora-baloncesto-bielorrusia-imparte-talleres-bordado-japones-pamplona-845962-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Javier Ortego (Hotel-Restaurante Venta de Etxalar): \"Se dice que aquí durmió el hermano de Napoleón\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/27/javier-ortego-hotel-restaurante-venta-etxalar-dice-durmio-hermano-napoleon-846496-25.html",
 "f": "Diario de Navarra",
@@ -58,15 +51,15 @@
 "c": "Navarra"
 },
 {
-"t": "La antigua ikastola Jaso, de las aulas a la degradación",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/antigua-ikastola-jaso-aulas-degradacion-847247-16.html",
+"t": "Una exjugadora de baloncesto de Bielorrusia imparte talleres de bordado japonés en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/exjugadora-baloncesto-bielorrusia-imparte-talleres-bordado-japones-pamplona-845962-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
-"c": "Navarra"
+"c": "Deportes"
 },
 {
-"t": "Los navarros usan dispositivos digitales más de seis horas al día, según un estudio por edades",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/navarros-dispositivos-digitales-seis-horas-dia-estudio-edades-846282-15.html",
+"t": "La antigua ikastola Jaso, de las aulas a la degradación",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/antigua-ikastola-jaso-aulas-degradacion-847247-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -102,6 +95,13 @@
 {
 "t": "La magia de la primera vez en el Interescolar",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/27/magia-primera-vez-interescolar-847250-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-27T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Los navarros usan dispositivos digitales más de seis horas al día, según un estudio por edades",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/navarros-dispositivos-digitales-seis-horas-dia-estudio-edades-846282-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -175,6 +175,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-26T21:11Z",
 "c": "Sucesos"
+},
+{
+"t": "Fotos del derrumbe de la fachada de una vivienda en ruinas en Oteiza",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tierra-estella/2026/12/26/fotos-derrumbe-fachada-vivienda-ruinas-oteiza.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T19:39Z",
+"c": "Economía"
 },
 {
 "t": "Fotos del día de San Esteban en Barañáin",
@@ -483,13 +490,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-26T04:00Z",
 "c": "Navarra"
-},
-{
-"t": "Las novedades laborales de 2027 que afectarán a las empresas y trabajadores de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/novedades-laborales-2027-afectaran-empresas-trabajadores-navarra-846993-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T04:00Z",
-"c": "Economía"
 },
 {
 "t": "‘Asesinato en el Museo’, una novela en homenaje a Mª Ángeles Mezquíriz",
