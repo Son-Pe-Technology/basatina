@@ -1454,6 +1454,20 @@
    "pq": 1
   },
   {
+   "id": "web3elementospasesdelas1900ylas2000baranain20261228",
+   "t": "3 Elementos: pases de las 19:00 y las 20:00",
+   "cat": "teatro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/3-elementos-una-experiencia-inmersiva-360o-1900h/",
+   "desc": "Experiencia inmersiva 360º · También hay pases a las 17:00 y a las 18:00 h",
+   "src": "Auditorio Barañáin",
+   "pq": 1
+  },
+  {
    "id": "igblancanieveselmusicalcorella20261228",
    "t": "Blancanieves, el musical",
    "cat": "teatro",
@@ -4351,6 +4365,20 @@
    "pq": 2
   },
   {
+   "id": "websamariagospelsingersbaranain20270103",
+   "t": "Samaria Gospel Singers",
+   "cat": "coro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/samaria-gospel-singers/",
+   "desc": "Góspel, con soul y rhythm and blues · 8 € (6 € con empadronamiento)",
+   "src": "Auditorio Barañáin",
+   "pq": 0
+  },
+  {
    "id": "igmensajerorealencabanillas20270103",
    "t": "Mensajero Real en Cabanillas",
    "cat": "otros",
@@ -5181,6 +5209,20 @@
    "pq": 1
   },
   {
+   "id": "webcabalgatadereyesdebaranain20270105",
+   "t": "Cabalgata de Reyes de Barañáin",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Salida de la parroquia de San Pablo",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/cabalgata-recibimiento-de-ssmm-los-reyes-magos-y-sequito-27/",
+   "desc": "Recibimiento a los Reyes en el Auditorio, a las 20:30 h, con entrada-donativo de 1 € para la Asociación Navarra de Autismo",
+   "src": "Auditorio Barañáin",
+   "pq": 1
+  },
+  {
    "id": "igcabalgatadereyesderibaforada20270105",
    "t": "Cabalgata de Reyes de Ribaforada",
    "cat": "otros",
@@ -5559,6 +5601,20 @@
    "pq": 0
   },
   {
+   "id": "webluarnalubre40aniversariobaranain20270108",
+   "t": "Luar Na Lubre: 40 aniversario",
+   "cat": "concierto",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/xira-lubre-40-aniversario/",
+   "desc": "Música celta gallega · 25 €",
+   "src": "Auditorio Barañáin",
+   "pq": 0
+  },
+  {
    "id": "gayarrequeenrevolution20270108",
    "t": "Queen Revolution",
    "cat": "concierto",
@@ -5599,6 +5655,20 @@
    "desc": "Día 8, hasta 10 años · Día 9, mayores · Hora por confirmar",
    "src": "Ayuntamiento de Berriozar",
    "pq": 1
+  },
+  {
+   "id": "webdejavumagiaconpeiorivassarriguren20270109",
+   "t": "Déjà Vu, magia con Peio Rivas",
+   "cat": "teatro",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Teatro Salesianos (avenida Olaz, 1)",
+   "pueblo": "Sarriguren",
+   "url": "https://peiorivas.com",
+   "desc": "Dos pases: 17:00 y 19:30 h · Últimas entradas",
+   "src": "Peio Rivas",
+   "pq": 0
   },
   {
    "id": "baluartenallar20270109",
@@ -5758,6 +5828,20 @@
    "pq": 0
   },
   {
+   "id": "webdejavumagiaconpeiorivassarriguren20270110",
+   "t": "Déjà Vu, magia con Peio Rivas",
+   "cat": "teatro",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Teatro Salesianos (avenida Olaz, 1)",
+   "pueblo": "Sarriguren",
+   "url": "https://peiorivas.com",
+   "desc": "Pase a las 12:30 h · Últimas entradas",
+   "src": "Peio Rivas",
+   "pq": 0
+  },
+  {
    "id": "websakanakohaizetxikiakbandaalsasua20270110",
    "t": "Sakanako Haize Txikiak Banda",
    "cat": "concierto",
@@ -5824,9 +5908,9 @@
    "h": "17:00",
    "lugar": "Auditorio Barañáin",
    "pueblo": "Barañáin",
-   "url": "https://www.instagram.com/prosceniumteatromusical/",
-   "desc": "Tributo musical para público familiar · Proscenium Teatro Musical",
-   "src": "Proscenium Teatro Musical",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/frozen-tributo-musical/",
+   "desc": "Tributo musical de Proscenium Teatro Musical · Para todos los públicos · 26 € y 22 €",
+   "src": "Auditorio Barañáin",
    "pq": 1
   },
   {
@@ -7418,6 +7502,20 @@
    "pq": 0
   },
   {
+   "id": "webcocounafiestamusicalbaranain20270213",
+   "t": "Coco, una fiesta musical",
+   "cat": "teatro",
+   "f": "2027-02-13",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/coco-una-fiesta-musical/",
+   "desc": "Desde 2 años · 22 € y 20 €",
+   "src": "Auditorio Barañáin",
+   "pq": 1
+  },
+  {
    "id": "gayarre7minutos20270213",
    "t": "7 minutos",
    "cat": "teatro",
@@ -7598,6 +7696,20 @@
    "desc": "Baluarte Txiki",
    "src": "Baluarte",
    "pq": 2
+  },
+  {
+   "id": "webdavidceponocruceslosbrazosbaranain20270220",
+   "t": "David Cepo: No cruces los brazos",
+   "cat": "teatro",
+   "f": "2027-02-20",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/david-cepo-no-cruces-los-brazos/",
+   "desc": "Humor · Desde 14 años · 28 €",
+   "src": "Auditorio Barañáin",
+   "pq": 0
   },
   {
    "id": "arenarememberparadise202720270220",
@@ -7835,6 +7947,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/javi-sancho-maemia-tour-27-febrero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webimaginaelshowdehipnosisdejorgeastyarobaranain20270227",
+   "t": "Imagina, el show de hipnosis de Jorge Astyaro",
+   "cat": "teatro",
+   "f": "2027-02-27",
+   "ff": "",
+   "h": "",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/imagina-el-show-de-hipnosis-de-jorge-astyaro/",
+   "desc": "Hora por determinar",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -8622,6 +8748,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarracicloandantebaranain20270421",
+   "t": "Orquesta Sinfónica de Navarra: ciclo Andante",
+   "cat": "concierto",
+   "f": "2027-04-21",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/andante-26-27-concierto-de-la-orquesta-sinfonica-de-navarra/",
+   "desc": "Programa dedicado a Beethoven · 8 € (6 € con empadronamiento o abono de la orquesta)",
+   "src": "Auditorio Barañáin",
+   "pq": 0
+  },
+  {
    "id": "gayarreseleendramas20270423",
    "t": "Se leen dramas",
    "cat": "teatro",
@@ -8661,6 +8801,20 @@
    "url": "https://www.navarrarena.com/es/agenda",
    "desc": "Las últimas 14 noches de la gira 25 años",
    "src": "Navarra Arena",
+   "pq": 0
+  },
+  {
+   "id": "webnostalgiaconjaimereyesbaranain20270424",
+   "t": "Nostalgia, con Jaime Reyes",
+   "cat": "concierto",
+   "f": "2027-04-24",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/nostalgia/",
+   "desc": "Trompeta y banda, con canciones conocidas · 20 € (el mismo día, 24 €)",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -8829,6 +8983,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/pedro-ruiz-to-pa-na-8-mayo-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webludovicoeinaudiesencialconborjanisobaranain20270509",
+   "t": "Ludovico Einaudi esencial, con Borja Niso",
+   "cat": "concierto",
+   "f": "2027-05-09",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/ludovico-einaudi-esencial-con-borja-niso/",
+   "desc": "Piano y violonchelo · 28 €",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -9347,6 +9515,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/jorge-blass-ilusionarte-13-noviembre-2027",
    "desc": "Magia",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "weblasnochesdeortegabaranain20271120",
+   "t": "Las noches de Ortega",
+   "cat": "teatro",
+   "f": "2027-11-20",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/las-noches-de-ortega/",
+   "desc": "Humor, con Juan Carlos Ortega · 23 € (el mismo día, 25 €)",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
