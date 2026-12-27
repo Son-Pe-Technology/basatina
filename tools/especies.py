@@ -66,9 +66,15 @@ GRUPOS = [
     ("Coníferas", "Flora", "Pinopsida", "CLASS", 20),
     ("Helechos", "Flora", "Polypodiopsida", "CLASS", 60),
     ("Musgos", "Flora", "Bryopsida", "CLASS", 60),
-    ("Setas", "Setas", "Agaricomycetes", "CLASS", 450),
-    ("Setas", "Setas", "Pezizomycetes", "CLASS", 40),
+    ("Setas", "Setas", "Agaricomycetes", "CLASS", 3000),      # todas las vistas en Navarra 3 veces o más
+    ("Setas", "Setas", "Pezizomycetes", "CLASS", 400),
     ("Líquenes", "Setas", "Lecanoromycetes", "CLASS", 60),
+    ("Otros hongos", "Setas", "Tremellomycetes", "CLASS", 60),
+    ("Otros hongos", "Setas", "Dacrymycetes", "CLASS", 30),
+    ("Otros hongos", "Setas", "Leotiomycetes", "CLASS", 80),
+    ("Otros hongos", "Setas", "Sordariomycetes", "CLASS", 80),
+    ("Otros hongos", "Setas", "Geoglossomycetes", "CLASS", 20),
+    ("Otros hongos", "Setas", "Ustilaginomycetes", "CLASS", 20),
 ]
 # siempre sin pueblos (especies muy sensibles a las molestias o al expolio), además de las amenazadas según la UICN
 SENSIBLES = re.compile(r"^(Gypaetus|Ursus|Tetrao|Mustela lutreola|Galemys|Dendrocopos leucotos|Neophron|Aquila|Milvus milvus|Otis|Tetrax|"
@@ -240,6 +246,8 @@ def main():
             o["ph"] = d["ph"][0]["t"]; f["ph"] = d["ph"]
             if d.get("cl"): o["cl"] = d["cl"]
         if d.get("au"): o["au"] = 1; f["au"] = d["au"]
+        if d.get("tox"): o["tox"] = 1
+        if d.get("ra"): f["ra"] = d["ra"]
         if d.get("tx"): f["tx"] = d["tx"]; f["u"] = d.get("u", "")
         elif cc.get("w"):
             f["tx"] = [["", re.sub(r"\s+", " ", cc["w"]["x"]).strip()]]; f["u"] = cc["w"]["u"]

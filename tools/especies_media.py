@@ -337,6 +337,46 @@ def ordena(md):
     if n[0] is not ph[0]: md.pop("cl", None)
     md["ph"] = n
 
+# ---------- setas: rasgos (láminas, esporada…) y aviso de tóxica, de Wikidata (CC0) ----------
+# De Wikidata solo se cree lo malo: si dice «tóxica» se avisa; si dice «comestible» NO se usa. Lo que se come lo dice el BOE (web/flora-fauna.js).
+RAS = {"P783": "Debajo del sombrero", "P784": "Sombrero", "P785": "Láminas y pie", "P786": "Pie", "P787": "Color de las esporas", "P788": "De qué vive"}
+VAL = {"gills": "láminas", "pores": "poros", "teeth": "aguijones", "ridges": "pliegues", "smooth": "liso", "gleba": "gleba (masa de esporas por dentro)",
+ "convex": "convexo", "flat": "plano", "depressed": "hundido en el centro", "conical": "cónico", "campanulate": "acampanado", "umbonate": "con un bulto en el centro", "umbilicate": "con ombligo", "infundibuliform": "en forma de embudo", "ovate": "ovalado", "offset": "de lado",
+ "free": "láminas libres, sin tocar el pie", "adnate": "láminas pegadas al pie", "adnexed": "láminas que casi no tocan el pie", "decurrent": "láminas que bajan por el pie", "sinuate": "láminas con una muesca junto al pie", "emarginate": "láminas con una muesca junto al pie", "subdecurrent": "láminas que bajan un poco por el pie", "seceding": "láminas que se despegan del pie", "bare": "desnudo", "ring": "con anillo", "volva": "con volva", "ring and volva": "con anillo y volva", "cortina": "con cortina (velo fino)",
+ "white": "blanco", "cream": "crema", "yellow": "amarillo", "yellow-orange": "amarillo anaranjado", "pink": "rosa", "salmon": "salmón", "ochre": "ocre", "buff": "ante", "tan": "tostado", "brown": "marrón", "red-brown": "marrón rojizo", "reddish-brown": "marrón rojizo", "yellow-brown": "marrón amarillento", "olive": "oliva", "olive-brown": "marrón oliva", "green": "verde", "black": "negro", "blackish-brown": "marrón negruzco", "purple": "púrpura", "purple-black": "negro violáceo", "purple-brown": "marrón violáceo",
+ "saprotrophic": "de restos muertos (madera, hojas o estiércol)", "mycorrhizal": "unida a las raíces de los árboles", "ectomycorrhiza": "unida a las raíces de los árboles", "parasitic": "de otros seres vivos (parásita)"}
+def vale(en):
+    x = re.sub(r"\s*\(.*?\)", "", en.lower()).strip()
+    x = re.sub(r"\s+(fungus|fungi|hymenium|cap|stipe|spore print|gills?|lamellae|mushroom|nutrition|attachment)$", "", x) if x not in ("gills",) else x
+    y = re.sub(r"^(spore print|cap|hymenium|stipe)\s+", "", x)
+    return VAL.get(x) or VAL.get(y) or VAL.get(y.rstrip("s")) or VAL.get(y + "s") or (VAL["saprotrophic"] if "sapro" in y else VAL["mycorrhizal"] if "mycorr" in y else VAL["parasitic"] if "parasit" in y else None)
+def rasgos(C, lista, get, INFO):
+    from collections import Counter
+    ks = [k for k in C if lista[k]["tipo"] == "Setas" and (C[k].get("md") or {}).get("ph") and "ra" not in C[k]["md"]]
+    cta = Counter(); tox = 0; mal = 0
+    for g in trozos(ks, 100):
+        q = ('SELECT ?g ?p ?en WHERE{VALUES ?g{%s} VALUES ?p{wdt:P783 wdt:P784 wdt:P785 wdt:P786 wdt:P787 wdt:P788 wdt:P789} ?i wdt:P846 ?g; ?p ?v. ?v rdfs:label ?en FILTER(lang(?en)="en")}') % " ".join('"%s"' % k for k in g)
+        j = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), tries=4, timeout=90)
+        if j is None: mal += len(g); continue
+        D = {}
+        for b in (j.get("results") or {}).get("bindings", []):
+            D.setdefault(b["g"]["value"], {}).setdefault(b["p"]["value"].rsplit("/", 1)[1], []).append(b["en"]["value"])
+        for k in g:
+            m = C[k]["md"]; d = D.get(k, {}); m["ra"] = []
+            for p, tit in RAS.items():
+                V = []
+                for en in d.get(p, []):
+                    v = vale(en); cta[(p, en, v or "¿?")] += 1
+                    if v and v not in V: V.append(v)
+                if V: m["ra"].append([tit, " o ".join(V[:3])])
+            for en in d.get("P789", []):
+                cta[("P789", en, "")] += 1
+                if re.search(r"poison|deadly|lethal|toxic|psychoactiv|psychotrop|hallucin", en, re.I) and not re.search(r"non-?toxic|not poison", en, re.I): m["tox"] = 1
+            tox += m.get("tox", 0)
+        time.sleep(1)
+    INFO.append("Rasgos de setas: %d miradas · %d tóxicas según Wikidata · sin respuesta: %d" % (len(ks), tox, mal))
+    for (p, en, v), n in cta.most_common(120): INFO.append("  rasgo %s · %s -> %s: %d" % (p, en, v, n))
+
 # ---------- todo junto ----------
 def completa(C, lista, cache, get, INFO, tope=None):
     """tope: segundos; pasado ese tiempo no se empieza otro lote (lo que falte se hace la próxima vez)."""
@@ -372,7 +412,7 @@ def completa(C, lista, cache, get, INFO, tope=None):
             # insectos y arañas: en Commons abundan los ejemplares de colección; mejor la foto en el campo de iNaturalist
             L = B + A if lista[k]["g"] not in ("Aves", "Mamíferos", "Peces", "Reptiles", "Anfibios") else A + B
             li = [f for f in L if not f.get("nc")]
-            L = li or L
+            L = li or ([] if lista[k]["tipo"] == "Setas" else L)     # setas: solo fotos libres del todo (Pedro, 27 dic. 2026)
             if L: d["ph"] = L[:4]
             S = [so[f] for f in w.get("aud", []) if f in so and not so[f].get("nc")][:1]
             G = au.get(k) or []
@@ -389,7 +429,7 @@ def completa(C, lista, cache, get, INFO, tope=None):
             eu = i.get("eu") or (w.get("leu") if w.get("leu") and w["leu"].lower() != C[k]["s"].lower() else "")
             if eu and eu.split(" ")[0] != C[k]["s"].split(" ")[0]: d["eu"] = eu
             viejo = cache[k].get("md") or {}
-            for a in ("ph", "au", "tx", "u", "es", "eu"):       # si hoy ha fallado algo, se queda lo de antes
+            for a in ("ph", "au", "tx", "u", "es", "eu", "ra", "tox"):       # si hoy ha fallado algo, se queda lo de antes
                 if a not in d and viejo.get(a): d[a] = viejo[a]
             cache[k]["md"] = d
         with cf.ThreadPoolExecutor(4) as ex:
@@ -404,5 +444,6 @@ def completa(C, lista, cache, get, INFO, tope=None):
         for k, c in zip(sc, ex.map(lambda k: color(C[k]["md"]["ph"][0]["t"]), sc)):
             if c: C[k]["md"]["cl"] = c
     INFO.append("Colores calculados al final: %d" % len(sc))
+    rasgos(C, lista, get, INFO)
     for m in MUESTRA: INFO.append("muestra de sonido: " + json.dumps(m, ensure_ascii=False)[:900])
     return {k: C[k].get("md") or {} for k in C}
