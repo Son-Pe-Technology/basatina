@@ -57,7 +57,7 @@ def main():
                 C0[t["id"]] = {"s": n, "g": g, "tipo": tipo, "es": int(t["id"] in enes), "c": c, "ext": t.get("extinct")}
         INFO.append("%s (%s): España %d · mundo %d" % (g, tax, len(a), len(b)))
     INFO.append("Candidatas: %d · %d s" % (len(C0), time.time() - t0)); print("\n".join(INFO), flush=True)
-    # Wikidata: clave de GBIF, amenaza, familia no; solo con artículo en la Wikipedia en español
+    # Wikidata: clave de GBIF, amenaza, solo con artículo en la Wikipedia en español
     lista = {}; C = {}; cache = {}
     try: cache = json.load(open(CACHE_F))
     except Exception: pass

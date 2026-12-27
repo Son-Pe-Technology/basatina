@@ -43,10 +43,11 @@ RARO = re.compile(r"\.(svg|gif|tiff?|pdf|djvu|ogv|webm)$|\bmap\b|map[ _.]|mapa|d
 def wikidata(ks, get, INFO):
     R = {}
     for g in trozos(ks, 120):
-        q = ('SELECT ?g ?img ?aud ?inat ?les ?leu ?art WHERE{VALUES ?g{%s} ?i wdt:P846 ?g.'
+        q = ('SELECT ?g ?img ?aud ?inat ?les ?leu ?art (SAMPLE(?vn) AS ?nc) WHERE{VALUES ?g{%s} ?i wdt:P846 ?g.'
              'OPTIONAL{?i wdt:P18 ?img}OPTIONAL{?i wdt:P51 ?aud}OPTIONAL{?i wdt:P3151 ?inat}'
              'OPTIONAL{?i rdfs:label ?les FILTER(lang(?les)="es")}OPTIONAL{?i rdfs:label ?leu FILTER(lang(?leu)="eu")}'
-             'OPTIONAL{?art schema:about ?i; schema:isPartOf <https://es.wikipedia.org/>}}') % " ".join('"%s"' % k for k in g)
+             'OPTIONAL{?i wdt:P1843 ?vn FILTER(lang(?vn)="es")}'
+             'OPTIONAL{?art schema:about ?i; schema:isPartOf <https://es.wikipedia.org/>}} GROUP BY ?g ?img ?aud ?inat ?les ?leu ?art') % " ".join('"%s"' % k for k in g)
         j = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), tries=5, timeout=90)
         for b in ((j or {}).get("results") or {}).get("bindings", []):
             v = {a: b[a]["value"] for a in b}
@@ -55,7 +56,7 @@ def wikidata(ks, get, INFO):
                 if v.get(a):
                     f = urllib.parse.unquote(v[a].rsplit("/", 1)[1]).replace("_", " ")
                     if f not in r[a]: r[a].append(f)
-            for a in ("inat", "les", "leu", "art"):
+            for a in ("inat", "les", "leu", "art", "nc"):
                 if v.get(a): r.setdefault(a, v[a])
         time.sleep(1)
     INFO.append("Wikidata: %d de %d especies" % (len(R), len(ks)))
@@ -334,7 +335,7 @@ def completa(C, lista, cache, get, INFO):
             tw = urllib.parse.unquote((w.get("art") or "").rsplit("/wiki/", 1)[-1]).replace("_", " ").split(" (")[0]
             if tw.lower() == C[k]["s"].lower() or re.match(r"^[A-Z][a-z]+ [a-z]+$", tw) and tw.split(" ")[0] in (C[k]["s"].split(" ")[0],) or tw.split(" ")[0] == C[k]["s"].split(" ")[0]: tw = ""
             if AMERICA.search(i.get("es") or ""): i.pop("es")
-            es = NOMBRES.get(C[k]["s"]) or (tw if lista[k]["g"] in ("Aves", "Mamíferos", "Reptiles", "Anfibios", "Peces") else "") or i.get("es") or tw or (w.get("les") if w.get("les") and w["les"].lower() != C[k]["s"].lower() and not re.match(r"^[A-Z][a-z]+ [a-z-]+$", w["les"]) else "")
+            es = NOMBRES.get(C[k]["s"]) or (tw if lista[k]["g"] in ("Aves", "Mamíferos", "Reptiles", "Anfibios", "Peces") else "") or i.get("es") or tw or (w.get("les") if w.get("les") and w["les"].lower() != C[k]["s"].lower() and not re.match(r"^[A-Z][a-z]+ [a-z-]+$", w["les"]) else "") or (w.get("nc") if not AMERICA.search(w.get("nc") or "") and (w.get("nc") or "").split(" ")[0] != C[k]["s"].split(" ")[0] else "")
             if es: d["es"] = es
             eu = i.get("eu") or (w.get("leu") if w.get("leu") and w["leu"].lower() != C[k]["s"].lower() else "")
             if eu and eu.split(" ")[0] != C[k]["s"].split(" ")[0]: d["eu"] = eu
