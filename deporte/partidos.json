@@ -2453,6 +2453,66 @@
    "res": ""
   },
   {
+   "id": "igvf2026122916",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "Magreb Street",
+   "vis": "La Unión",
+   "f": "2026-12-29",
+   "h": "16:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026122917",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "El Toke",
+   "vis": "Los amigos del algoritmo",
+   "f": "2026-12-29",
+   "h": "17:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026122918",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "Comando",
+   "vis": "La Frontera",
+   "f": "2026-12-29",
+   "h": "18:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026122919",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "El Kiebro",
+   "vis": "El Código",
+   "f": "2026-12-29",
+   "h": "19:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
    "id": "bm1613567",
    "dep": "balonm",
    "comp": "2ª Nacional masculina (fase navarra)",
@@ -2463,6 +2523,66 @@
    "h": "19:00",
    "lugar": "Frontón Cantolagua",
    "url": "https://resultadosbalonmano.isquad.es/competicion.php?id_superficie=1&seleccion=0&id_territorial=31&id=1039693&id_categoria=3029&id_competicion=211482",
+   "res": ""
+  },
+  {
+   "id": "igvf2026123016",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "Magreb Street",
+   "vis": "Los amigos del algoritmo",
+   "f": "2026-12-30",
+   "h": "16:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026123017",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "El Toke",
+   "vis": "La Unión",
+   "f": "2026-12-30",
+   "h": "17:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026123018",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "Comando",
+   "vis": "El Código",
+   "f": "2026-12-30",
+   "h": "18:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "res": ""
+  },
+  {
+   "id": "igvf2026123019",
+   "dep": "sala",
+   "comp": "Torneo de Navidad de Villafranca",
+   "gr": "",
+   "o": 9,
+   "gen": "x",
+   "loc": "El Kiebro",
+   "vis": "La Frontera",
+   "f": "2026-12-30",
+   "h": "19:00",
+   "lugar": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
    "res": ""
   },
   {
@@ -51820,7 +51940,7 @@
    "f": "2027-03-07",
    "h": "",
    "lugar": "Club Hípico Zahorí",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -61233,7 +61353,7 @@
    "f": "2027-03-21",
    "h": "",
    "lugar": "Club Deportivo Hípica Acedo",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -61970,7 +62090,7 @@
    "f": "2027-04-03",
    "h": "",
    "lugar": "Club Hípico Zahorí",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -61984,8 +62104,9 @@
    "f": "2027-04-03",
    "h": "",
    "lugar": "Club Hípico Zahorí",
-   "url": "",
-   "res": ""
+   "url": "https://fnhipica.com/calendario",
+   "res": "",
+   "ff": "2027-04-04"
   },
   {
    "id": "fnfc8670078b3",
@@ -69045,12 +69166,12 @@
    "comp": "Salto de obstáculos",
    "o": 5,
    "gen": "x",
-   "loc": "Campeonato Navarro de Salto de Obstáculos",
+   "loc": "Campeonato Navarro de Salto de Obstáculos · Fase 2",
    "vis": "",
    "f": "2027-04-11",
    "h": "",
    "lugar": "Club Deportivo Hípica Acedo",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -69911,12 +70032,12 @@
    "comp": "Raid",
    "o": 5,
    "gen": "x",
-   "loc": "Campeonato Navarro de Raid",
+   "loc": "Campeonato Navarro de Raid · Raid nacional de una estrella",
    "vis": "",
    "f": "2027-04-17",
    "h": "",
    "lugar": "Lekunberri",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -76643,7 +76764,7 @@
    "f": "2027-04-25",
    "h": "",
    "lugar": "Centro Ecuestre Izadi",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -81748,6 +81869,20 @@
    "res": ""
   },
   {
+   "id": "hipab8e208558",
+   "dep": "hipica",
+   "comp": "Salto de obstáculos",
+   "o": 5,
+   "gen": "x",
+   "loc": "Campeonato Navarro de Salto de Obstáculos · Fase 3",
+   "vis": "",
+   "f": "2027-05-09",
+   "h": "",
+   "lugar": "Centro Ecuestre Añézcar",
+   "url": "https://fnhipica.com/calendario",
+   "res": ""
+  },
+  {
    "id": "cic66d1940f38",
    "dep": "ciclismo",
    "comp": "Carretera",
@@ -83574,6 +83709,20 @@
    "res": ""
   },
   {
+   "id": "hip6c6903e423",
+   "dep": "hipica",
+   "comp": "Doma clásica",
+   "o": 5,
+   "gen": "x",
+   "loc": "Campeonato Navarro de Doma · Fase 3",
+   "vis": "",
+   "f": "2027-05-16",
+   "h": "",
+   "lugar": "Centro Ecuestre Yelz",
+   "url": "https://fnhipica.com/calendario",
+   "res": ""
+  },
+  {
    "id": "ten113ca7f78c",
    "dep": "tenis",
    "comp": "Circuitos navarros",
@@ -83909,7 +84058,7 @@
    "f": "2027-05-23",
    "h": "",
    "lugar": "Club Deportivo Hípica Acedo",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -84198,7 +84347,7 @@
    "f": "2027-05-30",
    "h": "",
    "lugar": "Centro Ecuestre Añézcar",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -84569,7 +84718,7 @@
    "f": "2027-06-13",
    "h": "",
    "lugar": "Centro Ecuestre Añézcar",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -85633,7 +85782,7 @@
    "f": "2027-09-19",
    "h": "",
    "lugar": "Centro Ecuestre Añézcar",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
@@ -85755,7 +85904,7 @@
    "f": "2027-10-03",
    "h": "",
    "lugar": "Centro Ecuestre Añézcar",
-   "url": "",
+   "url": "https://fnhipica.com/calendario",
    "res": ""
   },
   {
