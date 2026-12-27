@@ -1,6 +1,33 @@
 {
  "items": [
   {
+   "id": "d8d629138b71",
+   "pub": "2026-12-27T17:05Z",
+   "titulo": "El Torneo Interescolar de Osasuna cierra su primera jornada con 178 goles",
+   "texto": "El XLIV Torneo Interescolar de la Fundación Osasuna vivió este domingo una intensa jornada de fase de grupos con cifras espectaculares: 30 partidos, 178 goles y ninguna tarjeta roja. La competición reunió a 750 participantes de 43 centros educativos navarros en encuentros de categorías femenina y mixta.\n\nLos resultados más abultados del día marcaron el tono de la jornada. En femenino, Jesuitas-San Ignacio goleó a La Compasión Escolapios por 15-0, mientras que Claret Larraona superó a Vedruna por 13-0 en la categoría mixta. También destacaron goleadas como la de Lizarra ante Amaiur (7-0), con una jugadora que anotó cuatro tantos, y la de La Presentación sobre Notre Dame (9-0). En femenino, Paz de Ziganda arrolló a Eulza por 9-1, y San Cernin venció a Sagrado Corazón por 5-0.\n\nEntre los resultados más ajustados figuró el enfrentamiento entre San Juan de la Cadena y Comarcal de Beriain en categoría mixta, con victoria visitante por 7-5, considerado el choque más vibrante de la jornada. El único empate llegó entre Jaso y Marqués de la Real Defensa (1-1), y otros partidos cerraron con marcadores cerrados como Virgen Blanca-Luis Amigó (1-2) o Catalina de Foix-Liceo Monjardín (3-3).\n\nTras la primera jornada, San Cernin y Paz de Ziganda lideran en femenino con nueve puntos en sus respectivos grupos, mientras que en mixto Virgen Blanca, Claret Larraona, Comarcal de Beriain, Lizarra y Virgen de la Oliva encabezan con seis puntos cada una. El torneo continuará este lunes, 28 de diciembre, con nuevas eliminatorias.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/el-interescolar-de-la-fundacion-osasuna-deja-178-goles-en-30-partidos/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/27/magia-primera-vez-interescolar-847250-32.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/antigua-ikastola-jaso-aulas-degradacion-847247-16.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/26/fotos-segunda-jornada-torneo-interescolar-osasuna.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "9c651c65a292",
    "pub": "2026-12-27T16:15Z",
    "titulo": "Zizur Mayor y Cambo-les-Bains firmarán su hermanamiento el 8 de enero",
@@ -2495,26 +2522,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "6e75b931224a",
-   "pub": "2026-12-11T13:05Z",
-   "titulo": "IRUHBI cierra tras invertir 3,6 millones en impulsar la pelota vasca",
-   "texto": "El proyecto transfronterizo IRUHBI ha finalizado este viernes después de tres años dedicados a promover la pelota vasca desde una perspectiva cultural y turística. La iniciativa, que comenzó en enero de 2024, ha movilizado una inversión total de 3.602.895,50 euros, de los que la Unión Europea ha financiado el 65% a través de fondos FEDER del programa POCTEFA 2021-2027. El Ayuntamiento de Pamplona ha recibido 624.000 euros de esos fondos europeos para ejecutar su parte del proyecto.\n\nLa iniciativa ha reunido a seis socios: los ayuntamientos de Pamplona, Biarritz y Huarte, la Federación Navarra de Pelota Vasca, Biarritz Athletic Club e Iparralde Pilota Batzordea. IRUHBI se ha estructurado en torno a tres ejes: crear una red de cooperación transfronteriza, revitalizar la pelota mediante la recuperación de instalaciones clave, y desarrollar productos turísticos conectados con este deporte histórico.\n\nDesde Pamplona se han impulsado múltiples acciones: visitas temáticas sobre la historia de la pelota, competiciones en los frontones de Labrit y la Mañueta, presentación de un futuro espacio de interpretación dedicado a la disciplina, y la organización del Congreso de la Pelota Vasca en noviembre. También se pusieron en marcha los «Jueves del Labrit» con jornadas de remonte que finalizarán el 20 de diciembre, y se puso en marcha un concurso gastronómico que unía pinchos con este deporte.\n\nLa jornada de clausura, celebrada en Civivox Pompelo, ha contado con la participación de representantes municipales. Durante el evento, los socios han compartido los logros conseguidos en sus respectivos territorios, y se han presentado iniciativas complementarias como el proyecto Kiski para recuperar patrimonio inmaterial y Artisaubidea enfocado en la artesanía tradicional. Como colofón final, se ha reabierto el frontón Euskal Jai Berri en Huarte, una infraestructura restaurada gracias a esta cooperación transfronteriza.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-proyecto-iruhbi-para-impulsar-la-pelota-vasca-se-cierra-tras-invertir-36-millones-en-tres-anos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-proyecto-transfronterizo-iruhbi-cierra-tres-anos-de-trabajos-para-el-fomento"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-27T11:05Z"
+ "t": "2026-12-27T17:05Z"
 }
