@@ -113,6 +113,20 @@
    "pq": 0
   },
   {
+   "id": "igplanoshistoricosdelaciudaddetudela20261211",
+   "t": "Planos históricos de la ciudad de Tudela",
+   "cat": "expo",
+   "f": "2026-12-11",
+   "ff": "2027-01-17",
+   "h": "",
+   "lugar": "Archivo Municipal (Palacio Marqués de Huarte)",
+   "pueblo": "Tudela",
+   "url": "https://www.instagram.com/tudela_nav/",
+   "desc": "Planos de 1779 a 1918 · De lunes a viernes, de 8:30 a 21:00 h; sábados, de 11:00 a 13:30 y de 18:00 a 20:00 h; domingos, de 11:00 a 13:30 h",
+   "src": "Ayuntamiento de Tudela",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026conciertosenlasiglesias20261212",
    "t": "Conciertos en las Iglesias",
    "cat": "concierto",
@@ -124,6 +138,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-conciertos-en-las-iglesias",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igelalmayelinstantearguedas20261212",
+   "t": "El alma y el instante",
+   "cat": "expo",
+   "f": "2026-12-12",
+   "ff": "2027-01-10",
+   "h": "",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Exposición de Ángela Mejías y Min Hyuk Na · Sábados, de 19:00 a 21:00 h; domingos, de 12:00 a 14:00 h · Visita comentada el 10 de enero, a las 12:30 h",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -155,6 +183,20 @@
    "pq": 0
   },
   {
+   "id": "igmaquinasarcadeenarguedas20261219",
+   "t": "Máquinas arcade en Arguedas",
+   "cat": "otros",
+   "f": "2026-12-19",
+   "ff": "2027-01-06",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Entrada y partidas gratis · Horarios, en el cartel del Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026viifestivaldeliteraturainfant20261220",
    "t": "VII Festival de Literatura Infantil e Ilustración Brif Braf Bruf",
    "cat": "charla",
@@ -167,6 +209,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igfachadasyescaparatesdenavidaddearguedas20261221",
+   "t": "Fachadas y escaparates de Navidad de Arguedas",
+   "cat": "otros",
+   "f": "2026-12-21",
+   "ff": "2027-01-07",
+   "h": "",
+   "lugar": "Calles de Arguedas",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Concurso de decoración navideña",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "igpistadehieloderibaforada20261221",
@@ -635,6 +691,20 @@
    "pq": 2
   },
   {
+   "id": "igmacarronescontomatepamplona20261227",
+   "t": "Macarrones con tomate",
+   "cat": "teatro",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Escuela Navarra de Teatro",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/entnae/",
+   "desc": "Estreno · Con chocolate en el descanso",
+   "src": "Escuela Navarra de Teatro",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026ciclodemagiaeilusionismoinvie20261227",
    "t": "Ciclo de magia e Ilusionismo - Invierno mágico en la txantrea en euskera",
    "cat": "teatro",
@@ -660,6 +730,34 @@
    "url": "https://www.instagram.com/ayuntamientolarraga/",
    "desc": "Banda de música Alegría Raguesa, dirigida por Mario Merino",
    "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
+   "id": "igfrancamentefomendavia20261227",
+   "t": "Francamente Fo",
+   "cat": "teatro",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Ayuntamiento de Mendavia",
+   "pueblo": "Mendavia",
+   "url": "https://www.instagram.com/fetean/",
+   "desc": "Grupo Primera Fila y Centrado · Sobre «No hay ladrón que por bien no venga», de Darío Fo",
+   "src": "Fetean",
+   "pq": 0
+  },
+  {
+   "id": "igtardedecineenarguedas20261227",
+   "t": "Tarde de cine en Arguedas",
+   "cat": "cine",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Cortometrajes con artistas locales",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -832,18 +930,32 @@
    "pq": 0
   },
   {
-   "id": "webfiestaintergeneracionalburlada20261228",
-   "t": "Fiesta intergeneracional",
+   "id": "igcreatividadennavidadenarticaberrioplano20261228",
+   "t": "Creatividad en Navidad en Artica",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "2026-12-31",
+   "h": "11:00",
+   "lugar": "Centro Cívico de Nuevo Artica",
+   "pueblo": "Berrioplano",
+   "url": "https://www.instagram.com/concejodeartica/",
+   "desc": "Talleres de manualidades de 4 a 12 años · Días 28, 29 y 30, de 11:00 a 14:00 y de 17:30 a 19:30 h; día 31, de 11:00 a 14:00 h · Gratis y sin inscripción, hasta completar aforo",
+   "src": "Concejo de Artica",
+   "pq": 2
+  },
+  {
+   "id": "igescaperoomobjetivo2030comarcadepam20261228",
+   "t": "Escape room Objetivo 2030",
    "cat": "otros",
    "f": "2026-12-28",
    "ff": "",
    "h": "11:00",
-   "lugar": "Centro Municipal de Mayores",
-   "pueblo": "Burlada",
-   "url": "https://www.burlada.es",
-   "desc": "Chocolatada y animación con Sergius",
-   "src": "Ayuntamiento de Burlada",
-   "pq": 1
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
   },
   {
    "id": "panavidad2026tallerinfantildiversilandia20261228",
@@ -977,6 +1089,20 @@
    "pq": 0
   },
   {
+   "id": "igmacarronescontomatepamplona20261228",
+   "t": "Macarrones con tomate",
+   "cat": "teatro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Escuela Navarra de Teatro",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/entnae/",
+   "desc": "Estreno · Con chocolate en el descanso",
+   "src": "Escuela Navarra de Teatro",
+   "pq": 1
+  },
+  {
    "id": "webrondadevillancicosenlacalleburlada20261228",
    "t": "Ronda de villancicos en la calle",
    "cat": "coro",
@@ -1006,6 +1132,20 @@
    "pq": 1
   },
   {
+   "id": "iglavidaperdurablepamplona20261228",
+   "t": "La vida perdurable",
+   "cat": "teatro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Civivox Mendillorri",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/fetean/",
+   "desc": "Grupo Primera Fila y Centrado · Recorrido por las primeras obras de Alfredo Sanzol",
+   "src": "Fetean",
+   "pq": 0
+  },
+  {
    "id": "weblaincreiblediversidadfaunisticadenavarraburlada20261228",
    "t": "La increíble diversidad faunística de Navarra",
    "cat": "charla",
@@ -1031,6 +1171,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santas-pascuas-2026-concierto-enaut-elorrieta",
    "desc": "Festival Santas Pascuas 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igsorteodelascestasdelcdcalatravafitero20261228",
+   "t": "Sorteo de las cestas del CD Calatrava",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "21:00",
+   "lugar": "Placeta de San Antonio",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -1088,6 +1242,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "webfiestaintergeneracionalburlada20261228",
+   "t": "Fiesta intergeneracional",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Centro Municipal de Mayores",
+   "pueblo": "Burlada",
+   "url": "https://www.instagram.com/aytoburlada/",
+   "desc": "Chocolatada y animación con Aintzane Baleztena · Hora por confirmar: el cartel indica las 17:30 h y el texto del Ayuntamiento, las 11:00 h",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeensembledechi20261228",
@@ -1272,6 +1440,34 @@
    "pq": 1
   },
   {
+   "id": "igescaperoomobjetivo2030comarcadepam20261229",
+   "t": "Escape room Objetivo 2030",
+   "cat": "otros",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igescaperoomenfitero20261229",
+   "t": "Escape room en Fitero",
+   "cat": "otros",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Paseo Viejo (Barranco)",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 11:00 a 13:30 y de 16:00 a 20:00 h",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "pacuentacuentosloslucandricosbibliotecamen20261229",
    "t": "Los Lucándricos",
    "cat": "teatro",
@@ -1356,6 +1552,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "3 € (en taquilla, 5 €)",
    "pq": 2
+  },
+  {
+   "id": "igmacarronescontomatepamplona20261229",
+   "t": "Macarrones con tomate",
+   "cat": "teatro",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Escuela Navarra de Teatro",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/entnae/",
+   "desc": "Estreno · Con chocolate en el descanso",
+   "src": "Escuela Navarra de Teatro",
+   "pq": 1
   },
   {
    "id": "rt9739-20261229",
@@ -1682,6 +1892,20 @@
    "pq": 2
   },
   {
+   "id": "igescaperoomobjetivo2030comarcadepam20261230",
+   "t": "Escape room Objetivo 2030",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "patallercollagebibliotecadesanpedro20261230",
    "t": "Collage",
    "cat": "taller",
@@ -1767,6 +1991,20 @@
    "pq": 2
   },
   {
+   "id": "igcampanadasdelaapymafitero20261230",
+   "t": "Campanadas de la APYMA",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casino de Fitero",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "rt9829-20261230",
    "t": "El Bosque de Coco (Cocoren Basoa)",
    "cat": "teatro",
@@ -1810,6 +2048,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "8 €",
    "pq": 2
+  },
+  {
+   "id": "igmacarronescontomatepamplona20261230",
+   "t": "Macarrones con tomate",
+   "cat": "teatro",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Escuela Navarra de Teatro",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/entnae/",
+   "desc": "Estreno · Con chocolate en el descanso",
+   "src": "Escuela Navarra de Teatro",
+   "pq": 1
   },
   {
    "id": "rt9728-20261230",
@@ -2178,6 +2430,20 @@
    "pq": 0
   },
   {
+   "id": "igsansilvestredearguedas20261231",
+   "t": "San Silvestre de Arguedas",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Inscripciones a las 16:00 h, en el portal del Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "websansilvestredeburladaburlada20261231",
    "t": "San Silvestre de Burlada",
    "cat": "otros",
@@ -2217,6 +2483,20 @@
    "url": "https://www.instagram.com/ayto.sanguesa.zangoza/",
    "desc": "Carreras infantiles, patinaje y absoluta (4,5 km) · Inscripción el mismo día, de 12:00 a 14:00 y desde las 15:30 h",
    "src": "Ayuntamiento de Sangüesa",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestresolidariadefitero20261231",
+   "t": "San Silvestre solidaria de Fitero",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Paseo de San Raimundo",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -2318,6 +2598,20 @@
    "pq": 0
   },
   {
+   "id": "igescaperoomobjetivo2030comarcadepam20270102",
+   "t": "Escape room Objetivo 2030",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "igkuirescaperoomporlaigualdad20270102",
    "t": "Kuir… Escape room por la igualdad",
    "cat": "taller",
@@ -2344,6 +2638,20 @@
    "desc": "Organiza: Zulo Alai",
    "src": "Ayuntamiento de Berriozar",
    "pq": 0
+  },
+  {
+   "id": "ignovenicadelninoarguedas20270102",
+   "t": "Novenica del Niño",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-05",
+   "h": "16:30",
+   "lugar": "Parroquia San Esteban",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Tradición navideña · El día 5, sorteo de regalos y chocolatada",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "panavidad2026espectaculoinfantilenekantakb20270102",
@@ -2473,6 +2781,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/exposicion-100-anios-de-magia-22dic26-4ene27",
    "desc": "Exposición · De 11:00 a 14:00 y de 17:00 a 20:00 h · 3 €",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "igkintos2008arguedas20270102",
+   "t": "Kintos 2008",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Dentro del programa de Navidad de Arguedas",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -2926,6 +3248,20 @@
    "pq": 1
   },
   {
+   "id": "igescaperoomobjetivo2030comarcadepam20270104",
+   "t": "Escape room Objetivo 2030",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "rt9798-20270104",
    "t": "3 elementos - una experiencia mágica inmersiva",
    "cat": "teatro",
@@ -3011,6 +3347,20 @@
    "desc": "Festival Santas Pascuas 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
+  },
+  {
+   "id": "igcampeonatoinfantildefutbitodearguedas20270104",
+   "t": "Campeonato infantil de futbito de Arguedas",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "Polideportivo Miguel Induráin",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 1.º a 6.º de Primaria · Inscripciones en el polideportivo",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeazgaitariakir20270104",
@@ -3125,6 +3475,20 @@
    "pq": 2
   },
   {
+   "id": "igescaperoomobjetivo2030comarcadepam20270105",
+   "t": "Escape room Objetivo 2030",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Comarca de Pamplona",
+   "url": "https://www.mcp.es",
+   "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
+   "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "iggaiteroshaizaldiyconjuntodevientometalberriozar20270105",
    "t": "Gaiteros Haizaldi y conjunto de viento-metal",
    "cat": "concierto",
@@ -3181,6 +3545,34 @@
    "pq": 1
   },
   {
+   "id": "igcabalgatadereyesdearguedas20270105",
+   "t": "Cabalgata de Reyes de Arguedas",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Desde El Estrecho",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Llegada de los Reyes, entrega de llaves y recepción en la calle Real",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdefitero20270105",
+   "t": "Cabalgata de Reyes de Fitero",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Calles de Fitero",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Antes, a las 17:15 h, entrega del Galardón de Reyes en el Salón de Plenos",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "igcenadereyescabanillas20270105",
    "t": "Cena de Reyes",
    "cat": "otros",
@@ -3206,6 +3598,20 @@
    "url": "https://www.instagram.com/ayto.cabanillas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igauroradereyesfitero20270106",
+   "t": "Aurora de Reyes",
+   "cat": "coro",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "07:15",
+   "lugar": "Plaza de la Iglesia",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Canto tradicional de la aurora",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -3263,6 +3669,20 @@
    "desc": "Compañía Circa · Circo",
    "src": "Teatro Gayarre",
    "pq": 0
+  },
+  {
+   "id": "igelmisteriodelacuevalekunberri20270108",
+   "t": "El misterio de la cueva",
+   "cat": "taller",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Escuela Ibarberri",
+   "pueblo": "Lekunberri",
+   "url": "https://www.instagram.com/lekunberri.udala/",
+   "desc": "Juego de pistas para 5.º y 6.º de Primaria · De 11:00 a 14:00 h · Inscripción hasta el 5 de enero en el Servicio de Euskera",
+   "src": "Ayuntamiento de Lekunberri",
+   "pq": 2
   },
   {
    "id": "igultimodiaconcursodecartelesdelcarnavalde20270108",
@@ -3362,6 +3782,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "ighendaiafilmfestivalenarguedas20270109",
+   "t": "Hendaia Film Festival en Arguedas",
+   "cat": "cine",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Proyección de cortometrajes",
+   "src": "La Voz de la Ribera",
+   "pq": 0
   },
   {
    "id": "rt9555-20270109",
@@ -3679,6 +4113,20 @@
    "pq": 0
   },
   {
+   "id": "igexcursionpatinajesobrehieloensansebastiatudela20270116",
+   "t": "Excursión: patinaje sobre hielo en San Sebastián",
+   "cat": "otros",
+   "f": "2027-01-16",
+   "ff": "",
+   "h": "09:20",
+   "lugar": "Salida del aparcamiento del campo de fútbol Ciudad de Tudela",
+   "pueblo": "Tudela",
+   "url": "https://juventudtudela.com",
+   "desc": "De 12 a 30 años (menores, con autorización) · 15 €, con autobús, entrada y patines; la comida no está incluida · Guantes obligatorios · Plazas limitadas, inscripción en juventudtudela.com · Vuelta hacia las 19:30 h",
+   "src": "Juventud Tudela",
+   "pq": 0
+  },
+  {
    "id": "rt9698-20270116",
    "t": "Hoy no estrenamos",
    "cat": "teatro",
@@ -3696,14 +4144,14 @@
   {
    "id": "weblauragallegolaultimafolcloricatudela20270116",
    "t": "Laura Gallego: La última folclórica",
-   "cat": "teatro",
+   "cat": "concierto",
    "f": "2027-01-16",
    "ff": "",
    "h": "20:00",
    "lugar": "Teatro Gaztambide",
    "pueblo": "Tudela",
    "url": "https://tudelacultura.com/eventos/laura-gallego-la-ultima-folclorica-alquiler-teatro/",
-   "desc": "Humor",
+   "desc": "",
    "src": "Tudela Cultura",
    "pq": 0
   },
@@ -3990,6 +4438,20 @@
    "url": "https://teatrogayarre.com/en-un-bosque-oscuro-y-profundo/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webxendrazinezburlada20270122",
+   "t": "Xendra + Zinez",
+   "cat": "concierto",
+   "f": "2027-01-22",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Soinuz! Burlata · Gratis · Puertas, 19:30 h",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -4872,6 +5334,20 @@
    "pq": 0
   },
   {
+   "id": "webmartelasarteburlada20270212",
+   "t": "Marte Lasarte",
+   "cat": "concierto",
+   "f": "2027-02-12",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Soinuz! Burlata · Entradas en burlada.es",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "gayarre7minutos20270213",
    "t": "7 minutos",
    "cat": "teatro",
@@ -5208,6 +5684,20 @@
    "pq": 0
   },
   {
+   "id": "webelreyestalocoberrioplano20270227",
+   "t": "El rey está loco",
+   "cat": "teatro",
+   "f": "2027-02-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de Cultura María de Maeztu (Artica)",
+   "pueblo": "Berrioplano",
+   "url": "https://berrioplano.es",
+   "desc": "Producciones Maestras",
+   "src": "Ayuntamiento de Berrioplano",
+   "pq": 0
+  },
+  {
    "id": "gayarrevadebach20270227",
    "t": "Va de Bach",
    "cat": "danza",
@@ -5317,6 +5807,20 @@
    "url": "https://teatrogayarre.com/las-chicas-del-27/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webmotleyqueensburlada20270305",
+   "t": "Mötley Qüeens",
+   "cat": "concierto",
+   "f": "2027-03-05",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Soinuz! Burlata · Entradas en burlada.es",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -5908,6 +6412,20 @@
    "pq": 0
   },
   {
+   "id": "webjunemiaumaiarosburlada20270416",
+   "t": "June Miau + Maia Ros",
+   "cat": "concierto",
+   "f": "2027-04-16",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Soinuz! Burlata · Entradas en burlada.es",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "baluartelossecretosnadaescomoantes20270416",
    "t": "Los Secretos: Nada es como antes",
    "cat": "concierto",
@@ -5973,7 +6491,7 @@
    "lugar": "Teatro Gaztambide",
    "pueblo": "Tudela",
    "url": "https://tudelacultura.com/eventos/the-beatles-show/",
-   "desc": "",
+   "desc": "Abbey Road, tributo a los Beatles",
    "src": "Tudela Cultura",
    "pq": 0
   },
@@ -6398,6 +6916,20 @@
    "pq": 0
   },
   {
+   "id": "webjasonkanethejiveburlada20270521",
+   "t": "Jason Kane & the Jive",
+   "cat": "concierto",
+   "f": "2027-05-21",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Soinuz! Burlata · Entradas en burlada.es",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "gayarresalvadorsobralaflordorecomeno20270521",
    "t": "Salvador Sobral: A flor do recomenço",
    "cat": "concierto",
@@ -6465,6 +6997,20 @@
    "url": "https://teatrogayarre.com/martha-graham-dance-company-2/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webjorgesanchezyevaninoburlada20270528",
+   "t": "Jorge Sánchez y Eva Niño",
+   "cat": "concierto",
+   "f": "2027-05-28",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Parque municipal",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Cierre del ciclo Soinuz! Burlata, al aire libre · Más información en burlada.es",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
