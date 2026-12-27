@@ -244,6 +244,14 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", html.unescape(s or "").lower().transla
 # si un evento de Pamplona ya sale en Cultura Navarra (mismo día y título), se queda el de Cultura Navarra
 cnk = [(e["f"], norm(e["t"])) for e in nuevos["cn"] + [x for x in nuevos["rt"] if x["pueblo"].startswith("Pamplona")]]
 pa = [e for e in nuevos["pa"] if not any(f == e["f"] and len(t) > 8 and (t in norm(e["t"]) or norm(e["t"]) in t) for f, t in cnk)]
+# 27 dic. 2026: Baluarte y Navarra Arena se meten a mano con toda su programación. Cuando el Ayuntamiento publica después el mismo
+# evento con otro título, no se repite: mismo día, mismo recinto y alguna palabra larga del título en común
+SITIOS = ("baluarte", "navarraarena")
+palabras = lambda s: {norm(w) for w in re.findall(r"\w{5,}", s or "")} - {"concierto", "pamplona", "navarra", "espectaculo", "infantil", "temporada", "orquesta"}
+def ya_a_mano(e):
+    return any(m.get("f") == e["f"] and any(x in norm(m.get("lugar")) and x in norm(e["lugar"]) for x in SITIOS)
+               and palabras(m.get("t")) & palabras(e["t"]) for m in manual)
+pa = [e for e in pa if not ya_a_mano(e)]
 ayer = (HOY - datetime.timedelta(days=1)).isoformat()
 todo = [e for e in manual + nuevos["cn"] + pa + nuevos["rt"] if (e.get("ff") or e.get("f", "")) >= ayer]
 vis, uni = set(), []
@@ -255,7 +263,8 @@ todo = uni
 # fuera los toros (corridas, ferias taurinas, vaquillas…) y lo demás que BasatiNA no publica nunca
 # 20 dic. 2026 (Sonia y Pedro): se mira de qué va el evento (título y descripción), NO el sitio: un concierto de Navidad
 # en una iglesia o una parroquia sí se publica. (Antes se miraba también el lugar y se quitaban esos conciertos.)
-de_que_va = lambda e: " ".join(str(e.get(k) or "") for k in ("t", "desc"))
+# 27 dic. 2026: los «Niños Cantores de Viena» son el nombre de un coro, no una noticia de menores
+de_que_va = lambda e: re.sub(r"(?i)\bniños cantores\b", "coro", " ".join(str(e.get(k) or "") for k in ("t", "desc")))
 fuera = [e for e in todo if prohibida(de_que_va(e))]
 for e in fuera: print("  🚫", prohibida(de_que_va(e)), "·", e.get("t"))
 todo = [e for e in todo if e not in fuera]
