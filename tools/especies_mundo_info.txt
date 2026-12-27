@@ -1,31 +1,38 @@
-Aves (Aves): España 420 · mundo 2500
-Mamíferos (Mammalia): España 110 · mundo 1200
-Reptiles (Reptilia): España 90 · mundo 900
-Anfibios (Amphibia): España 35 · mundo 500
-Peces (Actinopterygii): España 450 · mundo 1000
-Tiburones y rayas (Elasmobranchii): España 40 · mundo 150
-Mariposas y polillas (Lepidoptera): España 1000 · mundo 1000
-Libélulas (Odonata): España 80 · mundo 250
-Escarabajos (Coleoptera): España 500 · mundo 400
-Saltamontes y grillos (Orthoptera): España 200 · mundo 150
-Abejas, avispas y hormigas (Hymenoptera): España 250 · mundo 250
-Chinches y cigarras (Hemiptera): España 250 · mundo 200
-Moscas y mosquitos (Diptera): España 150 · mundo 150
-Arañas y escorpiones (Arachnida): España 250 · mundo 300
-Caracoles y babosas (Gastropoda): España 250 · mundo 250
-Pulpos y calamares (Cephalopoda): España 20 · mundo 40
-Almejas y mejillones (Bivalvia): España 80 · mundo 60
-Cangrejos (Malacostraca): España 120 · mundo 200
-Medusas y corales (Cnidaria): España 60 · mundo 150
-Estrellas y erizos de mar (Echinodermata): España 40 · mundo 80
-Plantas con flor (Magnoliopsida): España 3000 · mundo 2500
-Plantas con flor (Liliopsida): España 900 · mundo 1000
-Coníferas (Pinopsida): España 45 · mundo 250
-Helechos (Polypodiopsida): España 80 · mundo 150
-Musgos (Bryophyta): España 80 · mundo 80
-Setas (Agaricomycetes): España 600 · mundo 400
-Setas (Pezizomycetes): España 50 · mundo 40
-Líquenes (Lecanoromycetes): España 100 · mundo 80
+Lugar de Europa en iNaturalist: bien
+Aves (Aves): España 420 · Europa 0 · mundo 2500
+Mamíferos (Mammalia): España 110 · Europa 0 · mundo 1200
+Reptiles (Reptilia): España 90 · Europa 0 · mundo 900
+Anfibios (Amphibia): España 35 · Europa 0 · mundo 500
+Peces (Actinopterygii): España 450 · Europa 0 · mundo 1000
+Tiburones y rayas (Elasmobranchii): España 40 · Europa 0 · mundo 150
+Mariposas y polillas (Lepidoptera): España 1000 · Europa 0 · mundo 1000
+Libélulas (Odonata): España 80 · Europa 0 · mundo 250
+Escarabajos (Coleoptera): España 500 · Europa 0 · mundo 400
+Saltamontes y grillos (Orthoptera): España 200 · Europa 0 · mundo 150
+Abejas, avispas y hormigas (Hymenoptera): España 250 · Europa 0 · mundo 250
+Chinches y cigarras (Hemiptera): España 250 · Europa 0 · mundo 200
+Moscas y mosquitos (Diptera): España 150 · Europa 0 · mundo 150
+Arañas y escorpiones (Arachnida): España 250 · Europa 0 · mundo 300
+Caracoles y babosas (Gastropoda): España 250 · Europa 0 · mundo 250
+Pulpos y calamares (Cephalopoda): España 20 · Europa 0 · mundo 40
+Almejas y mejillones (Bivalvia): España 80 · Europa 0 · mundo 60
+Cangrejos (Malacostraca): España 120 · Europa 0 · mundo 200
+Medusas y corales (Cnidaria): España 60 · Europa 0 · mundo 150
+Estrellas y erizos de mar (Echinodermata): España 40 · Europa 0 · mundo 80
+Plantas con flor (Magnoliopsida): España 3000 · Europa 0 · mundo 2500
+Plantas con flor (Liliopsida): España 900 · Europa 0 · mundo 1000
+Coníferas (Pinopsida): España 45 · Europa 0 · mundo 250
+Helechos (Polypodiopsida): España 80 · Europa 0 · mundo 150
+Musgos (Bryophyta): España 80 · Europa 0 · mundo 80
+Setas (Agaricomycetes): España 2316 · Europa 4563 · mundo 400
+Setas (Pezizomycetes): España 332 · Europa 523 · mundo 40
+Líquenes (Lecanoromycetes): España 100 · Europa 0 · mundo 80
+Otros hongos (Tremellomycetes): España 28 · Europa 56 · mundo 20
+Otros hongos (Dacrymycetes): España 13 · Europa 27 · mundo 20
+Otros hongos (Leotiomycetes): España 251 · Europa 806 · mundo 20
+Otros hongos (Sordariomycetes): España 136 · Europa 598 · mundo 20
+Geoglossomycetes: no encontrado en iNaturalist
+Otros hongos (Ustilaginomycetes): España 22 · Europa 120 · mundo 20
 Famosa sin encontrar en iNaturalist: Bison bonasus
 Famosa sin encontrar en iNaturalist: Bison bison
 Famosa sin encontrar en iNaturalist: Vicugna vicugna
@@ -36,31 +43,102 @@ Famosa sin encontrar en iNaturalist: Strigops habroptila
 Famosa sin encontrar en iNaturalist: Morpho peleides
 Famosa sin encontrar en iNaturalist: Rafflesia arnoldii
 Famosa sin encontrar en iNaturalist: Citrus limon
-Candidatas: 16738 · 355 s
-Sin respuesta de Wikidata: 0 · famosas que se quedan fuera: Bison bonasus, Bison bison, Bos grunniens, Vicugna vicugna, Vicugna pacos, Osphranter rufus, Chinchilla lanigera, Equus przewalskii, Strigops habroptila, Morpho peleides, Dynastes hercules, Goliathus goliatus, Rafflesia arnoldii, Citrus limon
-Con artículo en español: 8838 · 691 s
-Fotos, textos y cantos: 245 por mirar de 8838
-Wikidata: 245 de 245 especies
-iNaturalist: 245 especies (buscadas por nombre: 0)
-Colores calculados al final: 1914
+Candidatas: 19072 · 497 s
+Setas candidatas: 2875 · sin enlazar en Wikidata: 1028, de ellas encontradas en GBIF: 790
+Sin respuesta de Wikidata: 0 · famosas que se quedan fuera: Bison bonasus, Bison bison, Rafflesia arnoldii
+Con artículo en español: 11357 · 1715 s
+Fotos, textos y cantos: 2766 por mirar de 11357
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 491 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 31)
+Wikidata: 377 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 456)
+Wikidata: 221 de 266 especies
+iNaturalist: 263 especies (buscadas por nombre: 249)
+Colores calculados al final: 61
+Rasgos de setas: 2039 miradas · 31 tóxicas según Wikidata · sin respuesta: 0
+  rasgo P789 · edible mushroom -> : 100
+  rasgo P783 · lamella -> láminas: 93
+  rasgo P788 · saprobiont -> de restos muertos (madera, hojas o estiércol): 73
+  rasgo P786 · bare stipe -> desnudo: 72
+  rasgo P788 · mycorrhiza -> unida a las raíces de los árboles: 58
+  rasgo P784 · convex mushroom cap -> convexo: 54
+  rasgo P789 · medicinal mushrooms -> : 44
+  rasgo P787 · white -> blanco: 43
+  rasgo P785 · adnate hymenium attachment -> láminas pegadas al pie: 34
+  rasgo P789 · inedible mushroom -> : 31
+  rasgo P785 · free hymenium attachment -> láminas libres, sin tocar el pie: 29
+  rasgo P785 · decurrent hymenium attachment -> láminas que bajan por el pie: 27
+  rasgo P787 · brown -> marrón: 21
+  rasgo P786 · ring stipe -> con anillo: 19
+  rasgo P785 · adnexed hymenium attachment -> láminas que casi no tocan el pie: 19
+  rasgo P784 · no mushroom cap -> no tiene: 18
+  rasgo P783 · teeth -> aguijones: 18
+  rasgo P783 · pores -> poros: 16
+  rasgo P783 · gleba -> gleba (masa de esporas por dentro): 15
+  rasgo P789 · choice mushroom -> : 15
+  rasgo P789 · poisonous mushroom -> : 13
+  rasgo P783 · smooth -> liso: 13
+  rasgo P789 · psychoactive mushroom -> : 13
+  rasgo P784 · flat mushroom cap -> plano: 12
+  rasgo P785 · no hymenium attachment -> ¿?: 11
+  rasgo P784 · conical mushroom cap -> cónico: 11
+  rasgo P784 · semi-spherical mushroom cap -> media esfera: 8
+  rasgo P786 · ring and volva stipe -> con anillo y volva: 7
+  rasgo P787 · olive brown -> marrón oliva: 7
+  rasgo P786 · cortina stipe -> con cortina (velo fino): 6
+  rasgo P787 · yellow -> amarillo: 6
+  rasgo P784 · depressed mushroom cap -> hundido en el centro: 5
+  rasgo P787 · purple-brown -> marrón violáceo: 5
+  rasgo P784 · umbonate mushroom cap -> con un bulto en el centro: 5
+  rasgo P786 · volva stipe -> con volva: 5
+  rasgo P787 · blackish-brown -> marrón negruzco: 5
+  rasgo P787 · bordeaux -> burdeos: 5
+  rasgo P789 · deadly mushroom -> : 5
+  rasgo P789 · edible when cooked -> : 4
+  rasgo P787 · olive -> oliva: 4
+  rasgo P787 · cream -> crema: 4
+  rasgo P784 · infundibuliform mushroom cap -> en forma de embudo: 4
+  rasgo P788 · parasitism -> de otros seres vivos (parásita): 3
+  rasgo P783 · ridges -> pliegues: 3
+  rasgo P787 · ochre -> ocre: 2
+  rasgo P784 · campanulate mushroom cap -> acampanado: 2
+  rasgo P787 · black -> negro: 2
+  rasgo P787 · purple -> púrpura: 2
+  rasgo P787 · salmon -> salmón: 2
+  rasgo P789 · caution mushroom -> : 2
+  rasgo P787 · tan -> tostado: 2
+  rasgo P787 · pink -> rosa: 2
+  rasgo P787 · green -> verde: 1
+  rasgo P788 · nematophagous fungus -> de gusanos microscópicos que atrapa: 1
+  rasgo P787 · yellow-orange -> amarillo anaranjado: 1
+  rasgo P784 · offset mushroom cap -> de lado: 1
+  rasgo P784 · ovate mushroom cap -> ovalado: 1
+  rasgo P787 · pinkish-brown -> marrón rosado: 1
 muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Senegal", "recordedBy": "Bram Piot", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC337857", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "52 s", "creator": "Bram Piot", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "rightsHolder": "Bram Piot", "identifier": "https://xeno-canto.org/sounds/uploaded/RGSEIIJGHA/XC337857-YellowbilledStork_Ziguinchor_161012_1787_edited.mp3"}}
 muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_17_short.mp3"}}
 muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_18_short.mp3"}}
 muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_19_short.mp3"}}
 muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_22_short.mp3"}}
 muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Kenya", "recordedBy": "Fernand DEROUSSEN", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC131912", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "39 s", "creator": "Fernand DEROUSSEN", "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/", "rightsHolder": "Fernand DEROUSSEN", "identifier": "https://xeno-canto.org/sounds/uploaded/UXGZWVYDFE/XC131912-1997022016_Mycteria%20ibis_colonie_F%20DEROUSSEN.mp3"}}
-Fuera de Navarra: 8641 fichas (2910 de España) · con sonido: 1255 · 1866 s
+Fuera de Navarra: 10550 fichas (4054 de España) · con sonido: 1255 · 5038 s
   Plantas con flor: 2340
   Aves: 2015
+  Setas: 1654
   Peces: 1003
-  Mamíferos: 878
+  Mamíferos: 884
   Reptiles: 433
+  Otros hongos: 373
   Anfibios: 324
-  Escarabajos: 272
-  Mariposas y polillas: 236
+  Escarabajos: 273
+  Mariposas y polillas: 237
   Coníferas: 176
   Arañas y escorpiones: 147
-  Setas: 127
   Tiburones y rayas: 119
   Abejas, avispas y hormigas: 87
   Cangrejos: 76
@@ -74,5 +152,5 @@ Fuera de Navarra: 8641 fichas (2910 de España) · con sonido: 1255 · 1866 s
   Estrellas y erizos de mar: 27
   Moscas y mosquitos: 25
   Pulpos y calamares: 14
-  Líquenes: 11
+  Líquenes: 12
   Musgos: 3
