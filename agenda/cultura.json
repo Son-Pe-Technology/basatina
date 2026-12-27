@@ -231,7 +231,7 @@
    "f": "2026-12-21",
    "ff": "2027-01-03",
    "h": "",
-   "lugar": "",
+   "lugar": "Plaza del Ayuntamiento",
    "pueblo": "Ribaforada",
    "url": "https://www.instagram.com/ayuntamientoribaforada/",
    "desc": "Mañanas, de 11:00 a 14:00 h: 24, 26, 27 y 31 de diciembre, 2 y 3 de enero · Tardes, de 16:00 a 20:30 h: del 21 al 23 y del 26 al 30 de diciembre, 2 y 3 de enero · Cerrada el 25 de diciembre y el 1 de enero",
@@ -264,6 +264,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-carrusel-tiovivo-barrios",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 1
+  },
+  {
+   "id": "igmikadoworldtoursalonrecreativocortes20261223",
+   "t": "Mikado World Tour, salón recreativo",
+   "cat": "otros",
+   "f": "2026-12-23",
+   "ff": "2027-01-10",
+   "h": "",
+   "lugar": "Sala de audiovisuales de la Casa de Cultura",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Para todas las edades",
+   "src": "La Voz de la Ribera",
    "pq": 1
   },
   {
@@ -348,6 +362,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-actividades-la-noche-del-belen-baluarte",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 1
+  },
+  {
+   "id": "igmercadodenavidadderibaforada20261226",
+   "t": "Mercado de Navidad de Ribaforada",
+   "cat": "otros",
+   "f": "2026-12-26",
+   "ff": "2026-12-27",
+   "h": "",
+   "lugar": "Plaza del Ayuntamiento",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "De 11:00 a 14:00 y de 17:00 a 21:30 h",
+   "src": "Ayuntamiento de Ribaforada",
    "pq": 1
   },
   {
@@ -589,6 +617,20 @@
    "pq": 2
   },
   {
+   "id": "igferianavidenadefustinana20261227",
+   "t": "Feria navideña de Fustiñana",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Polideportivo Municipal",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Juegos y actividades, de 17:00 a 19:00 h",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "webhechizobienvenidosahexealsasua20261227",
    "t": "Hechizo: Bienvenidos a Hexe",
    "cat": "cine",
@@ -676,6 +718,20 @@
    "pq": 1
   },
   {
+   "id": "igllegadadepapanoelafitero20261227",
+   "t": "Llegada de Papá Noel a Fitero",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza de las Malvas",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "rt9763-20261227",
    "t": "Los Moonsters",
    "cat": "concierto",
@@ -705,6 +761,34 @@
    "pq": 1
   },
   {
+   "id": "igcantedevillancicosymigasfitero20261227",
+   "t": "Cante de villancicos y migas",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Plaza de las Malvas",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igcatadechocolateenmarcilla20261227",
+   "t": "Cata de chocolate en Marcilla",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Zaguán",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "A cargo de Dulces Artesanos Virgen de Ujué",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026ciclodemagiaeilusionismoinvie20261227",
    "t": "Ciclo de magia e Ilusionismo - Invierno mágico en la txantrea en euskera",
    "cat": "teatro",
@@ -730,6 +814,20 @@
    "url": "https://www.instagram.com/ayuntamientolarraga/",
    "desc": "Banda de música Alegría Raguesa, dirigida por Mario Merino",
    "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
+   "id": "igconciertodelabandaylosaurorosdefontellas20261227",
+   "t": "Concierto de la Banda y los Auroros de Fontellas",
+   "cat": "concierto",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Salón de actos de la Casa de Cultura",
+   "pueblo": "Fontellas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Banda Municipal de Música y Auroros de Fontellas",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -776,6 +874,20 @@
    "pq": 0
   },
   {
+   "id": "igcineorosinleycascante20261227",
+   "t": "Cine: Oro sin ley",
+   "cat": "cine",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Centro Cultural Avenida",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "pafestivalsantaspascuas2026conciertosaldel20261227",
    "t": "Concierto",
    "cat": "concierto",
@@ -788,6 +900,48 @@
    "desc": "Festival SantasPascuas 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
+  },
+  {
+   "id": "ighomenajeajubiladosydonantesdesangrecorella20261227",
+   "t": "Homenaje a jubilados y donantes de sangre",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
+   "id": "igconciertodenavidaddevaltierra20261227",
+   "t": "Concierto de Navidad de Valtierra",
+   "cat": "concierto",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Banda Municipal de Música",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igbelenvivientedecortes20261227",
+   "t": "Belén viviente de Cortes",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "",
+   "lugar": "Parque Municipal",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "25 aniversario · Hora por determinar",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosdonib20261227",
@@ -930,6 +1084,20 @@
    "pq": 1
   },
   {
+   "id": "igtorneoinfantildebaloncestoderibaforada20261228",
+   "t": "Torneo infantil de baloncesto de Ribaforada",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "10:00",
+   "lugar": "Frontón Municipal",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026conciertovocesporlapaz28122620261228",
    "t": "Concierto - Voces por la paz",
    "cat": "concierto",
@@ -972,6 +1140,20 @@
    "pq": 0
   },
   {
+   "id": "igtallerinfantilbolanavidenaconluzledcorella20261228",
+   "t": "Taller infantil: bola navideña con luz led",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
    "id": "panavidad2026tallerinfantildiversilandia20261228",
    "t": "Taller infantil",
    "cat": "taller",
@@ -984,6 +1166,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igtallerdemanualidadesnavidenasencascante20261228",
+   "t": "Taller de manualidades navideñas en Cascante",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "rt9742-20261228",
@@ -1001,6 +1197,20 @@
    "pq": 2
   },
   {
+   "id": "igcineinfantilhechizocorella20261228",
+   "t": "Cine infantil: Hechizo",
+   "cat": "cine",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
    "id": "panavidad2026espectaculoinfantilpicapicaba20261228",
    "t": "Espectáculo infantil - Pica Pica",
    "cat": "teatro",
@@ -1012,6 +1222,48 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-espectaculo-infantil-pica-pica-baluarte",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 2
+  },
+  {
+   "id": "ighinchablesenvaltierra20261228",
+   "t": "Hinchables en Valtierra",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Pabellón Valtierra Arena",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 17:00 a 19:00 h · Organiza la APYMA",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igmelasecancionesinfantilesribaforada20261228",
+   "t": "Me la sé, canciones infantiles",
+   "cat": "concierto",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Ribaforada Arena",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 2
+  },
+  {
+   "id": "igtallerdecocinainfantilequachefbunuel20261228",
+   "t": "Taller de cocina infantil Equachef",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
    "pq": 2
   },
   {
@@ -1146,6 +1398,20 @@
    "pq": 1
   },
   {
+   "id": "igblancanieveselmusicalcorella20261228",
+   "t": "Blancanieves, el musical",
+   "cat": "teatro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 1
+  },
+  {
    "id": "iglavidaperdurablepamplona20261228",
    "t": "La vida perdurable",
    "cat": "teatro",
@@ -1216,6 +1482,20 @@
    "pq": 2
   },
   {
+   "id": "igcampuscdcanteracascante20261228",
+   "t": "Campus CD Cantera",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "2026-12-30",
+   "h": "",
+   "lugar": "Polideportivo Municipal",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "igescaperoomochoamigosunfestivalcintruenigo20261228",
    "t": "Escape room «Ocho amigos, un festival»",
    "cat": "otros",
@@ -1256,6 +1536,18 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "webfiestaintergeneracionalburlada20261228",
+   "t": "Fiesta intergeneracional",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Centro Municipal de Mayores",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Chocolatada y animación con Sergius. Horario por confirmar."
   },
   {
    "id": "panavidadenlacalleactuaciondeensembledechi20261228",
@@ -1426,6 +1718,20 @@
    "pq": 2
   },
   {
+   "id": "igtorneodefutbolsaladecascante20261228",
+   "t": "Torneo de fútbol sala de Cascante",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "2026-12-30",
+   "h": "",
+   "lugar": "Polideportivo Municipal",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "igtruequedejuguetesensanguesa20261229",
    "t": "Trueque de juguetes en Sangüesa",
    "cat": "otros",
@@ -1482,6 +1788,20 @@
    "pq": 2
   },
   {
+   "id": "igtallercreatusgalletasnavidenascorella20261229",
+   "t": "Taller: crea tus galletas navideñas",
+   "cat": "taller",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 1
+  },
+  {
    "id": "paescaperoomeldetectivecarapatatauncofreen20261229",
    "t": "El detective Carapatata: un cofre en Iturrama",
    "cat": "taller",
@@ -1522,6 +1842,34 @@
    "desc": "16:00 h, Magreb Street - La Unión · 17:00 h, El Toke - Los amigos del algoritmo · 18:00 h, Comando - La Frontera · 19:00 h, El Kiebro - El Código",
    "src": "Ayuntamiento de Villafranca",
    "pq": 0
+  },
+  {
+   "id": "igcineinfantilhechizocorella20261229",
+   "t": "Cine infantil: Hechizo",
+   "cat": "cine",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
+   "id": "igmusicalinfantiltetocaablitas20261229",
+   "t": "Musical infantil: Te toca",
+   "cat": "teatro",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 2
   },
   {
    "id": "rt9603-20261229",
@@ -1666,6 +2014,20 @@
    "desc": "Festival Santas Pascuas 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
+  },
+  {
+   "id": "igcineinfantilenmurchante20261229",
+   "t": "Cine infantil en Murchante",
+   "cat": "cine",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Murchante",
+   "url": "https://www.murchante.es",
+   "desc": "Hora por determinar",
+   "src": "Ayuntamiento de Murchante",
+   "pq": 2
   },
   {
    "id": "panavidadenlacalleactuaciondeerrotazarkoga20261229",
@@ -1920,6 +2282,20 @@
    "pq": 0
   },
   {
+   "id": "igtallerinfantilarenascorella20261230",
+   "t": "Taller infantil: arenas",
+   "cat": "taller",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
    "id": "patallercollagebibliotecadesanpedro20261230",
    "t": "Collage",
    "cat": "taller",
@@ -1934,6 +2310,20 @@
    "pq": 0
   },
   {
+   "id": "igtallerinfantilnavidenodefontellas20261230",
+   "t": "Taller infantil navideño de Fontellas",
+   "cat": "taller",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "11:30",
+   "lugar": "Sala de exposiciones de la Casa de Cultura",
+   "pueblo": "Fontellas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 11:30 a 13:00 h · De 4 a 11 años · Plazas limitadas, inscripción en la Biblioteca",
+   "src": "La Voz de la Ribera",
+   "pq": 2
+  },
+  {
    "id": "igexhibiciondepatinajeartisticosobrehielo20261230",
    "t": "Exhibición de patinaje artístico sobre hielo",
    "cat": "otros",
@@ -1945,6 +2335,20 @@
    "url": "https://www.instagram.com/chhuarte/",
    "desc": "De 15:30 a 16:00 h · Club de Hielo Huarte",
    "src": "Club de Hielo Huarte",
+   "pq": 1
+  },
+  {
+   "id": "iggymkananavidenademurchante20261230",
+   "t": "Gymkana navideña de Murchante",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "Polideportivo",
+   "pueblo": "Murchante",
+   "url": "https://www.murchante.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Murchante",
    "pq": 1
   },
   {
@@ -1962,6 +2366,20 @@
    "pq": 0
   },
   {
+   "id": "igcarterorealencorella20261230",
+   "t": "Cartero Real en Corella",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Museo de Arte Sacro",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "De 17:00 a 19:00 h",
+   "src": "Ayuntamiento de Corella",
+   "pq": 1
+  },
+  {
    "id": "webcarterosycarterasrealesburlada20261230",
    "t": "Carteros y carteras reales",
    "cat": "otros",
@@ -1974,6 +2392,34 @@
    "desc": "De 17:00 a 19:00 h, para entregarles la carta a los Reyes",
    "src": "Ayuntamiento de Burlada",
    "pq": 1
+  },
+  {
+   "id": "igcinefamiliarenvaltierra20261230",
+   "t": "Cine familiar en Valtierra",
+   "cat": "cine",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Película por determinar · Organiza la APYMA",
+   "src": "La Voz de la Ribera",
+   "pq": 2
+  },
+  {
+   "id": "igjotasenbunuel20261230",
+   "t": "Jotas en Buñuel",
+   "cat": "concierto",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Residencia",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
   },
   {
    "id": "webtxondorplazaalsasua20261230",
@@ -1990,6 +2436,20 @@
    "pq": 2
   },
   {
+   "id": "igcatadechocolateenmarcilla20261230",
+   "t": "Cata de chocolate en Marcilla",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Zaguán",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "A cargo de Dulces Artesanos Virgen de Ujué",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "iggaztetxefydespedidadelanoburlada20261230",
    "t": "Gaztetxef y despedida del año",
    "cat": "taller",
@@ -2001,6 +2461,20 @@
    "url": "https://www.instagram.com/gaztelekuburlada/",
    "desc": "Para jóvenes · Cocina y bienvenida a 2027 · Hay que apuntarse antes del 28 de diciembre",
    "src": "Centro Juvenil de Burlada",
+   "pq": 0
+  },
+  {
+   "id": "igrondallacentinelaconciertodel41aniversarcorella20261230",
+   "t": "Rondalla Centinela: concierto del 41 aniversario",
+   "cat": "concierto",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Residencia Hogar San José",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -2150,6 +2624,34 @@
    "pq": 0
   },
   {
+   "id": "igpresentaciondellibro4decadasdeculturaenc20261230",
+   "t": "Presentación del libro «4 décadas de cultura en Corella»",
+   "cat": "charla",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "De 1986 a 2026",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
+   "id": "igvolveracreercontonibrightmarcilla20261230",
+   "t": "Volver a creer, con Toni Bright",
+   "cat": "teatro",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Salón de actos",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "webmakalu2025entregigantesburlada20261230",
    "t": "Makalu 2025, entre gigantes",
    "cat": "charla",
@@ -2161,6 +2663,20 @@
    "url": "https://www.burlada.es",
    "desc": "Charla-documental con Uxue Murolas e Ignacio Barrio · 43 Semana de la Montaña · Gratis hasta completar aforo · Organiza: E.T.L. Haritz Berri",
    "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
+   "id": "igalosojosdelanonuevocorella20261230",
+   "t": "A los ojos del año nuevo",
+   "cat": "concierto",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "20:30",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -2402,6 +2918,48 @@
    "pq": 2
   },
   {
+   "id": "igsansilvestredefustinana20261231",
+   "t": "San Silvestre de Fustiñana",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "10:30",
+   "lugar": "",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Adultos, 10:30 h · Infantil, 11:15 h, con inscripción en el Ayuntamiento a las 10:30 h",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igxxsansilvestrecarnavalescadecorella20261231",
+   "t": "XX San Silvestre Carnavalesca de Corella",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "10:30",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "De 10:30 a 12:00 h",
+   "src": "Ayuntamiento de Corella",
+   "pq": 1
+  },
+  {
+   "id": "igsansilvestredemonteagudo20261231",
+   "t": "San Silvestre de Monteagudo",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "",
+   "pueblo": "Monteagudo",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "igsansilvestredecadreita20261231",
    "t": "San Silvestre de Cadreita",
    "cat": "otros",
@@ -2442,6 +3000,104 @@
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
    "pq": 1
+  },
+  {
+   "id": "igcampanadassolidariasdefustinana20261231",
+   "t": "Campanadas solidarias de Fustiñana",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Después, entrega de medallas de la San Silvestre · Organizan la APYMA y el Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igsansilvestredeablitas20261231",
+   "t": "San Silvestre de Ablitas",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredebunuel20261231",
+   "t": "San Silvestre de Buñuel",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igcrosssansilvestredevaltierra20261231",
+   "t": "Cross San Silvestre de Valtierra",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Paseo de la Ribera",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Organiza el Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestrederibaforada20261231",
+   "t": "San Silvestre de Ribaforada",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Barranco",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredefontellas20261231",
+   "t": "San Silvestre de Fontellas",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "Calle Norte, en la Casa de Cultura",
+   "pueblo": "Fontellas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Inscripciones a las 15:30 h",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igorquestajamaicashowribaforada20261231",
+   "t": "Orquesta Jamaica Show",
+   "cat": "concierto",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "Ribaforada Arena",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Café, a las 16:30 h · Fiesta de Nochevieja, a la 1:00 h de la madrugada",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 0
   },
   {
    "id": "igsansilvestredecintruenigo20261231",
@@ -2528,6 +3184,62 @@
    "pq": 0
   },
   {
+   "id": "igxvisansilvestredecortes20261231",
+   "t": "XVI San Silvestre de Cortes",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Plaza Mayor",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igcuentosdenavidadlacenicientacorella20261231",
+   "t": "Cuentos de Navidad: La Cenicienta",
+   "cat": "teatro",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
+   "id": "igsansilvestredecascante20261231",
+   "t": "San Silvestre de Cascante",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "igcafeconciertoconlaorquestaingenioablitas20261231",
+   "t": "Café-concierto con la Orquesta Ingenio",
+   "cat": "concierto",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Cine",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 0
+  },
+  {
    "id": "panavidadenlacalleactuaciondegaiterosescue20261231",
    "t": "Navidad en la calle. Actuación de Gaiteros Escuela de San Juan",
    "cat": "concierto",
@@ -2598,6 +3310,20 @@
    "pq": 2
   },
   {
+   "id": "igverbenadenocheviejaconlaorquestaingenioablitas20270101",
+   "t": "Verbena de Nochevieja con la Orquesta Ingenio",
+   "cat": "concierto",
+   "f": "2027-01-01",
+   "ff": "",
+   "h": "00:30",
+   "lugar": "Cine",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Madrugada del 31 de diciembre al 1 de enero · Después, DJ",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 0
+  },
+  {
    "id": "ignocheviejacondjjuanracabanillas20270101",
    "t": "Nochevieja con DJ Juanra",
    "cat": "concierto",
@@ -2623,6 +3349,20 @@
    "url": "https://www.instagram.com/ayto.cabanillas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igorfeonvirgendelvillarcorella20270101",
+   "t": "Orfeón Virgen del Villar",
+   "cat": "coro",
+   "f": "2027-01-01",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Iglesia del Carmen",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -2682,6 +3422,20 @@
    "pq": 0
   },
   {
+   "id": "iggymkanadelrenocortes20270102",
+   "t": "Gymkana del Reno",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "Frontón Retegui",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 5 a 12 años",
+   "src": "La Voz de la Ribera",
+   "pq": 2
+  },
+  {
    "id": "ignovenicadelninoarguedas20270102",
    "t": "Novenica del Niño",
    "cat": "otros",
@@ -2696,6 +3450,34 @@
    "pq": 1
   },
   {
+   "id": "igcasetanavidenademarcilla20270102",
+   "t": "Caseta navideña de Marcilla",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 17:00 a 20:00 h · A cargo de Marecilla",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcineinfantiljumanjimundoabiertocorella20270102",
+   "t": "Cine infantil: Jumanji, mundo abierto",
+   "cat": "cine",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
    "id": "panavidad2026espectaculoinfantilenekantakb20270102",
    "t": "Espectáculo infantil - Ene Kantak",
    "cat": "teatro",
@@ -2708,6 +3490,34 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igmaquinasarcadeenfitero20270102",
+   "t": "Máquinas arcade en Fitero",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Frontón Municipal",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igdiversionsobreruedasenmarcilla20270102",
+   "t": "¡Diversión sobre ruedas! en Marcilla",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 17:00 a 20:00 h · Organiza la Asociación de Comerciantes",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "rt9765-20270102",
@@ -2754,6 +3564,20 @@
    "pq": 2
   },
   {
+   "id": "igconciertodeanonuevodecorella20270102",
+   "t": "Concierto de Año Nuevo de Corella",
+   "cat": "concierto",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
    "id": "rt9840-20270102",
    "t": "Generación EGB",
    "cat": "teatro",
@@ -2797,6 +3621,20 @@
    "pq": 0
   },
   {
+   "id": "igfiestaochenteracontwinroommarcilla20270102",
+   "t": "Fiesta ochentera con Twin Room",
+   "cat": "concierto",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Plaza de España",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Premio especial para la cuadrilla con mejor atuendo",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "rt9621-20270102",
    "t": "Operetta",
    "cat": "teatro",
@@ -2812,6 +3650,20 @@
    "pq": 0
   },
   {
+   "id": "igconciertodenavidaddelabandadefustinana20270102",
+   "t": "Concierto de Navidad de la Banda de Fustiñana",
+   "cat": "concierto",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "20:10",
+   "lugar": "Iglesia parroquial de Nuestra Señora de la Asunción",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Entrada libre",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "baluarte100anosdemagia20270102",
    "t": "100 años de magia",
    "cat": "expo",
@@ -2823,6 +3675,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/exposicion-100-anios-de-magia-22dic26-4ene27",
    "desc": "Exposición · De 11:00 a 14:00 y de 17:00 a 20:00 h · 3 €",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "igiiitorneodepadelaciegasdebunuel20270102",
+   "t": "III Torneo de pádel a ciegas de Buñuel",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-03",
+   "h": "",
+   "lugar": "Pista de pádel",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -2852,6 +3718,20 @@
    "desc": "De 11:00 a 14:00 y de 17:30 a 20:30 h · Cada día con artesanos diferentes",
    "src": "El Vivero de Ideas",
    "pq": 0
+  },
+  {
+   "id": "igmercadodenavidadderibaforada20270102",
+   "t": "Mercado de Navidad de Ribaforada",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-03",
+   "h": "",
+   "lugar": "Plaza del Ayuntamiento",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "De 11:00 a 14:00 y de 17:00 a 21:30 h",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 1
   },
   {
    "id": "panavidadenlacalleactuaciondeerrotxapeakog20270102",
@@ -3036,6 +3916,62 @@
    "pq": 0
   },
   {
+   "id": "igtallerdegalletasnavidenasenbunuel20270102",
+   "t": "Taller de galletas navideñas en Buñuel",
+   "cat": "taller",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Hora por determinar · Organiza la APYMA",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "iggymcananavidenadeablitas20270103",
+   "t": "Gymcana navideña de Ablitas",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Polideportivo",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 1
+  },
+  {
+   "id": "igagrupaciondeaurorosdecorella20270103",
+   "t": "Agrupación de Auroros de Corella",
+   "cat": "coro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Iglesia del Carmen",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Actuación navideña",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
+   "id": "igpajerealencascante20270103",
+   "t": "Paje Real en Cascante",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "webcantajuegoyoquierosertudela20270103",
    "t": "Cantajuego: Yo quiero ser",
    "cat": "concierto",
@@ -3064,6 +4000,48 @@
    "pq": 1
   },
   {
+   "id": "igcineinfantiljumanjimundoabiertocorella20270103",
+   "t": "Cine infantil: Jumanji, mundo abierto",
+   "cat": "cine",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
+   "id": "igpajerealenablitas20270103",
+   "t": "Paje Real en Ablitas",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Portal",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 1
+  },
+  {
+   "id": "igperdidoenlos80pasedelas1700ribaforada20270103",
+   "t": "Perdido en los 80: pase de las 17:00",
+   "cat": "teatro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Auditorio",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Monólogo · Hay otro pase a las 19:00 h",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026espectaculoinfantilmakusigabo20270103",
    "t": "Espectáculo infantil - MAKUSI: Gabonetako desira magikoa",
    "cat": "teatro",
@@ -3089,6 +4067,20 @@
    "url": "https://www.burlada.es",
    "desc": "Circo para jóvenes y familias · 7 € (en taquilla, 9 €)",
    "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
+   "id": "igcarterorealenfitero20270103",
+   "t": "Cartero Real en Fitero",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Ayuntamiento de Fitero",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
    "pq": 1
   },
   {
@@ -3149,6 +4141,20 @@
    "pq": 0
   },
   {
+   "id": "iggaladenavidaddecascante20270103",
+   "t": "Gala de Navidad de Cascante",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Centro Cultural Avenida",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "rt9577-20270103",
    "t": "Perdido en los 80 - Monologo",
    "cat": "teatro",
@@ -3175,6 +4181,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santaspascuas-2026-concierto-nina-coyote-eta-chico-tornado-los-acidos",
    "desc": "Festival SantasPascuas 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igmercadillonavidenodefustinana20270103",
+   "t": "Mercadillo navideño de Fustiñana",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Hora por determinar",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -3290,6 +4310,20 @@
    "pq": 1
   },
   {
+   "id": "ignovenicadecortes20270103",
+   "t": "Novenica de Cortes",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "Iglesia San Juan Bautista",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Tradición navideña · Día 3, 12:30 h · Días 4 y 5, 12:00 h",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "igescaperoomobjetivo2030comarcadepam20270104",
    "t": "Escape room Objetivo 2030",
    "cat": "otros",
@@ -3301,6 +4335,90 @@
    "url": "https://www.mcp.es",
    "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
    "src": "Mancomunidad de la Comarca de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igtallerinfantilescayolacorella20270104",
+   "t": "Taller infantil: escayola",
+   "cat": "taller",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
+   "id": "iggymkananavidenademonteagudo20270104",
+   "t": "Gymkana navideña de Monteagudo",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "Polideportivo",
+   "pueblo": "Monteagudo",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcarterorealenvaltierra20270104",
+   "t": "Cartero Real en Valtierra",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Bodega del Ayuntamiento",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Después, chocolatada en la plaza de los Fueros · Organiza la APYMA",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcasetanavidenademarcilla20270104",
+   "t": "Caseta navideña de Marcilla",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 17:00 a 20:00 h · A cargo de la Asociación Machaco",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcineinfantiljumanjimundoabiertocorella20270104",
+   "t": "Cine infantil: Jumanji, mundo abierto",
+   "cat": "cine",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Cine Mª Villar Díaz",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 2
+  },
+  {
+   "id": "igconciertonavidenodelosaurorosdecorella20270104",
+   "t": "Concierto navideño de los Auroros de Corella",
+   "cat": "coro",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Residencia Hogar San José",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -3362,6 +4480,20 @@
    "pq": 0
   },
   {
+   "id": "igpajerealenmarcilla20270104",
+   "t": "Paje Real en Marcilla",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "rt9762-20270104",
    "t": "SCROOGE y LOS FANTASMAS",
    "cat": "teatro",
@@ -3388,6 +4520,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santas-pascuas-2026-concierto-rodrigo-cuevas-baluarte",
    "desc": "Festival Santas Pascuas 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "iglaciudaddelasmujerescorella20270104",
+   "t": "La ciudad de las mujeres",
+   "cat": "teatro",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "20:30",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -3517,6 +4663,20 @@
    "pq": 2
   },
   {
+   "id": "igpajesrealesenmurchante20270104",
+   "t": "Pajes Reales en Murchante",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Murchante",
+   "url": "https://www.murchante.es",
+   "desc": "Hora por determinar",
+   "src": "Ayuntamiento de Murchante",
+   "pq": 1
+  },
+  {
    "id": "igescaperoomobjetivo2030comarcadepam20270105",
    "t": "Escape room Objetivo 2030",
    "cat": "otros",
@@ -3529,6 +4689,20 @@
    "desc": "Dos sesiones: 11:00 y 12:30 h · Inscripción en mcp.es",
    "src": "Mancomunidad de la Comarca de Pamplona",
    "pq": 0
+  },
+  {
+   "id": "igpregonerorealenbunuel20270105",
+   "t": "Pregonero Real en Buñuel",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Pasacalles por el pueblo",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "iggaiteroshaizaldiyconjuntodevientometalberriozar20270105",
@@ -3573,6 +4747,20 @@
    "pq": 1
   },
   {
+   "id": "igcabalgatadereyesdebunuel20270105",
+   "t": "Cabalgata de Reyes de Buñuel",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza San José de Calasanz",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "igcabalgatadereyesdecabanillas20270105",
    "t": "Cabalgata de Reyes de Cabanillas",
    "cat": "otros",
@@ -3584,6 +4772,118 @@
    "url": "https://www.instagram.com/ayto.cabanillas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdecascante20270105",
+   "t": "Cabalgata de Reyes de Cascante",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Campo de fútbol",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdecortes20270105",
+   "t": "Cabalgata de Reyes de Cortes",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Recorrido habitual",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdefustinana20270105",
+   "t": "Cabalgata de Reyes de Fustiñana",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "",
+   "pueblo": "Fustiñana",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Recibimiento a los Reyes, 17:30 h · Cabalgata, 18:00 h · Llegada, 18:30 h",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdemarcilla20270105",
+   "t": "Cabalgata de Reyes de Marcilla",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "",
+   "pueblo": "Marcilla",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdemonteagudo20270105",
+   "t": "Cabalgata de Reyes de Monteagudo",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "",
+   "pueblo": "Monteagudo",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdevaltierra20270105",
+   "t": "Cabalgata de Reyes de Valtierra",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Recorrido habitual",
+   "pueblo": "Valtierra",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdeablitas20270105",
+   "t": "Cabalgata de Reyes de Ablitas",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Salida de San José Alta",
+   "pueblo": "Ablitas",
+   "url": "https://www.instagram.com/ayuntamientodeablitas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ablitas",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesderibaforada20270105",
+   "t": "Cabalgata de Reyes de Ribaforada",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Salida del Puente de Arriba",
+   "pueblo": "Ribaforada",
+   "url": "https://www.ribaforada.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Ribaforada",
    "pq": 1
   },
   {
@@ -3601,6 +4901,20 @@
    "pq": 1
   },
   {
+   "id": "igcabalgatadereyesdecorella20270105",
+   "t": "Cabalgata de Reyes de Corella",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "El Crucero y plaza de los Fueros",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Corella",
+   "pq": 1
+  },
+  {
    "id": "igcabalgatadereyesdefitero20270105",
    "t": "Cabalgata de Reyes de Fitero",
    "cat": "otros",
@@ -3611,6 +4925,34 @@
    "pueblo": "Fitero",
    "url": "https://www.instagram.com/la_voz_de_la_ribera/",
    "desc": "Antes, a las 17:15 h, entrega del Galardón de Reyes en el Salón de Plenos",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdemurchante20270105",
+   "t": "Cabalgata de Reyes de Murchante",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Recorrido habitual",
+   "pueblo": "Murchante",
+   "url": "https://www.murchante.es",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Murchante",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdefontellas20270105",
+   "t": "Cabalgata de Reyes de Fontellas",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Salida de la calle Condes de Gabarda",
+   "pueblo": "Fontellas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Recogida, de 15:30 a 16:15 h",
    "src": "La Voz de la Ribera",
    "pq": 1
   },
@@ -3643,6 +4985,20 @@
    "pq": 0
   },
   {
+   "id": "igauroradereyesencascante20270106",
+   "t": "Aurora de Reyes en Cascante",
+   "cat": "coro",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "07:00",
+   "lugar": "Pórtico trasero de la Asunción",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Canto tradicional de la aurora",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "igauroradereyesfitero20270106",
    "t": "Aurora de Reyes",
    "cat": "coro",
@@ -3657,6 +5013,20 @@
    "pq": 0
   },
   {
+   "id": "igdespedidadelosreyesmagosenbunuel20270106",
+   "t": "Despedida de los Reyes Magos en Buñuel",
+   "cat": "otros",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Iglesia de Buñuel",
+   "pueblo": "Buñuel",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "igaurorosdecabanillas20270106",
    "t": "Auroros de Cabanillas",
    "cat": "coro",
@@ -3669,6 +5039,34 @@
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
    "pq": 0
+  },
+  {
+   "id": "igagrupaciondeaurorosdecorella20270106",
+   "t": "Agrupación de Auroros de Corella",
+   "cat": "coro",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Iglesia del Carmen",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "Actuación navideña",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
+   "id": "igpekefiestacortes20270106",
+   "t": "Pekefiesta",
+   "cat": "concierto",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Frontón Retegui",
+   "pueblo": "Cortes",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Concierto infantil",
+   "src": "La Voz de la Ribera",
+   "pq": 2
   },
   {
    "id": "gayarregranconciertodeanonuevo20270106",
@@ -3769,6 +5167,20 @@
    "pq": 0
   },
   {
+   "id": "igcineinfantilenmurchante20270108",
+   "t": "Cine infantil en Murchante",
+   "cat": "cine",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Murchante",
+   "url": "https://www.murchante.es",
+   "desc": "Hora por determinar",
+   "src": "Ayuntamiento de Murchante",
+   "pq": 2
+  },
+  {
    "id": "igtorneodeajedrezdeberriozar20270108",
    "t": "Torneo de ajedrez de Berriozar",
    "cat": "otros",
@@ -3824,6 +5236,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "igdineronegrocascante20270109",
+   "t": "Dinero negro",
+   "cat": "teatro",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Centro Cultural Avenida",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 0
   },
   {
    "id": "ighendaiafilmfestivalenarguedas20270109",
@@ -3982,6 +5408,20 @@
    "url": "https://www.burlada.es",
    "desc": "Anita Maravillas y Portal 71 · Desde 6 años · 7 € (en taquilla, 9 €)",
    "src": "Ayuntamiento de Burlada",
+   "pq": 2
+  },
+  {
+   "id": "igpekefiestacascante20270110",
+   "t": "Pekefiesta",
+   "cat": "concierto",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Centro Cultural Avenida",
+   "pueblo": "Cascante",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Espectáculo musical infantil",
+   "src": "La Voz de la Ribera",
    "pq": 2
   },
   {
@@ -7432,18 +8872,6 @@
    "desc": "The Immersive Symphony Tour 2028",
    "src": "Navarra Arena",
    "pq": 0
-  },
-  {
-   "id": "webfiestaintergeneracionalburlada20261228",
-   "t": "Fiesta intergeneracional",
-   "cat": "otros",
-   "f": "2026-12-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Centro Municipal de Mayores",
-   "pueblo": "Burlada",
-   "url": "https://www.burlada.es",
-   "desc": "Chocolatada y animación con Sergius. Horario por confirmar."
   }
  ],
  "act": "2026-12-27 14:08"
