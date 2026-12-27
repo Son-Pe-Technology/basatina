@@ -1258,20 +1258,6 @@
    "pq": 2
   },
   {
-   "id": "webfiestaintergeneracionalburlada20261228",
-   "t": "Fiesta intergeneracional",
-   "cat": "otros",
-   "f": "2026-12-28",
-   "ff": "",
-   "h": "",
-   "lugar": "Centro Municipal de Mayores",
-   "pueblo": "Burlada",
-   "url": "https://www.instagram.com/aytoburlada/",
-   "desc": "Chocolatada y animación con Aintzane Baleztena · Hora por determinar",
-   "src": "Ayuntamiento de Burlada",
-   "pq": 1
-  },
-  {
    "id": "panavidadenlacalleactuaciondeensembledechi20261228",
    "t": "Navidad en la calle. Actuación de Ensemble de Chirimias Miguel de Arrózpide",
    "cat": "concierto",
@@ -7446,6 +7432,18 @@
    "desc": "The Immersive Symphony Tour 2028",
    "src": "Navarra Arena",
    "pq": 0
+  },
+  {
+   "id": "webfiestaintergeneracionalburlada20261228",
+   "t": "Fiesta intergeneracional",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Centro Municipal de Mayores",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Chocolatada y animación con Sergius. Horario por confirmar."
   }
  ],
  "act": "2026-12-27 14:08"
