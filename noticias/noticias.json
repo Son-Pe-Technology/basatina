@@ -1,5 +1,5 @@
 {
-"t": "2026-12-27T22:20Z",
+"t": "2026-12-27T22:50Z",
 "items": [
 {
 "t": "Sufrida remontada de Larrazabal e Iztueta",
@@ -140,6 +140,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-27T16:19Z",
 "c": "Deportes"
+},
+{
+"t": "Guzmán (IUN) condena las \"amenazas\" e \"injerencias\" de EEUU contra Cuba",
+"u": "https://www.europapress.es/navarra/noticia-guzman-iun-condena-amenazas-injerencias-eeuu-contra-cuba-20261227171441.html",
+"f": "Europa Press",
+"d": "2026-12-27T16:14Z",
+"c": "Navarra"
 },
 {
 "t": "Osasuna regresa al trabajo arropado por la afición y con la novedad de la incorporación de Anai Morales",
@@ -562,13 +569,6 @@
 "c": "El tiempo"
 },
 {
-"t": "CGT defienden las pensiones públicas como un \"derecho colectivo\" y rechaza discursos que \"cuestionan su sostenibilidad\"",
-"u": "https://www.europapress.es/navarra/noticia-cgt-defienden-pensiones-publicas-derecho-colectivo-rechaza-discursos-cuestionan-sostenibilidad-20261226132819.html",
-"f": "Europa Press",
-"d": "2026-12-26T12:28Z",
-"c": "Navarra"
-},
-{
 "t": "Fascinante, perversa y brillante, así es 'Puedes verlo todo', la película de la que todo el mundo habla",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/26/fascinante-perversa-brillante-asi-puedes-verlo-pelicula-mundo-habla-847210-104.html",
 "f": "Diario de Navarra",
@@ -588,13 +588,6 @@
 "f": "Europa Press",
 "d": "2026-12-26T11:20Z",
 "c": "Sucesos"
-},
-{
-"t": "Un proyecto piloto busca combatir la soledad no deseada de personas mayores con diversas capacidades",
-"u": "https://www.europapress.es/navarra/noticia-proyecto-piloto-busca-combatir-soledad-no-deseada-personas-mayores-diversas-capacidades-20261226114748.html",
-"f": "Europa Press",
-"d": "2026-12-26T10:47Z",
-"c": "Navarra"
 },
 {
 "t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
