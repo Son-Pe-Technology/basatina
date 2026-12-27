@@ -537,6 +537,20 @@
    "pq": 2
   },
   {
+   "id": "igconciertodenavidaddelabandaalegriaragues20261227",
+   "t": "Concierto de Navidad de la banda Alegría Raguesa",
+   "cat": "concierto",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Larraga",
+   "url": "https://www.instagram.com/ayuntamientolarraga/",
+   "desc": "Banda de música Alegría Raguesa, dirigida por Mario Merino",
+   "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
    "id": "rt9754-20261227",
    "t": "Ultimatum. Led Silhouette",
    "cat": "danza",
@@ -1060,6 +1074,20 @@
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igtruequedejuguetesensanguesa20261229",
+   "t": "Trueque de juguetes en Sangüesa",
+   "cat": "otros",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "10:30",
+   "lugar": "Las Arcadas",
+   "pueblo": "Sangüesa",
+   "url": "https://www.instagram.com/ayto.sanguesa.zangoza/",
+   "desc": "De 10:30 a 13:30 h · Trae tus juguetes para intercambiarlos",
+   "src": "Ayuntamiento de Sangüesa",
+   "pq": 1
   },
   {
    "id": "pacuentacuentosloslucandricosbibliotecamen20261229",
@@ -1814,6 +1842,76 @@
    "pq": 2
   },
   {
+   "id": "igsansilvestredecadreita20261231",
+   "t": "San Silvestre de Cadreita",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "11:30",
+   "lugar": "",
+   "pueblo": "Cadreita",
+   "url": "https://www.instagram.com/aytocadreita/",
+   "desc": "Infantiles, 11:30 h (inscripción de 10:30 a 11:25) · Adultos, 12:30 h (inscripción a las 12:00) · Premios al mejor disfraz y a la cuadrilla ganadora",
+   "src": "Ayuntamiento de Cadreita",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredemurieta20261231",
+   "t": "San Silvestre de Murieta",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "11:30",
+   "lugar": "Ayuntamiento",
+   "pueblo": "Murieta",
+   "url": "https://www.instagram.com/murieta_navarra/",
+   "desc": "Infantil, 11:30 h · Adulta, 12:00 h · Inscripción desde las 10:30, mínimo 3 € · Lo recaudado es para La fuerza de Yeray · Sorteo de premios",
+   "src": "Ayuntamiento de Murieta",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredecintruenigo20261231",
+   "t": "San Silvestre de Cintruénigo",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "Los Paseos",
+   "pueblo": "Cintruénigo",
+   "url": "https://www.instagram.com/ayuntamientodecintruenigo/",
+   "desc": "Relevos de 800 m, 16:30 h · Carrera reina de unos 4 km, 17:30 h · Inscripción el mismo día desde las 15:30 · 2 € (gratis para socios de Cirbon Flyers)",
+   "src": "C.A. Cirbon Flyers",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredecabanillas20261231",
+   "t": "San Silvestre de Cabanillas",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Plaza del Ayuntamiento",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Desde 3 años; absoluta de 3,3 km · Inscripción gratuita en el polideportivo hasta el 28 de diciembre · Dorsales a las 16:30 h",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igsansilvestredesanguesa20261231",
+   "t": "San Silvestre de Sangüesa",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Las Arcadas",
+   "pueblo": "Sangüesa",
+   "url": "https://www.instagram.com/ayto.sanguesa.zangoza/",
+   "desc": "Carreras infantiles, patinaje y absoluta (4,5 km) · Inscripción el mismo día, de 12:00 a 14:00 y desde las 15:30 h",
+   "src": "Ayuntamiento de Sangüesa",
+   "pq": 0
+  },
+  {
    "id": "panavidadenlacalleactuaciondegaiterosescue20261231",
    "t": "Navidad en la calle. Actuación de Gaiteros Escuela de San Juan",
    "cat": "concierto",
@@ -1881,6 +1979,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-cuentacuentos-el-cofre-de-las-cosas-que-no-se-ven",
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 2
+  },
+  {
+   "id": "igkuirescaperoomporlaigualdad20270102",
+   "t": "Kuir… Escape room por la igualdad",
+   "cat": "taller",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro sociocultural",
+   "pueblo": "Murillo el Fruto",
+   "url": "https://www.instagram.com/aytomurilloelfruto/",
+   "desc": "Taller infantil de igualdad, de 6 a 12 años · Plazas limitadas",
+   "src": "Ayuntamiento de Murillo el Fruto",
    "pq": 2
   },
   {
@@ -1955,6 +2067,20 @@
    "desc": "Función en castellano · 12 €",
    "src": "Red de Teatros de Navarra",
    "precio": "12 €",
+   "pq": 0
+  },
+  {
+   "id": "igmercadilloartesanodereyes20270102",
+   "t": "Mercadillo artesano de Reyes",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-03",
+   "h": "",
+   "lugar": "El Vivero de Ideas (calle Teobaldos, 10)",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/elviverodeideas/",
+   "desc": "De 11:00 a 14:00 y de 17:30 a 20:30 h · Cada día con artesanos diferentes",
+   "src": "El Vivero de Ideas",
    "pq": 0
   },
   {
@@ -2354,6 +2480,20 @@
    "pq": 2
   },
   {
+   "id": "igivconcursodepostrestradicionales20270104",
+   "t": "IV Concurso de postres tradicionales",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Centro sociocultural",
+   "pueblo": "Murillo el Fruto",
+   "url": "https://www.murilloelfruto.es",
+   "desc": "Dulces y postres tradicionales caseros · Inscripción y bases en el Ayuntamiento o en su web",
+   "src": "Ayuntamiento de Murillo el Fruto",
+   "pq": 0
+  },
+  {
    "id": "pateatroeneuskeramokoteatrogayarre20270104",
    "t": "Moko",
    "cat": "teatro",
@@ -2507,6 +2647,20 @@
    "desc": "",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igultimodiaconcursodecartelesdelcarnavalde20270108",
+   "t": "Último día: concurso de carteles del Carnaval de Lesaka",
+   "cat": "otros",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "13:00",
+   "lugar": "",
+   "pueblo": "Lesaka",
+   "url": "https://www.lesaka.eus",
+   "desc": "Fin del plazo para presentar el cartel (tamaño A3) · Premio de 250 €, por votación popular · Bases en la web",
+   "src": "Ayuntamiento de Lesaka",
+   "pq": 0
   },
   {
    "id": "rt9794-20270109",
@@ -2806,6 +2960,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "7 €",
    "pq": 2
+  },
+  {
+   "id": "igiicanicrosscorella20270124",
+   "t": "II Canicross Corella",
+   "cat": "otros",
+   "f": "2027-01-24",
+   "ff": "",
+   "h": "10:00",
+   "lugar": "Zona del cementerio",
+   "pueblo": "Corella",
+   "url": "https://inscripciones.cronolimits.com/es/evento/ii-canicross-corella/",
+   "desc": "Bikejoring (5 km), 10:00 h · Canicross (5 km), 10:30 h · Mini canicross infantil, 11:30 h · 10 €, inscripción en internet hasta el 21 de enero",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
   },
   {
    "id": "rt9856-20270124",
@@ -3175,6 +3343,20 @@
    "url": "https://www.navarrarena.com/es/agenda",
    "desc": "Afrodise 2027",
    "src": "Navarra Arena",
+   "pq": 0
+  },
+  {
+   "id": "igxconquistadelcastillo20270509",
+   "t": "X Conquista del Castillo",
+   "cat": "otros",
+   "f": "2027-05-09",
+   "ff": "",
+   "h": "",
+   "lugar": "Salida en Sangüesa y meta en el Castillo de Javier",
+   "pueblo": "Sangüesa",
+   "url": "https://www.laconquistadelcastillo.com",
+   "desc": "8 km, carrera o marcha nórdica · 750 dorsales · 19 € hasta el 31 de enero, 22 € hasta el 15 de abril y 25 € hasta el 8 de mayo",
+   "src": "Ayuntamiento de Sangüesa",
    "pq": 0
   },
   {
