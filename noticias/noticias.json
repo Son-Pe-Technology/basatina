@@ -1,6 +1,13 @@
 {
-"t": "2026-12-27T07:50Z",
+"t": "2026-12-27T08:20Z",
 "items": [
+{
+"t": "El emotivo homenaje a Mercedes, la abuela de Navarra, por sus 108 años y su amor a la Guardia Civil",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/emotivo-homenaje-mercedes-abuela-navarra-108-anos-amor-guardia-civil-847282-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-27T08:01Z",
+"c": "Sucesos"
+},
 {
 "t": "El 56% del personal fijo del Servicio Navarro de Salud supera los 55 años, y solo un 4% no ha cumplido los 40",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/56-personal-fijo-servicio-navarro-salud-supera-55-anos-4-no-cumplido-40-846422-15.html",
@@ -37,15 +44,15 @@
 "c": "Deportes"
 },
 {
-"t": "Javier Ortego (Hotel-Restaurante Venta de Etxalar): \"Se dice que aquí durmió el hermano de Napoleón\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/27/javier-ortego-hotel-restaurante-venta-etxalar-dice-durmio-hermano-napoleon-846496-25.html",
+"t": "El mural de las pioneras de Lezkairu, sepultado por el grafiti",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/mural-pioneras-lezkairu-sepultado-grafiti-846616-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "El mural de las pioneras de Lezkairu, sepultado por el grafiti",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/mural-pioneras-lezkairu-sepultado-grafiti-846616-16.html",
+"t": "Javier Ortego (Hotel-Restaurante Venta de Etxalar): \"Se dice que aquí durmió el hermano de Napoleón\"",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/27/javier-ortego-hotel-restaurante-venta-etxalar-dice-durmio-hermano-napoleon-846496-25.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -56,13 +63,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Deportes"
-},
-{
-"t": "La antigua ikastola Jaso, de las aulas a la degradación",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/antigua-ikastola-jaso-aulas-degradacion-847247-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "Navidad en Pamplona: qué hacer hoy, 27 de diciembre de 2026",
@@ -95,6 +95,13 @@
 {
 "t": "La magia de la primera vez en el Interescolar",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/27/magia-primera-vez-interescolar-847250-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-27T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "La antigua ikastola Jaso, de las aulas a la degradación",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/27/antigua-ikastola-jaso-aulas-degradacion-847247-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -387,17 +394,17 @@
 "c": "Sucesos"
 },
 {
-"t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/26/incidencia-gripe-continua-alza-navarra-78-hospitalizados-semana-previa-navidad-847205-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T10:58Z",
-"c": "Navarra"
-},
-{
 "t": "Un proyecto piloto busca combatir la soledad no deseada de personas mayores con diversas capacidades",
 "u": "https://www.europapress.es/navarra/noticia-proyecto-piloto-busca-combatir-soledad-no-deseada-personas-mayores-diversas-capacidades-20261226114748.html",
 "f": "Europa Press",
 "d": "2026-12-26T10:47Z",
+"c": "Navarra"
+},
+{
+"t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
+"u": "https://www.europapress.es/navarra/noticia-incidencia-gripe-continua-alza-navarra-78-hospitalizados-semana-previa-navidad-20261226110001.html",
+"f": "Europa Press",
+"d": "2026-12-26T10:00Z",
 "c": "Navarra"
 },
 {
