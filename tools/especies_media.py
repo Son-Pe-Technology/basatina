@@ -22,7 +22,9 @@ def trozos(L, n):
     return [L[i:i + n] for i in range(0, len(L), n)]
 
 def limpia(t):
-    t = html.unescape(re.sub(r"<[^>]+>", " ", str(t or "")))
+    t = re.sub(r"<style.*?</style>", " ", str(t or ""), flags=re.S | re.I)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    t = re.sub(r"\.mw-parser-output.*", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
 def licencia(t):
@@ -81,7 +83,7 @@ def commons(files, get, sonido=False):
                 if o["u"].startswith("//"): o["u"] = "https:" + o["u"]
                 if ii.get("duration"): o["d"] = round(ii["duration"])
             else:
-                o["u"] = ii.get("thumburl") or ii.get("url", "")
+                o["u"] = (ii.get("thumburl") or ii.get("url", "")).split("?")[0]
                 o["t"] = o["u"].replace("/960px-", "/500px-") if "/960px-" in o["u"] else o["u"]
             if ok == 2: o["nc"] = 1
             R[pg["title"].split(":", 1)[1]] = o
@@ -156,6 +158,8 @@ AP = [("Cómo es", r"descripci|caracter[ií]st|morfolog|identificaci|aspecto|apa
       ("De dónde viene su nombre", r"etimolog")]
 NO_AP = re.compile(r"medicin|propiedad|farmac|principios|toxic|qu[ií]mic|galer|referenc|v[eé]ase|enlaces|bibliogr|taxonom|subesp|sinonim|variedad", re.I)
 
+MEDIC = re.compile(r"medicin|terap|c[aá]ncer|tumor|afecci[oó]n|infusi[oó]n|curativ|diur[eé]tic|antis[eé]ptic|inflamator|remedio|farmac|embaraz|dolor|astringent|digestiv|sedant|laxant", re.I)
+
 def corta(t, n):
     if len(t) <= n: return t
     c = t[:n]; i = max(c.rfind(". "), c.rfind(".» "))
@@ -169,12 +173,17 @@ def texto(k, C, wd, tipo, get):
     pg = (((j or {}).get("query") or {}).get("pages") or [{}])[0]; x = pg.get("extract")
     if not x: return None
     P = re.split(r"\n==\s*([^=].*?)\s*==\n", "\n" + x)
+    fuera = MEDIC if tipo != "Setas" else re.compile(MEDIC.pattern + r"|comestib|culinar|gastron|cocina|sabor|consum|delicios", re.I)
     def par(t):
         t = re.sub(r"\n===+.*?===+\n?", "\n", "\n" + t + "\n")
         t = re.sub(r"\{\\displaystyle.*?\}|\[\d+\]|​", "", t)
         t = re.sub(r"\(\s*[,;]?\s*\)", "", t)
         L = [re.sub(r"\s+", " ", l).strip() for l in t.split("\n")]
-        return " ".join(l if re.search(r"[.!?:;»)]$", l) else l + "." for l in L if len(l) > 2)
+        t = " ".join(l if re.search(r"[.!?:;»)]$", l) else l + "." for l in L if len(l) > 2)
+        t = re.sub(r"\s*\([^()]*\b(?:foto|imagen|figura|v[eé]ase)\b[^()]*\)", "", t)
+        # fuera las frases de remedios y, en las setas, las de comerlas (salvo las que avisan de que es tóxica)
+        F = re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])", t)
+        return " ".join(f for f in F if (not fuera.search(f) or re.search(r"t[oó]xic|venen|mortal", f, re.I)) and not re.search(r"foto (?:de|a) la|(?:imagen|figura) (?:de|a) la", f))
     intro = par(P[0]); R = {}
     for t, c in zip(P[1::2], P[2::2]):
         if NO_AP.search(t): continue
@@ -188,12 +197,55 @@ def texto(k, C, wd, tipo, get):
     tx += [[nom, corta(R[nom], 900)] for nom, _ in AP if R.get(nom)]
     return {"tx": tx, "u": "https://es.wikipedia.org/wiki/" + urllib.parse.quote(pg.get("title", tit).replace(" ", "_"))} if tx else None
 
+# nombres de aquí para las especies más conocidas, y palabras que delatan un nombre de América
+AMERICA = re.compile(r"acocil|catarina|guajolote|nanacate|chapul[ií]n|mayate|zacate|quelite|palomilla|chipe|jicote|zopilote|mestizo|yerba|dormilon|esfinge colibr[ií]|chochin|motas|cochinilla roller|diente de le[oó]n com[uú]n|abejorro carpintero", re.I)
+NOMBRES = {"Procambarus clarkii": "Cangrejo rojo americano", "Austropotamobius pallipes": "Cangrejo de río autóctono", "Apis mellifera": "Abeja de la miel", "Sus scrofa": "Jabalí",
+ "Sciurus vulgaris": "Ardilla roja", "Boletus edulis": "Hongo blanco", "Coccinella septempunctata": "Mariquita de siete puntos", "Fagus sylvatica": "Haya", "Quercus ilex": "Encina", "Bellis perennis": "Margarita",
+ "Schizophyllum commune": "Esquizofilo común", "Stereum hirsutum": "Estereo peludo", "Fomes fomentarius": "Hongo yesquero", "Lactarius deliciosus": "Níscalo", "Calocybe gambosa": "Perretxiko", "Amanita phalloides": "Oronja verde",
+ "Amanita muscaria": "Matamoscas", "Amanita caesarea": "Oronja", "Cantharellus cibarius": "Rebozuelo", "Pleurotus eryngii": "Seta de cardo", "Macrolepiota procera": "Parasol", "Cornu aspersum": "Caracol común", "Lutra lutra": "Nutria",
+ "Vulpes vulpes": "Zorro", "Meles meles": "Tejón", "Erinaceus europaeus": "Erizo", "Capreolus capreolus": "Corzo", "Cervus elaphus": "Ciervo", "Ursus arctos": "Oso pardo", "Turdus merula": "Mirlo común", "Taraxacum officinale": "Diente de león",
+ "Papaver rhoeas": "Amapola", "Urtica dioica": "Ortiga", "Rubus ulmifolius": "Zarzamora", "Rosa canina": "Rosal silvestre", "Taxus baccata": "Tejo", "Ilex aquifolium": "Acebo", "Quercus robur": "Roble", "Castanea sativa": "Castaño",
+ "Pteridium aquilinum": "Helecho común", "Vespa velutina": "Avispa asiática", "Vespa crabro": "Avispón europeo", "Mantis religiosa": "Mantis religiosa", "Lucanus cervus": "Ciervo volante", "Rosalia alpina": "Rosalia alpina", "Tettigonia viridissima": "Saltamontes verde", "Gryllus campestris": "Grillo campestre"}
+
 # ---------- cantos: xeno-canto e iNaturalist a través de GBIF ----------
 SON = {"Aves": 2, "Anfibios": 1, "Saltamontes y grillos": 1, "Mamíferos": 1, "Chinches y cigarras": 1}
 MUESTRA = []
+def con_sonido(k, C, lista):
+    g = lista[k]["g"]
+    return g in SON and (g != "Chinches y cigarras" or C[k].get("fam") == "Cicadidae")
+
+# ---------- el color de la ficha, sacado de su foto ----------
+def color(u, bajo_tierra=None):
+    try:
+        import io, colorsys
+        from PIL import Image
+        q = urllib.request.Request(u.replace("/500px-", "/120px-").replace("/medium.", "/small."), headers=UA)
+        im = Image.open(io.BytesIO(urllib.request.urlopen(q, timeout=30).read())).convert("RGB")
+        w, h = im.size; im = im.crop((int(w * .22), int(h * .2), int(w * .78), int(h * .8))).resize((60, 60))
+        H = {}
+        for (r, g, b) in im.getdata():
+            hh, l, s = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+            if l < .12 or l > .93 or s < .16: continue
+            c = H.setdefault(int(hh * 24) % 24, [0, 0, 0, 0]); p = s * (1 - abs(l - .5))
+            c[0] += p; c[1] += r * p; c[2] += g * p; c[3] += b * p
+        if not H: return None
+        # el verde y el azul suelen ser el fondo: cuentan menos, para que gane el color del animal o de la flor
+        k = max(H, key=lambda i: H[i][0] * (.3 if 4 <= i <= 9 else .4 if 12 <= i <= 16 else 1)); c = H[k]
+        hh, l, s = colorsys.rgb_to_hls(*(x / c[0] / 255 for x in c[1:]))
+        s = min(.82, max(.38, s * 1.25)); amar = 40 / 360 <= hh <= 62 / 360 and s > .6 and l > .42
+        l = .55 if amar else min(.40, max(.24, l * .85))
+        def lum(v): return v / 12.92 if v <= .03928 else ((v + .055) / 1.055) ** 2.4
+        while True:
+            R = colorsys.hls_to_rgb(hh, l, s)
+            if amar or 1.05 / (.2126 * lum(R[0]) + .7152 * lum(R[1]) + .0722 * lum(R[2]) + .05) >= 5 or l < .1: break
+            l -= .015
+        return "#%02x%02x%02x" % tuple(round(x * 255) for x in R)
+    except Exception:
+        return None
+
 def sonidos(k, get):
     V = []
-    base = "https://api.gbif.org/v1/occurrence/search?mediaType=Sound&limit=60&taxonKey=%s" % k
+    base = "https://api.gbif.org/v1/occurrence/search?mediaType=Sound&limit=150&taxonKey=%s" % k
     for ex, pt in (("&country=ES", 3), ("&continent=EUROPE", 1), ("", 0)):
         j = get(base + ex, tries=4)
         for r in (j or {}).get("results", []):
@@ -206,7 +258,7 @@ def sonidos(k, get):
                 if not ok: continue
                 c = str(r.get("behavior") or r.get("occurrenceRemarks") or "").lower()
                 tipo = "Canto" if re.search(r"\bsong|canto|subsong|calling song", c) else "Reclamo" if "call" in c else ""
-                p = pt + (4 if ok == 1 else 0) + (3 if tipo == "Canto" else 1 if tipo else 0) + (2 if ".mp3" in u.lower() else 0) - (3 if ".wav" in u.lower() else 0) + (1 if r.get("datasetKey") == XC else 0)
+                p = pt + (4 if ok == 1 else 0) + (3 if tipo == "Canto" else 1 if tipo else 0) + (2 if ".mp3" in u.lower() else 0) - (6 if ".wav" in u.lower() else 0) + (1 if r.get("datasetKey") == XC else 0)
                 a = limpia(m.get("creator") or m.get("rightsHolder") or r.get("recordedBy"))[:70]
                 o = {"u": u, "a": a or "xeno-canto", "l": lic, "s": m.get("references") or r.get("references") or "https://www.gbif.org/occurrence/%s" % r.get("key")}
                 if tipo: o["t"] = tipo
@@ -231,12 +283,12 @@ def completa(C, lista, cache, get, INFO):
     for num, lote in enumerate(trozos(ks, 900)):
         wd = wikidata(lote, get, INFO); paso("wikidata")
         fo = commons([f for k in lote for f in wd.get(k, {}).get("img", []) if not RARO.search(f)][:], get); paso("commons fotos")
-        so = commons([f for k in lote if lista[k]["g"] in SON for f in wd.get(k, {}).get("aud", [])], get, True); paso("commons sonidos")
+        so = commons([f for k in lote if con_sonido(k, C, lista) for f in wd.get(k, {}).get("aud", [])], get, True); paso("commons sonidos")
         inn = inaturalist(lote, C, wd, get, INFO); paso("inaturalist")
         with cf.ThreadPoolExecutor(3) as ex:
             tx = dict(zip(lote, ex.map(lambda k: texto(k, C, wd, lista[k]["tipo"], get), lote)))
         paso("wikipedia")
-        cs = [k for k in lote if lista[k]["g"] in SON]
+        cs = [k for k in lote if con_sonido(k, C, lista)]
         with cf.ThreadPoolExecutor(3) as ex: au = dict(zip(cs, ex.map(lambda k: sonidos(k, get), cs)))
         paso("cantos")
         for k in lote:
@@ -253,7 +305,10 @@ def completa(C, lista, cache, get, INFO):
             S = (G + S) if any(x.get("t") == "Canto" for x in G) else (S + G)
             if S: d["au"] = S[:SON[lista[k]["g"]]]
             if tx.get(k): d.update(tx[k])
-            es = i.get("es") or (w.get("les") if w.get("les") and w["les"].lower() != C[k]["s"].lower() and not re.match(r"^[A-Z][a-z]+ [a-z-]+$", w["les"]) else "")
+            tw = urllib.parse.unquote((w.get("art") or "").rsplit("/wiki/", 1)[-1]).replace("_", " ").split(" (")[0]
+            if tw.lower() == C[k]["s"].lower() or re.match(r"^[A-Z][a-z]+ [a-z]+$", tw) and tw.split(" ")[0] in (C[k]["s"].split(" ")[0],) or tw.split(" ")[0] == C[k]["s"].split(" ")[0]: tw = ""
+            if AMERICA.search(i.get("es") or ""): i.pop("es")
+            es = NOMBRES.get(C[k]["s"]) or (tw if lista[k]["g"] in ("Aves", "Mamíferos", "Reptiles", "Anfibios", "Peces") else "") or i.get("es") or tw or (w.get("les") if w.get("les") and w["les"].lower() != C[k]["s"].lower() and not re.match(r"^[A-Z][a-z]+ [a-z-]+$", w["les"]) else "")
             if es: d["es"] = es
             eu = i.get("eu") or (w.get("leu") if w.get("leu") and w["leu"].lower() != C[k]["s"].lower() else "")
             if eu and eu.split(" ")[0] != C[k]["s"].split(" ")[0]: d["eu"] = eu
@@ -261,6 +316,11 @@ def completa(C, lista, cache, get, INFO):
             for a in ("ph", "au", "tx", "u", "es", "eu"):       # si hoy ha fallado algo, se queda lo de antes
                 if a not in d and viejo.get(a): d[a] = viejo[a]
             cache[k]["md"] = d
+        with cf.ThreadPoolExecutor(4) as ex:
+            cp = [k for k in lote if cache[k]["md"].get("ph")]
+            for k, c in zip(cp, ex.map(lambda k: color(cache[k]["md"]["ph"][0]["t"]), cp)):
+                if c: cache[k]["md"]["cl"] = c
+        paso("colores")
         json.dump(cache, open("tools/especies_cache.json", "w"), ensure_ascii=False, separators=(",", ":"))
     for m in MUESTRA: INFO.append("muestra de sonido: " + json.dumps(m, ensure_ascii=False)[:900])
     return {k: C[k].get("md") or {} for k in C}

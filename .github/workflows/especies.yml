@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Preparar
-        run: true
+        run: pip install --quiet pillow
       - name: Descargar
         run: python3 -u tools/especies.py
         env:
