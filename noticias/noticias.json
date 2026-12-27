@@ -1,6 +1,20 @@
 {
-"t": "2026-12-27T14:20Z",
+"t": "2026-12-27T14:50Z",
 "items": [
+{
+"t": "Buscan al autor del apuñalamiento mortal de un hombre en Carabanchel (Madrid)",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/27/buscan-autor-apunalamiento-mortal-hombre-carabanchel-madrid-847305-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-27T14:26Z",
+"c": "Navarra"
+},
+{
+"t": "El susurrador de perros pastor",
+"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/27/susurrador-perros-pastor-846970-25.html",
+"f": "Diario de Navarra",
+"d": "2026-12-27T14:16Z",
+"c": "Navarra"
+},
 {
 "t": "Woody Allen, Maggie O'Farrell, Han Kang, Javier Cercas, Luis Mateo Díez o David Trueba, novedades literarias de 2027",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/27/woody-allen-maggie-farrell-han-kang-javier-cercas-luis-mateo-diez-david-trueba-novedades-literarias-2027-847303-104.html",
@@ -219,13 +233,6 @@
 "c": "Sucesos"
 },
 {
-"t": "El 56% del personal fijo del Servicio Navarro de Salud supera los 55 años, y solo un 4% no ha cumplido los 40",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/56-personal-fijo-servicio-navarro-salud-supera-55-anos-4-no-cumplido-40-846422-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Así se cocina una estrella Michelin",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/27/asi-cocina-estrella-michelin-847220-22.html",
 "f": "Diario de Navarra",
@@ -233,8 +240,8 @@
 "c": "Navarra"
 },
 {
-"t": "El Choko de Remigio: de alcanzar el Sol a viajar a las estrellas",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/27/choko-remigio-alcanzar-sol-viajar-estrellas-847223-22.html",
+"t": "El 56% del personal fijo del Servicio Navarro de Salud supera los 55 años, y solo un 4% no ha cumplido los 40",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/27/56-personal-fijo-servicio-navarro-salud-supera-55-anos-4-no-cumplido-40-846422-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -340,13 +347,6 @@
 {
 "t": "Pompelo, la ciudad",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/27/pompelo-ciudad-847238-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos de la pregonera de los Reyes Magos en Estella",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tierra-estella/2026/12/27/fotos-pregonera-reyes-magos-estella.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T04:00Z",
 "c": "Navarra"
@@ -636,13 +636,6 @@
 "u": "https://navarracapital.es/la-app-navarra-que-permite-organizar-por-adelantado-los-menus-para-grupos-en-restaurantes/",
 "f": "Navarra Capital",
 "d": "2026-12-25T14:59Z",
-"c": "Navarra"
-},
-{
-"t": "La ‘app’ navarra que recomienda películas y series según los gustos de cada usuario",
-"u": "https://navarracapital.es/la-app-navarra-que-recomienda-peliculas-y-series-segun-los-gustos-de-cada-usuario/",
-"f": "Navarra Capital",
-"d": "2026-12-25T14:36Z",
 "c": "Navarra"
 }
 ]
