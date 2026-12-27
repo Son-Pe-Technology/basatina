@@ -1,0 +1,65 @@
+Aves (Aves): España 6 · mundo 6
+Mamíferos (Mammalia): España 6 · mundo 6
+Reptiles (Reptilia): España 6 · mundo 6
+Anfibios (Amphibia): España 6 · mundo 6
+Peces (Actinopterygii): España 6 · mundo 6
+Tiburones y rayas (Elasmobranchii): España 6 · mundo 6
+Mariposas y polillas (Lepidoptera): España 6 · mundo 6
+Libélulas (Odonata): España 6 · mundo 6
+Escarabajos (Coleoptera): España 6 · mundo 6
+Saltamontes y grillos (Orthoptera): España 6 · mundo 6
+Abejas, avispas y hormigas (Hymenoptera): España 6 · mundo 6
+Chinches y cigarras (Hemiptera): España 6 · mundo 6
+Moscas y mosquitos (Diptera): España 6 · mundo 6
+Arañas y escorpiones (Arachnida): España 6 · mundo 6
+Caracoles y babosas (Gastropoda): España 6 · mundo 6
+Pulpos y calamares (Cephalopoda): España 6 · mundo 6
+Almejas y mejillones (Bivalvia): España 6 · mundo 6
+Cangrejos (Malacostraca): España 6 · mundo 6
+Medusas y corales (Cnidaria): España 6 · mundo 6
+Estrellas y erizos de mar (Echinodermata): España 6 · mundo 6
+Plantas con flor (Magnoliopsida): España 6 · mundo 6
+Plantas con flor (Liliopsida): España 6 · mundo 6
+Coníferas (Pinopsida): España 6 · mundo 6
+Helechos (Polypodiopsida): España 6 · mundo 6
+Musgos (Bryophyta): España 6 · mundo 6
+Setas (Agaricomycetes): España 6 · mundo 6
+Setas (Pezizomycetes): España 6 · mundo 6
+Líquenes (Lecanoromycetes): España 6 · mundo 6
+Candidatas: 224 · 129 s
+Con artículo en español: 153 · 132 s
+Fotos, textos y cantos: 153 por mirar de 153
+Wikidata: 153 de 153 especies
+iNaturalist: 153 especies (buscadas por nombre: 0)
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "France", "recordedBy": "zorille", "references": "https://www.inaturalist.org/observations/333024070", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/vnd.wave", "references": "https://www.inaturalist.org/sounds/1729849", "created": "2026-01-01T17:09:22.000+00:00", "creator": "zorille", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "zorille", "identifier": "https://static.inaturalist.org/sounds/1729849.wav?1767287362"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Luxembourg", "recordedBy": "Coby Meester", "references": "https://www.inaturalist.org/observations/333744527", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/vnd.wave", "references": "https://www.inaturalist.org/sounds/1734405", "created": "2026-01-06T16:34:49.000+00:00", "creator": "Coby Meester", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "Coby Meester", "identifier": "https://static.inaturalist.org/sounds/1734405.wav?1767717289"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "United Kingdom of Great Britain and Northern Ireland", "recordedBy": "Libby Morris", "references": "https://www.inaturalist.org/observations/335809654", "occurrenceRemarks": null, "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1748474", "created": "2026-01-23T09:42:50.000+00:00", "creator": "Libby Morris", "publisher": "iNaturalist", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "Libby Morris", "identifier": "https://static.inaturalist.org/sounds/1748474.m4a?1769161370"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Denmark", "recordedBy": "Martin Høj Hansen", "references": "https://www.inaturalist.org/observations/335072443", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1743196", "created": "2026-01-17T14:52:32.000+00:00", "creator": "Martin Høj Hansen", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "Martin Høj Hansen", "identifier": "https://static.inaturalist.org/sounds/1743196.m4a?1768661552"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "United Kingdom of Great Britain and Northern Ireland", "recordedBy": "Andrew Skotnicki", "references": "https://www.inaturalist.org/observations/334401635", "occurrenceRemarks": "Flyover. Also song thrush and robin.", "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/vnd.wave", "references": "https://www.inaturalist.org/sounds/1738925", "created": "2026-01-11T19:44:19.000+00:00", "creator": "Andrew Skotnicki", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by/4.0/", "rightsHolder": "Andrew Skotnicki", "identifier": "https://static.inaturalist.org/sounds/1738925.wav?1768160659"}}
+muestra de sonido: {"datasetKey": "8a863029-f435-446a-821e-275f4f641165", "behavior": null, "country": "Netherlands", "recordedBy": "User 823941", "references": null, "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/wav", "creator": "joepvhoorn", "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/", "rightsHolder": "joepvhoorn", "identifier": "https://observation.org/sounds/342132.wav"}}
+Fuera de Navarra: 153 fichas (82 de España) · con sonido: 15 · 216 s
+  Tiburones y rayas: 10
+  Arañas y escorpiones: 10
+  Caracoles y babosas: 9
+  Chinches y cigarras: 9
+  Setas: 9
+  Abejas, avispas y hormigas: 8
+  Almejas y mejillones: 8
+  Peces: 8
+  Cangrejos: 7
+  Plantas con flor: 7
+  Medusas y corales: 7
+  Mamíferos: 6
+  Coníferas: 6
+  Estrellas y erizos de mar: 6
+  Anfibios: 5
+  Escarabajos: 5
+  Moscas y mosquitos: 5
+  Reptiles: 5
+  Líquenes: 5
+  Saltamontes y grillos: 4
+  Pulpos y calamares: 4
+  Helechos: 4
+  Aves: 3
+  Libélulas: 2
+  Mariposas y polillas: 1
