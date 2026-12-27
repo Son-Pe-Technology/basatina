@@ -1,0 +1,106 @@
+"""
+Flora y fauna de FUERA de Navarra para BasatiNA (27 dic. 2026, Pedro: «añade el máximo aunque no estén en Navarra»).
+
+  python3 tools/especies_mundo.py  ->  docs/especies/mundo.json (la lista) y docs/especies/m/N.json (el detalle, N = clave de GBIF mod 1000)
+
+  · Qué especies: las más observadas en España y en el mundo según iNaturalist (observaciones comprobadas).
+  · Solo entran las que tienen foto con licencia y artículo en la Wikipedia en español. Las que ya están en Navarra no se repiten.
+  · Fotos, textos, cantos y color: tools/especies_media.py, igual que las de Navarra.
+No va dentro de la app (pesaría mucho): el móvil la pide a basatina.es al tocar «España» o «Mundo».
+"""
+import sys; sys.path.insert(0, "tools")
+import json, os, re, time, urllib.parse
+import especies as E, especies_media as em
+INFO = E.INFO; get = E.get; PRUEBA = E.PRUEBA
+CACHE_F = "tools/especies_mundo_cache.json"
+# (grupo, tipo, taxón, cuántas de España, cuántas del mundo)
+GR = [("Aves", "Fauna", "Aves", 420, 2500), ("Mamíferos", "Fauna", "Mammalia", 110, 1200),
+      ("Reptiles", "Fauna", "Reptilia", 90, 900), ("Anfibios", "Fauna", "Amphibia", 40, 500),
+      ("Peces", "Fauna", "Actinopterygii", 450, 1000), ("Tiburones y rayas", "Fauna", "Elasmobranchii", 40, 150),
+      ("Mariposas y polillas", "Fauna", "Lepidoptera", 1000, 1000), ("Libélulas", "Fauna", "Odonata", 80, 250),
+      ("Escarabajos", "Fauna", "Coleoptera", 500, 400), ("Saltamontes y grillos", "Fauna", "Orthoptera", 200, 150),
+      ("Abejas, avispas y hormigas", "Fauna", "Hymenoptera", 250, 250), ("Chinches y cigarras", "Fauna", "Hemiptera", 250, 200),
+      ("Moscas y mosquitos", "Fauna", "Diptera", 150, 150), ("Arañas y escorpiones", "Fauna", "Arachnida", 250, 300),
+      ("Caracoles y babosas", "Fauna", "Gastropoda", 250, 250), ("Pulpos y calamares", "Fauna", "Cephalopoda", 20, 40),
+      ("Almejas y mejillones", "Fauna", "Bivalvia", 80, 60), ("Cangrejos", "Fauna", "Malacostraca", 120, 200),
+      ("Medusas y corales", "Fauna", "Cnidaria", 60, 150), ("Estrellas y erizos de mar", "Fauna", "Echinodermata", 40, 80),
+      ("Plantas con flor", "Flora", "Magnoliopsida", 3000, 2500), ("Plantas con flor", "Flora", "Liliopsida", 900, 1000),
+      ("Coníferas", "Flora", "Pinopsida", 60, 250), ("Helechos", "Flora", "Polypodiopsida", 80, 150), ("Musgos", "Flora", "Bryophyta", 80, 80),
+      ("Setas", "Setas", "Agaricomycetes", 600, 400), ("Setas", "Setas", "Pezizomycetes", 50, 40), ("Líquenes", "Setas", "Lecanoromycetes", 100, 80)]
+IUCN = {"Q219127": "CR", "Q96377276": "EN", "Q11394": "EN", "Q278113": "VU", "Q719675": "NT", "Q239509": "EW", "Q237350": "EX"}
+
+def recuento(tid, lugar, lim):
+    L = []; pag = 1
+    while len(L) < lim and pag <= 20:
+        q = "observations/species_counts?verifiable=true&quality_grade=research&hrank=species&lrank=species&per_page=500&page=%d&taxon_id=%s%s" % (pag, tid, lugar)
+        j = em.inat_get(q, get); R = (j or {}).get("results", [])
+        L += [(r["count"], r["taxon"]) for r in R if (r.get("taxon") or {}).get("rank") == "species"]
+        if len(R) < 500: break
+        pag += 1
+    return L[:lim]
+
+def main():
+    t0 = time.time()
+    # las de Navarra, para no repetirlas
+    nav = {" ".join(o["s"].split()[:2]).lower() for o in E.antiguas()}; navk = {str(o["k"]) for o in E.antiguas()}
+    C0 = {}
+    for g, tipo, tax, nes, nmu in GR:
+        if PRUEBA: nes = nmu = PRUEBA
+        j = em.inat_get("taxa?q=%s&per_page=10" % tax, get)
+        tid = next((r["id"] for r in (j or {}).get("results", []) if r.get("name") == tax), None)
+        if not tid: INFO.append("%s: no encontrado en iNaturalist" % tax); continue
+        a = recuento(tid, "&place_id=6774", nes); b = recuento(tid, "", nmu)
+        for es, R in ((1, a), (0, b)):
+            for c, t in R:
+                n = t["name"]
+                if n.lower() in nav or t["id"] in C0: continue
+                C0[t["id"]] = {"s": n, "g": g, "tipo": tipo, "es": es, "c": c, "ext": t.get("extinct")}
+        INFO.append("%s (%s): España %d · mundo %d" % (g, tax, len(a), len(b)))
+    INFO.append("Candidatas: %d · %d s" % (len(C0), time.time() - t0)); print("\n".join(INFO), flush=True)
+    # Wikidata: clave de GBIF, amenaza, familia no; solo con artículo en la Wikipedia en español
+    lista = {}; C = {}; cache = {}
+    try: cache = json.load(open(CACHE_F))
+    except Exception: pass
+    rehidrata(cache)
+    for lote in em.trozos(C0, 150):
+        q = ('SELECT ?n ?g ?iu WHERE{VALUES ?n{%s} ?i wdt:P3151 ?n; wdt:P846 ?g. ?art schema:about ?i; schema:isPartOf <https://es.wikipedia.org/>.'
+             'OPTIONAL{?i wdt:P141 ?iu}}') % " ".join('"%s"' % i for i in lote)
+        j = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), tries=5, timeout=90)
+        for r in ((j or {}).get("results") or {}).get("bindings", []):
+            i, k = int(r["n"]["value"]), r["g"]["value"]
+            if not k.isdigit() or k in navk or k in lista or i not in C0: continue
+            o = C0[i]; lista[k] = o; cc = cache.setdefault(k, {}); cc["s"] = o["s"]; cc.setdefault("fam", "")
+            if r.get("iu"): cc["iu"] = IUCN.get(r["iu"]["value"].rsplit("/", 1)[1], "")
+        time.sleep(1)
+    INFO.append("Con artículo en español: %d · %d s" % (len(lista), time.time() - t0)); print(INFO[-1], flush=True)
+    for k in lista: C[k] = cache[k]
+    det = em.completa(C, lista, cache, get, INFO)
+    out = []; T = {}
+    for k, e in lista.items():
+        d = det.get(k) or {}; cc = cache[k]
+        if not d.get("ph") or sum(len(x[1]) for x in d.get("tx") or []) < 140: continue
+        n = d.get("es") or cc["s"]
+        if n != cc["s"] and " " in n and not re.search(r"\bde(l| la)? [A-Z]", n): n = n.split(" ", 1)[0] + " " + n.split(" ", 1)[1].lower()
+        o = {"k": int(k), "g": e["g"], "tp": e["tipo"], "s": cc["s"], "n": n[:1].upper() + n[1:], "c": e["c"], "ph": d["ph"][0]["t"], "w": 1}
+        if e["es"]: o["es"] = 1
+        if d.get("eu"): o["eu"] = d["eu"][:1].upper() + d["eu"][1:]
+        if d.get("cl"): o["cl"] = d["cl"]
+        if d.get("au"): o["au"] = 1
+        if cc.get("iu"): o["iu"] = cc["iu"]
+        out.append(o); T.setdefault(int(k) % 1000, {})[k] = {a: d[a] for a in ("ph", "tx", "u", "au") if d.get(a)}
+    INFO.append("Fuera de Navarra: %d fichas (%d de España) · con sonido: %d · %d s" % (len(out), sum(1 for o in out if o.get("es")), sum(1 for o in out if o.get("au")), time.time() - t0))
+    from collections import Counter
+    for g, n in Counter(o["g"] for o in out).most_common(): INFO.append("  %s: %d" % (g, n))
+    open("tools/especies_mundo_info.txt", "w").write("\n".join(INFO) + "\n"); print("\n".join(INFO))
+    if len(out) < (20 if PRUEBA else 2000): print("Pocas fichas: no se guarda"); return
+    os.makedirs("docs/especies/m", exist_ok=True)
+    for i in range(1000):
+        json.dump(T.get(i, {}), open("docs/especies/m/%d.json" % i, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+    out.sort(key=lambda o: (o["g"], -o["c"]))
+    json.dump({"t": time.strftime("%Y-%m-%d"), "e": out}, open("docs/especies/mundo.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    em.guarda_ligera({k: cache[k] for k in lista}, CACHE_F)
+
+def rehidrata(cache): em.rehidrata(cache, "docs/especies/m/%d.json", 1000)
+
+if __name__ == "__main__":
+    main()
