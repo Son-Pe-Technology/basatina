@@ -266,11 +266,12 @@ def color(u, bajo_tierra=None):
     except Exception:
         return None
 
-def sonidos(k, get):
+def sonidos(k, get, rapido=False):
+    """rapido: una sola consulta corta a GBIF (con las de fuera de Navarra, las tres largas tardaban horas)."""
     V = []
-    base = "https://api.gbif.org/v1/occurrence/search?mediaType=Sound&limit=150&taxonKey=%s" % k
-    for ex, pt in (("&country=ES", 3), ("&continent=EUROPE", 1), ("", 0)):
-        j = get(base + ex, tries=4)
+    base = "https://api.gbif.org/v1/occurrence/search?mediaType=Sound&limit=%d&taxonKey=%s" % (40 if rapido else 150, k)
+    for ex, pt in ((("", 0),) if rapido else (("&country=ES", 3), ("&continent=EUROPE", 1), ("", 0))):
+        j = get(base + ex, tries=2, timeout=40) if rapido else get(base + ex, tries=4)
         for r in (j or {}).get("results", []):
             for m in r.get("media") or []:
                 u = m.get("identifier") or ""
@@ -336,6 +337,7 @@ def completa(C, lista, cache, get, INFO, tope=None):
     """tope: segundos; pasado ese tiempo no se empieza otro lote (lo que falte se hace la próxima vez)."""
     mes = time.gmtime().tm_year * 12 + time.gmtime().tm_mon
     ks = [k for k in C if (C[k].get("md") or {}).get("v") != VER or (int(k) % 6 == mes % 6 and C[k]["md"].get("mes") != mes)]
+    ks += [k for k in C if (C[k].get("md") or {}).get("aup") and k not in set(ks)]
     INFO.append("Fotos, textos y cantos: %d por mirar de %d" % (len(ks), len(C)))
     t0 = time.time()
     def paso(n): print("%5d s · %s" % (time.time() - t0, n), flush=True)
@@ -350,8 +352,15 @@ def completa(C, lista, cache, get, INFO, tope=None):
             tx = dict(zip(lote, ex.map(lambda k: texto(k, C, wd, lista[k]["tipo"], get), lote)))
         paso("wikipedia")
         cs = [k for k in lote if con_sonido(k, C, lista)]
-        with cf.ThreadPoolExecutor(3) as ex: au = dict(zip(cs, ex.map(lambda k: sonidos(k, get), cs)))
-        paso("cantos")
+        pend = set()
+        if tope:   # las de fuera: solo pájaros y ranas sin sonido en Wikimedia, y 12 minutos por lote como mucho
+            cs = [k for k in cs if lista[k]["g"] in ("Aves", "Anfibios") and not any(f in so for f in wd.get(k, {}).get("aud", []))]
+        fin = time.time() + 720
+        def canto(k):
+            if tope and time.time() > fin: pend.add(k); return []
+            return sonidos(k, get, bool(tope))
+        with cf.ThreadPoolExecutor(4) as ex: au = dict(zip(cs, ex.map(canto, cs)))
+        paso("cantos: %d buscados, %d sin mirar" % (len(cs) - len(pend), len(pend)))
         for k in lote:
             w, i = wd.get(k, {}), inn.get(k, {}); d = {"v": VER, "mes": mes}
             A = [fo[f] for f in w.get("img", []) if f in fo]; B = i.get("ph", [])
@@ -366,6 +375,7 @@ def completa(C, lista, cache, get, INFO, tope=None):
             S = (G + S) if any(x.get("t") == "Canto" for x in G) else (S + G)
             if S: d["au"] = S[:SON[lista[k]["g"]]]
             if tx.get(k): d.update(tx[k])
+            if k in pend: d["aup"] = 1     # canto pendiente: se mira la próxima vez
             tw = urllib.parse.unquote((w.get("art") or "").rsplit("/wiki/", 1)[-1]).replace("_", " ").split(" (")[0]
             if tw.lower() == C[k]["s"].lower() or re.match(r"^[A-Z][a-z]+ [a-z]+$", tw) and tw.split(" ")[0] in (C[k]["s"].split(" ")[0],) or tw.split(" ")[0] == C[k]["s"].split(" ")[0]: tw = ""
             if AMERICA.search(i.get("es") or ""): i.pop("es")
