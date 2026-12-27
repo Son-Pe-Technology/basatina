@@ -14,6 +14,7 @@ Las zonas se cuentan con 7 recuadros aproximados de Navarra (montaña atlántica
 
 Lo ejecuta GitHub Actions (.github/workflows/especies.yml) una vez al mes.
 """
+import sys; sys.path.insert(0, "tools")
 import json, re, time, unicodedata, urllib.request, urllib.parse, concurrent.futures as cf, os
 
 UA = {"User-Agent": "BasatiNA/1.0 (app gratuita sobre Navarra; +https://github.com/Son-Pe-Technology/basatina)"}
@@ -27,8 +28,8 @@ def get(url, tries=3, js=True, timeout=60):
             b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
             return json.loads(b) if js else b
         except urllib.error.HTTPError as e:
-            if e.code == 404: return None
-            time.sleep(2 * (i + 1))
+            if e.code in (400, 404): return None
+            time.sleep(min(90, int(e.headers.get("Retry-After") or 0) if str(e.headers.get("Retry-After") or "").isdigit() else 0) or (20 if e.code == 429 else 2) * (i + 1))
         except Exception:
             time.sleep(2 * (i + 1))
     return None
@@ -39,28 +40,35 @@ def norm(s):
 
 # grupo de la app: (nombre en la app, tipo, taxón GBIF, rango, cuántas especies como máximo)
 GRUPOS = [
-    ("Aves", "Fauna", "Aves", "CLASS", 230),
-    ("Mamíferos", "Fauna", "Mammalia", "CLASS", 80),
-    ("Reptiles", "Fauna", "Squamata", "", 30),
+    ("Aves", "Fauna", "Aves", "CLASS", 330),
+    ("Mamíferos", "Fauna", "Mammalia", "CLASS", 90),
+    ("Reptiles", "Fauna", "Squamata", "", 35),
     ("Reptiles", "Fauna", "Testudines", "", 6),
-    ("Anfibios", "Fauna", "Amphibia", "CLASS", 22),
-    ("Peces", "Fauna", "Cypriniformes", "", 20),
+    ("Anfibios", "Fauna", "Amphibia", "CLASS", 24),
+    ("Peces", "Fauna", "Cypriniformes", "", 25),
     ("Peces", "Fauna", "Salmoniformes", "", 6),
     ("Peces", "Fauna", "Perciformes", "", 8),
-    ("Peces", "Fauna", "Centrarchiformes", "", 4),
     ("Peces", "Fauna", "Esociformes", "", 2),
     ("Peces", "Fauna", "Siluriformes", "", 3),
     ("Peces", "Fauna", "Anguilliformes", "", 1),
-    ("Peces", "Fauna", "Cyprinodontiformes", "", 2),
-    ("Peces", "Fauna", "Gobiiformes", "", 2),
-    ("Mariposas y polillas", "Fauna", "Lepidoptera", "", 130),
-    ("Libélulas", "Fauna", "Odonata", "ORDER", 55),
-    ("Escarabajos", "Fauna", "Coleoptera", "ORDER", 50),
-    ("Plantas con flor", "Flora", "Magnoliopsida", "CLASS", 420),
-    ("Plantas con flor", "Flora", "Liliopsida", "CLASS", 130),
-    ("Coníferas", "Flora", "Pinopsida", "CLASS", 15),
-    ("Helechos", "Flora", "Polypodiopsida", "CLASS", 40),
-    ("Setas", "Setas", "Agaricomycetes", "CLASS", 130),
+    ("Mariposas y polillas", "Fauna", "Lepidoptera", "", 600),
+    ("Libélulas", "Fauna", "Odonata", "ORDER", 70),
+    ("Escarabajos", "Fauna", "Coleoptera", "ORDER", 250),
+    ("Saltamontes y grillos", "Fauna", "Orthoptera", "ORDER", 90),
+    ("Abejas, avispas y hormigas", "Fauna", "Hymenoptera", "ORDER", 130),
+    ("Chinches y cigarras", "Fauna", "Hemiptera", "ORDER", 100),
+    ("Moscas y mosquitos", "Fauna", "Diptera", "ORDER", 80),
+    ("Arañas y escorpiones", "Fauna", "Arachnida", "CLASS", 130),
+    ("Caracoles y babosas", "Fauna", "Gastropoda", "CLASS", 70),
+    ("Cangrejos", "Fauna", "Malacostraca", "CLASS", 15),
+    ("Plantas con flor", "Flora", "Magnoliopsida", "CLASS", 1500),
+    ("Plantas con flor", "Flora", "Liliopsida", "CLASS", 420),
+    ("Coníferas", "Flora", "Pinopsida", "CLASS", 20),
+    ("Helechos", "Flora", "Polypodiopsida", "CLASS", 60),
+    ("Musgos", "Flora", "Bryopsida", "CLASS", 60),
+    ("Setas", "Setas", "Agaricomycetes", "CLASS", 450),
+    ("Setas", "Setas", "Pezizomycetes", "CLASS", 40),
+    ("Líquenes", "Setas", "Lecanoromycetes", "CLASS", 60),
 ]
 # siempre sin pueblos (especies muy sensibles a las molestias o al expolio), además de las amenazadas según la UICN
 SENSIBLES = re.compile(r"^(Gypaetus|Ursus|Tetrao|Mustela lutreola|Galemys|Dendrocopos leucotos|Neophron|Aquila|Milvus milvus|Otis|Tetrax|"
@@ -96,6 +104,17 @@ def pueblos():
             M.setdefault(norm(parte), p["pt"])
         M.setdefault(norm(p["n"]), p["pt"])
     return M
+
+ZN = [z for z, _ in ZONAS]
+PRUEBA = int(os.environ.get("PRUEBA") or 0)
+
+def antiguas():
+    """Especies que ya tenía la app (para no quitar ninguna)."""
+    try:
+        t = open("web/especies.js", encoding="utf-8").read()
+        return json.loads(t[t.index('{"t"'):t.rindex("}") + 1])["e"]
+    except Exception as e:
+        INFO.append("especies.js anterior: no se pudo leer (%s)" % e); return []
 
 def revisadas():
     """Fichas escritas a mano (web/naturaleza-catalogo.js)."""
@@ -181,46 +200,73 @@ def main():
         meses, zonas = MC[k], ZC[k]
         return k, meses, zonas
 
-    out = []; hechos = 0
+    if PRUEBA:   # rama de pruebas: unas pocas de cada grupo
+        n = {}; corta = {}
+        for k, e in lista.items():
+            n[e["g"]] = n.get(e["g"], 0) + 1
+            if n[e["g"]] <= PRUEBA: corta[k] = e
+        lista = corta
     with cf.ThreadPoolExecutor(6) as ex:
         res = list(ex.map(ficha, list(lista)))
+    import especies_media as em
+    det = em.completa({k: cache[k] for k in lista if cache.get(k, {}).get("s")}, lista, cache, get, INFO)
+    out = []; fichas = {}; fuera = 0
+    viejas = {str(o["k"]) for o in antiguas()}
     for k, meses, zonas in res:
-        e = lista[k]; cc = cache[k]
+        e = lista[k]; cc = cache[k]; d = det.get(k) or {}
         if not cc.get("s"): continue
+        # las especies nuevas solo entran con foto; las que ya estaban se quedan
+        if not d.get("ph") and k not in viejas: fuera += 1; continue
         sens = cc.get("iu") in ("CR", "EN", "VU") or SENSIBLES.search(cc["s"]) or cc.get("fam") in FAM_SENSIBLES
-        n = cc["es"] or (cc["w"]["t"] if cc.get("w") and norm(cc["w"]["t"]) != norm(cc["s"]) else "") or cc["s"]
+        n = d.get("es") or cc["es"] or (cc["w"]["t"] if cc.get("w") and norm(cc["w"]["t"]) != norm(cc["s"]) else "") or cc["s"]
         if n != cc["s"] and " " in n and all(p[:1].isupper() for p in n.split() if len(p) > 3):   # «Buitre Leonado» -> «Buitre leonado»
             n = n.split(" ", 1)[0] + " " + n.split(" ", 1)[1].lower()
         o = {"k": int(k), "g": e["g"], "tp": e["tipo"], "s": cc["s"], "n": n[:1].upper() + n[1:], "f": cc.get("fam", ""), "c": e["c"],
-             "z": sorted(zonas.items(), key=lambda z: -z[1])[:5], "m": meses}
-        if cc.get("eu"): o["eu"] = cc["eu"]
+             "z": [[ZN.index(z), c] for z, c in sorted(zonas.items(), key=lambda z: -z[1])[:5]], "m": meses}
+        eu = d.get("eu") or cc.get("eu")
+        if eu: o["eu"] = eu[:1].upper() + eu[1:]
         if cc.get("iu") and cc["iu"] not in ("LC", "NE", "DD"): o["iu"] = cc["iu"]
         if sens: o["sens"] = 1
-        if cc.get("w"):
-            x = re.sub(r"\s+", " ", cc["w"]["x"]).strip()
-            if len(x) > 520: x = x[:520].rsplit(". ", 1)[0] + "."
-            o["w"] = {"x": x, "u": cc["w"]["u"]}
-        out.append(o); hechos += 1
-    # fichas revisadas a mano
+        f = {}
+        if d.get("ph"): o["ph"] = d["ph"][0]["t"]; f["ph"] = d["ph"]
+        if d.get("au"): o["au"] = 1; f["au"] = d["au"]
+        if d.get("tx"): f["tx"] = d["tx"]; f["u"] = d.get("u", "")
+        elif cc.get("w"):
+            f["tx"] = [["", re.sub(r"\s+", " ", cc["w"]["x"]).strip()]]; f["u"] = cc["w"]["u"]
+        fichas[k] = f; out.append(o)
+    INFO.append("Nuevas sin foto, que no entran: %d" % fuera)
     R = revisadas(); por_s = {norm(o["s"]): o for o in out}; extra = 0
     for r in R:
         o = por_s.get(norm(r.get("cientifico")))
-        rev = {"campos": r.get("campos", {}), "fuentes": r.get("fuentes", []), "zona": r.get("zona", "")}
-        if o: o["rev"] = rev
+        rev = {"campos": {a: b for a, b in r.get("campos", {}).items() if not str(b).startswith("Pendiente")}, "fuentes": r.get("fuentes", []), "zona": r.get("zona", "")}
+        if o: fichas[str(o["k"])]["rev"] = rev; o["r"] = 1
         else:
             out.append({"k": 0, "g": r.get("grupo", ""), "tp": r.get("tipo", "Fauna"), "s": r.get("cientifico", ""), "n": r.get("nombre", ""),
                         "f": "", "c": 0, "z": [], "m": [0] * 12, "rev": rev}); extra += 1
     out.sort(key=lambda o: (o["tp"], o["g"], o["n"].lower()))
-    INFO.append("Fichas: %d (con texto de Wikipedia: %d) · revisadas a mano: %d (%d nuevas)" % (len(out), sum(1 for o in out if o.get("w")), len(R), extra))
+    INFO.append("Fichas: %d · con foto: %d · con texto: %d (con apartados: %d) · con sonido: %d · revisadas: %d" % (
+        len(out), sum(1 for o in out if o.get("ph")), sum(1 for f in fichas.values() if f.get("tx")),
+        sum(1 for f in fichas.values() if len(f.get("tx") or []) > 1), sum(1 for o in out if o.get("au")), len(R)))
+    from collections import Counter
+    T, P, A = Counter(o["g"] for o in out), Counter(o["g"] for o in out if o.get("ph")), Counter(o["g"] for o in out if o.get("au"))
+    for g in T: INFO.append("  %s: %d fichas, %d con foto, %d con sonido" % (g, T[g], P[g], A[g]))
     json.dump(cache, open(CACHE_F, "w"), ensure_ascii=False, separators=(",", ":"))
     open("tools/especies_info.txt", "w").write("\n".join(INFO) + "\n")
+    print("\n".join(INFO))
     if len(out) < 50:
         print("Pocas fichas: no se toca web/especies.js"); return
+    # el detalle (fotos, textos, cantos) va en trozos que se piden al abrir cada ficha: docs/especies/NNN.json (número = clave de GBIF mod 500)
+    os.makedirs("docs/especies", exist_ok=True)
+    trozos = {}
+    for k, f in fichas.items(): trozos.setdefault(int(k) % 500, {})[k] = f
+    for i in range(500):
+        json.dump(trozos.get(i, {}), open("docs/especies/%d.json" % i, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     js = ("// Flora, fauna y setas de Navarra. Observaciones: GBIF.org (CC0 / CC BY). Textos: Wikipedia en español (CC BY-SA 4.0). "
-          "Amenaza: Lista Roja UICN. Generado por tools/especies.py\n")
-    js += "window.ESPECIES=" + json.dumps({"t": time.strftime("%Y-%m-%d"), "e": out}, ensure_ascii=False, separators=(",", ":")) + ";\n"
+          "Amenaza: Lista Roja UICN. Fotos: Wikimedia Commons e iNaturalist (autor y licencia en cada ficha). Generado por tools/especies.py\n")
+    js += "window.ESPECIES=(function(d){var Z=d.z;d.e.forEach(function(o){o.z=o.z.map(function(x){return typeof x[0]==='number'?[Z[x[0]],x[1]]:x;});});return d;})("
+    js += json.dumps({"t": time.strftime("%Y-%m-%d"), "z": ZN, "e": out}, ensure_ascii=False, separators=(",", ":")) + ");\n"
     open("web/especies.js", "w", encoding="utf-8").write(js)
-    print("\n".join(INFO[-3:]), "·", len(js) // 1024, "KB")
+    print(len(js) // 1024, "KB")
 
 if __name__ == "__main__":
     main()
