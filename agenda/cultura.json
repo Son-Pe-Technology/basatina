@@ -789,6 +789,20 @@
    "pq": 0
   },
   {
+   "id": "igelmaleficiodelamariposaestellalizarra20261227",
+   "t": "El maleficio de la mariposa",
+   "cat": "teatro",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Espacio cultural Los Llanos",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "Teatro joven · Obra de Federico García Lorca · Entrada libre",
+   "src": "Juventud Estella-Lizarra",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026ciclodemagiaeilusionismoinvie20261227",
    "t": "Ciclo de magia e Ilusionismo - Invierno mágico en la txantrea en euskera",
    "cat": "teatro",
@@ -1093,7 +1107,7 @@
    "lugar": "Frontón Municipal",
    "pueblo": "Ribaforada",
    "url": "https://www.ribaforada.es",
-   "desc": "Programa de Navidad",
+   "desc": "Mixto · Municipal Ribaforada, Génesis de Tudela y Alfaro · Entrada gratuita",
    "src": "Ayuntamiento de Ribaforada",
    "pq": 1
   },
@@ -1140,6 +1154,20 @@
    "pq": 0
   },
   {
+   "id": "igtallerdeestampacionygrabadoyerri20261228",
+   "t": "Taller de estampación y grabado",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "2026-12-29",
+   "h": "11:00",
+   "lugar": "Deierriko Ostatua",
+   "pueblo": "Yerri",
+   "url": "https://www.instagram.com/ayuntamiento.yerri/",
+   "desc": "Días 28 y 29, de 11:00 a 13:00 h · Con el grabador Iker Garaio · Plazas limitadas · Inscripción: 649 073 399",
+   "src": "Ayuntamiento de Yerri",
+   "pq": 0
+  },
+  {
    "id": "igtallerinfantilbolanavidenaconluzledcorella20261228",
    "t": "Taller infantil: bola navideña con luz led",
    "cat": "taller",
@@ -1166,6 +1194,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "iggamefestvideojuegosytorneosestellalizarra20261228",
+   "t": "Game Fest: videojuegos y torneos",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "2026-12-30",
+   "h": "16:00",
+   "lugar": "Casa de la Juventud María Vicuña",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "De 12 a 30 años · Días 28 y 29, de 16:00 a 21:30 h · Día 30, de 16:00 a 20:30 h · Torneos de FC 27, Rocket League y Brawl Stars",
+   "src": "Juventud Estella-Lizarra",
+   "pq": 0
   },
   {
    "id": "igtallerdemanualidadesnavidenasencascante20261228",
@@ -1248,7 +1290,7 @@
    "lugar": "Ribaforada Arena",
    "pueblo": "Ribaforada",
    "url": "https://www.ribaforada.es",
-   "desc": "Programa de Navidad",
+   "desc": "Día del Niño y la Niña · Fiesta de disfraces y merienda, 17:00 h · Espectáculo, 17:30 h · Música para bailar, 18:45 h · Gratis",
    "src": "Ayuntamiento de Ribaforada",
    "pq": 2
   },
@@ -1326,6 +1368,20 @@
    "pq": 0
   },
   {
+   "id": "igferiadenavidadenlacasadelajuventudpamplona20261228",
+   "t": "Feria de Navidad en la Casa de la Juventud",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "2026-12-30",
+   "h": "18:00",
+   "lugar": "Casa de la Juventud (calle Sangüesa, 30)",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/pamplona_ayto/",
+   "desc": "Juegos para conseguir chuches · Días 28, 29 y 30",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 1
+  },
+  {
    "id": "rt9758-20261228",
    "t": "Hansel y Gretel",
    "cat": "teatro",
@@ -1398,6 +1454,20 @@
    "pq": 1
   },
   {
+   "id": "web3elementospasesdelas1900ylas2000baranain20261228",
+   "t": "3 Elementos: pases de las 19:00 y las 20:00",
+   "cat": "teatro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/3-elementos-una-experiencia-inmersiva-360o-1900h/",
+   "desc": "Experiencia inmersiva 360º · También hay pases a las 17:00 y a las 18:00 h",
+   "src": "Auditorio Barañáin",
+   "pq": 1
+  },
+  {
    "id": "igblancanieveselmusicalcorella20261228",
    "t": "Blancanieves, el musical",
    "cat": "teatro",
@@ -1423,6 +1493,20 @@
    "url": "https://www.instagram.com/fetean/",
    "desc": "Grupo Primera Fila y Centrado · Recorrido por las primeras obras de Alfredo Sanzol",
    "src": "Fetean",
+   "pq": 0
+  },
+  {
+   "id": "ignavidadcinenavidenoenlacasadelajuventudppamplona20261228",
+   "t": "Navidad. Cine navideño en la Casa de la Juventud: Pesadilla antes de Navidad",
+   "cat": "cine",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de la Juventud (calle Sangüesa, 30)",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/pamplona_ayto/",
+   "desc": "Película de 1993",
+   "src": "Ayuntamiento de Pamplona",
    "pq": 0
   },
   {
@@ -1522,6 +1606,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 0
+  },
+  {
+   "id": "igexcursionapatinardesdelosarcos20261228",
+   "t": "Excursión a patinar desde Los Arcos",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Palacio de Hielo de Huarte",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Hora por determinar",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 1
   },
   {
    "id": "panavidad2026festivalotraslucestalleresdec20261228",
@@ -1916,6 +2014,20 @@
    "pq": 2
   },
   {
+   "id": "iglasaventurasdepaulaycarlosvillafranca20261229",
+   "t": "Las aventuras de Paula y Carlos",
+   "cat": "teatro",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de Cultura Julia Álvarez",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Teatro musical infantil · 5 €",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 2
+  },
+  {
    "id": "igmacarronescontomatepamplona20261229",
    "t": "Macarrones con tomate",
    "cat": "teatro",
@@ -1960,6 +2072,20 @@
    "pq": 2
   },
   {
+   "id": "ignavidadcinenavidenoenlacasadelajuventudepamplona20261229",
+   "t": "Navidad. Cine navideño en la Casa de la Juventud: El Grinch",
+   "cat": "cine",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de la Juventud (calle Sangüesa, 30)",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/pamplona_ayto/",
+   "desc": "Película de 2000",
+   "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026teatrofamiliarunanochebuenamu20261229",
    "t": "Teatro familiar",
    "cat": "teatro",
@@ -1974,6 +2100,20 @@
    "pq": 2
   },
   {
+   "id": "igpresentaciondellibro4decadasdeculturaenc20261229",
+   "t": "Presentación del libro «4 décadas de cultura en Corella»",
+   "cat": "charla",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio del Centro Cultural",
+   "pueblo": "Corella",
+   "url": "https://www.corella.es",
+   "desc": "De 1986 a 2026 · Se entrega un ejemplar a los asistentes · Después, aperitivo · Entrada libre hasta completar aforo",
+   "src": "Ayuntamiento de Corella",
+   "pq": 0
+  },
+  {
    "id": "paconciertoalabamagospelchoirbaluarte020261229",
    "t": "Alabama Gospel Choir",
    "cat": "concierto",
@@ -1985,6 +2125,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/concierto-alabama-gospel-choir-baluarte-0",
    "desc": "Concierto",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "iggiranavidena2026corocadadiaensupresenciacintruenigo20261229",
+   "t": "Gira navideña 2026: coro Cada Día en Su Presencia",
+   "cat": "coro",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Centro de Artes Avenida",
+   "pueblo": "Cintruénigo",
+   "url": "https://www.instagram.com/ayuntamientodecintruenigo/",
+   "desc": "Concierto de gospel · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Cintruénigo",
    "pq": 0
   },
   {
@@ -2566,6 +2720,34 @@
    "pq": 1
   },
   {
+   "id": "igpajesrealesenlosarcos20261230",
+   "t": "Pajes Reales en Los Arcos",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Entrega de la carta a los pajes",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 1
+  },
+  {
+   "id": "igpasacallesconlavillafranquesavillafranca20261230",
+   "t": "Pasacalles con La Villafranquesa",
+   "cat": "concierto",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza España",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 1
+  },
+  {
    "id": "rt9728-20261230",
    "t": "Les frikis",
    "cat": "teatro",
@@ -2621,20 +2803,6 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santaspascuas-2026-concierto-jumelage-sedimentos-de-cumbia",
    "desc": "Festival SantasPascuas 2026",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "igpresentaciondellibro4decadasdeculturaenc20261230",
-   "t": "Presentación del libro «4 décadas de cultura en Corella»",
-   "cat": "charla",
-   "f": "2026-12-30",
-   "ff": "",
-   "h": "19:30",
-   "lugar": "Auditorio del Centro Cultural",
-   "pueblo": "Corella",
-   "url": "https://www.corella.es",
-   "desc": "De 1986 a 2026",
-   "src": "Ayuntamiento de Corella",
    "pq": 0
   },
   {
@@ -2988,6 +3156,20 @@
    "pq": 0
   },
   {
+   "id": "igsansilvestreinfantildevillafranca20261231",
+   "t": "San Silvestre infantil de Villafranca",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "11:30",
+   "lugar": "Plaza Calahorra",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Inscripción a las 10:30 h",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 2
+  },
+  {
    "id": "igchiquicampanadasconcotilloncabanillas20261231",
    "t": "Chiqui campanadas con cotillón",
    "cat": "otros",
@@ -2999,6 +3181,20 @@
    "url": "https://www.instagram.com/ayto.cabanillas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
+   "pq": 1
+  },
+  {
+   "id": "igcampanadasinfantilesdelosarcos20261231",
+   "t": "Campanadas infantiles de Los Arcos",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Plaza del Coso",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Los Arcos",
    "pq": 1
   },
   {
@@ -3226,6 +3422,20 @@
    "pq": 0
   },
   {
+   "id": "igsansilvestredelosarcos20261231",
+   "t": "San Silvestre de Los Arcos",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Plaza del Coso",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Categorías chiqui, infantil y adultos",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 1
+  },
+  {
    "id": "igcafeconciertoconlaorquestaingenioablitas20261231",
    "t": "Café-concierto con la Orquesta Ingenio",
    "cat": "concierto",
@@ -3238,6 +3448,34 @@
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Ablitas",
    "pq": 0
+  },
+  {
+   "id": "igsansilvestredevillafranca20261231",
+   "t": "San Silvestre de Villafranca",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza España",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Personas adultas · Inscripción a las 17:45 h",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 0
+  },
+  {
+   "id": "igmagiaconmagoantxonlosarcos20261231",
+   "t": "Magia con Mago Antxón",
+   "cat": "teatro",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de la Villa",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Hora por determinar",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 2
   },
   {
    "id": "panavidadenlacalleactuaciondegaiterosescue20261231",
@@ -3547,6 +3785,20 @@
    "desc": "Circo familiar, sin texto · La Trapecionista y El Punto Gunea · 4 €",
    "src": "Ayuntamiento de Berriozar",
    "pq": 1
+  },
+  {
+   "id": "igfestivaldevillancicosdelosarcos20270102",
+   "t": "Festival de villancicos de Los Arcos",
+   "cat": "coro",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Iglesia de Los Arcos",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Coros de la zona, Coral Unión y Armonía, Rondalla Santa María y Agrupación Musical Los Arcos",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 0
   },
   {
    "id": "rt9741-20270102",
@@ -4113,6 +4365,20 @@
    "pq": 2
   },
   {
+   "id": "websamariagospelsingersbaranain20270103",
+   "t": "Samaria Gospel Singers",
+   "cat": "coro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/samaria-gospel-singers/",
+   "desc": "Góspel, con soul y rhythm and blues · 8 € (6 € con empadronamiento)",
+   "src": "Auditorio Barañáin",
+   "pq": 0
+  },
+  {
    "id": "igmensajerorealencabanillas20270103",
    "t": "Mensajero Real en Cabanillas",
    "cat": "otros",
@@ -4509,6 +4775,20 @@
    "pq": 2
   },
   {
+   "id": "igtallerdeflipbooksanimadoslosarcos20270104",
+   "t": "Taller de flipbooks animados",
+   "cat": "taller",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Atalaya",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 1
+  },
+  {
    "id": "pafestivalsantaspascuas2026conciertorodrig20270104",
    "t": "Concierto - Rodrigo Cuevas",
    "cat": "concierto",
@@ -4677,6 +4957,20 @@
    "pq": 1
   },
   {
+   "id": "igretoingeniotxikiestellalizarra20270104",
+   "t": "Reto Ingenio Txiki",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de la Juventud María Vicuña",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "De 12 a 30 años · Hora por determinar",
+   "src": "Juventud Estella-Lizarra",
+   "pq": 0
+  },
+  {
    "id": "igescaperoomobjetivo2030comarcadepam20270105",
    "t": "Escape room Objetivo 2030",
    "cat": "otros",
@@ -4705,6 +4999,20 @@
    "pq": 1
   },
   {
+   "id": "igreyesenlaradiolosarcos20270105",
+   "t": "Reyes en la radio",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "98.9 FM",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Para hablar con los Reyes Magos",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 2
+  },
+  {
    "id": "iggaiteroshaizaldiyconjuntodevientometalberriozar20270105",
    "t": "Gaiteros Haizaldi y conjunto de viento-metal",
    "cat": "concierto",
@@ -4730,6 +5038,20 @@
    "url": "https://www.burlada.es",
    "desc": "16:30 h, salida del séquito en Erripagaña · 17:00 h, entrega de llaves en el Puente Viejo · 18:30 h, cabalgata desde el polideportivo Hilarión Eslava · Con mal tiempo, recepción en el polideportivo a las 18:30 h",
    "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
+   "id": "igentregadecartasalospajesrealesenvillafra20270105",
+   "t": "Entrega de cartas a los Pajes Reales en Villafranca",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Plaza España",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Los pajes recorren a caballo la calle Mayor hasta la plaza Calahorra",
+   "src": "Ayuntamiento de Villafranca",
    "pq": 1
   },
   {
@@ -4859,6 +5181,20 @@
    "pq": 1
   },
   {
+   "id": "igcabalgatadereyesdevillafranca20270105",
+   "t": "Cabalgata de Reyes de Villafranca",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Plaza Calahorra",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 1
+  },
+  {
    "id": "igcabalgatadereyesdeablitas20270105",
    "t": "Cabalgata de Reyes de Ablitas",
    "cat": "otros",
@@ -4870,6 +5206,20 @@
    "url": "https://www.instagram.com/ayuntamientodeablitas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Ablitas",
+   "pq": 1
+  },
+  {
+   "id": "webcabalgatadereyesdebaranain20270105",
+   "t": "Cabalgata de Reyes de Barañáin",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Salida de la parroquia de San Pablo",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/cabalgata-recibimiento-de-ssmm-los-reyes-magos-y-sequito-27/",
+   "desc": "Recibimiento a los Reyes en el Auditorio, a las 20:30 h, con entrada-donativo de 1 € para la Asociación Navarra de Autismo",
+   "src": "Auditorio Barañáin",
    "pq": 1
   },
   {
@@ -4926,6 +5276,20 @@
    "url": "https://www.instagram.com/la_voz_de_la_ribera/",
    "desc": "Antes, a las 17:15 h, entrega del Galardón de Reyes en el Salón de Plenos",
    "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdelosarcos20270105",
+   "t": "Cabalgata de Reyes de Los Arcos",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Plaza del Coso",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Los Arcos",
    "pq": 1
   },
   {
@@ -5083,6 +5447,20 @@
    "pq": 0
   },
   {
+   "id": "igmagicfantasyvillafranca20270107",
+   "t": "Magic Fantasy",
+   "cat": "teatro",
+   "f": "2027-01-07",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Casa de Cultura Julia Álvarez",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "Espectáculo de magia · Después, a las 18:00 h, taller de magia · 5 €",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 2
+  },
+  {
    "id": "baluarteconciertodeanonuevodevienaenpamplona20270107",
    "t": "Concierto de Año Nuevo de Viena en Pamplona",
    "cat": "concierto",
@@ -5108,6 +5486,20 @@
    "url": "https://teatrogayarre.com/wolf-circa/",
    "desc": "Compañía Circa · Circo",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "igtallerdedoodlingenestellalizarra20270107",
+   "t": "Taller de doodling en Estella-Lizarra",
+   "cat": "taller",
+   "f": "2027-01-07",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de la Juventud María Vicuña",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "De 12 a 30 años · Gratis con Carné Joven · Hora por determinar",
+   "src": "Juventud Estella-Lizarra",
    "pq": 0
   },
   {
@@ -5139,6 +5531,62 @@
    "pq": 0
   },
   {
+   "id": "igmegaciudadhinchabledeandosilla20270108",
+   "t": "Mega Ciudad Hinchable de Andosilla",
+   "cat": "otros",
+   "f": "2027-01-08",
+   "ff": "2027-01-09",
+   "h": "16:00",
+   "lugar": "Polideportivo",
+   "pueblo": "Andosilla",
+   "url": "https://www.instagram.com/aytodeandosilla/",
+   "desc": "Días 8 y 9, de 16:00 a 21:00 h · Para todas las edades · 5 € al día, a la venta allí mismo desde las 16:00 h",
+   "src": "Ayuntamiento de Andosilla",
+   "pq": 1
+  },
+  {
+   "id": "igcuentacuentosmusicalenlosarcos20270108",
+   "t": "Cuentacuentos musical en Los Arcos",
+   "cat": "otros",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Biblioteca",
+   "pueblo": "Los Arcos",
+   "url": "https://www.instagram.com/ayto_losarcos/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Los Arcos",
+   "pq": 2
+  },
+  {
+   "id": "igtallerdecircoenestellalizarra20270108",
+   "t": "Taller de circo en Estella-Lizarra",
+   "cat": "taller",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de la Juventud María Vicuña",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "De 12 a 30 años · Malabares, equilibrio y aéreos · De 18:00 a 20:00 h · Gratis",
+   "src": "Juventud Estella-Lizarra",
+   "pq": 0
+  },
+  {
+   "id": "igloscantosdelbosquetudela20270108",
+   "t": "Los cantos del bosque",
+   "cat": "cine",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Ciclo de Cine de Medio Ambiente · Documental de Vincent Munier · Organiza Landazuría-Ecologistas en Acción · Entrada gratuita",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "baluartejoaquincaserzaconversacionesconmimente20270108",
    "t": "Joaquín Caserza: Conversaciones con mi mente",
    "cat": "teatro",
@@ -5150,6 +5598,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/joaquin-caserza-conversaciones-con-mi-mente-8-enero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webluarnalubre40aniversariobaranain20270108",
+   "t": "Luar Na Lubre: 40 aniversario",
+   "cat": "concierto",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/xira-lubre-40-aniversario/",
+   "desc": "Música celta gallega · 25 €",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -5193,6 +5655,20 @@
    "desc": "Día 8, hasta 10 años · Día 9, mayores · Hora por confirmar",
    "src": "Ayuntamiento de Berriozar",
    "pq": 1
+  },
+  {
+   "id": "webdejavumagiaconpeiorivassarriguren20270109",
+   "t": "Déjà Vu, magia con Peio Rivas",
+   "cat": "teatro",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Teatro Salesianos (avenida Olaz, 1)",
+   "pueblo": "Sarriguren",
+   "url": "https://peiorivas.com",
+   "desc": "Dos pases: 17:00 y 19:30 h · Últimas entradas",
+   "src": "Peio Rivas",
+   "pq": 0
   },
   {
    "id": "baluartenallar20270109",
@@ -5249,6 +5725,20 @@
    "url": "https://www.instagram.com/la_voz_de_la_ribera/",
    "desc": "Programa de Navidad",
    "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
+   "id": "ighacecalorysomosnosotreslarraga20270109",
+   "t": "Hace calor y somos nosotres",
+   "cat": "teatro",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Larraga",
+   "url": "https://www.instagram.com/ayuntamientolarraga/",
+   "desc": "Zirika Zirkus · 5 €",
+   "src": "Ayuntamiento de Larraga",
    "pq": 0
   },
   {
@@ -5324,6 +5814,34 @@
    "pq": 0
   },
   {
+   "id": "igtallerdevingtsunestellalizarra20270109",
+   "t": "Taller de Ving Tsun",
+   "cat": "taller",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "",
+   "lugar": "Casa de la Juventud María Vicuña",
+   "pueblo": "Estella-Lizarra",
+   "url": "https://www.instagram.com/juventud_gazteria_lizarra/",
+   "desc": "Arte marcial · De 12 a 30 años · Hora por determinar",
+   "src": "Juventud Estella-Lizarra",
+   "pq": 0
+  },
+  {
+   "id": "webdejavumagiaconpeiorivassarriguren20270110",
+   "t": "Déjà Vu, magia con Peio Rivas",
+   "cat": "teatro",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Teatro Salesianos (avenida Olaz, 1)",
+   "pueblo": "Sarriguren",
+   "url": "https://peiorivas.com",
+   "desc": "Pase a las 12:30 h · Últimas entradas",
+   "src": "Peio Rivas",
+   "pq": 0
+  },
+  {
    "id": "websakanakohaizetxikiakbandaalsasua20270110",
    "t": "Sakanako Haize Txikiak Banda",
    "cat": "concierto",
@@ -5380,6 +5898,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "igtributoafrozenbaranain20270110",
+   "t": "Tributo a Frozen",
+   "cat": "teatro",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/frozen-tributo-musical/",
+   "desc": "Tributo musical de Proscenium Teatro Musical · Para todos los públicos · 26 € y 22 €",
+   "src": "Auditorio Barañáin",
+   "pq": 1
   },
   {
    "id": "rt9843-20270110",
@@ -5468,6 +6000,34 @@
    "pq": 0
   },
   {
+   "id": "igtalleractivatucuerpoultimodiaparaapuntarlarraga20270111",
+   "t": "Taller Activa tu Cuerpo: último día para apuntarse",
+   "cat": "taller",
+   "f": "2027-01-11",
+   "ff": "",
+   "h": "",
+   "lugar": "Centro de Día",
+   "pueblo": "Larraga",
+   "url": "https://www.instagram.com/ayuntamientolarraga/",
+   "desc": "Ejercicio con fisioterapia para mayores de 60 años, de enero a mayo · Gratis · Inscripción hasta el 11 de enero: 621 623 590",
+   "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
+   "id": "igcursodeauxiliaresdemesadebaloncestopamplona20270112",
+   "t": "Curso de auxiliares de mesa de baloncesto",
+   "cat": "taller",
+   "f": "2027-01-12",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Residencia Fuerte del Príncipe",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/fnbaloncesto/",
+   "desc": "Día 12, de 18:00 a 21:00 h · Día 17, práctica en el Liceo Monjardín, de 17:30 a 19:30 h · Día 20, en línea, de 18:30 a 21:30 h · Con inscripción",
+   "src": "Federación Navarra de Baloncesto",
+   "pq": 0
+  },
+  {
    "id": "webeuskaraetabiokburlada20270112",
    "t": "Euskara eta biok",
    "cat": "charla",
@@ -5552,6 +6112,34 @@
    "pq": 0
   },
   {
+   "id": "igdefensapersonalfemeninaburlada20270115",
+   "t": "Defensa personal femenina",
+   "cat": "taller",
+   "f": "2027-01-15",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Polideportivo Elizgibela (sala 3)",
+   "pueblo": "Burlada",
+   "url": "https://www.instagram.com/fnlucha/",
+   "desc": "Seis jornadas, de 18:00 a 19:00 h: 15, 22 y 29 de enero, 5, 12 y 19 de febrero · Inscripción gratuita: info@fnlucha.com",
+   "src": "Federación Navarra de Lucha",
+   "pq": 0
+  },
+  {
+   "id": "iglapietatudela20270115",
+   "t": "La pietà",
+   "cat": "cine",
+   "f": "2027-01-15",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Ciclo de Cine de Medio Ambiente · Documental de Pepe Andreu y Rafa Molés · Organiza Landazuría-Ecologistas en Acción · Entrada gratuita",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "weborquestasinfonicadenavarraelespiritudelatudela20270115",
    "t": "Orquesta Sinfónica de Navarra: El espíritu de la libertad",
    "cat": "concierto",
@@ -5606,6 +6194,20 @@
    "url": "https://juventudtudela.com",
    "desc": "De 12 a 30 años (menores, con autorización) · 15 €, con autobús, entrada y patines; la comida no está incluida · Guantes obligatorios · Plazas limitadas, inscripción en juventudtudela.com · Vuelta hacia las 19:30 h",
    "src": "Juventud Tudela",
+   "pq": 0
+  },
+  {
+   "id": "igrondadecarnavalruraldelarraga20270116",
+   "t": "Ronda de Carnaval Rural de Larraga",
+   "cat": "otros",
+   "f": "2027-01-16",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Plaza de los Fueros",
+   "pueblo": "Larraga",
+   "url": "https://www.instagram.com/ayuntamientolarraga/",
+   "desc": "Sin inscripción previa",
+   "src": "Ayuntamiento de Larraga",
    "pq": 0
   },
   {
@@ -6282,6 +6884,20 @@
    "pq": 0
   },
   {
+   "id": "igbingomusicallarraga20270129",
+   "t": "Bingo musical",
+   "cat": "otros",
+   "f": "2027-01-29",
+   "ff": "",
+   "h": "12:15",
+   "lugar": "Sala de usos múltiples del Centro de Día",
+   "pueblo": "Larraga",
+   "url": "https://www.instagram.com/ayuntamientolarraga/",
+   "desc": "Agenda sénior · Sin inscripción previa",
+   "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
    "id": "webbertsoklownburlada20270129",
    "t": "Bertsoklown",
    "cat": "teatro",
@@ -6886,6 +7502,20 @@
    "pq": 0
   },
   {
+   "id": "webcocounafiestamusicalbaranain20270213",
+   "t": "Coco, una fiesta musical",
+   "cat": "teatro",
+   "f": "2027-02-13",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/coco-una-fiesta-musical/",
+   "desc": "Desde 2 años · 22 € y 20 €",
+   "src": "Auditorio Barañáin",
+   "pq": 1
+  },
+  {
    "id": "gayarre7minutos20270213",
    "t": "7 minutos",
    "cat": "teatro",
@@ -7066,6 +7696,20 @@
    "desc": "Baluarte Txiki",
    "src": "Baluarte",
    "pq": 2
+  },
+  {
+   "id": "webdavidceponocruceslosbrazosbaranain20270220",
+   "t": "David Cepo: No cruces los brazos",
+   "cat": "teatro",
+   "f": "2027-02-20",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/david-cepo-no-cruces-los-brazos/",
+   "desc": "Humor · Desde 14 años · 28 €",
+   "src": "Auditorio Barañáin",
+   "pq": 0
   },
   {
    "id": "arenarememberparadise202720270220",
@@ -7303,6 +7947,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/javi-sancho-maemia-tour-27-febrero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webimaginaelshowdehipnosisdejorgeastyarobaranain20270227",
+   "t": "Imagina, el show de hipnosis de Jorge Astyaro",
+   "cat": "teatro",
+   "f": "2027-02-27",
+   "ff": "",
+   "h": "",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/imagina-el-show-de-hipnosis-de-jorge-astyaro/",
+   "desc": "Hora por determinar",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -8090,6 +8748,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarracicloandantebaranain20270421",
+   "t": "Orquesta Sinfónica de Navarra: ciclo Andante",
+   "cat": "concierto",
+   "f": "2027-04-21",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/andante-26-27-concierto-de-la-orquesta-sinfonica-de-navarra/",
+   "desc": "Programa dedicado a Beethoven · 8 € (6 € con empadronamiento o abono de la orquesta)",
+   "src": "Auditorio Barañáin",
+   "pq": 0
+  },
+  {
    "id": "gayarreseleendramas20270423",
    "t": "Se leen dramas",
    "cat": "teatro",
@@ -8129,6 +8801,20 @@
    "url": "https://www.navarrarena.com/es/agenda",
    "desc": "Las últimas 14 noches de la gira 25 años",
    "src": "Navarra Arena",
+   "pq": 0
+  },
+  {
+   "id": "webnostalgiaconjaimereyesbaranain20270424",
+   "t": "Nostalgia, con Jaime Reyes",
+   "cat": "concierto",
+   "f": "2027-04-24",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/nostalgia/",
+   "desc": "Trompeta y banda, con canciones conocidas · 20 € (el mismo día, 24 €)",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -8297,6 +8983,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/pedro-ruiz-to-pa-na-8-mayo-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webludovicoeinaudiesencialconborjanisobaranain20270509",
+   "t": "Ludovico Einaudi esencial, con Borja Niso",
+   "cat": "concierto",
+   "f": "2027-05-09",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/ludovico-einaudi-esencial-con-borja-niso/",
+   "desc": "Piano y violonchelo · 28 €",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
@@ -8815,6 +9515,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/jorge-blass-ilusionarte-13-noviembre-2027",
    "desc": "Magia",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "weblasnochesdeortegabaranain20271120",
+   "t": "Las noches de Ortega",
+   "cat": "teatro",
+   "f": "2027-11-20",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio Barañáin",
+   "pueblo": "Barañáin",
+   "url": "https://www.auditoriobaranain.com/eu/programacion/las-noches-de-ortega/",
+   "desc": "Humor, con Juan Carlos Ortega · 23 € (el mismo día, 25 €)",
+   "src": "Auditorio Barañáin",
    "pq": 0
   },
   {
