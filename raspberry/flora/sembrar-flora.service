@@ -1,0 +1,14 @@
+# Guarda en el HP las fotos y los cantos de Flora y fauna (la lanza sembrar-flora.timer cada noche a las 2:30)
+[Unit]
+Description=BasatiNA: fotos y cantos de Flora y fauna
+After=network-online.target docker.service
+Wants=network-online.target
+RequiresMountsFor=/datos
+
+[Service]
+Type=simple
+User=basatina
+# como mucho 20 horas seguidas; 124 = «se ha acabado el tiempo», que aquí es normal: la noche siguiente sigue
+ExecStart=/usr/bin/timeout 20h /usr/bin/python3 /home/basatina/flora/sembrar_flora.py
+SuccessExitStatus=124
+Nice=10

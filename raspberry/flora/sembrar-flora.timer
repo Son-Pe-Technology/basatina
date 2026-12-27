@@ -1,0 +1,10 @@
+# Cada noche a las 2:30 (si ya está todo, solo tarda unos minutos)
+[Unit]
+Description=BasatiNA: fotos y cantos de Flora y fauna cada noche
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target
