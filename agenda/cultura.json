@@ -43,6 +43,20 @@
    "pq": 0
   },
   {
+   "id": "webmorirengroenlandiadejavierbaldatudela20261029",
+   "t": "Morir en Groenlandia, de Javier Balda",
+   "cat": "expo",
+   "f": "2026-10-29",
+   "ff": "2027-01-10",
+   "h": "",
+   "lugar": "Casa del Almirante",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/exposicion-morir-en-groenlandia-kalaallit-nunaanni-toquneq-de-javier-balda/",
+   "desc": "Exposición · Gratis",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "paexposicionanalycastrobibliotecadeyamaguc20261101",
    "t": "AnaLy Castro",
    "cat": "expo",
@@ -127,6 +141,20 @@
    "pq": 2
   },
   {
+   "id": "webfotografiasdelcalendariodeburlada2027burlada20261215",
+   "t": "Fotografías del calendario de Burlada 2027",
+   "cat": "expo",
+   "f": "2026-12-15",
+   "ff": "2027-01-11",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "II Certamen Fotográfico · De lunes a viernes, de 17:00 a 21:00 h; fines de semana y festivos, según la programación",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026viifestivaldeliteraturainfant20261220",
    "t": "VII Festival de Literatura Infantil e Ilustración Brif Braf Bruf",
    "cat": "charla",
@@ -181,6 +209,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 1
+  },
+  {
+   "id": "websymphonyexposicioninmersivatudela20261224",
+   "t": "Symphony, exposición inmersiva",
+   "cat": "expo",
+   "f": "2026-12-24",
+   "ff": "2027-01-27",
+   "h": "",
+   "lugar": "Paseo del Queiles",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/exposicion-inmersiva-symphony-de-fundacion-la-caixa/",
+   "desc": "Gratis, con reserva previa en CaixaForum · Desde 8 años, unos 45 minutos · Hasta el 10 de enero, de 10:30 a 15:00 y de 16:30 a 21:00 h (el 31 de diciembre, solo mañana; el 1 de enero, cerrada) · Del 11 al 27 de enero, laborables de 12:00 a 14:00 y de 15:30 a 21:00 h",
+   "src": "Tudela Cultura",
+   "pq": 0
   },
   {
    "id": "paconciertochuchinibanezconelultimotragono20261226",
@@ -491,6 +533,20 @@
    "pq": 2
   },
   {
+   "id": "webhechizobienvenidosahexealsasua20261227",
+   "t": "Hechizo: Bienvenidos a Hexe",
+   "cat": "cine",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Alsasua",
+   "url": "https://www.altsasu.net",
+   "desc": "Cine familiar",
+   "src": "Ayuntamiento de Alsasua",
+   "pq": 2
+  },
+  {
    "id": "igcineinfantilencabanillas20261227",
    "t": "Cine infantil en Cabanillas",
    "cat": "cine",
@@ -776,6 +832,20 @@
    "pq": 0
   },
   {
+   "id": "webfiestaintergeneracionalburlada20261228",
+   "t": "Fiesta intergeneracional",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Centro Municipal de Mayores",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Chocolatada y animación con Sergius",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026tallerinfantildiversilandia20261228",
    "t": "Taller infantil",
    "cat": "taller",
@@ -907,6 +977,20 @@
    "pq": 0
   },
   {
+   "id": "webrondadevillancicosenlacalleburlada20261228",
+   "t": "Ronda de villancicos en la calle",
+   "cat": "coro",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Calle Mayor, junto al número 36",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Coral San Juan Bautista",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
    "id": "rt9729-20261228",
    "t": "La leyenda de los gigantes",
    "cat": "otros",
@@ -920,6 +1004,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "5 €",
    "pq": 1
+  },
+  {
+   "id": "weblaincreiblediversidadfaunisticadenavarraburlada20261228",
+   "t": "La increíble diversidad faunística de Navarra",
+   "cat": "charla",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Locales San Blas (plaza Landazabal)",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Charla-documental con Ander Aramburu · 43 Semana de la Montaña · Gratis hasta completar aforo · Organiza: E.T.L. Haritz Berri",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
   },
   {
    "id": "pafestivalsantaspascuas2026conciertoenaute20261228",
@@ -1318,6 +1416,20 @@
    "pq": 0
   },
   {
+   "id": "webtmbtourdelmontblancburlada20261229",
+   "t": "TMB. Tour del Mont Blanc",
+   "cat": "charla",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Locales San Blas (plaza Landazabal)",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Charla-documental con Eugenio Ascunce y Alfonso Casimiro · 43 Semana de la Montaña · Gratis hasta completar aforo · Organiza: E.T.L. Haritz Berri",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "pafestivalsantaspascuas2026conciertorepion20261229",
    "t": "Concierto",
    "cat": "concierto",
@@ -1598,6 +1710,34 @@
    "pq": 1
   },
   {
+   "id": "webcarterosycarterasrealesburlada20261230",
+   "t": "Carteros y carteras reales",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Calles y plazas de Burlada",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "De 17:00 a 19:00 h, para entregarles la carta a los Reyes",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
+   "id": "webtxondorplazaalsasua20261230",
+   "t": "Txondor Plaza",
+   "cat": "teatro",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Centro Cultural Iortia",
+   "pueblo": "Alsasua",
+   "url": "https://www.altsasu.net",
+   "desc": "Teatro familiar · Compañía ArgiMalutak",
+   "src": "Ayuntamiento de Alsasua",
+   "pq": 2
+  },
+  {
    "id": "iggaztetxefydespedidadelanoburlada20261230",
    "t": "Gaztetxef y despedida del año",
    "cat": "taller",
@@ -1727,6 +1867,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/festival-santaspascuas-2026-concierto-jumelage-sedimentos-de-cumbia",
    "desc": "Festival SantasPascuas 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "webmakalu2025entregigantesburlada20261230",
+   "t": "Makalu 2025, entre gigantes",
+   "cat": "charla",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Locales San Blas (plaza Landazabal)",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Charla-documental con Uxue Murolas e Ignacio Barrio · 43 Semana de la Montaña · Gratis hasta completar aforo · Organiza: E.T.L. Haritz Berri",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -2024,6 +2178,20 @@
    "pq": 0
   },
   {
+   "id": "websansilvestredeburladaburlada20261231",
+   "t": "San Silvestre de Burlada",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Plaza Eugenio Torres",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "San Silvestre Txiki, 17:00 h · Adulta, 18:00 h · Inscripción en herrikrosa.eus o el mismo día, desde las 16:00 h, en la Peña Aldabea",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "igsansilvestredecabanillas20261231",
    "t": "San Silvestre de Cabanillas",
    "cat": "otros",
@@ -2248,6 +2416,34 @@
    "desc": "Función en castellano · 10 €",
    "src": "Red de Teatros de Navarra",
    "precio": "10 €",
+   "pq": 0
+  },
+  {
+   "id": "webconciertosolidariodetrasteandoalsasua20270102",
+   "t": "Concierto solidario de Trasteando",
+   "cat": "concierto",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Centro Cultural Iortia",
+   "pueblo": "Alsasua",
+   "url": "https://www.altsasu.net",
+   "desc": "",
+   "src": "Ayuntamiento de Alsasua",
+   "pq": 0
+  },
+  {
+   "id": "websarasateflamencosinfonicotudela20270102",
+   "t": "Sarasate Flamenco Sinfónico",
+   "cat": "concierto",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/sarasate-flamenco-sinfonico-orquesta-sinfonia-navarra/",
+   "desc": "Orquesta Sinfonía Navarra",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -2476,6 +2672,20 @@
    "pq": 0
   },
   {
+   "id": "webcantajuegoyoquierosertudela20270103",
+   "t": "Cantajuego: Yo quiero ser",
+   "cat": "concierto",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/cantajuego-yo-quiero-ser/",
+   "desc": "Dos pases: 12:30 y 17:00 h · De 16 a 23 €",
+   "src": "Tudela Cultura",
+   "pq": 2
+  },
+  {
    "id": "igexhibiciondehockeysobrehielo20270103",
    "t": "Exhibición de hockey sobre hielo",
    "cat": "otros",
@@ -2502,6 +2712,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "webcabaretmaramaraburlada20270103",
+   "t": "Cabaret Mara Mara",
+   "cat": "teatro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Circo para jóvenes y familias · 7 € (en taquilla, 9 €)",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
   },
   {
    "id": "igcinecitominecraftberriozar20270103",
@@ -2915,6 +3139,20 @@
    "pq": 0
   },
   {
+   "id": "webcabalgatadereyesdeburladaburlada20270105",
+   "t": "Cabalgata de Reyes de Burlada",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "De Erripagaña al centro de Burlada",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "16:30 h, salida del séquito en Erripagaña · 17:00 h, entrega de llaves en el Puente Viejo · 18:30 h, cabalgata desde el polideportivo Hilarión Eslava · Con mal tiempo, recepción en el polideportivo a las 18:30 h",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
    "id": "igcabalgatadereyesdeberriozar20270105",
    "t": "Cabalgata de Reyes de Berriozar",
    "cat": "otros",
@@ -3097,6 +3335,20 @@
    "pq": 2
   },
   {
+   "id": "webelcascanuecestudela20270109",
+   "t": "El Cascanueces",
+   "cat": "danza",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/ballet-clasico-el-cascanueces/",
+   "desc": "Ballet clásico",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "rt9794-20270109",
    "t": "La leyenda de los gigantes",
    "cat": "teatro",
@@ -3170,6 +3422,20 @@
    "pq": 0
   },
   {
+   "id": "websakanakohaizetxikiakbandaalsasua20270110",
+   "t": "Sakanako Haize Txikiak Banda",
+   "cat": "concierto",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "12:30",
+   "lugar": "Centro Cultural Iortia",
+   "pueblo": "Alsasua",
+   "url": "https://www.altsasu.net",
+   "desc": "",
+   "src": "Ayuntamiento de Alsasua",
+   "pq": 0
+  },
+  {
    "id": "baluartegoazen13kontzertuak20270110",
    "t": "Go!azen 13 Kontzertuak",
    "cat": "concierto",
@@ -3229,6 +3495,20 @@
    "pq": 2
   },
   {
+   "id": "weblamaestraburlada20270110",
+   "t": "La maestra",
+   "cat": "teatro",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Anita Maravillas y Portal 71 · Desde 6 años · 7 € (en taquilla, 9 €)",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 2
+  },
+  {
    "id": "gayarrestravinsky20270110",
    "t": "Stravinsky",
    "cat": "danza",
@@ -3255,6 +3535,34 @@
    "desc": "Función en euskera · 8 €",
    "src": "Red de Teatros de Navarra",
    "precio": "8 €",
+   "pq": 0
+  },
+  {
+   "id": "webnaturalezaluzycolordejosefinanavarrobaranain20270111",
+   "t": "Naturaleza, luz y color, de Josefina Navarro",
+   "cat": "expo",
+   "f": "2027-01-11",
+   "ff": "2027-01-22",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De lunes a viernes, de 18:30 a 20:30 h · Entrada libre",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 0
+  },
+  {
+   "id": "webeuskaraetabiokburlada20270112",
+   "t": "Euskara eta biok",
+   "cat": "charla",
+   "f": "2027-01-12",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Axular Kultur Elkartea (calle Ermita, 20)",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Presentación del cuaderno de viaje de Andrea Bella García · En euskera · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -3328,6 +3636,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarraelespiritudelatudela20270115",
+   "t": "Orquesta Sinfónica de Navarra: El espíritu de la libertad",
+   "cat": "concierto",
+   "f": "2027-01-15",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/orquesta-sinfonica-de-navarra-el-espiritu-de-la-libertad/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrelauragallegohomenajearociojurado20270115",
    "t": "Laura Gallego: Homenaje a Rocío Jurado",
    "cat": "concierto",
@@ -3372,6 +3694,20 @@
    "pq": 0
   },
   {
+   "id": "weblauragallegolaultimafolcloricatudela20270116",
+   "t": "Laura Gallego: La última folclórica",
+   "cat": "teatro",
+   "f": "2027-01-16",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/laura-gallego-la-ultima-folclorica-alquiler-teatro/",
+   "desc": "Humor",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarreveladasghiblitributo20270116",
    "t": "Veladas Ghibli Tributo",
    "cat": "concierto",
@@ -3383,6 +3719,20 @@
    "url": "https://teatrogayarre.com/veladas-ghibli-tributo/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webjdharmoburlada20270116",
+   "t": "JD Harmo",
+   "cat": "concierto",
+   "f": "2027-01-16",
+   "ff": "",
+   "h": "22:30",
+   "lugar": "Peña Euskal Herria",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Blues Udaberri · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -3489,6 +3839,20 @@
    "pq": 0
   },
   {
+   "id": "webfallodelosconcursosliterariosyrevistatratudela20270118",
+   "t": "Fallo de los concursos literarios y revista Traslapuente",
+   "cat": "charla",
+   "f": "2027-01-18",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa del Almirante",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/apertura-plicas-concursos-literarios-y-presentacion-no74-revista-traslapuente/",
+   "desc": "Apertura de plicas y presentación del número 74 de la revista",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "baluartesnatchcerdosydiamantes20270118",
    "t": "Snatch. Cerdos y diamantes",
    "cat": "cine",
@@ -3517,6 +3881,20 @@
    "pq": 0
   },
   {
+   "id": "webencuentroconpabloriverotudela20270119",
+   "t": "Encuentro con Pablo Rivero",
+   "cat": "charla",
+   "f": "2027-01-19",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/encuentro-literario-con-pablo-rivero/",
+   "desc": "Encuentro literario",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "baluarteelhombrequenuncaestuvoalli20270119",
    "t": "El hombre que nunca estuvo allí",
    "cat": "cine",
@@ -3528,6 +3906,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/el-hombre-que-nunca-estuvo-alli-cine-pamplona-negra-19-enero-2027",
    "desc": "Pamplona Negra · En versión original con subtítulos",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webencuentroconautoreslocalestudela20270120",
+   "t": "Encuentro con autores locales",
+   "cat": "charla",
+   "f": "2027-01-20",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/encuentro-literario-con-autores-locales-semana-literaria-2027/",
+   "desc": "Semana Literaria 2027",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -3556,6 +3948,34 @@
    "url": "https://www.baluarte.com/es/agenda/evento/la-jungla-de-asfalto-cine-pamplona-negra-20-enero-2027",
    "desc": "Pamplona Negra · En versión original con subtítulos",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webencuentroconkarmelociribarrentudela20270121",
+   "t": "Encuentro con Karmelo C. Iribarren",
+   "cat": "charla",
+   "f": "2027-01-21",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/encuentro-literario-con-karmelo-c-iribarren/",
+   "desc": "Encuentro literario",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
+   "id": "webencuentrocondoloresredondotudela20270122",
+   "t": "Encuentro con Dolores Redondo",
+   "cat": "charla",
+   "f": "2027-01-22",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Cine Moncayo",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/encuentro-literario-con-dolores-redondo/",
+   "desc": "Encuentro literario",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -3588,6 +4008,20 @@
    "pq": 0
   },
   {
+   "id": "webburladavivaburlada20270123",
+   "t": "Burlada Viva",
+   "cat": "otros",
+   "f": "2027-01-23",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Colegio Arenales-Regina Pacis",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Gigantes, cuento, fotos antiguas y café del mundo · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 1
+  },
+  {
    "id": "rt9832-20270123",
    "t": "Pañuelos",
    "cat": "danza",
@@ -3601,6 +4035,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "webjjvaquerotudela20270123",
+   "t": "JJ Vaquero",
+   "cat": "teatro",
+   "f": "2027-01-23",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/jj-vaquero-monologo/",
+   "desc": "Monólogo de humor",
+   "src": "Tudela Cultura",
+   "pq": 0
   },
   {
    "id": "rt9823-20270123",
@@ -3750,6 +4198,34 @@
    "pq": 0
   },
   {
+   "id": "webcineforumsordaburlada20270125",
+   "t": "Cineforum: Sorda",
+   "cat": "cine",
+   "f": "2027-01-25",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Ciclo Heroínas de cine · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
+   "id": "weblascartasdeamaiur15211522burlada20270126",
+   "t": "Las cartas de Amaiur (1521-1522)",
+   "cat": "charla",
+   "f": "2027-01-26",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Axular Kultur Elkartea (calle Ermita, 20)",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Con el historiador Aitor Pescador · En castellano · Gratis hasta completar aforo",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "baluarteluciadilammermoorensayogeneral20270127",
    "t": "Lucia di Lammermoor: ensayo general",
    "cat": "concierto",
@@ -3778,6 +4254,48 @@
    "pq": 0
   },
   {
+   "id": "webconfluenciasexposicioncolectivabaranain20270128",
+   "t": "Confluencias, exposición colectiva",
+   "cat": "expo",
+   "f": "2027-01-28",
+   "ff": "2027-02-05",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De lunes a viernes, de 18:30 a 20:30 h · Entrada libre",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 0
+  },
+  {
+   "id": "websintitulodedavidmutiloatudela20270128",
+   "t": "Sin título, de David Mutiloa",
+   "cat": "expo",
+   "f": "2027-01-28",
+   "ff": "2027-04-04",
+   "h": "",
+   "lugar": "Casa del Almirante",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/exposicion-sin-titulo-de-david-mutiloa-ganador-premio-proyecto-expositivo-para-la-casa-del-almirante-2026/",
+   "desc": "Exposición ganadora del premio de la Casa del Almirante 2026",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
+   "id": "webbertsoklownburlada20270129",
+   "t": "Bertsoklown",
+   "cat": "teatro",
+   "f": "2027-01-29",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Casa de las Mujeres",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "Bertsos y clown, en euskera",
+   "src": "Ayuntamiento de Burlada",
+   "pq": 0
+  },
+  {
    "id": "baluarteluciadilammermoor20270129",
    "t": "Lucia di Lammermoor",
    "cat": "concierto",
@@ -3789,6 +4307,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/lucia-di-lammermoor-opera-temporada-2627-fb-29-y-31-enero-2027",
    "desc": "Ópera",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "weblaorquestamondragon50aniversariotudela20270129",
+   "t": "La Orquesta Mondragón: 50 aniversario",
+   "cat": "concierto",
+   "f": "2027-01-29",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/la-orquesta-mondragon-50-aniversario/",
+   "desc": "",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -3818,6 +4350,20 @@
    "desc": "Función en castellano · 12 €",
    "src": "Red de Teatros de Navarra",
    "precio": "12 €",
+   "pq": 0
+  },
+  {
+   "id": "webxiiifestivaldetrikitixadenavarraburlada20270130",
+   "t": "XIII Festival de Trikitixa de Navarra",
+   "cat": "concierto",
+   "f": "2027-01-30",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Burlada",
+   "url": "https://www.burlada.es",
+   "desc": "12 €",
+   "src": "Ayuntamiento de Burlada",
    "pq": 0
   },
   {
@@ -3892,6 +4438,20 @@
    "url": "https://teatrogayarre.com/largo-viaje-hacia-la-noche/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webontimetudela20270130",
+   "t": "On time",
+   "cat": "danza",
+   "f": "2027-01-30",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/on-time-psicoballet/",
+   "desc": "Psicoballet",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -4010,6 +4570,76 @@
    "desc": "Función en euskera · 6 € (en taquilla, 7 €)",
    "src": "Red de Teatros de Navarra",
    "precio": "6 € (en taquilla, 7 €)",
+   "pq": 0
+  },
+  {
+   "id": "webcarnavalacordeonesyfanfarredeadultosbaranain20270201",
+   "t": "Carnaval: acordeones y fanfarre de adultos",
+   "cat": "otros",
+   "f": "2027-02-01",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Plaza del Complejo Cultural",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De 20:00 a 21:00 h, hacia la avenida Comercial · Escuela de Música Luis Morondo",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 1
+  },
+  {
+   "id": "webaurorasdesanblasbaranain20270203",
+   "t": "Auroras de San Blas",
+   "cat": "coro",
+   "f": "2027-02-03",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Salida desde Santa María",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "Auroros de Santa María",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 0
+  },
+  {
+   "id": "webcarnavalbandatxikibaranain20270203",
+   "t": "Carnaval: Banda Txiki",
+   "cat": "otros",
+   "f": "2027-02-03",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Plaza del Complejo Cultural",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De 19:00 a 20:00 h, hacia la avenida Comercial · Escuela de Música Luis Morondo",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 1
+  },
+  {
+   "id": "webcarnavaltxistularisbaranain20270204",
+   "t": "Carnaval: txistularis",
+   "cat": "otros",
+   "f": "2027-02-04",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Plaza del Complejo Cultural",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De 17:00 a 18:00 h, hacia la avenida Comercial · Escuela de Música Luis Morondo",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 1
+  },
+  {
+   "id": "webcorosdesantaaguedabaranain20270204",
+   "t": "Coros de Santa Águeda",
+   "cat": "coro",
+   "f": "2027-02-04",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Plaza del Ayuntamiento",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "Organizan los colectivos de Barañáin",
+   "src": "Ayuntamiento de Barañáin",
    "pq": 0
   },
   {
@@ -4186,6 +4816,20 @@
    "pq": 0
   },
   {
+   "id": "websensacionesdeluisfernandoramosbaranain20270210",
+   "t": "Sensaciones, de Luis Fernando Ramos",
+   "cat": "expo",
+   "f": "2027-02-10",
+   "ff": "2027-02-24",
+   "h": "",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "De lunes a viernes, de 18:30 a 20:30 h · Entrada libre",
+   "src": "Ayuntamiento de Barañáin",
+   "pq": 0
+  },
+  {
    "id": "baluarteorquestasinfonicadenavarralaesperanza20270211",
    "t": "Orquesta Sinfónica de Navarra: La esperanza",
    "cat": "concierto",
@@ -4239,6 +4883,20 @@
    "url": "https://teatrogayarre.com/7-minutos/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webholaraffaellatudela20270213",
+   "t": "Hola Raffaella",
+   "cat": "concierto",
+   "f": "2027-02-13",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/hola-raffaella-tributo-a-raffaella-carra/",
+   "desc": "Tributo a Raffaella Carrà",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -4396,6 +5054,20 @@
    "pq": 0
   },
   {
+   "id": "webamalurinfinitatudela20270220",
+   "t": "Amalur infinita",
+   "cat": "danza",
+   "f": "2027-02-20",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/amalur-infinita/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "baluarteizaroarkitektura20270220",
    "t": "Izaro: Arkitektura",
    "cat": "concierto",
@@ -4422,6 +5094,20 @@
    "desc": "Boleros y música de Hispanoamérica",
    "src": "Teatro Gayarre",
    "pq": 0
+  },
+  {
+   "id": "websoysalvajetudela20270221",
+   "t": "Soy Salvaje",
+   "cat": "teatro",
+   "f": "2027-02-21",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/soy-salvaje-teatro-familiar/",
+   "desc": "Teatro familiar",
+   "src": "Tudela Cultura",
+   "pq": 2
   },
   {
    "id": "baluartelabelladurmiente20270221",
@@ -4494,6 +5180,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarrafuertesyaudacetudela20270226",
+   "t": "Orquesta Sinfónica de Navarra: Fuertes y audaces",
+   "cat": "concierto",
+   "f": "2027-02-26",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/orquesta-sinfonica-de-navarra-fuertes-y-audaces/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarredavidsuarezhumorblancoporultimavez20270226",
    "t": "David Suárez: Humor blanco por última vez",
    "cat": "teatro",
@@ -4533,6 +5233,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/ninos-cantores-de-viena-temporada-2627-fb-9-enero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webescaperoomtudela20270227",
+   "t": "Escape Room",
+   "cat": "teatro",
+   "f": "2027-02-27",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/escape-room/",
+   "desc": "Obra de teatro",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -4634,6 +5348,20 @@
    "pq": 0
   },
   {
+   "id": "webjazzcamarayacciontudela20270306",
+   "t": "Jazz, cámara y acción",
+   "cat": "concierto",
+   "f": "2027-03-06",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/ribera-jazz-center/",
+   "desc": "Ribera Jazz Center Big Band",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrelapamplonesametamorfosis20270307",
    "t": "La Pamplonesa: Metamorfosis",
    "cat": "concierto",
@@ -4648,6 +5376,20 @@
    "pq": 0
   },
   {
+   "id": "webcortaelcablerojotudela20270307",
+   "t": "Corta el cable rojo",
+   "cat": "teatro",
+   "f": "2027-03-07",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/comedia-de-improvisacion-corta-el-cable-rojo-alquiler-teatro/",
+   "desc": "Comedia de improvisación",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrethebookofmormon20270311",
    "t": "The Book of Mormon",
    "cat": "teatro",
@@ -4659,6 +5401,20 @@
    "url": "https://teatrogayarre.com/the-book-of-mormon-el-musical/",
    "desc": "Musical",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webultimodiacarteldelfestivaldetiteresbaranain20270311",
+   "t": "Último día: cartel del Festival de Títeres",
+   "cat": "otros",
+   "f": "2027-03-11",
+   "ff": "",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "Fin del plazo del concurso de carteles · Bases en baranain.es",
+   "src": "Ayuntamiento de Barañáin",
    "pq": 0
   },
   {
@@ -4732,6 +5488,20 @@
    "pq": 0
   },
   {
+   "id": "webmagnificatbellezaeternatudela20270313",
+   "t": "Magníficat: Belleza Eterna",
+   "cat": "coro",
+   "f": "2027-03-13",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/magnificat-belleza-eterna-federacion-de-coros-de-navarra/",
+   "desc": "Federación de Coros de Navarra",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrethebookofmormon20270314",
    "t": "The Book of Mormon",
    "cat": "teatro",
@@ -4744,6 +5514,20 @@
    "desc": "Musical · Dos pases: 16:30 y 20:30 h",
    "src": "Teatro Gayarre",
    "pq": 0
+  },
+  {
+   "id": "webrockenfamiliadescubriendoaextremodurotudela20270314",
+   "t": "Rock en familia: Descubriendo a Extremoduro",
+   "cat": "concierto",
+   "f": "2027-03-14",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/rock-en-familia-descubriendo-a-extremoduro/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 2
   },
   {
    "id": "baluartepasionsegunsanjuan20270314",
@@ -4872,6 +5656,20 @@
    "pq": 0
   },
   {
+   "id": "webmuseumxltudela20270403",
+   "t": "Museum XL",
+   "cat": "teatro",
+   "f": "2027-04-03",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/museum-xl/",
+   "desc": "Teatro familiar",
+   "src": "Tudela Cultura",
+   "pq": 2
+  },
+  {
    "id": "gayarresisifos20270403",
    "t": "Sísifos",
    "cat": "teatro",
@@ -4911,6 +5709,20 @@
    "url": "https://teatrogayarre.com/charla-los-oficios-a-escena-por-patxi-larrea/",
    "desc": "Charla de Patxi Larrea",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webultimodiacarteldelasfiestasdebaranainbaranain20270408",
+   "t": "Último día: cartel de las Fiestas de Barañáin",
+   "cat": "otros",
+   "f": "2027-04-08",
+   "ff": "",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Barañáin",
+   "url": "https://www.baranain.es",
+   "desc": "Fin del plazo del concurso de carteles · Bases en baranain.es",
+   "src": "Ayuntamiento de Barañáin",
    "pq": 0
   },
   {
@@ -4970,6 +5782,20 @@
    "pq": 0
   },
   {
+   "id": "webqueenrevolutiontudela20270410",
+   "t": "Queen Revolution",
+   "cat": "concierto",
+   "f": "2027-04-10",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/queen-revolution/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrelapamplonesaraicessonoras20270411",
    "t": "La Pamplonesa: Raíces sonoras",
    "cat": "concierto",
@@ -4995,6 +5821,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/accademia-del-piacere-ballet-flamenco-andalucia-temporada-2627-fb-11-abril-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webfronterastudela20270411",
+   "t": "Fronteras",
+   "cat": "teatro",
+   "f": "2027-04-11",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/fronteras/",
+   "desc": "",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -5054,6 +5894,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarraenelairetudela20270416",
+   "t": "Orquesta Sinfónica de Navarra: En el aire",
+   "cat": "concierto",
+   "f": "2027-04-16",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/orquesta-sinfonica-de-navarra-en-el-aire/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "baluartelossecretosnadaescomoantes20270416",
    "t": "Los Secretos: Nada es como antes",
    "cat": "concierto",
@@ -5110,6 +5964,20 @@
    "pq": 0
   },
   {
+   "id": "webthebeatlesshowtudela20270417",
+   "t": "The Beatles Show",
+   "cat": "concierto",
+   "f": "2027-04-17",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/the-beatles-show/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "arenakingdomofrock202720270417",
    "t": "Kingdom of Rock 2027",
    "cat": "concierto",
@@ -5135,6 +6003,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/film-symphony-orchestra-gira-odisea-baluarte-18abril-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "webabducidosmisiontierratudela20270418",
+   "t": "Abducidos. Misión Tierra",
+   "cat": "teatro",
+   "f": "2027-04-18",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/abducidos-mision-tierra/",
+   "desc": "",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -5233,6 +6115,20 @@
    "url": "https://teatrogayarre.com/la-pamplonesa-guerra-y-paz/",
    "desc": "",
    "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "webdiainternacionaldeladanzatudela20270429",
+   "t": "Día Internacional de la Danza",
+   "cat": "danza",
+   "f": "2027-04-29",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/dia-internacional-de-la-danza-2027/",
+   "desc": "",
+   "src": "Tudela Cultura",
    "pq": 0
   },
   {
@@ -5404,6 +6300,20 @@
    "pq": 0
   },
   {
+   "id": "weborquestasinfonicadenavarrafuentesdevidatudela20270514",
+   "t": "Orquesta Sinfónica de Navarra: Fuentes de vida",
+   "cat": "concierto",
+   "f": "2027-05-14",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/orquesta-sinfonica-de-navarra-fuentes-de-vida/",
+   "desc": "",
+   "src": "Tudela Cultura",
+   "pq": 0
+  },
+  {
    "id": "gayarrearielrotvalsdelosrecuerdos20270514",
    "t": "Ariel Rot: Vals de los recuerdos",
    "cat": "concierto",
@@ -5444,6 +6354,20 @@
    "desc": "Joglars",
    "src": "Teatro Gayarre",
    "pq": 0
+  },
+  {
+   "id": "webparpadeotudela20270516",
+   "t": "Parpadeo",
+   "cat": "teatro",
+   "f": "2027-05-16",
+   "ff": "",
+   "h": "11:00",
+   "lugar": "Teatro Gaztambide",
+   "pueblo": "Tudela",
+   "url": "https://tudelacultura.com/eventos/parpadeos/",
+   "desc": "Primera infancia · Dos pases: 11:00 y 12:30 h",
+   "src": "Tudela Cultura",
+   "pq": 2
   },
   {
    "id": "gayarrelapamplonesarecuerdosanimados20270516",
