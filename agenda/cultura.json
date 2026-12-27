@@ -1604,6 +1604,20 @@
    "pq": 1
   },
   {
+   "id": "gayarrejovenorquestadepamplonatangoyrebelion20261230",
+   "t": "Joven Orquesta de Pamplona: Tango y Rebelión",
+   "cat": "concierto",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/tango-y-rebelion-joven-orquesta-de-pamplona/",
+   "desc": "12 €",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "pafestivalsantaspascuas2026conciertojumela20261230",
    "t": "Concierto",
    "cat": "concierto",
@@ -2677,6 +2691,20 @@
    "pq": 2
   },
   {
+   "id": "gayarregranconciertodeanonuevo20270106",
+   "t": "Gran Concierto de Año Nuevo",
+   "cat": "concierto",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/gran-concierto-de-ano-nuevo/",
+   "desc": "Sinfonía Navarra, con los solistas Jose Luis Sola y Selma Sola",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteconciertodeanonuevodevienaenpamplona20270107",
    "t": "Concierto de Año Nuevo de Viena en Pamplona",
    "cat": "concierto",
@@ -2688,6 +2716,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/concierto-anio-nuevo-de-viena-philharmonic-ensemble-7-enero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrewolf20270107",
+   "t": "Wolf",
+   "cat": "teatro",
+   "f": "2027-01-07",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/wolf-circa/",
+   "desc": "Compañía Circa · Circo",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -2716,6 +2758,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/joaquin-caserza-conversaciones-con-mi-mente-8-enero-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrequeenrevolution20270108",
+   "t": "Queen Revolution",
+   "cat": "concierto",
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "20:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/queen-revolution/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -2792,6 +2848,20 @@
    "pq": 0
   },
   {
+   "id": "gayarreladesconquista20270109",
+   "t": "La Desconquista",
+   "cat": "teatro",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-desconquista/",
+   "desc": "Ron Lalá",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartegoazen13kontzertuak20270110",
    "t": "Go!azen 13 Kontzertuak",
    "cat": "concierto",
@@ -2851,6 +2921,20 @@
    "pq": 2
   },
   {
+   "id": "gayarrestravinsky20270110",
+   "t": "Stravinsky",
+   "cat": "danza",
+   "f": "2027-01-10",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/stravinsky-lamov-cia-de-danza/",
+   "desc": "LaMov, compañía de danza",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "rt9849-20270110",
    "t": "Trajea / el traje",
    "cat": "teatro",
@@ -2894,6 +2978,20 @@
    "pq": 0
   },
   {
+   "id": "gayarresonandoconlorca20270114",
+   "t": "Soñando con Lorca",
+   "cat": "teatro",
+   "f": "2027-01-14",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/sonando-con-lorca-lectura-dinamica-y-dramatizada/",
+   "desc": "Lectura dinámica y dramatizada",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteorquestasinfonicadenavarraelespiritudela20270114",
    "t": "Orquesta Sinfónica de Navarra: El espíritu de la libertad",
    "cat": "concierto",
@@ -2919,6 +3017,20 @@
    "url": "https://www.navarrarena.com/es/agenda",
    "desc": "Circo · Consulta los horarios de cada día",
    "src": "Navarra Arena",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelauragallegohomenajearociojurado20270115",
+   "t": "Laura Gallego: Homenaje a Rocío Jurado",
+   "cat": "concierto",
+   "f": "2027-01-15",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/laura-gallego-homenaje-a-rocio-jurado/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -2949,6 +3061,20 @@
    "desc": "Función en castellano · 12 €",
    "src": "Red de Teatros de Navarra",
    "precio": "12 €",
+   "pq": 0
+  },
+  {
+   "id": "gayarreveladasghiblitributo20270116",
+   "t": "Veladas Ghibli Tributo",
+   "cat": "concierto",
+   "f": "2027-01-16",
+   "ff": "",
+   "h": "20:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/veladas-ghibli-tributo/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -2993,6 +3119,20 @@
    "desc": "Función en sin texto · 4 €",
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
+   "pq": 0
+  },
+  {
+   "id": "gayarre53domingos20270117",
+   "t": "53 domingos",
+   "cat": "teatro",
+   "f": "2027-01-17",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/53-domingos/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3083,6 +3223,20 @@
    "pq": 0
   },
   {
+   "id": "gayarretianwayangynicholasrimmer20270120",
+   "t": "Tianwa Yang y Nicholas Rimmer",
+   "cat": "concierto",
+   "f": "2027-01-20",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ciclo-grandes-interpretes-tianwa-yang-violin-nicholas-rimmer-piano/",
+   "desc": "Violín y piano · Ciclo Grandes Intérpretes",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartelajungladeasfalto20270120",
    "t": "La jungla de asfalto",
    "cat": "cine",
@@ -3094,6 +3248,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/la-jungla-de-asfalto-cine-pamplona-negra-20-enero-2027",
    "desc": "Pamplona Negra · En versión original con subtítulos",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarreenunbosqueoscuroyprofundo20270122",
+   "t": "En un bosque oscuro y profundo",
+   "cat": "teatro",
+   "f": "2027-01-22",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/en-un-bosque-oscuro-y-profundo/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3186,6 +3354,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrelapamplonesaunconciertodeleyenda20270124",
+   "t": "La Pamplonesa: Un concierto de leyenda",
+   "cat": "concierto",
+   "f": "2027-01-24",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-un-concierto-de-leyenda/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "rt9856-20270124",
    "t": "Denboraren lapurrak",
    "cat": "teatro",
@@ -3260,6 +3442,20 @@
    "pq": 0
   },
   {
+   "id": "gayarreots20270128",
+   "t": "OTS",
+   "cat": "danza",
+   "f": "2027-01-28",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ots-haatik-dantza/",
+   "desc": "Haatik Dantza",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteluciadilammermoor20270129",
    "t": "Lucia di Lammermoor",
    "cat": "concierto",
@@ -3271,6 +3467,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/lucia-di-lammermoor-opera-temporada-2627-fb-29-y-31-enero-2027",
    "desc": "Ópera",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapartenaire20270129",
+   "t": "La partenaire",
+   "cat": "teatro",
+   "f": "2027-01-29",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-partenaire/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3349,6 +3559,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrelargoviajehacialanoche20270130",
+   "t": "Largo viaje hacia la noche",
+   "cat": "teatro",
+   "f": "2027-01-30",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/largo-viaje-hacia-la-noche/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "rt9834-20270131",
    "t": "La brubuja disléxica",
    "cat": "teatro",
@@ -3362,6 +3586,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "gayarredanielfezestamoscucudelacabeza20270131",
+   "t": "Daniel Fez: Estamos cucú de la cabeza",
+   "cat": "teatro",
+   "f": "2027-01-31",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/daniel-fez-estamos-cucu-de-la-cabeza/",
+   "desc": "Humor",
+   "src": "Teatro Gayarre",
+   "pq": 0
   },
   {
    "id": "rt9791-20270131",
@@ -3481,6 +3719,20 @@
    "pq": 0
   },
   {
+   "id": "gayarreictusanatomiadelaultimalecciondecastelao20270205",
+   "t": "Ictus. Anatomía de la última lección de Castelao",
+   "cat": "teatro",
+   "f": "2027-02-05",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ictus-anatomia-de-la-ultima-leccion-de-castelao/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "rt9836-20270205",
    "t": "Iruña 2.0",
    "cat": "teatro",
@@ -3541,6 +3793,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrejjvaquero20270206",
+   "t": "JJ Vaquero",
+   "cat": "teatro",
+   "f": "2027-02-06",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/monologo-con-jj-vaquero/",
+   "desc": "Monólogo · Presentado por Charlie Díaz",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteyujawangpiano20270207",
    "t": "Yuja Wang, piano",
    "cat": "concierto",
@@ -3552,6 +3818,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/yuja-wang-piano-temporada-2627-fb-11-abril-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelibres20270207",
+   "t": "Libres!!!",
+   "cat": "teatro",
+   "f": "2027-02-07",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/libres/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3567,6 +3847,20 @@
    "desc": "Función en castellano · 7 €",
    "src": "Red de Teatros de Navarra",
    "precio": "7 €",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelibres20270208",
+   "t": "Libres!!!",
+   "cat": "teatro",
+   "f": "2027-02-08",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/libres/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3598,6 +3892,34 @@
    "pq": 0
   },
   {
+   "id": "gayarrelapamplonesaeltiemposuspendido20270212",
+   "t": "La Pamplonesa: El tiempo suspendido",
+   "cat": "concierto",
+   "f": "2027-02-12",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-el-tiempo-suspendido/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarre7minutos20270213",
+   "t": "7 minutos",
+   "cat": "teatro",
+   "f": "2027-02-13",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/7-minutos/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartelostenampasenlavozdemexico20270213",
    "t": "Los Tenampas: En la voz de México",
    "cat": "concierto",
@@ -3626,6 +3948,20 @@
    "pq": 0
   },
   {
+   "id": "gayarre7minutos20270214",
+   "t": "7 minutos",
+   "cat": "teatro",
+   "f": "2027-02-14",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/7-minutos/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartejanuslester20270214",
    "t": "Janus Lester",
    "cat": "concierto",
@@ -3637,6 +3973,48 @@
    "url": "https://www.baluarte.com/es/agenda/evento/janus-lester-popera-en-directo-14-febrero-2027",
    "desc": "Popera en directo",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarreelcorsario20270216",
+   "t": "El Corsario",
+   "cat": "danza",
+   "f": "2027-02-16",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/el-corsario-ballet-de-kiev/",
+   "desc": "Ballet de Kiev",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarremaruxakmetamorfosia20270218",
+   "t": "Maruxak: Metamorfosia",
+   "cat": "otros",
+   "f": "2027-02-18",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/maruxak-metamorfosia/",
+   "desc": "Danza y música en directo",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarregula20270219",
+   "t": "Gula",
+   "cat": "teatro",
+   "f": "2027-02-19",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/gula/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3710,6 +4088,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrepanconchile20270220",
+   "t": "Pan con Chile",
+   "cat": "concierto",
+   "f": "2027-02-20",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/pan-con-chile-boleros-y-musica-de-hispanoamerica/",
+   "desc": "Boleros y música de Hispanoamérica",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartelabelladurmiente20270221",
    "t": "La Bella Durmiente",
    "cat": "danza",
@@ -3721,6 +4113,34 @@
    "url": "https://www.baluarte.com/es/agenda/evento/la-bella-durmiente-imperial-heritage-ballet-21-febrero-2027",
    "desc": "Ballet",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarremakilhotsakgolpesdeguerra20270221",
+   "t": "MAKILhotsak (golpes de guerra)",
+   "cat": "danza",
+   "f": "2027-02-21",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/makilhotsak-golpes-de-guerra/",
+   "desc": "Hika Teatroa y Oinkari · Música, danza, canto y poesía",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarresirwillardwhiteybrodskyquartet20270222",
+   "t": "Sir Willard White y Brodsky Quartet",
+   "cat": "concierto",
+   "f": "2027-02-22",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ciclo-grandes-interpretes-sir-willard-white-brodsky-quartet/",
+   "desc": "Ciclo Grandes Intérpretes",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3752,6 +4172,34 @@
    "pq": 0
   },
   {
+   "id": "gayarredavidsuarezhumorblancoporultimavez20270226",
+   "t": "David Suárez: Humor blanco por última vez",
+   "cat": "teatro",
+   "f": "2027-02-26",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/david-suarez-humor-blanco-por-ultima-vez/",
+   "desc": "Humor",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrevadebach20270227",
+   "t": "Va de Bach",
+   "cat": "danza",
+   "f": "2027-02-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/va-de-bach-aracaladanza/",
+   "desc": "Aracaladanza · Para todos los públicos",
+   "src": "Teatro Gayarre",
+   "pq": 1
+  },
+  {
    "id": "baluarteninoscantoresdeviena20270227",
    "t": "Niños Cantores de Viena",
    "cat": "coro",
@@ -3780,6 +4228,34 @@
    "pq": 0
   },
   {
+   "id": "gayarredulcinea20270228",
+   "t": "Dulcinea",
+   "cat": "teatro",
+   "f": "2027-02-28",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/dulcinea/",
+   "desc": "Con Paloma San Basilio",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrezurlur20270304",
+   "t": "Zur & Lur",
+   "cat": "teatro",
+   "f": "2027-03-04",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/zur-lur/",
+   "desc": "Yarleku Teatro",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteelselu20270305",
    "t": "El Selu",
    "cat": "concierto",
@@ -3791,6 +4267,34 @@
    "url": "https://www.baluarte.com/es/agenda/evento/el-selu-chirigota-5-marzo-2027",
    "desc": "Chirigota",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelaschicasdel2720270305",
+   "t": "Las chicas del 27",
+   "cat": "teatro",
+   "f": "2027-03-05",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/las-chicas-del-27/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrealbertplanoquierohablardemiperoyo20270306",
+   "t": "Albert Pla: No quiero hablar de mí, pero yo",
+   "cat": "concierto",
+   "f": "2027-03-06",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/albert-pla-no-quiero-hablar-de-mi-pero-yo/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3808,6 +4312,48 @@
    "pq": 0
   },
   {
+   "id": "gayarrelapamplonesametamorfosis20270307",
+   "t": "La Pamplonesa: Metamorfosis",
+   "cat": "concierto",
+   "f": "2027-03-07",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-metamorfosis/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrethebookofmormon20270311",
+   "t": "The Book of Mormon",
+   "cat": "teatro",
+   "f": "2027-03-11",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/the-book-of-mormon-el-musical/",
+   "desc": "Musical",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrethebookofmormon20270312",
+   "t": "The Book of Mormon",
+   "cat": "teatro",
+   "f": "2027-03-12",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/the-book-of-mormon-el-musical/",
+   "desc": "Musical · Dos pases: 17:00 y 21:00 h",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteeuskadikoorkestraamerika20270312",
    "t": "Euskadiko Orkestra: Amerika",
    "cat": "concierto",
@@ -3819,6 +4365,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/euskadiko-orkestra-t2627-concierto7-amerika-12-marzo-2027",
    "desc": "Temporada 26/27, concierto 7",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrethebookofmormon20270313",
+   "t": "The Book of Mormon",
+   "cat": "teatro",
+   "f": "2027-03-13",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/the-book-of-mormon-el-musical/",
+   "desc": "Musical · Dos pases: 17:00 y 21:00 h",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3850,6 +4410,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrethebookofmormon20270314",
+   "t": "The Book of Mormon",
+   "cat": "teatro",
+   "f": "2027-03-14",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/the-book-of-mormon-el-musical/",
+   "desc": "Musical · Dos pases: 16:30 y 20:30 h",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartepasionsegunsanjuan20270314",
    "t": "Pasión según San Juan",
    "cat": "concierto",
@@ -3875,6 +4449,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/orquesta-sinfonica-de-navarra-t2627-abono8-fuerzas-poderosas",
    "desc": "Temporada 26/27, abono 8",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapasioninfinita20270319",
+   "t": "La pasión infinita",
+   "cat": "teatro",
+   "f": "2027-03-19",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pasion-infinita/",
+   "desc": "Comedia",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3906,6 +4494,34 @@
    "pq": 2
   },
   {
+   "id": "gayarregernika20270320",
+   "t": "Gernika",
+   "cat": "danza",
+   "f": "2027-03-20",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/gernika-aukeran-dantza/",
+   "desc": "Aukeran Dantza",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapamplonesascheherezade20270321",
+   "t": "La Pamplonesa: Scheherezade",
+   "cat": "concierto",
+   "f": "2027-03-21",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-scheherezade/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartepurorelajocastillosenelaire20270321",
    "t": "Puro Relajo: Castillos en el aire",
    "cat": "concierto",
@@ -3934,6 +4550,48 @@
    "pq": 0
   },
   {
+   "id": "gayarresisifos20270403",
+   "t": "Sísifos",
+   "cat": "teatro",
+   "f": "2027-04-03",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/sisifos-cia-uparte/",
+   "desc": "Compañía UpArte · Circo",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrepanoramadesdeelpuente20270404",
+   "t": "Panorama desde el puente",
+   "cat": "teatro",
+   "f": "2027-04-04",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/panorama-desde-el-puente/",
+   "desc": "De Arthur Miller",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelosoficiosaescena20270407",
+   "t": "Los oficios a escena",
+   "cat": "charla",
+   "f": "2027-04-07",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/charla-los-oficios-a-escena-por-patxi-larrea/",
+   "desc": "Charla de Patxi Larrea",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteeuskadikoorkestraschumannybrahms20270409",
    "t": "Euskadiko Orkestra: Schumann y Brahms",
    "cat": "concierto",
@@ -3945,6 +4603,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/euskadiko-orkestra-t2627-concierto8-schumann-brahms-9-abril-2027",
    "desc": "Temporada 26/27, concierto 8",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrehekanadaesloqueparece20270409",
+   "t": "Heka (nada es lo que parece)",
+   "cat": "teatro",
+   "f": "2027-04-09",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/heka-nada-es-lo-que-parece-gandini-juggling/",
+   "desc": "Gandini Juggling · Circo",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -3962,6 +4634,34 @@
    "pq": 2
   },
   {
+   "id": "gayarreimpulse20270410",
+   "t": "Im-Pulse",
+   "cat": "concierto",
+   "f": "2027-04-10",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/im-pulse-%c2%b7-tributo-a-pink-floyd/",
+   "desc": "Tributo a Pink Floyd",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapamplonesaraicessonoras20270411",
+   "t": "La Pamplonesa: Raíces sonoras",
+   "cat": "concierto",
+   "f": "2027-04-11",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-raices-sonoras/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteaccademiadelpiacereyballetflamencodeanda20270411",
    "t": "Accademia del Piacere y Ballet Flamenco de Andalucía",
    "cat": "danza",
@@ -3976,6 +4676,34 @@
    "pq": 0
   },
   {
+   "id": "gayarrenatxodefelipeykuartetophiliperenaabandon20270411",
+   "t": "Natxo de Felipe y Kuarteto Philiperena: Abandonatuak",
+   "cat": "concierto",
+   "f": "2027-04-11",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/natxo-de-felipe-kuarteto-philiperena-abandonatuak/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrecuartetocasals20270413",
+   "t": "Cuarteto Casals",
+   "cat": "concierto",
+   "f": "2027-04-13",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ciclo-grandes-interpretes-cuarteto-casals/",
+   "desc": "Bach y Beethoven · Ciclo Grandes Intérpretes",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteorquestasinfonicadenavarraenelaire20270415",
    "t": "Orquesta Sinfónica de Navarra: En el aire",
    "cat": "concierto",
@@ -3987,6 +4715,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/orquesta-sinfonica-de-navarra-t2627-abono9-en-el-aire",
    "desc": "Temporada 26/27, abono 9",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarredondecrecenlostarays20270415",
+   "t": "Donde crecen los tarays",
+   "cat": "teatro",
+   "f": "2027-04-15",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/donde-crecen-los-tarays/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -4015,6 +4757,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/feria-tecnociencia-zientzia-azoka-17-abril-2027",
    "desc": "De 11:00 a 14:00 h",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarreunanocheenlaopera20270417",
+   "t": "Una noche en la ópera",
+   "cat": "concierto",
+   "f": "2027-04-17",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/una-noche-en-la-opera/",
+   "desc": "Gala lírica · 25 € (reducida, 20 €)",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -4060,6 +4816,20 @@
    "pq": 0
   },
   {
+   "id": "gayarreseleendramas20270423",
+   "t": "Se leen dramas",
+   "cat": "teatro",
+   "f": "2027-04-23",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/se-leen-dramas/",
+   "desc": "La Cuerda Teatro",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluarteeuskadikoorkestratragikoa20270423",
    "t": "Euskadiko Orkestra: Tragikoa",
    "cat": "concierto",
@@ -4102,6 +4872,20 @@
    "pq": 0
   },
   {
+   "id": "gayarrecrematorio20270424",
+   "t": "Crematorio",
+   "cat": "teatro",
+   "f": "2027-04-24",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/crematorio/",
+   "desc": "De Rafael Chirbes",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartepantomimafulltrajesamedida20270424",
    "t": "Pantomima Full: Trajes a medida",
    "cat": "teatro",
@@ -4113,6 +4897,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/pantomima-full-trajes-a-medida-24-abril-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapamplonesaguerraypaz20270425",
+   "t": "La Pamplonesa: Guerra y paz",
+   "cat": "concierto",
+   "f": "2027-04-25",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-guerra-y-paz/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -4130,6 +4928,34 @@
    "pq": 0
   },
   {
+   "id": "gayarrelosdiasperfectos20270430",
+   "t": "Los días perfectos",
+   "cat": "teatro",
+   "f": "2027-04-30",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/los-dias-perfectos/",
+   "desc": "Con Leonardo Sbaraglia",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarreelhiloinvisibleelmusical20270502",
+   "t": "El hilo invisible. El musical",
+   "cat": "teatro",
+   "f": "2027-05-02",
+   "ff": "",
+   "h": "16:30",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/el-hilo-invisible-el-musical/",
+   "desc": "Musical familiar, desde 3 años · Dos pases: 16:30 y 19:00 h",
+   "src": "Teatro Gayarre",
+   "pq": 2
+  },
+  {
    "id": "baluartegaladezarzuela20270507",
    "t": "Gala de Zarzuela",
    "cat": "concierto",
@@ -4144,6 +4970,34 @@
    "pq": 0
   },
   {
+   "id": "gayarrecosasquecaendelcielo20270507",
+   "t": "Cosas que caen del cielo",
+   "cat": "teatro",
+   "f": "2027-05-07",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/cosas-que-caen-del-cielo/",
+   "desc": "Teatro de objetos con música en directo",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarreripazkenmusikala20270508",
+   "t": "RIP, azken musikala",
+   "cat": "teatro",
+   "f": "2027-05-08",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/rip-azken-musikala/",
+   "desc": "Demodé Quartet · En euskera, con sobretítulos",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartepedroruiztopana20270508",
    "t": "Pedro Ruiz: To Pa Ná",
    "cat": "teatro",
@@ -4155,6 +5009,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/pedro-ruiz-to-pa-na-8-mayo-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarrecalleesperanza20270509",
+   "t": "Calle Esperanza",
+   "cat": "teatro",
+   "f": "2027-05-09",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/calle-esperanza/",
+   "desc": "Con María Galiana",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -4200,6 +5068,34 @@
    "pq": 0
   },
   {
+   "id": "gayarreyvolvervolvervolver20270513",
+   "t": "Y volver, volver, volver…",
+   "cat": "teatro",
+   "f": "2027-05-13",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/y-volver-volver-volver/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrearielrotvalsdelosrecuerdos20270514",
+   "t": "Ariel Rot: Vals de los recuerdos",
+   "cat": "concierto",
+   "f": "2027-05-14",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/ariel-rot-vals-de-los-recuerdos-50o-aniversario/",
+   "desc": "50.º aniversario",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartebrothersinband20270514",
    "t": "Brothers in Band",
    "cat": "concierto",
@@ -4214,6 +5110,34 @@
    "pq": 0
   },
   {
+   "id": "gayarreelretablodelasmaravillas20270515",
+   "t": "El retablo de las maravillas",
+   "cat": "teatro",
+   "f": "2027-05-15",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/el-retablo-de-las-maravillas-joglars/",
+   "desc": "Joglars",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
+   "id": "gayarrelapamplonesarecuerdosanimados20270516",
+   "t": "La Pamplonesa: Recuerdos animados",
+   "cat": "concierto",
+   "f": "2027-05-16",
+   "ff": "",
+   "h": "12:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/la-pamplonesa-recuerdos-animados/",
+   "desc": "",
+   "src": "Teatro Gayarre",
+   "pq": 0
+  },
+  {
    "id": "baluartejakubjozeforliskistabatmater20270516",
    "t": "Jakub Józef Orliński: Stabat Mater",
    "cat": "concierto",
@@ -4225,6 +5149,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/jakub-jozef-orlinski-stabat-mater-16-mayo-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarresalvadorsobralaflordorecomeno20270521",
+   "t": "Salvador Sobral: A flor do recomenço",
+   "cat": "concierto",
+   "f": "2027-05-21",
+   "ff": "",
+   "h": "20:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/salvador-sobral-a-flor-do-recomenco/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {
@@ -4267,6 +5205,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/dani-rovira-hay-alguien-ahi-23-mayo-2027",
    "desc": "",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "gayarremarthagrahamdancecompany20270523",
+   "t": "Martha Graham Dance Company",
+   "cat": "danza",
+   "f": "2027-05-23",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Teatro Gayarre",
+   "pueblo": "Pamplona",
+   "url": "https://teatrogayarre.com/martha-graham-dance-company-2/",
+   "desc": "",
+   "src": "Teatro Gayarre",
    "pq": 0
   },
   {

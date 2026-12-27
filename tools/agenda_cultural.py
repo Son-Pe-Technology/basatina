@@ -244,10 +244,11 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", html.unescape(s or "").lower().transla
 # si un evento de Pamplona ya sale en Cultura Navarra (mismo día y título), se queda el de Cultura Navarra
 cnk = [(e["f"], norm(e["t"])) for e in nuevos["cn"] + [x for x in nuevos["rt"] if x["pueblo"].startswith("Pamplona")]]
 pa = [e for e in nuevos["pa"] if not any(f == e["f"] and len(t) > 8 and (t in norm(e["t"]) or norm(e["t"]) in t) for f, t in cnk)]
-# 27 dic. 2026: Baluarte y Navarra Arena se meten a mano con toda su programación. Cuando el Ayuntamiento publica después el mismo
-# evento con otro título, no se repite: mismo día, mismo recinto y alguna palabra larga del título en común
-SITIOS = ("baluarte", "navarraarena")
-palabras = lambda s: {norm(w) for w in re.findall(r"\w{5,}", s or "")} - {"concierto", "pamplona", "navarra", "espectaculo", "infantil", "temporada", "orquesta"}
+# 27 dic. 2026: Baluarte, Teatro Gayarre y Navarra Arena se meten a mano con toda su programación. Cuando el Ayuntamiento publica después el mismo
+# evento con otro título, no se repite: mismo día, mismo recinto y alguna palabra del título (de 4 letras o más) en común
+SITIOS = ("baluarte", "navarraarena", "teatrogayarre")
+palabras = lambda s: {norm(w) for w in re.findall(r"\w{4,}", s or "")} - {"concierto", "pamplona", "navarra", "espectaculo", "infantil", "temporada", "orquesta",
+    "teatro", "musical", "danza", "gayarre", "pamplonesa", "para", "gran", "como", "desde", "sobre", "entre", "este", "esta"}
 def ya_a_mano(e):
     return any(m.get("f") == e["f"] and any(x in norm(m.get("lugar")) and x in norm(e["lugar"]) for x in SITIOS)
                and palabras(m.get("t")) & palabras(e["t"]) for m in manual)
