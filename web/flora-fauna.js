@@ -158,7 +158,9 @@ let L=null,P={};
 function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)return L;
   // los arbustos escritos a mano se juntan con su especie, para no salir dos veces
   const nm=s=>N(s).split(' ').slice(0,2).join(' '),por=new Map();E.forEach(o=>{if(!o.arb)por.set(nm(o.s),o);});
-  L=E.filter(o=>{if(!o.arb)return true;const q=por.get(nm(o.s));if(q){q.arb=o.arb;return false;}return true;});L._de=E;
+  L=E.filter(o=>{if(!o.arb)return true;const q=por.get(nm(o.s));if(q){q.arb=o.arb;return false;}return true;});// la misma especie con dos nombres científicos (Sylvia / Curruca melanocephala): se queda la que tiene más observaciones
+  const vis=new Map(),fin=s=>(s.split(' ')[1]||'').slice(0,6);L.slice().sort((a,b)=>b.c-a.c).forEach(o=>{if(o.n===o.s)return;const c=o.g+'|'+N(o.n)+'|'+fin(o.s);if(vis.has(c))o._rep=1;else vis.set(c,o);});L=L.filter(o=>!o._rep);
+  L._de=E;
   P={};L.forEach(o=>{if(o.k)P[o.k]=o;const c=CASA[o.s];if(c){o.ph=c[0];o.cl=c[2];o.casa=c;}});return L;}
 // las de fuera de Navarra: {t, e} de mundo.json, una vez por visita
 const CONMU=false;   // true cuando docs/especies/mundo.json ya está publicado

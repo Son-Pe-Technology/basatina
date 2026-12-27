@@ -12,7 +12,7 @@ De dónde sale cada dato:
   · Las fichas revisadas a mano de web/naturaleza-catalogo.js se añaden encima.
 Las zonas se cuentan con 7 recuadros aproximados de Navarra (montaña atlántica, Pirineo, Sakana, Cuenca, Tierra Estella, Zona Media, Ribera).
 
-Lo ejecuta GitHub Actions (.github/workflows/especies.yml) una vez al mes.
+Lo ejecuta GitHub Actions  (.github/workflows/especies.yml) una vez al mes.
 """
 import sys; sys.path.insert(0, "tools")
 import json, re, time, unicodedata, urllib.request, urllib.parse, concurrent.futures as cf, os

@@ -322,6 +322,15 @@ def guarda_ligera(cache, fich):
         L[k] = c
     json.dump(L, open(fich, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
+# ---------- primero, la foto que mejor enseña la especie: ni pollos, ni hembras (casi siempre más pardas), ni nidos ----------
+PEOR = re.compile(r"juv|immat|female|femelle|hembra|weibch|chick|_nest|_egg|huevo|jeune|jungvog|larva|caterpill|raupe|_pupa|dead|track|feather|taxiderm|stuffed|in_flight|_hand\b|first_summer", re.I)
+def ordena(md):
+    ph = md.get("ph") or []
+    if len(ph) < 2: return
+    n = sorted(ph, key=lambda f: 1 if "commons.wikimedia" in f.get("s", "") and PEOR.search(f["s"]) else 0)
+    if n[0] is not ph[0]: md.pop("cl", None)
+    md["ph"] = n
+
 # ---------- todo junto ----------
 def completa(C, lista, cache, get, INFO):
     mes = time.gmtime().tm_year * 12 + time.gmtime().tm_mon
@@ -371,5 +380,11 @@ def completa(C, lista, cache, get, INFO):
                 if c: cache[k]["md"]["cl"] = c
         paso("colores")
         print("lote %d hecho" % (num + 1), flush=True)
+    for k in C: ordena(C[k].get("md") or {})
+    sc = [k for k in C if (C[k].get("md") or {}).get("ph") and not C[k]["md"].get("cl")]
+    with cf.ThreadPoolExecutor(4) as ex:
+        for k, c in zip(sc, ex.map(lambda k: color(C[k]["md"]["ph"][0]["t"]), sc)):
+            if c: C[k]["md"]["cl"] = c
+    INFO.append("Colores calculados al final: %d" % len(sc))
     for m in MUESTRA: INFO.append("muestra de sonido: " + json.dumps(m, ensure_ascii=False)[:900])
     return {k: C[k].get("md") or {} for k in C}
