@@ -141,6 +141,20 @@
    "pq": 2
   },
   {
+   "id": "igpistadehieloderibaforada20261221",
+   "t": "Pista de hielo de Ribaforada",
+   "cat": "otros",
+   "f": "2026-12-21",
+   "ff": "2027-01-03",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Ribaforada",
+   "url": "https://www.instagram.com/ayuntamientoribaforada/",
+   "desc": "Mañanas, de 11:00 a 14:00 h: 24, 26, 27 y 31 de diciembre, 2 y 3 de enero · Tardes, de 16:00 a 20:30 h: del 21 al 23 y del 26 al 30 de diciembre, 2 y 3 de enero · Cerrada el 25 de diciembre y el 1 de enero",
+   "src": "Ayuntamiento de Ribaforada",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026espaciotxikipampantiguaestaci20261222",
    "t": "Espacio TxikiPamp",
    "cat": "otros",
@@ -449,6 +463,20 @@
    "pq": 0
   },
   {
+   "id": "igexhibiciondehockeysobrehielo20261227",
+   "t": "Exhibición de hockey sobre hielo",
+   "cat": "otros",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "15:30",
+   "lugar": "Plaza del Castillo",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/chhuarte/",
+   "desc": "De 15:30 a 16:00 h · Club de Hielo Huarte",
+   "src": "Club de Hielo Huarte",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026espectaculofamiliarmonpetitci20261227",
    "t": "Espectáculo familiar - Mon petit cirque",
    "cat": "teatro",
@@ -460,6 +488,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-espectaculo-familiar-mon-petit-cirque-teatro-gayarre",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 2
+  },
+  {
+   "id": "igcineinfantilencabanillas20261227",
+   "t": "Cine infantil en Cabanillas",
+   "cat": "cine",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Centro Polivalente",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
    "pq": 2
   },
   {
@@ -777,6 +819,20 @@
    "pq": 2
   },
   {
+   "id": "igtallerdegalletascabanillas20261228",
+   "t": "Taller de galletas",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "Club Juvenil",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
    "id": "rt9743-20261228",
    "t": "3 elementos - una experiencia mágica inmersiva",
    "cat": "teatro",
@@ -892,6 +948,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igescaperoomochoamigosunfestivalcintruenigo20261228",
+   "t": "Escape room «Ocho amigos, un festival»",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "",
+   "lugar": "Parque Europa (aparcamiento)",
+   "pueblo": "Cintruénigo",
+   "url": "https://www.instagram.com/ayuntamientodecintruenigo/",
+   "desc": "Para jóvenes · Dos salas con dos historias de un mismo caso · Gratis, con entrada: se consigue con el código QR del cartel, en el Instagram del Ayuntamiento",
+   "src": "Ayuntamiento de Cintruénigo",
+   "pq": 0
   },
   {
    "id": "panavidad2026espectaculoaudiovisualenciuda20261228",
@@ -1514,6 +1584,34 @@
    "pq": 0
   },
   {
+   "id": "igexhibiciondepatinajeartisticosobrehielo20261230",
+   "t": "Exhibición de patinaje artístico sobre hielo",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "15:30",
+   "lugar": "Plaza del Castillo",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/chhuarte/",
+   "desc": "De 15:30 a 16:00 h · Club de Hielo Huarte",
+   "src": "Club de Hielo Huarte",
+   "pq": 1
+  },
+  {
+   "id": "iggaztetxefydespedidadelanoburlada20261230",
+   "t": "Gaztetxef y despedida del año",
+   "cat": "taller",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Centro Juvenil (Gazteleku)",
+   "pueblo": "Burlada",
+   "url": "https://www.instagram.com/gaztelekuburlada/",
+   "desc": "Para jóvenes · Cocina y bienvenida a 2027 · Hay que apuntarse antes del 28 de diciembre",
+   "src": "Centro Juvenil de Burlada",
+   "pq": 0
+  },
+  {
    "id": "rt9759-20261230",
    "t": "Agur Peter Pan",
    "cat": "teatro",
@@ -1898,6 +1996,20 @@
    "pq": 0
   },
   {
+   "id": "igchiquicampanadasconcotilloncabanillas20261231",
+   "t": "Chiqui campanadas con cotillón",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "11:45",
+   "lugar": "Plaza",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 2
+  },
+  {
    "id": "igsansilvestredecintruenigo20261231",
    "t": "San Silvestre de Cintruénigo",
    "cat": "otros",
@@ -2010,6 +2122,34 @@
    "pq": 2
   },
   {
+   "id": "ignocheviejacondjjuanracabanillas20270101",
+   "t": "Nochevieja con DJ Juanra",
+   "cat": "concierto",
+   "f": "2027-01-01",
+   "ff": "",
+   "h": "02:00",
+   "lugar": "Bar de los Jubilados",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Madrugada del 31 de diciembre al 1 de enero",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igaurorosdecabanillas20270101",
+   "t": "Auroros de Cabanillas",
+   "cat": "coro",
+   "f": "2027-01-01",
+   "ff": "",
+   "h": "11:15",
+   "lugar": "",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
    "id": "igkuirescaperoomporlaigualdad20270102",
    "t": "Kuir… Escape room por la igualdad",
    "cat": "taller",
@@ -2022,6 +2162,20 @@
    "desc": "Taller infantil de igualdad, de 6 a 12 años · Plazas limitadas",
    "src": "Ayuntamiento de Murillo el Fruto",
    "pq": 2
+  },
+  {
+   "id": "igcampeonatodemusrelampagoberriozar20270102",
+   "t": "Campeonato de mus relámpago",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "Sociedad Zulo Alai",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "Organiza: Zulo Alai",
+   "src": "Ayuntamiento de Berriozar",
+   "pq": 0
   },
   {
    "id": "panavidad2026espectaculoinfantilenekantakb20270102",
@@ -2050,6 +2204,20 @@
    "desc": "Función en euskera · 4 €",
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
+   "pq": 1
+  },
+  {
+   "id": "igcabaretmaramaraberriozar20270102",
+   "t": "Cabaret Mara Mara",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "Circo familiar, sin texto · La Trapecionista y El Punto Gunea · 4 €",
+   "src": "Ayuntamiento de Berriozar",
    "pq": 1
   },
   {
@@ -2308,6 +2476,20 @@
    "pq": 0
   },
   {
+   "id": "igexhibiciondehockeysobrehielo20270103",
+   "t": "Exhibición de hockey sobre hielo",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "15:30",
+   "lugar": "Plaza del Castillo",
+   "pueblo": "Pamplona",
+   "url": "https://www.instagram.com/chhuarte/",
+   "desc": "De 15:30 a 16:00 h · Club de Hielo Huarte",
+   "src": "Club de Hielo Huarte",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026espectaculoinfantilmakusigabo20270103",
    "t": "Espectáculo infantil - MAKUSI: Gabonetako desira magikoa",
    "cat": "teatro",
@@ -2319,6 +2501,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-espectaculo-infantil-makusi-gabonetako-desira-magikoa-baluarte",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 2
+  },
+  {
+   "id": "igcinecitominecraftberriozar20270103",
+   "t": "Cinecito: Minecraft",
+   "cat": "cine",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Auditorio",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "En castellano · 1 €",
+   "src": "Ayuntamiento de Berriozar",
    "pq": 2
   },
   {
@@ -2334,6 +2530,20 @@
    "desc": "Función en euskera · 4 €",
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
+   "pq": 2
+  },
+  {
+   "id": "igmensajerorealencabanillas20270103",
+   "t": "Mensajero Real en Cabanillas",
+   "cat": "otros",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Club Juvenil",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
    "pq": 2
   },
   {
@@ -2691,6 +2901,90 @@
    "pq": 2
   },
   {
+   "id": "iggaiteroshaizaldiyconjuntodevientometalberriozar20270105",
+   "t": "Gaiteros Haizaldi y conjunto de viento-metal",
+   "cat": "concierto",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "13:00",
+   "lugar": "Calles de Berriozar",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "Música en la calle",
+   "src": "Ayuntamiento de Berriozar",
+   "pq": 0
+  },
+  {
+   "id": "igcabalgatadereyesdeberriozar20270105",
+   "t": "Cabalgata de Reyes de Berriozar",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Del parque Lantzeluze a la plaza Eguzki",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "Organiza: Cabalgata Elkartea · Con mal tiempo, en el polideportivo",
+   "src": "Ayuntamiento de Berriozar",
+   "pq": 2
+  },
+  {
+   "id": "igcabalgatadereyesdecabanillas20270105",
+   "t": "Cabalgata de Reyes de Cabanillas",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Calles del pueblo y plaza del Ayuntamiento",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 2
+  },
+  {
+   "id": "igcenadereyescabanillas20270105",
+   "t": "Cena de Reyes",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "22:00",
+   "lugar": "Frontón del polideportivo",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igdiscomovilcondjarminydjsebascrcabanillas20270105",
+   "t": "Discomóvil con DJ Armin y DJ Sebas CR",
+   "cat": "concierto",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "23:30",
+   "lugar": "Frontón del polideportivo",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
+   "id": "igaurorosdecabanillas20270106",
+   "t": "Auroros de Cabanillas",
+   "cat": "coro",
+   "f": "2027-01-06",
+   "ff": "",
+   "h": "11:15",
+   "lugar": "",
+   "pueblo": "Cabanillas",
+   "url": "https://www.instagram.com/ayto.cabanillas/",
+   "desc": "Programa de Navidad",
+   "src": "Ayuntamiento de Cabanillas",
+   "pq": 0
+  },
+  {
    "id": "gayarregranconciertodeanonuevo20270106",
    "t": "Gran Concierto de Año Nuevo",
    "cat": "concierto",
@@ -2773,6 +3067,20 @@
    "desc": "",
    "src": "Teatro Gayarre",
    "pq": 0
+  },
+  {
+   "id": "igtorneodeajedrezdeberriozar20270108",
+   "t": "Torneo de ajedrez de Berriozar",
+   "cat": "otros",
+   "f": "2027-01-08",
+   "ff": "2027-01-09",
+   "h": "",
+   "lugar": "Kulturgune",
+   "pueblo": "Berriozar",
+   "url": "https://www.instagram.com/berriozar31013/",
+   "desc": "Día 8, hasta 10 años · Día 9, mayores · Hora por confirmar",
+   "src": "Ayuntamiento de Berriozar",
+   "pq": 1
   },
   {
    "id": "baluartenallar20270109",
@@ -3381,6 +3689,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 € (en taquilla, 6 €)",
    "pq": 2
+  },
+  {
+   "id": "igipaloteadochiquidecintruenigo20270124",
+   "t": "I Paloteado Chiqui de Cintruénigo",
+   "cat": "danza",
+   "f": "2027-01-24",
+   "ff": "",
+   "h": "18:00",
+   "lugar": "Centro de Artes Avenida",
+   "pueblo": "Cintruénigo",
+   "url": "https://www.instagram.com/ayuntamientodecintruenigo/",
+   "desc": "Dos sesiones: 18:00 y 19:00 h · 1 €, a la venta en Estanco Tere y Lino y Lana; el mismo día, de 16:00 a 18:00 h, en el Centro de Artes Avenida",
+   "src": "Ayuntamiento de Cintruénigo",
+   "pq": 1
   },
   {
    "id": "rt9828-20270124",
