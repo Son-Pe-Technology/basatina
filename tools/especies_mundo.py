@@ -74,7 +74,7 @@ def main():
         time.sleep(1)
     INFO.append("Con artículo en español: %d · %d s" % (len(lista), time.time() - t0)); print(INFO[-1], flush=True)
     for k in lista: C[k] = cache[k]
-    det = em.completa(C, lista, cache, get, INFO)
+    det = em.completa(C, lista, cache, get, INFO, tope=3.5 * 3600)   # el resto, en la siguiente pasada
     out = []; T = {}
     for k, e in lista.items():
         d = det.get(k) or {}; cc = cache[k]
@@ -98,7 +98,7 @@ def main():
         json.dump(T.get(i, {}), open("docs/especies/m/%d.json" % i, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     out.sort(key=lambda o: (o["g"], -o["c"]))
     json.dump({"t": time.strftime("%Y-%m-%d"), "e": out}, open("docs/especies/mundo.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    em.guarda_ligera({k: cache[k] for k in lista}, CACHE_F)
+    em.guarda_ligera({k: cache[k] for k in lista if cache[k].get("md")}, CACHE_F)
 
 def rehidrata(cache): em.rehidrata(cache, "docs/especies/m/%d.json", 1000)
 

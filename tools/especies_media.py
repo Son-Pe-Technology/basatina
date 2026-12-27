@@ -332,13 +332,16 @@ def ordena(md):
     md["ph"] = n
 
 # ---------- todo junto ----------
-def completa(C, lista, cache, get, INFO):
+def completa(C, lista, cache, get, INFO, tope=None):
+    """tope: segundos; pasado ese tiempo no se empieza otro lote (lo que falte se hace la próxima vez)."""
     mes = time.gmtime().tm_year * 12 + time.gmtime().tm_mon
     ks = [k for k in C if (C[k].get("md") or {}).get("v") != VER or (int(k) % 6 == mes % 6 and C[k]["md"].get("mes") != mes)]
     INFO.append("Fotos, textos y cantos: %d por mirar de %d" % (len(ks), len(C)))
     t0 = time.time()
     def paso(n): print("%5d s · %s" % (time.time() - t0, n), flush=True)
-    for num, lote in enumerate(trozos(ks, 900)):
+    for num, lote in enumerate(trozos(ks, 900 if not tope else 500)):
+        if tope and time.time() - t0 > tope:
+            INFO.append("Tiempo agotado: quedan %d especies para la próxima vez" % (len(ks) - num * 500)); break
         wd = wikidata(lote, get, INFO); paso("wikidata")
         fo = commons([f for k in lote for f in wd.get(k, {}).get("img", []) if not RARO.search(f)][:], get); paso("commons fotos")
         so = commons([f for k in lote if con_sonido(k, C, lista) for f in wd.get(k, {}).get("aud", [])], get, True); paso("commons sonidos")
