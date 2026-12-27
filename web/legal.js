@@ -123,7 +123,7 @@
 <li><b>A la Cuadrilla BasatiNA:</b> a quienes probáis la app, enviáis avisos, fotos, refranes y sugerencias, y nos ayudáis a mejorarla.</li>
 <li><b>A nuestras familias</b>, por la paciencia y por probar cada versión.</li>
 <li><b>A quienes publican datos abiertos:</b> Gobierno de Navarra (Datos abiertos, IDENA), SAIH Ebro y Confederación Hidrográfica del Ebro, AEMET, IGN y CNIG, IGME, MITECO, DGT y Red Eléctrica.</li>
-<li><b>A los proyectos libres y colaborativos:</b> Open‑Meteo, OpenStreetMap y sus colaboradores (© ODbL), EMSC, GBIF, Pl@ntNet, Wikipedia, RainViewer y TomTom.</li>
+<li><b>A los proyectos libres y colaborativos:</b> Open‑Meteo, OpenStreetMap y sus colaboradores (© ODbL), EMSC, GBIF, Pl@ntNet, Wikipedia, Wikimedia Commons, iNaturalist, xeno-canto, RainViewer y TomTom.</li>
 <li><b>A las herramientas que usamos:</b> GitHub, Google Firebase, Cloudinary, Web3Forms, jsPDF y las fuentes Lato y Montserrat (licencia SIL OFL).</li>
 <li><b>A los fotógrafos y fotógrafas</b> que nos dejáis enseñar vuestras fotos de Navarra.</li>
 <li><b>Y queremos agradecer especialmente al guarda del refugio de Belagua</b> su trabajo y todas las facilidades que nos ha dado, como poder enseñar las imágenes de su cámara.</li>

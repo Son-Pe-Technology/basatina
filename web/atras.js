@@ -36,7 +36,7 @@ showTab=function(t){
 };
 
 // 1. ventanas encima de la pantalla
-const VENTANAS='#foBox,#grBox,#pinBox,#bnaAccBox,#nvLang,#nvDl,#bnaOfiModal,.nvMu';
+const VENTANAS='#ffFicha,#foBox,#grBox,#pinBox,#bnaAccBox,#nvLang,#nvDl,#bnaOfiModal,.nvMu';
 const CERRAR=/^(✕|×|✖|❌|x|cerrar|ahora no|no, gracias|cancelar|entendido|aceptar|vale|ok|volver|‹|◀)/i;
 function cierraVentana(){
   const vs=[...document.querySelectorAll(VENTANAS)].filter(vis);

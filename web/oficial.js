@@ -77,7 +77,7 @@
     farmacia:'Farmacias de Navarra · Departamento de Salud / IDENA (CC BY 4.0)',
     bus:'IDENA (Gobierno de Navarra y Mancomunidad de la Comarca de Pamplona, CC BY 4.0)',
     enp:'IDENA (Gobierno de Navarra, CC BY 4.0)',
-    biodiversidad:'observaciones: GBIF.org (CC0 / CC BY) · textos: Wikipedia (CC BY-SA 4.0) · amenaza: Lista Roja de la UICN',
+    biodiversidad:'observaciones: GBIF.org (CC0 / CC BY) · textos: Wikipedia (CC BY-SA 4.0) · fotos: Wikimedia Commons e iNaturalist · sonidos: xeno-canto, iNaturalist y Wikimedia Commons (autor y licencia en cada ficha) · amenaza: Lista Roja de la UICN',
     super:'© colaboradores de OpenStreetMap (ODbL)', peques:'parques infantiles: © OpenStreetMap (ODbL)', mascotas:'© OpenStreetMap (ODbL) · IDENA (CC BY 4.0) · Ayuntamiento de Pamplona',
     padel:'© OpenStreetMap (ODbL) · tiempo: Open‑Meteo', centros:'© OpenStreetMap (ODbL) y Gobierno de Navarra (IDENA)',
     vias3:'Open‑Meteo (modelos de AEMET, ECMWF y otros)', nieve:'AEMET (boletín de aludes y predicción de montaña) · Open‑Meteo',

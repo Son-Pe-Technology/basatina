@@ -1,0 +1,311 @@
+/* =====================================================================
+   🦋 FLORA Y FAUNA NUEVA (27 dic. 2026, Pedro)
+   Diseño aprobado por Pedro el 27 dic. 2026 (lienzo «BasatiNA · Flora y fauna nueva»):
+   - Portada con grupos en foto, lista con fotos en dos columnas y ficha a pantalla completa.
+   - Cada ficha lleva el color de su propia foto (o.cl, lo calcula el robot).
+   - Los pájaros (y ranas, grillos y algún mamífero) llevan su canto.
+   - «¿Quién canta?»: acertar el pájaro. «Mi cuaderno»: lo que has visto (localStorage ffVisto; viaja con la cuenta).
+   Datos: web/especies.js (la lista) y docs/especies/N.json (fotos, textos y cantos; N = clave de GBIF mod 500), del
+   robot tools/especies.py + tools/especies_media.py. El detalle se pide a basatina.es al abrir cada ficha.
+   Las pantallas de antes que siguen: «Temporada» (menu6.js) y «Flores para tu jardín» (mejoras.js), desde la portada.
+   Sustituye a biRender y biFicha (servicios-ui.js y los que los envuelven). Se carga después de ordenar-pantallas.js.
+   ===================================================================== */
+(function(){
+const $=id=>document.getElementById(id),sec=$('t-biodiversidad');
+if(!sec||typeof window.biRender!=='function'||typeof window.biFicha!=='function')return;
+const X=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const N=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const T=t=>typeof window.trT==='function'?window.trT(t):t;
+const url=u=>/^https:\/\/|^[\w-]+\.webp$/.test(u||'')?X(u):'';
+const autor=a=>String(a||'').replace(/^\s*(photo(graph)?( taken)? by|foto( de)?|own work|picture by)[:\s]*/i,'').replace(/[\s,;]+$/,'')||'autor en el enlace';
+// fotos de casa: van las primeras en su ficha · científico: [foto, autor, color, encuadre]
+const CASA={'Milvus milvus':['foto-fondo-biodiversidad.webp','Pedrito','#a8401a'],'Sciurus vulgaris':['foto-panel-naturaleza2.webp','Pedrito','#6b3a22'],'Bellis perennis':['foto-fondo-medic.webp','Sonia','#f2c42e'],'Fagus sylvatica':['foto-ident-pedro.webp','Pedrito','#46651c']};
+const M12=['E','F','M','A','M','J','J','A','S','O','N','D'],MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const BASES=LOCAL?['/docs/especies/']:[(/(^|\.)basatina\.es$/.test(location.hostname)?'/':'https://basatina.es/')+'especies/','https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/docs/especies/'];
+
+/* ---------- grupos de la portada: [clave, nombre, foto, encuadre, ancho completo, qué especies] ---------- */
+const ARB=/^(Quercus|Fagus|Betula|Castanea|Acer|Tilia|Fraxinus|Ulmus|Populus|Salix|Alnus|Sorbus|Ilex|Juglans|Prunus|Malus|Pyrus|Corylus|Carpinus|Celtis|Platanus|Aesculus|Robinia|Ailanthus|Olea|Ficus|Morus|Arbutus|Buxus|Crataegus|Cornus|Rosa|Viburnum|Ligustrum|Euonymus|Rhamnus|Frangula|Sambucus|Lonicera|Erica|Calluna|Daboecia|Cytisus|Ulex|Genista|Cistus|Pistacia|Phillyrea|Amelanchier|Berberis|Ribes|Daphne|Vaccinium|Tamarix|Laurus|Spartium|Cotoneaster|Jasminum|Elaeagnus)\b/;
+const esArb=o=>o.g==='Coníferas'||!!o.arb||(o.g==='Plantas con flor'&&ARB.test(o.s));
+const BICH=['Mariposas y polillas','Libélulas','Escarabajos','Saltamontes y grillos','Abejas, avispas y hormigas','Chinches y cigarras','Moscas y mosquitos','Arañas y escorpiones'];
+const G=[['aves','Aves','foto-fondo-biodiversidad.webp','50% 40%',1,o=>o.g==='Aves','con su canto'],
+ ['mam','Mamíferos','foto-panel-naturaleza2.webp','48% 61%/240% auto',0,o=>o.g==='Mamíferos'],
+ ['flor','Flores y plantas','foto-fondo-medic.webp','50% 58%',0,o=>o.g==='Plantas con flor'&&!esArb(o)],
+ ['arb','Árboles y arbustos','foto-ident-pedro.webp','50% 50%',0,esArb],
+ ['seta','Setas','foto-cab2-setas.webp','54% 50%',0,o=>o.tp==='Setas'],
+ ['bich','Mariposas, insectos y arañas','foto-fondo-ident.webp','50% 24%',1,o=>BICH.includes(o.g)],
+ ['rept','Reptiles y anfibios','',0,0,o=>o.g==='Reptiles'||o.g==='Anfibios'],
+ ['pez','Peces y cangrejos','',0,0,o=>o.g==='Peces'||o.g==='Cangrejos'],
+ ['hel','Helechos y musgos','',0,0,o=>o.g==='Helechos'||o.g==='Musgos'],
+ ['car','Caracoles','',0,0,o=>o.g==='Caracoles y babosas']];
+
+/* ---------- estilos ---------- */
+const st=document.createElement('style');st.textContent=`
+@font-face{font-family:'ffBarlow';src:url('letra-barlow-condensed.woff2') format('woff2');font-weight:700;font-display:swap}
+#t-biodiversidad.ffOn>.card,#t-biodiversidad.ffOn>#biList,#t-biodiversidad.ffOn>#flBox,#t-biodiversidad.ffOn>.note{display:none!important}
+#t-biodiversidad.ffOn.ffVieja>#biList,#t-biodiversidad.ffOn.ffFlor>#flBox{display:block!important}
+#ffRoot{position:relative;z-index:2;margin:8px 0 14px;color:#fff;background:#14221a;border-radius:26px;padding:16px 14px 20px;box-sizing:border-box}
+#ffRoot *,#ffFicha *{box-sizing:border-box}
+#ffRoot h2,#ffRoot h3,#ffFicha h1,#ffFicha h2,.ffTit{font-family:'ffBarlow','Montserrat',system-ui,sans-serif!important;font-weight:700!important;letter-spacing:0;text-transform:none;margin:0}
+#ffRoot button,#ffFicha button{font-family:inherit;-webkit-tap-highlight-color:transparent;cursor:pointer}
+.ffBus{display:flex;align-items:center;gap:10px;min-height:54px;padding:0 16px;border-radius:27px;background:#fff}
+.ffBus input{flex:1;min-width:0;border:0!important;outline:0;background:transparent!important;font-size:17px!important;color:#14221a!important;padding:12px 0!important;margin:0!important;box-shadow:none!important}
+.ffBus input::placeholder{color:#4d5a50;opacity:1}
+.ffBus:focus-within{outline:3px solid #f2b632;outline-offset:2px}
+.ffGr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+#ffRoot .ffG{position:relative;display:block;min-height:150px;padding:0;border:0;border-radius:20px;overflow:hidden;background:#2b4435 center/cover no-repeat;color:#fff;text-align:left}
+#ffRoot .ffG.ancho{grid-column:span 2;min-height:158px}
+#ffRoot .ffG:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,14,0) 35%,rgba(12,20,14,.86) 100%)}
+#ffRoot .ffG.ancho:before{background:linear-gradient(90deg,rgba(16,20,28,.82) 0%,rgba(16,20,28,.45) 42%,rgba(16,20,28,0) 72%)}
+#ffRoot .ffG>span{position:absolute;left:14px;right:12px;bottom:12px;font:700 25px/1.02 'ffBarlow','Montserrat',sans-serif}
+#ffRoot .ffG.ancho>span{right:36%;font-size:29px}
+#ffRoot .ffG small{display:block;margin-top:5px;font:600 14px/1.2 'Lato',system-ui,sans-serif;color:#fff}
+.ffCaja{border-radius:22px;padding:18px;margin-top:16px}
+.ffCaja h3{font-size:29px;line-height:1}.ffCaja p{margin:5px 0 0;font-size:16px;line-height:1.35}
+.ffAmar{background:#f2b632;color:#231a02}.ffVerde{background:#22372b;color:#fff}
+#ffRoot .ffBt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border:0;border-radius:25px;background:#231a02;color:#fff;font-size:17px;font-weight:700;margin-top:14px}
+#ffRoot .ffBt.claro{background:#fff;color:#14221a}
+#ffRoot .ffFila{display:flex;align-items:center;gap:14px;width:100%;border:0;text-align:left}
+#ffRoot .ffFila>div{flex:1}.ffNum{font:700 42px/1 'ffBarlow',sans-serif;color:#f2b632}
+.ffCab{display:flex;align-items:center;gap:12px;margin-bottom:14px}.ffCab h2{font-size:34px;line-height:1;color:#fff}
+#ffRoot .ffAt{flex:none;width:48px;height:48px;border:0;border-radius:50%;background:#22372b;color:#fff;font-size:0;display:grid;place-items:center}
+.ffFil{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.ffFil label{position:relative;display:block;border:1px solid #5d7466;border-radius:16px;background:#22372b;padding:8px 34px 8px 14px;font-size:13px;line-height:1.2;color:#c3d0c7;min-width:0}
+.ffFil label.todo{grid-column:span 2}
+.ffFil select{display:block;width:100%;border:0!important;background:transparent!important;color:#fff!important;font-size:17px!important;font-weight:700;padding:2px 0!important;margin:0!important;min-height:26px;appearance:none;-webkit-appearance:none;text-overflow:ellipsis;box-shadow:none!important;outline-offset:6px}
+.ffFil select option{color:#14221a;background:#fff}
+.ffFil label:after{content:"";position:absolute;right:15px;top:50%;width:9px;height:9px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.ffCnt{font-size:15px;color:#d3ddd5;margin:2px 4px 12px}
+.ffMu{display:flex;gap:10px;align-items:flex-start}.ffMu>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+#ffRoot .ffE{position:relative;display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;text-align:left;font-size:14px;line-height:1.3}
+.ffE .fo{position:relative;display:block;background:rgba(255,255,255,.12);overflow:hidden}
+.ffE .fo img{display:block;width:100%;height:100%;object-fit:cover}
+.ffE .tx{display:block;padding:11px 13px 13px}.ffE .tx b{display:block;font:700 23px/1.05 'ffBarlow','Montserrat',sans-serif;overflow-wrap:anywhere;hyphens:auto}.ffE .tx i,.ffE .tx em{display:block;margin-top:3px}.ffE .tx em{font-style:normal;font-weight:700}
+.ffE .son,.ffE .vis{position:absolute;bottom:9px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.ffE .son{right:9px;background:#fff;color:#14221a}.ffE .vis{left:9px;background:#f2b632;color:#231a02}
+.ffVac{padding:20px 6px;font-size:17px;line-height:1.45}
+#ffFicha{position:fixed;inset:0;z-index:8000;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;color:#1c2020;font-size:17px;line-height:1.45}
+#ffFicha .dentro{max-width:640px;margin:0 auto;min-height:100%;padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+#ffFicha .foto{position:relative;height:min(56vh,480px);background:var(--c)}
+#ffFicha .tira{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#ffFicha .tira::-webkit-scrollbar{display:none}
+#ffFicha .tira figure{position:relative;flex:0 0 100%;height:100%;margin:0;scroll-snap-align:start}
+#ffFicha .tira img{width:100%;height:100%;object-fit:cover;display:block}
+#ffFicha .tira a{position:absolute;right:10px;bottom:46px;max-width:78%;padding:4px 10px;border-radius:12px;background:rgba(10,14,12,.72);color:#fff!important;font-size:12.5px;line-height:1.3;text-decoration:none}
+#ffFicha .cuenta{position:absolute;left:12px;bottom:46px;padding:4px 10px;border-radius:12px;background:rgba(10,14,12,.72);color:#fff;font-size:13px;font-weight:700}
+#ffFicha .volver{position:fixed;z-index:3;left:14px;top:calc(14px + env(safe-area-inset-top));width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:#14221a;font-size:0;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+#ffFicha .cab{position:relative;margin-top:-34px;border-radius:28px 28px 0 0;padding:24px 20px 24px;background:var(--c);color:var(--ct)}
+#ffFicha.sinFoto .cab{margin-top:0;border-radius:0;padding-top:calc(84px + env(safe-area-inset-top))}
+#ffFicha h1{font-size:clamp(38px,13vw,54px);line-height:.96;overflow-wrap:anywhere;color:inherit}
+#ffFicha .sub{margin-top:8px;font-size:18px}#ffFicha .fam{margin-top:4px;font-size:15px}
+#ffFicha .au{display:flex;align-items:center;gap:14px;margin-top:18px}
+#ffFicha .play{flex:none;width:64px;height:64px;border:0;border-radius:50%;background:var(--ct);color:var(--c);display:grid;place-items:center}
+#ffFicha .on2{flex:1;min-width:0}.ffOnda{display:flex;align-items:center;gap:3px;height:46px}.ffOnda i{flex:1;border-radius:2px;background:currentColor;opacity:.45}.ffOnda i.ya{opacity:1}
+#ffFicha .on2 small{display:block;margin-top:5px;font-size:14.5px;font-weight:600}#ffFicha .on2 a{color:inherit;font-size:12.5px}
+#ffFicha .cu{padding:24px 20px 0;display:flex;flex-direction:column;gap:26px}
+#ffFicha h2{font-size:28px;line-height:1;color:var(--co);margin-bottom:9px}
+#ffFicha p{margin:0;font-size:17px;line-height:1.48}
+#ffFicha .bl{background:#fff;border-radius:20px;padding:17px 18px}#ffFicha .bl.osc{background:#1d2420;color:#fff}#ffFicha .bl.osc h2{color:#fff}
+#ffFicha .ojo{background:#a3210f;color:#fff;border-radius:20px;padding:16px 18px;font-weight:600}
+#ffFicha .me{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;margin-top:12px}#ffFicha .me div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px;font-weight:700}#ffFicha .me span{width:100%;border-radius:6px;background:var(--co);opacity:.42}#ffFicha .me .mx span{opacity:1}
+#ffFicha .zo{margin-top:11px;font-size:16px}#ffFicha .zo div{display:flex;justify-content:space-between;gap:10px}#ffFicha .zo>span{display:block;height:9px;border-radius:5px;background:rgba(0,0,0,.11);margin-top:5px;overflow:hidden}#ffFicha .zo>span i{display:block;height:100%;border-radius:5px;background:var(--co)}
+#ffFicha .pa{display:flex;gap:10px;overflow-x:auto;margin:0 -20px;padding:2px 20px 6px;scrollbar-width:none}#ffFicha .pa button{flex:0 0 132px;padding:0;border:0;border-radius:16px;overflow:hidden;background:#fff;color:#1c2020;text-align:left;font-size:15px;font-weight:700;line-height:1.2}#ffFicha .pa img{display:block;width:100%;height:104px;object-fit:cover}#ffFicha .pa span{display:block;padding:9px 11px 12px}
+#ffFicha .vi{width:100%;min-height:60px;border:0;border-radius:30px;background:var(--c);color:var(--ct);font-size:19px;font-weight:800}
+#ffFicha .pie{font-size:14px;line-height:1.5;color:#454d48}#ffFicha .pie a{color:var(--co);font-weight:700}
+.ffOp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+#ffRoot .ffOp button{padding:0;border:4px solid transparent;border-radius:20px;overflow:hidden;background:#22372b;color:#fff;text-align:left}.ffOp img{display:block;width:100%;height:128px;object-fit:cover}.ffOp span{display:block;padding:10px 12px;font:700 21px/1.05 'ffBarlow','Montserrat',sans-serif}
+#ffRoot .ffOp .si{border-color:#7ed957}#ffRoot .ffOp .no{border-color:#ff8a65;opacity:.8}
+.ffJu{display:flex;align-items:center;gap:14px;background:#f2b632;color:#231a02;border-radius:22px;padding:16px}
+#ffRoot .ffPl{flex:none;width:62px;height:62px;border:0;border-radius:50%;background:#231a02;color:#f2b632;display:grid;place-items:center}
+.ffJu .ffOnda{flex:1}
+/* el cristal de estilo-cristal.js pinta los botones que van sobre la foto: aquí no */
+#t-biodiversidad.ffOn{overflow-anchor:none}
+html body #t-biodiversidad.ffOn #ffRoot button{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-color:transparent;text-shadow:none!important;box-shadow:none!important;max-width:none}
+html body #t-biodiversidad.ffOn #ffRoot .ffG,html body #t-biodiversidad.ffOn #ffRoot .ffE{border:0!important;padding:0!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffG{color:#fff!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffVerde,html body #t-biodiversidad.ffOn #ffRoot .ffAt{background:#22372b!important;border:0!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffPl{background:#231a02!important;color:#f2b632!important;border:0!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffBt{background:#231a02!important;color:#fff!important;border:0!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffBt.claro{background:#fff!important;color:#14221a!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffBt.ambar{background:#f2b632!important;color:#231a02!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffOp button{padding:0!important;background:#22372b!important;border:4px solid transparent!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffOp .si{border-color:#7ed957!important}html body #t-biodiversidad.ffOn #ffRoot .ffOp .no{border-color:#ff8a65!important;opacity:.8}
+html body #t-biodiversidad.ffOn #ffRoot .ffBus input{border:0!important;box-shadow:none!important;outline:0!important;background:transparent!important;border-radius:0!important;min-height:0!important}
+@media (min-width:700px){.ffMu.tres{}#ffRoot .ffG{min-height:200px}}`;
+document.head.appendChild(st);
+const I={at:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+ play:'<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',stop:'<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',
+ son:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9a4 4 0 010 6"/></svg>',
+ ok:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>',
+ lupa:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14221a" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>'};
+
+/* ---------- colores: el de la foto, siempre legible ---------- */
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),lum=h=>{const c=rgb(h).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);});return .2126*c[0]+.7152*c[1]+.0722*c[2];};
+const osc=(h,f)=>'#'+rgb(h).map(v=>Math.round(v*f).toString(16).padStart(2,'0')).join('');
+const DEF={Fauna:'#6b3a22',Flora:'#46651c',Setas:'#7a2f1d',Arbustos:'#46651c'};
+function col(o){const c=/^#[0-9a-f]{6}$/i.test(o.cl||'')?o.cl:(DEF[o.tp]||'#2f5a41'),claro=1.05/(lum(c)+.05)<4.5;let co=c;for(let i=0;i<14&&1.05/(lum(co)+.05)<5.6;i++)co=osc(co,.9);
+  return {c,t:claro?'#1d1a08':'#ffffff',co,f:'#'+rgb(co).map(v=>Math.round(255-(255-v)*.07).toString(16).padStart(2,'0')).join('')};}
+const vars=o=>{const k=col(o);return `--c:${k.c};--ct:${k.t};--co:${k.co};background:${k.f}`;};
+
+/* ---------- datos ---------- */
+let L=null,P={};
+function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)return L;
+  // los arbustos escritos a mano se juntan con su especie, para no salir dos veces
+  const nm=s=>N(s).split(' ').slice(0,2).join(' '),por=new Map();E.forEach(o=>{if(!o.arb)por.set(nm(o.s),o);});
+  L=E.filter(o=>{if(!o.arb)return true;const q=por.get(nm(o.s));if(q){q.arb=o.arb;return false;}return true;});L._de=E;
+  P={};L.forEach(o=>{if(o.k)P[o.k]=o;const c=CASA[o.s];if(c){o.ph=c[0];o.cl=c[2];o.casa=c;}});return L;}
+const TR={};
+async function detalle(o){if(!o.k)return {};const n=o.k%500;if(TR[n])return TR[n][o.k]||{};
+  for(const b of BASES){try{const r=await fetch(b+n+'.json?v='+encodeURIComponent((window.ESPECIES||{}).t||''));if(r.ok){TR[n]=await r.json();return TR[n][o.k]||{};}}catch(e){}}
+  return null;}
+const visto=()=>{try{const v=JSON.parse(localStorage.getItem('ffVisto')||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){return {};}};
+const idv=o=>String(o.k||o.s);
+const marcaV=o=>{const v=visto(),k=idv(o);if(v[k])delete v[k];else{const d=new Date();v[k]=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-');}try{localStorage.setItem('ffVisto',JSON.stringify(v));}catch(e){}return !!v[k];};
+
+/* ---------- sonido (uno cada vez) ---------- */
+let AU=null,FIN=null;
+function calla(){if(AU){const a=AU;AU=null;a.pause();a.removeAttribute('src');a.load();}if(FIN){const f=FIN;FIN=null;f();}}
+function suena(u,cb){calla();const a=new Audio();AU=a;FIN=()=>cb(0,false);a.preload='auto';a.src=u;
+  a.ontimeupdate=()=>{if(AU===a)cb(a.duration?a.currentTime/Math.min(a.duration,60):0,true);if(a.currentTime>60)calla();};a.onended=()=>{if(AU===a)calla();};
+  a.onerror=()=>{if(AU===a){calla();avisa('No se ha podido escuchar. Mira si tienes conexión.');}};
+  cb(0,true);const p=a.play();if(p&&p.catch)p.catch(e=>{if(AU===a&&e.name!=='AbortError'){calla();}});}
+const avisa=t=>{if(typeof toast==='function')toast(T(t));};
+function onda(k,n){let s=(+k||7)%9973+13;const v=[];for(let i=0;i<(n||38);i++){s=(s*16807)%2147483647;v.push(16+Math.round((.35+.65*Math.abs(Math.sin(i*.42+(k%7))))*(s%100)/100*84));}
+  return `<div class="ffOnda" aria-hidden="true">${v.map(h=>`<i style="height:${h}%"></i>`).join('')}</div>`;}
+function enchufa(bt,on,u){const pinta=(p,s)=>{if(!bt.isConnected)return;bt.innerHTML=s?I.stop:I.play;bt.setAttribute('aria-label',T(s?'Parar':'Escuchar'));bt.dataset.s=s?'1':'';const b=on.querySelectorAll('i'),k=Math.round(p*b.length);b.forEach((x,i)=>x.classList.toggle('ya',i<k));};
+  bt.onclick=()=>{if(bt.dataset.s)calla();else suena(u,pinta);};}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)calla();});
+
+/* ---------- pantallas ---------- */
+const S={v:'portada',g:'',q:'',z:'',sub:'',ord:'vistas',n:60};let root=null,OBS=null;
+function pon(h){if(OBS){OBS.disconnect();OBS=null;}root.innerHTML=h;}
+const cab=(t)=>`<div class="ffCab"><button class="ffAt" data-at="1" aria-label="${X(T('Volver'))}">‹ Volver${I.at}</button><h2>${X(T(t))}</h2></div>`;
+const bus=()=>`<label class="ffBus">${I.lupa}<input type="search" id="ffQ" aria-label="${X(T('Buscar especie'))}" placeholder="${X(T('Busca: milano, haya, Fagus…'))}" value="${X(S.q)}" autocomplete="off"></label>`;
+function sube(){const y=root.getBoundingClientRect().top+scrollY-110;if(scrollY>y)scrollTo(0,Math.max(0,y));}
+function modo(){sec.classList.add('ffOn');sec.classList.toggle('ffVieja',S.v==='temporada');sec.classList.toggle('ffFlor',S.v==='jardin');}
+function tipo(v){const b=document.querySelector(`#biTp [data-v="${v}"]`);if(b)b.click();}
+function ir(v,x){calla();const antes=S.v;Object.assign(S,{v,n:60},x||{});
+  if((antes==='temporada'||antes==='jardin')&&v!==antes){PARA=1;try{tipo('');}finally{PARA=0;}}
+  if(v==='temporada'){PARA=1;try{tipo('__temp');}finally{PARA=0;}}if(v==='jardin'){PARA=1;try{tipo('Flores');}finally{PARA=0;}}
+  pinta();sube();setTimeout(sube,60);setTimeout(sube,250);}
+let PARA=0;
+function atras(){if(S.v==='portada')return;ir('portada',{q:'',g:'',z:'',sub:'',ord:'vistas'});}
+function pinta(){modo();const A=lista();
+  if(!A.length){pon(`<p class="ffVac">${X(T('Las fichas se están preparando y llegarán con la próxima actualización de datos.'))}</p>`);return;}
+  if(S.v==='lista')return pLista(A);if(S.v==='juego')return pJuego(A);if(S.v==='cuaderno')return pCuaderno(A);
+  if(S.v==='temporada'||S.v==='jardin'){pon(cab(S.v==='temporada'?'Temporada de setas y frutos':'Flores para tu jardín').replace('margin-bottom','m'));root.querySelector('[data-at]').onclick=atras;return;}
+  const nv=Object.keys(visto()).length,hay=A.filter(o=>o.au&&o.ph&&o.g==='Aves').length>=8;
+  pon(`${bus()}<div class="ffGr">${G.map(([k,n,f,pos,an,fn,sub])=>{const E=A.filter(fn);if(!E.length)return '';let im=f;if(!im){const o=E.filter(o=>o.ph).sort((a,b)=>b.c-a.c)[0];im=o?o.ph:'';}
+      const s=k==='aves'&&!hay?'':sub;return `<button class="ffG${an?' ancho':''}" data-g="${k}" style="${im?`background:#2b4435 url('${url(im)}') ${/\//.test(pos||'')?pos:(pos||'50% 50%')+'/cover'} no-repeat!important`:''}"><span>${X(T(n))}${s?`<small>${X(T(s))}</small>`:''}</span></button>`;}).join('')}</div>
+   ${hay?`<div class="ffCaja ffAmar"><h3>${X(T('¿Quién canta?'))}</h3><p>${X(T('Escucha un canto y acierta de qué pájaro es.'))}</p><button class="ffBt" data-v="juego">${X(T('Jugar'))}</button></div>`:''}
+   <button class="ffCaja ffVerde ffFila" data-v="cuaderno"><div><h3>${X(T('Mi cuaderno'))}</h3><p>${X(T('Marca lo que has visto y mira cuántas especies llevas.'))}</p></div><span class="ffNum">${nv}</span></button>
+   <button class="ffCaja ffVerde ffFila" data-v="temporada"><div><h3>${X(T('Temporada'))}</h3><p>${X(T('Qué setas y frutos se recogen cada mes.'))}</p></div></button>
+   <button class="ffCaja ffVerde ffFila" data-v="jardin"><div><h3>${X(T('Flores para tu jardín'))}</h3><p>${X(T('Cuáles van bien en tu zona y cómo cuidarlas.'))}</p></div></button>
+   <p class="ffCnt" style="margin-top:18px">${A.length.toLocaleString('es-ES')} ${X(T('fichas de especies vistas en Navarra. No damos sitios exactos de ninguna.'))}</p>`);
+  root.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>ir('lista',{g:b.dataset.g,q:'',z:'',sub:''}));
+  root.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>ir(b.dataset.v));
+  $('ffQ').oninput=e=>{const q=e.target.value;if(N(q).trim().length<2)return;S.q=q;S.v='lista';S.g='';S.n=60;pinta();const i=$('ffQ');i.focus();i.setSelectionRange(q.length,q.length);};}
+function tarj(o,alto){const k=col(o),v=visto()[idv(o)];
+  return `<button class="ffE" data-k="${X(idv(o))}" style="background:${k.c}!important;color:${k.t}!important">${o.ph?`<span class="fo" style="height:${alto}px"><img src="${url(o.ph)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.style.height='56px';this.remove()">${o.au?`<span class="son">${I.son}</span>`:''}${v?`<span class="vis">${I.ok}</span>`:''}</span>`:''}
+   <span class="tx"><b>${X(o.n)}</b>${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`<em>${X(o.eu)}</em>`:''}</span></button>`;}
+function muro(R,caja){let i=0;const C=[0,0],D=caja.children;
+  const mete=()=>{const f=['',''];for(const o of R.slice(i,i+40)){const a=[178,150,216,190][(o.k||3)%4],c=C[0]<=C[1]?0:1;C[c]+=(o.ph?a:0)+90;f[c]+=tarj(o,a);}i+=40;[0,1].forEach(c=>D[c].insertAdjacentHTML('beforeend',f[c]));};mete();
+  caja.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const o=R.find(x=>idv(x)===b.dataset.k);if(o)ficha(o);};
+  if(R.length>40&&'IntersectionObserver'in window){const p=document.createElement('div');p.style.height='1px';caja.after(p);OBS=new IntersectionObserver(E=>{if(E.some(x=>x.isIntersecting)&&i<R.length){mete();OBS.unobserve(p);if(i<R.length)OBS.observe(p);}},{rootMargin:'900px'});OBS.observe(p);}
+  else while(i<R.length)mete();}
+const MURO='<div class="ffMu"><div></div><div></div></div>';
+function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...new Set(B.map(o=>o.g))].sort((a,b)=>a.localeCompare(b,'es')),Z=[...new Set(B.flatMap(o=>o.z.map(z=>z[0])))].sort((a,b)=>a.localeCompare(b,'es'));
+  const op=(v,t,s)=>`<option value="${X(v)}"${v===s?' selected':''}>${X(T(t))}</option>`;
+  pon(cab(g?g[1]:'Todas las especies')+bus()+`<div class="ffFil">${subs.length>1?`<label class="todo">${X(T('Grupo'))}<select id="ffS">${op('','Todos',S.sub)}${subs.map(s=>op(s,s,S.sub)).join('')}</select></label>`:''}
+    <label>${X(T('Zona'))}<select id="ffZ">${op('','Toda Navarra',S.z)}${Z.map(z=>op(z,z.split(' (')[0],S.z)).join('')}</select></label>
+    <label>${X(T('Orden'))}<select id="ffO">${op('vistas','Más vistas',S.ord)}${op('az','De la A a la Z',S.ord)}${op('mes','Se ven este mes',S.ord)}${B.some(o=>o.au)?op('canto','Con canto',S.ord):''}</select></label></div><div id="ffR"></div>`);
+  root.querySelector('[data-at]').onclick=atras;
+  const R=()=>{if(OBS){OBS.disconnect();OBS=null;}const q=N(S.q).trim(),mes=new Date().getMonth();
+    let F=B.filter(o=>(!S.sub||o.g===S.sub)&&(!S.z||o.z.some(z=>z[0]===S.z))&&(!q||N(o.n+' '+o.s+' '+(o.eu||'')+' '+(o.f||'')).includes(q)));
+    if(S.ord==='canto')F=F.filter(o=>o.au);
+    if(S.ord==='mes')F=F.filter(o=>o.m&&o.m[mes]>0&&o.m[mes]>=Math.max(...o.m)*.25).sort((a,b)=>b.m[mes]-a.m[mes]);
+    else if(S.ord==='az')F.sort((a,b)=>(a.n===a.s)-(b.n===b.s)||a.n.localeCompare(b.n,'es'));
+    else F.sort((a,b)=>q?(N(b.n).startsWith(q)-N(a.n).startsWith(q)||b.c-a.c):b.c-a.c);
+    $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`;
+    if(F.length)muro(F,$('ffR').querySelector('.ffMu'));};
+  R();let tm=0;$('ffQ').oninput=e=>{S.q=e.target.value;clearTimeout(tm);tm=setTimeout(R,180);};
+  $('ffZ').onchange=e=>{S.z=e.target.value;R();};$('ffO').onchange=e=>{S.ord=e.target.value;R();};if($('ffS'))$('ffS').onchange=e=>{S.sub=e.target.value;R();};}
+function pCuaderno(A){const v=visto(),R=A.filter(o=>v[idv(o)]).sort((a,b)=>String(v[idv(b)]).localeCompare(String(v[idv(a)])));
+  pon(cab('Mi cuaderno')+(R.length?`<div class="ffCnt">${R.length} ${X(T(R.length===1?'especie vista':'especies vistas'))}</div>${MURO}`:`<p class="ffVac">${X(T('Todavía está vacío. Cuando veas una planta o un animal, abre su ficha y pulsa «¡Lo he visto!».'))}</p>`));
+  root.querySelector('[data-at]').onclick=atras;if(R.length)muro(R,root.querySelector('.ffMu'));}
+
+/* ---------- ¿Quién canta? ---------- */
+const J={b:0,t:0,ya:[]},baraja=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+async function pJuego(A){const C=A.filter(o=>o.g==='Aves'&&o.au&&o.ph).sort((a,b)=>b.c-a.c).slice(0,110);
+  let pos=C.filter(o=>!J.ya.includes(o.k));if(!pos.length){J.ya=[];pos=C;}
+  pon(cab('¿Quién canta?')+`<p class="ffVac">${X(T('Buscando un canto…'))}</p>`);root.querySelector('[data-at]').onclick=atras;
+  const marca=root.firstChild,o=baraja(pos)[0],d=await detalle(o);if(S.v!=='juego'||!marca.isConnected)return;
+  const au=d&&d.au&&d.au[0];if(!au){root.querySelector('.ffVac').textContent=T('No se ha podido cargar. Mira si tienes conexión.');return;}
+  J.ya.push(o.k);const op=baraja([o,...baraja(C.filter(x=>x!==o&&x.n!==o.n)).slice(0,3)]);
+  root.querySelector('.ffVac').outerHTML=`<div class="ffJu"><button class="ffPl" aria-label="${X(T('Escuchar'))}">${I.play}</button>${onda(o.k,30)}</div>
+   <div class="ffOp">${op.map(x=>`<button data-k="${x.k}"><img src="${url(x.ph)}" alt="" referrerpolicy="no-referrer"><span>${X(x.n)}</span></button>`).join('')}</div><div id="ffJr" class="ffVac" role="status">${J.t?`${J.b} ${X(T('aciertos de'))} ${J.t}`:X(T('Pulsa el botón, escucha y elige.'))}</div>`;
+  enchufa(root.querySelector('.ffPl'),root.querySelector('.ffJu .ffOnda'),au.u);
+  let hecho=false;root.querySelectorAll('.ffOp button').forEach(b=>b.onclick=()=>{if(hecho){const x=P[b.dataset.k];if(x)ficha(x);return;}hecho=true;const si=+b.dataset.k===o.k;J.t++;if(si)J.b++;
+    root.querySelectorAll('.ffOp button').forEach(x=>{if(+x.dataset.k===o.k)x.classList.add('si');else if(x===b)x.classList.add('no');});
+    $('ffJr').innerHTML=`<b>${X(T(si?'¡Muy bien!':'Casi.'))}</b> ${X(T('Es'))}: <b>${X(o.n)}</b>. ${J.b} ${X(T('aciertos de'))} ${J.t}.<br><span style="font-size:13px">${X(T('Sonido'))}: ${X(au.a)} · ${X(au.l)}</span><br><button class="ffBt" id="ffOt">${X(T('Otro canto'))}</button> <button class="ffBt claro" id="ffVe">${X(T('Ver su ficha'))}</button>`;
+    $('ffOt').classList.add('ambar');
+    $('ffOt').onclick=()=>{calla();pJuego(A);};$('ffVe').onclick=()=>ficha(o);});}
+
+/* ---------- ficha a pantalla completa ---------- */
+const IU={CR:'En peligro crítico en el mundo',EN:'En peligro en el mundo',VU:'Vulnerable en el mundo',NT:'Casi amenazada en el mundo'};
+function cierra(){calla();const f=$('ffFicha');if(f)f.remove();document.documentElement.style.overflow='';if(S.v==='cuaderno'||S.v==='portada'){const y=scrollY;pinta();scrollTo(0,y);}else marcaMuro();}
+function marcaMuro(){const v=visto();root.querySelectorAll('.ffE[data-k]').forEach(b=>{const f=b.querySelector('.fo'),e=b.querySelector('.vis');if(!f)return;if(v[b.dataset.k]&&!e)f.insertAdjacentHTML('beforeend',`<span class="vis">${I.ok}</span>`);else if(!v[b.dataset.k]&&e)e.remove();});}
+function tempo(o){try{const s=N(o.s),n=NREC.find(x=>x.l&&(s.startsWith(N(x.l).split(' / ')[0])||N(x.l).startsWith(s)));return n?n.m.map(m=>MES[m-1]).join(', '):'';}catch(e){return '';}}
+function ficha(o){calla();lista();let f=$('ffFicha');if(f)f.remove();f=document.createElement('div');f.id='ffFicha';f.setAttribute('role','dialog');f.setAttribute('aria-modal','true');f.setAttribute('aria-label',o.n);f.style.cssText=vars(o);f.dataset.k=idv(o);
+  f.innerHTML=`<button class="volver" aria-label="${X(T('Volver'))}">‹ Volver${I.at}</button><div class="dentro"></div>`;document.body.appendChild(f);document.documentElement.style.overflow='hidden';
+  f.querySelector('.volver').onclick=cierra;f.querySelector('.volver').focus({preventScroll:true});
+  dentro(f,o,o.k?undefined:{});if(o.k)detalle(o).then(d=>{if(f.isConnected&&f.dataset.k===idv(o))dentro(f,o,d);});}
+const enl=(u,t)=>url(u)?`<a href="${url(u)}" target="_blank" rel="noopener">${t}</a>`:t;
+function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).concat(D.ph&&D.ph.length?D.ph:(o.ph&&!o.casa?[{u:o.ph}]:[])),au=(D.au||[]).filter(a=>url(a.u)),a=o.arb,rev=D.rev||o.rev;
+  f.classList.toggle('sinFoto',!F.length);const mx=o.m?Math.max(...o.m):0,tot=o.z.reduce((s,z)=>s+z[1],0),tm=tempo(o),v=!!visto()[idv(o)];
+  const tx=(D.tx||[]).map(([t,x])=>`<div><h2>${X(T(t||'Qué es'))}</h2><p>${X(x)}</p></div>`).join('');
+  const pa=L.filter(x=>x!==o&&x.ph&&x.s.split(' ')[0]===o.s.split(' ')[0]).sort((p,q)=>q.c-p.c).slice(0,10);
+  f.querySelector('.dentro').innerHTML=`${F.length?`<div class="foto"><div class="tira">${F.map((p,i)=>`<figure><img src="${url(p.u)}" alt="${X(o.n)}" ${i?'loading="lazy"':''} referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">${p.a?(p.s?enl(p.s,`© ${X(autor(p.a))} · ${X(p.l)}`):`<a>© ${X(p.a)}</a>`):''}</figure>`).join('')}</div>${F.length>1?`<span class="cuenta">1 / ${F.length}</span>`:''}</div>`:''}
+  <div class="cab"><h1>${X(o.n)}</h1><div class="sub">${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`${o.n!==o.s?' · ':''}<b>${X(o.eu)}</b>`:''}</div><div class="fam">${X(T(o.g))}${o.f?` · ${X(T('familia'))} ${X(o.f)}`:''}</div>
+   ${au.map((s,i)=>`<div class="au" data-a="${i}"><button class="play" aria-label="${X(T('Escuchar'))}">${I.play}</button><div class="on2">${onda((o.k||5)+i*31)}<small>${X(T(!/^(Aves|Anfibios|Saltamontes)/.test(o.g)?'Así suena':s.t==='Canto'?'Su canto':s.t==='Reclamo'?'Su reclamo':'Así suena'))}</small>${enl(s.s,`© ${X(autor(s.a))} · ${X(s.l)}`)}</div></div>`).join('')}</div>
+  <div class="cu">
+   ${o.tp==='Setas'?`<div class="ojo">${X(T('Nunca comas una seta solo por esta ficha. Muchas comestibles tienen gemelas mortales: consulta a un experto o a una sociedad micológica.'))}</div>`:''}
+   ${a&&/t[oó]xic|venen/i.test((a.usos||'')+(a.descripcion||''))?`<div class="ojo">${X(T('Planta tóxica: no la comas ni la uses como remedio.'))}</div>`:''}
+   ${d===undefined?`<p>${X(T('Cargando la ficha…'))}</p>`:d===null?`<p>${X(T('No se ha podido cargar la ficha entera. Mira si tienes conexión y vuelve a abrirla.'))}</p>`:tx}
+   ${a?`<div><h2>${X(T('En Navarra'))}</h2><p>${X(a.descripcion)}</p><p style="margin-top:8px">${X(a.zona)}</p></div><div><h2>${X(T('Floración'))}</h2><p>${X(a.floracion)}</p></div><div><h2>${X(T('Usos y tradición'))}</h2><p>${X(a.usos)}</p></div>`:''}
+   ${rev?`<div class="bl"><h2>${X(T('Revisado por BasatiNA'))}</h2>${Object.entries(rev.campos||{}).map(([k,t])=>`<p style="margin-top:9px"><b>${X(k)}.</b> ${X(t)}</p>`).join('')}${(rev.fuentes||[]).length?`<p class="pie" style="margin-top:10px">${X(T('Fuentes'))}: ${rev.fuentes.map(([n,u])=>enl(u,X(n))).join(' · ')}</p>`:''}</div>`:''}
+   ${tm?`<div class="bl"><h2>${X(T('Temporada de recogida'))}</h2><p>${X(tm)}</p></div>`:''}
+   ${mx?`<div><h2>${X(T('Cuándo se ve en Navarra'))}</h2><div class="me" role="img" aria-label="${X(T('Mes en que más se ve'))}: ${MES[o.m.indexOf(mx)]}">${o.m.map((n,i)=>`<div class="${n===mx?'mx':''}"><span style="height:${n?Math.max(5,Math.round(n/mx*96)):2}px"></span>${M12[i]}</div>`).join('')}</div></div>`:''}
+   ${tot?`<div><h2>${X(T('Dónde se ve'))}</h2>${o.z.map(z=>{const p=Math.round(z[1]/tot*100);return `<div class="zo"><div><span>${X(z[0].split(' (')[0])}</span><b>${p||'<1'}%</b></div><span><i style="width:${Math.max(1,p)}%"></i></span></div>`;}).join('')}</div>`:''}
+   ${o.sens||IU[o.iu]?`<div class="bl osc"><h2>${X(T(IU[o.iu]||'Especie delicada'))}</h2><p>${X(T('No la molestes ni digas dónde está.'))}</p></div>`:''}
+   ${au.length?`<div class="bl"><p>${X(T('No pongas estos sonidos en el monte para atraer animales: los asusta y les hace gastar fuerzas.'))}</p></div>`:''}
+   ${pa.length?`<div><h2>${X(T('Parientes en Navarra'))}</h2><div class="pa">${pa.map(x=>`<button data-k="${X(idv(x))}"><img src="${url(x.ph)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span>${X(x.n)}</span></button>`).join('')}</div></div>`:''}
+   <button class="vi" aria-pressed="${v}">${X(T(v?'Visto, en Mi cuaderno':'¡Lo he visto!'))}</button>
+   <div class="pie">${o.c?`${o.c.toLocaleString('es-ES')} ${X(T('observaciones en Navarra'))} · `:''}${o.k?enl('https://www.gbif.org/species/'+o.k,'GBIF'):''}${D.u?` · ${X(T('Textos'))}: ${enl(D.u,'Wikipedia')} (CC BY-SA 4.0)`:''}. ${X(T('El autor y la licencia de cada foto y sonido salen en su sitio. Los meses y las zonas dependen de cuánta gente sale a mirar.'))}</div>
+  </div>`;
+  au.forEach((s,i)=>{const b=f.querySelector(`.au[data-a="${i}"]`);enchufa(b.querySelector('.play'),b,s.u);});
+  const ti=f.querySelector('.tira'),cu=f.querySelector('.cuenta');if(cu)ti.onscroll=()=>{cu.textContent=(Math.round(ti.scrollLeft/ti.clientWidth)+1)+' / '+F.length;};
+  f.querySelectorAll('.pa button').forEach(b=>b.onclick=()=>{const x=L.find(y=>idv(y)===b.dataset.k);if(x)ficha(x);});
+  f.querySelector('.vi').onclick=e=>{const s=marcaV(o);e.target.textContent=T(s?'Visto, en Mi cuaderno':'¡Lo he visto!');e.target.setAttribute('aria-pressed',s);if(s&&navigator.vibrate)try{navigator.vibrate(30);}catch(x){}};}
+
+/* ---------- enganche con lo de siempre ---------- */
+root=document.createElement('div');root.id='ffRoot';root.className='noFB';sec.querySelector(':scope>.card').before(root);root.innerHTML=`<p class="ffVac">${X(T('Cargando fichas…'))}</p>`;sec.classList.add('ffOn');
+const vR=window.biRender,vF=window.biFicha;
+window.biRender=function(){if(PARA||S.v==='temporada'||S.v==='jardin')return PARA&&S.v!=='temporada'&&S.v!=='jardin'?undefined:vR.apply(this,arguments);
+  try{if(BITP==='Arbustos'){S.v='lista';S.g='arb';BITP='';}
+    if(BIQ){S.v='lista';S.g='';S.q=BIQ;}}catch(e){}
+  pinta();};
+window.biFicha=function(o){if(!o){try{vF(null);}catch(e){}return;}lista();const x=(o.k&&P[o.k])||o;try{BIQ='';}catch(e){}ficha(x);};
+window.bnFicha=s=>{const o=lista().find(x=>N(x.s)===N(s));if(o)ficha(o);return !!o;};
+const _st=window.showTab;window.showTab=function(t){const f=$('ffFicha');if(f){calla();f.remove();document.documentElement.style.overflow='';}else calla();
+  if(t==='biodiversidad'&&!(typeof BIQ!=='undefined'&&BIQ)&&S.v!=='portada'){Object.assign(S,{v:'portada',q:'',g:'',z:'',sub:'',ord:'vistas'});PARA=1;try{const b=document.querySelector('#biTp button.on');if(b&&/^(Flores|__temp)$/.test(b.dataset.v))tipo('');}finally{PARA=0;}}
+  return _st.apply(this,arguments);};
+
+/* ---------- idiomas ---------- */
+try{const D={
+'Busca: milano, haya, Fagus…':['Bilatu: mirua, pagoa, Fagus…','Search: kite, beech, Fagus…','Cherche : milan, hêtre, Fagus…'],'Aves':['Hegaztiak','Birds','Oiseaux'],'con su canto':['beren kantuarekin','with their song','avec leur chant'],'Mamíferos':['Ugaztunak','Mammals','Mammifères'],'Flores y plantas':['Loreak eta landareak','Flowers and plants','Fleurs et plantes'],'Árboles y arbustos':['Zuhaitzak eta zuhaixkak','Trees and shrubs','Arbres et arbustes'],'Setas':['Perretxikoak','Mushrooms','Champignons'],'Mariposas, insectos y arañas':['Tximeletak, intsektuak eta armiarmak','Butterflies, insects and spiders','Papillons, insectes et araignées'],'Reptiles y anfibios':['Narrastiak eta anfibioak','Reptiles and amphibians','Reptiles et amphibiens'],'Peces y cangrejos':['Arrainak eta karramarroak','Fish and crayfish','Poissons et écrevisses'],'Helechos y musgos':['Iratzeak eta goroldioak','Ferns and mosses','Fougères et mousses'],'Caracoles':['Barraskiloak','Snails','Escargots'],
+'¿Quién canta?':['Nor ari da kantuan?','Who is singing?','Qui chante ?'],'Escucha un canto y acierta de qué pájaro es.':['Entzun kantua eta asmatu zein txorirena den.','Listen to a song and guess the bird.','Écoute un chant et devine l’oiseau.'],'Jugar':['Jokatu','Play','Jouer'],'Mi cuaderno':['Nire koadernoa','My notebook','Mon carnet'],'Marca lo que has visto y mira cuántas especies llevas.':['Markatu ikusi duzuna eta begiratu zenbat espezie dituzun.','Mark what you have seen and see how many species you have.','Marque ce que tu as vu et regarde combien d’espèces tu as.'],'Temporada':['Sasoia','Season','Saison'],'Qué setas y frutos se recogen cada mes.':['Zer perretxiko eta fruitu biltzen diren hilero.','Which mushrooms and fruits are picked each month.','Quels champignons et fruits se cueillent chaque mois.'],'Flores para tu jardín':['Zure lorategirako loreak','Flowers for your garden','Des fleurs pour ton jardin'],
+'Qué es':['Zer da','What it is','Ce que c’est'],'Cómo es':['Nolakoa da','What it looks like','À quoi il ressemble'],'Dónde vive':['Non bizi da','Where it lives','Où il vit'],'Qué come':['Zer jaten du','What it eats','Ce qu’il mange'],'Cómo se reproduce':['Nola ugaltzen da','How it reproduces','Comment il se reproduit'],'Cómo se comporta':['Nola jokatzen du','How it behaves','Comment il se comporte'],'Usos y tradición':['Erabilerak eta tradizioa','Uses and tradition','Usages et tradition'],'Cómo está':['Nola dago','How it is doing','Son état'],'De dónde viene su nombre':['Nondik datorkio izena','Where its name comes from','D’où vient son nom'],
+'Su canto':['Bere kantua','Its song','Son chant'],'Su reclamo':['Bere deia','Its call','Son cri'],'Así suena':['Horrela entzuten da','How it sounds','Son bruit'],'Cuándo se ve en Navarra':['Noiz ikusten da Nafarroan','When it is seen in Navarre','Quand on le voit en Navarre'],'Dónde se ve':['Non ikusten da','Where it is seen','Où on le voit'],'Parientes en Navarra':['Ahaideak Nafarroan','Relatives in Navarre','Cousins en Navarre'],'¡Lo he visto!':['Ikusi dut!','I have seen it!','Je l’ai vu !'],'Visto, en Mi cuaderno':['Ikusia, nire koadernoan','Seen, in my notebook','Vu, dans mon carnet'],'No la molestes ni digas dónde está.':['Ez molestatu eta ez esan non dagoen.','Do not disturb it or say where it is.','Ne la dérange pas et ne dis pas où elle est.'],
+'Zona':['Eremua','Area','Zone'],'Orden':['Ordena','Order','Ordre'],'Toda Navarra':['Nafarroa osoa','All of Navarre','Toute la Navarre'],'Más vistas':['Ikusienak','Most seen','Les plus vues'],'De la A a la Z':['Atik Zra','A to Z','De A à Z'],'Se ven este mes':['Hil honetan ikusten dira','Seen this month','Vues ce mois-ci'],'Con canto':['Kantuarekin','With song','Avec chant'],'especies':['espezie','species','espèces'],'Otro canto':['Beste kantu bat','Another song','Un autre chant'],'Ver su ficha':['Ikusi fitxa','See its page','Voir sa fiche']};
+ ['eu','en','fr'].forEach((k,i)=>{const o=I18N[k]||(I18N[k]={});for(const t in D)if(!(t in o))o[t]=D[t][i];});}catch(e){}
+})();

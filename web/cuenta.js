@@ -25,7 +25,7 @@ const IT='https://identitytoolkit.googleapis.com/v1/accounts:';
 const PRIV_URL='https://basatina.es/privacidad.html#cuentas',NORMAS_URL='https://basatina.es/normas-comunidad.html',BORRAR_URL='https://basatina.es/borrar-cuenta.html';
 const CU_NORMAS=3;   // versión de docs/normas-comunidad.html (3: 9 dic. 2026, sin controles ni radares)
 // lo que se guarda en la cuenta (claves de localStorage). «roads» = Mis carreteras (va dentro de CFG).
-const CU_K=['bnCumple','sitios','diario','notas','agendaMia','dpFav','dpMios','cmMios','cmOcultos','cmVotos','roads','bnaAvatar','bnaFoto'];   // bnaAvatar/bnaFoto: imagen de perfil (perfil-foto.js)
+const CU_K=['bnCumple','sitios','diario','notas','agendaMia','dpFav','dpMios','cmMios','cmOcultos','cmVotos','roads','bnaAvatar','bnaFoto','ffVisto'];   // bnaAvatar/bnaFoto: imagen de perfil (perfil-foto.js)
 const CU_NOM={bnCumple:'Tu cumpleaños',sitios:'Mis sitios secretos',diario:'Mi diario de salidas (sin fotos)',notas:'Notas',agendaMia:'Mi calendario',dpFav:'Equipos y ligas favoritos',dpMios:'Mi calendario deportivo',
   cmMios:'Mis avisos',cmOcultos:'Colaboradores ocultos',cmVotos:'Mis votos',roads:'Mis carreteras',bnaAvatar:'Tu avatar',bnaFoto:'Tu foto'};
 // palabras que no se aceptan en el apodo (además de las de las reglas de Firestore)
