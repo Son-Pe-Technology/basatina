@@ -127,6 +127,20 @@
    "pq": 0
   },
   {
+   "id": "igelalmayelinstantearguedas20261212",
+   "t": "El alma y el instante",
+   "cat": "expo",
+   "f": "2026-12-12",
+   "ff": "2027-01-10",
+   "h": "",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Exposición de Ángela Mejías y Min Hyuk Na · Sábados, de 19:00 a 21:00 h; domingos, de 12:00 a 14:00 h · Visita comentada el 10 de enero, a las 12:30 h",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "panavidad2026tallerinfantildebelenismobalu20261214",
    "t": "Taller infantil de belenismo",
    "cat": "taller",
@@ -155,6 +169,20 @@
    "pq": 0
   },
   {
+   "id": "igmaquinasarcadeenarguedas20261219",
+   "t": "Máquinas arcade en Arguedas",
+   "cat": "otros",
+   "f": "2026-12-19",
+   "ff": "2027-01-06",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Entrada y partidas gratis · Horarios, en el cartel del Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026viifestivaldeliteraturainfant20261220",
    "t": "VII Festival de Literatura Infantil e Ilustración Brif Braf Bruf",
    "cat": "charla",
@@ -167,6 +195,20 @@
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
    "pq": 2
+  },
+  {
+   "id": "igfachadasyescaparatesdenavidaddearguedas20261221",
+   "t": "Fachadas y escaparates de Navidad de Arguedas",
+   "cat": "otros",
+   "f": "2026-12-21",
+   "ff": "2027-01-07",
+   "h": "",
+   "lugar": "Calles de Arguedas",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Concurso de decoración navideña",
+   "src": "La Voz de la Ribera",
+   "pq": 1
   },
   {
    "id": "igpistadehieloderibaforada20261221",
@@ -660,6 +702,20 @@
    "url": "https://www.instagram.com/ayuntamientolarraga/",
    "desc": "Banda de música Alegría Raguesa, dirigida por Mario Merino",
    "src": "Ayuntamiento de Larraga",
+   "pq": 0
+  },
+  {
+   "id": "igtardedecineenarguedas20261227",
+   "t": "Tarde de cine en Arguedas",
+   "cat": "cine",
+   "f": "2026-12-27",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Cortometrajes con artistas locales",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -2178,6 +2234,20 @@
    "pq": 0
   },
   {
+   "id": "igsansilvestredearguedas20261231",
+   "t": "San Silvestre de Arguedas",
+   "cat": "otros",
+   "f": "2026-12-31",
+   "ff": "",
+   "h": "17:00",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Inscripciones a las 16:00 h, en el portal del Ayuntamiento",
+   "src": "La Voz de la Ribera",
+   "pq": 0
+  },
+  {
    "id": "websansilvestredeburladaburlada20261231",
    "t": "San Silvestre de Burlada",
    "cat": "otros",
@@ -2346,6 +2416,20 @@
    "pq": 0
   },
   {
+   "id": "ignovenicadelninoarguedas20270102",
+   "t": "Novenica del Niño",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-05",
+   "h": "16:30",
+   "lugar": "Parroquia San Esteban",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Tradición navideña · El día 5, sorteo de regalos y chocolatada",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026espectaculoinfantilenekantakb20270102",
    "t": "Espectáculo infantil - Ene Kantak",
    "cat": "teatro",
@@ -2473,6 +2557,20 @@
    "url": "https://www.baluarte.com/es/agenda/evento/exposicion-100-anios-de-magia-22dic26-4ene27",
    "desc": "Exposición · De 11:00 a 14:00 y de 17:00 a 20:00 h · 3 €",
    "src": "Baluarte",
+   "pq": 0
+  },
+  {
+   "id": "igkintos2008arguedas20270102",
+   "t": "Kintos 2008",
+   "cat": "otros",
+   "f": "2027-01-02",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Dentro del programa de Navidad de Arguedas",
+   "src": "La Voz de la Ribera",
    "pq": 0
   },
   {
@@ -3013,6 +3111,20 @@
    "pq": 0
   },
   {
+   "id": "igcampeonatoinfantildefutbitodearguedas20270104",
+   "t": "Campeonato infantil de futbito de Arguedas",
+   "cat": "otros",
+   "f": "2027-01-04",
+   "ff": "2027-01-05",
+   "h": "",
+   "lugar": "Polideportivo Miguel Induráin",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 1.º a 6.º de Primaria · Inscripciones en el polideportivo",
+   "src": "La Voz de la Ribera",
+   "pq": 2
+  },
+  {
    "id": "panavidadenlacalleactuaciondeazgaitariakir20270104",
    "t": "Navidad en la calle. Actuación de AZ Gaitariak Iruñea Alde Zaharra",
    "cat": "concierto",
@@ -3178,6 +3290,20 @@
    "url": "https://www.instagram.com/ayto.cabanillas/",
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Cabanillas",
+   "pq": 1
+  },
+  {
+   "id": "igcabalgatadereyesdearguedas20270105",
+   "t": "Cabalgata de Reyes de Arguedas",
+   "cat": "otros",
+   "f": "2027-01-05",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Desde El Estrecho",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Llegada de los Reyes, entrega de llaves y recepción en la calle Real",
+   "src": "La Voz de la Ribera",
    "pq": 1
   },
   {
@@ -3362,6 +3488,20 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "ighendaiafilmfestivalenarguedas20270109",
+   "t": "Hendaia Film Festival en Arguedas",
+   "cat": "cine",
+   "f": "2027-01-09",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Espacio Cultural La Capilla",
+   "pueblo": "Arguedas",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "Proyección de cortometrajes",
+   "src": "La Voz de la Ribera",
+   "pq": 0
   },
   {
    "id": "rt9555-20270109",
