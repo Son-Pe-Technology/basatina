@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-27",
+   "pub": "2026-12-27T13:52Z",
+   "titulo": "El tiempo esta tarde y noche: lluvia en el norte, seco en el sur",
+   "texto": "La tarde de hoy será húmeda en el norte de Navarra con llovizna generalizada. El Pirineo de Roncal y Salazar registrará máximas de 7 grados con unos 4,8 litros previstos y rachas de viento de hasta 53 km/h. Baztan y Bidasoa tendrá máximas de 11 grados con unos 6,3 litros. Sakana y Aralar alcanzará los 8 grados con unos 5,0 litros y rachas de 50 km/h. Ultzama, Esteribar y Auritz también tendrá 8 grados con unos 5,0 litros y rachas de 60 km/h.\n\nEn el centro y sur, el cielo será más nublado y sin apenas lluvia. Pamplona y Cuenca tendrá máximas de 9 grados con solo unos 0,5 litros. El Prepirineo alcanzará 9 grados con tan solo unos 0,2 litros. Tierra Estella y Zona Media permanecerán prácticamente secas con máximas de 9 y 10 grados respectivamente. La Ribera, tanto en Tudela como en Bardenas, será la más cálida con máximas de 12 grados y sin precipitación.\n\nDurante la noche, la llovizna persistirá en el norte. El Pirineo de Roncal y Salazar verá aumentar las rachas de viento hasta 65 km/h, con unos 3,4 litros previstos. Baztan y Bidasoa tendrá llovizna continua con unos 4,5 litros y mínimas de 10 grados. Sakana y Aralar registrará unos 5,2 litros con rachas de 58 km/h. Ultzama, Esteribar y Auritz será la zona más lluviosa del norte con unos 6,0 litros y rachas de 59 km/h, con mínimas de 8 grados.\n\nEn el centro y sur la noche será más tranquila. Pamplona y Cuenca tendrá llovizna débil con apenas 1,0 litro y mínimas de 9 grados. El Prepirineo, Tierra Estella y Zona Media permanecerán nublados sin apenas lluvia, con mínimas entre 8 y 9 grados. La Ribera seguirá sin precipitación significativa y con una noche suave para la época.\n\nLas temperaturas más extremas se registrarán en Pikatua, donde se esperan mínimas de 4 grados esta noche, mientras que Cortes alcanzará los 13 grados esta tarde.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-27T13:52Z",
+    "q": "Sonia"
+   },
+   "clave": "tiempo-2026-12-27-tarde"
+  },
+  {
    "id": "8b488fec8acd",
    "pub": "2026-12-27T11:23Z",
    "titulo": "Dos personas hospitalizadas por inhalación de humo en Tudela",
@@ -93,30 +116,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2026-12-27",
-   "pub": "2026-12-27T04:40Z",
-   "titulo": "El tiempo hoy en Navarra: lluvia en el norte, seco en el sur",
-   "texto": "El domingo se espera un día nublado en casi toda Navarra, con lluvia concentrada en el norte. Baztan y Bidasoa tendrán lluvia segura, con unos 11 litros previstos y probabilidad del 100%. En el Pirineo de Roncal y Salazar, Sakana y Aralar, y Ultzama, Esteribar y Auritz también llueve, sobre todo por la tarde y la noche, con unos 7,9 a 9,7 litros. En estos últimos, se prevé llovizna en Ultzama. Algunos pueblos del norte pueden recibir más: hasta 25,7 litros en el Pirineo, 20,5 en Sakana y 21,3 en Ultzama.\n\nLas temperaturas serán bajas en el norte. El Pirineo tendrá máximas de 8 grados, Sakana de 9, Ultzama de 8, Baztan de 11 grados. Pamplona y Cuenca alcanzarán 10 grados. En el Prepirineo y Tierra Estella, máximas de 9 grados. Zona Media tendrá 10 grados. La Ribera será más cálida: Ribera Alta con 12 grados y Ribera con 13 grados.\n\nEl viento soplará con rachas importantes. Se esperan rachas de 58 km/h en el Pirineo y Tierra Estella, 55 km/h en Sakana y Ultzama, 62 km/h en la Ribera, 53 en Ribera Alta y 50 en Zona Media.\n\nEn el sur, el tiempo será más seco. Pamplona, Prepirineo, Zona Media y la Ribera tendrán cielo nublado sin lluvia o con probabilidades bajas. Solo Tierra Estella puede registrar alguna gota con un 40% de probabilidad.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Eguraldia gaur Nafarroan: euria iparraldean, lehorra hegoaldean",
-    "texto": "Igandean egun hodeitsua espero da Nafarroa ia osoan, eta euria iparraldean pilatuko da. Baztanen eta Bidasoan ziur euria egingo du, 11 litro inguru aurreikusita eta %100eko probabilitatearekin. Erronkari eta Zaraitzuko Pirinioan, Sakanan eta Aralarren, eta Ultzaman, Esteribarren eta Auritzen ere euria egingo du, batez ere arratsaldean eta gauean, 7,9 eta 9,7 litro artean. Azken horietan, zirimiria espero da Ultzaman. Iparraldeko herri batzuek gehiago jaso dezakete: 25,7 litro arte Pirinioan, 20,5 Sakanan eta 21,3 Ultzaman.\n\nTenperaturak baxuak izango dira iparraldean. Pirinioan gehienez 8 gradu izango dira, Sakanan 9, Ultzaman 8 eta Baztanen 11 gradu. Iruñean eta Iruñerrian 10 gradu izango dira. Pirinioaurrean eta Lizarraldean, gehienez 9 gradu. Erdialdean 10 gradu izango dira. Erribera epelagoa izango da: Erribera Garaian 12 gradu eta Erribera 13 gradurekin.\n\nHaizea nabarmen firmatuko du, boladekin. Pirinioan eta Lizarraldean 58 km/h-ko boladak espero dira, Sakanan eta Ultzaman 55 km/h, Erriberan 62 km/h, Erribera Garaian 53 eta Erdialdean 50.\n\nHegoaldean, eguraldia lehorragoa izango da. Iruñean, Pirinioaurrean, Erdialdean eta Erriberan zerua hodeitsu egongo da, euririk gabe edo probabilitate txikiekin. Lizarraldean bakarrik egin dezake tantaren bat, %40ko probabilitatearekin.\n\nOpen-Meteoren aurreikuspena eta AEMETen oharrak, BasatiNAk jasoak.",
-    "h": "399b78104e"
-   }
   },
   {
    "id": "92246c3111c2",
