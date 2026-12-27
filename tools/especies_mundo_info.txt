@@ -26,67 +26,44 @@ Musgos (Bryophyta): España 80 · mundo 80
 Setas (Agaricomycetes): España 600 · mundo 400
 Setas (Pezizomycetes): España 50 · mundo 40
 Líquenes (Lecanoromycetes): España 100 · mundo 80
-Candidatas: 16684 · 334 s
-Con artículo en español: 8784 · 623 s
-Fotos, textos y cantos: 8784 por mirar de 8784
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 500 de 500 especies
-iNaturalist: 500 especies (buscadas por nombre: 0)
-Wikidata: 284 de 284 especies
-iNaturalist: 284 especies (buscadas por nombre: 0)
-Colores calculados al final: 2175
-muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "alarm call, Cri de la femelle assise sur les œufs ô nids, après une alerte", "country": "Algeria", "recordedBy": "Larbi Badaoui", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC808830", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "15 s", "creator": "Larbi Badaoui", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "Larbi Badaoui", "identifier": "https://xeno-canto.org/sounds/uploaded/XYWBPFBYXQ/XC808830-Screen_Recording_20230612_110356_Gallery_12062023.mp3"}}
-muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "alarm call", "country": "Algeria", "recordedBy": "Larbi Badaoui", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC644134", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "7 s", "creator": "Larbi Badaoui", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "Larbi Badaoui", "identifier": "https://xeno-canto.org/sounds/uploaded/XYWBPFBYXQ/XC644134-Chlamydotis%20undulata%283%29.mp3"}}
-muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "saintaardvark", "references": "https://www.inaturalist.org/observations/333183316", "occurrenceRemarks": null, "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730848", "created": "2026-01-02T19:05:26.000+00:00", "creator": "saintaardvark", "publisher": "iNaturalist", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "saintaardvark", "identifier": "https://static.inaturalist.org/sounds/1730848.m4a?1767380726"}}
-muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "United States of America", "recordedBy": "jshields22", "references": "https://www.inaturalist.org/observations/333176040", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730770", "created": "2026-01-02T18:04:05.000+00:00", "creator": "jshields22", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "jshields22", "identifier": "https://static.inaturalist.org/sounds/1730770.m4a?1767377045"}}
-muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "Jamie VanBuskirk", "references": "https://www.inaturalist.org/observations/333318616", "occurrenceRemarks": "Quiet sounds. Observed Black Capped Chickadees.", "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1731766", "created": "2026-01-03T17:53:25.000+00:00", "creator": "Jamie VanBuskirk", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by/4.0/", "rightsHolder": "Jamie VanBuskirk", "identifier": "https://static.inaturalist.org/sounds/1731766.m4a?1767462805"}}
-muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "saintaardvark", "references": "https://www.inaturalist.org/observations/333183243", "occurrenceRemarks": null, "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730847", "created": "2026-01-02T19:04:34.000+00:00", "creator": "saintaardvark", "publisher": "iNaturalist", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "saintaardvark", "identifier": "https://static.inaturalist.org/sounds/1730847.m4a?1767380674"}}
-Fuera de Navarra: 8587 fichas (2908 de España) · con sonido: 1246 · 7245 s
-  Plantas con flor: 2328
-  Aves: 2010
-  Peces: 997
-  Mamíferos: 861
-  Reptiles: 431
-  Anfibios: 320
+Famosa sin encontrar en iNaturalist: Bison bonasus
+Famosa sin encontrar en iNaturalist: Bison bison
+Famosa sin encontrar en iNaturalist: Vicugna vicugna
+Famosa sin encontrar en iNaturalist: Vicugna pacos
+Famosa sin encontrar en iNaturalist: Chinchilla lanigera
+Famosa sin encontrar en iNaturalist: Equus przewalskii
+Famosa sin encontrar en iNaturalist: Strigops habroptila
+Famosa sin encontrar en iNaturalist: Morpho peleides
+Famosa sin encontrar en iNaturalist: Rafflesia arnoldii
+Famosa sin encontrar en iNaturalist: Citrus limon
+Candidatas: 16738 · 355 s
+Sin respuesta de Wikidata: 0 · famosas que se quedan fuera: Bison bonasus, Bison bison, Bos grunniens, Vicugna vicugna, Vicugna pacos, Osphranter rufus, Chinchilla lanigera, Equus przewalskii, Strigops habroptila, Morpho peleides, Dynastes hercules, Goliathus goliatus, Rafflesia arnoldii, Citrus limon
+Con artículo en español: 8838 · 691 s
+Fotos, textos y cantos: 245 por mirar de 8838
+Wikidata: 245 de 245 especies
+iNaturalist: 245 especies (buscadas por nombre: 0)
+Colores calculados al final: 1914
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Senegal", "recordedBy": "Bram Piot", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC337857", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "52 s", "creator": "Bram Piot", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "rightsHolder": "Bram Piot", "identifier": "https://xeno-canto.org/sounds/uploaded/RGSEIIJGHA/XC337857-YellowbilledStork_Ziguinchor_161012_1787_edited.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_17_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_18_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_19_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_22_short.mp3"}}
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Kenya", "recordedBy": "Fernand DEROUSSEN", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC131912", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "39 s", "creator": "Fernand DEROUSSEN", "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/", "rightsHolder": "Fernand DEROUSSEN", "identifier": "https://xeno-canto.org/sounds/uploaded/UXGZWVYDFE/XC131912-1997022016_Mycteria%20ibis_colonie_F%20DEROUSSEN.mp3"}}
+Fuera de Navarra: 8641 fichas (2910 de España) · con sonido: 1255 · 1866 s
+  Plantas con flor: 2340
+  Aves: 2015
+  Peces: 1003
+  Mamíferos: 878
+  Reptiles: 433
+  Anfibios: 324
   Escarabajos: 272
-  Mariposas y polillas: 234
+  Mariposas y polillas: 236
   Coníferas: 176
-  Arañas y escorpiones: 145
+  Arañas y escorpiones: 147
   Setas: 127
   Tiburones y rayas: 119
   Abejas, avispas y hormigas: 87
-  Cangrejos: 73
+  Cangrejos: 76
   Medusas y corales: 66
   Caracoles y babosas: 64
   Helechos: 51
@@ -96,6 +73,6 @@ Fuera de Navarra: 8587 fichas (2908 de España) · con sonido: 1246 · 7245 s
   Chinches y cigarras: 28
   Estrellas y erizos de mar: 27
   Moscas y mosquitos: 25
-  Pulpos y calamares: 13
+  Pulpos y calamares: 14
   Líquenes: 11
   Musgos: 3
