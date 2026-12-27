@@ -273,6 +273,32 @@ def sonidos(k, get):
         vis.add(t); L.append(o)
     return sorted(L[:2], key=lambda o: 0 if o.get("t") == "Canto" else 1)
 
+# ---------- caché ligera: las fotos, textos y cantos ya están en docs/especies/, no se guardan dos veces ----------
+def rehidrata(cache, ruta, n):
+    T = {}
+    for k, c in cache.items():
+        m = c.get("md") if isinstance(c, dict) else None
+        if not m or not str(k).isdigit(): continue
+        i = int(k) % n
+        if i not in T:
+            try: T[i] = json.load(open(ruta % i, encoding="utf-8"))
+            except Exception: T[i] = {}
+        f = T[i].get(k)
+        if f:
+            for a in ("ph", "au", "tx", "u"):
+                if f.get(a): m.setdefault(a, f[a])
+        elif not m.get("ph") and not m.get("nada"): m["v"] = 0      # falta el detalle: se vuelve a pedir
+
+def guarda_ligera(cache, fich):
+    L = {}
+    for k, c in cache.items():
+        c = dict(c)
+        if isinstance(c.get("md"), dict):
+            m = c["md"]; c["md"] = {a: b for a, b in m.items() if a not in ("ph", "au", "tx", "u")}
+            if not m.get("ph"): c["md"]["nada"] = 1
+        L[k] = c
+    json.dump(L, open(fich, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
 # ---------- todo junto ----------
 def completa(C, lista, cache, get, INFO):
     mes = time.gmtime().tm_year * 12 + time.gmtime().tm_mon
@@ -321,6 +347,6 @@ def completa(C, lista, cache, get, INFO):
             for k, c in zip(cp, ex.map(lambda k: color(cache[k]["md"]["ph"][0]["t"]), cp)):
                 if c: cache[k]["md"]["cl"] = c
         paso("colores")
-        json.dump(cache, open("tools/especies_cache.json", "w"), ensure_ascii=False, separators=(",", ":"))
+        print("lote %d hecho" % (num + 1), flush=True)
     for m in MUESTRA: INFO.append("muestra de sonido: " + json.dumps(m, ensure_ascii=False)[:900])
     return {k: C[k].get("md") or {} for k in C}

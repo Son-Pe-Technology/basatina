@@ -217,6 +217,7 @@ def main():
     with cf.ThreadPoolExecutor(6) as ex:
         res = list(ex.map(ficha, list(lista)))
     import especies_media as em
+    em.rehidrata(cache, "docs/especies/%d.json", 500)
     det = em.completa({k: cache[k] for k in lista if cache.get(k, {}).get("s")}, lista, cache, get, INFO)
     out = []; fichas = {}; fuera = 0
     viejas = {str(o["k"]) for o in antiguas()}
@@ -260,7 +261,7 @@ def main():
     from collections import Counter
     T, P, A = Counter(o["g"] for o in out), Counter(o["g"] for o in out if o.get("ph")), Counter(o["g"] for o in out if o.get("au"))
     for g in T: INFO.append("  %s: %d fichas, %d con foto, %d con sonido" % (g, T[g], P[g], A[g]))
-    json.dump(cache, open(CACHE_F, "w"), ensure_ascii=False, separators=(",", ":"))
+    em.guarda_ligera(cache, CACHE_F)
     open("tools/especies_info.txt", "w").write("\n".join(INFO) + "\n")
     print("\n".join(INFO))
     if len(out) < 50:
