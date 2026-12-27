@@ -1,5 +1,5 @@
 {
-"t": "2026-12-27T11:50Z",
+"t": "2026-12-27T12:20Z",
 "items": [
 {
 "t": "Punto de Vista dedicará un ciclo a la creación cinematográfica con videojuegos",
@@ -16,11 +16,25 @@
 "c": "Navarra"
 },
 {
+"t": "El 67% de los navarros pide llevarse a casa la comida que sobra del restaurante",
+"u": "https://www.europapress.es/navarra/noticia-67-navarros-pide-llevarse-casa-comida-sobra-restaurante-20261227121248.html",
+"f": "Europa Press",
+"d": "2026-12-27T11:12Z",
+"c": "Navarra"
+},
+{
 "t": "Emma Watson se gradúa en Oxford siete años después de alejarse del cine",
 "u": "https://www.diariodenavarra.es/noticias/magazine/2026/12/27/emma-watson-gradua-oxford-siete-anos-alejarse-cine-847294-105.html",
 "f": "Diario de Navarra",
 "d": "2026-12-27T11:11Z",
 "c": "Cultura"
+},
+{
+"t": "Defiende en su tesis un \"uso adecuado y consciente\" de la tecnología en las aulas",
+"u": "https://www.europapress.es/navarra/noticia-defiende-tesis-uso-adecuado-consciente-tecnologia-aulas-20261227112149.html",
+"f": "Europa Press",
+"d": "2026-12-27T10:21Z",
+"c": "Navarra"
 },
 {
 "t": "Dos trasladados al hospital por inhalación de humo tras un incendio en una casa en Tudela",
@@ -338,6 +352,13 @@
 "c": "Sucesos"
 },
 {
+"t": "Fotos del día de San Esteban en Barañáin",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/pamplona-comarca/2026/12/26/fotos-dia-san-esteban-baranain.html",
+"f": "Diario de Navarra",
+"d": "2026-12-26T18:44Z",
+"c": "Navarra"
+},
+{
 "t": "Bomberos controlan incendio en remoto paraje de Goizueta",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/controlado-un-incendio-de-vegetacion-en-una-zona-de-dificil-acceso-de-goizueta/",
 "f": "Pamplona Actual",
@@ -371,13 +392,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-26T17:27Z",
 "c": "Navarra"
-},
-{
-"t": "Trasladado un ciclista al hospital tras sufrir una caída en Larraun",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/26/trasladado-ciclista-hospital-sufrir-caida-larraun-847234-25.html",
-"f": "Diario de Navarra",
-"d": "2026-12-26T17:21Z",
-"c": "Deportes"
 },
 {
 "t": "Fotos de la segunda jornada del Torneo Interescolar de Osasuna",
@@ -429,20 +443,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Controlado un incendio de vegetación en Goizueta",
-"u": "https://www.europapress.es/navarra/noticia-controlado-incendio-vegetacion-goizueta-20261226172000.html",
-"f": "Europa Press",
-"d": "2026-12-26T16:20Z",
-"c": "Sucesos"
-},
-{
-"t": "Herido un ciclista de 56 años tras sufrir una caída en Alli",
-"u": "https://www.europapress.es/navarra/noticia-herido-ciclista-56-anos-sufrir-caida-alli-20261226171522.html",
-"f": "Europa Press",
-"d": "2026-12-26T16:15Z",
-"c": "Deportes"
-},
-{
 "t": "Hombre apuñala a tres personas en el parque Etxebarria de Bilbao y es detenido",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-en-bilbao-tras-apunalar-a-tres-personas-en-el-parque-etxebarria/",
 "f": "Pamplona Actual",
@@ -455,6 +455,13 @@
 "f": "Cadena SER",
 "d": "2026-12-26T13:22Z",
 "c": "El tiempo"
+},
+{
+"t": "CGT defienden las pensiones públicas como un \"derecho colectivo\" y rechaza discursos que \"cuestionan su sostenibilidad\"",
+"u": "https://www.europapress.es/navarra/noticia-cgt-defienden-pensiones-publicas-derecho-colectivo-rechaza-discursos-cuestionan-sostenibilidad-20261226132819.html",
+"f": "Europa Press",
+"d": "2026-12-26T12:28Z",
+"c": "Navarra"
 },
 {
 "t": "'Last Christmas' logra un récord histórico en las listas británicas 10 años después de la muerte de George Michael",
@@ -497,6 +504,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-26T11:07Z",
 "c": "Sucesos"
+},
+{
+"t": "Un proyecto piloto busca combatir la soledad no deseada de personas mayores con diversas capacidades",
+"u": "https://www.europapress.es/navarra/noticia-proyecto-piloto-busca-combatir-soledad-no-deseada-personas-mayores-diversas-capacidades-20261226114748.html",
+"f": "Europa Press",
+"d": "2026-12-26T10:47Z",
+"c": "Navarra"
 },
 {
 "t": "La incidencia de la gripe continúa al alza en Navarra con 78 hospitalizados la semana previa a Navidad",
