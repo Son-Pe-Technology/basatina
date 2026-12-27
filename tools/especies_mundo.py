@@ -80,7 +80,7 @@ def main():
         d = det.get(k) or {}; cc = cache[k]
         if not d.get("ph") or sum(len(x[1]) for x in d.get("tx") or []) < 140: continue
         n = d.get("es") or cc["s"]
-        if n != cc["s"] and " " in n and not re.search(r"\bde(l| la)? [A-Z]", n): n = n.split(" ", 1)[0] + " " + n.split(" ", 1)[1].lower()
+        n = em.nombre(n, cc["s"])
         o = {"k": int(k), "g": e["g"], "tp": e["tipo"], "s": cc["s"], "n": n[:1].upper() + n[1:], "c": e["c"], "ph": d["ph"][0]["t"], "w": 1}
         if e["es"]: o["es"] = 1
         if d.get("eu"): o["eu"] = d["eu"][:1].upper() + d["eu"][1:]

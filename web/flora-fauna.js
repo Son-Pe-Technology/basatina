@@ -161,6 +161,7 @@ function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)retur
   L=E.filter(o=>{if(!o.arb)return true;const q=por.get(nm(o.s));if(q){q.arb=o.arb;return false;}return true;});L._de=E;
   P={};L.forEach(o=>{if(o.k)P[o.k]=o;const c=CASA[o.s];if(c){o.ph=c[0];o.cl=c[2];o.casa=c;}});return L;}
 // las de fuera de Navarra: {t, e} de mundo.json, una vez por visita
+const CONMU=false;   // true cuando docs/especies/mundo.json ya está publicado
 let MU=null,MUp=null;
 function mundo(){if(MU)return Promise.resolve(MU);if(MUp)return MUp;MUp=(async()=>{for(const b of BASES){try{const r=await fetch(b+'mundo.json');if(r.ok){const j=await r.json();j.e.forEach(o=>{o.w=1;o.z=[];if(!P[o.k])P[o.k]=o;});return MU=j;}}catch(e){}}MUp=null;return null;})();return MUp;}
 const ambito=()=>{const A=lista();if(S.amb==='na'||!MU)return A;return S.amb==='es'?A.concat(MU.e.filter(o=>o.es)):A.concat(MU.e);};
@@ -201,7 +202,7 @@ function ir(v,x){calla();const antes=S.v;Object.assign(S,{v,n:60},x||{});
 let PARA=0;
 function atras(){if(S.v==='portada')return;ir('portada',{q:'',g:'',z:'',sub:'',ord:'vistas'});}
 const AMB=[['na','Navarra'],['es','España'],['mu','Mundo']];
-const bAmb=()=>`<div class="ffAmb" role="group" aria-label="${X(T('Dónde'))}">${AMB.map(([k,n])=>`<button data-amb="${k}" aria-pressed="${S.amb===k}" class="${S.amb===k?'on':''}">${X(T(n))}</button>`).join('')}</div>`;
+const bAmb=()=>!CONMU?'':`<div class="ffAmb" role="group" aria-label="${X(T('Dónde'))}">${AMB.map(([k,n])=>`<button data-amb="${k}" aria-pressed="${S.amb===k}" class="${S.amb===k?'on':''}">${X(T(n))}</button>`).join('')}</div>`;
 function ponAmb(){root.querySelectorAll('[data-amb]').forEach(b=>b.onclick=async()=>{const k=b.dataset.amb;if(k===S.amb)return;
   if(k!=='na'&&!MU){b.textContent=T('Cargando…');const m=await mundo();if(!b.isConnected)return;if(!m){avisa('No se han podido cargar. Mira si tienes conexión.');pinta();return;}}
   S.amb=k;S.z='';S.sub='';S.n=60;if(S.ord==='mes'&&k!=='na')S.ord='vistas';pinta();});}
@@ -241,12 +242,12 @@ function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...n
     if(S.ord==='mes')F=F.filter(o=>o.m&&o.m[mes]>0&&o.m[mes]>=Math.max(...o.m)*.25).sort((a,b)=>b.m[mes]-a.m[mes]);
     else if(S.ord==='az')F.sort((a,b)=>(a.n===a.s)-(b.n===b.s)||a.n.localeCompare(b.n,'es'));
     else F.sort((a,b)=>(a.w||0)-(b.w||0)&&S.amb==='es'?(a.w||0)-(b.w||0):q?(N(b.n).startsWith(q)-N(a.n).startsWith(q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
-    $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`+(q&&S.amb!=='mu'?`<button class="ffBt ambar" id="ffFu">${X(T('Buscar en todo el mundo'))}</button>`:'');
+    $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`+(CONMU&&q&&S.amb!=='mu'?`<button class="ffBt ambar" id="ffFu">${X(T('Buscar en todo el mundo'))}</button>`:'');
     if($('ffFu'))$('ffFu').onclick=()=>{const b=root.querySelector('[data-amb="mu"]');if(b)b.click();};
     if(F.length)muro(F,$('ffR').querySelector('.ffMu'));};
   R();let tm=0;$('ffQ').oninput=e=>{S.q=e.target.value;clearTimeout(tm);tm=setTimeout(R,180);};
   if($('ffZ'))$('ffZ').onchange=e=>{S.z=e.target.value;R();};$('ffO').onchange=e=>{S.ord=e.target.value;R();};if($('ffS'))$('ffS').onchange=e=>{S.sub=e.target.value;R();};}
-function pCuaderno(){const v=visto(),A=MU?lista().concat(MU.e):lista();if(!MU&&Object.keys(v).some(k=>!A.some(o=>idv(o)===k)))mundo().then(m=>{if(m&&S.v==='cuaderno')pCuaderno();});const R=A.filter(o=>v[idv(o)]).sort((a,b)=>String(v[idv(b)]).localeCompare(String(v[idv(a)])));
+function pCuaderno(){const v=visto(),A=MU?lista().concat(MU.e):lista();if(!MU&&CONMU&&Object.keys(v).some(k=>!A.some(o=>idv(o)===k)))mundo().then(m=>{if(m&&S.v==='cuaderno')pCuaderno();});const R=A.filter(o=>v[idv(o)]).sort((a,b)=>String(v[idv(b)]).localeCompare(String(v[idv(a)])));
   pon(cab('Mi cuaderno')+(R.length?`<div class="ffCnt">${R.length} ${X(T(R.length===1?'especie vista':'especies vistas'))}</div>${MURO}`:`<p class="ffVac">${X(T('Todavía está vacío. Cuando veas una planta o un animal, abre su ficha y pulsa «¡Lo he visto!».'))}</p>`));
   root.querySelector('[data-at]').onclick=atras;if(R.length)muro(R,root.querySelector('.ffMu'));}
 

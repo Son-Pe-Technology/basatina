@@ -228,8 +228,7 @@ def main():
         if not d.get("ph") and k not in viejas: fuera += 1; continue
         sens = cc.get("iu") in ("CR", "EN", "VU") or SENSIBLES.search(cc["s"]) or cc.get("fam") in FAM_SENSIBLES
         n = d.get("es") or cc["es"] or (cc["w"]["t"] if cc.get("w") and norm(cc["w"]["t"]) != norm(cc["s"]) else "") or cc["s"]
-        if n != cc["s"] and " " in n and sum(p[:1].isupper() for p in n.split()[1:]) and not re.search(r"\bde [A-Z]", n):   # «Buitre Leonado» -> «Buitre leonado»
-            n = n.split(" ", 1)[0] + " " + n.split(" ", 1)[1].lower()
+        n = em.nombre(n, cc["s"])
         o = {"k": int(k), "g": e["g"], "tp": e["tipo"], "s": cc["s"], "n": n[:1].upper() + n[1:], "f": cc.get("fam", ""), "c": e["c"],
              "z": [[ZN.index(z), c] for z, c in sorted(zonas.items(), key=lambda z: -z[1])[:5]], "m": meses}
         eu = d.get("eu") or cc.get("eu")

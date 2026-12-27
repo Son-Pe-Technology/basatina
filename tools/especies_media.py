@@ -199,7 +199,7 @@ def texto(k, C, wd, tipo, get):
     return {"tx": tx, "u": "https://es.wikipedia.org/wiki/" + urllib.parse.quote(pg.get("title", tit).replace(" ", "_"))} if tx else None
 
 # nombres de aquí para las especies más conocidas, y palabras que delatan un nombre de América
-AMERICA = re.compile(r"acocil|catarina|guajolote|nanacate|chapul[ií]n|mayate|zacate|quelite|palomilla|chipe|jicote|zopilote|mestizo|yerba|dormilon|esfinge colibr[ií]|chochin|motas|cochinilla roller|diente de le[oó]n com[uú]n|abejorro carpintero", re.I)
+AMERICA = re.compile(r"acocil|catarina|guajolote|nanacate|chapul[ií]n|mayate|zacate|quelite|palomilla|chipe|jicote|zopilote|mestizo|yerba|dormilon|motas|oyamel|coyote|chipotle|chivitos|cucumelo|tejamanil|pelom[eé]n|de la papa|repisa|cochinilla roller|diente de le[oó]n com[uú]n|abejorro carpintero", re.I)
 NOMBRES = {"Procambarus clarkii": "Cangrejo rojo americano", "Austropotamobius pallipes": "Cangrejo de río autóctono", "Apis mellifera": "Abeja de la miel", "Sus scrofa": "Jabalí",
  "Sciurus vulgaris": "Ardilla roja", "Boletus edulis": "Hongo blanco", "Coccinella septempunctata": "Mariquita de siete puntos", "Fagus sylvatica": "Haya", "Quercus ilex": "Encina", "Bellis perennis": "Margarita",
  "Schizophyllum commune": "Esquizofilo común", "Stereum hirsutum": "Estereo peludo", "Fomes fomentarius": "Hongo yesquero", "Lactarius deliciosus": "Níscalo", "Calocybe gambosa": "Perretxiko", "Amanita phalloides": "Oronja verde",
@@ -207,6 +207,28 @@ NOMBRES = {"Procambarus clarkii": "Cangrejo rojo americano", "Austropotamobius p
  "Vulpes vulpes": "Zorro", "Meles meles": "Tejón", "Erinaceus europaeus": "Erizo", "Capreolus capreolus": "Corzo", "Cervus elaphus": "Ciervo", "Ursus arctos": "Oso pardo", "Turdus merula": "Mirlo común", "Taraxacum officinale": "Diente de león",
  "Papaver rhoeas": "Amapola", "Urtica dioica": "Ortiga", "Rubus ulmifolius": "Zarzamora", "Rosa canina": "Rosal silvestre", "Taxus baccata": "Tejo", "Ilex aquifolium": "Acebo", "Quercus robur": "Roble", "Castanea sativa": "Castaño",
  "Pteridium aquilinum": "Helecho común", "Vespa velutina": "Avispa asiática", "Vespa crabro": "Avispón europeo", "Mantis religiosa": "Mantis religiosa", "Lucanus cervus": "Ciervo volante", "Rosalia alpina": "Rosalia alpina", "Tettigonia viridissima": "Saltamontes verde", "Gryllus campestris": "Grillo campestre"}
+
+# nombres repasados a mano (mandan sobre todos): tools/especies_nombres.json, «científico»: «nombre». Se puede editar en GitHub
+try: NOMBRES.update(json.load(open("tools/especies_nombres.json", encoding="utf-8")))
+except Exception as e: print("especies_nombres.json:", e)
+
+def nombre(n, sci):
+    """Deja el nombre común limpio; si en realidad es un nombre científico, devuelve el científico de la ficha."""
+    if NOMBRES.get(sci): return NOMBRES[sci]
+    n = re.sub(r"\s+", " ", str(n or "")).strip().strip('"«»').split(";")[0].strip()
+    if "," in n and not re.search(r"\bde\b.*,", n): n = n.split(",")[0].strip()
+    if not n or AMERICA.search(n): return sci
+    w, c = n.lower().split(" "), sci.lower().split(" ")
+    raiz = lambda x: re.sub(r"(us|um|is|a|e)$", "", x)
+    latin = len(w) == 2 and len(c) > 1 and w[1] != "de" and (
+        w[1] == c[1] or (raiz(w[1]) == raiz(c[1]) and w[1] != "común" and re.search(r"(us|um|is)$", w[1]))
+        or (w[0] == c[0] and re.search(r"(us|um|is|ae|i|ens|ans|ex|ior|ata)$", w[1])) or (re.search(r"(us|um|is|on)$", w[0]) and re.search(r"(us|um|is|ae|i)$", w[1])))
+    if re.search(r"[(×]|subsp|\bvar\.|\bex$", n) or latin: return sci
+    if len(w) == 1 and w[0] == c[0] and w[0] not in ("salvia", "verbena", "valeriana", "avena", "saponaria", "rubia", "pulmonaria", "bistorta", "carlina", "retama", "arenaria", "malva", "gobio"): return sci
+    if " " in n and not re.search(r"\b(?:de|del|de la|San|Santa) [A-ZÁÉÍÓÚ]", n): n = w[0] + " " + " ".join(w[1:])
+    elif " " in n:   # «Culebra de Escalera» -> «Culebra de escalera», pero «Víbora de Seoane» se queda
+        n = re.sub(r"\b(Cola|Turbera|Escalera|Collar|Banda|Hoja|Cuatro|Puntas|Ojos|Tubo|Invernadero|Puente|Jard[ií]n|Europea|Mediterr[aá]nea|Barrada|Roja|Larga|Claras|Estrecha|Manchas|Oscuras|Blancas|Austr[ií]aco|Quel[ií]ceros|Verdes|Pajaro|Gato|Río|Invierno|Madera|P[uú]rpura|Pájaro|Espada|Occidental)\b", lambda m: m.group(1).lower(), n)
+    return n[:1].upper() + n[1:]
 
 # ---------- cantos: xeno-canto e iNaturalist a través de GBIF ----------
 SON = {"Aves": 2, "Anfibios": 1, "Saltamontes y grillos": 1, "Mamíferos": 1, "Chinches y cigarras": 1}
