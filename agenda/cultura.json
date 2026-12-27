@@ -155,20 +155,6 @@
    "pq": 1
   },
   {
-   "id": "pafestivalsantaspascuas2026conciertokiliki20261225",
-   "t": "Concierto",
-   "cat": "concierto",
-   "f": "2026-12-25",
-   "ff": "",
-   "h": "19:45",
-   "lugar": "Zentral Café Teatro",
-   "pueblo": "Pamplona",
-   "url": "https://www.pamplona.es/actualidad/eventos/festival-santas-pascuas-2026-concierto-kiliki-ezezez",
-   "desc": "Festival Santas Pascuas 2026",
-   "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
    "id": "paconciertochuchinibanezconelultimotragono20261226",
    "t": "Chuchín Ibañez \"Con el último trago... nos vamos\"",
    "cat": "concierto",
@@ -208,36 +194,6 @@
    "url": "https://www.pamplona.es/actualidad/eventos/espectaculo-de-humor-gonzalo-jimenez-baluarte",
    "desc": "Espectacúlo de Humor",
    "src": "Ayuntamiento de Pamplona",
-   "pq": 0
-  },
-  {
-   "id": "rt9580-20261226",
-   "t": "Paüra",
-   "cat": "teatro",
-   "f": "2026-12-26",
-   "ff": "",
-   "h": "18:00",
-   "lugar": "Altsasuko Iortia Kultur Gunea",
-   "pueblo": "Alsasua",
-   "url": "https://redteatrosnavarra.com/es/agenda/pa%C3%BCra-9580",
-   "desc": "Función en castellano · 7 € (en taquilla, 9 €)",
-   "src": "Red de Teatros de Navarra",
-   "precio": "7 € (en taquilla, 9 €)",
-   "pq": 0
-  },
-  {
-   "id": "rt9738-20261226",
-   "t": "TONI BRIGHT, magia de la mente: Creer es Poder",
-   "cat": "teatro",
-   "f": "2026-12-26",
-   "ff": "",
-   "h": "18:00",
-   "lugar": "Auditorio Barañain",
-   "pueblo": "Barañáin",
-   "url": "https://redteatrosnavarra.com/es/agenda/toni-bright-magia-de-la-mente-creer-es-poder-9738",
-   "desc": "Función en castellano · 8 €",
-   "src": "Red de Teatros de Navarra",
-   "precio": "8 €",
    "pq": 0
   },
   {
@@ -2822,6 +2778,21 @@
    "pq": 0
   },
   {
+   "id": "rt9862-20270123",
+   "t": "ZIP",
+   "cat": "teatro",
+   "f": "2027-01-23",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio del Carmen de Sangüesa",
+   "pueblo": "Sangüesa",
+   "url": "https://redteatrosnavarra.com/es/agenda/zip-9862",
+   "desc": "Función en sin texto · 12 €",
+   "src": "Red de Teatros de Navarra",
+   "precio": "12 €",
+   "pq": 1
+  },
+  {
    "id": "rt9841-20270123",
    "t": "sin",
    "cat": "teatro",
@@ -2925,6 +2896,21 @@
    "src": "Red de Teatros de Navarra",
    "precio": "4 €",
    "pq": 2
+  },
+  {
+   "id": "rt9863-20270130",
+   "t": "Etena Dena",
+   "cat": "teatro",
+   "f": "2027-01-30",
+   "ff": "",
+   "h": "19:30",
+   "lugar": "Auditorio del Carmen de Sangüesa",
+   "pueblo": "Sangüesa",
+   "url": "https://redteatrosnavarra.com/es/agenda/etena-dena-9863",
+   "desc": "Función en sin texto · 7 € (en taquilla, 9 €)",
+   "src": "Red de Teatros de Navarra",
+   "precio": "7 € (en taquilla, 9 €)",
+   "pq": 0
   },
   {
    "id": "rt9593-20270130",
@@ -3402,5 +3388,5 @@
    "pq": 0
   }
  ],
- "act": "2026-12-26 11:56"
+ "act": "2026-12-27 12:04"
 }
