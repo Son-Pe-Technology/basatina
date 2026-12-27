@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "8b488fec8acd",
+   "pub": "2026-12-27T11:23Z",
+   "titulo": "Dos personas hospitalizadas por inhalación de humo en Tudela",
+   "texto": "Una vivienda en la calle Ernestina de Champourcín de Tudela ha registrado un fuego en su cocina durante la madrugada de este domingo. El suceso, que ocurrió alrededor de las 00:50 horas, provocó que dos personas fueran trasladadas al Hospital Reina Sofía con afectación por humo.\n\nSegún informan los medios, los afectados presentaban lesiones leves. Los servicios de emergencia acudieron al domicilio con efectivos del cuerpo de extinción local, una dotación sanitaria de soporte vital básico y la Policía Local. Las labores de extinción se completaron antes de las 01:20 horas.\n\nAmbas personas recibieron asistencia médica en el hospital tudelano, donde fueron atendidas por sus síntomas derivados de la inhalación de los gases tóxicos del incendio.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/27/dos-trasladados-hospital-inhalacion-humo-incendio-casa-tudela-847291-22.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/dos-jovenes-trasladados-al-hospital-por-inhalacion-de-humo-en-el-incendio-de-una-cocina-en-tudela/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-dos-intoxicados-inhalacion-humo-incendio-vivienda-tudela-20261227103146.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-27T11:23Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "97755f59fc1e",
    "pub": "2026-12-27T11:05Z",
    "titulo": "Toni Bou compite en el Mundial de X-Trial en el Navarra Arena",
@@ -2484,29 +2510,6 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/residuos-acumulados-y-pales-sin-permiso-destapan-un-posible-delito-ambiental-en-la-barranca/"
     }
    ]
-  },
-  {
-   "id": "7607a806513c",
-   "pub": "2026-12-11T05:05Z",
-   "titulo": "Osasuna prepara su visita al Bernabéu con sesiones en Tajonar",
-   "texto": "El equipo de Jagoba Arrasate completó este jueves su segundo entrenamiento de la semana en Tajonar, pensando en el partido contra el Real Madrid en el Santiago Bernabéu el domingo 13 de diciembre a las 21:00.\n\nDurante la sesión matinal con acceso para aficionados, los jugadores trabajaron aspectos técnicos, realizaron rondos y ejercicios de juego. En cuanto a las lesiones, Moi Gómez realizó trabajo diferenciado respecto al grupo, mientras que Aitor Fernández y Abel Bretones continuaron su recuperación.\n\nEl club ha programado otro entrenamiento este viernes, que comenzará a las 10:30 en Tajonar, nuevamente abierto a los seguidores. El sábado llegará el último ensayo previo a la salida hacia Madrid, en esta ocasión a puerta cerrada.\n\nMás allá de lo deportivo, según el Diario de Navarra, la afición rojilla presenta 113 expedientes con ocho propuestas de demandas hacia el club. El mismo medio informa de que Osasuna sigue de cerca la evolución de Anai Morales.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/113-expedientes-ocho-propuestas-demandas-aficion-osasuna-845437-32.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/11/osasuna-sigue-cerca-recuperacion-anai-morales-845439-32.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-completa-su-segunda-sesion-de-entrenamiento-para-preparar-el-duelo-en-el-bernabeu/"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-27T11:05Z"
