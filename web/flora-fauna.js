@@ -5,7 +5,7 @@
    - Cada ficha lleva el color de su propia foto (o.cl, lo calcula el robot).
    - Los pájaros (y ranas, grillos y algún mamífero) llevan su canto.
    - «¿Quién canta?»: acertar el pájaro. «Mi cuaderno»: lo que has visto (localStorage ffVisto; viaja con la cuenta).
-   - Tres botones: Navarra, España y Mundo. Las de fuera (docs/especies/mundo.json, robot tools/especies_mundo.py) se piden al tocarlos.
+   - Dos botones: Navarra y Mundo (España va dentro de Mundo). Las de fuera (docs/especies/mundo.json, robot tools/especies_mundo.py) se piden al tocarlos.
    Datos: web/especies.js (la lista) y docs/especies/N.json (fotos, textos y cantos; N = clave de GBIF mod 500), del
    robot tools/especies.py + tools/especies_media.py. El detalle se pide a basatina.es al abrir cada ficha.
    Las pantallas de antes que siguen: «Temporada» (menu6.js) y «Flores para tu jardín» (mejoras.js), desde la portada.
@@ -119,7 +119,7 @@ const st=document.createElement('style');st.textContent=`
 .ffJu{display:flex;align-items:center;gap:14px;background:#f2b632;color:#231a02;border-radius:22px;padding:16px}
 #ffRoot .ffPl{flex:none;width:62px;height:62px;border:0;border-radius:50%;background:#231a02;color:#f2b632;display:grid;place-items:center}
 .ffJu .ffOnda{flex:1}
-.ffAmb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.ffAmb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
 html body #t-biodiversidad.ffOn #ffRoot .ffAmb button{min-height:48px;border:1px solid #5d7466!important;border-radius:16px;background:#22372b!important;color:#fff!important;font-size:16px;font-weight:700;padding:6px}
 html body #t-biodiversidad.ffOn #ffRoot .ffAmb button.on{background:#fff!important;color:#14221a!important;border-color:#fff!important}
 .ffE .fu{display:inline-block;margin-top:7px;padding:2px 8px;border-radius:9px;background:rgba(255,255,255,.92);color:#1c2020;font-size:12.5px;font-weight:700}
@@ -166,7 +166,7 @@ function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)retur
 const CONMU=true;    // docs/especies/mundo.json ya está publicado (27 dic. 2026)
 let MU=null,MUp=null;
 function mundo(){if(MU)return Promise.resolve(MU);if(MUp)return MUp;MUp=(async()=>{for(const b of BASES){try{const r=await fetch(b+'mundo.json');if(r.ok){const j=await r.json();j.e.forEach(o=>{o.w=1;o.z=[];if(!P[o.k])P[o.k]=o;});return MU=j;}}catch(e){}}MUp=null;return null;})();return MUp;}
-const ambito=()=>{const A=lista();if(S.amb==='na'||!MU)return A;return S.amb==='es'?A.concat(MU.e.filter(o=>o.es)):A.concat(MU.e);};
+const ambito=()=>{const A=lista();return S.amb==='na'||!MU?A:A.concat(MU.e);};
 const TR={};
 async function detalle(o){if(!o.k)return {};const n=o.w?'m/'+o.k%1000:o.k%500;if(TR[n])return TR[n][o.k]||{};
   for(const b of BASES){try{const r=await fetch(b+n+'.json?v='+encodeURIComponent((o.w?MU&&MU.t:(window.ESPECIES||{}).t)||''));if(r.ok){TR[n]=await r.json();return TR[n][o.k]||{};}}catch(e){}}
@@ -203,7 +203,7 @@ function ir(v,x){calla();const antes=S.v;Object.assign(S,{v,n:60},x||{});
   pinta();sube();setTimeout(sube,60);setTimeout(sube,250);}
 let PARA=0;
 function atras(){if(S.v==='portada')return;ir('portada',{q:'',g:'',z:'',sub:'',ord:'vistas'});}
-const AMB=[['na','Navarra'],['es','España'],['mu','Mundo']];
+const AMB=[['na','Navarra'],['mu','Mundo']];
 const bAmb=()=>!CONMU?'':`<div class="ffAmb" role="group" aria-label="${X(T('Dónde'))}">${AMB.map(([k,n])=>`<button data-amb="${k}" aria-pressed="${S.amb===k}" class="${S.amb===k?'on':''}">${X(T(n))}</button>`).join('')}</div>`;
 function ponAmb(){root.querySelectorAll('[data-amb]').forEach(b=>b.onclick=async()=>{const k=b.dataset.amb;if(k===S.amb)return;
   if(k!=='na'&&!MU){b.textContent=T('Cargando…');const m=await mundo();if(!b.isConnected)return;if(!m){avisa('No se han podido cargar. Mira si tienes conexión.');pinta();return;}}
@@ -219,7 +219,7 @@ function pinta(){modo();const A=ambito();
    <button class="ffCaja ffVerde ffFila" data-v="cuaderno"><div><h3>${X(T('Mi cuaderno'))}</h3><p>${X(T('Marca lo que has visto y mira cuántas especies llevas.'))}</p></div><span class="ffNum">${nv}</span></button>
    <button class="ffCaja ffVerde ffFila" data-v="temporada"><div><h3>${X(T('Temporada'))}</h3><p>${X(T('Qué setas y frutos se recogen cada mes.'))}</p></div></button>
    <button class="ffCaja ffVerde ffFila" data-v="jardin"><div><h3>${X(T('Flores para tu jardín'))}</h3><p>${X(T('Cuáles van bien en tu zona y cómo cuidarlas.'))}</p></div></button>
-   <p class="ffCnt" style="margin-top:18px">${A.length.toLocaleString('es-ES')} ${X(T(S.amb==='na'?'fichas de especies vistas en Navarra. No damos sitios exactos de ninguna.':S.amb==='es'?'fichas de Navarra y del resto de España.':'fichas de Navarra, de España y del mundo.'))}</p>`);ponAmb();
+   <p class="ffCnt" style="margin-top:18px">${A.length.toLocaleString('es-ES')} ${X(T(S.amb==='na'?'fichas de especies vistas en Navarra. No damos sitios exactos de ninguna.':'fichas de Navarra y del resto del mundo.'))}</p>`);ponAmb();
   root.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>ir('lista',{g:b.dataset.g,q:'',z:'',sub:''}));
   root.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>ir(b.dataset.v));
   $('ffQ').oninput=e=>{const q=e.target.value;if(N(q).trim().length<2)return;S.q=q;S.v='lista';S.g='';S.n=60;pinta();const i=$('ffQ');i.focus();i.setSelectionRange(q.length,q.length);};}
@@ -245,7 +245,7 @@ function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...n
     if(S.ord==='canto')F=F.filter(o=>o.au);
     if(S.ord==='mes')F=F.filter(o=>o.m&&o.m[mes]>0&&o.m[mes]>=Math.max(...o.m)*.25).sort((a,b)=>b.m[mes]-a.m[mes]);
     else if(S.ord==='az')F.sort((a,b)=>(a.n===a.s)-(b.n===b.s)||a.n.localeCompare(b.n,'es'));
-    else F.sort((a,b)=>!q&&(a.w||0)-(b.w||0)&&S.amb==='es'?(a.w||0)-(b.w||0):q?(punt(b,q)-punt(a,q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
+    else F.sort((a,b)=>q?(punt(b,q)-punt(a,q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
     $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`+(CONMU&&q&&S.amb!=='mu'?`<button class="ffBt ambar" id="ffFu">${X(T('Buscar en todo el mundo'))}</button>`:'');
     if($('ffFu'))$('ffFu').onclick=()=>{const b=root.querySelector('[data-amb="mu"]');if(b)b.click();};
     if(F.length)muro(F,$('ffR').querySelector('.ffMu'));};
