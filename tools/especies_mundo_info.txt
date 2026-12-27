@@ -1,0 +1,101 @@
+Aves (Aves): España 420 · mundo 2500
+Mamíferos (Mammalia): España 110 · mundo 1200
+Reptiles (Reptilia): España 90 · mundo 900
+Anfibios (Amphibia): España 35 · mundo 500
+Peces (Actinopterygii): España 450 · mundo 1000
+Tiburones y rayas (Elasmobranchii): España 40 · mundo 150
+Mariposas y polillas (Lepidoptera): España 1000 · mundo 1000
+Libélulas (Odonata): España 80 · mundo 250
+Escarabajos (Coleoptera): España 500 · mundo 400
+Saltamontes y grillos (Orthoptera): España 200 · mundo 150
+Abejas, avispas y hormigas (Hymenoptera): España 250 · mundo 250
+Chinches y cigarras (Hemiptera): España 250 · mundo 200
+Moscas y mosquitos (Diptera): España 150 · mundo 150
+Arañas y escorpiones (Arachnida): España 250 · mundo 300
+Caracoles y babosas (Gastropoda): España 250 · mundo 250
+Pulpos y calamares (Cephalopoda): España 20 · mundo 40
+Almejas y mejillones (Bivalvia): España 80 · mundo 60
+Cangrejos (Malacostraca): España 120 · mundo 200
+Medusas y corales (Cnidaria): España 60 · mundo 150
+Estrellas y erizos de mar (Echinodermata): España 40 · mundo 80
+Plantas con flor (Magnoliopsida): España 3000 · mundo 2500
+Plantas con flor (Liliopsida): España 900 · mundo 1000
+Coníferas (Pinopsida): España 45 · mundo 250
+Helechos (Polypodiopsida): España 80 · mundo 150
+Musgos (Bryophyta): España 80 · mundo 80
+Setas (Agaricomycetes): España 600 · mundo 400
+Setas (Pezizomycetes): España 50 · mundo 40
+Líquenes (Lecanoromycetes): España 100 · mundo 80
+Candidatas: 16684 · 334 s
+Con artículo en español: 8784 · 623 s
+Fotos, textos y cantos: 8784 por mirar de 8784
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 500 de 500 especies
+iNaturalist: 500 especies (buscadas por nombre: 0)
+Wikidata: 284 de 284 especies
+iNaturalist: 284 especies (buscadas por nombre: 0)
+Colores calculados al final: 2175
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "alarm call, Cri de la femelle assise sur les œufs ô nids, après une alerte", "country": "Algeria", "recordedBy": "Larbi Badaoui", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC808830", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "15 s", "creator": "Larbi Badaoui", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "Larbi Badaoui", "identifier": "https://xeno-canto.org/sounds/uploaded/XYWBPFBYXQ/XC808830-Screen_Recording_20230612_110356_Gallery_12062023.mp3"}}
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "alarm call", "country": "Algeria", "recordedBy": "Larbi Badaoui", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC644134", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "7 s", "creator": "Larbi Badaoui", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "Larbi Badaoui", "identifier": "https://xeno-canto.org/sounds/uploaded/XYWBPFBYXQ/XC644134-Chlamydotis%20undulata%283%29.mp3"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "saintaardvark", "references": "https://www.inaturalist.org/observations/333183316", "occurrenceRemarks": null, "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730848", "created": "2026-01-02T19:05:26.000+00:00", "creator": "saintaardvark", "publisher": "iNaturalist", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "saintaardvark", "identifier": "https://static.inaturalist.org/sounds/1730848.m4a?1767380726"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "United States of America", "recordedBy": "jshields22", "references": "https://www.inaturalist.org/observations/333176040", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730770", "created": "2026-01-02T18:04:05.000+00:00", "creator": "jshields22", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by-nc/4.0/", "rightsHolder": "jshields22", "identifier": "https://static.inaturalist.org/sounds/1730770.m4a?1767377045"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "Jamie VanBuskirk", "references": "https://www.inaturalist.org/observations/333318616", "occurrenceRemarks": "Quiet sounds. Observed Black Capped Chickadees.", "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1731766", "created": "2026-01-03T17:53:25.000+00:00", "creator": "Jamie VanBuskirk", "publisher": "iNaturalist", "license": "http://creativecommons.org/licenses/by/4.0/", "rightsHolder": "Jamie VanBuskirk", "identifier": "https://static.inaturalist.org/sounds/1731766.m4a?1767462805"}}
+muestra de sonido: {"datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7", "behavior": null, "country": "Canada", "recordedBy": "saintaardvark", "references": "https://www.inaturalist.org/observations/333183243", "occurrenceRemarks": null, "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode", "media": {"type": "Sound", "format": "audio/mp4", "references": "https://www.inaturalist.org/sounds/1730847", "created": "2026-01-02T19:04:34.000+00:00", "creator": "saintaardvark", "publisher": "iNaturalist", "license": "http://creativecommons.org/publicdomain/zero/1.0/", "rightsHolder": "saintaardvark", "identifier": "https://static.inaturalist.org/sounds/1730847.m4a?1767380674"}}
+Fuera de Navarra: 8587 fichas (2908 de España) · con sonido: 1246 · 7245 s
+  Plantas con flor: 2328
+  Aves: 2010
+  Peces: 997
+  Mamíferos: 861
+  Reptiles: 431
+  Anfibios: 320
+  Escarabajos: 272
+  Mariposas y polillas: 234
+  Coníferas: 176
+  Arañas y escorpiones: 145
+  Setas: 127
+  Tiburones y rayas: 119
+  Abejas, avispas y hormigas: 87
+  Cangrejos: 73
+  Medusas y corales: 66
+  Caracoles y babosas: 64
+  Helechos: 51
+  Libélulas: 48
+  Almejas y mejillones: 36
+  Saltamontes y grillos: 35
+  Chinches y cigarras: 28
+  Estrellas y erizos de mar: 27
+  Moscas y mosquitos: 25
+  Pulpos y calamares: 13
+  Líquenes: 11
+  Musgos: 3
