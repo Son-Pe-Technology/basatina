@@ -340,19 +340,19 @@ def ordena(md):
 # ---------- setas: rasgos (láminas, esporada…) y aviso de tóxica, de Wikidata (CC0) ----------
 # De Wikidata solo se cree lo malo: si dice «tóxica» se avisa; si dice «comestible» NO se usa. Lo que se come lo dice el BOE (web/flora-fauna.js).
 RAS = {"P783": "Debajo del sombrero", "P784": "Sombrero", "P785": "Láminas y pie", "P786": "Pie", "P787": "Color de las esporas", "P788": "De qué vive"}
-VAL = {"gills": "láminas", "pores": "poros", "teeth": "aguijones", "ridges": "pliegues", "smooth": "liso", "gleba": "gleba (masa de esporas por dentro)",
+VAL = {"gills": "láminas", "lamella": "láminas", "semi-spherical": "media esfera", "no mushroom cap": "no tiene", "olive brown": "marrón oliva", "bordeaux": "burdeos", "pinkish-brown": "marrón rosado", "red-orange": "rojo anaranjado", "reticulate": "con dibujo de red", "nematophagous": "de gusanos microscópicos que atrapa", "pores": "poros", "teeth": "aguijones", "ridges": "pliegues", "smooth": "liso", "gleba": "gleba (masa de esporas por dentro)",
  "convex": "convexo", "flat": "plano", "depressed": "hundido en el centro", "conical": "cónico", "campanulate": "acampanado", "umbonate": "con un bulto en el centro", "umbilicate": "con ombligo", "infundibuliform": "en forma de embudo", "ovate": "ovalado", "offset": "de lado",
  "free": "láminas libres, sin tocar el pie", "adnate": "láminas pegadas al pie", "adnexed": "láminas que casi no tocan el pie", "decurrent": "láminas que bajan por el pie", "sinuate": "láminas con una muesca junto al pie", "emarginate": "láminas con una muesca junto al pie", "subdecurrent": "láminas que bajan un poco por el pie", "seceding": "láminas que se despegan del pie", "bare": "desnudo", "ring": "con anillo", "volva": "con volva", "ring and volva": "con anillo y volva", "cortina": "con cortina (velo fino)",
  "white": "blanco", "cream": "crema", "yellow": "amarillo", "yellow-orange": "amarillo anaranjado", "pink": "rosa", "salmon": "salmón", "ochre": "ocre", "buff": "ante", "tan": "tostado", "brown": "marrón", "red-brown": "marrón rojizo", "reddish-brown": "marrón rojizo", "yellow-brown": "marrón amarillento", "olive": "oliva", "olive-brown": "marrón oliva", "green": "verde", "black": "negro", "blackish-brown": "marrón negruzco", "purple": "púrpura", "purple-black": "negro violáceo", "purple-brown": "marrón violáceo",
  "saprotrophic": "de restos muertos (madera, hojas o estiércol)", "mycorrhizal": "unida a las raíces de los árboles", "ectomycorrhiza": "unida a las raíces de los árboles", "parasitic": "de otros seres vivos (parásita)"}
 def vale(en):
     x = re.sub(r"\s*\(.*?\)", "", en.lower()).strip()
-    x = re.sub(r"\s+(fungus|fungi|hymenium|cap|stipe|spore print|gills?|lamellae|mushroom|nutrition|attachment)$", "", x) if x not in ("gills",) else x
+    x = re.sub(r"\s+(fungus|fungi|hymenium attachment|mushroom cap|hymenium|cap|stipe|spore print|gills?|lamellae|mushroom|nutrition|attachment)$", "", x) if x not in ("gills",) else x
     y = re.sub(r"^(spore print|cap|hymenium|stipe)\s+", "", x)
-    return VAL.get(x) or VAL.get(y) or VAL.get(y.rstrip("s")) or VAL.get(y + "s") or (VAL["saprotrophic"] if "sapro" in y else VAL["mycorrhizal"] if "mycorr" in y else VAL["parasitic"] if "parasit" in y else None)
+    return VAL.get(en.lower().strip()) or VAL.get(x) or VAL.get(y) or VAL.get(y.rstrip("s")) or VAL.get(y + "s") or (VAL["saprotrophic"] if "sapro" in y else VAL["mycorrhizal"] if "mycorr" in y else VAL["parasitic"] if "parasit" in y else None)
 def rasgos(C, lista, get, INFO):
     from collections import Counter
-    ks = [k for k in C if lista[k]["tipo"] == "Setas" and (C[k].get("md") or {}).get("ph") and "ra" not in C[k]["md"]]
+    ks = [k for k in C if lista[k]["tipo"] == "Setas" and (C[k].get("md") or {}).get("ph") and C[k]["md"].get("rv") != 2]
     cta = Counter(); tox = 0; mal = 0
     for g in trozos(ks, 100):
         q = ('SELECT ?g ?p ?en WHERE{VALUES ?g{%s} VALUES ?p{wdt:P783 wdt:P784 wdt:P785 wdt:P786 wdt:P787 wdt:P788 wdt:P789} ?i wdt:P846 ?g; ?p ?v. ?v rdfs:label ?en FILTER(lang(?en)="en")}') % " ".join('"%s"' % k for k in g)
@@ -362,7 +362,7 @@ def rasgos(C, lista, get, INFO):
         for b in (j.get("results") or {}).get("bindings", []):
             D.setdefault(b["g"]["value"], {}).setdefault(b["p"]["value"].rsplit("/", 1)[1], []).append(b["en"]["value"])
         for k in g:
-            m = C[k]["md"]; d = D.get(k, {}); m["ra"] = []
+            m = C[k]["md"]; d = D.get(k, {}); m["ra"] = []; m["rv"] = 2; m.pop("tox", None)
             for p, tit in RAS.items():
                 V = []
                 for en in d.get(p, []):
