@@ -49,12 +49,12 @@ def main():
         j = em.inat_get("taxa?q=%s&per_page=10" % tax, get)
         tid = next((r["id"] for r in (j or {}).get("results", []) if r.get("name") == tax), None)
         if not tid: INFO.append("%s: no encontrado en iNaturalist" % tax); continue
-        a = recuento(tid, "&place_id=6774", nes); b = recuento(tid, "", nmu)
+        ae = recuento(tid, "&place_id=6774", 500 if PRUEBA else 10000); a = ae[:nes]; enes = {t["id"] for _, t in ae}; b = recuento(tid, "", nmu)
         for es, R in ((1, a), (0, b)):
             for c, t in R:
                 n = t["name"]
                 if n.lower() in nav or t["id"] in C0: continue
-                C0[t["id"]] = {"s": n, "g": g, "tipo": tipo, "es": es, "c": c, "ext": t.get("extinct")}
+                C0[t["id"]] = {"s": n, "g": g, "tipo": tipo, "es": int(t["id"] in enes), "c": c, "ext": t.get("extinct")}
         INFO.append("%s (%s): España %d · mundo %d" % (g, tax, len(a), len(b)))
     INFO.append("Candidatas: %d · %d s" % (len(C0), time.time() - t0)); print("\n".join(INFO), flush=True)
     # Wikidata: clave de GBIF, amenaza, familia no; solo con artículo en la Wikipedia en español
