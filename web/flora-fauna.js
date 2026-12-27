@@ -134,7 +134,7 @@ html body #t-biodiversidad.ffOn #ffRoot .ffPl{background:#231a02!important;color
 html body #t-biodiversidad.ffOn #ffRoot .ffBt{background:#231a02!important;color:#fff!important;border:0!important}
 html body #t-biodiversidad.ffOn #ffRoot .ffBt.claro{background:#fff!important;color:#14221a!important}
 html body #t-biodiversidad.ffOn #ffRoot .ffBt.ambar{background:#f2b632!important;color:#231a02!important}
-html body #t-biodiversidad.ffOn #ffRoot .ffOp button{padding:0!important;background:#22372b!important;border:4px solid transparent!important}
+html body #t-biodiversidad.ffOn #ffRoot .ffOp button{padding:0!important;display:flex!important;flex-direction:column;justify-content:flex-start;align-items:stretch;background:#22372b!important;border:4px solid transparent!important}
 html body #t-biodiversidad.ffOn #ffRoot .ffOp .si{border-color:#7ed957!important}html body #t-biodiversidad.ffOn #ffRoot .ffOp .no{border-color:#ff8a65!important;opacity:.8}
 html body #t-biodiversidad.ffOn #ffRoot .ffBus input{border:0!important;box-shadow:none!important;outline:0!important;background:transparent!important;border-radius:0!important;min-height:0!important}
 @media (min-width:700px){.ffMu.tres{}#ffRoot .ffG{min-height:200px}}`;
