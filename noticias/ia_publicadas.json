@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "9c651c65a292",
+   "pub": "2026-12-27T16:15Z",
+   "titulo": "Zizur Mayor y Cambo-les-Bains firmarán su hermanamiento el 8 de enero",
+   "texto": "Zizur Mayor tendrá un pueblo hermano al otro lado de la frontera. Su alcalde y el de Cambo-les-Bains (Kanbo, en euskera), en el País Vasco francés, firmarán el acuerdo el 8 de enero. El Pleno de Zizur Mayor lo aprobó el pasado 17 de diciembre.\n\nLos dos municipios quieren colaborar en cuatro áreas: cultura y euskera, deporte, juventud y personas mayores.\n\nEl Ayuntamiento destaca, además, que al unir a localidades de dos países el hermanamiento puede abrir nuevas vías de financiación europea.",
+   "pueblo": "Zizur Mayor",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Ayuntamiento de Zizur Mayor",
+     "u": "https://www.instagram.com/zizurnagusiamayor/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-aprueba-unas-cuentas-record-de-199-millones-para-2027-sin-recurrir-a-la-deuda/"
+    },
+    {
+     "f": "Noticias de Navarra",
+     "u": "https://www.noticiasdenavarra.com/navarra/comarca-de-pamplona/2026/12/17/zizur-mayor-aprueba-mayor-presupuesto-11867492.html"
+    }
+   ]
+  },
+  {
    "id": "tiempo-2026-12-27",
    "pub": "2026-12-27T13:52Z",
    "titulo": "El tiempo esta tarde y noche: lluvia en el norte, seco en el sur",
@@ -2492,28 +2514,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "8b5933ca9bec",
-   "pub": "2026-12-11T12:58Z",
-   "titulo": "Investigado por almacenar residuos ilegales y reparar palés sin permiso en la Barranca",
-   "texto": "La Guardia Civil investiga a un hombre como presunto responsable de dos infracciones ambientales en una instalación industrial ubicada en la Barranca. El caso salió a la luz tras realizar una inspección a una empresa con operaciones en Gipuzkoa y Navarra, el 27 de noviembre de 2025.\n\nEl Servicio de Protección de la Naturaleza (SEPRONA) ha encontrado en el lugar una acumulación considerable de residuos cuya gestión no sigue la normativa establecida. Los agentes detectaron que estos materiales se mantenían almacenados durante largos períodos, lo que podría ocasionar daños ambientales en la zona.\n\nAdemás de lo anterior, los investigadores comprobaron que en la misma ubicación se llevaba a cabo la reparación, reciclaje y reutilización de palés de madera sin contar con los permisos administrativos necesarios. Esta práctica vulneraba la norma internacional NIMF 15, que regula los embalajes de madera utilizados en comercio internacional para evitar la propagación de plagas que afecten a la sanidad vegetal.\n\nLa operación se enmarca dentro de las labores habituales de vigilancia que realiza el SEPRONA para detectar y prevenir prácticas irregulares en el manejo de residuos y garantizar la protección del entorno natural de Navarra.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-investigado-responsable-instalacion-barranca-acumular-residuos-dificil-gestion-20261211095908.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/11/investigado-hombre-barranca-almacenar-residuos-reparar-pales-autorizacion-845470-25.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/residuos-acumulados-y-pales-sin-permiso-destapan-un-posible-delito-ambiental-en-la-barranca/"
-    }
-   ]
   }
  ],
  "t": "2026-12-27T11:05Z"
