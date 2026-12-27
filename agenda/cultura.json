@@ -1323,6 +1323,20 @@
    "pq": 0
   },
   {
+   "id": "igtallerdeceramicaparapersonasadultas20261228",
+   "t": "Taller de cerámica para personas adultas",
+   "cat": "taller",
+   "f": "2026-12-28",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "",
+   "pueblo": "Valle de Esteribar",
+   "url": "https://www.instagram.com/gaztekultur_esteribar/",
+   "desc": "De 17:30 a 20:00 h · Con Inés Alba · Inscripción previa, plazas limitadas · Los carteles no coinciden en el lugar (Olloki o Larrasoaña): confírmalo al apuntarte, 621 260 467",
+   "src": "Ayuntamiento de Esteribar",
+   "pq": 0
+  },
+  {
    "id": "rt9743-20261228",
    "t": "3 elementos - una experiencia mágica inmersiva",
    "cat": "teatro",
@@ -2792,6 +2806,20 @@
    "pq": 0
   },
   {
+   "id": "igmonologodeinakieugui20261230",
+   "t": "Monólogo de Iñaki Eugui",
+   "cat": "teatro",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Centro Dotacional",
+   "pueblo": "Olloki",
+   "url": "https://www.instagram.com/gaztekultur_esteribar/",
+   "desc": "Valle de Esteribar · Para público adulto, en castellano · Hasta completar aforo",
+   "src": "Ayuntamiento de Esteribar",
+   "pq": 0
+  },
+  {
    "id": "pafestivalsantaspascuas2026conciertojumela20261230",
    "t": "Concierto",
    "cat": "concierto",
@@ -3816,6 +3844,20 @@
    "pq": 2
   },
   {
+   "id": "igcoraldeesteribar20270102",
+   "t": "Coral de Esteribar",
+   "cat": "coro",
+   "f": "2027-01-02",
+   "ff": "",
+   "h": "18:30",
+   "lugar": "Iglesia",
+   "pueblo": "Eugi",
+   "url": "https://www.instagram.com/gaztekultur_esteribar/",
+   "desc": "Valle de Esteribar",
+   "src": "Ayuntamiento de Esteribar",
+   "pq": 0
+  },
+  {
    "id": "igconciertodeanonuevodecorella20270102",
    "t": "Concierto de Año Nuevo de Corella",
    "cat": "concierto",
@@ -4308,6 +4350,20 @@
    "pq": 2
   },
   {
+   "id": "igunadepiratasyfantasmas20270103",
+   "t": "Una de piratas y fantasmas",
+   "cat": "teatro",
+   "f": "2027-01-03",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Gau Txori",
+   "pueblo": "Zubiri",
+   "url": "https://www.instagram.com/gaztekultur_esteribar/",
+   "desc": "Valle de Esteribar · Grupo Txirikorda · Para público familiar, en castellano",
+   "src": "Ayuntamiento de Esteribar",
+   "pq": 1
+  },
+  {
    "id": "webcabaretmaramaraburlada20270103",
    "t": "Cabaret Mara Mara",
    "cat": "teatro",
@@ -4686,6 +4742,20 @@
    "desc": "Programa de Navidad",
    "src": "Ayuntamiento de Corella",
    "pq": 0
+  },
+  {
+   "id": "igexhibicionytallerdeciencia20270104",
+   "t": "Exhibición y taller de ciencia",
+   "cat": "taller",
+   "f": "2027-01-04",
+   "ff": "",
+   "h": "17:30",
+   "lugar": "Centro Dotacional",
+   "pueblo": "Olloki",
+   "url": "https://www.instagram.com/gaztekultur_esteribar/",
+   "desc": "Valle de Esteribar · Con Kyokan · Para toda la familia, en castellano · Inscripción previa, plazas limitadas: 621 260 467",
+   "src": "Ayuntamiento de Esteribar",
+   "pq": 1
   },
   {
    "id": "rt9798-20270104",
