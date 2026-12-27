@@ -176,16 +176,22 @@ function voRender(){
    (tools/voluntariado.py → voluntariado-datos.js, cada día) y, debajo, las de la Agenda cultural */
 let VOAS='',VOAC='';   // '' = jornadas si las hay; si no, todas
 const voF=d=>{if(!d)return'';const [y,m,dd]=d.split('-');return +dd+' '+['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m-1]+(y!==String(new Date().getFullYear())?' '+y:'');};
-function voAcc(){const hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10),L0=((window.VOLUNT&&VOLUNT.a)||[]).filter(x=>!x.a||x.a>=hoy);   // las terminadas no salen, aunque el robot lleve días sin poder actualizar
+/* 27 dic. 2026 (Sonia): acciones que nos llegan por otro lado y no están en Navarra+Voluntaria. Se ponen a mano aquí (el robot no las toca)
+   y desaparecen solas al pasar la fecha `a`. Campos: los del robot y además n (horario y detalles), tel, m (correo) y u (web) */
+const VO_MAN=[
+ {t:'Escuela de Navidad: acompañar a niños y niñas con autismo',c:'Ocio y tiempo libre',col:'#B12CDA',de:'2026-12-23',a:'2027-01-08',p:1,l:'Calle Frontón, 5. Tudela',e:'Asociación Navarra de Autismo (ANA)',
+  n:'28, 29, 30 y 31 de diciembre y 4, 5, 7 y 8 de enero, de 8:45 a 13:30 h',tel:'601 518 108',m:'administracion.ana@autismonavarra.com',u:'https://www.instagram.com/autismonavarra/'}
+];
+function voAcc(){const hoy=typeof hoyYmd==='function'?hoyYmd():new Date().toISOString().slice(0,10),L0=VO_MAN.concat((window.VOLUNT&&VOLUNT.a)||[]).filter(x=>!x.a||x.a>=hoy);   // las terminadas no salen, aunque el robot lleve días sin poder actualizar
   const sel=$('voAC'),C=[...new Set(L0.map(x=>x.c).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
   if(sel.options.length-1!==C.length)sel.innerHTML='<option value="">Todos los ámbitos</option>'+C.map(c=>`<option${c===VOAC?' selected':''}>${E(c)}</option>`).join('');
   if(!VOAS)VOAS=L0.some(x=>x.p)?'p':'t';$('voAS').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===VOAS));
   let L=L0.filter(x=>(VOAS==='t'||x.p)&&(!VOAC||x.c===VOAC));
   if(VOAS==='p'&&!L.length&&L0.length)return `<div class="note">Ahora no hay jornadas de uno o pocos días${VOAC?' de '+E(VOAC):''} (recogidas, limpiezas…). Toca «Todas las acciones» para ver las que duran todo el curso.</div>`;
   return (VOAS==='t'&&!L0.some(x=>x.p)?'<div class="note" style="margin-bottom:6px">Ahora no hay jornadas de un día apuntadas: estas son las acciones abiertas, la mayoría para todo el curso.</div>':'')+L.slice(0,40).map(x=>{const f=x.de===x.a?'El '+voF(x.de):x.de&&x.de>hoy?'Del '+voF(x.de)+' al '+voF(x.a):'Hasta el '+voF(x.a);
-    return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${x.p?'📌':'🔁'} ${E(x.t)}</b>${x.e?`<div class="s">🤝 ${E(x.e)}</div>`:''}<div class="s">📅 ${E(f)}</div>${x.l?`<div class="s">📍 ${E(x.l)}</div>`:''}
+    return `<div class="st" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${x.p?'📌':'🔁'} ${E(x.t)}</b>${x.e?`<div class="s">🤝 ${E(x.e)}</div>`:''}<div class="s">📅 ${E(f)}</div>${x.n?`<div class="s">🕐 ${E(x.n)}</div>`:''}${x.l?`<div class="s">📍 ${E(x.l)}</div>`:''}
      <div style="margin-top:4px">${x.c?`<span class="amPill" style="background:${E(x.col||'#3d7031')}">${E(x.c)}</span>`:''}</div>
-     <div class="row" style="margin-top:6px"><button class="btn pri" data-u="https://navarramasvoluntaria.navarra.es/es/quiero-participar/${x.id}">🙋 Apúntate</button></div></div></div>`;}).join('')+(L.length>40?`<div class="note">Y ${L.length-40} más en Navarra+Voluntaria.</div>`:'');}
+     <div class="row" style="margin-top:6px">${x.id?`<button class="btn pri" data-u="https://navarramasvoluntaria.navarra.es/es/quiero-participar/${x.id}">🙋 Apúntate</button>`:`${x.tel?`<a class="btn pri" style="text-decoration:none" href="tel:${E(x.tel.replace(/\s/g,''))}">📞 ${E(x.tel)}</a>`:''}${x.m?`<a class="btn" style="text-decoration:none" href="mailto:${E(x.m)}">✉️ Escribir</a>`:''}${x.u?`<button class="btn" data-u="${E(x.u)}">🌐 Más información</button>`:''}`}</div></div></div>`;}).join('')+(L.length>40?`<div class="note">Y ${L.length-40} más en Navarra+Voluntaria.</div>`:'');}
 async function voAgenda(){const el=$('voA');
   if(!window.VOLUNT&&!voAgenda.pedido){voAgenda.pedido=1;await new Promise(r=>svLoad('voluntariado-datos.js','VOLUNT',r));}
   let G=null;try{G=await jsLoad('agenda/cultura.json',{eventos:[]});}catch(e){}
