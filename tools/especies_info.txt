@@ -31,6 +31,7 @@ Líquenes (Lecanoromycetes, clave 180): 60 especies · 3084 observaciones en tot
 Total especies: 4592
 Recuentos por zona y mes: 551 peticiones · fallidas: 0 []
 Fotos, textos y cantos: 0 por mirar de 4592
+Colores calculados al final: 385
 Nuevas sin foto, que no entran: 168
 Fichas: 4424 · con foto: 4401 · con texto: 2745 (con apartados: 2460) · con sonido: 456 · revisadas: 13
   Abejas, avispas y hormigas: 128 fichas, 128 con foto, 0 con sonido
