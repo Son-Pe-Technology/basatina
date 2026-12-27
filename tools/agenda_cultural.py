@@ -253,6 +253,12 @@ def ya_a_mano(e):
     return any(m.get("f") == e["f"] and any(x in norm(m.get("lugar")) and x in norm(e["lugar"]) for x in SITIOS)
                and palabras(m.get("t")) & palabras(e["t"]) for m in manual)
 pa = [e for e in pa if not ya_a_mano(e)]
+# 27 dic. 2026: lo sacado de las webs y programas de los ayuntamientos (ids «web») tampoco se repite cuando lo publica la Red de Teatros:
+# mismo pueblo, mismo día y alguna palabra del título en común
+def ya_en_web(e):
+    return any(str(m.get("id", "")).startswith("web") and m.get("f") == e["f"] and norm(m.get("pueblo")) == norm(e.get("pueblo"))
+               and (norm(m.get("t")) == norm(e["t"]) or palabras(m.get("t")) & palabras(e["t"])) for m in manual)
+nuevos["rt"] = [e for e in nuevos["rt"] if not ya_en_web(e)]
 ayer = (HOY - datetime.timedelta(days=1)).isoformat()
 todo = [e for e in manual + nuevos["cn"] + pa + nuevos["rt"] if (e.get("ff") or e.get("f", "")) >= ayer]
 vis, uni = set(), []
