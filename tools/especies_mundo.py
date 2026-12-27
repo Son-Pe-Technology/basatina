@@ -83,16 +83,31 @@ def main():
     try: cache = json.load(open(CACHE_F))
     except Exception: pass
     rehidrata(cache)
-    for lote in em.trozos(C0, 150):
+    perdidas = []
+    def pregunta(lote, nivel=0):
+        """Wikidata a veces corta un lote entero: se parte en dos y se repite, para no perder especies sin enterarse."""
         q = ('SELECT ?n ?g ?iu WHERE{VALUES ?n{%s} ?i wdt:P3151 ?n; wdt:P846 ?g. ?art schema:about ?i; schema:isPartOf <https://es.wikipedia.org/>.'
              'OPTIONAL{?i wdt:P141 ?iu}}') % " ".join('"%s"' % i for i in lote)
-        j = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), tries=5, timeout=90)
+        j = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), tries=3, timeout=90)
+        if j is not None: return ((j.get("results") or {}).get("bindings", []))
+        if len(lote) <= 5 or nivel > 5: perdidas.extend(lote); return []
+        time.sleep(15); m = len(lote) // 2
+        return pregunta(lote[:m], nivel + 1) + pregunta(lote[m:], nivel + 1)
+    for lote in em.trozos(C0, 100):
+        j = {"results": {"bindings": pregunta(lote)}}
         for r in ((j or {}).get("results") or {}).get("bindings", []):
             i, k = int(r["n"]["value"]), r["g"]["value"]
             if not k.isdigit() or k in navk or k in lista or i not in C0: continue
             o = C0[i]; lista[k] = o; cc = cache.setdefault(k, {}); cc["s"] = o["s"]; cc.setdefault("fam", "")
             if r.get("iu"): cc["iu"] = IUCN.get(r["iu"]["value"].rsplit("/", 1)[1], "")
-        time.sleep(1)
+        time.sleep(1.5)
+    # las que ya teníamos de otras veces y hoy no han salido, se quedan
+    por = {o["s"]: o for o in C0.values()}; tengo = {o["s"] for o in lista.values()}
+    for k, cc in cache.items():
+        o = por.get(cc.get("s"))
+        if o and k not in lista and k not in navk and cc["s"] not in tengo: lista[k] = o
+    faltan = [n for L in FAMOSAS.values() for n in L if n not in {o["s"] for o in lista.values()}]
+    INFO.append("Sin respuesta de Wikidata: %d · famosas que se quedan fuera: %s" % (len(perdidas), ", ".join(faltan) or "ninguna"))
     INFO.append("Con artículo en español: %d · %d s" % (len(lista), time.time() - t0)); print(INFO[-1], flush=True)
     for k in lista: C[k] = cache[k]
     det = em.completa(C, lista, cache, get, INFO, tope=3.5 * 3600)   # el resto, en la siguiente pasada
