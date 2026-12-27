@@ -916,6 +916,20 @@
    "pq": 0
   },
   {
+   "id": "igcampusdefutbolfitero20261228",
+   "t": "Campus de fútbol en Fitero",
+   "cat": "otros",
+   "f": "2026-12-28",
+   "ff": "2026-12-30",
+   "h": "09:00",
+   "lugar": "Polideportivo Municipal",
+   "pueblo": "Fitero",
+   "url": "https://www.instagram.com/la_voz_de_la_ribera/",
+   "desc": "De 9:00 a 13:00 h · Programa de Navidad",
+   "src": "La Voz de la Ribera",
+   "pq": 1
+  },
+  {
    "id": "panavidad2026conciertovocesporlapaz28122620261228",
    "t": "Concierto - Voces por la paz",
    "cat": "concierto",
@@ -1253,7 +1267,7 @@
    "lugar": "Centro Municipal de Mayores",
    "pueblo": "Burlada",
    "url": "https://www.instagram.com/aytoburlada/",
-   "desc": "Chocolatada y animación con Aintzane Baleztena · Hora por confirmar: el cartel indica las 17:30 h y el texto del Ayuntamiento, las 11:00 h",
+   "desc": "Chocolatada y animación con Aintzane Baleztena · Hora por determinar",
    "src": "Ayuntamiento de Burlada",
    "pq": 1
   },
@@ -1507,6 +1521,20 @@
    "url": "https://www.pamplona.es/actualidad/eventos/navidad-2026-concierto-voces-por-la-paz-291226",
    "desc": "Navidad 2026",
    "src": "Ayuntamiento de Pamplona",
+   "pq": 0
+  },
+  {
+   "id": "igtorneodenavidaddefutbolsalavillafranca20261229",
+   "t": "Torneo de Navidad de fútbol sala de Villafranca",
+   "cat": "otros",
+   "f": "2026-12-29",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "16:00 h, Magreb Street - La Unión · 17:00 h, El Toke - Los amigos del algoritmo · 18:00 h, Comando - La Frontera · 19:00 h, El Kiebro - El Código",
+   "src": "Ayuntamiento de Villafranca",
    "pq": 0
   },
   {
@@ -1932,6 +1960,20 @@
    "desc": "De 15:30 a 16:00 h · Club de Hielo Huarte",
    "src": "Club de Hielo Huarte",
    "pq": 1
+  },
+  {
+   "id": "igtorneodenavidaddefutbolsalavillafranca20261230",
+   "t": "Torneo de Navidad de fútbol sala de Villafranca",
+   "cat": "otros",
+   "f": "2026-12-30",
+   "ff": "",
+   "h": "16:00",
+   "lugar": "",
+   "pueblo": "Villafranca",
+   "url": "https://www.instagram.com/ayuntamiento_de_villafranca/",
+   "desc": "16:00 h, Magreb Street - Los amigos del algoritmo · 17:00 h, El Toke - La Unión · 18:00 h, Comando - El Código · 19:00 h, El Kiebro - La Frontera",
+   "src": "Ayuntamiento de Villafranca",
+   "pq": 0
   },
   {
    "id": "webcarterosycarterasrealesburlada20261230",
