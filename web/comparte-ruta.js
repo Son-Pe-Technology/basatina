@@ -217,6 +217,6 @@ function pinta(caja,lista,hecho){if(!caja)return;
 window.CRX={abierta:ABIERTA,ve,desde,pendientes,pinta,_t:{cod,dec,leeGpx,recorta,prepara,aRuta,parecida}};
 svHook('comparteruta',pantalla);
 // 28 dic. 2026 (Pedro no lo encontraba debajo de los filtros): arriba del todo, encima de «Dibuja tu ruta», y en verde
-function boton(){const b=$('crBtn'),l=$('ruLista');if(l&&l.firstElementChild!==b)l.prepend(b);b.style.display=ve()?'':'none';}
+function boton(){const b=$('crBtn'),l=$('ruLista');if(l&&l.firstElementChild!==b)l.prepend(b);b.style.display=ve()?'':'none';b.style.setProperty('background','#1f5a22','important');b.style.setProperty('backdrop-filter','none','important');}
 svHook('monte',()=>{boton();setTimeout(boton,2500);let n=0;const t=setInterval(()=>{if(RU.todas.length||++n>40){clearInterval(t);carga();}},150);});
 })();
