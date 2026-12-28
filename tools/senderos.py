@@ -33,7 +33,7 @@ CAPAS = {
     'GRT10': ('GRT 10', 'La Trinchera - Paso de las Alforjas'),
     'GRT12': ('GRT 12', 'Belagua - Col de Eraize - Ste Engrace'),
     'GRT13': ('GRT 13', 'Argibiela - A Cazette'),
-    'GRMalerreka': ('GR', 'Malerreka Recorrido Circular - Malerreka Ibilbide Zirkularra'),
+    'GRMalerreka': ('', 'Malerreka Recorrido Circular - Malerreka Ibilbide Zirkularra'),
     'PRNA121': ('PR-NA 121', 'Kornieta'),
     'PRNA194': ('PR-NA 194', 'Iturrixikin - Monte de Arriba'),
     'PRNA201': ('PR-NA 201', 'Subida a San Donato Igoera'),

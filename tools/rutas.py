@@ -7,6 +7,7 @@ Qué hace, paso a paso (y por qué):
     - IDENA (Gobierno de Navarra, CC BY 4.0), lo que ya baja tools/monte.py a web/monte.js: etapas de los
       GR 1, GR 12 y GR 321, etapas del Camino de Santiago, vías verdes y los senderos recomendados (de estos
       se vuelve a pedir su GPX, porque el servidor del Gobierno suele tardar y en monte.py muchos fallaron).
+    - Senderos señalizados oficiales de IDENA que no estuvieran ya (GR, PR-NA, SL-NA): los baja tools/senderos.py.
  2. UNA SOLA LÍNEA POR RUTA: en OSM una ruta son muchos tramos sueltos. Se cosen como una red y se elige el
     camino más largo entre sus dos puntas (o la vuelta completa si es circular). Así se quitan ramales.
  3. RUTAS LARGAS: si OSM tiene un GR entero y además sus etapas, se queda con las etapas. Si no hay etapas,
@@ -607,6 +608,88 @@ for f in (MON.get("PATRIM_Sym_Senderismo") or {}).get("f", []):
                   "web": a.get("URL", ""), "gpx": u})
 log("Rutas de IDENA con línea:", len(idena), "· senderos sin GPX:", len(sin_gpx), "· con la línea de la vez anterior:", len(de_antes))
 
+# ------------------------------------------------------------------ 2b. senderos señalizados oficiales (28 dic. 2026)
+# rutas/senderos_idena.json (lo baja tools/senderos.py): cada GR, GRT, PR-NA y SL-NA del Gobierno de Navarra.
+# Aquí se añaden SOLO los que no están ya, para no repetir:
+#  - PR y SL: si OpenStreetMap ya trae uno con el mismo número, no se toca. De cada uno se coge el recorrido
+#    principal (el más largo), no los enlaces ni las variantes cortas.
+#  - GR y GRT: cada etapa de 3 km o más que vaya sobre todo por Navarra y cuya mitad, al menos, sea camino nuevo.
+#  - GR 322: el de OpenStreetMap está incompleto, así que se cambia entero por las etapas oficiales.
+CAMBIA_OSM = {"GR322"}
+NO_USAR = {"GRT13"}       # el trazado viene en cientos de trozos con variantes: no sale una línea fiable
+ENTERAS = {"GRT12"}       # dos tramos (Belagua – collado de Eraize – Santa Engracia) que se unen en una sola ruta
+NOM_OF = {"PRNA201": "Subida a San Donato", "PRNA208": "Fitero – Atalaya de Olmiguete", "SLNA70": "Ermita de Idoia / Idoiako baseliza",
+          "GRMalerreka": "Vuelta a Malerreka / Malerreka ibilbide zirkularra", "GRT12": "Belagua – Col de Eraize – Sainte-Engrâce"}
+
+
+def num_ref(t):   # «SL-NA 54C · …» → «SLNA54»
+    m = re.match(r"\s*(GRT|GR|PR|SL)[\s.\-]*(NA)?[\s.\-]*0*(\d+)", (t or "").upper())
+    return (m.group(1) + ("NA" if m.group(1) in ("PR", "SL") else "") + m.group(3)) if m else ""
+
+
+def linea_oficial(rs):
+    """Las líneas oficiales ya vienen en orden. Si hay varias, vale la principal si es casi todo; si no, se cosen."""
+    g = max(rs, key=largo)
+    if largo(g) >= 0.8 * sum(largo(r) for r in rs): return g, km(g[0], g[-1]) < 0.3
+    lin, circ = coser(rs)
+    return lin, bool(circ or lin and km(lin[0], lin[-1]) < 0.3 and largo(lin) > 1)
+
+
+def nombre_etapa(capa, t, a):
+    """«GR 324. Etapa 1 Pikatua - Ezcároz / Ezkaroze» → «Etapa 1. Pikatua – Ezcároz / Ezkaroze»."""
+    ini, fin = a.get("LUGARINI", "").strip(), a.get("LUGARFIN", "").strip()
+    e = re.search(r"etapa\s+([A-Z]?\.?\d+)", t, re.I); v = re.match(r"\s*(GRT?)\s*(\d+)(\.\d+|\s*D\.?(?:\s*Etapa)?\s*\d+)", t, re.I)
+    if v:   # variantes (GR 15.3) y enlaces (GR 20 D. Etapa 2)
+        cod = re.sub(r"\s*D\.?(?:\s*Etapa)?\s*(\d+)", r" D.\1", v.group(3), flags=re.I)
+        return f"{v.group(1).upper()} {v.group(2)}{cod} · {ini} – {fin}" if ini and fin else t
+    if "variante" in t.lower() and ini and fin: return f"Variante {ini} – {fin}"
+    return f"Etapa {e.group(1)}. {ini} – {fin}" if e and ini and fin else (f"{ini} – {fin}" if ini and fin else t)
+
+
+def oficiales(capas, hay):
+    """Senderos oficiales que faltan en «hay» (lista de rutas con lin, ref y n)."""
+    nums = {num_ref(r.get("ref")) for r in hay} | {num_ref(r["n"]) for r in hay}
+    pts = [p for r in hay if GRUPO[r["tipo"]] != "Senderos y paseos" for p in muestrear(r["lin"], paso=0.1)]
+    rej = Rejilla([(p[0], p[1], p) for p in pts], 0.002); out = []
+    for capa, L in capas.items():
+        if capa in NO_USAR: continue
+        gr = capa.startswith("GR"); nom = NOM_OF.get(capa, L["n"]); fs = [(f["a"], *linea_oficial(f["r"])) for f in L["f"]]
+        fs = [x for x in fs if x[1]]
+        if capa in ENTERAS:
+            lin, circ = coser([x[1] for x in fs])
+            if lin and not en_navarra(lin[0]) and pueblo_cerca(lin[-1])[1] < pueblo_cerca(lin[0])[1]: lin = lin[::-1]
+            elegidos = [(fs[0][0], lin, circ, nom)] if lin else []
+        elif not gr or capa == "GRMalerreka":
+            if num_ref(capa) and num_ref(capa) in nums: continue
+            a, lin, circ = max(fs, key=lambda x: largo(x[1]))
+            elegidos = [(a, lin, circ, nom)] if largo(lin) >= 0.6 else []
+        else:
+            elegidos = []
+            for a, lin, circ in fs:
+                m = muestrear(lin, paso=0.1); na = [p for p in m if en_navarra(p)]
+                if largo(lin) < 3 or len(na) < 0.5 * len(m): continue
+                ya = sum(1 for p in na if any(km(p, q[2]) < 0.12 for q in rej.cerca(p, 1))) / len(na)
+                if ya > 0.5 and capa not in CAMBIA_OSM: continue
+                elegidos.append((a, lin, circ, nombre_etapa(capa, a.get("TRAMO", ""), a)))
+        for k, (a, lin, circ, n) in enumerate(elegidos, 1):
+            n = re.sub(r"\s+", " ", n).strip()
+            if capa.startswith("GRT") and capa not in ENTERAS: n = f"{L['ref']} · {n}" if num_ref(n) != num_ref(L["ref"]) else n
+            out.append({"fuente": "idena", "capa": capa, "id": f"s{capa}" + (f"e{k}" if len(elegidos) > 1 else ""), "n": n,
+                        "ref": L["ref"], "tipo": "GRT" if capa.startswith("GRT") else "GR" if gr else capa[:2], "lin": lin, "circ": circ,
+                        "desde": "" if capa in ENTERAS else a.get("LUGARINI", ""), "hasta": "" if capa in ENTERAS else a.get("LUGARFIN", ""),
+                        "txt": "", "web": a.get("URL", ""), "lugar": a.get("LUGARINI", "") if circ else ""})
+    return out
+
+
+ofic = []
+try:
+    CAP_OF = json.load(open("rutas/senderos_idena.json", encoding="utf-8"))["capas"]
+    osm = [r for r in osm if num_ref(r["ref"]) not in CAMBIA_OSM or not (CAP_OF.get(num_ref(r["ref"])) or {}).get("f")]
+    ofic = oficiales(CAP_OF, osm + idena); idena += ofic
+except Exception as e:   # sin el archivo, las rutas salen como antes
+    log("Sin senderos oficiales:", type(e).__name__, e)
+log("Senderos oficiales añadidos:", len(ofic))
+
 
 # ------------------------------------------------------------------ 3. rutas largas: etapas
 def recortar_navarra(lin):
@@ -718,7 +801,8 @@ for n_, r in enumerate(finales, 1):
     ini, fin = nombre_corto(p0["n"]), nombre_corto(p1["n"])
     sal = f"de {r['desde']}" if r["desde"] else (f"de {ini}" if d0 < 1.5 else f"cerca de {ini}")
     lle = f"a {r['hasta']}" if r["hasta"] else (f"a {fin}" if d1 < 1.5 else f"cerca de {fin}")
-    if r["circ"]: t = f"Ruta circular con salida y llegada {'en ' + ini if d0 < 1.5 else 'cerca de ' + ini} ({pf[0]} m)."
+    if r["circ"] and r.get("lugar"): t = f"Ruta circular con salida y llegada en {r['lugar']} ({pf[0]} m)."
+    elif r["circ"]: t = f"Ruta circular con salida y llegada {'en ' + ini if d0 < 1.5 else 'cerca de ' + ini} ({pf[0]} m)."
     else: t = f"Sale {sal} ({pf[0]} m) y llega {lle} ({pf[-1]} m)."
     if paso_por:
         pp = paso_por[:7]; t += " Pasa por " + (pp[0] if len(pp) == 1 else ", ".join(pp[:-1]) + " y " + pp[-1]) + "."
@@ -735,7 +819,7 @@ for n_, r in enumerate(finales, 1):
     fuentes = ["© Gobierno de Navarra · IDENA (CC BY 4.0)"] if r["fuente"] == "idena" else []
     if r.get("osm"): fuentes.append("© colaboradores de OpenStreetMap (ODbL)")
     salida.append({
-        "id": (f"o{r['osm']}" if r["fuente"] == "osm" else f"i{n_}") + (f"e{r['etapa']}" if r.get("etapa") else ""),
+        "id": r["id"] if r.get("id") else (f"o{r['osm']}" if r["fuente"] == "osm" else f"i{n_}") + (f"e{r['etapa']}" if r.get("etapa") else ""),
         "n": nombre, "ref": r["ref"], "tipo": r["tipo"], "grupo": GRUPO[r["tipo"]], "zona": zona_de(lin[0]),
         "pueblo": ini, "muni": MUNIS.get(p0["m"], {}).get("n", ""), "fin": fin,
         "km": round(kms, 1), "up": up, "dn": dn, "mx": mx, "mn": mn, "circ": 1 if r["circ"] else 0,
@@ -762,6 +846,7 @@ L.append(f"Total: {len(salida)} rutas · OSM recibidas {len(pie)} · IDENA {len(
 L.append(f"Rutas de OSM descartadas: {dict(descartes)}")
 L.append(f"Senderos de IDENA sin GPX descargable ({len(sin_gpx)}): " + "; ".join(sin_gpx))
 L.append(f"Senderos de IDENA con la línea de la vez anterior (el servidor no contestó) ({len(de_antes)}): " + "; ".join(de_antes))
+L.append(f"Senderos oficiales añadidos ({len(ofic)}): " + "; ".join(f"{r['ref']} {r['n']}" for r in ofic))
 L.append(f"Alturas: {dict(FUENTE_Z)} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)")
 L.append(f"Con tipo de camino: {sum(1 for r in salida if r['comp'])} · con puntos de interés: {sum(1 for r in salida if r['wp'])} · puntos de interés en total: {sum(len(r['wp']) for r in salida)}")
 
