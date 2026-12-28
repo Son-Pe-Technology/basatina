@@ -96,8 +96,8 @@ const _fi=ruFicha;ruFicha=function(r){_fi(r);if(!r.gente)return;const h=$('ruFic
 
 /* ---------- pantalla para mandarla ---------- */
 const st=document.createElement('style');st.textContent=`
-#crBtn{display:flex;align-items:center;gap:12px;width:100%;margin:8px 0 10px;padding:12px 14px;border:0;border-radius:16px;background:#1f5a22;color:#fff;font:inherit;text-align:left;cursor:pointer}
-#crBtn b{display:block;font-size:16px}#crBtn small{display:block;font-size:13px;opacity:.95}
+#crBtn{display:flex;align-items:center;gap:12px;width:100%;margin:8px 0 10px;padding:14px 16px;border:0!important;border-radius:16px;background:#1f5a22!important;color:#fff!important;font:inherit;text-align:left;cursor:pointer}
+#crBtn b{display:block;font-size:18px}#crBtn small{display:block;font-size:13px;opacity:.95}
 #t-comparteruta label.cr{display:block;margin-top:12px;font-weight:700;font-size:14.5px;color:var(--txt)}
 #t-comparteruta .cr input,#t-comparteruta .cr textarea,#t-comparteruta .cr select{width:100%;box-sizing:border-box;margin-top:4px;font:inherit;font-weight:400;font-size:16px;padding:12px!important;border-radius:12px}
 #sadCrC input,#sadCrC textarea{padding:11px!important;border-radius:10px;font-size:15px!important}
@@ -216,5 +216,7 @@ function pinta(caja,lista,hecho){if(!caja)return;
         try{await publica(o);toast('✅ Publicada en Escapadas');hecho();}catch(e){m('❌ '+e.message);q('ok').disabled=false;}};};});}
 window.CRX={abierta:ABIERTA,ve,desde,pendientes,pinta,_t:{cod,dec,leeGpx,recorta,prepara,aRuta,parecida}};
 svHook('comparteruta',pantalla);
-svHook('monte',()=>{$('crBtn').style.display=ve()?'':'none';let n=0;const t=setInterval(()=>{if(RU.todas.length||++n>40){clearInterval(t);carga();}},150);});
+// 28 dic. 2026 (Pedro no lo encontraba debajo de los filtros): arriba del todo, encima de «Dibuja tu ruta», y en verde
+function boton(){const b=$('crBtn'),l=$('ruLista');if(l&&l.firstElementChild!==b)l.prepend(b);b.style.display=ve()?'':'none';}
+svHook('monte',()=>{boton();setTimeout(boton,2500);let n=0;const t=setInterval(()=>{if(RU.todas.length||++n>40){clearInterval(t);carga();}},150);});
 })();
