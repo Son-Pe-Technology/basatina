@@ -1,6 +1,27 @@
 {
-"t": "2026-12-28T11:50Z",
+"t": "2026-12-28T12:20Z",
 "items": [
+{
+"t": "Navas de Tolosa tendrá nueva rotonda, una mediana ajardinada y plazas de aparcamiento en batería",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/navas-tolosa-tendra-nueva-rotonda-mediana-ajardinada-plazas-aparcamiento-bateria-847408-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T12:18Z",
+"c": "Navarra"
+},
+{
+"t": "Pruebas selectivas para crear una lista de contratación temporal de profesor/a de Coro en la Escuela Especial de Música Joaquín Maya",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/28/pruebas-selectivas-crear-lista-contratacion-temporal-profesor-coro-escuela-especial-musica-joaquin-maya-847406-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T12:10Z",
+"c": "El tiempo"
+},
+{
+"t": "Carmen Machi protagoniza el anuncio de los Goya que presentará: \"¡A Pamplona hemos de ir!\"",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/28/carmen-machi-protagoniza-anuncio-goya-presentara-pamplona-hemos-847405-104.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T12:05Z",
+"c": "Navarra"
+},
 {
 "t": "La Plataforma de Defensa del Patrimonio Navarro cumple veinte años",
 "u": "https://cadenaser.com/navarra/2026/12/28/la-plataforma-de-defensa-del-patrimonio-navarro-cumple-veinte-anos-radio-pamplona/",
@@ -394,20 +415,6 @@
 "c": "Deportes"
 },
 {
-"t": "Comptos recomienda al Gobierno que controle la eficacia de su sector público",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/comptos-recomienda-gobierno-controle-eficacia-sector-publico-847326-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Nafarbide \"no está cumpliendo los objetivos\" por los que se creó",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/nafarbide-no-cumpliendo-objetivos-creo-847327-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "¿Por qué no hay vuelos de Pamplona a Londres mientras otros aeropuertos cercanos sí los tienen?",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/no-hay-vuelos-pamplona-londres-otros-aeropuertos-cercanos-846682-15.html",
 "f": "Diario de Navarra",
@@ -417,13 +424,6 @@
 {
 "t": "La multa de tráfico impagada que terminó en embargo en Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/multa-trafico-impagada-termino-embargo-pamplona-846219-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Navidad en Pamplona: qué hacer hoy, 28 de diciembre 2026",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/navidad-pamplona-hoy-28-diciembre-2026-847328-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
@@ -464,8 +464,15 @@
 "c": "Navarra"
 },
 {
-"t": "Los señores de Agramont (I)",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/28/senores-agramont-i-847332-104.html",
+"t": "Fotos del Belén Viviente de San Adrián",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tierra-estella/2026/12/28/fotos-belen-viviente-san-adrian.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos del Belén Viviente de Peralta",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tafalla-zona-media/2026/12/28/fotos-belen-viviente-peralta.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
@@ -574,13 +581,6 @@
 "f": "Cadena SER",
 "d": "2026-12-27T12:51Z",
 "c": "Navarra"
-},
-{
-"t": "Punto de Vista dedicará un ciclo a la creación cinematográfica con videojuegos",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/27/punto-vista-dedicara-ciclo-creacion-cinematografica-videojuegos-847296-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T11:37Z",
-"c": "Cultura"
 },
 {
 "t": "A prisión la detenida por apuñalar a su pareja mientras dormía en Pamplona: 16 arrestos desde Nochebuena, 7 por maltrato familiar",
