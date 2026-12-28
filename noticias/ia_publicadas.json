@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "57fe5b3cc2ec",
+   "pub": "2026-12-28T09:05Z",
+   "titulo": "La croqueta ganadora de 2026 ya está a la venta en Eroski",
+   "texto": "La propuesta culinaria que se llevó el primer premio en la última edición de la Semana de la Croqueta de Navarra llegará a partir de hoy a los hogares navarros. Se trata de una croqueta que combina espárrago y setas perretxiko, creada en el restaurante Ayres del Soto by La Vieja Iruña. Desde este lunes 28 de diciembre está disponible en todos los supermercados Eroski de la Comunidad foral.\n\nLa marca La Culinaria, del grupo navarro Precocinados Frisa, ha sacado al mercado esta creación tras adaptar la receta original del restaurante ganador para que pueda consumirse en cualquier casa. El chef fundador del establecimiento y el equipo técnico de la empresa trabajaron conjuntamente para mantener la esencia del plato mientras lo trasladaban a los lineales de distribución.\n\nSegún explicó el responsable del restaurante, la selección de estos dos ingredientes respondió a una estrategia deliberada. «Optamos por productos muy característicos de nuestra tierra, el espárrago y las setas perretxiko, y esa fue la combinación que resultó premiada», señaló. Destacó que ver llegar su croqueta a tantos domicilios en fechas navideñas supone un motivo de satisfacción para todo el equipo.\n\nDesde la cadena de supermercados subrayaron que esta colaboración refleja su compromiso con la gastronomía local y los productos de Navarra. Por su parte, quien coordina la Semana de la Croqueta valoró el impulso que supone este lanzamiento para consolidar el certamen más allá de los días que dura el evento, permitiendo que lo que genera éxito en esa semana se prolongue a lo largo del año.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-culinaria-de-frisa-lanza-la-propuesta-que-gano-la-semana-de-la-croqueta-de-navarra-2026/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comer-muy-bien/la-ganadora-de-la-semana-de-la-croqueta-2026-llega-a-los-supermercados/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "4233f74d2ac0",
    "pub": "2026-12-27T19:05Z",
    "titulo": "Osasuna abre venta de entradas para Barcelona a partir del lunes",
@@ -2485,29 +2504,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "9bacab30caa6",
-   "pub": "2026-12-11T13:22Z",
-   "titulo": "Pamplona abre su ciclo navideño con 17 conciertos en iglesias y espacios públicos",
-   "texto": "El Ayuntamiento de Pamplona inaugura este sábado a las 20 horas su programación de conciertos navideños con la actuación del coro Alaikapela en la iglesia de Santo Domingo. Hasta el 30 de diciembre habrá diecisiete conciertos repartidos en ocho templos, dos centros Civivox y el auditorio Baluarte, todos ellos a la misma hora.\n\nLa mayoría de actuaciones tendrán acceso gratuito: todas las que se celebren en iglesias y en la red Civivox no cobrarán entrada. Solo el concierto de la Sinfonietta de Pamplona en Baluarte, el 23 de diciembre, requiere adquirir entrada por 15 euros. Pueden comprarse en la web de Baluarte o en sus dependencias.\n\nTras Alaikapela, seguirán el Trío Arga en San Lorenzo (13 de diciembre), el Coro Voces Graves en Nuestra Señora del Carmen (14), el Dúo Illargimun en San Saturnino (16) y el coro de hombres Gizonok en San Miguel (17). La Coral Liguori cantará en San Ignacio el 18, y la Coral San Fermín en San Antonio el 21. Los centros Civivox acogerán a The Spolem Girls y al Quorum Concerto en Pompelo, mientras que en Iturrama pasarán Blue Vibes, el Conservatorio Superior de Música de Navarra y la Coral de Cámara navarra en distintas fechas.\n\nEn la última semana de diciembre, Voces Ahotsak Gaztelu actuará en Nuestra Señora del Carmen (27), el Cuarteto Nexus en la Milagrosa (28), In tempore en Santo Domingo (29) y el Ensemble Vivalma cerrará el ciclo en San Saturnino (30). La propuesta de Baluarte incluye un paseo por el universo, el cine y el sonido sinfónico, con acompañamiento visual.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/son-conciertos-ciclo-navideno-programado-ayuntamiento-pamplona-dias-horas-protagonistas-845509-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/el-gospel-de-alaikapela-abre-este-sabado-en-pamplona-un-ciclo-con-17-conciertos-navidenos/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/el-coro-gospel-alaikapela-abre-este-sabado-en-la-iglesia-de-santo-domingo-los"
-    }
-   ]
   }
  ],
- "t": "2026-12-27T19:05Z"
+ "t": "2026-12-28T09:05Z"
 }
