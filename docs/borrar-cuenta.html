@@ -74,6 +74,10 @@ $('b').onclick=async()=>{const email=$('e').value.trim(),pass=$('p').value;if(!e
     // sus avisos
     const q=await api(FS+':runQuery',{structuredQuery:{from:[{collectionId:'avisos_priv'}],where:{fieldFilter:{field:{fieldPath:'autor'},op:'EQUAL',value:{stringValue:uid}}},limit:500}},tok);
     const ids=(q||[]).filter(x=>x.document).map(x=>x.document.name.split('/').pop());
+    // sus rutas: las publicadas se mandan quitar; las demás se borran
+    try{const rg=await api(FS+':runQuery',{structuredQuery:{from:[{collectionId:'rutas_gente'}],where:{fieldFilter:{field:{fieldPath:'autor'},op:'EQUAL',value:{stringValue:uid}}},limit:500}},tok);
+      for(const x of (rg||[]).filter(x=>x.document)){const n=x.document.name.split('/').pop(),e=((x.document.fields||{}).estado||{}).stringValue;
+        if(e==='publicada')await api(FS+'/rutas_gente/'+n+'?updateMask.fieldPaths=estado',{fields:{estado:{stringValue:'quitar'}}},tok,'PATCH');else if(e!=='quitar')await api(FS+'/rutas_gente/'+n,null,tok,'DELETE');}}catch(e){}
     let k=null;try{const u=await api(FS+'/usuarios/'+uid,null,tok,'GET');k=u.fields&&u.fields.apodoK&&u.fields.apodoK.stringValue;}catch(e){}
     const W=[];ids.forEach(i=>W.push({delete:nom('avisos',i)},{delete:nom('avisos_priv',i)}));
     W.push({delete:nom('espacio',uid)},{delete:nom('usuarios',uid)},{delete:nom('limites',uid)},{delete:nom('clasif',uid)});if(k)W.push({delete:nom('apodos',k)});

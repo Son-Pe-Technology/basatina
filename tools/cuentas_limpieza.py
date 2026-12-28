@@ -97,7 +97,17 @@ def borra_datos(uid, tok):
         if x.get('document'):
             i = x['document']['name'].rsplit('/', 1)[1]
             W += [{'delete': f'projects/{P}/databases/(default)/documents/avisos/{i}'}, {'delete': x['document']['name']}]
-    for col in ('usuarios', 'espacio', 'limites'):
+    # 🥾 sus rutas: las publicadas quedan en «quitar» (sin saber de quién eran) para que las retiren; las demás se borran
+    q = pide(FS + ':runQuery', {'structuredQuery': {'from': [{'collectionId': 'rutas_gente'}],
+              'where': {'fieldFilter': {'field': {'fieldPath': 'autor'}, 'op': 'EQUAL', 'value': {'stringValue': uid}}}}}, tok=tok)
+    for x in q or []:
+        d = x.get('document')
+        if not d: continue
+        if d.get('fields', {}).get('estado', {}).get('stringValue') in ('publicada', 'quitar'):
+            W.append({'update': {'name': d['name'], 'fields': {'estado': {'stringValue': 'quitar'}, 'autor': {'stringValue': ''}}},
+                      'updateMask': {'fieldPaths': ['estado', 'autor']}})
+        else: W.append({'delete': d['name']})
+    for col in ('usuarios', 'espacio', 'limites', 'limites_rg'):
         W.append({'delete': f'projects/{P}/databases/(default)/documents/{col}/{uid}'})
     for i in range(0, len(W), 400):
         pide(FS + ':commit', {'writes': W[i:i + 400]}, tok=tok)

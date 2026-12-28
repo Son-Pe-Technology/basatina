@@ -4,6 +4,7 @@ Cada 10 minutos (GitHub Actions, .github/workflows/admin-avisos.yml) mira qué h
   · 🤖 borradores de la IA (repositorio privado basatina-borradores, ia_borradores.json: estado borrador o duda)
   · 🗣️ refranes que ha mandado la gente (Firestore «refranes», estado pendiente)
   · 🎭 eventos para la Agenda que ha mandado la gente (Firestore «eventos_gente», estado pendiente)
+  · 🥾 rutas que ha mandado la gente (Firestore «rutas_gente»: pendientes de revisar o que su autor pide quitar)
   · 📣 alertas ciudadanas esperando revisión (Firestore «avisos», estado pendiente)
   · 🚩 denuncias de avisos publicados (Firestore «denuncias»)
   · 📸 fotos que ha mandado la gente por «Envía tu foto» (Cloudinary, etiqueta basatina_recibida) que aún no
@@ -125,7 +126,7 @@ def main():
         print('Sin el secreto FIREBASE_SA: nada.'); return
     tok = token(json.loads(sa))
     G = {'ia': borradores(), 'fotos': fotos(), 'calendarios': calendarios(), 'horarios': horarios()}
-    for k, col, est in (('refranes', 'refranes', 'pendiente'), ('eventos', 'eventos_gente', 'pendiente'), ('alertas', 'avisos', 'pendiente'), ('denuncias', 'denuncias', None)):
+    for k, col, est in (('refranes', 'refranes', 'pendiente'), ('eventos', 'eventos_gente', 'pendiente'), ('rutas', 'rutas_gente', 'pendiente'), ('rutas_quitar', 'rutas_gente', 'quitar'), ('alertas', 'avisos', 'pendiente'), ('denuncias', 'denuncias', None)):
         try:
             G[k] = ids(tok, col, est)
         except Exception as e:
@@ -148,6 +149,7 @@ def main():
     if n:
         NOM = {'ia': ('noticia de la IA', 'noticias de la IA'), 'refranes': ('refrán', 'refranes'),
                'eventos': ('evento para la Agenda', 'eventos para la Agenda'),
+               'rutas': ('ruta de la gente', 'rutas de la gente'), 'rutas_quitar': ('ruta que hay que quitar', 'rutas que hay que quitar'),
                'alertas': ('alerta ciudadana', 'alertas ciudadanas'), 'denuncias': ('denuncia', 'denuncias'),
                'fotos': ('foto de la gente', 'fotos de la gente'),
                'calendarios': ('calendario deportivo cambiado', 'calendarios deportivos cambiados'),
