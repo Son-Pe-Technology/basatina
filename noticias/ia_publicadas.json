@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "a356573015b1",
+   "pub": "2026-12-28T13:23Z",
+   "titulo": "Dos directivos de Koxka y Florette entran en la Junta de Aedipe Navarra-La Rioja",
+   "texto": "La Asociación Española de Dirección y Desarrollo de Personas (Aedipe) ha incorporado este lunes a dos ejecutivos navarros a su órgano de gobierno en la delegación de Navarra y La Rioja. Se trata de Álvaro Díaz, de Koxka, y Daniel Ramos, de Florette Ibérica, ambos con amplia experiencia en gestión de recursos humanos y conocimiento del tejido empresarial regional.\n\nÁlvaro Díaz ocupa actualmente la dirección de Recursos Humanos y Prevención de Riesgos en Koxka, donde integra el Comité de Dirección. En su trayectoria anterior trabajó en Maier Navarra con responsabilidades directivas, y en empresas como Timac Agro y Liebherr Industrias Metálicas donde desarrolló competencias en liderazgo de personas, negociación laboral y gestión de efectivos.\n\nPor su parte, Daniel Ramos desempeña el cargo de director de Personas y Organización en Florette Ibérica y forma parte del Comité de Dirección. Su carrera profesional se ha desarrollado principalmente en sectores como la automoción y la agroalimentaria, participando en procesos de relaciones laborales, cambio organizativo y transformación empresarial. Además colabora con entidades de formación profesional, fomentando el intercambio entre empresas y el ámbito educativo.\n\nAedipe destacó que la incorporación de estos dos perfiles responde a su estrategia de integrar talento y diferentes perspectivas en su estructura directiva. La organización, con más de cuarenta años de presencia en Navarra y La Rioja, busca contar con profesionales que aúnen experiencia práctica en la gestión empresarial con conocimiento de los retos actuales en materias de talento, relaciones laborales y desarrollo organizativo.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/personas/2026/12/28/alvaro-diaz-sorell-koxka-daniel-ramos-zugasti-florette-incorporan-junta-directiva-aedipe-navarra-rioja-847397-98.html"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/daniel-ramos-florette-y-alvaro-diaz-koxka-se-unen-a-la-junta-directiva-de-aedipe-navarra-la-rioja/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T13:23Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "tiempo-2026-12-28",
    "pub": "2026-12-28T13:07Z",
    "titulo": "El tiempo esta tarde y noche: nublado y vientos fuertes en el norte",
@@ -2493,25 +2515,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/multado-joven-21-anos-iturrama-negarse-finalizar-fiesta-piso-845481-16.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5d7fe12ed634",
-   "pub": "2026-12-11T17:05Z",
-   "titulo": "Pamplona reduce la interinidad municipal al 17,4% en 2026",
-   "texto": "El Ayuntamiento de Pamplona ha reducido significativamente la tasa de personal temporal: pasó del 21% en 2025 al 17,4% a cierre de 2026. Este progreso forma parte de un cambio más amplio que comenzó en 2021, cuando el Estado impulsó medidas para estabilizar las plantillas públicas; hace cinco años, el consistorio tenía una interinidad del 40%.\n\nActualmente, el municipio cuenta con 1.511 puestos de trabajo ocupados en su estructura. De estos, 1.248 están cubiertos por funcionarios o empleados con vínculos laborales permanentes, mientras que 263 corresponden a trabajadores temporales. La plantilla total aprobada para 2027 suma 1.659 plazas distribuidas en 340 categorías diferentes: 1.350 con carácter funcionarial, 265 de trabajadores en régimen laboral y 44 puestos de personal eventual de designación directa.\n\nLas dos áreas más grandes del consistorio son Seguridad y Convivencia Ciudadana y Acción Social. La Policía Municipal tiene 464 efectivos, a los que hay que sumar 40 personas más en otras funciones de seguridad. El Área de Acción Social, que engloba el servicio de atención domiciliaria, suma 398 trabajadores. Les siguen Conservación Urbana con 195 y Educación con 155.\n\nPara el próximo ejercicio, la Junta de Gobierno Local ha aprobado una plantilla revisada que incluye cambios en varias áreas. Se crearán nuevas plazas, entre ellas una docencia de canto moderno en la Escuela de Música a media jornada, así como puestos de limpieza dedicados a aseos automáticos. Además, se reconvertirán algunas posiciones: una vacante administrativa pasará a técnico de Recursos Humanos para mejorar la evaluación del desempeño, y otra de especialista en Derecho se redenominará técnico jurídico.\n\nEn materia salarial, se completará el incremento escalonado del complemento para trabajadoras familiares, llegando al 22,9%. Los responsables de centros de Bienestar Social verán ajustados sus complementos al 26,73%, y el personal de referencia en servicios especializados recibirá un complemento semestral del 5%. En la Policía Municipal habrá reorganización de funciones y equiparación progresiva de complementos en seguridad vial, sustitución de siete plazas de Proximidad por puestos de Grupos de Prevención, y creación de tres nuevas plazas administrativas. El proyecto deberá ser ratificado en el Pleno municipal.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-interinidad-en-el-ayuntamiento-de-pamplona-baja-al-174-casi-cuatro-puntos-menos-en-un-ano/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/la-interinidad-en-la-plantilla-organica-del-ayuntamiento-desciende-cerca-de"
     }
    ],
    "auto": true
