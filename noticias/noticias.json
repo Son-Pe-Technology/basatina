@@ -1,6 +1,27 @@
 {
-"t": "2026-12-28T16:20Z",
+"t": "2026-12-28T16:50Z",
 "items": [
+{
+"t": "Milagro acoge una nueva edición del festival benéfico",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/28/milagro-acoge-nueva-edicion-festival-benefico-847435-22.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T16:47Z",
+"c": "Cultura"
+},
+{
+"t": "Un 'encierro' de San Fermín para despedir el año",
+"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/28/encierro-san-fermin-despedir-ano-847436-51.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T16:35Z",
+"c": "Cultura"
+},
+{
+"t": "La visita de dos ilustres exrojillos a Tajonar",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/visita-dos-ilustres-exrojillos-tajonar-847431-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T16:18Z",
+"c": "Navarra"
+},
 {
 "t": "La estrategia NEXT involucra a 9.900 navarros en el exterior",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-estrategia-next-suma-mas-de-9900-participantes-en-su-labor-con-los-navarros-en-el-exterior/",
@@ -296,13 +317,6 @@
 "c": "Navarra"
 },
 {
-"t": "Navarra reduce el consumo de energía y por primera vez \"exporta\" electricidad renovable",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/navarra-reduce-consumo-energia-primera-vez-exporta-electricidad-renovable-847391-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T10:16Z",
-"c": "Navarra"
-},
-{
 "t": "Educación licita las obras de la ampliación del IES Navarro Villoslada",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/educacion-licita-obras-ampliacion-ies-navarro-villoslada-847390-15.html",
 "f": "Diario de Navarra",
@@ -457,22 +471,8 @@
 "c": "Cultura"
 },
 {
-"t": "Los desalojos en Pamplona están obligando a las personas sin hogar a ocultarse en asentamientos en la Comarca",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/desalojos-pamplona-obligando-personas-hogar-ocultarse-asentamientos-comarca-847244-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "¿Por qué no hay vuelos de Pamplona a Londres mientras otros aeropuertos cercanos sí los tienen?",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/no-hay-vuelos-pamplona-londres-otros-aeropuertos-cercanos-846682-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "La otra faceta de Roberto Torres",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/faceta-roberto-torres-847343-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
@@ -485,6 +485,13 @@
 "c": "Deportes"
 },
 {
+"t": "Los desalojos en Pamplona están obligando a las personas sin hogar a ocultarse en asentamientos en la Comarca",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/desalojos-pamplona-obligando-personas-hogar-ocultarse-asentamientos-comarca-847244-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T04:00Z",
+"c": "Deportes"
+},
+{
 "t": "El talento de Anai Morales llega a Osasuna",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/talento-anai-morales-llega-osasuna-847330-32.html",
 "f": "Diario de Navarra",
@@ -492,18 +499,18 @@
 "c": "Deportes"
 },
 {
+"t": "La otra faceta de Roberto Torres",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/faceta-roberto-torres-847343-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T04:00Z",
+"c": "Navarra"
+},
+{
 "t": "Solo Osasuna aguanta el ritmo a Induráin",
 "u": "https://www.diariodenavarra.es/noticias/deportes/mas-deporte/2026/12/28/osasuna-aguanta-ritmo-indurain-847337-44.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Deportes"
-},
-{
-"t": "Cortes se disfraza de Belén en su 25ª edición",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/28/cortes-disfraza-belen-25a-edicion-847309-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "El acordeonista pamplonés Íñigo Pascual actúa como solista en el Gayarre: \"Más allá de la fanfarria y del folclore, el acordeón tiene muchas posibilidades\"",
@@ -539,13 +546,6 @@
 "f": "Navarra Capital",
 "d": "2026-12-27T23:05Z",
 "c": "Economía"
-},
-{
-"t": "Sufrida remontada de Larrazabal e Iztueta",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2026/12/27/sufrida-remontada-larrazabal-e-iztueta-847347-47.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T21:43Z",
-"c": "Navarra"
 },
 {
 "t": "Partido duro, muy duro",
