@@ -1,14 +1,7 @@
 {
-"t": "2026-12-27T22:26Z",
-"turno": "2026-12-27-n",
+"t": "2026-12-28T05:00Z",
+"turno": "2026-12-28-m",
 "dest": [
-{
-"k": "2026-12-24-m",
-"t": "El \"terrorífico\" origen del 'Santa Claus ibérico', según un investigador de mitología en España: \"Antiguamente el Olentzero tenía poco de amable\"",
-"u": "https://www.telecinco.es/noticias/curioso/20261224/origen-terrorifico-olentzero-espana-antiguamente-poco-amable_18_020953713.html",
-"f": "Telecinco",
-"d": "2026-12-24T04:00Z"
-},
 {
 "k": "2026-12-24-t",
 "t": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcVd0eEdoTFJHYmQxS081UTU1NkJRQVd6QkpCNWpaSUo2UHRSNXNsMndJZzNFY1NFakMxRmMwakFGNW9yempwdEhaVGdWNWRJZFVsX3dFTjJRbGdqSmZSemlQdnpwNTVkTWNmcmxpWDRpOEdHMHY2WkxKcGx3bVpZX2tCbllrSTUyYW1oZnl6dFJpQUNVLWFGWF9fYjNSZlpudENjTWw5MDl3NVdkOXp3Nzh2VUJYZGhrcW9xNlhuUlB5ODR2bnE1MUtFZ2lwcFF3MHJNb3dQeDY?oc=5",
 "f": "La Razón",
 "d": "2026-12-26T10:30Z"
+},
+{
+"k": "2026-12-28-m",
+"t": "El muérdago, en el Guinness de los Récords: 60 metros de ADN en cada célula",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3N3I3dF94OHR5dUFkZk5yRHA3UEotT1BOdkxZcmxQN3J2UnBxZ2t1YlFmdTliUC1BZ25nYktkRFliaGJEeE44d3NBTUdfd2U4dDlCOVhZYU8xbjd1b0k4WnoyS05XSVdkcm9QOEtkdWx1RmhaY3hsV3pXbFFJWm8tT3hJUS1zNkJYUUZDRldyamVScHB4LdIBngFBVV95cUxOSGFOZktYdjNVTTFjeTlpelp6TkRQRlMtX0JVZ3ZnanM1M3pjOEVCY01kUE5RbTJfc2FhQUZrc3ByMEZpQndHY2M5R2hRY3ZwX0Q5dGRqS0Z2X1JRVkVnTDc0LXVZV3I0aUM2cUt1d0dxcXBhQS0ybDBINkVYbHg0eWJKRzdhRzhhTTYyU2wzZDB5SFZOUVowQWUtWDBlQQ?oc=5",
+"f": "ABC",
+"d": "2026-12-28T01:01Z"
 }
 ],
 "items": [
@@ -94,6 +94,13 @@
 "f": "elDiario.es",
 "d": "2026-12-27T10:30Z",
 "p": 6
+},
+{
+"t": "El muérdago, en el Guinness de los Récords: 60 metros de ADN en cada célula",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3N3I3dF94OHR5dUFkZk5yRHA3UEotT1BOdkxZcmxQN3J2UnBxZ2t1YlFmdTliUC1BZ25nYktkRFliaGJEeE44d3NBTUdfd2U4dDlCOVhZYU8xbjd1b0k4WnoyS05XSVdkcm9QOEtkdWx1RmhaY3hsV3pXbFFJWm8tT3hJUS1zNkJYUUZDRldyamVScHB4LdIBngFBVV95cUxOSGFOZktYdjNVTTFjeTlpelp6TkRQRlMtX0JVZ3ZnanM1M3pjOEVCY01kUE5RbTJfc2FhQUZrc3ByMEZpQndHY2M5R2hRY3ZwX0Q5dGRqS0Z2X1JRVkVnTDc0LXVZV3I0aUM2cUt1d0dxcXBhQS0ybDBINkVYbHg0eWJKRzdhRzhhTTYyU2wzZDB5SFZOUVowQWUtWDBlQQ?oc=5",
+"f": "ABC",
+"d": "2026-12-28T01:01Z",
+"p": 5
 },
 {
 "t": "Un jubilado de 98 años consigue un récord Guinness tras realizar 25 flexiones consecutivas: \"Me ha parecido fácil\"",
@@ -117,24 +124,31 @@
 "p": 5
 },
 {
-"t": "La planta de los besos navideños tiene 30 veces más ADN que tú: el muérdago bate el récord Guinness con un genoma que, desplegado de una sola célula, mediría unos 60 metros",
-"u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNUXEzNHp4anJieDFLbHYweWdrX1dtWlhROXU2eHFLRWtSWnloOWtXQUthMTNoQUFmVndhajNpaXo1eTJvOGNjWVJ5bi04SVpicFBpRlhUMUpLTFhkLTVZeXlScDNONXR3dkFKX0dudGI1ZXRmaUhZX2tqR1ZydGRtSl9ibGRrUzIzWHhPQW9oQ0lTZlJlSUtKUFQ1Zk1IRVNxdldUZGd3TW95a3lvTWFmd2JzMFhaUUNGYUgyWHR2OEYwNThCTnA1OWxNclViMWVWTDZRRUFxbGRta2dJMmNsUVkzUkRiMXVoUWlhQmF1Nld3bW5STHBFNmREaDJPd1ZCWXRJM0RXamszVFpZZlI5cXE2cGdaVFZOdGhBc0UwNUxHZEdTOHRRU0UzT0M5MFRyMzNBTw?oc=5",
-"f": "La Razón",
-"d": "2026-12-25T05:00Z",
-"p": 5
+"t": "La curiosa tradición de colgar monigotes el día de los Santos Inocentes: ¿de dónde viene?",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWRuWmNMSXBpQjVzYi0tYl9FWFVpOHVkYlhIVXpIbE5NNXN2bm5RUnVNdEtOUm9may14alU3ZmtaTXRyV0lCYkpMRUM2MDlGY2lUTzIxSkVnMHZyYl8yN2tqRC1ybk92ZXlCRkZQaGZhRkY2NlFqLUNSOFp6bkFEdVZmdldlOHNzcmpwN0ZndUpaZGhldXRyVkxUMGdXbFpicjRKa1lPbUR1ZU8yZzZDZ1pxalpzNzM3U1ZabjM4UVg4NTd3ejhPRw?oc=5",
+"f": "El Nacional.cat",
+"d": "2026-12-28T04:30Z",
+"p": 3
 },
 {
-"t": "La San Silvestre más divertida",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMExFaDlxOW1VakxtMGhVYUhKMkg1SUR5SXZWclNwV2JPVVhSME01R1dnMTBxZjlzbkd5cW1YaW9zaEFVQTdUUUl2X1UwZkdmdmNfTUd4bjN4TW1MNmFJNTJzM3F6VnVtdEJsTjB2SlJOTW84cUxSMjlhMkVBejNfN2RXSDZ2OXpsMVd30gGQAUFVX3lxTE5tSmV1Zm9Qd0NkeUtsZ3dhaTVTbm5iWTlvZlU2QW4zSjFYWkhFelh2Umdhd1Buci04N2JlNEFmY2hVWFFCTk1DUjg4aVVrQ2NKSTFTdVhJMUFpSVFQNllGbm1lRS1nZHlLdmxXZHF1XzEyZTMtQjZ5THB6WlEwTlhiN3BQTjB5UzRTWXo0Sk1lZw?oc=5",
-"f": "Ideal",
-"d": "2026-12-27T21:01Z",
+"t": "La compra de letras del Tesoro alcanza un nuevo récord en la sucursal de Bilbao",
+"u": "https://www.elcorreo.com/economia/compra-letras-tesoro-alcanza-nuevo-record-sucursal-20261223002551-nt.html",
+"f": "El Correo",
+"d": "2026-12-27T23:25Z",
 "p": 3
 },
 {
 "t": "El peculiar vestuario de Amaia Montero en su regreso a Bilbao",
 "u": "https://www.elcorreo.com/culturas/musica/peculiar-vestuario-amaia-montero-regreso-bilbao-20261227212239-nt.html",
 "f": "El Correo",
-"d": "2026-12-27T20:37Z",
+"d": "2026-12-27T22:56Z",
+"p": 3
+},
+{
+"t": "La San Silvestre más divertida",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMExFaDlxOW1VakxtMGhVYUhKMkg1SUR5SXZWclNwV2JPVVhSME01R1dnMTBxZjlzbkd5cW1YaW9zaEFVQTdUUUl2X1UwZkdmdmNfTUd4bjN4TW1MNmFJNTJzM3F6VnVtdEJsTjB2SlJOTW84cUxSMjlhMkVBejNfN2RXSDZ2OXpsMVd30gGQAUFVX3lxTE5tSmV1Zm9Qd0NkeUtsZ3dhaTVTbm5iWTlvZlU2QW4zSjFYWkhFelh2Umdhd1Buci04N2JlNEFmY2hVWFFCTk1DUjg4aVVrQ2NKSTFTdVhJMUFpSVFQNllGbm1lRS1nZHlLdmxXZHF1XzEyZTMtQjZ5THB6WlEwTlhiN3BQTjB5UzRTWXo0Sk1lZw?oc=5",
+"f": "Ideal",
+"d": "2026-12-27T21:01Z",
 "p": 3
 },
 {
@@ -167,16 +181,16 @@
 },
 {
 "t": "Orihuela, evento: Animación teatral itinerante 'Un curioso personaje sale a tu encuentro'",
-"u": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSXFoeDJCVkJSUGFRcTgwcHBqdnF6a3luTmp4eGI0X1JXVkhCWk1ZYmFWOHozT2RNN0FMUXVKYlhHX2Zad0JZT3lxaDN1ZjRCcjhiS084STAzQTluMmRsT2Zxbnp5NzBUS3RETk5RR2dMSFJIeGw5V0REbFczelZiQVlSRDFpUEFBdmRjNUk5X0FaSko1RVFvSE1DVGhlOTFEb1o1TkNBTG5wUG9uMnpCRlNpLUV5bmkzZkpMbHkycTBBbDlucmZXTlZiUVRxeHlDTjdrZDRkVVJfOVI3ZURRQ1JBNDRpYjg5djM3NjdIb3hDZzVtR3Uzd1ZWeFgxTU5NT1dZM2c5OWlKNktlX3pFalhwYjdIcTl5a1g2Y3B4TzJlYWFyNHVWWE53V0pXUzRnT04xZTlRNE5fRnlJRV8tZTY2OXM3YV9DcmpsNXR5YnpNWjg?oc=5",
+"u": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcEVMTHFqYnRMcVZCTUQ2bklCaGlOQXA1Z3hXOTFzUGQ3NzFCWlNFc2laZmp3WWlIM1hobmJla1Rlcms2UFlTTVgwQmdsemtzdlI2NmtnN1QwWmMyRzFIZ01CZ3JlcTdrbEtBLVdLcGF2aVdRTjNISWF4RE1sSTd1Y1lwUTlZLW1CeGdpbTRrNjN3Z1VmSmpFem5xU2FubmZlU043Y1RtTjJvZGpvUlJ6Smd6N3BaUEpfVFFhXzQzSzUtM0g3U2xfUEZEQVNFWm13RTJ5MnFKVTJMNnZETjNmYmNOakJtdUhJUzhFdVQ1MWhiRWxWbzdPUDl5czJidUg4OGVhYy1reEk5ZXQxZFdhNm1scVJSUHdCU19tY3M4VnhROFdTV2NYVllUbTJyV3lPaVVOb0dONmp5b3JQZlpzbDZIV3NSV0dTVmROZUNvWS1hTlN5QkRSYmZrcnFwMkNhb09xclFfOV9ReG80VkJKWA?oc=5",
 "f": "Todo Cultura Vega Baja",
-"d": "2026-12-27T16:41Z",
+"d": "2026-12-27T12:12Z",
 "p": 3
 },
 {
-"t": "De Estrella Damm a la Nocilla: la curiosa historia detrás de las grandes marcas de alimentación catalanas",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWlJZ0kyTlMtbzdmQlJiSWQtQ1hRWWtwNURXQmFkWjZENHVRWDdyNjZDdWJfNTUxU09DWGt0bGRINWphR2V3VEVPSFNrejN0RDFQQmpkbVJpMVFZZXBHQkVxbWJvNjRKZjhrSWVqTlY0VVZOOTM4S1dadWE1dkpOcW9ZQjVKMXhxYmVYaDJRVTMwQVRhN1JaU0pZQ05nLURWMER5NW5IS1ladnZzVWxKT1BKa0dvelFGQmRacV9zaDFpcXc1WW5SaW42dlJLS0xxakM5cXgzRDdLSDBTaGfSAeMBQVVfeXFMT3o4N2Z6LTQxX0c4dndxMlVZc0FXbjlxbHlwVnZXOFdVcHROT0ZIUVk1WHpURHFybDN6dmRXV2UxT1lMeW8xXzNqTkR6cjFyQ2lweEE1aGtfTzFsdlJUdExHTzJnWjY0dHJHOGxzcVc5MTVGTEVVS3JEUnNoVkZ2NjhLc2hiQlFKM1Y1eFVuc0JGR01IY3loWmpLTFJFVVk1c1ZqLVczUjdFdjJPdmZIYWtYcnBaanpNbF9jX1c4RFBLa3hqdVVRdjhRMF9pNEZqZ1RTM0FFNHNheHNnYXRDbWEwcTg?oc=5",
-"f": "El Debate",
-"d": "2026-12-27T03:30Z",
+"t": "Dalí sueña la Navidad: Un viaje surrealista al misterio del Nacimiento de Jesús",
+"u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVnFDMkFuRmE4RmhITVpLTTRIU29RR2plelVWWjUxT05mbnhmOFZjNnpwd1JoMzFfeWlla1F5bURIZnN3VDJ4dmphV1Y1Wmx4bmRvREFNZlRDWHNWQkJNYkcydkJ3TnU5Y0ZHRjF4OHdTVmtpd3dWWmJEMW1PSGhvZDJZLV9WTEtyb0puTW5wR0RGb3JkeEIwVGVqenpPTGdQZHkwcWdBNXNCTkRZeTVYb3JKODhIdnZhUGo3ODJlQWpLYVgxSVFXX0VSWWcyZkZUMnlpUmZR?oc=5",
+"f": "La Razón",
+"d": "2026-12-27T10:00Z",
 "p": 3
 },
 {
@@ -192,6 +206,13 @@
 "f": "Telecinco",
 "d": "2026-12-26T09:00Z",
 "p": 3
+},
+{
+"t": "De Estrella Damm a la Nocilla: la curiosa historia detrás de las grandes marcas de alimentación catalanas",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWlJZ0kyTlMtbzdmQlJiSWQtQ1hRWWtwNURXQmFkWjZENHVRWDdyNjZDdWJfNTUxU09DWGt0bGRINWphR2V3VEVPSFNrejN0RDFQQmpkbVJpMVFZZXBHQkVxbWJvNjRKZjhrSWVqTlY0VVZOOTM4S1dadWE1dkpOcW9ZQjVKMXhxYmVYaDJRVTMwQVRhN1JaU0pZQ05nLURWMER5NW5IS1ladnZzVWxKT1BKa0dvelFGQmRacV9zaDFpcXc1WW5SaW42dlJLS0xxakM5cXgzRDdLSDBTaGfSAeMBQVVfeXFMT3o4N2Z6LTQxX0c4dndxMlVZc0FXbjlxbHlwVnZXOFdVcHROT0ZIUVk1WHpURHFybDN6dmRXV2UxT1lMeW8xXzNqTkR6cjFyQ2lweEE1aGtfTzFsdlJUdExHTzJnWjY0dHJHOGxzcVc5MTVGTEVVS3JEUnNoVkZ2NjhLc2hiQlFKM1Y1eFVuc0JGR01IY3loWmpLTFJFVVk1c1ZqLVczUjdFdjJPdmZIYWtYcnBaanpNbF9jX1c4RFBLa3hqdVVRdjhRMF9pNEZqZ1RTM0FFNHNheHNnYXRDbWEwcTg?oc=5",
+"f": "El Debate",
+"d": "2026-12-27T03:30Z",
+"p": 2
 },
 {
 "t": "La curiosa historia de la versión de 'Jingle Bells' de Michael Bublé y las voces que le acompañan",
@@ -240,20 +261,6 @@
 "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vS3dOZkg4Nl9yTzFRTmZwTVdsSDFkTmxIVW1FNDRtVHVMX2VhYkthR0hLMHRUMW4td0tlWlFId1FycGJ4a3UyYmJMOHpwV3RYQXhkcWJkV1pfQ0pZX3JhT2x2RnEwVUFod20xWUxUYThSaXVPWks3MlBoMXg?oc=5",
 "f": "Cultoro.es",
 "d": "2026-12-26T06:28Z",
-"p": 2
-},
-{
-"t": "La curiosa seta con rastas",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjljNXBQZUE4UVpFTHdCY0dtLTl5b3o1UnU3N0U3NS1rRXN0NXBuWUh6NE1nYldNWkZvNTBsYXFYeEhfaS1xMk1ZUkpmdHpSc25JNGViaExHbmF4eTJsN0Z0NDZLUUhNRDM4RWNRWWNOSnlYbDRWdGlWMFAzR1NDOXlUdXRfVGpxdFN0OVpQclFoVUUtNEUwRDdDT0hoYW1nX1duVG56NkFKclNtTUZaadIBtgFBVV95cUxQWTdWcUFMNGJHN1dta1BQd3lKcEpmS2JIaGdscmZkUFMxS1pRMk5CNUhQQmpFQ0pSemxlVHBEUVFqZWpoVE5BSGJCVWZ0R2lVc3BEaXNJcWNYcE1XbTdaUld5Mk10bnNBcldqTXF5a0k2Ymc0S0NmRnBTQXNhZy1QQm5kb1RaRlhQazNjMjgzX0twSUJwek1xeGxZSUVFM2JLRGVWTGh1ZFh6SVBaRERtYTJqS3E0QQ?oc=5",
-"f": "La Vanguardia",
-"d": "2026-12-26T05:00Z",
-"p": 2
-},
-{
-"t": "Sale a la luz un curioso reglamento de la sección de fútbol del Veloz Sport Balear",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbVp6Ui1fR3doTzdPVDF2X2FvWHZaUXhOZzE3RTRlTlktM0FjWkdRWXBoVFVQMnlSTldWT0IzVnJqRVdKQzFCdU9kV01pY01aM3Q0VGk2NVFXU0xyZjdTNHRaMFhPSS1qSWpoQ2pVaWNVcWp0dl9lRU1DeEtpSzlrTHlaSjdjMHBrM3Q1MzU3cVdTSUU1YUlmTGdjcXRveTdlZHpMbzJWcHVnMzZTR1FnNE96cGx2ZXZnaFVqUHQ5TnlUZF9rTHhYdmlKQdIBywFBVV95cUxOMmc1WU1nczFTdU1iQ3V5a2xBaHB6aVJXam9nWDFUU3Zwal9QSVBVUnFoVW00a3psUEY5N3pxaUs4UEhSN3lyS1RUa2xPbldSMXJWc1cyUG03azJSazlsYlhBM3FqcDF0d2k0Uy1QOWI5ZjN2UHRDU1U2dVR1Yk1RcGxoeFBTMTJHSTNHYnh0emhZWTBXajY0YWZrRVhMczhxLWF1S0llTkVMUDlXWENobzltZzlMdnBHbFBiV29UTjdPR2I2OWw0bmluNA?oc=5",
-"f": "Ultima Hora",
-"d": "2026-12-26T03:47Z",
 "p": 2
 }
 ]
