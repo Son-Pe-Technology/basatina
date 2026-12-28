@@ -91,7 +91,7 @@ def evento(uid, tok, id_, estado='pendiente', **mas):
 
 def ruta(uid, apodo, tok, id_, **mas):
     B_ = lambda v: {'booleanValue': v}
-    c = {'n': S('Prueba automática'), 'd': S('Prueba automática de las reglas de seguridad'), 'dif': S('Fácil'), 'ap': S(apodo), 'lin': S('_p~iF~ps|U_ulLnnqC'),
+    c = {'n': S('Prueba automática'), 'd': S('Prueba automática de las reglas de seguridad'), 'tp': S('pie'), 'nin': B_(False), 'car': B_(False), 'dif': S('Fácil'), 'ap': S(apodo), 'lin': S('_p~iF~ps|U_ulLnnqC'),
          'pf': S('500,510,520'), 'km': F(5.2), 'up': I(100), 'dn': I(100), 'circ': B_(True), 'hor': B_(True), 'org': S('grabada'), 'autor': S(uid), 'estado': S('pendiente')}
     c.update(mas)
     return commit([
@@ -241,6 +241,12 @@ def main():
         prueba(69, 'B pide quitar la ruta de A', 'denegado', lambda: commit([est(RG[2], 'quitar')], B['tok']))
         prueba(70, 'A pide quitar su ruta publicada', 'permitido', lambda: commit([est(RG[2], 'quitar')], A['tok']))
         commit([est(RG[2], 'descartada')], adm)
+        bo = lambda v: {'booleanValue': v}
+        prueba(73, 'B manda una ruta de un tipo que no existe', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], tp=S('quad')))
+        prueba(74, 'B manda una ruta a pie de 200 km', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], km=F(200.5)))
+        prueba(75, 'B manda una ruta en moto apta para niños', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], tp=S('moto'), dif=S(''), nin=bo(True)))
+        prueba(76, 'B manda una ruta en bici con carrito', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], tp=S('btt'), car=bo(True)))
+        prueba(77, 'B manda una ruta en moto de 200 km', 'permitido', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], tp=S('moto'), dif=S(''), km=F(200.5)))
         prueba(71, 'B borra la ruta de A', 'denegado', lambda: commit([{'delete': nom('rutas_gente', RG[2])}], B['tok']))
         prueba(72, 'A borra su ruta descartada', 'permitido', lambda: commit([{'delete': nom('rutas_gente', RG[2])}], A['tok']))
     finally:

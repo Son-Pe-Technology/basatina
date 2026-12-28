@@ -108,7 +108,7 @@ function perfil(){const c=$('btPer'),P=S.P,A=S.ele;if(!c||!A)return;const s=S.st
     x.fillStyle='#1565c0';x.fillText(`km ${F(P[i][2],1)} · ${Math.round(A[i])} m`,Math.min(X(P[i][2])+4,W-90),pad.t+10);}
   $('btPerI').innerHTML=`<div class="btG"><div><span class="note">Punto más alto</span><b>${F(s.mx)} m</b><span class="note">km ${F(P[s.imx][2],1)}</span></div>
     <div><span class="note">Punto más bajo</span><b>${F(s.mn)} m</b></div>
-    <div><span class="note">Subida acumulada</span><b>${F(S.r.des||s.sub)} m</b><span class="note">${S.r.des?'dato oficial':'calculada'}</span></div>
+    <div><span class="note">Subida acumulada</span><b>${F(S.r.des||s.sub)} m</b><span class="note">${S.r.des&&!S.r.gente?'dato oficial':'calculada'}</span></div>
     <div><span class="note">Rampa más dura</span><b>${F(s.rp)} %</b><span class="note">${s.rp?'hacia el km '+F(s.rk,0):''}</span></div></div>`;
   const toca=e=>{const b=c.getBoundingClientRect(),px=(e.touches?e.touches[0].clientX:e.clientX)-b.left,d=(px-pad.l)/(W-pad.l-pad.r)*T;let bi=0,bd=1e9;P.forEach((p,i)=>{const k=Math.abs(p[2]-d);if(k<bd){bd=k;bi=i;}});S.sel=bi;perfil();S.M&&S.M.draw();};
   c.onpointerdown=c.onpointermove=e=>{if(e.type==='pointermove'&&!e.buttons&&e.pointerType==='mouse')return;toca(e);};}
