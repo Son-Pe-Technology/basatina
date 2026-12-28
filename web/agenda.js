@@ -1,1 +1,1 @@
-window.AGENDA={"t":"2026-12-28 21:22","fiestas":[],"con":[{"s":"abaigar-1","p":"Abáigar","f":0}]};
+window.AGENDA={"t":"2026-12-28 21:27","fiestas":[],"con":[{"s":"abaigar-1","p":"Abáigar","f":0},{"s":"abarzuza-2","p":"Abárzuza / Abartzuza","f":0}]};
