@@ -18,7 +18,7 @@ const J=f=>{const t=fs.readFileSync(f,'utf8');return JSON.parse(t.slice(t.indexO
 let una=0;const pide=async d=>{await new Promise(r=>setTimeout(r,1500));const r=await fetch('https://valhalla1.openstreetmap.de/trace_attributes',{method:'POST',headers:{'Content-Type':'application/json','User-Agent':'BasatiNA prueba'},body:JSON.stringify(d)});const j=await r.json();
  if(!una++)console.log('muestra',JSON.stringify(j).slice(0,500));if(!r.ok){console.log('error',r.status,JSON.stringify(j).slice(0,200));throw new Error(j.error||r.status);}return j;};
 (async()=>{const O=J('web/ocio.js').moto;
- for(const r of O.slice(7))console.log('MOTO',r.n,r.km,'fuera:',await fueraDeCarretera(r.line,pide));
+ for(const r of O)console.log('MOTO',r.n,r.km,'fuera:',await fueraDeCarretera(r.line,pide));
  const r=O[2];console.log('VIA',JSON.stringify(r.via),JSON.stringify(r.wp));
  for(const Q of trozos(r.line)){const j=await pide({encoded_polyline:cod6(Q),costing:'auto',shape_match:'map_snap',units:'kilometers',filters:{action:'include',attributes:['edge.use','edge.unpaved','edge.surface','edge.names','edge.length','edge.begin_shape_index','shape','matched.type','matched.distance_from_trace_point']}});
   const S=(t=>{let i=0,a=0,b=0;const L=[];const n=()=>{let r=0,h=0,c;do{c=t.charCodeAt(i++)-63;r|=(c&31)<<h;h+=5;}while(c>=32);return r&1?~(r>>1):r>>1;};while(i<t.length){a+=n();b+=n();L.push([a/1e6,b/1e6]);}return L;})(j.shape);
