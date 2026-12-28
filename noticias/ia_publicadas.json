@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-28",
+   "pub": "2026-12-28T13:07Z",
+   "titulo": "El tiempo esta tarde y noche: nublado y vientos fuertes en el norte",
+   "texto": "La tarde de hoy lunes transcurrirá con cielo nublado en la mayor parte de Navarra. En el Pirineo (Roncal y Salazar) se esperan máximas de 8 grados, mientras que en Baztan y Bidasoa llegarán a 11 grados con probabilidad de lluvia ligera. En la zona central y la Ribera Baja los cielos serán más despejados, con máximas de 11 a 15 grados, siendo Cortes donde se alcanzará la mayor temperatura, con máximos de 16 grados. Se prevén rachas de viento fuertes en el Prepirineo (Aoiz, Lumbier, Sangüesa) y en la Ribera (Tudela, Bardenas), con rachas máximas de 72 y 71 km/h respectivamente.\n\nDurante la noche el cielo seguirá nublado en la mayoría de las comarcas, aunque el Pirineo y el Prepirineo se despejarán. No se esperan lluvias significativas, salvo en Baztan y Bidasoa donde podrían caer unos 0,5 litros. Las temperaturas mínimas oscilarán entre 5 grados en el Pirineo y 10 grados en la Ribera, siendo Pikatua donde se registrará el frío más intenso con mínimas de 2 grados. El viento seguirá siendo notable en cotas altas, con rachas máximas de 71 km/h en el Prepirineo y 63 km/h en el Pirineo.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "clave": "tiempo-2026-12-28-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: hodeiak eta haize indartsua iparraldean",
+    "texto": "Gaur, astelehenean, arratsaldean zeru hodeitsua izango da Nafarroako gehienetan. Pirinioetan (Erronkari eta Zaraitzu) gehienez 8 gradu egingo du, eta Baztanen eta Bidasoan 11 gradura iritsiko da, euri apur bat egiteko aukerarekin. Erdialdean eta Erribera Beherean zerua zabalago egongo da, 11 eta 15 gradu bitarteko tenperatura maximoekin. Cortes izango da tenperatura altuena izango duen lekua, 16 graduko maximoarekin. Haize bolada indartsuak aurreikusi dira Pirinioaurrean (Agoitz, Irunberri, Zangoza) eta Erriberan (Tutera, Bardeak): 72 eta 71 km/h izango dira gehienez, hurrenez hurren.\n\nGauean zerua hodeitsu jarraituko du eskualde gehienetan, nahiz eta Pirinioetan eta Pirinioaurrean zerua zabalduko duen. Ez da euri esanguratsurik espero, Baztanen eta Bidasoan izan ezik, han 0,5 litro inguru erori litezke. Tenperatura minimoak 5 gradutik (Pirinioak) 10 graduraino (Erribera) ibiliko dira, eta Pikatuan nabarituko da hotz gehien, 2 graduko minimoarekin. Haizeak nabarmen jarraituko du leku garaietan, 71 km/h-ko boladekin Pirinioaurrean eta 63 km/h-koekin Pirinioetan.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "ff30a06ef7"
+   }
+  },
+  {
+   "id": "9f95f2465781",
+   "pub": "2026-12-28T13:05Z",
+   "titulo": "Pamplona retoma la gestión de 20 puntos de recarga eléctrica desde enero",
+   "texto": "El Ayuntamiento de Pamplona recuperará el control de 20 puntos de recarga para vehículos eléctricos cuando finalice el año. La Junta de Gobierno Local ha acordado dar por terminada la concesión que mantenía desde 2020 con Vilalta Corporación S.A., empresa que solicitó la rescisión tras entrar en concurso de acreedores en 2025 y no poder hacer frente a las inversiones requeridas por la nueva normativa sectorial.\n\nDesde el 1 de enero de 2027, estos cargadores —seis de recarga rápida y catorce de velocidad intermedia— pasarán a gestión municipal. Se sumarán a los once que ya administra el Consistorio, totalizando 31 puntos en la ciudad. El Ayuntamiento se encargará del servicio de forma temporal mediante una asistencia técnica contratada hasta que, en el transcurso de 2027, se abra un proceso de licitación para adjudicar a largo plazo la explotación y conservación de toda la red.\n\nA partir de año nuevo, será obligatorio registrarse en la aplicación Pamplona EVCharge para acceder a los cargadores. Las acreditaciones que ya existen —tarjetas y llaveros— mantendrán su validez pero ampliarán su ámbito: funcionarán en la totalidad de la red municipal, no solo en los puntos que gestionaba Vilalta hasta ahora.\n\nEn estos momentos se está realizando una transición visual en las instalaciones. Se retiran los distintivos de la empresa anterior y se coloca señalización con el identificador de cada cargador y un teléfono de soporte técnico. También se actualizará la señalética vertical en los lugares necesarios y se refresco la horizontal cuando las condiciones climáticas lo permitan.\n\nEl acuerdo incluye aspectos económicos: Vilalta recibirá dos garantías de 8.000 euros cada una, y el Ayuntamiento abonará 16.000 euros por la transferencia de las instalaciones, cantidad que procede de los ingresos por cánones de 2026, lo que exime a la empresa de pagar las cuotas pendientes de este año. La concesión original comenzó a funcionar el 16 de junio de 2021.\n\nEsta recuperación se enmarca en objetivos más amplios: el plan de Transición Energética y Cambio Climático hasta 2030 contempla extender la red a 88 puntos de recarga públicos, medida destinada a cubrir la mitad de la demanda estimada de vehículos eléctricos circulando en Pamplona en esa década.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/pamplona/2026/12/28/pamplona-resuelve-mutuo-acuerdo-concesion-20-puntos-recarga-vehiculo-electrico-revertiran-ayuntamiento-847409-17.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-asumira-desde-enero-otros-20-puntos-de-recarga-para-vehiculo-electrico/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ce44c3d62890",
    "pub": "2026-12-28T11:05Z",
    "titulo": "La Clínica Universidad de Navarra extirpa un tumor de laringe con robot Da Vinci",
@@ -226,34 +270,6 @@
      "u": "https://www.noticiasdenavarra.com/navarra/comarca-de-pamplona/2026/12/17/zizur-mayor-aprueba-mayor-presupuesto-11867492.html"
     }
    ]
-  },
-  {
-   "id": "tiempo-2026-12-27",
-   "pub": "2026-12-27T13:52Z",
-   "titulo": "El tiempo esta tarde y noche: lluvia en el norte, seco en el sur",
-   "texto": "La tarde de hoy será húmeda en el norte de Navarra con llovizna generalizada. El Pirineo de Roncal y Salazar registrará máximas de 7 grados con unos 4,8 litros previstos y rachas de viento de hasta 53 km/h. Baztan y Bidasoa tendrá máximas de 11 grados con unos 6,3 litros. Sakana y Aralar alcanzará los 8 grados con unos 5,0 litros y rachas de 50 km/h. Ultzama, Esteribar y Auritz también tendrá 8 grados con unos 5,0 litros y rachas de 60 km/h.\n\nEn el centro y sur, el cielo será más nublado y sin apenas lluvia. Pamplona y Cuenca tendrá máximas de 9 grados con solo unos 0,5 litros. El Prepirineo alcanzará 9 grados con tan solo unos 0,2 litros. Tierra Estella y Zona Media permanecerán prácticamente secas con máximas de 9 y 10 grados respectivamente. La Ribera, tanto en Tudela como en Bardenas, será la más cálida con máximas de 12 grados y sin precipitación.\n\nDurante la noche, la llovizna persistirá en el norte. El Pirineo de Roncal y Salazar verá aumentar las rachas de viento hasta 65 km/h, con unos 3,4 litros previstos. Baztan y Bidasoa tendrá llovizna continua con unos 4,5 litros y mínimas de 10 grados. Sakana y Aralar registrará unos 5,2 litros con rachas de 58 km/h. Ultzama, Esteribar y Auritz será la zona más lluviosa del norte con unos 6,0 litros y rachas de 59 km/h, con mínimas de 8 grados.\n\nEn el centro y sur la noche será más tranquila. Pamplona y Cuenca tendrá llovizna débil con apenas 1,0 litro y mínimas de 9 grados. El Prepirineo, Tierra Estella y Zona Media permanecerán nublados sin apenas lluvia, con mínimas entre 8 y 9 grados. La Ribera seguirá sin precipitación significativa y con una noche suave para la época.\n\nLas temperaturas más extremas se registrarán en Pikatua, donde se esperan mínimas de 4 grados esta noche, mientras que Cortes alcanzará los 13 grados esta tarde.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "rev": {
-    "t": "2026-12-27T13:52Z",
-    "q": "Sonia"
-   },
-   "clave": "tiempo-2026-12-27-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: euria iparraldean, lehorra hegoaldean",
-    "texto": "Gaur arratsaldea hezea izango da Nafarroako iparraldean, zirimiri orokortuarekin. Erronkari eta Zaraitzuko Pirinioan gehienez 7 gradu izango dira, 4,8 litro inguru eta 53 km/h-ra arteko haize-boladak. Baztan eta Bidasoan gehienez 11 gradu izango dira, 6,3 litro inguruko euriarekin. Sakana eta Aralarren 8 gradura helduko da, 5,0 litro inguru eta 50 km/h-ko boladekin. Ultzama, Esteribar eta Auritzen ere 8 gradu izango dira, 5,0 litro inguru eta 60 km/h-ko boladekin.\n\nErdialdean eta hegoaldean zerua hodeitsuago egongo da, ia euririk gabe. Iruñean eta Iruñerrian gehienez 9 gradu izango dira, 0,5 litro baino ez. Pirinioaurrean 9 gradura helduko da, 0,2 litro inguruko euriarekin. Lizarrerria eta Nafarroa Erdialdea ia lehor egongo dira, gehienez 9 eta 10 gradukin hurrenez hurren. Erribera izango da eremurik beroena, Tuteran eta Bardeetan, gehienez 12 gradukin eta prezipitaziorik gabe.\n\nGauean, zirimiriak iparraldean jarraituko du. Erronkari eta Zaraitzuko Pirinioan haize-boladak 65 km/h-ra arte igoko dira, 3,4 litro inguru aurreikusita. Baztan eta Bidasoan zirimiri etengabea egingo du, 4,5 litro inguru eta gutxienez 10 gradukin. Sakana eta Aralarren 5,2 litro inguru bilduko dira, 58 km/h-ko boladekin. Ultzama, Esteribar eta Auritz izango da iparraldeko eremurik euritsuena, 6,0 litro inguru eta 59 km/h-ko boladekin, gutxienez 8 gradukin.\n\nErdialdean eta hegoaldean gaua lasaiagoa izango da. Iruñean eta Iruñerrian zirimiri ahula egingo du, 1,0 litro besterik ez, eta gutxienez 9 gradu izango dira. Pirinioaurrea, Lizarrerria eta Nafarroa Erdialdea hodeitsu egongo dira, ia euririk gabe, eta gutxieneko tenperaturak 8 eta 9 gradu artean ibiliko dira. Erribera prezipitazio nabarmenik gabe jarraituko du, urteko garairako gau epel batekin.\n\nTenperatura muturrekoenak Pikatuan izango dira, gauean gutxienez 4 gradu espero baitira; Cortesen, berriz, 13 graduraino helduko da gaur arratsaldean.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "038ace401e"
-   }
   },
   {
    "id": "8b488fec8acd",
@@ -2499,30 +2515,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "14f85d67c481",
-   "pub": "2026-12-11T15:05Z",
-   "titulo": "Cierre de la N-121-A entre Ventas de Arraitz y Almandoz por obras",
-   "texto": "La N-121-A (Pamplona-Behobia) permanecerá cerrada en ambas direcciones desde las 15 horas de hoy viernes entre Ventas de Arraitz y Almandoz. El corte afecta al tramo entre los kilómetros 26+950 y 34+950 y se prolongará por tiempo indefinido hasta que concluyan las tareas previstas.\n\nLa actuación forma parte de las obras de duplicación de los túneles de Belate y Almandoz, en concreto en el segmento conocido como \"Entre Túneles\". Todo el tráfico será derivado de forma obligatoria a través de la NA-1210 (Ventas de Arraitz-Endarlatsa), utilizando la ruta por el puerto de Belate como vía alternativa.\n\nDesde la Policía Foral recomiendan a los usuarios organizar con antelación sus viajes, seguir con atención la señalización temporal dispuesta en la zona y mantener una conducción prudente durante este periodo de obras.",
-   "pueblo": "Ventas de Arraitz, Almandoz",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/11/cortada-al-trafico-hasta-nuevo-aviso-la-n-121-a-en-las-inmediaciones-del-tunel-de-almandoz-radio-pamplona/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/cortada-desde-este-viernes-la-n-121-a-entre-ventas-de-arraitz-y-almandoz-por-las-obras-de-belate/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/11/carretera-n-121-cortada-ventas-arraitz-almandoz-nuevo-aviso-845523-25.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-28T11:05Z"
+ "t": "2026-12-28T13:05Z"
 }
