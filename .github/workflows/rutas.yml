@@ -3,7 +3,7 @@
 name: Rutas OSM
 on:
   push:
-    paths: ['tools/rutas.py', '.github/workflows/rutas.yml']
+    paths: ['tools/rutas.py', 'tools/senderos.py', '.github/workflows/rutas.yml']
   workflow_dispatch:
   schedule:
     - cron: '17 4 1 * *'   # el día 1 de cada mes, para recoger las rutas nuevas de OpenStreetMap
@@ -15,7 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Preparar
-        run: pip install rasterio numpy tifffile
+        run: pip install rasterio numpy tifffile pyshp pyproj
+      - name: Bajar los senderos oficiales de IDENA (si falla, valen los de la vez anterior)
+        run: python3 tools/senderos.py || true
       - name: Descargar y preparar las rutas
         run: python3 tools/rutas.py
       - name: Guardar en el repositorio
