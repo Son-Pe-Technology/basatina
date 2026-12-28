@@ -17,7 +17,7 @@
    3) publicar la política de privacidad con su apartado; 4) poner ABIERTA=true.
    ===================================================================== */
 (function(){
-const ABIERTA=false;
+const ABIERTA=true;
 const $=id=>document.getElementById(id);
 const COL='rutas_gente',PATH='rutas/gente.json',DEF={rutas:[]},GR='De la gente',RECORTE=0.2;
 // por tipo: grupo del botón, nombre, km como mucho, salto máximo entre dos puntos, km/h en llano y metros de subida que cuestan una hora
