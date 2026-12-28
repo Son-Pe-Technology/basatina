@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "a54de6b533c0",
+   "pub": "2026-12-28T22:01Z",
+   "titulo": "Unos 330 navarros en el extranjero solicitan ayuda para regresar a Navarra",
+   "texto": "El Gobierno foral atendió este lunes en Pamplona la novena edición del Encuentro Next, un acto que reunió tanto de forma presencial como telemática a decenas de ciudadanos navarros residentes fuera de la Comunidad. Durante la jornada, unos 330 participantes trasladaron su deseo de volver, según informó la Dirección General de Acción Exterior.\n\nLa vicepresidenta Ana Ollo explicó que la Estrategia Next, puesta en marcha en 2019, busca mantener vínculos con la diáspora navarra y facilitar el retorno de quienes lo soliciten. Los datos más recientes de Nastat indican que residen en el extranjero cerca de 42.700 personas con origen navarro, aunque la mayoría corresponde a segunda o tercera generación nacida fuera de la Comunidad foral. Solo uno de cada cuatro nació en Navarra y emigró en tiempos recientes.\n\nEl Gobierno ha puesto en marcha varios instrumentos para gestionar estos retornos. La Oficina del Retorno, servicio gratuito de asesoramiento, ha recibido 429 consultas desde su creación, y en el 77% de ellas las personas manifestaban interés en regresar. Además, existe una Base de Datos del Retorno que registra a 927 individuos, aunque los responsables reconocen que esta cifra no recoge todos los casos porque muchos retornos no se comunican a la Administración.\n\nLa Ley Foral de Ciudadanía Navarra en el Exterior, aprobada en 2023, sirvió de marco normativo para estas iniciativas. El II Plan de Acción Exterior 2025-2028 incluye un eje específico denominado «Navarra Global» con medidas dirigidas a residentes fuera de la Comunidad. Durante el encuentro de este lunes, se reconocieron nuevas casas y hogares navarros en el exterior, entre ellas asociaciones en Colombia, Chile y Mallorca.\n\nDesde 2019, la Dirección General de Acción Exterior ha realizado giras anuales por casas y hogares navarros en España que han congregado a más de 4.500 personas. Los encuentros Next de cierre de año han sumado casi 800 asistentes en esta edición, y la iniciativa Next Audiovisual ha llegado a 254 personas en cuatro eventos celebrados en Madrid.",
+   "pueblo": "Pamplona",
+   "cat": "Navarros por el mundo",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/unos-330-navarros-que-viven-en-el-extranjero-trasladan-al-gobierno-foral-su-deseo-de-regresar/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T22:01Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "b57085097896",
    "pub": "2026-12-28T19:05Z",
    "titulo": "Dos jóvenes identificados por agredir a un pasajero en un tren entre Tudela y Pamplona",
@@ -2518,24 +2536,6 @@
     {
      "f": "Diario de Navarra",
      "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/juez-pedraz-citara-declarar-testigos-tecnicos-juridicos-mesa-belate-auditor-comptos-845526-15.html"
-    }
-   ]
-  },
-  {
-   "id": "0a8acba176ac",
-   "pub": "2026-12-12T18:09Z",
-   "titulo": "Fernando Vidaurre recibe el Premio a la Trayectoria de la Cámara de Comercio",
-   "texto": "La Cámara de Comercio de Navarra ha entregado este viernes sus galardones anuales en el Hotel Tres Reyes de Pamplona, en un acto que reunió a empresarios e instituciones. Fernando Vidaurre ha sido distinguido con el Premio a la Trayectoria Empresarial y Profesional. El presidente de la institución, Javier Taberna, ha elogiado su humildad, generosidad y capacidad de superación a lo largo de su carrera.\n\nLa ceremonia ha coincidido con el trigésimo aniversario de los Premios Cámara Navarra. Taberna ha aprovechado la ocasión para reflexionar sobre la situación política y económica de Navarra, haciendo hincapié en la necesidad de recuperar espacios de diálogo y consenso. Ha señalado que las elecciones del 29 de noviembre, con una participación cercana al 80%, demuestran el compromiso democrático de la ciudadanía.\n\nEl presidente cameral ha advertido sobre la pérdida de competitividad fiscal de Navarra, que ha dejado desde estar entre las tres regiones más competitivas del estado hasta ocupar la posición 12, aunque ha mejorado dos posiciones en el último año. Ha reclamado una política industrial ambiciosa que atraiga inversión, tecnología y talento, además de simplificar trámites administrativos.\n\nOtros dos premios se han distribuido en la jornada: el galardón a la Innovación ha ido para Professor Octopus AI Lab, reconociendo su trabajo en inteligencia artificial aplicada a empresas, mientras que el premio a la Internacionalización ha recaído en Almameat, por su labor llevando productos de Navarra a mercados externos. CaixaBank ha ha sido patrocinador.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/fernando-vidaurre-premio-camara-de-comercio-2026/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/11/constructor-vidaurre-recoger-premio-naci-calle-mayor-pamplona-navarro-espanol-mi-no-me-echa-nadie-845555-84.html"
     }
    ]
   }
