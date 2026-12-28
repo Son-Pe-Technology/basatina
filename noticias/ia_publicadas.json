@@ -1,6 +1,63 @@
 {
  "items": [
   {
+   "id": "ce44c3d62890",
+   "pub": "2026-12-28T11:05Z",
+   "titulo": "La Clínica Universidad de Navarra extirpa un tumor de laringe con robot Da Vinci",
+   "texto": "El Cancer Center de la Clínica Universidad de Navarra ha realizado su primera intervención oncológica por vía transoral utilizando el robot Da Vinci Single Port, un dispositivo que accede a través de la boca para tratar tumores en zonas anatómicamente complejas. El equipo de Otorrinolaringología ha eliminado un tumor en la supraglotis, la parte superior de la laringe, mediante una laringectomía parcial, sin necesidad de abrir la garganta ni afectar a la musculatura faríngea. Con este procedimiento, la Clínica se sitúa entre los centros pioneros nacionales en el uso de este sistema para tumores de cabeza y cuello.\n\nLa principal ventaja del sistema de puerto único respecto a los modelos anteriores es que permite introducir tres herramientas quirúrgicas y una cámara simultáneamente a través de un único orificio. Una vez dentro, estos instrumentos se despliegan y permiten una movilidad que antes era imposible en espacios tan reducidos como la cavidad bucal. La cámara articulada proporciona además ángulos de visión nuevos que facilitan el trabajo del cirujano.\n\nSegún el doctor Jorge De Abajo, especialista en Otorrinolaringología, el objetivo no es solo extirpar el tumor, sino mantener intactas las funciones básicas del paciente. Esta tecnología preserva la capacidad de hablar, tragar y respirar de forma natural, aspectos clave para la calidad de vida después de la intervención. El acceso transoral también resulta beneficioso en casos de pacientes con apertura bucal limitada o configuración cervical particular, situaciones que antes imposibilitaban este abordaje.\n\nLa Clínica incorporó el sistema Da Vinci SP en diciembre de 2025. Desde entonces, otros departamentos han utilizado la tecnología: Urología ha practicado prostatectomías mediante una única incisión, Cirugía Torácica ha realizado lobectomías pulmonares en pacientes oncológicos, y ambos servicios ejecutaron conjuntamente una intervención de cáncer de esófago que fue la primera con este dispositivo en España. El robot también permite acceder a ganglios linfáticos del cuello y obtener muestras de tejido para identificar tumores primarios cuyo origen no se había detectado mediante pruebas de imagen.",
+   "pueblo": "Pamplona",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-ciencia/la-clinica-universidad-de-navarra-extirpa-un-tumor-de-laringe-por-la-boca-con-un-robot-de-puerto-unico/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/28/especialistas-cancer-center-clinica-universidad-navarra-realizan-primera-cirugia-oncologica-transoral-robot-da-vinci-single-port-847386-118.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "b732ac223e3c",
+   "pub": "2026-12-28T11:05Z",
+   "titulo": "Tres conductores investigados por infracciones de tráfico en Pamplona",
+   "texto": "La Policía Municipal de Pamplona investiga a tres conductores por distintas infracciones de seguridad vial registradas entre la noche del 25 y la madrugada del 26 de diciembre.\n\nEl caso más grave involucra a un conductor hallado dormido al volante, con el vehículo detenido en mitad de la calle en Etxabakoitz Norte. En el lugar arrojó 1,23 miligramos de alcohol en la prueba preliminar. Posteriormente, en comisaría rechazó someterse a los análisis oficiales, por lo que será investigado por esta negativa y por conducción bajo posible influencia de sustancias.\n\nUn segundo conductor fue detectado realizando maniobras prohibidas: giros no autorizados y circulación en sentido contrario. Tras detenerlo, registró 1,03 miligramos en el test de aire y dio positivo en un análisis que reveló la presencia de varios estupefacientes. Será investigado por conducción temeraria.\n\nEl tercero es un motorista que perdió el control de su vehículo en la Rochapea, con una concentración de 1,08 miligramos de alcohol.\n\nDesde el 24 de diciembre, Pamplona contabiliza 18 accidentes de tráfico. Cuatro personas resultaron heridas, siendo la más grave una peatona atropellada el 24 en un paso de peatones de Lezkairu. El conductor no la vio debido a la luna delantera empañada.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/se-queda-dormido-al-volante-en-mitad-de-la-calzada-en-pamplona-y-se-niega-a-realizar-la-prueba-de-alcohol-en-dependencias-policiales/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/dormido-volante-mitad-calle-echavacoiz-norte-847389-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "f86f6961b026",
+   "pub": "2026-12-28T11:05Z",
+   "titulo": "Navarra financia 18 proyectos de investigación sanitaria con 1,25 millones",
+   "texto": "El Departamento de Salud del Gobierno de Navarra ha concedido 1.259.742,91 euros para financiar 18 proyectos de investigación en ciencias de la salud durante 2026. De estos proyectos, 16 se ejecutarán en hospitales y dos en centros de atención primaria.\n\nLos trabajos de investigación, coordinados principalmente por profesionales del sistema sanitario público navarro y desarrollados también mediante colaboraciones público-privadas, se concentran en áreas consideradas prioritarias: cáncer, enfermedades cardiovasculares, endocrinas, neurológicas y respiratorias, así como salud mental. Los proyectos también abordarán prevención, promoción de la salud, seguridad de los pacientes e innovación en diagnóstico y tratamiento.\n\nTres entidades gestionarán la mayoría de las subvenciones: la Fundación Instituto de Investigación Sanitaria de Navarra (IdiSNA), la Fundación Pública Miguel Servet-Navarrabiomed y la Fundación para la Investigación Médica Aplicada. El Departamento de Salud ha destinado además 90.000 euros en tres ayudas específicas para intensificar la actividad investigadora en el Hospital Universitario de Navarra, dirigidas a profesionales de los servicios de Oncología Radioterápica, Cardiología y Medicina Interna.\n\nLa Sección de Investigación e Innovación del Servicio de Planificación, Estrategia Sanitaria e Investigación será responsable de la gestión de estas subvenciones.",
+   "pueblo": "Navarra",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/navarra-financia-18-proyectos-investigacion-sanitaria-1-25-millones-euros-847377-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/el-departamento-de-salud-financia-18-proyectos-de-investigacion-sanitaria-con-mas-de-125-millones-de-euros/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ed55efeb1082",
    "pub": "2026-12-28T10:52Z",
    "titulo": "Navarra recibe 16,1 hectómetros cúbicos en embalses; lluvia sólo al norte",
@@ -2465,72 +2522,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "bdee9a04c01d",
-   "pub": "2026-12-11T15:05Z",
-   "titulo": "Laboral Kutxa prevé crecimiento del 1,9% en Navarra para 2027",
-   "texto": "Laboral Kutxa presentó este viernes en Pamplona su informe de perspectivas económicas para 2027. La entidad financiera estima que el producto interior bruto navarro avanzará un 2% en 2026 y un 1,9% en 2027, cifras que revisan al alza las predicciones de octubre en una y dos décimas respectivamente. Para el conjunto de España, baraja incrementos del 2,6% y el 2,2%.\n\nSegún Ibon Urgoiti, director de Desarrollo de Negocio de Laboral Kutxa, la demanda interna y el sector servicios han mantenido la economía foral en movimiento, aunque matizó que resulta necesario ser cauto ante la evolución de las ventas al exterior y los cambios en la industria automovilística. Señaló que una reactivación más intensa en Volkswagen podría impulsar el crecimiento navarro por encima de lo previsto. Joseba Madariaga, director de Estudios, confirmó que Navarra expandirá su economía menos que España durante estos dos años.\n\nEn el mercado laboral, la entidad prevé un aumento del empleo navarro del 0,8% en 2026 y del 1,4% en 2027, tasas inferiores a las nacionales del 2,2% y 1,9% respectivamente. El desempleo en Navarra se situará en el 8,6% en 2027, por debajo de los datos estatales estimados en el 9,8%. Según Laboral Kutxa, la afiliación a la seguridad social en Navarra ronda las 328.000 personas, un 3,2% más que el año anterior, aunque el desempleo registrado subió un 6,5% hasta las 31.111 personas. Los precios subirán un 3,5% en 2026 y un 3,3% en 2027 en la comunidad foral, evolución similar a la del país.\n\nLa industria presenta síntomas de debilidad. El descenso de la producción alcanza el 2,2% hasta septiembre, perjudicado especialmente por el material de transporte, que baja casi el 14%, mientras la agroalimentaria crece un 7,5%. En el mismo periodo, las ventas al exterior cayeron un 4,7% en septiembre y muestran una contracción anual del 1,6%. Los servicios, en cambio, mantienen un desempeño favorable, con incrementos del comercio minorista y ligeras mejoras en el turismo.\n\nMadariaga advirtió de que el Banco Central Europeo podría subir sus tipos de interés hasta el 3%, lo que encarecería los créditos para familias y empresas. También anticipó una desaceleración más pronunciada en España que en Navarra y señaló que el impulso de los fondos europeos será menor en 2027.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/11/laboral-kutxa-preve-que-la-economia-navarra-crezca-un-19-en-2027-radio-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/laboral-kutxa-preve-economia-navarra-crezca-1-9-2027-leve-desaceleracion-845520-15.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/laboral-kutxa-ve-senales-de-mejora-en-la-industria-navarra-aunque-la-recuperacion-sigue-sin-consolidarse/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/negocios-al-dia/navarra-crecera-un-2-en-2026-y-un-19-en-2027-por-debajo-de-espana-segun-laboral-kutxa/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "494b523d9022",
-   "pub": "2026-12-11T15:05Z",
-   "titulo": "Hacienda Foral activa el simulador de Renta para 2026",
-   "texto": "La Hacienda Foral de Navarra ha puesto en marcha este viernes una herramienta telemática que permite a los contribuyentes navarros calcular una estimación de su declaración de la Renta correspondiente a 2026. El simulador online ofrece una previsión del Impuesto sobre la Renta de las Personas Físicas (IRPF) y funciona como orientación para adoptar decisiones tributarias antes de terminar el año fiscal.\n\nLa plataforma funciona introduciendo datos económicos y personales del contribuyente. Contempla múltiples escenarios: posibles deducciones, variaciones respecto a años anteriores o circunstancias particulares como arrendar una vivienda por primera vez. Los usuarios pueden hacer todas las consultas que necesiten sin restricción.\n\nLos resultados que arroja el simulador carecen de validez obligatoria tanto para quien calcula como para la Administración tributaria. Además, la herramienta garantiza confidencialidad: una vez finalizada cada sesión, el sistema elimina toda la información introducida, por lo que no deja rastro de las consultas realizadas.\n\nLos cálculos se ajustan a las normas tributarias vigentes en el momento de efectuar la simulación. Por ello, no reflejan cambios fiscales pendientes de aprobación formal. Entre ellos está la alteración de los tramos del IRPF que figura en el proyecto de Ley de Medidas Fiscales para 2027. Cuando esa norma culmine su proceso parlamentario y se publique en el Boletín Oficial de Navarra, entonces podrá integrarse en el simulador.\n\nEn 2025, esta herramienta registró casi 60.000 consultas, lo que subraya su utilidad para los contribuyentes navarros. Se integra en el catálogo de servicios digitales de Hacienda Foral, junto con la Carpeta Fiscal —para revisar la situación tributaria propia—, ATHANA —para gestionar propuestas y enviar declaraciones— y otros programas de cálculo. Estos recursos telemáticos conviven con la asistencia presencial que la Administración ofrece a quienes encuentran dificultades con los trámites digitales.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/hacienda-foral-de-navarra-pone-en-marcha-el-simulador-online-de-la-declaracion-de-la-renta-de-2026/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/hacienda-foral-navarra-pone-marcha-simulador-online-declaracion-renta-2026-845513-15.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "6bd4cc168bb0",
-   "pub": "2026-12-11T15:05Z",
-   "titulo": "Carlos Santana actuará en el Navarra Arena el 5 de julio de 2027",
-   "texto": "El guitarrista Carlos Santana se presentará en el Navarra Arena de Pamplona el 5 de julio de 2027 dentro de la gira Planet of Free Will Global Tour. Las entradas saldrán a la venta el miércoles 16 de diciembre a las 10:00 en navarrarena.com.\n\nEl concierto incluirá un repaso por sus composiciones más reconocidas, combinando más de cinco décadas de trayectoria en la que ha mezclado influencias del blues, el rock, el jazz y ritmos afrolatinos. En su faceta más reciente ha colaborado con artistas como Carín León, Grupo Frontera, Becky G y Natalia Lafourcade bajo Sony Music Latin.\n\nSantana acumula diez premios Grammy y tres Grammy Latinos, además de ser miembro del Salón de la Fama del Rock and Roll y haber recibido honores del Centro Kennedy. En 2023, Rolling Stone lo situó en el puesto once entre los cien mejores guitarristas de la historia, y en 2026 recibió el Premio a la Trayectoria de la Academia de la Grabación.\n\nEntre sus trabajos más destacados están el 50 aniversario de Abraxas y su participación en Woodstock. También cumple 25 años desde la salida de Supernatural, disco con el que consiguió nueve premios Grammy en 2000, incluyendo los galardones a Álbum del Año y Grabación del Año. Recientemente ha lanzado un libro fotográfico titulado Carlos Santana: Love, Devotion, Surrender, que documenta cinco décadas de su carrera.\n\nEsta gira le permite actuar lejos de su residencia en el House of Blues del Mandalay Bay Resort and Casino de Las Vegas, donde desde hace catorce años mantiene un espectáculo permanente.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/11/carlos-santana-antesala-lujo-sanfermines-navarra-arena-845494-104.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-guitarra-de-carlos-santana-sonara-en-el-navarra-arena-el-5-de-julio-de-2027/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-28T09:05Z"
+ "t": "2026-12-28T11:05Z"
 }
