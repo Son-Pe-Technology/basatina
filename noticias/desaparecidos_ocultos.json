@@ -1,7 +1,8 @@
 {
  "_nota": "Enlaces de noticias que no deben salir en «Se busca» aunque el titular lo parezca. Se añaden a la lista urls.",
  "urls": [
-  "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/el-tudelano-denuncia-el-extravio-de-dos-talonarios-de-su-loteria-de-navidad/"
+  "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/el-tudelano-denuncia-el-extravio-de-dos-talonarios-de-su-loteria-de-navidad/",
+  "https://www.diariodenavarra.es/noticias/actualidad/internacional/2026/12/28/muerto-desaparecidos-derrumbe-edificio-leverkusen-847379-29.html"
  ],
  "items": [
   {
@@ -9,6 +10,13 @@
    "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/el-tudelano-denuncia-el-extravio-de-dos-talonarios-de-su-loteria-de-navidad/",
    "f": "Pamplona Actual",
    "d": "2026-12-21T20:33Z",
+   "e": "busca"
+  },
+  {
+   "t": "Al menos un muerto y varios desaparecidos en derrumbe de edificio en Leverkusen",
+   "u": "https://www.diariodenavarra.es/noticias/actualidad/internacional/2026/12/28/muerto-desaparecidos-derrumbe-edificio-leverkusen-847379-29.html",
+   "f": "Diario de Navarra",
+   "d": "2026-12-28T08:37Z",
    "e": "busca"
   }
  ]
