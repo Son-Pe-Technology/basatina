@@ -1,5 +1,24 @@
 {
- "nuevos": [],
+ "nuevos": [
+  {
+   "id": "5b0acd47ea",
+   "nom": "Natación",
+   "url": "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg",
+   "t": "2026-12-28"
+  },
+  {
+   "id": "51cd78e9a1",
+   "nom": "Natación artística",
+   "url": "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg",
+   "t": "2026-12-28"
+  },
+  {
+   "id": "d32babb2f5",
+   "nom": "Natación máster",
+   "url": "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg",
+   "t": "2026-12-28"
+  }
+ ],
  "vistos": {
   "Tenis": {
    "https://fnt.es/wp-content/uploads/2026/12/CALENDARIO-2027-borrador-3.pdf": "149239 Mon, 14 Dec 2026 18:27:09 GMT"
@@ -10,16 +29,19 @@
   },
   "Natación": {
    "https://nueva.fnn-nif.com/files//natacion/Calendario proyecto 26-27 DEFINITIVO.pdf": "264495 Mon, 26 Oct 2026 08:12:35 GMT",
-   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT"
+   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT",
+   "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "145459 Sat, 22 Mar 2025 18:04:48 GMT"
   },
   "Natación artística": {
    "https://nueva.fnn-nif.com/files//natacion/Natacion artistica/Calendario 26 27.pdf": "182093 Tue, 15 Sep 2026 13:28:35 GMT",
-   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT"
+   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT",
+   "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "145459 Sat, 22 Mar 2025 18:04:48 GMT"
   },
   "Natación máster": {
    "https://www.fnn-nif.com/files/natacion/CALENDARIO PROVISIONAL MASTER 26-27.pdf": "169848 Mon, 26 Oct 2026 15:31:21 GMT",
    "https://nueva.fnn-nif.com/files//natacion/CALENDARIO PROVISIONAL MASTER 26-27.pdf": "169848 Mon, 26 Oct 2026 15:31:21 GMT",
-   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT"
+   "https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "171695 Sat, 22 Mar 2025 18:04:48 GMT",
+   "https://www.fnn-nif.com/mini.ashx?w=960&src=https://nueva.fnn-nif.com/files//natacion/imagenes/CALENDARIO - EGUTEGIA.jpg": "145459 Sat, 22 Mar 2025 18:04:48 GMT"
   },
   "Tiro olímpico": {
    "https://www.fnavarratirolimpico.com/wp-content/uploads/2026/11/CALENDARIOS-DEFINITIVO-DE-DICIEMBRE-2026-1.jpg": "337393 Thu, 19 Nov 2026 14:19:18 GMT",
