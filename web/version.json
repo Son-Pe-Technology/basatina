@@ -1,5 +1,5 @@
 {
- "version": 1239,
+ "version": 1240,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -409,7 +409,7 @@
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
   "ruta-trabajo.js": "fdfbe234ad7bcadee3b94f54464a1d302c2c248c",
   "rutas-ui.js": "52e5878b1b06d14c71627251640765dcad513de9",
-  "rutas.js": "12f6eb65be28042c85e07c4e1d0b4dae5063d71d",
+  "rutas.js": "3c64e557af569b6cf7cdd714d18a5018cba9047e",
   "satelite.js": "7bd919f3c39dcd33c45ca3a1e64b07dd7e712d14",
   "servicios-ui.js": "8ecd5fbb897f9e4e74d32c757bb6de3c6d067fbd",
   "servicios.js": "07f156c9b39d13d9b6516654d6351f95855f42b4",
