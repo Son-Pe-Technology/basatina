@@ -1,68 +1,4 @@
 {
-"paconciertochuchinibanezconelultimotragono20261226": {
-"cat": "concierto",
-"pq": 0
-},
-"paconciertoluzcasalbaluarte20261226": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadenlacalleactuaciondeoskiatxistula20261226": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondesanduzelaikoe20261226": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondesanduzelaikog20261226": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondetirikitraukif20261226": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaacademiayes20261226": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261226": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelcorosanfermi20261226": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupodedanza20261226": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupodegaite20261226": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupofolclor20261226": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadcinebikes20261226": {
-"cat": "cine",
-"pq": 0
-},
-"panavidadconciertoquorumconcertoconjoakint20261226": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadcuentacuentosdenavidad20261226": {
-"cat": "teatro",
-"pq": 2
-},
-"panavidadtallerdevelassosteniblesluzdelarg20261226": {
-"cat": "otros",
-"pq": 2
-},
 "panavidad2026espectaculofamiliarmonpetitci20261227": {
 "cat": "teatro",
 "pq": 2
@@ -153,14 +89,6 @@
 },
 "panavidad2026teatroeluniversodebrubujadisl20261226": {
 "cat": "teatro",
-"pq": 0
-},
-"paespectaculodehumorgonzalojimenezbaluarte20261226": {
-"cat": "teatro",
-"pq": 0
-},
-"pamediatardecasadelajuventud20261226": {
-"cat": "otros",
 "pq": 0
 },
 "panavidadenlacalleactuaciondeensembledechi20261228": {
@@ -451,10 +379,6 @@
 "cat": "otros",
 "pq": 1
 },
-"panavidad2026actividadeslanochedelbelenbal20261226": {
-"cat": "otros",
-"pq": 1
-},
 "panavidad2026ciclodemagiaeilusionismoinvie20261227": {
 "cat": "teatro",
 "pq": 2
@@ -575,35 +499,7 @@
 "cat": "concierto",
 "pq": 1
 },
-"rt9766-20261227": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9560-20261227": {
-"cat": "otros",
-"pq": 1
-},
-"rt9582-20261227": {
-"cat": "danza",
-"pq": 1
-},
-"rt9763-20261227": {
-"cat": "concierto",
-"pq": 2
-},
-"rt9754-20261227": {
-"cat": "danza",
-"pq": 0
-},
-"rt9742-20261228": {
-"cat": "teatro",
-"pq": 2
-},
 "rt9655-20261228": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9743-20261228": {
 "cat": "teatro",
 "pq": 2
 },
