@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "b57085097896",
+   "pub": "2026-12-28T19:05Z",
+   "titulo": "Dos jóvenes identificados por agredir a un pasajero en un tren entre Tudela y Pamplona",
+   "texto": "La Policía Local de Tudela ha identificado a dos varones tras una agresión registrada en un convoy ferroviario el pasado sábado. Los hechos ocurrieron después de que ambos subieran al tren en la estación de Cortes sin el correspondiente documento de viaje.\n\nSegún informa la Policía Local, un interventor alertó a los agentes sobre la presencia de los dos jóvenes en el tren. El incidente escaló cuando agredieron a otro pasajero que viajaba en el convoy. La víctima se apeó en Ribaforada. Por el momento, se desconoce tanto su identidad como la gravedad de las lesiones que pudo sufrir.\n\nLos dos varones han sido localizados e identificados. Los agentes acudieron a la estación de Tudela alrededor de las 14.00 horas del sábado tras recibir el aviso. Ahora permanecen a la espera de que la persona agredida formule denuncia oficial, trámite necesario para continuar con la investigación.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/identificados-en-tudela-dos-jovenes-acusados-de-viajar-sin-billete-y-agredir-a-un-pasajero-en-un-tren/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/tres-detenidos-robar-telefono-agredir-joven-madrugada-ermitagana-847392-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "988893b0f029",
    "pub": "2026-12-28T15:22Z",
    "titulo": "Educación licita la ampliación del IES Navarro Villoslada de Pamplona",
@@ -2519,25 +2538,7 @@
      "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/11/constructor-vidaurre-recoger-premio-naci-calle-mayor-pamplona-navarro-espanol-mi-no-me-echa-nadie-845555-84.html"
     }
    ]
-  },
-  {
-   "id": "c5cea9e40ad2",
-   "pub": "2026-12-12T17:07Z",
-   "titulo": "Una mujer herida en colisión frontal en la NA-7027 de Cizur Menor",
-   "texto": "Una mujer ha resultado herida en un accidente de tráfico ocurrido el viernes a las 19:43 en la carretera NA-7027 de Cizur Menor, en el punto kilométrico 0,4. El siniestro ha implicado la colisión frontal de dos vehículos.\n\nEl estado de la herida es leve. Ha sido atendida en el lugar por los Bomberos de Cordovilla y una ambulancia de soporte vital básico y trasladada al Hospital Universitario de Navarra para su valoración. También se desplazó la Policía Foral al lugar de los hechos.",
-   "pueblo": "Cizur Menor",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/12/joven-herida-colision-frontal-dos-vehiculos-cizur-menor-845605-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-cendea-de-cizur/herida-una-mujer-de-26-anos-en-una-colision-frontal-entre-dos-vehiculos-en-la-na-7027-en-cizur-menor/"
-    }
-   ]
   }
  ],
- "t": "2026-12-28T15:05Z"
+ "t": "2026-12-28T19:05Z"
 }
