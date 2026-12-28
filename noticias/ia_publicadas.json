@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "cd0d0607f2c3",
+   "pub": "2026-12-28T13:24Z",
+   "titulo": "Pamplona busca profesores de coro para la Escuela de Música Joaquín Maya",
+   "texto": "El Ayuntamiento de Pamplona ha abierto un proceso de selección para formar una bolsa de profesionales que impartan clases de coro en la Escuela Especial de Música Joaquín Maya. La convocatoria apareció publicada en el Boletín Oficial de Navarra el 22 de diciembre, y los interesados tienen de plazo hasta el 4 de enero de 2027 para enviar sus candidaturas a través de la Sede Electrónica municipal. La inscripción cuesta 11,4 euros.\n\nPara poder optar a estas plazas, los aspirantes deben ser mayores de 16 años y contar con nacionalidad española, comunitaria o de un país firmante de acuerdos sobre movilidad laboral. En cuanto a estudios, es obligatorio poseer una diplomatura, grado o ingeniería técnica, así como un título de especialista musical de nivel medio. También se aceptan formaciones superiores en música o el antiguo título de profesor de grado medio.\n\nJunto al formulario de solicitud hay que presentar documentación que acredite la formación requerida y un certificado que confirme la ausencia de antecedentes en el Registro Central de Delincuentes Sexuales y de Trata. La prueba selectiva constará de una única sesión de 25 minutos en la que cada candidato dirigirá a un grupo de alumnos de nivel inicial o primero. Antes de comenzar dispondrá de 25 minutos para prepararse y conocerá qué canción trabajará con ellos.\n\nLa intervención se estructura en tres bloques: calentamiento y ejercicios de técnica vocal durante cinco minutos, dirección de una obra ya conocida durante diez minutos, y dirección de una pieza elegida por el propio aspirante durante otros diez minutos. Un tribunal calificador otorgará una puntuación de hasta 100 puntos, considerando elementos como la calidad vocal, la capacidad de comunicación con los estudiantes, los logros musicales alcanzados, la técnica gestual, el manejo del instrumento de acompañamiento y la selección de obras. Es preciso superar los 50 puntos para seguir en el proceso.\n\nTodas las actuaciones quedarán grabadas. El Ayuntamiento publicará los resultados en su sitio web y ordenará el listado final de aprobados según la puntuación obtenida, de mayor a menor.",
+   "pueblo": "Pamplona",
+   "cat": "Educación",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/28/pruebas-selectivas-crear-lista-contratacion-temporal-profesor-coro-escuela-especial-musica-joaquin-maya-847406-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-busca-profesorado-de-coro-para-la-escuela-de-musica-joaquin-maya/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T13:24Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "a356573015b1",
    "pub": "2026-12-28T13:23Z",
    "titulo": "Dos directivos de Koxka y Florette entran en la Junta de Aedipe Navarra-La Rioja",
@@ -2496,25 +2518,6 @@
     {
      "f": "Cadena SER",
      "u": "https://cadenaser.com/navarra/2026/12/11/el-servicio-de-atencion-ciudadana-012-cumple-25-anos-radio-pamplona/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "7fea4e473a7d",
-   "pub": "2026-12-11T17:05Z",
-   "titulo": "Sancionado por celebrar una fiesta ruidosa en un piso de Iturrama",
-   "texto": "La Policía Municipal de Pamplona propuso una sanción a un joven tras negarse a interrumpir una celebración en su domicilio de Iturrama en la madrugada de este jueves. Vecinos alertaron a los agentes pasadas las 00:15 horas debido al ruido excesivo que emanaba de la vivienda.\n\nAl llegar al lugar, los policías percibieron desde la calle gritos, voces de personas cantando y sonido a alto nivel. Cuando accedieron al rellano, el estruendo era aún más perceptible. Tras varios intentos de llamada al timbre y golpes en la puerta sin respuesta inmediata, el propietario abrió finalmente.\n\nLos agentes le solicitaron que pusiera término a la fiesta. Según la Policía Municipal, el joven respondió que no estaba dispuesto a hacerlo ni a abandonar el piso. Únicamente se comprometió a reducir la intensidad sonora. Ante esta respuesta, los policías decidieron formular la propuesta de sanción.\n\nLa conducta podría constituir una infracción de la normativa municipal sobre civismo y protección del descanso. Corresponderá al Ayuntamiento de Pamplona determinar el importe de la multa en función de cómo califique los hechos.\n\nEsta intervención se enmarca en una noche de intenso trabajo de la Policía Municipal, que registró 20 denuncias adicionales y realizó la detención de un hombre como presunto responsable de quebrantamiento de orden de alejamiento. En controles de tráfico, se practicaron 474 pruebas de alcoholemia con apenas un resultado positivo.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-iturrama/multazo-para-un-joven-que-se-nego-a-parar-una-fiesta-en-un-piso-de-iturrama-tras-acudir-la-policia-municipal/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/multado-joven-21-anos-iturrama-negarse-finalizar-fiesta-piso-845481-16.html"
     }
    ],
    "auto": true
