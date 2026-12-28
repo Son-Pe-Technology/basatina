@@ -265,7 +265,7 @@ function ruFicha(r) {
     <div><span>${ruI('trend-down', 16)} ${ruT('Bajada')}</span><b>${r.dn} m</b></div></div>
    <div class="ruAcc" id="ruAcc">
     <div class="ruAcc2"><button class="btn" id="ruGpx">${ruI('download-simple', 17)} ${ruT('GPX')}</button><button class="btn" id="ruIr">${ruI('car', 17)} ${ruT('Cómo llegar')}</button></div>
-    <div class="ruAcc3"><button id="ruSh">${ruI('share-network', 15)} ${ruT('Compartir')}</button>${r.osm ? `<button id="ruOsm">${ruI('map-trifold', 15)} OpenStreetMap</button>` : ''}${r.web ? `<button id="ruWeb">${ruI('arrow-square-out', 15)} ${ruT('Web oficial')}</button>` : ''}</div></div>
+    <div class="ruAcc3"><button id="ruSh">${ruI('share-network', 15)} ${ruT('Compartir')}</button>${r.osm ? `<button id="ruOsm">${ruI('map-trifold', 15)} OpenStreetMap</button>` : ''}${r.web ? `<button id="ruWeb">${ruI('arrow-square-out', 15)} ${ruT('Web oficial')}</button>` : ''}</div>${r.cred ? `<div class="note" style="margin-top:8px">${ruT('Fuente')}: ${ruE(r.cred)} · IDENA</div>` : ''}</div>
    <div class="card" style="padding:12px 10px 10px"><h3 class="ruSec">${ruI('mountains')} ${ruT('Perfil')}</h3>${ruPerfil(r)}
     <div id="ruPfT" class="note" style="min-height:2.9em;margin-top:2px">${ruT('Desliza el dedo por la gráfica (o toca la ruta en el mapa) para ver la altitud de cada punto.')}</div>
     ${r.ps ? `<div class="ruPenL">${RU_PEN.map(([m, c], i) => `<span><i style="background:${c}"></i>${i ? (i < 4 ? RU_PEN[i - 1][0] + '–' + m : '+' + RU_PEN[3][0]) : '0–' + m} %</span>`).join('')}</div>` : ''}</div>

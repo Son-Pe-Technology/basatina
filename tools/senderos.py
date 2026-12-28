@@ -13,7 +13,7 @@ import shapefile
 from pyproj import Transformer
 
 UA = {"User-Agent": "BasatiNA/1.0 (+https://basatina.es)", "Accept": "*/*"}
-BASE = "https://idena.navarra.es/descargas/DOTACI_Lin_%s.zip"
+BASE = "https://idena.navarra.es/descargas/%s.zip"
 SALIDA = "rutas/senderos_idena.json"
 # capa: (matrícula, nombre)
 CAPAS = {
@@ -106,7 +106,7 @@ def leer(raw):
 capas, info, viejas, sin = {}, [], [], []
 for capa, (ref, nombre) in CAPAS.items():
     try:
-        fs = leer(bajar(capa))
+        fs = leer(bajar("DOTACI_Lin_" + capa))
         if not fs: raise ValueError("capa vacía")
         capas[capa] = {"ref": ref, "n": nombre, "f": fs}
     except Exception as e:
@@ -117,7 +117,18 @@ for capa, (ref, nombre) in CAPAS.items():
     info.append(f"\n## {ref} · {nombre} ({capa}): {len(fs)} elementos")
     for f in fs[:25]: info.append(f"  - {sum(len(r) for r in f['r'])} puntos en {len(f['r'])} líneas · " + json.dumps(f["a"], ensure_ascii=False)[:700])
     print(capa, len(fs), flush=True); time.sleep(0.3)
-json.dump({"t": time.strftime("%Y-%m-%d"), "capas": capas}, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# «Zona Media a pie»: red de senderos de los pueblos de la Zona Media, dentro de la capa de itinerarios municipales.
+# Se reconocen porque enlazan a apie.navarramedia.es (las de BTT van a btt.navarramedia.es). Qué rutas entran y cuáles no se decide en tools/rutas.py.
+try:
+    zm = [f for f in leer(bajar("IDEMUN_Lin_Rutas")) if "apie.navarramedia.es" in str(f["a"].get("URL", ""))]
+    if not zm: raise ValueError("sin rutas de Zona Media a pie")
+except Exception as e:
+    print("FALLO Zona Media a pie", e, flush=True)
+    try: zm = json.load(open(SALIDA, encoding="utf-8")).get("zona_media", [])
+    except Exception: zm = []
+info.append(f"\n## Zona Media a pie: {len(zm)} rutas")
+for f in zm: info.append(f"  - {f['a'].get('IDOBJECT')} · {f['a'].get('MUNICIPIO')} · {f['a'].get('NOMBRE')} · {f['a'].get('GEOM_LONG', 0) / 1000:.1f} km")
+json.dump({"t": time.strftime("%Y-%m-%d"), "capas": capas, "zona_media": zm}, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 cab = [f"SENDEROS OFICIALES DE IDENA ({time.strftime('%Y-%m-%d')}): {len(capas)} de {len(CAPAS)} capas",
        f"Con los datos de la vez anterior ({len(viejas)}): " + ", ".join(viejas), f"Sin datos ({len(sin)}): " + "; ".join(sin)]
 open("rutas/senderos_info.txt", "w", encoding="utf-8").write("\n".join(cab + info) + "\n")

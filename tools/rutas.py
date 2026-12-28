@@ -690,6 +690,27 @@ except Exception as e:   # sin el archivo, las rutas salen como antes
     log("Sin senderos oficiales:", type(e).__name__, e)
 log("Senderos oficiales añadidos:", len(ofic))
 
+# ------------------------------------------------------------------ 2c. red «Zona Media a pie» (28 dic. 2026)
+# Rutas de los pueblos de la Zona Media (capa IDEMUN_Lin_Rutas de IDENA, la baja tools/senderos.py). Solo se usan el
+# nombre y el trazado; la descripción es nuestra. ZM_NO: número de ruta de su web y por qué no entra.
+# Antes de volver a meter una, mirar https://apie.navarramedia.es/avisos/
+ZM_NO = {28: "cortada por las obras del tren", 29: "cortada por las obras del tren", 7: "ya está", 11: "ya está (PR-NA 194)",
+         20: "ya está (PR-NA 205)", 21: "ya está (SL-NA 316)", 33: "ya está"}
+zmed = []
+try:
+    for f in json.load(open("rutas/senderos_idena.json", encoding="utf-8")).get("zona_media", []):
+        a = f["a"]; num = re.search(r"/ruta-(\d+)-", a.get("URL", ""))
+        if not num or int(num.group(1)) in ZM_NO: continue
+        lin, circ = linea_oficial(f["r"])
+        if not lin or largo(lin) < 1: continue
+        n = re.sub(r"\s*,\s*", ", ", a.get("NOMBRE", "").replace("Pìnar", "Pinar").replace("ur-ibikguak", "ur-ibilguak")).strip(" .")
+        n = re.sub(r"\s+", " ", n)
+        zmed.append({"fuente": "idena", "capa": "ZonaMedia", "id": f"zm{num.group(1)}", "n": n, "ref": "", "tipo": "Local", "lin": lin,
+                     "circ": circ, "desde": "", "hasta": "", "txt": "", "web": a["URL"], "cred": "Zona Media a pie"})
+except Exception as e:
+    log("Sin Zona Media a pie:", type(e).__name__, e)
+idena += zmed; log("Rutas de Zona Media a pie:", len(zmed))
+
 
 # ------------------------------------------------------------------ 3. rutas largas: etapas
 def recortar_navarra(lin):
@@ -817,6 +838,7 @@ for n_, r in enumerate(finales, 1):
     if r["ref"] and r["ref"].upper().replace(" ", "") not in nombre.upper().replace(" ", "") and r["tipo"] in ("GR", "GRT", "PR", "SL"):
         nombre = f"{r['ref']} · {nombre}"
     fuentes = ["© Gobierno de Navarra · IDENA (CC BY 4.0)"] if r["fuente"] == "idena" else []
+    if r.get("cred"): fuentes.insert(0, r["cred"])
     if r.get("osm"): fuentes.append("© colaboradores de OpenStreetMap (ODbL)")
     salida.append({
         "id": r["id"] if r.get("id") else (f"o{r['osm']}" if r["fuente"] == "osm" else f"i{n_}") + (f"e{r['etapa']}" if r.get("etapa") else ""),
@@ -825,7 +847,7 @@ for n_, r in enumerate(finales, 1):
         "km": round(kms, 1), "up": up, "dn": dn, "mx": mx, "mn": mn, "circ": 1 if r["circ"] else 0,
         "h": round(horas, 1), "mide": mide_esfuerzo(horas), "dif": dificultad(horas, up, mx, sac), "pasa": paso_por[:12], "desc": t,
         "ps": psub, "pb": pbaj, "comp": comp or "", "sac": sac or "", "wp": wp,
-        "destaca": r.get("destaca", ""), "web": r.get("web", ""), "osm": r.get("osm") or "", "gpx_oficial": r.get("gpx", ""), "fuente": fuentes,
+        "destaca": r.get("destaca", ""), "cred": r.get("cred", ""), "web": r.get("web", ""), "osm": r.get("osm") or "", "gpx_oficial": r.get("gpx", ""), "fuente": fuentes,
         "lin": [[round(p[0], 5), round(p[1], 5)] for p in simplificar(lin, 0.00008)], "pf": pf,
     })
 salida.sort(key=lambda x: (x["grupo"], x["zona"], x["n"]))
@@ -847,6 +869,7 @@ L.append(f"Rutas de OSM descartadas: {dict(descartes)}")
 L.append(f"Senderos de IDENA sin GPX descargable ({len(sin_gpx)}): " + "; ".join(sin_gpx))
 L.append(f"Senderos de IDENA con la línea de la vez anterior (el servidor no contestó) ({len(de_antes)}): " + "; ".join(de_antes))
 L.append(f"Senderos oficiales añadidos ({len(ofic)}): " + "; ".join(f"{r['ref']} {r['n']}" for r in ofic))
+L.append(f"Zona Media a pie ({len(zmed)}): " + "; ".join(r["n"] for r in zmed))
 L.append(f"Alturas: {dict(FUENTE_Z)} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)")
 L.append(f"Con tipo de camino: {sum(1 for r in salida if r['comp'])} · con puntos de interés: {sum(1 for r in salida if r['wp'])} · puntos de interés en total: {sum(len(r['wp']) for r in salida)}")
 
