@@ -1,14 +1,7 @@
 {
-"t": "2026-12-28T11:25Z",
-"turno": "2026-12-28-m",
+"t": "2026-12-28T16:55Z",
+"turno": "2026-12-28-t",
 "dest": [
-{
-"k": "2026-12-24-t",
-"t": "El robot Curiosity acaba de batir un récord histórico y ya es la nave que más tiempo ha permanecido operativa sobre otro planeta",
-"u": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
-"f": "elDiario.es",
-"d": "2026-12-24T13:30Z"
-},
 {
 "k": "2026-12-24-n",
 "t": "Dos astronautas de la NASA, un supuesto ovni y la felicitación de Navidad más curiosa de la historia",
@@ -85,6 +78,13 @@
 "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlg3N3I3dF94OHR5dUFkZk5yRHA3UEotT1BOdkxZcmxQN3J2UnBxZ2t1YlFmdTliUC1BZ25nYktkRFliaGJEeE44d3NBTUdfd2U4dDlCOVhZYU8xbjd1b0k4WnoyS05XSVdkcm9QOEtkdWx1RmhaY3hsV3pXbFFJWm8tT3hJUS1zNkJYUUZDRldyamVScHB4LdIBngFBVV95cUxOSGFOZktYdjNVTTFjeTlpelp6TkRQRlMtX0JVZ3ZnanM1M3pjOEVCY01kUE5RbTJfc2FhQUZrc3ByMEZpQndHY2M5R2hRY3ZwX0Q5dGRqS0Z2X1JRVkVnTDc0LXVZV3I0aUM2cUt1d0dxcXBhQS0ybDBINkVYbHg0eWJKRzdhRzhhTTYyU2wzZDB5SFZOUVowQWUtWDBlQQ?oc=5",
 "f": "ABC",
 "d": "2026-12-28T01:01Z"
+},
+{
+"k": "2026-12-28-t",
+"t": "El genoma del muérdago logra un récord Guinness",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUmhGdGhSYnN3SlpDRUlEd3h1WUx1bURfVS1JZXVtWUk1NFdSNTBSWFlIMUJXSjZMRzZFZG80QnZmUXpNYm5FaWxNS2M5RnZ1YjRtc2pSLWhjZ1V4a08tbzF1VEs3N0ZKRHdDLU1aUUE1Uk9LOUNuaERQaXlkeWNRdHMwWWxBYkhtejFR?oc=5",
+"f": "SINC",
+"d": "2026-12-28T10:51Z"
 }
 ],
 "items": [
@@ -97,7 +97,7 @@
 },
 {
 "t": "De 'farmear aura' a 'six seven': las palabras, memes y expresiones que han marcado el lenguaje de 2026",
-"u": "https://www.20minutos.es/nacional/farmear-aura-six-seven-las-palabras-memes-expresiones-que-han-marcado-lenguaje-2026_7075404_0.html",
+"u": "https://www.20minutos.es/cultura/farmear-aura-six-seven-las-palabras-memes-expresiones-que-han-marcado-lenguaje-2026_7075404_0.html",
 "f": "20minutos",
 "d": "2026-12-28T06:14Z",
 "p": 5
@@ -131,11 +131,11 @@
 "p": 5
 },
 {
-"t": "Victor Vescovo, inversor, explorador y récord Guinness: \"Me sumergí en el lugar más profundo de la Tierra y encontré algo extraordinario\"",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDNOcjhLRGtEUVhKbjViRHIwNFRsckZfNkJEV3pzOFV6dmFYZGR3aGd3TC1sWHRfYTNNSHpuV3RKYXI1UzRpTE80d2ZNRTNCa2ZTbWd0NmpjcHRtZ0t2X3U5bDdnVERPXzVzMUE0c2ZNaFBHNnhuWG9HN0NLbEhVN042NnZacVppLThWdnJjYVNGQVQ0MDBFMlZrMG14VHl1UlNNWTNTUjlVaEFRUTQ3bXRkS19uc3JiN3g1WDVqMUh4bG9na2JIQ1ltV3ZlWXlCbk1IbjFQbw?oc=5",
-"f": "El Confidencial",
-"d": "2026-12-25T12:20Z",
-"p": 5
+"t": "El curioso origen del Día de los Inocentes que pocos conocen: de un episodio bíblico a las bromas cada 28 de diciembre",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1ZMb1FRWlNZSjBZR1lMeWIwblNlZFpNTlk1Y1EyV3VFb0RpYzAzM2hrRWhtSDNXR3FYWFNRWW00TUo5Y25Qc0Z3YkJOc2w2azJEZWVjT21RdFRFUlZUb2d5TEJxNzlic2NEQzM5RTBEVjhCVXRKY0FMQkkxelhqRXBqanZGVUZzMmtOMFFYRzRkZ0ZHSHhXbmJOZV8wUWVhYVJLRkRTY0lLYkdoOXI2Qm1JYlbSAboBQVVfeXFMTlF3VWxXWDBfUDdzRnVyeGIxZWFXRTdReV9vd2s2aWRnRUhKdWNPVmp6NkVKcmhXd1R5RVRqTm16ZG1jTlVHR3gtTnZyYWtnQlNLWmFqbmhIS3NNSmNwSXRLdmIzeG5VRVlOTnJyNUs5N1ZqZ0hoYnZBdWpSRzhtVFFfWVc2U3NELUluelY3MDg1UVY5aTZNOWFjd2NxdXVVZGZIa3lmZUctUDJHLVR2cGRvNnlTMml5eDBR?oc=5",
+"f": "20 Minutos",
+"d": "2026-12-28T14:26Z",
+"p": 4
 },
 {
 "t": "¿Por qué se gastan bromas el Día de los Inocentes? La curiosa tradición de Mallorca que convertía a un monaguillo en obispo por un día",
@@ -145,10 +145,38 @@
 "p": 4
 },
 {
-"t": "La compra de letras del Tesoro alcanza un nuevo récord en la sucursal de Bilbao",
-"u": "https://www.elcorreo.com/economia/compra-letras-tesoro-alcanza-nuevo-record-sucursal-20261223002551-nt.html",
-"f": "El Correo",
-"d": "2026-12-28T06:00Z",
+"t": "El surrealista encuentro de Paz Padilla con un vecino de Girona que no creía estar hablando con ella: \"Te pareces a Paz Padilla. Hasta el apellido lo tienes igual\"",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjU3RTZOUlNVMkt4VWI2Y0hCWGg4XzlVTjRuV0lLSXFCNzFtbTJNWFV4QUxSRjVFUGlUdXR4YVRyWTFkU29JZmo0TG9weDBEQ0cteGRjSTh0M2N4dDdhZzBHSnZYMUViTHVTSlRvTE02MERMdFU1UnNsQ0VTQTBMd1Z6YXlJX3hHWF9DWEJlZE1SeGRXa0ktdTU4LUhoWE1GUVBjbUo5d0Y3QdIBqgFBVV95cUxObEV4bWJ4Y0I1RU5OeFQ4SkJZNHlESFFoclAxY1lHT0d5dHEwTzg5NnNJS05qNWJjMFJhTVlCUl8yN014ZlRhMUpIcmJncWhRT1RIeE1hZnNUSXBiVklrb2o5V0ZFU0Q2VHhxNVFWN1MtbU5peWhSSWEwRWQ5T2t1ZDJtS3Rhak5UWFZUN2pKUTV5cEJMQTQySVBuSFA4RzRRUGZIV3NyR01Bdw?oc=5",
+"f": "El Periódico",
+"d": "2026-12-28T15:08Z",
+"p": 3
+},
+{
+"t": "El curioso origen del Día de los Inocentes que muy pocas personas conocen",
+"u": "https://www.20minutos.es/nacional/curioso-origen-dia-inocentes-episodio-biblico-bromas-28-diciembre_6915284_0.html",
+"f": "20minutos",
+"d": "2026-12-28T14:26Z",
+"p": 3
+},
+{
+"t": "La viral idea de un agricultor valenciano para evitar triturar 200.000 cebollas: \"No paran de crecer necesitamos que las compren\"",
+"u": "https://www.telecinco.es/noticias/valencia/20261228/agricultor-triturar-cebollas_18_021060636.html",
+"f": "Telecinco",
+"d": "2026-12-28T13:26Z",
+"p": 3
+},
+{
+"t": "Insólito 2027, entradas agotadas para Yerai Cortés y SFDK",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByUHl6VnQzUFQwWnpLbzkyMF9aSjdnbjNxZF9mVFRjYXZ6TGkxb2ZXR2VQYmVSX0VsTGM3U2I0Q0pzLWs4blBsZHRHWG5KMnNHRlBqX0xTTERiMHJ1ekpEM2hTUjE0YmNnU1BjZw?oc=5",
+"f": "Metal Hammer España",
+"d": "2026-12-28T13:25Z",
+"p": 3
+},
+{
+"t": "El curioso museo gratuito oculto en un conocido parque de Zaragoza: es una antigua casa del Pirineo",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZUpZQWd5ZTJkNWxtNkdMbTNyRlFxc0xzLXA4R25ZM0dxcHBNa3RKRXdnckEtLUllN19jRlR6M25jRHN1dzBoWEJCN2lPVGlwVDZoN3NVdjFPS3RKSWNxeUt5VzRyUmVmVjMxZ2wtZ05aM2Z5M0FxOXI3LUdrZTVMRTlsNHIwQlVEOG1vUHdEbEEwZ05UWVA0MTVhTktqUmdWZXBBS05SMTN4VmhGVGlRR0FEMnltM19LMHVYUGRlSXJxYUcxckNzMHpzb0psX1lFSldGSlNkekpYTjU5UVRKeDlR?oc=5",
+"f": "Aragón Digital",
+"d": "2026-12-28T11:40Z",
 "p": 3
 },
 {
@@ -212,41 +240,6 @@
 "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWlJZ0kyTlMtbzdmQlJiSWQtQ1hRWWtwNURXQmFkWjZENHVRWDdyNjZDdWJfNTUxU09DWGt0bGRINWphR2V3VEVPSFNrejN0RDFQQmpkbVJpMVFZZXBHQkVxbWJvNjRKZjhrSWVqTlY0VVZOOTM4S1dadWE1dkpOcW9ZQjVKMXhxYmVYaDJRVTMwQVRhN1JaU0pZQ05nLURWMER5NW5IS1ladnZzVWxKT1BKa0dvelFGQmRacV9zaDFpcXc1WW5SaW42dlJLS0xxakM5cXgzRDdLSDBTaGfSAeMBQVVfeXFMT3o4N2Z6LTQxX0c4dndxMlVZc0FXbjlxbHlwVnZXOFdVcHROT0ZIUVk1WHpURHFybDN6dmRXV2UxT1lMeW8xXzNqTkR6cjFyQ2lweEE1aGtfTzFsdlJUdExHTzJnWjY0dHJHOGxzcVc5MTVGTEVVS3JEUnNoVkZ2NjhLc2hiQlFKM1Y1eFVuc0JGR01IY3loWmpLTFJFVVk1c1ZqLVczUjdFdjJPdmZIYWtYcnBaanpNbF9jX1c4RFBLa3hqdVVRdjhRMF9pNEZqZ1RTM0FFNHNheHNnYXRDbWEwcTg?oc=5",
 "f": "El Debate",
 "d": "2026-12-27T03:30Z",
-"p": 2
-},
-{
-"t": "La curiosa historia de la versión de 'Jingle Bells' de Michael Bublé y las voces que le acompañan",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTlhEb1F3MGN6SUtCSTB3c3dYUUdmTGVvMi0ydmt3YTJIaEZmb1Q0RTdBU2lfbjB5a1JPcGNJSTJXdDJETm0waXQwY0tsN3ZlREhtcExHSkRzTzBYaEFVZUtyWWJ5cC1vbjdQZHFfMFIyVnRIbHR4Y3JpaFRtWXU5VWJQNmtUUTRlUVQySUJ2LTNUdkxrOS03M2FuS3d2RWFyZmlmOF93SFRqcVBfbUprdzg0VVRsS2xHcDVHV0JZeUtfMHp0cnlOUzJXeTbSAdIBQVVfeXFMTkswbE00dlN3N0liS0wtbE1mZXFoSXI4N1hZZ3hiWUltM2duNGt3VjBnRzRUSFlFQ0h6T3hORkR5SDB2X2g4Wm5Ha251clpUWk9ia3Z3UmxSdEJwVUM0T0NyTkxQQmt3OUtyWm1oNnp4bkZHUjlMYllFTXV6MlFxMi1hbGRKcmI4M1EwTkFxSHNnTGdBM2E5UGxUY05RMHBLUkRBMS00SEluc2hqaGZrWnczSUpOOWxNcG8xel9lSGwyLWVHTV9lSGhlaWpzTzB5aF9B?oc=5",
-"f": "Cadena 100",
-"d": "2026-12-26T17:04Z",
-"p": 2
-},
-{
-"t": "La escapada más curiosa en avión a menos de tres horas de Zaragoza desde 90 euros: castillos, calles medievales y un platillo volante",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUE9NSjF6OC1NNXNVOTIyNWtDVkx0LVhiQXRmNzQzRWk0N0I2bnZibkk1dlZHYmJwQXlDdmREeTR1QkVuMG44bVZHS1I0VFNvWmpjTVVvLUh2d3VaMlh4QXNzRm9UNVZ6c3hCUV9HRjhaeWtXckgtajZFSldReUQtT1pHUzZtZUI2UGFxTUdEclZaU21ObElkVnF4TURXdU1falhUZlRkOEFWeVYxVTBGSW5Zb01IU0hOWXVsQmExLVR5eTdidEpIbk1halV0NzJk0gHWAUFVX3lxTFBzd21ic2RaN05jY2JMZXRxSUQwRDJoR015R0xfWDdrMWZFWThJdEFnTE95OVVaMmtYbi1kT2VMVTdjNkxIemU3UUwtcVM1WXJrRVdVdEFQRThzWVNjb1BJNkpFUEpUY0lOZmE2UF8xT1E3VHdXT0xvOGZ5alFqcDNhQk1MeTVKdmFjOUd3bW9pU3FVNTh6cWxzcFhHbGV2RnFyVXg5QVdNVkd0WWRWSDFtUGNWdmJPamMtM3BYZHVER2NTN2V6V09yUjZSMV9jSmhvUHlpLUE?oc=5",
-"f": "Aragón Digital",
-"d": "2026-12-26T16:00Z",
-"p": 2
-},
-{
-"t": "La Nochevieja más divertida con lo último en tecnología",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMURDS09NWE44V0FXYzlxX29Rci1kalRPSy1nQTUtZkpWanV6S0Q1X0xjeGtKM1pPelFDZFpSM255dndRNHNQNDRlWURQcGNoSktOZFJfNjJpZEdCSkV6VVNTUXhLMEgxRFNXazhmSE9UcVBYc0NpRUIzQk53c3FKS2xkQ3dLUnVzUlUzWlUxWTI0Uk9DaHdVdXNSZzRUTnRnZXBkVUZrYXI3UWpHbUt0b3I0MmFVdkJGTkHSAb8BQVVfeXFMT2ZUamdYSFRtNzJfTE92ODZ3bjZkTEpvMi0tYkdXRV9tQUczTlhIZXBLalM1MVFiaHJkenVFaXhKUDdrbk5naXJUYnFIaXVBQjBqbkM4S3BRSlB2LVNqd0NEcjVyU1lFVzZBSmVsd3l3OWllYjJvckNESnJndmVGMk92dzMzeFFBYUVCd09iUlZhWl8xQUpULTcwUGM3VXNKc2RNUVp1OWs5eUVacS0wVHlxQkZuRGZjVVh3OHhJdWc?oc=5",
-"f": "Noticias de Navarra",
-"d": "2026-12-26T15:00Z",
-"p": 2
-},
-{
-"t": "Montejos disfruta de su carrera navideña de San Silvestre más divertida y popular",
-"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWcxbUo4R0VpYmd4YXZwLWZSaGo3emJaa3pLMF9QdHFyanp4N21xeGU3M0plY0hDYkdQaXpMQUxMdnJtNDNxblk5TXRWSTd5SnR1VExnTFlYT0dBVW9Tamx4RHNvSG1NMmhvWEZNLTdNTkRGV05LbXFYWlZUTzd4bGMyQ1lzOVN2UlRhRUxMdXJQRUdReUVfeXQteHFldGZkV3EtcVQwZmZ0VVBVY1HSAbMBQVVfeXFMTjBLRTlNeEhXUU5VcE1DNE96a1R5dGhFT2NmXzhMbS1JVkFnZWhCcVNXUzlzVkMyOGw3UUhULVpQaGlEX3RfeWZ5U1h5bldqRU81VEU5U3VjNDBGR1dTc0VJREo4bFJDQUtBVVJaYnhWdTlLOHQzZndSTUZlNVRvcmgxMUEyN3BsZDVCTUM5WC16YWZvWjFjaWNYODN1aVpIUVZFaTQtVUo0ZzNtM2pyQi10RWc?oc=5",
-"f": "Diario de León",
-"d": "2026-12-26T14:45Z",
-"p": 2
-},
-{
-"t": "Canelones de pollo, manzana y foie con salsa gorgonzola: una receta diferente y divertida para celebrar el día de San Esteban",
-"u": "https://www.20minutos.es/gastronomia/recetas/canelones-pollo-manzana-foie-salsa-gorgonzola-receta-diferente-divertida-celebrar-dia-san-esteban_7075173_0.html",
-"f": "20minutos",
-"d": "2026-12-26T11:00Z",
 "p": 2
 }
 ]
