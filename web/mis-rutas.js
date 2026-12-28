@@ -49,7 +49,7 @@ function perfil(cv,A,km){if(!cv)return;if(!A||A.length<3){cv.style.display='none
   x.beginPath();x.moveTo(0,H-14);A.forEach((v,i)=>x.lineTo(px(i),py(v)));x.lineTo(W,H-14);x.closePath();x.fillStyle=g;x.fill();
   x.beginPath();A.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(0,py(v)));x.strokeStyle='#2e7d32';x.lineWidth=2;x.stroke();
   x.fillStyle='#555';x.font='11px system-ui';x.textAlign='left';x.fillText(Math.round(mn)+' m',2,H-2);x.textAlign='right';x.fillText(fKm(km),W-2,H-2);}
-function resumen(km,A,modo,dur){const d=A&&A.length>2?desnivel(A):null,h=dur!=null?dur/3600:modo==='bici'?km/15000+(d?d.s/500:0):km/4000+(d?d.s/400:0);
+function resumen(km,A,modo,dur){const d=A&&A.length>2?desnivel(A):null,h=dur!=null?dur/3600:modo==='moto'?km/55000:modo==='bici'?km/15000+(d?d.s/500:0):km/4000+(d?d.s/400:0);
   return `<div class="ruTec" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin:8px 0">
     <div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${d?'↗ '+Math.round(d.s)+' m':'—'}</b><br><small>${T('subida')}</small></div>
     <div><b>${d?'↘ '+Math.round(d.b)+' m':'—'}</b><br><small>${T('bajada')}</small></div><div><b>${fH(h)}</b><br><small>${dur!=null?T('tiempo'):T('estimado')}</small></div></div>`;}
@@ -129,7 +129,7 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
 const DB={pts:[],modo:'pie',L:null,A:null,km:0,recta:false,n:0};
 async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}</b>
   <div class="note" style="margin:4px 0">${T('Toca el mapa para poner puntos: el camino se traza solo por sendas y pistas. Mueve el mapa con el dedo, amplía con dos dedos y cambia a foto aérea con el botón de arriba.')}</div>
-  <div class="ruBtns" id="mrModo" style="margin:6px 0"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button></div>
+  <div class="ruBtns" id="mrModo" style="margin:6px 0"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button>${window.CRX&&CRX.ve()?`<button class="btn" data-m="moto">🏍️ ${T('En moto')}</button>`:''}</div>
   <div class="ruBtns" style="margin-bottom:6px"><button class="btn" id="mrDes">↶ ${T('Deshacer')}</button><button class="btn" id="mrCir">⟳ ${T('Volver al inicio')}</button></div>
   <div id="mrMapW" style="position:relative;height:${Math.max(360,Math.round(innerHeight*.62))}px;border-radius:14px;overflow:hidden;background:#dfe6ec"></div>
   <div id="mrRes"></div><canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
@@ -160,8 +160,8 @@ let tTr=0;
 function traza(){clearTimeout(tTr);DB.L=null;DB.A=null;DB.km=largo(DB.pts);pinta();if(DB.pts.length<2)return;
   const n=++DB.n;tTr=setTimeout(async()=>{const base=await casa();
     if(!base){DB.recta=true;pinta();return;}
-    try{const j=await pide(base+'/route',{locations:DB.pts.map(([la,lo])=>({lat:la,lon:lo,type:'break'})),costing:DB.modo==='bici'?'bicycle':'pedestrian',
-        costing_options:DB.modo==='bici'?{bicycle:{bicycle_type:'Mountain',use_roads:.2}}:{pedestrian:{use_tracks:1}},elevation_interval:20,units:'kilometers'});
+    try{const j=await pide(base+'/route',{locations:DB.pts.map(([la,lo])=>({lat:la,lon:lo,type:'break'})),costing:DB.modo==='bici'?'bicycle':DB.modo==='moto'?'auto':'pedestrian',
+        costing_options:DB.modo==='bici'?{bicycle:{bicycle_type:'Mountain',use_roads:.2}}:DB.modo==='moto'?{auto:{use_highways:.2,use_tolls:0,use_tracks:0}}:{pedestrian:{use_tracks:1}},elevation_interval:20,units:'kilometers'});
       if(n!==DB.n)return;const legs=(j.trip&&j.trip.legs)||[];let L=[],A=[];
       legs.forEach(g=>{const p=poly6(g.shape||'');L=L.concat(L.length?p.slice(1):p);if(g.elevation)A=A.concat(A.length?g.elevation.slice(1):g.elevation);});
       DB.L=L.length>1?L:null;DB.A=A.filter(v=>typeof v==='number').length>2?A:null;DB.km=DB.L?largo(DB.L):largo(DB.pts);DB.recta=!DB.L;DB.err='';}
@@ -256,6 +256,8 @@ tarjetaDiario();
 const _dsa=window.diSegApply;if(typeof _dsa==='function')window.diSegApply=function(){const r=_dsa.apply(this,arguments);try{const c=$('diMrCard');if(c){c.remove();}tarjetaDiario();}catch(e){}return r;};
 // al salir de Mi diario con la pantalla abierta, se cierra (si no está grabando)
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(HOST==='diario'&&t!=='diario'&&mr.style.display!=='none'&&!GR.on){try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;if(DI)DI.classList.remove('mrAbierto');segVe(true);}return _st.apply(this,arguments);};}
-window.bnDibujaRuta=()=>{showTab('monte');setTimeout(()=>{anfitrion('rutas');dibuja();},150);};
+// 28 dic. 2026: para comprobar que una ruta en moto va por carretera (comparte-ruta.js)
+window.bnRutaCasa=async(ruta,d)=>{const b=await casa();if(!b)throw new Error('sin servidor');return pide(b+ruta,d,25000);};
+window.bnDibujaRuta=m=>{if(['pie','bici','moto'].includes(m))DB.modo=m;showTab('monte');setTimeout(()=>{anfitrion('rutas');dibuja();},150);};
 window.bnMisSalidas=()=>{showTab('diario');setTimeout(()=>{anfitrion('diario');salidas();},150);};
 })();

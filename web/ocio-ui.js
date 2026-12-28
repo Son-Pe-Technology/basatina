@@ -51,21 +51,25 @@ svSec('moto',`<div class="card"><b>🏍️ En moto</b><div class="note">Rutas po
  <div id="moF"></div><div id="moL">${cargando}</div>
  <div class="card" style="border-color:#ffb020"><div class="note">⚠️ Conduce con prudencia: curvas, ganado suelto, gravilla y ciclistas. En invierno los puertos pueden tener nieve o hielo: mira antes <b>🌨️ El tiempo en las carreteras</b> y las incidencias (948 423 500).</div></div>`);
 nuevo('moto','Qué hacer','🏍️ En moto','carretera','i-moto','r');
-let MOSEL=null,MOM=null;
+let MOSEL=null,MOM=null,OCP=null;
+// 28 dic. 2026: abrir una ruta concreta (comparte-ruta.js); con «o», una vista previa que aún no está publicada
+window.ocAbre=(g,id,o)=>{OCP=o||null;if(g==='moto')MOSEL=id;else PESEL=id;showTab(g==='moto'?'moto':'pedalea');};
+const deGente=g=>{const L=window.CRX?CRX[g]():[];return OCP&&(g==='moto')===!!OCP.line?L.filter(r=>r.id!==OCP.id).concat([OCP]):L;};
+const gTxt=r=>r.gente?`<div class="s" style="color:#a34a00"><b>Ruta de la gente</b> · ${esc(r.gente)}${r.dib?' · Dibujada en el mapa':''}${r.nin?' · Apta para niños':''}</div>`:'';
 function moRender(){const O=window.OCIO,el=$('moL');if(!O||!O.moto||!O.moto.length){el.innerHTML=falta('Las rutas en moto');$('moF').innerHTML='';return;}
-  if(MOSEL){const r=O.moto.find(x=>x.id===MOSEL);if(r)return moFicha(r);}
+  const LM=O.moto.concat(deGente('moto'));if(MOSEL){const r=LM.find(x=>x.id===MOSEL);if(r)return moFicha(r);}
   $('moF').innerHTML='';
-  el.innerHTML=O.moto.map(r=>`<div class="card" data-id="${r.id}" style="cursor:pointer"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">🏍️ ${esc(r.n)}</b><span class="amPill" style="background:#d35400">${esc(r.zona)}</span></div>
+  el.innerHTML=LM.filter(r=>!r._prev).map(r=>`<div class="card" data-id="${r.id}" style="cursor:pointer"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">🏍️ ${esc(r.n)}</b><span class="amPill" style="background:#d35400">${esc(r.zona)}</span></div>
     <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,0)} km</b></div><div><span class="note">Tiempo</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>${r.mx!=null?`<div><span class="note">Punto más alto</span><b>${r.mx} m</b></div>`:''}</div>
-    <div class="note" style="margin-top:4px">${esc(r.via.join(' → '))}</div></div>`).join('');
+    <div class="note" style="margin-top:4px">${esc(r.via.join(' → '))}</div>${gTxt(r)}</div>`).join('');
   el.querySelectorAll('[data-id]').forEach(c=>c.onclick=()=>{MOSEL=c.dataset.id;moRender();window.scrollTo(0,0);});}
 function moFicha(r){$('moF').innerHTML=`<div class="card" id="moHr"></div><div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:17px">🏍️ ${esc(r.n)}</b><button class="btn" id="moX">✕</button></div>
    <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div><div><span class="note">Tiempo (sin paradas)</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>
    ${r.up!=null?`<div><span class="note">Subida acumulada</span><b>${fmtN(r.up,0)} m</b></div>`:''}${r.mx!=null?`<div><span class="note">Altitud</span><b>${r.mn}–${r.mx} m</b></div>`:''}</div>
-   <canvas id="moMap" class="amMap" style="margin-top:8px"></canvas>${perfil(r.alt)}<div style="margin-top:6px">${esc(r.txt)}</div>
+   <canvas id="moMap" class="amMap" style="margin-top:8px"></canvas>${perfil(r.alt)}<div style="margin-top:6px;white-space:pre-line">${esc(r.txt)}</div>${r.gente?CRX.aviso(r,'moto'):''}
    <div class="note" style="margin-top:6px">📍 ${esc(r.via.join(' → '))}</div>
    <div class="row" style="flex-wrap:wrap"><button class="btn pri" id="moGo">🧭 Abrir en el navegador</button><button class="btn" id="moGpx">⬇️ GPX</button><button class="btn" id="moWx">🌦️ Tiempo en la ruta</button></div><div id="moW"></div></div>`;
-  $('moL').innerHTML='';$('moX').onclick=()=>{MOSEL=null;MOM=null;moRender();};
+  $('moL').innerHTML='';$('moX').onclick=()=>{OCP=null;MOSEL=null;MOM=null;moRender();};
   MOM=NavMap('moMap',(x,P)=>{x.lineCap='round';x.lineJoin='round';ring(x,P,r.line);x.strokeStyle='#fff';x.lineWidth=7;x.stroke();ring(x,P,r.line);x.strokeStyle='#d35400';x.lineWidth=4;x.stroke();
     (r.wp||[]).forEach((p,i)=>{const [px,py]=P(p[0],p[1]);x.beginPath();x.arc(px,py,6,0,7);x.fillStyle=i===0?'#2e7d32':i===r.wp.length-1?'#c62828':'#fff';x.fill();x.strokeStyle='#000';x.lineWidth=1.5;x.stroke();});},()=>{});
   // 26 dic. 2026 (Pedro): el tiempo por horas arriba, en cada pueblo o puerto de la ruta (rutas-ui.js)
@@ -77,7 +81,7 @@ function moFicha(r){$('moF').innerHTML=`<div class="card" id="moHr"></div><div c
     const j=await getJSON(`${OM}?latitude=${w.map(p=>p[0]).join(',')}&longitude=${w.map(p=>p[1]).join(',')}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&forecast_days=3${TZ}`);
     const A=Array.isArray(j)?j:j?[j]:[];if(!A.length){$('moW').innerHTML='<div class="note">No se pudo cargar.</div>';return;}
     $('moW').innerHTML=`<table class="ph" style="margin-top:8px;font-size:13px"><tr><td></td>${A[0].daily.time.map((d,i)=>`<td><b>${i?new Date(d+'T12:00').toLocaleDateString(LOC,{weekday:'short'}):'Hoy'}</b></td>`).join('')}</tr>${A.map((a,k)=>`<tr><td>${esc(r.via[k]||'')}</td>${a.daily.time.map((d,i)=>`<td>${wxIcon(a.daily.weather_code[i],12)} ${Math.round(a.daily.temperature_2m_min[i])}/${Math.round(a.daily.temperature_2m_max[i])}°${a.daily.precipitation_probability_max[i]>=40?' ☔'+a.daily.precipitation_probability_max[i]+'%':''}${a.daily.wind_gusts_10m_max[i]>=60?' 💨':''}</td>`).join('')}</tr>`).join('')}</table>`;};}
-svHook('moto',()=>svLoad('ocio.js','OCIO',moRender));
+svHook('moto',()=>svLoad('ocio.js','OCIO',()=>{moRender();if(window.CRX&&CRX.ve())CRX.datos().then(()=>{if(!MOSEL&&CRX.moto().length||MOSEL&&!$('moMap'))moRender();});}));
 
 /* ---------- 🚴 NA PEDALEA ---------- */
 svSec('pedalea',`<div class="card"><b>🚴 En bici</b><div class="note">Rutas en bici por Navarra: BTT señalizadas, carretera, gravel, vías verdes y EuroVelo.</div>
@@ -94,18 +98,18 @@ function peList(){const B=window.BICI,M=window.MONTE_GEO,L=[];if(!B)return L;
   (B.salidas||[]).forEach((x,i)=>L.push({id:'s'+i,t:x.tipo,n:x.n,p:x.ini,km:x.km,des:x.des,dif:x.dif,url:x.url,pt:x.pt}));
   ((B.idena||{}).ev||[]).forEach((x,i)=>L.push({id:'e'+i,t:'vv',n:x.a.N,p:x.a.D||'',km:lineKm(x.r),url:x.a.URL,gpx:x.a.DESCARGA,r:x.r,dif:'Fácil'}));
   if(M)Object.keys(M).filter(k=>/^DOTACI_Lin_VV/.test(k)).forEach(k=>(M[k].f||[]).forEach((x,i)=>{if(!L.find(y=>y.n===x.a.NOMBRE))L.push({id:k+i,t:'vv',n:x.a.NOMBRE,p:'',km:lineKm(x.r),url:x.a.URL1||x.a.URL,r:x.r,dif:'Fácil'});}));
-  return L;}
+  return L.concat(deGente('bici'));}
 function peRender(){const el=$('peL');if(!window.BICI){el.innerHTML=falta('Las rutas en bici');return;}
   const all=peList();if(PESEL){const r=all.find(x=>x.id===PESEL);if(r)return peFicha(r);}$('peF').innerHTML='';
-  const q=N($('peQ').value),L=all.filter(r=>(!PET||r.t===PET)&&(!PED||peDif(r.dif)===PED)&&(!q||N(r.n+' '+r.p).includes(q)));
+  const q=N($('peQ').value),L=all.filter(r=>!r._prev&&(!PET||r.t===PET)&&(!PED||peDif(r.dif)===PED)&&(!q||N(r.n+' '+r.p).includes(q)));
   const ic={btt:'🚵',carretera:'🚴',gravel:'🪨',vv:'🛤️'};
-  el.innerHTML=`<div class="card"><b>${L.length} rutas</b>${L.map(r=>`<div class="st" data-id="${esc(r.id)}" style="cursor:pointer"><div><b>${ic[r.t]||'🚲'} ${esc(r.n)}</b><div class="s">${[r.p,r.km?fmtN(r.km,0)+' km':'',r.des?fmtN(r.des,0)+' m de desnivel':'',r.dif].filter(Boolean).map(esc).join(' · ')}</div></div><span>›</span></div>`).join('')}</div>`;
+  el.innerHTML=`<div class="card"><b>${L.length} rutas</b>${L.map(r=>`<div class="st" data-id="${esc(r.id)}" style="cursor:pointer"><div><b>${ic[r.t]||'🚲'} ${esc(r.n)}</b><div class="s">${[r.p,r.km?fmtN(r.km,0)+' km':'',r.des?fmtN(r.des,0)+' m de desnivel':'',r.dif].filter(Boolean).map(esc).join(' · ')}</div>${gTxt(r)}</div><span>›</span></div>`).join('')}</div>`;
   el.querySelectorAll('[data-id]').forEach(d=>d.onclick=()=>{PESEL=d.dataset.id;peRender();window.scrollTo(0,0);});}
 function peFicha(r){$('peL').innerHTML='';$('peF').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">${esc(r.n)}</b><button class="btn" id="peX">✕</button></div>
   <div class="kpi" style="margin-top:6px">${r.km?`<div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div>`:''}${r.des?`<div><span class="note">Desnivel</span><b>${fmtN(r.des,0)} m</b></div>`:''}${r.dif?`<div><span class="note">Dificultad</span><b>${esc(r.dif)}</b></div>`:''}${r.dur?`<div><span class="note">Tiempo</span><b>${esc(r.dur)} h</b></div>`:''}</div>
-  ${r.p?`<div class="note">📍 ${esc(r.p)}</div>`:''}<canvas id="peMap" class="amMap" style="margin-top:8px"></canvas>
+  ${r.p?`<div class="note">📍 ${esc(r.p)}</div>`:''}${r.gente?`<div style="margin-top:6px;white-space:pre-line">${esc(r.desc)}</div>${CRX.aviso(r,'bici')}`:''}<canvas id="peMap" class="amMap" style="margin-top:8px"></canvas>
   <div class="row" style="flex-wrap:wrap">${urlOk(r.url)?'<button class="btn pri" id="peU">ℹ️ Ficha completa</button>':''}${urlOk(r.gpx)?'<button class="btn" id="peG">⬇️ GPX oficial</button>':r.r?'<button class="btn" id="peG2">⬇️ GPX</button>':''}${r.pt||r.r?'<button class="btn" id="peC">🧭 Cómo llegar a la salida</button>':''}</div></div>`;
-  $('peX').onclick=()=>{PESEL=null;peRender();};
+  $('peX').onclick=()=>{OCP=null;PESEL=null;peRender();};
   const st=r.pt||(r.r&&r.r[0]&&r.r[0][0]);
   PEM=NavMap('peMap',(x,P)=>{if(r.r)r.r.forEach(rr=>{x.lineCap='round';ring(x,P,rr);x.strokeStyle='#fff';x.lineWidth=6;x.stroke();ring(x,P,rr);x.strokeStyle='#2e7d32';x.lineWidth=3.5;x.stroke();});
     if(st){const [px,py]=P(st[0],st[1]);x.beginPath();x.arc(px,py,7,0,7);x.fillStyle='#2e7d32';x.fill();x.strokeStyle='#fff';x.lineWidth=2;x.stroke();}},()=>{});
@@ -115,7 +119,7 @@ function peFicha(r){$('peL').innerHTML='';$('peF').innerHTML=`<div class="card">
   try{if(window.btPlus)btPlus(r,PEM);}catch(e){}}
 (function(){const seg=(id,set)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.v);$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));PESEL=null;peRender();});
   seg('peT',v=>PET=v);seg('peD',v=>PED=v);$('peQ').oninput=()=>{PESEL=null;peRender();};})();
-svHook('pedalea',()=>svLoad('bici.js','BICI',()=>svLoad('monte.js','MONTE_GEO',peRender)));
+svHook('pedalea',()=>svLoad('bici.js','BICI',()=>svLoad('monte.js','MONTE_GEO',()=>{peRender();if(window.CRX&&CRX.ve())CRX.datos().then(()=>{if(!PESEL&&CRX.bici().length||PESEL&&!$('peMap'))peRender();});})));
 
 /* ---------- 🧺 NA DE PICNIC ---------- */
 svSec('picnic',`<div class="card"><b>🧺 NA de Picnic</b><div class="note">Merenderos y áreas recreativas de Navarra para comer en el campo.</div>

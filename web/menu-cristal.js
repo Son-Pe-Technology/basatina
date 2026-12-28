@@ -28,7 +28,7 @@ const GRUPOS=[
  ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
  ['Localidades','foto-panel-localidades.webp','Sonia',['pueblos','comarcas']],
  ['Naturaleza','foto-panel-naturaleza2.webp','Pedrito',['biodiversidad','ident','enp','medic','setas']],   // 20 dic. 2026 (Sonia): la ardilla (foto-ppal-naturaleza.jpg de Drive)
- ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia',['monte','camino','pedalea','moto','picnic','furgo','arte'],'foto-panel-rutas.webp','Sonia'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
+ ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia',['monte','camino','pedalea','moto','picnic','furgo','arte','comparteruta'],'foto-panel-rutas.webp','Sonia'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
  ['Movilidad','foto-moverse-tren.webp','Pedrito',['gps','incid','camaras','vias3','gas','transp','bus'],'foto-panel-movilidad.webp','Sonia'],
  ['Día a día en Navarra','foto-menu-vivir.webp','Pedrito',['comer','dormir','cocina','super','temporada','farmacia','desa','centros','salud','voluntariado','mascotas'],'foto-panel-diaadia.webp','Pedrito'],
  /* 20 dic. 2026 (Sonia): antes «Ocio»; cada tipo de la agenda es un apartado (agenda-cultural.js) y Juegos pasa a la Cuadrilla */
@@ -45,7 +45,7 @@ const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Ti
  pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Comarcas, valles y merindades'],
  biodiversidad:['Flora y fauna','Especies y temporada'],ident:['Identificar','Plantas y aves con una foto'],enp:['Espacios protegidos'],
  medic:['Plantas medicinales'],setas:['Índice setero','Cómo viene la temporada'],arte:['Cultura y arte','Iglesias, castillos, dólmenes y museos'],
- monte:['A pie'],camino:['Camino de Santiago'],pedalea:['En bici'],moto:['En moto'],picnic:['De picnic'],furgo:['En furgo'],
+ monte:['A pie'],camino:['Camino de Santiago'],pedalea:['En bici'],moto:['En moto'],picnic:['De picnic'],furgo:['En furgo'],comparteruta:['Comparte tu ruta'],
  gps:['GPS','La carretera más rápida'],incid:['Carreteras','Incidencias, obras y cortes'],radares:['Radares','Fijos y de tramo'],camaras:['Cámaras','En directo'],
  vias3:['Tiempo en carretera'],gas:['Gasolineras','Precios de hoy'],transp:['Recarga eléctrica'],bus:['Transporte público','Villavesas, autobuses y tren'],
  comer:['Restaurantes'],dormir:['Alojamientos'],cocina:['Cocina tradicional'],super:['Mercados y supermercados'],temporada:['Productos de temporada'],
@@ -190,8 +190,8 @@ function listaAdmin(){const g=$('dgApp'),sub=g&&g.nextElementSibling;if(!sub)ret
   return '<div class="mcG">'+L.map((b,i)=>`<button class="mcI mcAncho" data-adm="${i}"><span><b>${X((b.textContent||'').replace(/^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+/,'').trim())}</b></span>${FLECHA}</button>`).join('')+'</div>';}
 function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
-  const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin()));
-  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1],t==='agcalendario'?' mcFuerte mcAncho':'')).join('')+'</div>';}
+  const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin())&&(t!=='comparteruta'||(window.CRX&&CRX.ve())));   // 28 dic. 2026: «Comparte tu ruta», con las demás
+  return '<div class="mcG'+(ts.length<=3?' mcUna':'')+'">'+ts.map(t=>item(t,(N[t]||[t])[0],(N[t]||[])[1],t==='agcalendario'?' mcFuerte mcAncho':t==='comparteruta'?' mcFuerte':'')).join('')+'</div>';}
 function panel(g){const [f,a]=fotoDe(g,true);
   /* 20 dic. 2026 (Pedro): el panel de cada grupo igual que el menú: título grande con la X en la misma fila,
      la firma de la foto debajo y los botones sobre la foto */
