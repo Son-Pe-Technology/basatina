@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "c317e8d72951",
+   "pub": "2026-12-28T13:34Z",
+   "titulo": "Navarra logra producir más energía limpia de la que consume, pero la factura sube un 45 %",
+   "texto": "Navarra alcanzó en 2025 un hito histórico en su transición energética: la cantidad de electricidad generada a partir de fuentes renovables superó por primera vez la demanda eléctrica anual de la región, alcanzando el 101,6 % de cobertura. Este dato representa un avance significativo respecto al 99,3 % de 2024 y al 83,8 % registrado hace diez años. El Gobierno foral presentó este lunes el Balance Energético de Navarra 2025, que incluye el seguimiento del Plan Energético Horizonte 2030 por primera vez,  y muestra que ya se ha alcanzado el objetivo de consumo eléctrico íntegramente renovable.\n\nSin embargo, la noticia tiene un reverso económico preocupante. Aunque Navarra consume un 3 % menos de energía que en la época anterior a la pandemia, la factura energética se ha disparado: la región pagaba alrededor de 1.944 millones de euros anuales y ahora desembolsa más de 2.815 millones, un aumento del 45 %. Este incremento responde al encarecimiento de la energía en los mercados internacionales. Es importante aclarar que el balance anual del 101,6 % no significa que en cada momento del año toda la electricidad procediera de energías limpias, sino que el conjunto anual de generación renovable superó el consumo total.\n\nLa generación de energía solar fotovoltaica experimentó un crecimiento espectacular, aumentando un 40,6 % respecto a 2024, con la potencia instalada pasando de 465 MW a 637 MW. La eólica se mantiene como la fuente renovable más importante, generando más de tres millones de MWh anuales. En términos globales, la generación renovable representó el 64,3 % del total de la electricidad producida en Navarra, aunque este porcentaje desciende ligeramente desde el 68,3 % de 2024, fundamentalmente porque aumentó la producción de ciclo combinado destinada a exportación hacia el resto del sistema peninsular.\n\nEl autoconsumo también consolida su papel, alcanzando 276 MW de potencia acumulada, con presencia significativa en sectores industrial y residencial. En el transporte, las energías renovables representaron el 8,35 % del consumo en 2025, frente al 6,25 % del año anterior, un incremento superior al 33 % impulsado principalmente por biocarburantes y electrificación de la movilidad. A pesar de este progreso, el transporte sigue siendo altamente dependiente de combustibles fósiles.\n\nEl consumo de energía primaria creció un 6,6 %, principalmente por mayor uso de gas natural en ciclos combinados para la generación destinada a exportación. Los productos petrolíferos siguen siendo la principal fuente final de energía con el 43,9 % del consumo, seguidos del gas natural con el 23,3 % y la electricidad con el 20,7 %. Transporte e industria concentran el 77 % del consumo energético final, identificándose como sectores clave para avanzar en eficiencia y descarbonización.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/navarra-consume-un-3-menos-de-energia-que-antes-de-la-pandemia-pero-paga-un-45-mas/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/28/navarra-genera-mas-electricidad-con-fuentes-renovables-que-la-que-consume-radio-pamplona/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T13:34Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "084ea1bb5bd3",
    "pub": "2026-12-28T13:30Z",
    "titulo": "Pamplona reforma Navas de Tolosa con una rotonda, más verde y aparcamientos",
@@ -2500,24 +2522,6 @@
     {
      "f": "Navarra Capital",
      "u": "https://navarracapital.es/de-acompanar-a-su-abuelo-con-la-burra-a-liderar-el-area-de-empresas-de-laboral-kutxa-en-navarra/"
-    }
-   ]
-  },
-  {
-   "id": "169be5bc8a49",
-   "pub": "2026-12-11T17:16Z",
-   "titulo": "Una mujer resulta herida al impactar su vehículo contra un desnivel en Bera",
-   "texto": "Un accidente de tráfico ha dejado herida a una mujer este viernes en Bera. Los hechos ocurrieron alrededor de las 13:12 horas en la carretera NA-1210, en el kilómetro 44,4, cuando el vehículo que conducía se desvió de la vía y terminó golpeando un talud lateral.\n\nLa conductora logró abandonar el automóvil sin ayuda externa, lo que permitió que fuera atendida rápidamente. Según informaron los servicios de emergencia, presentaba un traumatismo de pronóstico reservado. Una ambulancia de Soporte Vital Básico y un equipo médico la asistieron en el lugar y la trasladaron al Hospital Bidasoa de Irún para recibir atención especializada.\n\nAl lugar del suceso acudieron los Bomberos de Oronoz y efectivos de la Policía Foral para colaborar en las tareas de auxilio y recogida de información sobre las circunstancias del accidente.",
-   "pueblo": "Bera",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/11/herida-mujer-sufrir-salida-chocar-talud-bera-845529-25.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herida-una-mujer-de-61-anos-tras-salirse-de-la-via-y-chocar-contra-un-talud-en-bera/"
     }
    ]
   }
