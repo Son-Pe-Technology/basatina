@@ -1,6 +1,34 @@
 {
-"t": "2026-12-28T14:20Z",
+"t": "2026-12-28T14:50Z",
 "items": [
+{
+"t": "\"Sería muy importante no perder\": Sabalza repasa la actualidad rojilla antes del duelo contra la Real Sociedad",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/seria-importante-no-perder-sabalza-repasa-actualidad-rojilla-duelo-real-sociedad-20261228_3500723.html",
+"f": "COPE",
+"d": "2026-12-28T14:36Z",
+"c": "Navarra"
+},
+{
+"t": "El Gobierno de Navarra destina 5 millones para mejorar la vía Pitillas-Santacara",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/el-gobierno-de-navarra-invertira-5-millones-en-mejorar-la-carretera-entre-pitillas-y-santacara/",
+"f": "Pamplona Actual",
+"d": "2026-12-28T14:29Z",
+"c": "Economía"
+},
+{
+"t": "Carmen Machi presenta los Goya con un spot que lleva a Pamplona",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/carmen-machi-anuncia-los-goya-con-el-nuevo-spot-a-pamplona-hemos-de-ir/",
+"f": "Pamplona Actual",
+"d": "2026-12-28T14:23Z",
+"c": "Navarra"
+},
+{
+"t": "Kike Barja, capitán de Osasuna: \"No porque volviese Jagoba todo iba a ser un camino de rosas\"",
+"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/kike-barja-capitan-osasuna-no-volviese-jagoba-iba-camino-rosas-20261228_3500725.html",
+"f": "COPE",
+"d": "2026-12-28T14:20Z",
+"c": "Deportes"
+},
 {
 "t": "Llama a la policía porque hay un coche en su vado y acaba propuesto para sanción por denunciar falsamente",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/28/llama-policia-hay-coche-vado-acaba-propuesto-sancion-denunciar-falsamente-847421-22.html",
@@ -310,13 +338,6 @@
 "c": "Navarra"
 },
 {
-"t": "La Clínica Universidad de Navarra elimina tumor de laringe con robot de puerto único",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-ciencia/la-clinica-universidad-de-navarra-extirpa-un-tumor-de-laringe-por-la-boca-con-un-robot-de-puerto-unico/",
-"f": "Pamplona Actual",
-"d": "2026-12-28T09:46Z",
-"c": "Sucesos"
-},
-{
 "t": "Especialistas del Cancer Center Clínica Universidad de Navarra realizan su primera cirugía oncológica transoral con el robot Da Vinci Single Port",
 "u": "https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/28/especialistas-cancer-center-clinica-universidad-navarra-realizan-primera-cirugia-oncologica-transoral-robot-da-vinci-single-port-847386-118.html",
 "f": "Diario de Navarra",
@@ -422,13 +443,6 @@
 "c": "Navarra"
 },
 {
-"t": "Los desalojos en Pamplona están obligando a las personas sin hogar a ocultarse en asentamientos en la Comarca",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/desalojos-pamplona-obligando-personas-hogar-ocultarse-asentamientos-comarca-847244-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Los conciertos que llegan al Navarra Arena en 2027: varias leyendas de la música visitarán Pamplona",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/28/conciertos-llegan-navarra-arena-2027-leyendas-musica-visitaran-pamplona-846987-104.html",
 "f": "Diario de Navarra",
@@ -436,8 +450,8 @@
 "c": "Cultura"
 },
 {
-"t": "Osasuna vuelve al trabajo entre rumores",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/osasuna-vuelve-trabajo-rumores-847341-32.html",
+"t": "Los desalojos en Pamplona están obligando a las personas sin hogar a ocultarse en asentamientos en la Comarca",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/desalojos-pamplona-obligando-personas-hogar-ocultarse-asentamientos-comarca-847244-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Deportes"
@@ -455,6 +469,13 @@
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Osasuna vuelve al trabajo entre rumores",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/osasuna-vuelve-trabajo-rumores-847341-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T04:00Z",
+"c": "Deportes"
 },
 {
 "t": "El talento de Anai Morales llega a Osasuna",
