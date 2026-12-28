@@ -1,6 +1,20 @@
 {
-"t": "2026-12-28T15:50Z",
+"t": "2026-12-28T16:20Z",
 "items": [
+{
+"t": "La estrategia NEXT involucra a 9.900 navarros en el exterior",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-estrategia-next-suma-mas-de-9900-participantes-en-su-labor-con-los-navarros-en-el-exterior/",
+"f": "Pamplona Actual",
+"d": "2026-12-28T15:55Z",
+"c": "Navarra"
+},
+{
+"t": "De los escenarios a ejercer de Olentzero con los más pequeños ingresados en el HUN",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/escenarios-ejercer-olentzero-pequenos-ingresados-hun-847426-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-28T15:47Z",
+"c": "Navarra"
+},
 {
 "t": "Ciberataque a la DGT detiene trámites clave en cierre de año",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-economia/el-ciberataque-a-la-dgt-paraliza-cambios-de-titularidad-y-matriculaciones-en-plena-recta-final-del-ano/",
@@ -49,13 +63,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-28T14:15Z",
 "c": "Sucesos"
-},
-{
-"t": "Grupo Azkoyen nombra a Mikel Núñez presidente no ejecutivo y renueva su consejo",
-"u": "https://navarracapital.es/los-nuevos-consejeros-dominicales-que-se-incorporan-a-azkoyen/",
-"f": "Navarra Capital",
-"d": "2026-12-28T14:10Z",
-"c": "Navarra"
 },
 {
 "t": "La Policía Nacional advierte sobre guardar regalos de Reyes en el trastero por riesgo de robos",
@@ -324,25 +331,11 @@
 "c": "Cultura"
 },
 {
-"t": "Salud invierte 1,25 millones en 18 proyectos clave de investigación en Navarra",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/el-departamento-de-salud-financia-18-proyectos-de-investigacion-sanitaria-con-mas-de-125-millones-de-euros/",
-"f": "Pamplona Actual",
-"d": "2026-12-28T10:02Z",
-"c": "Economía"
-},
-{
 "t": "La mejor croqueta de Navarra de 2026 llega a los supermercados y ya se puede disfrutar en casa",
 "u": "https://www.diariodenavarra.es/noticias/vivir/gastronomia/2026/12/28/mejor-croqueta-navarra-2026-llega-supermercados-disfrutar-casa-847388-109.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T10:00Z",
 "c": "Navarra"
-},
-{
-"t": "Navarra incrementa la renta máxima de vivienda protegida para alquileres de 2027 en un 4,9%",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-de-navarra-actualiza-en-un-49-los-precios-maximos-para-los-nuevos-contratos-de-alquiler-de-vivienda/",
-"f": "Pamplona Actual",
-"d": "2026-12-28T09:57Z",
-"c": "Economía"
 },
 {
 "t": "La Casa Real de Holanda busca gerente: sueldazo pero requisitos muy exigentes",
@@ -471,15 +464,15 @@
 "c": "Deportes"
 },
 {
-"t": "La otra faceta de Roberto Torres",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/faceta-roberto-torres-847343-32.html",
+"t": "¿Por qué no hay vuelos de Pamplona a Londres mientras otros aeropuertos cercanos sí los tienen?",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/no-hay-vuelos-pamplona-londres-otros-aeropuertos-cercanos-846682-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "¿Por qué no hay vuelos de Pamplona a Londres mientras otros aeropuertos cercanos sí los tienen?",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/28/no-hay-vuelos-pamplona-londres-otros-aeropuertos-cercanos-846682-15.html",
+"t": "La otra faceta de Roberto Torres",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/28/faceta-roberto-torres-847343-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Navarra"
@@ -576,13 +569,6 @@
 "c": "Navarra"
 },
 {
-"t": "Fotos del partido Gvtarra Magna Xota-Jimbee Cartagena",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol-sala/2026/12/27/fotos-partido-gvtarra-magna-xota-jimbee-cartagena.html",
-"f": "Diario de Navarra",
-"d": "2026-12-27T20:26Z",
-"c": "Navarra"
-},
-{
 "t": "El empuje del Berritxaco da vida a la San Silvestre de Artica",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/27/empuje-berritxaco-da-vida-san-silvestre-artica-847338-51.html",
 "f": "Diario de Navarra",
@@ -636,6 +622,13 @@
 "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/regreso-tour-francia-grandes-retos-2027-balance-josemi-fernandez-caja-rural-seguros-rga-20261223_3499454.html",
 "f": "COPE",
 "d": "2026-12-27T08:35Z",
+"c": "Navarra"
+},
+{
+"t": "De un centro de menores a formar su propia familia gracias a su madre de acogida: \"La persona que soy se lo debo a ella\"",
+"u": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/noticias/centro-menores-formar-propia-familia-gracias-madre-acogida-persona-debo-20261227_3498741.html",
+"f": "COPE",
+"d": "2026-12-27T08:30Z",
 "c": "Navarra"
 },
 {
