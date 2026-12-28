@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "ed55efeb1082",
+   "pub": "2026-12-28T10:52Z",
+   "titulo": "Navarra recibe 16,1 hectómetros cúbicos en embalses; lluvia sólo al norte",
+   "texto": "Entre el viernes 25 y el domingo 27 de diciembre, los embalses navarros ganaron 16,1 hectómetros cúbicos, un 4,0 % de aumento. Los ríos subieron con fuerza en las mediciones de ese mismo período.\n\nLluvia. La precipitación se concentró en el norte. Baztan y Bidasoa registraron los mayores acumulados: Lesaka y Gorramendi midieron 34 litros por metro cuadrado, mientras que Goizueta alcanzó 28. En el Pirineo (Roncal y Salazar), Belagua se midió con 26 litros por metro cuadrado. El resto de comarcas recibió muy poca agua: Pamplona no registró lluvia, y zonas como Tierra Estella, Ribera Alta y Ribera apenas superaron el litro por metro cuadrado o no llegaron a él.\n\nViento y temperaturas. El domingo 27 se midieron las rachas más fuertes: Belagua alcanzó 92 km/h y Aralar, 87 km/h. La máxima fue de 22,1 grados en Estella el sábado 26, y la mínima de −5,4 grados en Erremendia el viernes 25.\n\nPantanos. Yesa subió 7,4 hectómetros cúbicos (4,3 %) y se llena ahora al 39,8 %. Itoiz ganó 5,8 hectómetros cúbicos (3,5 %) y está al 41,8 %. Alloz aumentó 1,8 hectómetros cúbicos (6,6 %) y alcanza el 43,7 %. Eugui sumó 0,7 hectómetros cúbicos (4,6 %) y llega al 80,9 %. Irabia ganó 0,4 hectómetros cúbicos (4,3 %) y está al 84,2 %. Urdalur subió 0,0 hectómetros cúbicos (1,6 %) y se mantiene al 75,4 %. Mairaga no cambió y sigue al 76,7 %. En total, los embalses pasaron de 400,2 a 416,3 hectómetros cúbicos.\n\nRíos. Desde las mediciones del viernes 25 a las 07:00, el Irati en Aribe subió 0,53 metros (caudal +128 %) y sigue subiendo, en 1,34 metros. El Anduña en Izalzu creció 0,33 metros (+189 %) y continúa en alza, en 0,89 metros. El Esca en Isaba aumentó 0,43 metros (+374 %) y sigue creciendo, en 0,94 metros. El Larraun en Iribas subió 0,36 metros (+244 %) y sigue subiendo, en 1,34 metros. El Larraun en Irurtzun ganó 0,21 metros (+71 %) y continúa en alza, en 0,78 metros. El Arga en Burlada se mantuvo estable, sin cambios, en 0,58 metros.\n\nDatos: Meteo Navarra (Gobierno de Navarra), SAIH Ebro (Confederación Hidrográfica del Ebro), Gobierno de Navarra (ríos del norte).",
+   "pueblo": "Navarra",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Meteo Navarra (Gobierno de Navarra)",
+     "u": "https://meteo.navarra.es"
+    },
+    {
+     "f": "SAIH Ebro (Confederación Hidrográfica del Ebro)",
+     "u": "https://www.saihebro.com"
+    },
+    {
+     "f": "Gobierno de Navarra (ríos del norte)",
+     "u": "https://basatina.es"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T10:52Z",
+    "q": "Sonia"
+   },
+   "clave": "agua-2026-12-28",
+   "cifras": [
+    [
+     "34 litros",
+     "por metro cuadrado, en Lesaka"
+    ],
+    [
+     "+16,1 hm³",
+     "de agua en los pantanos"
+    ],
+    [
+     "92 km/h",
+     "la racha más fuerte, en Belagua"
+    ],
+    [
+     "−5,4 °C",
+     "la mínima, en Erremendia"
+    ]
+   ]
+  },
+  {
    "id": "57fe5b3cc2ec",
    "pub": "2026-12-28T09:05Z",
    "titulo": "La croqueta ganadora de 2026 ya está a la venta en Eroski",
@@ -2482,25 +2527,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/la-guitarra-de-carlos-santana-sonara-en-el-navarra-arena-el-5-de-julio-de-2027/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "83d3c792f0e0",
-   "pub": "2026-12-11T15:05Z",
-   "titulo": "Transporte nocturno sin parar en Pamplona los 11 y 18 de diciembre",
-   "texto": "La empresa municipal de transporte amplía el servicio nocturno en dos jornadas coincidiendo con las cenas de empresa previas a las fiestas. El 11 de diciembre y el 18 del mismo mes, todas las líneas nocturnas funcionarán sin interrupción durante la madrugada, aplicando los mismos horarios que rigen los sábados.\n\nNormalmente, el servicio nocturno de viernes concluye alrededor de las 4 de la madrugada. Esta ampliación busca facilitar los desplazamientos tras los eventos empresariales tradicionales de estas fechas, mejorando la accesibilidad del transporte público cuando se esperan mayores flujos de viajeros.\n\nQuienes deseen consultar los horarios detallados pueden acceder a la web y la aplicación Tu villavesa.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/villavesas-amplian-servicio-nocturno-dias-11-18-diciembre-motivo-cenas-prenavidenas-845491-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/las-villavesas-nocturnas-circularan-toda-la-noche-este-viernes-y-el-18-por-las-cenas-de-empresa/"
     }
    ],
    "auto": true
