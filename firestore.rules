@@ -331,6 +331,46 @@ service cloud.firestore {
         && request.time > resource.data.ultimo + duration.value(1, 'm');
     }
 
+    // ---------- 🥾 rutas que comparte la gente (28 dic. 2026, web/comparte-ruta.js) ----------
+    // Solo con cuenta confirmada y con su apodo. Llegan ya recortadas y sin horas. Las ven su autor y los administradores.
+    // Al publicarla o descartarla, los administradores borran de aquí el recorrido (la publicada está en rutas/gente.json).
+    match /rutas_gente/{id} {
+      allow create: if cuenta() && !bloqueado()
+        && request.resource.data.keys().hasOnly(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'autor', 'estado', 'creado'])
+        && request.resource.data.keys().hasAll(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'autor', 'estado', 'creado'])
+        && request.resource.data.autor == request.auth.uid
+        && request.resource.data.ap == perfil().apodo
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.n is string && request.resource.data.n.size() >= 4 && request.resource.data.n.size() <= 80
+        && request.resource.data.d is string && request.resource.data.d.size() >= 20 && request.resource.data.d.size() <= 800
+        && !textoDudoso(request.resource.data.n) && !textoDudoso(request.resource.data.d)
+        && request.resource.data.dif in ['Fácil', 'Moderada', 'Difícil', 'Muy difícil']
+        && request.resource.data.lin is string && request.resource.data.lin.size() >= 10 && request.resource.data.lin.size() <= 40000
+        && request.resource.data.pf is string && request.resource.data.pf.size() <= 600 && request.resource.data.pf.matches('[0-9,]+')
+        && request.resource.data.km is number && request.resource.data.km >= 1 && request.resource.data.km <= 60
+        && request.resource.data.up is int && request.resource.data.up >= 0 && request.resource.data.up <= 6000
+        && request.resource.data.dn is int && request.resource.data.dn >= 0 && request.resource.data.dn <= 6000
+        && request.resource.data.circ is bool && request.resource.data.hor is bool
+        && request.resource.data.creado == request.time
+        // como mucho una ruta por minuto y cuenta
+        && getAfter(doc('limites_rg', request.auth.uid)).data.ultimo == request.time;
+      allow get, list: if cuenta() && resource.data.autor == request.auth.uid;
+      // su autor puede borrar la que no está publicada y pedir que se quite la que sí
+      allow delete: if cuenta() && resource.data.autor == request.auth.uid && resource.data.estado in ['pendiente', 'descartada'];
+      allow update: if cuenta() && resource.data.autor == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['estado'])
+        && resource.data.estado == 'publicada' && request.resource.data.estado == 'quitar';
+    }
+    match /limites_rg/{uid} {
+      allow create: if cuenta() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ultimo'])
+        && request.resource.data.ultimo == request.time;
+      allow update: if cuenta() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['ultimo'])
+        && request.resource.data.ultimo == request.time
+        && request.time > resource.data.ultimo + duration.value(1, 'm');
+    }
+
     // ---------- 📱 avisos de lluvia en el iPhone (18 dic. 2026, web/lluvia-web.js) ----------
     // pushweb/{código}: el «buzón» de avisos de un iPhone (la dirección que le da Apple), su celda y sus ajustes.
     // El código es al azar (32 letras) y solo lo sabe ese iPhone: con él crea, cambia o borra su documento.

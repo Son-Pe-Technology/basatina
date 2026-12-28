@@ -89,6 +89,17 @@ def evento(uid, tok, id_, estado='pendiente', **mas):
         {'update': {'name': nom('limites_ev', uid), 'fields': {}}, 'updateTransforms': [{'fieldPath': 'ultimo', 'setToServerValue': 'REQUEST_TIME'}]}], tok)
 
 
+def ruta(uid, apodo, tok, id_, **mas):
+    B_ = lambda v: {'booleanValue': v}
+    c = {'n': S('Prueba automática'), 'd': S('Prueba automática de las reglas de seguridad'), 'dif': S('Fácil'), 'ap': S(apodo), 'lin': S('_p~iF~ps|U_ulLnnqC'),
+         'pf': S('500,510,520'), 'km': F(5.2), 'up': I(100), 'dn': I(100), 'circ': B_(True), 'hor': B_(True), 'autor': S(uid), 'estado': S('pendiente')}
+    c.update(mas)
+    return commit([
+        {'update': {'name': nom('rutas_gente', id_), 'fields': c}, 'currentDocument': {'exists': False},
+         'updateTransforms': [{'fieldPath': 'creado', 'setToServerValue': 'REQUEST_TIME'}]},
+        {'update': {'name': nom('limites_rg', uid), 'fields': {}}, 'updateTransforms': [{'fieldPath': 'ultimo', 'setToServerValue': 'REQUEST_TIME'}]}], tok)
+
+
 def main():
     sa = os.environ.get('FIREBASE_SA')
     if not sa: print('Falta el secreto FIREBASE_SA.'); sys.exit(1)
@@ -108,11 +119,12 @@ def main():
             commit([{'update': {'name': nom('usuarios', uid), 'fields': {'apodo': S(ap), 'apodoK': S(ap.lower()), 'normas': I(2)}},
                      'updateTransforms': [{'fieldPath': 'creado', 'setToServerValue': 'REQUEST_TIME'}, {'fieldPath': 'cambiado', 'setToServerValue': 'REQUEST_TIME'}]},
                     {'update': {'name': nom('apodos', ap.lower()), 'fields': {'uid': S(uid)}}}], adm)
-            docs += [nom('usuarios', uid), nom('apodos', ap.lower()), nom('espacio', uid), nom('limites', uid), nom('limites_rf', uid), nom('limites_ev', uid)]
+            docs += [nom('usuarios', uid), nom('apodos', ap.lower()), nom('espacio', uid), nom('limites', uid), nom('limites_rf', uid), nom('limites_ev', uid), nom('limites_rg', uid)]
         j = pide(IT + 'signUp?key=' + KEY, {'returnSecureToken': True})
         U['anon'] = {'uid': j['localId'], 'tok': j['idToken']}
         docs += [nom('limites', j['localId']), nom('limites_rf', j['localId']), nom('limites_ev', j['localId'])]
         docs += [nom('eventos_gente', 'pruebaEv%d' % i + R) for i in range(1, 6)]
+        docs += [nom('rutas_gente', 'pruebaRg%d' % i + R) for i in range(1, 7)] + [nom('limites_rg', j['localId'])]
         try: est_previo = pide(f'{FS}/estadisticas/{manana}', tok=adm).get('fields')
         except urllib.error.HTTPError: est_previo = None
         # 4 dic. 2026: el contador nuevo es un documento por día (contador/AAAA-MM-DD): se guarda cómo estaba para dejarlo igual
@@ -212,6 +224,25 @@ def main():
         prueba(56, 'Con un campo de más', 'denegado', lambda: pa(nombre=S('x')))
         prueba(57, 'Sin entrar, deja un aviso para todos en la cola', 'denegado', lambda: pide(f'{FS}/cola_push?key={KEY}', {'fields': {'tema': S('avisos')}}))
         prueba(58, 'Sin entrar, el iPhone borra lo suyo', 'permitido', lambda: pide(f'{FS}/pushavisos/{PAID}?key={KEY}', metodo='DELETE'))
+        # --- 🥾 rutas de la gente (28 dic. 2026) ---
+        RG = ['pruebaRg%d' % i + R for i in range(1, 7)]
+        est = lambda id_, e: {'update': {'name': nom('rutas_gente', id_), 'fields': {'estado': S(e)}}, 'updateMask': {'fieldPaths': ['estado']}}
+        prueba(59, 'Anónimo manda una ruta', 'denegado', lambda: ruta(N['uid'], 'Nadie', N['tok'], RG[0]))
+        prueba(60, 'C (correo sin confirmar) manda una ruta', 'denegado', lambda: ruta(C['uid'], C['apodo'], C['tok'], RG[0]))
+        prueba(61, 'B manda una ruta con el apodo de A', 'denegado', lambda: ruta(B['uid'], A['apodo'], B['tok'], RG[1]))
+        prueba(62, 'B manda una ruta ya publicada', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], estado=S('publicada')))
+        prueba(63, 'B manda una ruta con un campo de más (la hora)', 'denegado', lambda: ruta(B['uid'], B['apodo'], B['tok'], RG[1], hora=S('8:00')))
+        prueba(64, 'A manda una ruta (queda pendiente)', 'permitido', lambda: ruta(A['uid'], A['apodo'], A['tok'], RG[2]))
+        prueba(65, 'A manda otra enseguida (límite de 1 min)', 'denegado', lambda: ruta(A['uid'], A['apodo'], A['tok'], RG[3]))
+        prueba(66, 'B lee la ruta de A', 'denegado', lambda: pide(f"{FS}/rutas_gente/{RG[2]}", tok=B['tok']))
+        prueba(67, 'A lee su ruta', 'permitido', lambda: pide(f"{FS}/rutas_gente/{RG[2]}", tok=A['tok']))
+        prueba(68, 'A se publica ella misma la ruta', 'denegado', lambda: commit([est(RG[2], 'publicada')], A['tok']))
+        commit([est(RG[2], 'publicada')], adm)
+        prueba(69, 'B pide quitar la ruta de A', 'denegado', lambda: commit([est(RG[2], 'quitar')], B['tok']))
+        prueba(70, 'A pide quitar su ruta publicada', 'permitido', lambda: commit([est(RG[2], 'quitar')], A['tok']))
+        commit([est(RG[2], 'descartada')], adm)
+        prueba(71, 'B borra la ruta de A', 'denegado', lambda: commit([{'delete': nom('rutas_gente', RG[2])}], B['tok']))
+        prueba(72, 'A borra su ruta descartada', 'permitido', lambda: commit([{'delete': nom('rutas_gente', RG[2])}], A['tok']))
     finally:
         # --- limpiar SIEMPRE ---
         try:

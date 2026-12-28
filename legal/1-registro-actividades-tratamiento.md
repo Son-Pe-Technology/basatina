@@ -70,6 +70,7 @@
 | Finalidad | Recibir sugerencias, errores y peticiones (incluidas las de derechos y las de contenido ilegal). |
 | Base jurídica | Consentimiento. |
 | Eventos para la Agenda (23 dic. 2026) | Qué es, pueblo, lugar, día, hora, enlace y detalles. Además del correo, se guardan en Firestore (`eventos_gente`) hasta publicarlos o descartarlos, sin quién los envió. `limites_ev` guarda la hora del último envío de cada cuenta (antiabuso). |
+| Rutas de la gente (28 dic. 2026, en pruebas) | Nombre de la ruta, descripción, dificultad, apodo, código de la cuenta y recorrido sin fechas ni horas, recortado en el móvil 200 m alrededor de la salida y la llegada. En Firestore (`rutas_gente`) hasta publicarla o descartarla; después queda solo el nombre, el apodo, el código de la cuenta y el estado. La publicada está en `rutas/gente.json` hasta que su autor pide quitarla. `limites_rg` guarda la hora del último envío (antiabuso). |
 | Datos | Tipo de mensaje y texto libre. Sin nombre, correo ni cuenta, salvo que la persona escriba algo que la identifique. Web3Forms añade la dirección IP al correo y guarda IP, navegador y hora. |
 | Destinatarios | Encargado: Web3Forms → buzón participa@basatina.es (OVH, Zimbra, UE). |
 | Plazos | Correos: se borran una vez atendidos (como máximo, 6 meses). Copia de Web3Forms: 3 años si no se acorta en su panel (se puede bajar hasta 7 días; pendiente). |

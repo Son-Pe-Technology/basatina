@@ -53,7 +53,7 @@ async function sync(){const s=yo();
 /* ---------- lo pendiente de aprobar ---------- */
 let PEND=null,PEND_T=0,PEND_BUSY=false;
 async function pendientes(forzar){const s=yo();if(!s||PEND_BUSY)return PEND;if(!forzar&&PEND&&Date.now()-PEND_T<120000){pinta();return PEND;}
-  PEND_BUSY=true;const P={alertas:null,denuncias:null,ia:null,refranes:null,rfL:[],eventos:null,evL:null,err:[]};
+  PEND_BUSY=true;const P={alertas:null,denuncias:null,ia:null,refranes:null,rfL:[],eventos:null,evL:null,rutas:null,crL:null,err:[]};
   try{const t=await C.cmTok();
     const [a,d]=await Promise.allSettled([C.fsQuery('avisos','estado','pendiente',t.it),C.fsQuery('denuncias',null,null,t.it)]);
     if(a.status==='fulfilled')P.alertas=a.value.length;else P.err.push('alertas: '+a.reason.message);
@@ -62,6 +62,8 @@ async function pendientes(forzar){const s=yo();if(!s||PEND_BUSY)return PEND;if(!
     if(window.RFX){try{P.rfL=await window.RFX.pendientes();P.refranes=P.rfL.length;}catch(e){P.err.push('refranes: '+e.message);}}
     // 🎭 eventos para la Agenda (23 dic. 2026, eventos-gente.js)
     if(window.EVG){try{P.evL=await window.EVG.pendientes();P.eventos=P.evL.length;}catch(e){P.err.push('eventos: '+e.message);}}
+    // 🥾 rutas que manda la gente (28 dic. 2026, comparte-ruta.js)
+    if(window.CRX){try{P.crL=await window.CRX.pendientes();P.rutas=P.crL.length;}catch(e){P.err.push('rutas: '+e.message);}}
   }catch(e){P.err.push(e.message);}
   if(ghTok()){try{const r=await fetch(BR_API+'?t='+Date.now(),{headers:{Authorization:'Bearer '+ghTok(),Accept:'application/vnd.github.raw+json'},cache:'no-store'});
       if(r.ok){const j=await r.json();P.ia=(j.items||[]).filter(x=>x.estado==='borrador'||x.estado==='duda').length;}else if(r.status===404)P.ia=0;}catch(e){}}
@@ -71,7 +73,7 @@ async function pendientes(forzar){const s=yo();if(!s||PEND_BUSY)return PEND;if(!
     const L=r.ok?((await r.json()).resources||[]):[];const G=await glLoad(true),hecho=new Set([...(G.fotos||[]).map(f=>f.id),...(G.descartadas||[])]);
     P.fotos=L.filter(x=>!hecho.has(x.public_id)).length;}}}catch(e){P.err.push('fotos: '+e.message);}
   PEND=P;PEND_T=Date.now();PEND_BUSY=false;pinta();return P;}
-const total=()=>PEND?(PEND.alertas||0)+(PEND.denuncias||0)+(PEND.ia||0)+(PEND.refranes||0)+(PEND.eventos||0)+(PEND.fotos||0):0;   // 27 nov. 2026: también las fotos
+const total=()=>PEND?(PEND.alertas||0)+(PEND.denuncias||0)+(PEND.ia||0)+(PEND.refranes||0)+(PEND.eventos||0)+(PEND.rutas||0)+(PEND.fotos||0):0;   // 27 nov. 2026: también las fotos
 
 /* ---------- avisos a la vista: Inicio y menú ---------- */
 function pinta(){const n=yo()?total():0;
@@ -83,9 +85,9 @@ function pinta(){const n=yo()?total():0;
   let f=$('sadBan');const ini=$('t-mapa');
   if(!n){if(f)f.remove();return;}
   if(!f&&ini){f=document.createElement('button');f.id='sadBan';f.onclick=()=>showTab('superadm');ini.prepend(f);}
-  if(f){const p=[];if(PEND.alertas)p.push(`${PEND.alertas} alerta${PEND.alertas>1?'s':''}`);if(PEND.denuncias)p.push(`${PEND.denuncias} denuncia${PEND.denuncias>1?'s':''}`);if(PEND.ia)p.push(`${PEND.ia} noticia${PEND.ia>1?'s':''} de la IA`);if(PEND.refranes)p.push(`${PEND.refranes} refrán${PEND.refranes>1?'es':''}`);if(PEND.eventos)p.push(`${PEND.eventos} evento${PEND.eventos>1?'s':''}`);
+  if(f){const p=[];if(PEND.alertas)p.push(`${PEND.alertas} alerta${PEND.alertas>1?'s':''}`);if(PEND.denuncias)p.push(`${PEND.denuncias} denuncia${PEND.denuncias>1?'s':''}`);if(PEND.ia)p.push(`${PEND.ia} noticia${PEND.ia>1?'s':''} de la IA`);if(PEND.refranes)p.push(`${PEND.refranes} refrán${PEND.refranes>1?'es':''}`);if(PEND.eventos)p.push(`${PEND.eventos} evento${PEND.eventos>1?'s':''}`);if(PEND.rutas)p.push(`${PEND.rutas} ruta${PEND.rutas>1?'s':''}`);
     f.innerHTML=`<span style="font-size:20px">🛡️</span><span style="flex:1;text-align:left"><b>Pendiente de aprobar</b><br><small>${X(p.join(' · '))}</small></span><span class="sadN2">${n}</span>`;}
-  if($('t-superadm')&&$('t-superadm').classList.contains('on')&&!document.activeElement?.matches?.('#sadKeys input, #sadIA input')&&!document.querySelector('#sadEvC [data-k]')){panel();claves();gastoIA();gpsUso();}}
+  if($('t-superadm')&&$('t-superadm').classList.contains('on')&&!document.activeElement?.matches?.('#sadKeys input, #sadIA input')&&!document.querySelector('#sadEvC [data-k],#sadCrC [data-k]')){panel();claves();gastoIA();gpsUso();}}
 
 /* ---------- ⭐ Panel de administración ---------- */
 const st=document.createElement('style');st.textContent=`
@@ -132,15 +134,16 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
   const herr=[...document.querySelectorAll('#dgApp + .dsub button')].filter(b=>b.id!=='sadBtn'&&b.id!=='dLock'&&b.id!=='dPin');
   el.innerHTML=`<div class="card"><div class="row" style="align-items:center;gap:10px"><div style="font-size:36px">⭐</div><div style="flex:1"><b style="font-size:18px">Hola, ${X(s.nombre)}</b><div class="note">Súper administrador · ${X(s.mail)}</div></div><button class="btn" id="sadRf">🔄</button></div></div>
    <div class="card" id="sadPendC"><b>⏳ Pendiente de aprobar</b>
-     <div class="sadPend">${[['📣','Alertas ciudadanas',P.alertas,'mod'],['🚩','Denuncias',P.denuncias,'mod'],['🗣️','Refranes',P.refranes,'rfVer'],['🎭','Eventos',P.eventos,'evVer'],['📸','Fotos de la gente',P.fotos,'fotosRev'],['🤖','Noticias de la IA',P.ia,'ia']]
-       .map(([i,t,v,ir])=>`<button data-ir="${ir}" class="${v?'hay':''} ${(ir==='rfVer'&&window._sadRfV)||(ir==='evVer'&&window._sadEvV)?'on':''}"><span class="sadI">${i}</span><span class="sadT">${t}</span>${num(v)}</button>`).join('')}</div>
+     <div class="sadPend">${[['📣','Alertas ciudadanas',P.alertas,'mod'],['🚩','Denuncias',P.denuncias,'mod'],['🗣️','Refranes',P.refranes,'rfVer'],['🎭','Eventos',P.eventos,'evVer'],['🥾','Rutas de la gente',P.rutas,'crVer'],['📸','Fotos de la gente',P.fotos,'fotosRev'],['🤖','Noticias de la IA',P.ia,'ia']]
+       .map(([i,t,v,ir])=>`<button data-ir="${ir}" class="${v?'hay':''} ${(ir==='rfVer'&&window._sadRfV)||(ir==='evVer'&&window._sadEvV)||(ir==='crVer'&&window._sadCrV)?'on':''}"><span class="sadI">${i}</span><span class="sadT">${t}</span>${num(v)}</button>`).join('')}</div>
      <div id="sadRfL" style="display:${window._sadRfV?'':'none'}"><div class="note" style="margin-top:10px"><b>🗣️ Refranes que ha mandado la gente</b></div>${(P.rfL||[]).length?P.rfL.map(r=>`<div class="sadFila" style="display:block"><div style="font-family:Georgia,serif;font-size:16px">«${X(r.t)}»</div>${r.s?`<div class="note">${X(r.s)}</div>`:''}<div class="note">📍 ${X(r.p||'sin pueblo')}${r.creado?' · '+X(new Date(r.creado).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})):''}</div>
        <div class="row" style="gap:6px;margin-top:6px"><button class="btn pri" data-rfok="${X(r.id)}">✅ Publicar</button><button class="btn" data-rfno="${X(r.id)}">🗑️ Eliminar</button></div></div>`).join(''):`<div class="note" style="margin-top:6px">${P.refranes==null?'No se han podido mirar (¿están publicadas las reglas nuevas de Firestore?).':'No hay ninguno esperando. 👍'}</div>`}</div>
      <div style="display:${window._sadEvV?'':'none'}" id="sadEvL"><div class="note" style="margin-top:10px"><b>🎭 Eventos que ha mandado la gente</b></div><div id="sadEvC"></div></div>
+     <div style="display:${window._sadCrV?'':'none'}" id="sadCrL"><div class="note" style="margin-top:10px"><b>🥾 Rutas que ha mandado la gente</b></div><div id="sadCrC"></div></div>
      ${P.err&&P.err.length?`<div class="note" style="margin-top:6px">⚠️ No se ha podido mirar todo (${X(P.err.join('; '))}). ¿Están publicadas las reglas nuevas de Firestore?</div>`:''}
      ${P.ia==null?'<div class="note" style="margin-top:6px">Para ver las noticias de la IA hace falta la llave de GitHub (abajo).</div>':''}</div>
    <div class="card" id="sadDs"><b>🔎 Alertas de desaparecidos</b><div class="note">Cargando…</div></div>
-   <div class="card" id="sadPush"><b>🔔 Avisarme en el móvil</b><div class="note" style="margin-top:4px;line-height:1.5">Te llega un aviso en cuanto haya algo nuevo por revisar (noticias de la IA, refranes, eventos, fotos, alertas ciudadanas o denuncias), aunque tengas la app cerrada. Al tocarlo se abre este panel. De 23:00 a 7:00 no suena: lo que entre de noche te llega a las 7.</div>
+   <div class="card" id="sadPush"><b>🔔 Avisarme en el móvil</b><div class="note" style="margin-top:4px;line-height:1.5">Te llega un aviso en cuanto haya algo nuevo por revisar (noticias de la IA, refranes, eventos, rutas, fotos, alertas ciudadanas o denuncias), aunque tengas la app cerrada. Al tocarlo se abre este panel. De 23:00 a 7:00 no suena: lo que entre de noche te llega a las 7.</div>
      ${window.puAdmin&&puAdmin.puede()?`<label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="sadPu" ${puAdmin.on()?'checked':''}><b>Avisarme de lo pendiente</b></label>`:'<div class="note" style="margin-top:6px">⚠️ Hace falta la app 5.7 o más nueva (Google Play).</div>'}
      <div class="note" style="margin-top:6px">También avisa de las fotos que manda la gente (y además llegan por correo a participa@basatina.es).</div></div>
    <div class="card" id="sadPA"><b>🔔 Probar avisos</b><div class="note" style="margin-top:4px;line-height:1.5">Toca uno y te llega al momento un aviso de prueba, con su sonido de verdad. Si alguno no suena, mira en los ajustes del móvil (Aplicaciones → BasatiNA → Notificaciones) que esa categoría no esté silenciada, y que el volumen de notificaciones esté subido.</div>
@@ -158,8 +161,10 @@ async function panel(){const el=$('sadBody');if(!el)return;const s=yo();
   desap();
   el.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>{const v=b.dataset.ir;if(v==='rfVer'){const c=$('sadRfL');if(c){const on=c.style.display==='none';window._sadRfV=on;c.style.display=on?'':'none';b.classList.toggle('on',on);if(on)c.scrollIntoView({behavior:'smooth',block:'nearest'});}return;}
     if(v==='evVer'){const c=$('sadEvL'),on=c.style.display==='none';window._sadEvV=on;c.style.display=on?'':'none';b.classList.toggle('on',on);if(on)c.scrollIntoView({behavior:'smooth',block:'nearest'});return;}
+    if(v==='crVer'){const c=$('sadCrL'),on=c.style.display==='none';window._sadCrV=on;c.style.display=on?'':'none';b.classList.toggle('on',on);if(on)c.scrollIntoView({behavior:'smooth',block:'nearest'});return;}
     if(v==='fotosRev'){showTab('fotos');setTimeout(()=>{const b=$('foPendB');if(b){b.click();b.scrollIntoView({behavior:'smooth',block:'start'});}},500);return;}v==='mod'?abrirMod():v==='ia'?abrirIA():showTab(v);});
   if(window.EVG)EVG.pinta($('sadEvC'),P.evL,async()=>{await pendientes(true);panel();claves();gastoIA();gpsUso();});
+  if(window.CRX)CRX.pinta($('sadCrC'),P.crL,async()=>{await pendientes(true);panel();claves();gastoIA();gpsUso();});
   // 🗣️ publicar o eliminar refranes con un toque
   const rfHecho=async(b,fn,txt)=>{el.querySelectorAll('[data-rfok],[data-rfno]').forEach(x=>x.disabled=true);
     try{await fn();toast(txt);}catch(e){toast('❌ '+e.message);}await pendientes(true);panel();};

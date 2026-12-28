@@ -452,3 +452,5 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Dentro de `#ffFicha` no usar la etiqueta `<section>`: la app esconde todas las `section` que no están abiertas.
 
 **🎉 Inocentada (28 dic. 2026, Pedro).** `web/inocentes.js`: tarjeta en el Inicio con una ruta falsa («GR 28-12 · La Senda del Basajaun») que acaba en «¡Inocente, inocente!». Solo el 28 dic. 2026; se quita sola a medianoche. No sale en Escapadas ni en Noticias. Para otro año, cambiar `DIA` y los textos.
+
+**🥾 Comparte tu ruta (28 dic. 2026, Pedro). EN PRUEBAS: solo la ven Pedro y Sonia.** `web/comparte-ruta.js` (pantalla `comparteruta`, botón en Escapadas). El móvil lee el GPX, quita horas y datos sueltos y recorta 200 m alrededor de la salida y la llegada antes de enviar. Firestore `rutas_gente` → ⭐ Panel de administración → «Rutas de la gente» → `rutas/gente.json`. Para abrirla a todos: publicar `firestore.rules` en Firebase, lanzar «Probar reglas» (pruebas 59 a 72), publicar la política de privacidad (rama `abrir-comparte-ruta`) y poner `ABIERTA=true`.

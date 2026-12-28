@@ -96,6 +96,9 @@ async function borraCuenta(pass){const a=ses();const email=jwt(a.it).email;
   const j=await post('signInWithPassword',{email,password:pass,returnSecureToken:true});const it=j.idToken,uid=j.localId;
   let mios=[];try{mios=await X.fsQuery('avisos_priv','autor',uid,it);}catch(e){}
   let p=null;try{p=X.decD(await X.fs('/usuarios/'+uid,{},it));}catch(e){}
+  // 🥾 sus rutas (28 dic. 2026): lo publicado se manda quitar de Escapadas; lo demás se borra. Antes que la cuenta, que hace falta para poder hacerlo
+  let rg=[];try{rg=await X.fsQuery('rutas_gente','autor',uid,it);}catch(e){}
+  for(const r of rg){if(r.estado==='publicada')await X.fsPatch('rutas_gente',r.id,{estado:'quitar'},it);else if(r.estado!=='quitar')await X.fsDel('rutas_gente',r.id,it);}
   const W=[];mios.forEach(m=>W.push({delete:X.nom('avisos',m.id)},{delete:X.nom('avisos_priv',m.id)}));
   W.push({delete:X.nom('espacio',uid)},{delete:X.nom('usuarios',uid)},{delete:X.nom('limites',uid)},{delete:X.nom('clasif',uid)});if(p&&p.apodoK)W.push({delete:X.nom('apodos',p.apodoK)});
   for(let i=0;i<W.length;i+=400)await X.fsCommit(W.slice(i,i+400),it);
