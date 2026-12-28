@@ -1,20 +1,21 @@
 RUTAS DE NAVARRA PARA ESCAPADAS (2026-12-28)
-Total: 410 rutas · OSM recibidas 263 · IDENA 174 · repetidas quitadas 24
+Total: 436 rutas · OSM recibidas 263 · IDENA 200 · repetidas quitadas 24
 Rutas de OSM descartadas: {'casi toda fuera de Navarra': 24, 'menos de 1 km': 8}
 Senderos de IDENA sin GPX descargable (0): 
 Senderos de IDENA con la línea de la vez anterior (el servidor no contestó) (76): Errea - Measkoitz - Castros de Measkoitz y Otamendi; Uitzi - Dolmen Goldaburu - Mergelu - Atume; Arrarats - Begaña; Alto de Moncayuelo; Elosta y Malkorraundi desde Gorriti; San Cristóbal - Ezkaba desde Berriosuso; Sierra del Perdón - Paseo a la ermita de Santa Águeda; Madalen desde Hiriberri; Senda de San Virila - Monasterio de Leyre; Migoleta desde Igal - vértice de Bioleta; Zarrantz – Zarrantzmendi. Valle de Imotz; Idoate - Ermita de San Miguel; Camino de Santiago baztanés y dolmen de Lantz; Sima de Igúzquiza y Monte de la Purísima; Ermita de la Trinidad - Acantilados de la Piedra y San Adrián - Foz de Lumbier; Foz de Lumbier; Montejurra desde Dicastillo, descenso por Arellano; Recorrido botánico de la Universidad de Navarra; Larragueta - cerro de La Fuente - Monte Ezkidi; Alto de Santa Cruz desde Beriáin; Dolmen de Armaria - Baratxueta - Oiartzabal - dolmen de Usetxi; Mañeru - Markalagain - Dolmen de Morea y Menhir de Markalagain; Olcoz - castro de Murugain - Ermita del Santo Cristo - Muruarte de Reta; Ascenso a Montarraga - Santa María de Eunate (Obanos - Eunate); Arriaundi - ruinas del Monasterio de San Esteban (Osinaga); Ruta en Caparroso - Iglesia del Santo Cristo - Vértice geodésico de Caparroso; Narval - Fuente de Txindelapea y torreón; Peña de Etxauri desde Azanza; Labiano - Cerro de Bizkaia - panorámicas sobre el Valle de Elorz y la sierra de Alaiz; Foz de Aspurz y Foz de Santa Colomba SL.NA - 111; Tajonar y castro de San Salvador; Peña de Unzué; Trinidad de Erga desde Irurtzun; Sierra del Perdón desde Subiza; Eltxumendi desde Oteiza; Alto de Ekoien desde Belascoáin; Miravalles desde Gazólaz; Monte Santo Domingo; Parque fluvial del río Elorz; Rura por la Sierra de Bizkai - Atondo - Ochovi; Parque Arantzadi - recorrido botánico; Bardenas Reales - Castildetierra - Castillo de Peñaflor; Monte San Pesdro - Cáseda; Higa de Monreal - subida directa; La Vuelta de Belate; Castillo de Aixita - Dos Hermanas; Torre de Celigüeta e Iglesia de Guerguitiáin desde Induráin; Ruta a la ermita del Calvario de Los Arcos; Ezkaba - San Cristóbal desde Berriozar; Ruta de Eguíllor - Castillo de Garaño; Cascada de Xorroxin - Gorostapalo (Baztan); Sierra Saldise - Cima de Mortxe; Cueva y cascada de Azanzorea. Vidángoz; Ruta en el Valle de Ollo - Saleras, Arteta y Ultzurrun; Manantial de Arteta y cascada de Artazul; San Pelayo y castro de Muruzar - La Valdorba; Ujué - Txutxu Alto; Sierra del Perdón oriental - Bordatxar y Aitzkibel; San Bernabé y Peña del Abrigo - Unzué; Anie y Añelarra - bordeando la Reserva Natural de Larra; Parque Natural Señorío de Bertiz – Subida a Aizkolegi; Alto de las Ripas y Farrandillo desde Javier; Tres hayas - Irupagoeta desde Auritz / Burguete; Vértice geodésico de Frain - Lesaka - Cinco Villas; Igantzi - Reserva Natural de San Juan Xar; Despoblado de Mendinueta y castillo de Legin - Cinco Villas; Ermita de San Román y el nevero de Aoiz; Mirador de Zamariain desde Garaioa - Valle de Aezkoa; Cascada de Garralda; Mirador de Lazkua y castro de Altikogaña; Encina de Eraul / Eraulgo arteal - Monumento Natural 1; Selva de Irati - Malgorra; Roble milenario de Orkin - MN43; Nagore - Peñas de Uroa - Ermita románica de Santa María de Arce; Egukizko Muinoa - Leitza - Ezkurra; Barranco de Obantzea
 Senderos oficiales añadidos (47): GR 15 Etapa 2. Burgui / Burgi – Navascués / Nabaskoze; GR 15 GR 15.3 · Burgui / Burgi – Las Coronas; GR 15 GR 15.4 · Navascués / Nabaskoze – Paco de Claverito; GR 15 Etapa 1. Burgui / Burgi – Ansó; GR 15 GR 15.2 · Sasi – Burgui / Burgi; GR 20 GR 20.2 · Aupeta – Arrate por Larrazpil; GR 20 GR 20 D.2 · Lakuntza – Arangun; GR 20 GR 20 D.3 · Arruatzu – Uztoki; GR 20 GR 20 D.4 · Uharte Arakil – Luperta; GR 20 GR 20 D.5 · Irañeta – Lizarazu Olazabal; GR 20 GR 20 D.6 · Hiriberri Arakil – Altxorrotx; GR 225 Variante Leranotz – Usetxi; GR 322 Etapa 1. Zubiri – Urkiaga; GR 322 Etapa 2. Collado de Urkiaga – Lantz (poste itxesola); GR 322 Etapa 3. Lantz – Zubiri; GR 324 Etapa 1. Pikatua – Ezcároz / Ezkaroze; GR 324 Etapa 2. Ezcároz / Ezkaroze – Jaurrieta; GR 324 Etapa 3. Jaurrieta – Sarriés / Sarze; GR 324 Etapa 4. Sarriés / Sarze – Iciz / Izize; GR 324 Etapa 5. Iciz / Izize – Uscarrés / Uskartze; GRT 12 Belagua – Col de Eraize – Sainte-Engrâce;  Vuelta a Malerreka / Malerreka ibilbide zirkularra; PR-NA 121 Kornieta; PR-NA 194 Iturrixikin - Monte de Arriba; PR-NA 201 Subida a San Donato; PR-NA 202 Ruta del Zumaque; PR-NA 203 Mata de Haya - Larreria - Zemeto; PR-NA 205 Arga - Nekeas - Cañada Real; PR-NA 206 Uñesa; PR-NA 208 Fitero – Atalaya de Olmiguete; PR-NA 209 Azagra - Desembocadura del Ega; PR-NA 210 Ergaren bira; PR-NA 211 Ruta del Agua; SL-NA 70 Ermita de Idoia / Idoiako baseliza; SL-NA 71 Rincones de Uztarroz / Uztarrozeko Txokoak; SL-NA 73 Murmullos del Eska / Ezkaren Xuxurlak; SL-NA 74 Ermita de Zuberoa / Zuberoako Baseliza; SL-NA 76 Camino de La Boca / La Boca Bidea; SL-NA 80 Arrako; SL-NA 81 Mata de Haya - Dronda; SL-NA 82 Zemeto; SL-NA 228 Tierra roya; SL-NA 229 Atarrabiako Bide Botanikoa / Senda Botánica de Villava; SL-NA 290 Morterutxo; SL-NA 291 Sendero de Zelaiaundi - 'Hayedo Encantado'; SL-NA 316 Los Fuertes - Gotorlekua; SL-NA 320 Camino Etxebakar
-Alturas: {'ign5': 469104, 'cop30': 989} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)
-Con tipo de camino: 228 · con puntos de interés: 363 · puntos de interés en total: 2152
+Zona Media a pie (26): Sendero micológico de Iratxeta / Iratxetako bidexka mikologikoa; Pinar del Monte y Bosque de Artajona / Pinar del Monte eta Artaxoako Basoa; Carrizo y Lalandas / Carrizo eta Lalandas; Fuentes, miradores e historia / Iturriak, Begiratokiak eta Historia; Redondiaga y Ollatu / Dorrondiaga eta Ollatu; La Chagarra - Altxagarra; Orraun; Torre Beratxa + Variante Dolmen Candaráiz / Beratxa Dorrea eta Kandaraizko Trikuharriaren aldaera; Cauces y Barrancos del Aragón / Aragoi ibaiko ur-ibilguak eta Errekak; Presa de Carcastillo y Mirador de Larrate / Zarrakazteluko Presa eta Larrateko Begiratokia; Ruta de las Bejeras / Las Bejerasko ibilbidea; Balgorra; Itinerario micológico Orísoain - San Pelayo / Ibilbide mikologikoa Orisoain – San Pelayo; Fuente de los Ángeles; Ermita de Santo Domingo / Santo Domingoko Ermita; Dólmenes de Artajona / Artaxoako trikuharriak; Eraria y El Monte / Eraria eta El Monte; Monte Plano; Ruta de los viñedos / Mahastietako ibilbidea; Viejos caminos a los robles / Hariztietarako bide zaharra; Cañada Real de Salazar / Zaraitzuko Errege Abelbidea; Oinez Basoa; Castro de Turbil; Yacimiento y Castillo de Santacara / Santakarako Aztarnategia eta Gaztelua; Batalla de Mendigorría / Mendigorriko Gudua; Sendero Fluvial del Arga / Argaren ibai-bidexka
+Alturas: {'ign5': 494260, 'cop30': 989} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)
+Con tipo de camino: 228 · con puntos de interés: 379 · puntos de interés en total: 2184
 
 ## Por grupo
-- Senderos y paseos: 240
+- Senderos y paseos: 266
 - Grandes travesías: 132
 - Camino de Santiago: 29
 - Vías verdes: 9
 
 ## Por tipo
-- Local: 124
+- Local: 150
 - GR: 106
 - SL: 69
 - PR: 47
@@ -27,44 +28,44 @@ Con tipo de camino: 228 · con puntos de interés: 363 · puntos de interés en 
 - Pirineo: 127
 - Plazaola-Sakana-Ultzama: 79
 - Baztan-Bidasoa: 62
+- Zona Media: 51
 - Tierra Estella: 41
-- Pamplona y Comarca: 39
-- Zona Media: 26
+- Pamplona y Comarca: 40
 - Sangüesa-Prepirineo: 24
 - La Ribera: 12
 
 ## Por dificultad (estimada)
-- Fácil: 188
-- Moderada: 137
-- Difícil: 68
+- Fácil: 206
+- Moderada: 144
+- Difícil: 69
 - Muy difícil: 17
 
 ## Por distancia
-- menos de 5 km: 117
-- 10-20 km: 109
-- 5-10 km: 105
-- 20-30 km: 68
+- 5-10 km: 120
+- menos de 5 km: 119
+- 10-20 km: 117
+- 20-30 km: 69
 - más de 30 km: 11
 
 ## Esfuerzo MIDE (1-5)
-- 2: 162
-- 3: 121
-- 4: 71
-- 1: 46
+- 2: 178
+- 3: 128
+- 4: 72
+- 1: 48
 - 5: 10
 
 ## Escala SAC más alta
-- sin dato: 290
+- sin dato: 316
 - T2: 89
 - T1: 27
 - T3: 3
 - T4: 1
 
 ## Circular o lineal
-- lineal: 232
-- circular: 178
+- lineal: 233
+- circular: 203
 
-Tamaño de rutas.json: 1550 KB
+Tamaño de rutas.json: 1644 KB
 
 ## Repetidas quitadas (se queda · se quita)
 - Etapa 4. Olite / Erriberri - Larraga [idena] · Sendero Histórico: Navarra · etapa 3: Olite – Berbinzana [osm]
@@ -312,6 +313,7 @@ Tamaño de rutas.json: 1550 KB
 - Senderos y paseos · Pamplona y Comarca · Monte Gazolatz · 3.1 km · +58 m · Fácil · MIDE 1 · máx. 8 % · Gazólaz · senda/pista/asfalto [15, 85, 0] · 4 puntos
 - Senderos y paseos · Pamplona y Comarca · Monte Santo Domingo · 7.5 km · +131 m · Fácil · MIDE 2 · máx. 28 % · Noáin · 1 puntos
 - Senderos y paseos · Pamplona y Comarca · Narval - Fuente de Txindelapea y torreón · 9.1 km · +357 m · Moderada · MIDE 3 · máx. 29 % · Arre · 4 puntos
+- Senderos y paseos · Pamplona y Comarca · Orraun · 15.0 km · +254 m · Moderada · MIDE 3 · máx. 15 % · Tiebas · 7 puntos
 - Senderos y paseos · Pamplona y Comarca · Parque Arantzadi - recorrido botánico · 4.7 km · +18 m · Fácil · MIDE 2 · máx. 27 % · Pamplona · 10 puntos
 - Senderos y paseos · Pamplona y Comarca · Paseo Elorz-Sadar · 10.9 km · +65 m · Fácil · MIDE 2 · máx. 9 % · Barañáin · senda/pista/asfalto [48, 1, 51] · 2 puntos
 - Senderos y paseos · Pamplona y Comarca · Paseo Fluvial Río Elorz · 7.4 km · +0 m · Fácil · MIDE 2 · máx. 3 % · Salinas de Pamplona · senda/pista/asfalto [10, 81, 9] · 1 puntos
@@ -476,23 +478,48 @@ Tamaño de rutas.json: 1550 KB
 - Senderos y paseos · Tierra Estella · Ubagua ibaiaren arroila · 4.3 km · +0 m · Fácil · MIDE 2 · máx. 4 % · Lezaun · senda/pista/asfalto [49, 51, 0] · 2 puntos
 - Senderos y paseos · Zona Media · Arriaundi - ruinas del Monasterio de San Esteban (Osinaga) · 5.1 km · +301 m · Fácil · MIDE 2 · máx. 30 % · Osinaga · 4 puntos
 - Senderos y paseos · Zona Media · Ascenso a Montarraga - Santa María de Eunate (Obanos - Eunate) · 6.7 km · +174 m · Fácil · MIDE 2 · máx. 26 % · Obanos · 5 puntos
+- Senderos y paseos · Zona Media · Balgorra · 9.9 km · +210 m · Fácil · MIDE 2 · máx. 14 % · Tafalla
+- Senderos y paseos · Zona Media · Batalla de Mendigorría / Mendigorriko Gudua · 6.8 km · +92 m · Fácil · MIDE 2 · máx. 15 % · Mendigorria
+- Senderos y paseos · Zona Media · Carrizo y Lalandas / Carrizo eta Lalandas · 7.4 km · +17 m · Fácil · MIDE 2 · máx. 16 % · Mélida · 1 puntos
+- Senderos y paseos · Zona Media · Castro de Turbil · 8.3 km · +74 m · Fácil · MIDE 2 · máx. 10 % · Beire · 2 puntos
+- Senderos y paseos · Zona Media · Cauces y Barrancos del Aragón / Aragoi ibaiko ur-ibilguak eta Errekak · 5.9 km · +33 m · Fácil · MIDE 2 · máx. 7 % · Caparroso
+- Senderos y paseos · Zona Media · Cañada Real de Salazar / Zaraitzuko Errege Abelbidea · 5.6 km · +85 m · Fácil · MIDE 2 · máx. 13 % · Murillo el Fruto
+- Senderos y paseos · Zona Media · Dólmenes de Artajona / Artaxoako trikuharriak · 1.5 km · +52 m · Fácil · MIDE 1 · máx. 24 % · Artajona · 3 puntos
+- Senderos y paseos · Zona Media · Eraria y El Monte / Eraria eta El Monte · 5.0 km · +194 m · Fácil · MIDE 2 · máx. 15 % · Biurrun · 1 puntos
+- Senderos y paseos · Zona Media · Ermita de Santo Domingo / Santo Domingoko Ermita · 9.0 km · +51 m · Fácil · MIDE 2 · máx. 19 % · Pitillas · 1 puntos
+- Senderos y paseos · Zona Media · Fuente de los Ángeles · 8.4 km · +221 m · Fácil · MIDE 2 · máx. 19 % · San Martín de Unx · 1 puntos
+- Senderos y paseos · Zona Media · Fuentes, miradores e historia / Iturriak, Begiratokiak eta Historia · 11.7 km · +260 m · Moderada · MIDE 3 · máx. 14 % · Pueyo · 4 puntos
 - Senderos y paseos · Zona Media · Haritz monumentalak · 1.9 km · +0 m · Fácil · MIDE 1 · máx. 4 % · Jauntsarats · senda/pista/asfalto [50, 31, 19] · 1 puntos
+- Senderos y paseos · Zona Media · Itinerario micológico Orísoain - San Pelayo / Ibilbide mikologikoa Orisoain – San Pelayo · 10.7 km · +408 m · Moderada · MIDE 3 · máx. 18 % · Amatriain · 4 puntos
+- Senderos y paseos · Zona Media · La Chagarra - Altxagarra · 5.6 km · +166 m · Fácil · MIDE 2 · máx. 18 % · Orísoain · 1 puntos
 - Senderos y paseos · Zona Media · Manantial de Arteta y cascada de Artazul · 1.9 km · +123 m · Fácil · MIDE 1 · máx. 59 % · Aizpún · 1 puntos
+- Senderos y paseos · Zona Media · Monte Plano · 6.5 km · +0 m · Fácil · MIDE 2 · máx. 2 % · Tafalla
+- Senderos y paseos · Zona Media · Oinez Basoa · 7.4 km · +67 m · Fácil · MIDE 2 · máx. 17 % · Tafalla
 - Senderos y paseos · Zona Media · Olcoz - castro de Murugain - Ermita del Santo Cristo - Muruarte de Reta · 5.4 km · +102 m · Fácil · MIDE 2 · máx. 16 % · Olcoz · 8 puntos
 - Senderos y paseos · Zona Media · PR-NA 170 · Ollarango Itzulia · 17.3 km · +369 m · Moderada · MIDE 3 · máx. 26 % · Arteta · senda/pista/asfalto [34, 49, 17] · 4 puntos
 - Senderos y paseos · Zona Media · PR-NA 194 · Iturrixikin - Monte de Arriba · 9.5 km · +466 m · Moderada · MIDE 3 · máx. 33 % · Iratxeta · 7 puntos
 - Senderos y paseos · Zona Media · PR-NA 205 · Arga - Nekeas - Cañada Real · 11.1 km · +108 m · Moderada · MIDE 3 · máx. 13 % · Puente la Reina · 7 puntos
 - Senderos y paseos · Zona Media · Peña de Unzué · 3.7 km · +331 m · Fácil · MIDE 2 · máx. 47 % · Unzué · 5 puntos
+- Senderos y paseos · Zona Media · Pinar del Monte y Bosque de Artajona / Pinar del Monte eta Artaxoako Basoa · 9.6 km · +220 m · Fácil · MIDE 2 · máx. 19 % · Artajona
+- Senderos y paseos · Zona Media · Presa de Carcastillo y Mirador de Larrate / Zarrakazteluko Presa eta Larrateko Begiratokia · 10.2 km · +130 m · Fácil · MIDE 2 · máx. 22 % · Carcastillo · 1 puntos
+- Senderos y paseos · Zona Media · Redondiaga y Ollatu / Dorrondiaga eta Ollatu · 11.2 km · +230 m · Moderada · MIDE 3 · máx. 18 % · Ujué
 - Senderos y paseos · Zona Media · Rura por la Sierra de Bizkai - Atondo - Ochovi · 9.0 km · +345 m · Fácil · MIDE 2 · máx. 47 % · Atondo · 1 puntos
 - Senderos y paseos · Zona Media · Ruta de Eguíllor - Castillo de Garaño · 8.2 km · +261 m · Fácil · MIDE 2 · máx. 33 % · Beasoain · 3 puntos
+- Senderos y paseos · Zona Media · Ruta de las Bejeras / Las Bejerasko ibilbidea · 19.4 km · +184 m · Moderada · MIDE 3 · máx. 13 % · Larraga
+- Senderos y paseos · Zona Media · Ruta de los viñedos / Mahastietako ibilbidea · 3.8 km · +8 m · Fácil · MIDE 1 · máx. 4 % · Olite · 1 puntos
 - Senderos y paseos · Zona Media · Ruta en Caparroso - Iglesia del Santo Cristo - Vértice geodésico de Caparroso · 4.4 km · +105 m · Fácil · MIDE 2 · máx. 27 % · Caparroso · 3 puntos
 - Senderos y paseos · Zona Media · Ruta en el Valle de Ollo - Saleras, Arteta y Ultzurrun · 6.8 km · +110 m · Fácil · MIDE 2 · máx. 18 % · Arteta · senda/pista/asfalto [33, 54, 13] · 1 puntos
 - Senderos y paseos · Zona Media · SL-NA 316 · Los Fuertes - Gotorlekua · 7.8 km · +236 m · Fácil · MIDE 2 · máx. 23 % · Puente la Reina · 10 puntos
 - Senderos y paseos · Zona Media · San Bernabé y Peña del Abrigo - Unzué · 6.1 km · +289 m · Fácil · MIDE 2 · máx. 42 % · Unzué · 5 puntos
 - Senderos y paseos · Zona Media · San Pelayo y castro de Muruzar - La Valdorba · 14.2 km · +502 m · Moderada · MIDE 3 · máx. 19 % · Orísoain · 5 puntos
+- Senderos y paseos · Zona Media · Sendero Fluvial del Arga / Argaren ibai-bidexka · 26.7 km · +53 m · Difícil · MIDE 4 · máx. 17 % · Nuestra Señora de Andión · 1 puntos
+- Senderos y paseos · Zona Media · Sendero micológico de Iratxeta / Iratxetako bidexka mikologikoa · 6.7 km · +203 m · Fácil · MIDE 2 · máx. 21 % · Iratxeta
 - Senderos y paseos · Zona Media · Sierra Saldise - Cima de Mortxe · 12.7 km · +719 m · Moderada · MIDE 3 · máx. 30 % · Egillor · 6 puntos
 - Senderos y paseos · Zona Media · Sierra del Perdón - Paseo a la ermita de Santa Águeda · 5.4 km · +130 m · Fácil · MIDE 2 · máx. 21 % · Basongaitz · senda/pista/asfalto [0, 98, 2] · 4 puntos
+- Senderos y paseos · Zona Media · Torre Beratxa + Variante Dolmen Candaráiz / Beratxa Dorrea eta Kandaraizko Trikuharriaren aldaera · 18.6 km · +226 m · Moderada · MIDE 3 · máx. 16 % · Tafalla · 1 puntos
 - Senderos y paseos · Zona Media · Ujué - Txutxu Alto · 10.4 km · +312 m · Moderada · MIDE 3 · máx. 24 % · Ujué · 6 puntos
+- Senderos y paseos · Zona Media · Viejos caminos a los robles / Hariztietarako bide zaharra · 10.7 km · +378 m · Moderada · MIDE 3 · máx. 21 % · Echagüe · 1 puntos
+- Senderos y paseos · Zona Media · Yacimiento y Castillo de Santacara / Santakarako Aztarnategia eta Gaztelua · 8.9 km · +76 m · Fácil · MIDE 2 · máx. 12 % · Santacara · 2 puntos
 - Senderos y paseos · Zona Media · Zarrantz – Zarrantzmendi. Valle de Imotz · 5.5 km · +245 m · Fácil · MIDE 2 · máx. 28 % · Zarrantz · 2 puntos
 - Vías verdes · Baztan-Bidasoa · Vía Verde del Bidasoa · 41.9 km · +688 m · Muy difícil · MIDE 5 · máx. 61 % · Endarlatsa · 13 puntos
 - Vías verdes · Baztan-Bidasoa · Vía Verde del Bidasoa · 5.0 km · +265 m · Fácil · MIDE 2 · máx. 71 % · Suspelttiki · 2 puntos

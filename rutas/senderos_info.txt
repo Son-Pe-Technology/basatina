@@ -241,3 +241,38 @@ Sin datos (0):
 
 ## SL-NA 320 · Camino Etxebakar (SLNA320): 1 elementos
   - 184 puntos en 1 líneas · {"FEATURE": 7400111, "IDRUTA": "SL-NA 320", "NOMBRE": "Camino Etxebakar", "TRAMO": "SL-NA 320", "LUGARINI": "Artica / Artika", "LUGARFIN": "Artica / Artika", "ALTITUDINI": 483, "ALTITUDFIN": 483, "ALTITUDMAX": 534, "ALTITUDMIN": 435, "DESNIPOSI": 87, "DESNINEGA": 87, "URL": "http://senderos.nafarmendi.org/detalle.aspx?i=10589", "DESCARGA": "https://senderos.nafarmendi.org/docs/gpx/10589.gpx", "GEOM_LONG": 2646.6, "BEGINLIFE": "11/04/2023"}
+
+## Zona Media a pie: 33 rutas
+  - CZM.213 · Leoz / Leotz · Sendero micológico de Iratxeta / Iratxetako bidexka mikologikoa · 6.7 km
+  - CZM.201 · Artajona · Pìnar del Monte y Bosque de Artajona / Pinar del Monte eta Artaxoako Basoa · 9.5 km
+  - CZM.214 · Mélida · Carrizo y Lalandas / Carrizo eta Lalandas · 7.4 km
+  - CZM.223 · Pueyo / Puiu · Fuentes,miradores e historia / Iturriak, Begiratokiak eta Historia · 11.7 km
+  - CZM.233 · Ujué / Uxue · Redondiaga y Ollatu / Dorrondiaga eta Ollatu · 11.2 km
+  - CZM.219 · Orísoain · La Chagarra - Altxagarra · 5.5 km
+  - CZM.234 · Unzué / Untzue · Peña Unzué / Untzueko Haitza · 4.3 km
+  - CZM.232 · Tiebas-Muruarte de Reta · Orraun · 15.0 km
+  - CZM.226 · Tafalla · Torre Beratxa + Variante Dolmen Candaráiz / Beratxa Dorrea eta Kandaraizko Trikuharriaren aldaera · 18.5 km
+  - CZM.206 · Caparroso · Cauces y Barrancos del Aragón / Aragoi ibaiko ur-ibikguak eta Errekak · 5.8 km
+  - CZM.229 · Tafalla · Buskil · 4.3 km
+  - CZM.208 · Carcastillo · Presa de Carcastillo y Mirador de Larrate / Zarrakazteluko Presa eta Larrateko Begiratokia · 10.1 km
+  - CZM.210 · Larraga · Ruta de las Bejeras / Las Bejerasko ibilbidea · 19.3 km
+  - CZM.230 · Tafalla · Paseo de Valdetina / Valdetinako ibilaldia · 7.5 km
+  - CZM.221 · Puente la Reina / Gares · Arga - Nekeas - Cañada Real / Arga – Nekeas – Errege Abelbidea · 8.3 km
+  - CZM.227 · Tafalla · Balgorra · 9.8 km
+  - CZM.211 · Orísoain · Itinerario micológico Orísoain - San Pelayo / Ibilbide mikologikoa Orisoain – San Pelayo · 10.6 km
+  - CZM.224 · San Martín de Unx · Fuente de los Ángeles · 8.4 km
+  - CZM.220 · Pitillas · Ermita de Santo Domingo / Santo Domingoko Ermita · 9.0 km
+  - CZM.202 · Artajona · Dólmenes de Artajona / Artaxoako trikuharriak · 1.5 km
+  - CZM.205 · Biurrun-Olcoz · Eraria y El Monte / Eraria eta El Monte · 5.0 km
+  - CZM.228 · Tafalla · Monte Plano · 6.5 km
+  - CZM.212 · Leoz / Leotz · Iturrixikin-Monte de Arriba. · 9.5 km
+  - CZM.217 · Olite / Erriberri · Ruta de los viñedos / Mahastietako ibilbidea · 3.8 km
+  - CZM.218 · Olóriz / Oloritz · Viejos caminos a los robles / Hariztietarako bide zaharra · 10.5 km
+  - CZM.207 · Caparroso · Ruta del Cristo y Yacimiento / Ibilbidea. Kristoren ibilbidea eta Aztarnategia · 6.5 km
+  - CZM.216 · Murillo el Fruto · Cañada Real de Salazar / Zaraitzuko Errege Abelbidea · 5.6 km
+  - CZM.231 · Tafalla · Oinez Basoa · 7.4 km
+  - CZM.203 · Beire · Castro de Turbil · 8.3 km
+  - CZM.025 · Santacara · Yacimiento y Castillo de Santacara / Santakarako Aztarnategia eta Gaztelua · 8.9 km
+  - CZM.215 · Mendigorria · Batalla de Mendigorría / Mendigorriko Gudua · 6.8 km
+  - CZM.204 · Berbinzana · Sendero Fluvial del Arga / Argaren ibai-bidexka · 26.6 km
+  - CZM.222 · Puente la Reina / Gares · Los Fuertes / Gotorlekuak · 13.1 km
