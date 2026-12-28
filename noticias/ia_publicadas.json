@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "084ea1bb5bd3",
+   "pub": "2026-12-28T13:30Z",
+   "titulo": "Pamplona reforma Navas de Tolosa con una rotonda, más verde y aparcamientos",
+   "texto": "El Ayuntamiento de Pamplona ha dado luz verde a la transformación de la calle Navas de Tolosa mediante un proyecto que costará 765.644,57 euros. Las actuaciones comenzarán en julio, una vez terminen los Sanfermines, y se prolongarán durante cinco meses, con conclusión prevista antes de finalizar 2026.\n\nLa intervención afectará al tramo entre Pío XII y Taconera, donde se ejecutarán cambios en la calzada, aparcamientos, aceras y carril bici. Entre las mejoras figura una glorieta en el cruce con Padre Moret, pensada para elevar la protección de los conductores. Se añadirá una mediana con vegetación que dividirá los dos sentidos, mientras que la calzada mantendrá un carril por cada dirección, aunque más estrechos.\n\nEn la zona sur se crearán alrededor de veinte plazas de aparcamiento en batería reservadas para los residentes, con marcas verdes y rojas-verdes. El carril bici bajará a nivel de calle, excepto en zonas estratégicas donde estará protegido mediante franjas ajardinadas. Los pasos de peatones avanzarán para optimizar los itinerarios peatonales, y habrá espacios a nivel de acera para contenedores.\n\nLa iniciativa persigue aumentar la presencia de arbolado frondoso, retirar pavimento y plantar arbustos y especies vivaces, priorizando plantas locales. Entre Pío XII y Taconera se instalarán jardines de lluvia en los cruces con calles como Julián Arteaga, Sandoval, José Alonso o Bosquecillo. Estas zonas funcionarán como red de drenaje natural, absorbiendo el agua de lluvia e infiltrándola en el suelo.\n\nEl diseño incluye también infraestructuras para fauna: cajas nido para aves y murciélagos, así como hoteles para insectos beneficiosos. La elección de plantas resistentes y con bajo mantenimiento ayudará a contener costes y emisiones.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/28/navas-tolosa-tendra-nueva-rotonda-mediana-ajardinada-plazas-aparcamiento-bateria-847408-16.html"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/28/asi-sera-el-nuevo-aspecto-de-navas-de-tolosa-radio-pamplona/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-aprueba-la-reforma-de-navas-de-tolosa-que-tendra-una-nueva-glorieta-mediana-ajardinada-y-mas-aparcamiento/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-28T13:30Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "cd0d0607f2c3",
    "pub": "2026-12-28T13:24Z",
    "titulo": "Pamplona busca profesores de coro para la Escuela de Música Joaquín Maya",
@@ -2494,33 +2520,6 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/herida-una-mujer-de-61-anos-tras-salirse-de-la-via-y-chocar-contra-un-talud-en-bera/"
     }
    ]
-  },
-  {
-   "id": "9b97f9c5e993",
-   "pub": "2026-12-11T17:05Z",
-   "titulo": "El servicio 012 cumple 25 años con más de 5,2 millones de llamadas",
-   "texto": "El teléfono 012 del Gobierno de Navarra ha alcanzado un cuarto de siglo de funcionamiento desde noviembre de 2001. En este tiempo, ha recibido 5.230.175 llamadas, lo que supone una media superior a 200.000 anuales. El servicio se ha convertido en un canal fundamental para que la ciudadanía acceda a trámites administrativos sin necesidad de desplazarse físicamente a las oficinas.\n\nEl vicepresidente Javier Remírez visitó las instalaciones para conmemorar el aniversario y subrayó cómo el 012 permite solicitar citas, apuntarse a actividades o resolver dudas sobre gestiones sin moverse de casa. Entre noviembre de 2001 y octubre de 2026, el servicio ha procesado 918.179 inscripciones en cursos y actividades, 366.541 trámites municipales vinculados al padrón, catastro e impuestos, y 259.782 citas previas. También ha vendido 61.391 entradas y registrado 15.628 reclamaciones, sugerencias y avisos.\n\nMás allá de las llamadas entrantes, el 012 ha generado 3,8 millones de contactos salientes mediante distintos canales: 3,5 millones fueron mensajes de texto, acompañados de 120.000 correos y 115.000 llamadas. Más de 24.000 personas completaron encuestas valorando los servicios recibidos. La cobertura se ha ampliado significativamente: pasó de colaborar con 12 ayuntamientos que representaban 76.508 habitantes en 2001 a trabajar con 46 consistorios que agrupan ahora 215.776 vecinos.\n\nLa plataforma ha incorporado herramientas de automatización para consultas frecuentes sobre padrón, catastro y reserva de citas. Durante 2025 y hasta octubre de 2026, estas consultas automatizadas registraron cerca de 5.800 interacciones, mientras que la función de chat recibió en torno a 1.400 contactos en ese mismo lapso. El servicio pasó a depender de Nasertic desde agosto de 2024, tras ser gestionado anteriormente por Animsa y Tracasa.\n\nLa Oficina Móvil de Atención Ciudadana, impulsada desde el Gobierno foral, recibió el premio Innovation in Politics Award 2026 en la categoría de Democracia. Un jurado internacional de más de 1.000 personas reconoció este modelo como iniciativa destacada entre más de 300 candidaturas de 35 países. El proyecto acerca la Administración a municipios rurales y favorece el acceso igualitario a los servicios públicos.\n\nEl Ejecutivo prevé invertir alrededor de un millón de euros durante los próximos cinco años en reforzar y mejorar la plataforma multicanal. Remírez explicó que el objetivo es permitir que cada persona contacte con la Administración por el medio que prefiera, manteniendo la importancia de la atención telefónica junto a las nuevas opciones digitales.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-telefono-012-suma-mas-de-52-millones-de-llamadas-en-25-anos-de-atencion-a-la-ciudadania-navarra/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/012-celebra-25-anos-atencion-ciudadana-5-2-millones-llamadas-atendidas-845504-16.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-servicio-atencion-ciudadana-012-cumple-25-anos-mas-52-millones-llamadas-recibidas-20261211125108.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/11/el-servicio-de-atencion-ciudadana-012-cumple-25-anos-radio-pamplona/"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-28T13:05Z"
