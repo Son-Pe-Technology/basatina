@@ -450,3 +450,5 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - **Fotos desde el HP y fichas sin cobertura (27 dic. 2026)**: `web/flora-guardado.js` (`window.FFG`) pide fotos y cantos a «rutas_casa»/radar/ff/<letra>/… (`raspberry/flora`, con instalador) y, si falla, a su web; guarda en IndexedDB `bnaFlora` las 400 últimas fichas abiertas; y «Guardar para el monte» baja un apartado entero de Navarra (`localStorage ffPack`), solo si el HP responde. Las listas y los textos siguen en GitHub.
 - Fotos de casa en las fichas: constante `CASA` de `flora-fauna.js`.
 - Dentro de `#ffFicha` no usar la etiqueta `<section>`: la app esconde todas las `section` que no están abiertas.
+
+**🎉 Inocentada (28 dic. 2026, Pedro).** `web/inocentes.js`: tarjeta en el Inicio con una ruta falsa («GR 28-12 · La Senda del Basajaun») que acaba en «¡Inocente, inocente!». Solo el 28 dic. 2026; se quita sola a medianoche. No sale en Escapadas ni en Noticias. Para otro año, cambiar `DIA` y los textos.
