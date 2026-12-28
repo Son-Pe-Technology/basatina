@@ -336,8 +336,8 @@ service cloud.firestore {
     // Al publicarla o descartarla, los administradores borran de aquí el recorrido (la publicada está en rutas/gente.json).
     match /rutas_gente/{id} {
       allow create: if cuenta() && !bloqueado()
-        && request.resource.data.keys().hasOnly(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'autor', 'estado', 'creado'])
-        && request.resource.data.keys().hasAll(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'autor', 'estado', 'creado'])
+        && request.resource.data.keys().hasOnly(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'org', 'autor', 'estado', 'creado'])
+        && request.resource.data.keys().hasAll(['n', 'd', 'dif', 'ap', 'lin', 'pf', 'km', 'up', 'dn', 'circ', 'hor', 'org', 'autor', 'estado', 'creado'])
         && request.resource.data.autor == request.auth.uid
         && request.resource.data.ap == perfil().apodo
         && request.resource.data.estado == 'pendiente'
@@ -351,6 +351,7 @@ service cloud.firestore {
         && request.resource.data.up is int && request.resource.data.up >= 0 && request.resource.data.up <= 6000
         && request.resource.data.dn is int && request.resource.data.dn >= 0 && request.resource.data.dn <= 6000
         && request.resource.data.circ is bool && request.resource.data.hor is bool
+        && request.resource.data.org in ['grabada', 'dibujada', 'archivo']
         && request.resource.data.creado == request.time
         // como mucho una ruta por minuto y cuenta
         && getAfter(doc('limites_rg', request.auth.uid)).data.ultimo == request.time;

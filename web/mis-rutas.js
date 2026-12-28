@@ -134,6 +134,7 @@ async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}
   <div id="mrMapW" style="position:relative;height:${Math.max(360,Math.round(innerHeight*.62))}px;border-radius:14px;overflow:hidden;background:#dfe6ec"></div>
   <div id="mrRes"></div><canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
   <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrGua">💾 ${T('Guardar en Mis salidas')}</button></div>
+  <button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff;${window.CRX&&CRX.ve()?'':'display:none'}">🥾 ${T('Compartir esta ruta')}</button>
   <button class="btn" id="mrBor" style="width:100%;margin-top:6px">🗑️ ${T('Empezar de nuevo')}</button></div>`);
   const modo=()=>$('mrModo').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.m===DB.modo));modo();
   $('mrModo').onclick=e=>{const b=e.target.closest('button');if(!b)return;DB.modo=b.dataset.m;modo();traza();};
@@ -148,9 +149,12 @@ async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}
   $('mrDes').onclick=()=>{DB.pts.pop();traza();};
   $('mrCir').onclick=()=>{if(DB.pts.length>1){DB.pts.push(DB.pts[0].slice());traza();}};
   $('mrBor').onclick=()=>{if(DB.pts.length&&!confirm(T('¿Borrar la ruta dibujada?')))return;Object.assign(DB,{pts:[],L:null,A:null,km:0});traza();};
+  // 28 dic. 2026: pasa la ruta a «Comparte tu ruta» (comparte-ruta.js)
+  $('mrCom').onclick=()=>{if(DB.pts.length<2)return alert(T('Pon al menos dos puntos.'));if(!DB.L&&!DB.recta)return alert(T('Espera un momento: se está trazando el camino.'));
+    CRX.desde({n:'',tipo:'dibujada',modo:DB.modo,recta:DB.recta,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});};
   $('mrGpx').onclick=()=>{if(DB.pts.length<2)return;gpx(T('Mi ruta')+' '+new Date().toLocaleDateString('es-ES'),DB.L||DB.pts,DB.A);};
   $('mrGua').onclick=()=>{if(DB.pts.length<2)return;const n=prompt(T('Nombre de la ruta'),T('Mi ruta')+' '+new Date().toLocaleDateString('es-ES'));if(n==null)return;
-    guarda({n:n.trim()||T('Mi ruta'),tipo:'dibujada',modo:DB.modo,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});salidas();};
+    guarda({n:n.trim()||T('Mi ruta'),tipo:'dibujada',modo:DB.modo,recta:DB.recta,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});salidas();};
   pinta();}
 let tTr=0;
 function traza(){clearTimeout(tTr);DB.L=null;DB.A=null;DB.km=largo(DB.pts);pinta();if(DB.pts.length<2)return;
@@ -233,7 +237,9 @@ async function ficha(id){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if
   abre(`<div class="card"><b>${s.tipo==='dibujada'?'✏️':'🥾'} ${X(s.n)}</b><div class="note">${new Date(s.f).toLocaleString('es-ES',{dateStyle:'long',timeStyle:'short'})}${s.tipo==='grabada'?(s.caminos?' · '+T('ajustada a los caminos'):s.ajustada?'':' · '+T('sin ajustar (falta conexión o servidor)')):''}</div>
     <canvas id="mrMapa" class="amMap" style="height:300px;margin-top:6px"></canvas>${resumen(s.km,s.alt,s.modo,s.dur)}<canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
     <button class="btn" id="mr3d" style="width:100%;margin-top:6px;background:#1f3b57;border-color:#1f3b57;color:#fff;${window.vista3D?'':'display:none'}">🏔️ ${T('Ver en 3D')}</button>
-    <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrBorS">🗑️ ${T('Borrar')}</button></div></div>`);
+    <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrBorS">🗑️ ${T('Borrar')}</button></div>
+    ${window.CRX&&CRX.ve()?`<button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff">🥾 ${T('Compartir esta ruta')}</button>`:''}</div>`);
+  if($('mrCom'))$('mrCom').onclick=()=>CRX.desde(s);
   $('mrVolver').onclick=salidas;
   MAP=mapa('mrMapa',(x,P)=>{linea(x,P,s.lin,s.tipo==='dibujada'?'#d32f2f':'#1e88e5',4);marca(x,P,s.lin[0],'#2e9e4f','S');marca(x,P,s.lin[s.lin.length-1],'#d32f2f','F');},null,s.lin);
   perfil($('mrPerf'),s.alt,s.km);
@@ -250,5 +256,6 @@ tarjetaDiario();
 const _dsa=window.diSegApply;if(typeof _dsa==='function')window.diSegApply=function(){const r=_dsa.apply(this,arguments);try{const c=$('diMrCard');if(c){c.remove();}tarjetaDiario();}catch(e){}return r;};
 // al salir de Mi diario con la pantalla abierta, se cierra (si no está grabando)
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(HOST==='diario'&&t!=='diario'&&mr.style.display!=='none'&&!GR.on){try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;if(DI)DI.classList.remove('mrAbierto');segVe(true);}return _st.apply(this,arguments);};}
+window.bnDibujaRuta=()=>{showTab('monte');setTimeout(()=>{anfitrion('rutas');dibuja();},150);};
 window.bnMisSalidas=()=>{showTab('diario');setTimeout(()=>{anfitrion('diario');salidas();},150);};
 })();

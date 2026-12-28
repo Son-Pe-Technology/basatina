@@ -1,5 +1,5 @@
 {
- "version": 1250,
+ "version": 1251,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -38,7 +38,7 @@
   "cierre.js": "88ceb10fe0332f0ccfa5aaa66a7304efc2b16935",
   "clasif.js": "0004711610da36b9809e2b438a73ba17f489b07b",
   "claves.js": "223e9a46db484f203b7b57a0717422fe3429a090",
-  "comparte-ruta.js": "dca8240006322bf3964901cf50023a85b38458df",
+  "comparte-ruta.js": "5bca55d4b79c9be7c4169bb9bbe041481ee2fb32",
   "comunicado.js": "f9b33472f72c6bb3daff38e92e905d067dc8c252",
   "comunidad.js": "f3d21bade64c099550afa7b1a2a1900badb562ce",
   "contador-web.js": "09d4b6fb143669df25bf530191fb1df326451be7",
@@ -319,7 +319,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "1485fdef5cd605d129ed0274f8f24d17abd274aa",
-  "index.html": "49f0ba57f75650af6413c35676c5ce71e2f8e035",
+  "index.html": "9b3e8fd2cc32c3b3754593e47410432344a362af",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -357,7 +357,7 @@
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "8859a5719b5cf314507c63b82e544be3579d0778",
   "menu6.js": "3161248ec8c0c381ffec9a5e9ee92ea268c7b3cd",
-  "mis-rutas.js": "5781b12d5a52f539f3124b11dd5a06140d575a7b",
+  "mis-rutas.js": "33fbf542211eae89dc22134af66d216a4dca93f6",
   "modo-aitona.js": "6164872e88068f8f2cc01801e8218c608cb679ee",
   "montana-datos.js": "c4cae0ff6c122296c4d0a277a4b86a291f2b9970",
   "montana.js": "ce940904dd44eb0cba5734d53a4cea8a46b50ef5",
