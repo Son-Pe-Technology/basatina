@@ -84,7 +84,8 @@ RUTAS_MOTO = [
      "via": ["Aoiz", "Aribe", "Garralda", "Ochagavía", "Puerto de Larrau"],
      "txt": "Por el valle de Arce y Aezkoa hasta Ochagavía, en el valle de Salazar. Desde allí se sube al puerto de Larrau, uno de los más altos de Navarra, con vistas al hayedo-abetal de Irati."},
     {"id": "roncesvalles", "n": "Camino de Roncesvalles e Ibañeta", "zona": "Pirineo",
-     "via": ["Pamplona", "Zubiri", "Alto Erro", "Burguete", "Orreaga", "Puerto de Ibañeta"],
+     # por el pueblo de Erro: el punto «Alto Erro» queda fuera de la N-135 y metía 4,5 km por pistas (28 dic. 2026)
+     "via": ["Pamplona", "Zubiri", "Erro", "Burguete", "Orreaga", "Puerto de Ibañeta"],
      "txt": "La N-135 sube por Esteribar y el alto de Erro hasta Burguete y Roncesvalles, siguiendo el Camino de Santiago, y termina en el puerto de Ibañeta."},
     {"id": "baztan", "n": "Belate, Baztan y Otxondo", "zona": "Norte",
      "via": ["Pamplona", "Puerto de Belate", "Elizondo", "Paso de Otxondo", "Urdax"],
