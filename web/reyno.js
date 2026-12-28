@@ -26,6 +26,11 @@ const fecha=f=>new Date(f).toLocaleDateString('es-ES',{weekday:'long',day:'numer
 const hora=f=>new Date(f).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'});
 const prox=()=>R().tomos.find(t=>!pub(t));
 const ultimo=()=>[...R().tomos].reverse().find(pub);
+/* 28 dic. 2026: el recuadro del Inicio solo decía el sábado; sin cuenta el tomo sale el lunes, así que se dicen las dos fechas */
+const cuando=t=>{const ft=fTodos(t),h=hora(t.f);
+  if(socio()||ft===Date.parse(t.f))return E(fecha(t.f))+', '+h;
+  if(soloSocios(t))return 'ya disponible para socios · para todos, el '+E(fecha(new Date(ft)))+', '+hora(new Date(ft));
+  return E(fecha(t.f))+', '+h+', para socios · '+E(fecha(new Date(ft)))+', para todos';};
 
 /* ---------- letras y papel ---------- */
 const css=document.createElement('style');
@@ -251,7 +256,7 @@ function home(){const H=$('bnaHome');if(!H)return;const now=H.querySelector('.bn
   const html=`${nuevo?'<span class="ryNuevo">Nuevo</span>':''}<div class="ryPres">${u?'Tomo '+E(u.n)+' ya disponible':'Nuevo en BasatiNA'}</div>
     <div class="ryTit">Historia de un Reyno</div>
     <div class="rySub" style="font-size:16px">${u?E(u.t):'Del Reino de Pamplona a la Ley Paccionada, en 16 tomos'}</div>
-    ${nx?`<div class="ryNota" style="margin-top:8px">${nx.n==='0'&&!u?'Primer tomo':'Tomo '+E(nx.n)}: ${E(fecha(nx.f))}, ${hora(nx.f)}</div>`:''}
+    ${nx?`<div class="ryNota" style="margin-top:8px">${nx.n==='0'&&!u?'Primer tomo':'Tomo '+E(nx.n)}: ${cuando(nx)}</div>`:''}
     <button class="ryBtn">${u?'Leer el tomo':'Leer la presentación'}</button>${sello(54,-12,'rsHome')}`;
   if(!c){c=document.createElement('article');c.id='ryHome';c.className='ryPapel noFB';c.onclick=()=>{const l=ultimo();VISTA=l&&nuevo?l.n:null;showTab('reyno');};}
   if(c.dataset.h!==html){c.innerHTML=html;c.dataset.h=html;}
