@@ -92,7 +92,7 @@ def evento(uid, tok, id_, estado='pendiente', **mas):
 def ruta(uid, apodo, tok, id_, **mas):
     B_ = lambda v: {'booleanValue': v}
     c = {'n': S('Prueba automática'), 'd': S('Prueba automática de las reglas de seguridad'), 'dif': S('Fácil'), 'ap': S(apodo), 'lin': S('_p~iF~ps|U_ulLnnqC'),
-         'pf': S('500,510,520'), 'km': F(5.2), 'up': I(100), 'dn': I(100), 'circ': B_(True), 'hor': B_(True), 'autor': S(uid), 'estado': S('pendiente')}
+         'pf': S('500,510,520'), 'km': F(5.2), 'up': I(100), 'dn': I(100), 'circ': B_(True), 'hor': B_(True), 'org': S('grabada'), 'autor': S(uid), 'estado': S('pendiente')}
     c.update(mas)
     return commit([
         {'update': {'name': nom('rutas_gente', id_), 'fields': c}, 'currentDocument': {'exists': False},

@@ -1,6 +1,7 @@
 /* =====================================================================
    🥾 COMPARTE TU RUTA (28 dic. 2026, lo pidió Pedro)
-   - En Escapadas, quien tenga cuenta confirmada manda una ruta que ha grabado (archivo GPX).
+   - En Escapadas, quien tenga cuenta confirmada manda una ruta: de «Mis salidas» (grabada con BasatiNA), dibujada en
+     el mapa (mis-rutas.js, botón «Compartir esta ruta») o de un archivo GPX. Campo «org»: grabada | dibujada | archivo.
    - Privacidad: TODO se hace en el móvil antes de enviar. Se quitan fechas, horas, pulsaciones, notas y puntos
      sueltos, y se recortan los 200 m de alrededor de la salida y de la llegada (mucha gente graba desde casa).
    - Va a Firestore «rutas_gente» (estado pendiente). Pedro y Sonia la ven en el ⭐ Panel de administración y la
@@ -44,8 +45,11 @@ function simplifica(L,tol){const kx=Math.cos(L[0][0]*Math.PI/180)*111320,ky=1105
     for(let i=a+1;i<b;i++){const q=Q[i],t=l2?Math.max(0,Math.min(1,((q[0]-A[0])*dx+(q[1]-A[1])*dy)/l2)):0,d=Math.hypot(q[0]-A[0]-t*dx,q[1]-A[1]-t*dy);if(d>mx){mx=d;k=i;}}
     if(mx>tol){ok[k]=1;pila.push([a,k],[k,b]);}}
   return L.filter((_,i)=>ok[i]);}
+// una ruta de «Mis salidas» o recién dibujada: sus alturas van repartidas por igual a lo largo de la línea
+function deSalida(s){const L=s.lin,A=s.alt&&s.alt.length>2?s.alt:null,c=[0];for(let i=1;i<L.length;i++)c.push(c[i-1]+ruKm(L[i-1],L[i]));const T=c[c.length-1]||1;
+  return {P:L.map((p,i)=>{if(!A)return [p[0],p[1],null];const f=c[i]/T*(A.length-1),a=Math.floor(f),b=Math.min(A.length-1,a+1);return [p[0],p[1],A[a]+(A[b]-A[a])*(f-a)];}),horas:s.tipo==='grabada',org:s.tipo==='dibujada'?'dibujada':'grabada'};}
 async function prepara(t){
-  const g=leeGpx(t);if(!g)throw new Error('Ese archivo no trae ningún recorrido. Tiene que ser un GPX.');
+  const g=typeof t==='string'?leeGpx(t):t;if(!g)throw new Error('Ese archivo no trae ningún recorrido. Tiene que ser un GPX.');
   const P0=g.P,r=recorta(P0);if(!r)throw new Error('La ruta es demasiado corta: al quitar los 200 metros del principio y del final no queda nada.');
   const P=P0.slice(r[0],r[1]+1),km=largo(P);
   if(km<1)throw new Error('La ruta tiene que tener al menos 1 km después de recortarla.');
@@ -61,14 +65,14 @@ async function prepara(t){
   let up=0,dn=0,ref=el[0];for(const v of el){if(v-ref>=6){up+=v-ref;ref=v;}else if(ref-v>=6){dn+=ref-v;ref=v;}}
   let L=P.map(p=>[p[0],p[1]]),tol=4,S1=simplifica(L,tol);while(S1.length>2500&&tol<40){tol*=1.5;S1=simplifica(L,tol);}
   const circ=ruKm(P0[0],P0[P0.length-1])<.4;
-  return {lin:cod(S1),pf:el.map(Math.round).join(','),km:Math.round(km*10)/10,up:Math.round(up),dn:Math.round(dn),circ,hor:g.horas,_todo:P0,_r:r};}
+  return {lin:cod(S1),pf:el.map(Math.round).join(','),km:Math.round(km*10)/10,up:Math.round(up),dn:Math.round(dn),circ,hor:g.horas,org:g.org||'archivo',_todo:P0,_r:r};}
 // horas de caminar sin paradas, como en las demás rutas sin MIDE (norma DIN 33466)
 const horas=(km,up,dn)=>{const h=km/4,v=up/300+dn/500;return Math.max(h,v)+Math.min(h,v)/2;};
 const difDe=(km,up)=>{const f=km+up/100;return f<12?'Fácil':f<22?'Moderada':f<38?'Difícil':'Muy difícil';};
 
 /* ---------- de lo guardado a una ruta de Escapadas ---------- */
 function aRuta(o){const lin=dec(o.lin),pf=o.pf.split(',').map(Number),z=o.zona||'',p=o.pueblo||'';
-  return {id:'g'+o.id,n:o.n,ref:'',tipo:'Local',grupo:GR,gente:o.ap,desc:o.d,km:+o.km,up:+o.up,dn:+o.dn,mn:Math.min(...pf),mx:Math.max(...pf),h:horas(+o.km,+o.up,+o.dn),dif:o.dif,circ:o.circ===true||o.circ===1,
+  return {id:'g'+o.id,n:o.n,ref:'',tipo:'Local',grupo:GR,gente:o.ap,dib:o.org==='dibujada',desc:o.d,km:+o.km,up:+o.up,dn:+o.dn,mn:Math.min(...pf),mx:Math.max(...pf),h:horas(+o.km,+o.up,+o.dn),dif:o.dif,circ:o.circ===true||o.circ===1,
     zona:z,pueblo:p,muni:p,fin:p,pasa:[],destaca:'',web:'',fuente:['Ruta de '+o.ap+' · BasatiNA'],lin,pf};}
 let CARGA=null;
 async function carga(fresca){if(!ve()||!RU.todas.length)return;
@@ -84,10 +88,10 @@ async function carga(fresca){if(!ve()||!RU.todas.length)return;
     verG();if(!RU.sel)ruLista();})();}
 // aparte de las oficiales: solo salen con su botón o al buscar
 const _f=ruFiltra;ruFiltra=function(){const L=_f();return RU.g===GR||RU.q?L:L.filter(r=>!r.gente);};
-const _c=ruCardHtml;ruCardHtml=function(r){const h=_c(r);return r.gente?h.replace('<div class="note">',`<div class="note"><b style="color:#a34a00">Ruta de la gente</b> · ${E(r.gente)}<br>`):h;};
+const _c=ruCardHtml;ruCardHtml=function(r){const h=_c(r);return r.gente?h.replace('<div class="note">',`<div class="note"><b style="color:#a34a00">Ruta de la gente</b> · ${E(r.gente)}${r.dib?' · Dibujada en el mapa':''}<br>`):h;};
 const _d=ruDesc;ruDesc=function(r){return r.gente?r.desc:_d(r);};
 const _fi=ruFicha;ruFicha=function(r){_fi(r);if(!r.gente)return;const h=$('ruFicha').querySelector('.ruHead');if(!h)return;
-  h.insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:8px;padding:10px 12px;border-radius:12px;background:#fff4e5;color:#4a2a00;line-height:1.45"><b>Ruta de la gente</b>, grabada por ${E(r.gente)}. No es un sendero oficial: puede no estar señalizada. La dificultad la ha puesto quien la mandó, y no salen los 200 metros del principio y del final.${r._prev?'':' <a href="#" id="crDen">Avisar de un problema</a>'}</div>`);
+  h.insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:8px;padding:10px 12px;border-radius:12px;background:#fff4e5;color:#4a2a00;line-height:1.45"><b>Ruta de la gente</b>, ${r.dib?'dibujada en el mapa':'grabada'} por ${E(r.gente)}. No es un sendero oficial: puede no estar señalizada. La dificultad la ha puesto quien la mandó, y no salen los 200 metros del principio y del final.${r._prev?'':' <a href="#" id="crDen">Avisar de un problema</a>'}</div>`);
   if($('crDen'))$('crDen').onclick=e=>{e.preventDefault();bzIr('Error',`Ruta de la gente «${r.n}» (${r.id}): `);};};
 
 /* ---------- pantalla para mandarla ---------- */
@@ -99,8 +103,9 @@ const st=document.createElement('style');st.textContent=`
 #sadCrC input,#sadCrC textarea{padding:11px!important;border-radius:10px;font-size:15px!important}
 #t-comparteruta .ck{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14.5px;line-height:1.4;color:var(--txt)}#t-comparteruta .ck input{width:22px;height:22px;flex:none;margin:0}
 .crD{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px;text-align:center}.crD div{background:rgba(127,127,127,.09);border-radius:10px;padding:8px 4px;font-size:12.5px;color:var(--mut)}.crD b{display:block;font-size:17px;color:var(--txt)}
+.crO{display:grid;gap:8px;margin-top:10px}.crO button{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:1.5px solid #cfdccb;border-radius:14px;background:#f5f9f3;color:#1f4a22;font:inherit;text-align:left;cursor:pointer}.crO b{display:block;font-size:16px}.crO small{display:block;font-size:13.5px;color:#4d5a50}
 #crMapa{width:100%;height:240px;display:block;border-radius:12px;margin-top:10px}`;document.head.appendChild(st);
-$('ruN').insertAdjacentHTML('beforebegin',`<button id="crBtn" type="button" style="display:none">${ruI('sneaker-move',26)}<span><b>Comparte tu ruta</b><small>Manda una que hayas grabado tú y saldrá con tu apodo.</small></span></button><button id="crVerG" class="btn" type="button" style="display:none;width:100%;margin:0 0 10px"></button>`);
+$('ruN').insertAdjacentHTML('beforebegin',`<button id="crBtn" type="button" style="display:none">${ruI('sneaker-move',26)}<span><b>Comparte tu ruta</b><small>Grábala, dibújala en el mapa o sube un archivo.</small></span></button><button id="crVerG" class="btn" type="button" style="display:none;width:100%;margin:0 0 10px"></button>`);
 $('crVerG').onclick=()=>{const g=RU.g===GR?'':GR,b=$('ruG').querySelector('[data-g="'+g+'"]');if(b)b.click();verG();};
 $('ruG').addEventListener('click',()=>setTimeout(verG,0));
 function verG(){const n=RU.todas.filter(r=>r.gente).length,b=$('crVerG');b.style.display=n&&ve()?'':'none';b.textContent=RU.g===GR?'Volver a todas las rutas':`Ver las rutas de la gente (${n})`;}
@@ -112,40 +117,54 @@ function pantalla(){const el=$('crBox');R=null;
   const p=window.CU&&CU.ok()?CU.perfil():null;
   if(!p){el.innerHTML=`<div class="card"><b>Para compartir una ruta necesitas una cuenta</b><div class="note" style="margin-top:6px;line-height:1.5">Es gratis: tu correo y un apodo. La ruta sale con el apodo, nunca con tu correo. Si ya tienes cuenta, entra o confirma el correo.</div><div class="row" style="margin-top:8px"><button class="btn pri" id="crCu">Ir a Mi cuenta</button></div></div>`;$('crCu').onclick=()=>CU.ir('entrar');return;}
   el.innerHTML=`${ABIERTA?'':'<div class="card" style="border-color:#ffb020"><b>En pruebas</b><div class="note" style="margin-top:4px">Ahora mismo solo la veis Pedro y Sonia.</div></div>'}
-  <div class="card"><b style="font-size:17px">1. El recorrido</b><div class="note" style="margin-top:4px;line-height:1.5">Elige el archivo GPX que has grabado con el reloj o con tu app de monte.</div>
-   <div class="row" style="margin-top:8px"><button class="btn pri" id="crEl" style="flex:1">Elegir archivo GPX</button></div><input type="file" id="crF" accept=".gpx,application/gpx+xml" style="display:none">
-   <details style="margin-top:10px"><summary class="note" style="cursor:pointer;font-weight:700">¿De dónde saco ese archivo?</summary><div class="note" style="margin-top:6px;line-height:1.5">Abre tu ruta en la app con la que la grabaste y busca «Exportar» o «Descargar GPX» (suele estar en los tres puntos). Guárdala en el móvil y vuelve aquí. Tiene que ser una ruta tuya, no una que hayas bajado de otra persona.</div></details>
+  <div class="card"><b style="font-size:17px">1. El recorrido</b><div class="note" style="margin-top:4px;line-height:1.5">¿De dónde la sacamos?</div>
+   <div class="crO"><button type="button" id="crSa">${ruI('sneaker-move',26)}<span><b>Elegir de Mis salidas</b><small>Las que has grabado o dibujado con BasatiNA</small></span></button>
+    <button type="button" id="crDb">${ruI('map-trifold',26)}<span><b>Dibujarla en el mapa</b><small>Tocas el mapa y el camino se traza solo</small></span></button>
+    <button type="button" id="crEl">${ruI('download-simple',26)}<span><b>Subir un archivo GPX</b><small>El que sacas del reloj o de otra app de monte</small></span></button></div><div id="crSL"></div><input type="file" id="crF" accept=".gpx,application/gpx+xml" style="display:none">
+   <details style="margin-top:10px"><summary class="note" style="cursor:pointer;font-weight:700">¿De dónde saco el archivo GPX?</summary><div class="note" style="margin-top:6px;line-height:1.5">Abre tu ruta en la app con la que la grabaste y busca «Exportar» o «Descargar GPX» (suele estar en los tres puntos). Guárdala en el móvil y vuelve aquí. Tiene que ser una ruta tuya, no una que hayas bajado de otra persona.</div></details>
    <div class="note" id="crM" role="status" style="margin-top:8px"></div><div id="crV"></div></div>
   <div class="card" id="crR" style="display:none"><b style="font-size:17px">2. Cuéntanos cómo es</b>
    <label class="cr">Nombre de la ruta<input id="crN" class="town" maxlength="80" placeholder="p. ej. De Zubiri a la cantera por el robledal"></label>
    <label class="cr">Dificultad<select id="crDi" class="town">${DIFS.map(x=>`<option>${x}</option>`).join('')}</select></label>
    <label class="cr">Qué te encuentras<textarea id="crT" class="town" rows="5" maxlength="800" placeholder="p. ej. Se aparca junto al frontón. A mitad de camino hay una fuente. En invierno hay mucho barro."></textarea></label>
-   <label class="ck"><input type="checkbox" id="crA"><span>He grabado yo esta ruta y dejo que BasatiNA la publique con mi apodo, <b>${E(p.apodo)}</b>. Podré quitarla cuando quiera.</span></label>
+   <label class="ck"><input type="checkbox" id="crA"><span><span id="crAt">He grabado yo esta ruta</span> y dejo que BasatiNA la publique con mi apodo, <b>${E(p.apodo)}</b>. Podré quitarla cuando quiera.</span></label>
    <label class="ck"><input type="checkbox" id="crB"><span>Tengo 14 años o más y he leído la <a href="#" id="crP">política de privacidad</a>.</span></label>
    <div class="row" style="margin-top:14px"><button class="btn pri" id="crS" style="flex:1">Enviar para revisar</button></div><div class="note" id="crMs" role="status" style="margin-top:8px"></div></div>
   <div class="card"><b>Mis rutas</b><div id="crMi"><div class="note" style="margin-top:4px">Cargando…</div></div></div>`;
-  $('crEl').onclick=()=>$('crF').click();
+  $('crEl').onclick=()=>{$('crSL').innerHTML='';$('crF').click();};
+  $('crDb').onclick=()=>{if(window.bnDibujaRuta)bnDibujaRuta();};
+  $('crSa').onclick=()=>{const c=$('crSL');if(c.innerHTML){c.innerHTML='';return;}let S=[];try{S=JSON.parse(localStorage.getItem('bnaSalidas')||'[]');}catch(e){}
+    if(!S.length){c.innerHTML='<div class="note" style="margin-top:10px;line-height:1.5">Todavía no tienes ninguna. Graba la próxima en Mi diario, en «Mis salidas con el GPS».</div>';return;}
+    c.innerHTML=S.map((s,i)=>`<button type="button" class="btn" data-s="${i}" style="display:block;width:100%;text-align:left;margin-top:8px;padding:12px">${E(s.n)}<br><small class="note">${s.tipo==='dibujada'?'Dibujada':'Grabada'} · ${ruF((s.km||0)/1000)} km · ${new Date(s.f).toLocaleDateString('es-ES')}</small></button>`).join('');
+    c.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{c.innerHTML='';usa(S[+b.dataset.s]);});};
   $('crP').onclick=e=>{e.preventDefault();C().abre(PRIV);};
   $('crF').onchange=async()=>{const f=$('crF').files[0];if(!f)return;R=null;$('crV').innerHTML='';$('crR').style.display='none';const m=t=>{$('crM').textContent=t;};
     if(f.size>25e6){$('crF').value='';return m('❌ El archivo es demasiado grande.');}m('Preparando la ruta…');
     try{R=await prepara(await f.text());m('');ver();}catch(e){R=null;m('❌ '+e.message);}$('crF').value='';};
-  $('crS').onclick=()=>envia(p);mias();}
-function ver(){$('crV').innerHTML=`<canvas id="crMapa"></canvas><div class="note" style="margin-top:6px;line-height:1.5">En verde, lo que se enviará. En gris, los 200 metros del principio y del final, que se quitan para que no se sepa dónde vives. También se han borrado las fechas y las horas.</div>
+  $('crS').onclick=()=>envia(p);mias();if(PEND){const s=PEND;PEND=null;usa(s);}}
+// coge una ruta de la propia app (sin pasar por ningún archivo)
+let PEND=null;
+async function usa(s){const m=t=>{$('crM').textContent=t;};R=null;$('crV').innerHTML='';$('crR').style.display='none';
+  if(s.modo==='bici')return m('❌ De momento solo se pueden compartir rutas a pie.');
+  if(s.recta)return m('❌ Esta ruta va en línea recta entre los puntos, sin seguir los caminos. Dibújala otra vez con conexión.');
+  m('Preparando la ruta…');try{R=await prepara(deSalida(s));m('');ver();if(s.n&&!/^(Mi ruta|Salida)\b/.test(s.n))$('crN').value=s.n.slice(0,80);$('crV').scrollIntoView({behavior:'smooth',block:'center'});}catch(e){R=null;m('❌ '+e.message);}}
+function desde(s){PEND=s;showTab('comparteruta');}
+function ver(){$('crV').innerHTML=`<canvas id="crMapa"></canvas><div class="note" style="margin-top:6px;line-height:1.5">En verde, lo que se enviará. En gris, los 200 metros del principio y del final, que se quitan por si empieza en tu casa. ${R.org==='dibujada'?'':'También se han borrado las fechas y las horas.'}</div>
    <div class="crD"><div><b>${ruF(R.km)} km</b>Distancia</div><div><b>${R.up} m</b>Subida</div><div><b>${ruH(horas(R.km,R.up,R.dn))}</b>Sin paradas</div></div>`;
-  $('crR').style.display='';$('crDi').value=difDe(R.km,R.up);
+  $('crR').style.display='';$('crDi').value=difDe(R.km,R.up);$('crA').checked=false;$('crAt').textContent=R.org==='dibujada'?'Conozco este camino, lo he hecho andando':'He grabado yo esta ruta';
   const T=R._todo,[a,b]=R._r;
   MP=NavMap('crMapa',(x,P)=>{const tr=(L,c,w)=>{x.strokeStyle=c;x.lineWidth=w;x.lineJoin=x.lineCap='round';x.beginPath();L.forEach((p,i)=>{const [u,v]=P(p[0],p[1]);i?x.lineTo(u,v):x.moveTo(u,v);});x.stroke();};
     tr(T,'rgba(255,255,255,.95)',7);tr(T.slice(0,a+1),'#7b8288',4);tr(T.slice(b),'#7b8288',4);tr(T.slice(a,b+1),'#1f7a2e',4);},()=>{});
   const la=T.map(p=>p[0]),lo=T.map(p=>p[1]);let i=T.length,s=90,n=-90,w=180,e=-180;while(i--){s=Math.min(s,la[i]);n=Math.max(n,la[i]);w=Math.min(w,lo[i]);e=Math.max(e,lo[i]);}
   setTimeout(()=>MP.fit(s,n,w,e),30);}
 async function envia(p){const m=t=>{$('crMs').textContent=t;},n=$('crN').value.trim().replace(/\s+/g,' '),d=$('crT').value.trim();
-  if(!R)return m('❌ Elige primero el archivo.');
+  if(!R)return m('❌ Elige primero la ruta.');
   if(n.length<4){m('❌ Ponle un nombre a la ruta.');$('crN').focus();return;}
   if(d.length<20){m('❌ Cuenta un poco más cómo es (20 letras o más).');$('crT').focus();return;}
   if(/@|(\d[ .-]?){9}|https?:|www\.|\d{4}[ -]?[bcdfghjklmnprstvwxyz]{3}/i.test(n+' '+d))return m('❌ Quita los correos, los teléfonos, las matrículas y los enlaces.');
   if(!$('crA').checked||!$('crB').checked)return m('❌ Marca las dos casillas para poder enviarla.');
   const b=$('crS');b.disabled=true;m('Enviando…');
-  try{const u=await C().cmTok(),hora=k=>({fieldPath:k,setToServerValue:'REQUEST_TIME'}),o={n,d,dif:$('crDi').value,ap:p.apodo,lin:R.lin,pf:R.pf,km:Math.round(R.km*10)/10,up:R.up,dn:R.dn,circ:R.circ,hor:R.hor,autor:u.uid,estado:'pendiente'};
+  try{const u=await C().cmTok(),hora=k=>({fieldPath:k,setToServerValue:'REQUEST_TIME'}),o={n,d,dif:$('crDi').value,ap:p.apodo,lin:R.lin,pf:R.pf,km:Math.round(R.km*10)/10,up:R.up,dn:R.dn,circ:R.circ,hor:R.hor,org:R.org,autor:u.uid,estado:'pendiente'};
     await C().fsCommit([{update:{name:C().nom(COL,C().rnd(20)),fields:C().encF(o)},currentDocument:{exists:false},updateTransforms:[hora('creado')]},
       {update:{name:C().nom('limites_rg',u.uid),fields:{}},updateTransforms:[hora('ultimo')]}],u.it);
     toast('✅ ¡Gracias! Hemos recibido tu ruta');pantalla();window.scrollTo(0,0);$('crM').textContent='✅ Ruta enviada. La revisamos y, si todo está bien, la publicamos en Escapadas.';
@@ -180,7 +199,7 @@ function pinta(caja,lista,hecho){if(!caja)return;
   caja.innerHTML=lista.map((r,i)=>`<div class="sadFila" style="display:block" data-cr="${i}"><div style="font-weight:800;font-size:16px">${E(r.n)}</div>`+(r.estado==='quitar'
     ?`<div class="note"><b style="color:var(--bad)">Su autor pide quitarla de Escapadas.</b></div><div class="row" style="margin-top:6px"><button class="btn pri" data-a="ret">Quitarla de la app</button></div></div>`
     :`<div class="note">De ${E(r.ap)} · ${ruF(r.km)} km · sube ${r.up} m · ${E(r.dif)}${r.circ?' · circular':''}</div><div class="note" style="white-space:pre-line;margin-top:4px">${E(r.d)}</div>
-     <div class="note" data-p style="margin-top:4px"></div>${r.hor?'':'<div class="note" style="margin-top:4px"><b style="color:var(--bad)">Ojo:</b> el archivo no traía horas. Puede estar dibujado o bajado de otra web: pregunta antes de publicar.</div>'}
+     <div class="note" data-p style="margin-top:4px"></div>${r.org==='dibujada'?'<div class="note" style="margin-top:4px"><b style="color:var(--bad)">Dibujada en el mapa.</b> Dice que la ha hecho andando, pero no hay grabación: mira que sea un camino de verdad.</div>':r.hor?'':'<div class="note" style="margin-top:4px"><b style="color:var(--bad)">Ojo:</b> el archivo no traía horas. Puede estar dibujado o bajado de otra web: pregunta antes de publicar.</div>'}
      <div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap"><button class="btn" data-a="ver">Ver el mapa y la ficha</button><button class="btn pri" data-a="ed">Revisar y publicar</button><button class="btn" data-a="no">Descartar</button></div><div data-f></div></div>`)).join('');
   caja.querySelectorAll('[data-cr]').forEach(F=>{const r=lista[+F.dataset.cr],q=a=>F.querySelector(`[data-a="${a}"]`);
     if(q('ret')){q('ret').onclick=async()=>{q('ret').disabled=true;try{await retira(r);toast('🗑️ Ruta retirada');hecho();}catch(e){toast('❌ '+e.message);q('ret').disabled=false;}};return;}
@@ -192,10 +211,10 @@ function pinta(caja,lista,hecho){if(!caja)return;
       D.innerHTML=`<label ${l}>Nombre<input data-k="n" class="town" maxlength="80" value="${E(r.n)}" ${w}></label><label ${l}>Dificultad${sel('dif',r.dif,DIFS)}</label><label ${l}>Pueblo de salida<input data-k="pueblo" class="town" maxlength="60" value="${E(S.pueblo||'')}" ${w}></label><label ${l}>Zona${sel('zona',S.zona,RU_ZON)}</label>
        <label ${l}>Descripción<textarea data-k="d" class="town" rows="5" maxlength="800" ${w}>${E(r.d)}</textarea></label>
        <div class="note" style="margin-top:8px;line-height:1.5">Antes de publicar, mira en el mapa que no cruce fincas cerradas ni sitios peligrosos.</div><div class="row" style="margin-top:8px"><button class="btn pri" data-a="ok" style="flex:1">Publicar en Escapadas</button></div><div class="note" data-m></div>`;
-      q('ok').onclick=async()=>{const o={id:r.id,ap:r.ap,km:r.km,up:r.up,dn:r.dn,circ:!!r.circ,t:hoyYmd(),lin:r.lin,pf:r.pf},m=t=>{D.querySelector('[data-m]').textContent=t;};D.querySelectorAll('[data-k]').forEach(x=>o[x.dataset.k]=x.value.trim());
+      q('ok').onclick=async()=>{const o={id:r.id,ap:r.ap,km:r.km,up:r.up,dn:r.dn,circ:!!r.circ,org:r.org||'archivo',t:hoyYmd(),lin:r.lin,pf:r.pf},m=t=>{D.querySelector('[data-m]').textContent=t;};D.querySelectorAll('[data-k]').forEach(x=>o[x.dataset.k]=x.value.trim());
         if(o.n.length<4||!o.pueblo||o.d.length<10)return m('❌ Rellena el nombre, el pueblo y la descripción.');q('ok').disabled=true;m('Publicando…');
         try{await publica(o);toast('✅ Publicada en Escapadas');hecho();}catch(e){m('❌ '+e.message);q('ok').disabled=false;}};};});}
-window.CRX={abierta:ABIERTA,pendientes,pinta,_t:{cod,dec,leeGpx,recorta,prepara,aRuta,parecida}};
+window.CRX={abierta:ABIERTA,ve,desde,pendientes,pinta,_t:{cod,dec,leeGpx,recorta,prepara,aRuta,parecida}};
 svHook('comparteruta',pantalla);
 svHook('monte',()=>{$('crBtn').style.display=ve()?'':'none';let n=0;const t=setInterval(()=>{if(RU.todas.length||++n>40){clearInterval(t);carga();}},150);});
 })();
