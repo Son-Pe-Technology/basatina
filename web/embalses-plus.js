@@ -19,6 +19,7 @@ const INF=[
  [/alloz/i,'Río Salado',65,'Se empezó a construir en 1930 y su presa fue una de las primeras de España con esa forma de bóveda. Sirve para regar y producir electricidad. También se usa para el baño, la vela y la pesca.'],
  [/eug[ui]/i,'Río Arga',21.4,'Inaugurado en 1973 para dar agua a la Comarca de Pamplona. En verano mantiene un caudal mínimo en el Arga y tiene una central eléctrica al pie de la presa.'],
  [/irabia/i,'Río Irati, en la Selva de Irati',13.8,'De 1925, y ampliado cuatro veces. Nació ligado a la explotación de la madera de Irati. Hoy sirve para producir electricidad.'],
+ [/nagore/i,'Río Urrobi',4.7,'Una presa pequeña en la cola de Itoiz, junto al pueblo de Nagore. Mantiene el agua casi siempre al mismo nivel, para que no quede una franja de barro cuando Itoiz baja, y favorece a las plantas de ribera y a las aves.'],
  [/urdalur/i,'Río Altzania',5,'Terminado en 1992. Da agua de boca a Sakana.'],
  [/mairaga/i,'Río Cidacos',null,'Da agua de boca a la Zona Media, que también la recibe de Itoiz.']];
 const inf=n=>INF.find(x=>x[0].test(n))||[0,'',null,''];
@@ -58,7 +59,7 @@ function pinta(){if(!D){c.innerHTML='<b>📈 Cómo van los embalses</b><div clas
   c.innerHTML=`<b>📈 Cómo van y para qué sirven</b><div class="note">Toca un embalse para ver su gráfica y su historia.</div>${L.map(e=>{const i=inf(e.n),ch=cambio(e),cap=i[2]||(e.pct?e.vol/e.pct*100:null);
     return `<details data-k="${X(e.k)}"${AB===e.k?' open':''}><summary><div class="epT"><b>${X(e.n)}</b><b>${e.pct!=null?fN(e.pct,0)+' %':fN(e.vol,1)+' hm³'}</b></div>${barra(e.pct)}
      <div class="note" style="margin-top:4px">${flecha(ch,cap)||'Aún no hay días suficientes para comparar'}</div><span class="epM">Ver más ▾</span></summary>
-     <div class="epD"><span>💧 Guarda <b>${fN(e.vol,1)} hm³</b>${i[2]?` de ${fN(i[2],i[2]%1?1:0)}`:''}</span>${e.qin!=null?`<span>⬇️ Entran <b>${fN(e.qin,1)} m³/s</b></span>`:''}${e.qout!=null?`<span>⬆️ Salen <b>${fN(e.qout,1)} m³/s</b></span>`:e.qdeb!=null?`<span>⬆️ Bajo la presa pasan <b>${fN(e.qdeb,1)} m³/s</b></span>`:''}</div>
+     <div class="epD"><span>💧 Guarda <b>${fN(e.vol,1)} hm³</b>${i[2]?` de ${fN(i[2],i[2]%1?1:0)}`:''}</span>${e.qin!=null?`<span>⬇️ Entran <b>${fN(e.qin,1)} m³/s</b></span>`:''}${e.qout!=null?`<span>⬆️ Salen <b>${fN(e.qout,1)} m³/s</b></span>`:e.qdeb!=null?`<span>⬆️ Bajo la presa pasan <b>${fN(e.qdeb,1)} m³/s</b>${/yesa|itoiz/i.test(e.n)?' (sin contar el canal)':''}</span>`:''}</div>
      ${grafica(e)}${i[3]?`<div style="margin-top:8px;line-height:1.5"><b>${X(i[1])}.</b> ${X(i[3])}</div>`:''}</details>`;}).join('')}
    <div class="note" style="border-top:1px solid var(--line);padding-top:8px">💡 <b>¿Qué es un hm³?</b> Un hectómetro cúbico son mil millones de litros: unas 400 piscinas olímpicas.</div>
    <div class="note" style="margin-top:6px">Datos provisionales: SAIH Ebro (Confederación Hidrográfica del Ebro). Se apuntan cada hora desde el 21 de diciembre de 2026.</div>`;
