@@ -1,5 +1,5 @@
 {
- "version": 1262,
+ "version": 1263,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -319,7 +319,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "1485fdef5cd605d129ed0274f8f24d17abd274aa",
-  "index.html": "9364d78e33c288900e2d1fed37c3caed2c6e1449",
+  "index.html": "f5ce3351bf0a394c611b4c5b61b9102fe1fbb2fa",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -331,7 +331,7 @@
   "juegos.js": "146763b412b0022104f869f504e679ee9930f822",
   "juegos2.js": "a6391aacfba802fe8e7eb11298c1494beeb8e619",
   "juegos3.js": "ddc739b99ded24ba97d43fe775c39436598b98ae",
-  "legal.js": "62e565cc6ffffb27c62d824ea148f0260e687519",
+  "legal.js": "fc47af351def84abf0d6639477527712e6ac912b",
   "letra-barlow-condensed.woff2": "d2d77b2f4b563229c877febebedd6663e0fa7eb2",
   "letra-barlow-licencia.txt": "d0dbf6e88cdad08b4270220f0c92fbd7c9fc1c6b",
   "lluvia-aviso.js": "0f8365f7af82672db82f73d8efdbc16ddb391ebd",
