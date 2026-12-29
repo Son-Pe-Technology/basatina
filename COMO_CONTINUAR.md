@@ -72,6 +72,7 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - **Manuales**: `manuales/` tiene el manual de usuario en PDF. El de administrador es interno y **no se sube aquí** (el repositorio es público): lo guardan Pedro y Sonia.
 
 - **Localidades** (antes «Pueblos», pantalla `pueblos`): ya es pública, en su propio grupo del menú. Editar sigue siendo solo para administradores.
+  - **Historias de los 272 municipios (29 dic. 2026)**: textos en `pueblos/<slug>-<municipio>.json`. En los 37 municipios que no tienen una localidad con su nombre (Baztan, Esteribar, Ultzama…), la historia del municipio va en cada uno de sus pueblos, con el título «HISTORIA DEL MUNICIPIO: …». Abáigar y Abárzuza ya la tenían y no se tocaron. Pendiente de contrastar con Navarchivo (caído ese día).
 - **Actualizar datos**: ya no hay botón 🔄 arriba; se desliza la pantalla hacia abajo estando arriba del todo (llama a `dRefresh`).
 - **Inicio**: debajo del mapa sale «La semana en Navarra» (`seInit` → `#seBody`), ya no hay accesos rápidos.
 - **Avisos**: cada aviso usa `avDet(principal, detalles)`: la parte en negrita a la vista y el resto en un desplegable.
