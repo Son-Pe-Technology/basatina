@@ -11,7 +11,7 @@
    Se carga después de oficial.js (que pone el aviso de «app no oficial»).
    ===================================================================== */
 (function(){
-  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='9 de diciembre de 2026';
+  const W='https://basatina.es/',MAIL='participa@basatina.es',FECHA='29 de diciembre de 2026';
   const a=(u,t)=>`<a href="#" class="bnaSrcA" data-url="${u}">${t||u.replace(/^https?:\/\//,'')} ↗</a>`;
   const mail=`<a href="mailto:${MAIL}">${MAIL}</a>`;
   const noUso=()=>typeof window.bnaUsoOk==='function'?!window.bnaUsoOk():true;   // 4 dic. 2026: en la web, apagado hasta que se acepta
@@ -22,6 +22,7 @@
 <p><b>Quién está detrás.</b> BasatiNA (app y web basatina.es) es un proyecto gratuito y sin ánimo de lucro de <b>Son&amp;Pe Technology Systems</b> (marca registrada). Titular: Pedro Iglesias Goñi · Navarra (España) · <a href="mailto:pedro@sonpe-technology.es">pedro@sonpe-technology.es</a>. Contacto general: ${mail}.</p>
 <p><b>Proyecto independiente.</b> BasatiNA no representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público. Los datos públicos se muestran tal como los publican sus fuentes, pueden tener retrasos o errores y no sustituyen a los avisos oficiales. En una emergencia, llama al <b>112</b>.</p>
 <p><b>Propiedad intelectual.</b> El nombre, el logo y el diseño de BasatiNA y de Son&amp;Pe son de sus titulares. Los datos de terceros son de sus fuentes y se usan según sus licencias. Las fotos de la comunidad siguen siendo de quien las hizo.</p>
+<p><b>Textos.</b> Los textos de BasatiNA (por ejemplo, las historias de los municipios) son de Son&amp;Pe Technology Systems, salvo los de terceros. No se pueden copiar en otras apps, webs o publicaciones sin permiso. Sí se pueden citar fragmentos, diciendo que son de BasatiNA y con un enlace a basatina.es. Para pedir permiso, o si crees que un texto usa algo tuyo: ${mail}.</p>
 <p><b>Noticias.</b> Las «Noticias de BasatiNA» se redactan con inteligencia artificial a partir de al menos dos medios, que se citan y enlazan; cada una indica si la ha revisado una persona. Para corregir o retirar una noticia: ${mail}.</p>
 <p><b>Ley aplicable:</b> la española.</p>
 <p>Texto completo: ${a(W+'aviso-legal.html')}</p>`],
