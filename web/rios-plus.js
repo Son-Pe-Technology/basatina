@@ -224,6 +224,10 @@ const HIST={
   ['Diciembre 2021','~2.500 m³/s en Castejón y 2.679 en Tudela','La punta pasó por Castejón el sábado 11 de diciembre por la noche. Sin la laminación de los embalses se calcula que habrían pasado cerca de 4.000 m³/s.'],
   ['Enero 2013','~1.750 m³/s en Castejón','Crecida «ordinaria» del Ebro por el agua del Arga (más de 1.000 m³/s en Etxauri), el alto Ebro y el Aragón.']],
   n:'En Castejón se habla de crecida «ordinaria» y «extraordinaria» según el caudal. En las grandes riadas parte del agua pasa por fuera del aforo, así que el dato real puede ser algo mayor.'},
+ bidasoa:{t:'🌿 Bidasoa y Baztan',c:[
+  ['Diciembre 2021','8,34 m en Endarlaza','El 10 de diciembre de 2021 el Bidasoa llegó a 8,34 m en Endarlaza. Doneztebe quedó incomunicada, en Sunbilla el agua entró en la plaza y la calle mayor, y hubo inundaciones en Elizondo y Bera.'],
+  ['Julio 2014','De 0,4 a 4 metros en menos de cinco horas','El 4 de julio de 2014 una tormenta desbordó el Baztan en Elizondo. En la estación de Oharriz el río pasó de 0,4 m a las 5:00 a 4 m a las 9:50, por encima de todo lo medido allí desde 1985.']],
+  n:'El Bidasoa y el Baztan son ríos cortos y de monte: suben muy deprisa. Con tormenta fuerte, no esperes a ver subir el agua para apartarte de la orilla. Fuentes: Ayuntamiento de Irun y prensa de esos días.'},
  arga2:[['Enero 2013','Etxauri: más de 1.000 m³/s','Pamplona superó los 430 m³/s, Etxauri los 1.000 m³/s (el mayor episodio desde 2003) y Funes 925 m³/s.']]};
 let HR='arga';
 (function(){const sec=$('t-hist');if(!sec)return;
@@ -234,9 +238,9 @@ let HR='arga';
     [...sec.children].forEach(c=>{if(c.id!=='hiR'&&c.id!=='hiO'&&!/^pv/.test(c.id)&&!c.classList.contains('rwMsg')&&!c.classList.contains('bnaSrc')&&!c.classList.contains('bnaPieSrc'))c.style.display=HR==='arga'?'':'none';});const o=$('hiO');o.style.display=HR==='arga'?'none':'';if(HR!=='arga')hiRender();});})();
 async function hiRender(){const H=HIST[HR],o=$('hiO');
   o.innerHTML=`${H.c.map(c=>`<div class="card hist"><h3>${c[0]} · ${c[1]}</h3><div class="note">${c[2]}</div></div>`).join('')}
-   <div class="card"><b>Fases de aviso de las estaciones del SAIH Ebro</b><div class="note">Igual que en el Arga, cada estación tiene tres umbrales de nivel: 🟡 aviso amarillo, 🟠 aviso naranja y 🔴 aviso rojo.</div><div id="hiU"><div class="note">${APP?'Cargando los umbrales…':'📱 Los umbrales de cada estación salen en la app del móvil.'}</div></div></div>
+   ${HR==='bidasoa'?'':`<div class="card"><b>Fases de aviso de las estaciones del SAIH Ebro</b><div class="note">Igual que en el Arga, cada estación tiene tres umbrales de nivel: 🟡 aviso amarillo, 🟠 aviso naranja y 🔴 aviso rojo.</div><div id="hiU"><div class="note">${APP?'Cargando los umbrales…':'📱 Los umbrales de cada estación salen en la app del móvil.'}</div></div></div>`}
    <div class="card note">${H.n}</div>`;
-  if(!APP)return;try{const st=await rivStations(HR);await rivFetch(HR);if(!UMB){const u=await netGet(SAIH+'/api/info/getTablaUmbrales');UMB=JSON.parse(u.body);}
+  if(!APP||HR==='bidasoa')return;try{const st=await rivStations(HR);await rivFetch(HR);if(!UMB){const u=await netGet(SAIH+'/api/info/getTablaUmbrales');UMB=JSON.parse(u.body);}
     const rows=st.filter(s=>s.tipo==='A').map(s=>{const n=CAU&&CAU[s.code]&&pick(CAU[s.code],'n'),u=n&&umbralOf(n);return u?`<table class="ph" style="margin-top:6px"><tr><td colspan="2"><b>${esc(prettyName(s.name))}</b>${n?` · ahora ${fmtN(n.VALOR_QM,2)} m`:''}</td></tr><tr><td>🟡 Aviso amarillo</td><td>${fmtN(u.col1,2)} m</td></tr><tr><td>🟠 Aviso naranja</td><td>${fmtN(u.col2,2)} m</td></tr><tr><td>🔴 Aviso rojo</td><td>${fmtN(u.col3,2)} m</td></tr></table>`:'';}).join('');
     $('hiU').innerHTML=rows||'<div class="note">El SAIH no da umbrales para estas estaciones.</div>';}catch(e){$('hiU').innerHTML='<div class="note">No se pudieron leer los umbrales ahora.</div>';}}
 })();

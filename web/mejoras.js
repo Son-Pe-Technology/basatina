@@ -320,15 +320,13 @@ svHook('cocina',coRenderC);
 /* =====================================================================
    4. RÍOS: en la web solo en la app
    ===================================================================== */
-const RW_T=['caudal','emb','prev','libre','hist'];
+const RW_T=['emb','prev'];   // 29 dic. 2026: el caudal sale en la web por el servidor de casa (rios-web.js) y las riadas no necesitan el SAIH
 if(typeof APP==='undefined'||!APP){
   const st=document.createElement('style');st.textContent='section.rwOnly>*:not(.rwMsg):not([id^="pv"]){display:none!important}';document.head.appendChild(st);
   RW_T.forEach(t=>{const s=$('t-'+t);if(!s)return;s.classList.add('rwOnly');
     s.insertAdjacentHTML('afterbegin',`<div class="card rwMsg" style="text-align:center"><div style="font-size:44px">📱</div><b style="font-size:17px">Solo en la app del móvil</b>
-      <div class="note" style="margin:6px 0 10px;line-height:1.5">Los datos de los ríos y embalses (SAIH Ebro) solo se pueden leer desde la app: la web oficial no deja que otras páginas los muestren. Descarga BasatiNA gratis para Android y tendrás los ríos al minuto y los avisos de crecidas.</div>
+      <div class="note" style="margin:6px 0 10px;line-height:1.5">Los embalses y la previsión de los ríos solo se pueden leer desde la app. Aquí en la web tienes el <a href="#" onclick="showTab('caudal');return false">caudal de los ríos</a> y las <a href="#" onclick="showTab('hist');return false">riadas</a>.</div>
       <button class="btn pri" onclick="window.nvDescargar?nvDescargar():location.href='https://basatina.es/'">📲 Descargar la app</button></div>`);});
-  const g=[...document.querySelectorAll('#drawer .dgroup')].find(x=>N(x.querySelector('span')?.dataset.k||x.textContent).startsWith('rios'));
-  if(g&&!g.querySelector('.rwTag'))g.querySelector('span').insertAdjacentHTML('afterend','<small class="rwTag" style="margin-left:6px;font-size:11px;opacity:.75">📱 solo app</small>');
 }
 
 /* =====================================================================
