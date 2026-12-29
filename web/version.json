@@ -1,5 +1,5 @@
 {
- "version": 1278,
+ "version": 1279,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -321,7 +321,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "1485fdef5cd605d129ed0274f8f24d17abd274aa",
-  "index.html": "fc1b5a809ccda77c9c0e972602f5d9817ffe35c0",
+  "index.html": "8815f8a57e09ae605909df8f93a6164ced89ed5b",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -407,10 +407,11 @@
   "reyno-sello-color.png": "e08df845d779b18c62755a61061f57afbbb17967",
   "reyno-sello-na.png": "4470a0b30217f0c1c4dfd4f4041cc6a4a3cad5b6",
   "reyno.js": "8ae61b138bb55f4277dbd375bb789d2d3e03d525",
+  "riadas.js": "0fcd1757401f0f993d27ea067ed3c021eae2ebcd",
   "rios-avisos.js": "3bd68eb7fac9e98ccbd3d04a08ef354e5150b241",
   "rios-norte.js": "1b9f0791ebca80648a00380d19c36b648ba2eb0d",
   "rios-plus.js": "791bc5933f85cf8a1314cb55ef7811bc5b8b427b",
-  "rios-web.js": "6512544c4f11b677275c0930d9d85776366e8a65",
+  "rios-web.js": "58fbcf40b2c4fbc6d505f81d9b5ffcd41fc6c34b",
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
   "ruta-trabajo.js": "fdfbe234ad7bcadee3b94f54464a1d302c2c248c",
