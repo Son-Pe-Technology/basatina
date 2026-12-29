@@ -35,7 +35,7 @@ const M6_GRUPOS=[
 /* familias: la primera es la que sale en el menú; las demás, como pestañas dentro */
 const M6_FAM={
  tiempo:[['tiempo','Ahora'],['radar','Radar y satélite'],['nieve','Nieve'],['astro','Cielo y Luna'],['energia','Energía'],['clima','Histórico']],
- caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión']],
+ caudal:[['caudal','Caudal'],['emb','Embalses'],['prev','Previsión'],['hist','Riadas']],   /* 29 dic. 2026 (Pedro): + Riadas (históricos y mapa) */
  biodiversidad:[['biodiversidad','Flora y fauna'],['ident','Identificar'],['enp','Espacios protegidos'],['medic','Plantas medicinales'],['setas','Índice setero']],
  monte:[['monte','A pie'],['camino','Camino de Santiago'],['pedalea','En bici'],['moto','En moto'],['picnic','De picnic'],['furgo','En furgo']],
  incid:[['incid','Incidencias'],['radares','Radares'],['camaras','Cámaras'],['vias3','Tiempo en carretera']],
@@ -47,7 +47,7 @@ const M6_FAM={
  about:[['about','Acerca de'],['fuentes','Fuentes oficiales'],['creditos','Créditos']]};
 /* nombre y línea corta de cada apartado en el menú (el resto se queda como estaba) */
 const M6_SUB={reyno:['Historia de un Reyno','Del Reino de Pamplona a la Ley Paccionada'],antes:['Ayer y hoy','Fotos aéreas de Navarra de 1927 a hoy, una al lado de otra'],voces:['Historia de nuestra gente','Sabios y aprendices: historias de la gente de Navarra'],mtiempo:['Inicio','Lo de hoy en Navarra'],noticias:['Noticias BasatiNA','Las noticias de Navarra contadas por BasatiNA'],titulares:['Titulares de otros medios','Lo último de los periódicos y radios de Navarra'],cerca:['Qué hay cerca','Lo que tienes alrededor'],
- tiempo:['El tiempo','Ahora, radar y satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses y previsión'],sismo:['Terremotos','Últimos terremotos y fallas'],
+ tiempo:['El tiempo','Ahora, radar y satélite, nieve, cielo, energía e histórico'],caudal:['Ríos','Caudal, embalses, previsión y riadas'],sismo:['Terremotos','Últimos terremotos y fallas'],
  biodiversidad:['Flora y fauna','Especies, temporada de setas y frutos, espacios protegidos'],monte:['Escapadas','Rutas a pie, Camino de Santiago, en bici, en moto, de picnic y en furgo'],
  gps:['GPS','Te lleva por la carretera más rápida'],incid:['Carreteras','Incidencias, cámaras y tiempo en carretera'],gas:['Gasolineras y recarga eléctrica','Precios y puntos de recarga'],bus:['Transporte público','Villavesas, autobuses y tren'],
  pueblos:['Localidades','Pueblos, comarcas y valles'],comer:['Comer y dormir','Restaurantes, alojamientos y cocina'],arte:['Cultura y arte','Iglesias, castillos, dólmenes, pinturas y museos en el mapa'],super:['Compras','Supermercados, mercadillos y productos de temporada'],
@@ -61,7 +61,7 @@ const M6_MIO=[['Tu cuenta',['cuenta','diario','sitios','misdep','mivias']],['Aju
 /* fuera del menú (las pantallas siguen existiendo) */
 const M6_MIOSUB={cuenta:'Tu cuenta de BasatiNA',diario:'Tus salidas al monte',sitios:'Tus rincones guardados',misdep:'Tus equipos y partidos',mivias:'Tus carreteras de siempre',
  comunidad:'Avisos de la gente',fotos:'Las fotos de la Cuadrilla',buzon:'Cuéntanos qué mejorarías',refranes:'Los dichos de cada pueblo',enviar:'Solo administradores',ajustes:'Avisos, letra e iconos',about:'Quiénes somos, fuentes y créditos'};
-const M6_FUERA=['patrimonio','desaparecidos','hist','relax','natura','libre','comarcas','mercados','curiosas'];
+const M6_FUERA=['patrimonio','desaparecidos','relax','natura','libre','comarcas','mercados','curiosas'];
 /* juegos: todos en una pantalla */
 const M6_JUEGOS=['jlugar','jsopa','jcruci','jsudoku','jparejas','jsoli','jaita','psombras','pcontar','ptruchas','jclasif'];   // 4 dic. 2026: fuera Las Cadenas, ¿Dónde está?, Chinchón y La Nutria del Arga
 document.head.insertAdjacentHTML('beforeend','<style>#drawer [data-t="jcadenas"],#drawer [data-t="jdonde"],#drawer [data-t="jchinchon"],#drawer [data-t="jnutria"],#bnaDGrid [data-t="jcadenas"],#bnaDGrid [data-t="jdonde"],#bnaDGrid [data-t="jchinchon"],#bnaDGrid [data-t="jnutria"]{display:none!important}</style>');

@@ -68,7 +68,7 @@ function fila(e){const [et,col,gris]=estado(e),afl=e.tipo==='afl';
   return `<div class="st" data-b="${X(e.id)}" style="cursor:pointer"><div><b>${afl?'<span class="bidAfl">↳ afluente · </span>':''}${X(e.n)} <span class="note">📈</span></b>
     <div class="s">${X(sub)}<span class="bidEs" style="background:${col}">${X(et)}</span></div>${!gris&&prev(e)?`<div class="s">${prev(e)}</div>`:''}</div><div class="v">${v}</div></div>`;}
 function pinta(){if(!D)return;const E=D.est||[];
-  $('bidList').innerHTML=E.filter(e=>e.tipo!=='otro').map(fila).join('');
+  $('bidList').innerHTML=(D.t&&Date.now()-D.t>3*3600e3?`<div class="note"><b>⚠️ La web del Gobierno de Navarra no nos da estos datos desde el ${hora(D.t)}.</b> Volverán solos en cuanto responda.</div>`:'')+E.filter(e=>e.tipo!=='otro').map(fila).join('');
   $('bidOtros').innerHTML=E.filter(e=>e.tipo==='otro').map(fila).join('')||'<div class="note">—</div>';
   $('bidFuente').innerHTML=`Datos: Gobierno de Navarra («El agua en Navarra» y Datos abiertos, CC BY 4.0), provisionales y sujetos a revisión · leídos ${D.t?hora(D.t):''}. Previsión: GloFAS (Copernicus) vía Open‑Meteo. <b>⚠️ Ante el riesgo, haz caso siempre a los avisos oficiales.</b>`;
   mapa();}

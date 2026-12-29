@@ -25,7 +25,7 @@ const GRUPOS=[
  ['Noticias','foto-menu-noticias.webp','Miren I.G.',['noticias','titulares']],   // 20 dic. 2026: la máquina de escribir, foto de Miren
  /* 20 dic. 2026 (Sonia): cada panel lleva UNA sola foto, ya grande y guardada en el móvil (foto-panel-*.webp); antes salía primero la pequeña y luego otra.
     5.º y 6.º dato: foto del panel y su autor (si no están, la 2.ª y el 3.º). La 2.ª sigue siendo la de las secciones sin foto propia (mcFotoDe). */
- ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','sismo','clima']],
+ ['Tiempo y ríos','foto-panel-tiempo.webp','Pedrito',['tiempo','radar','astro','energia','caudal','emb','hist','sismo','clima']],
  ['Localidades','foto-panel-localidades.webp','Sonia',['pueblos','comarcas']],
  ['Naturaleza','foto-panel-naturaleza2.webp','Pedrito',['biodiversidad','ident','enp','medic','setas']],   // 20 dic. 2026 (Sonia): la ardilla (foto-ppal-naturaleza.jpg de Drive)
  ['Rutas y Escapadas','foto-cab2-monte.webp','Sonia',['monte','camino','pedalea','moto','picnic','furgo','arte','comparteruta'],'foto-panel-rutas.webp','Sonia'],   // 20 dic. 2026 (Sonia): la pareja en el hayedo (foto-ppal-rutas-y-escapadas.jpg de Drive)
@@ -40,7 +40,7 @@ const GRUPOS=[
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
  tiempo:['El tiempo','Ahora y previsión, pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Astronomía','El cielo y las estrellas'],
- energia:['Energía','El sol y el viento, hoy'],clima:['Histórico del clima','Cómo fue otros años'],caudal:['Ríos','Caudal y previsión'],emb:['Embalses','Entradas, salidas y niveles'],
+ energia:['Energía','El sol y el viento, hoy'],clima:['Histórico del clima','Cómo fue otros años'],caudal:['Ríos','Caudal y previsión'],emb:['Embalses','Entradas, salidas y niveles'],hist:['Riadas','Crecidas antiguas y mapa'],
  prev:['Previsión de los ríos','Los próximos días'],sismo:['Actividad sísmica','Terremotos y fallas'],
  pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Comarcas, valles y merindades'],
  biodiversidad:['Flora y fauna','Especies y temporada'],ident:['Identificar','Plantas y aves con una foto'],enp:['Espacios protegidos'],
