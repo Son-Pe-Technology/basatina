@@ -1,5 +1,5 @@
 {
- "version": 1270,
+ "version": 1271,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -373,7 +373,7 @@
   "notif-aviso.js": "a5ecd0ffa33e66e48d63be4a80573a5266762c2e",
   "novedades.js": "793e93c24812c0d2c10f939909ffe57e5f74ec73",
   "ocio-ui.js": "c5c7e3bdf568be51afa367953ad999a94c6af381",
-  "ocio.js": "f3d55c179382e6bda3031a89d11e3fb6d8b12b9e",
+  "ocio.js": "f47799675a44e12a84652343bba8c43fcd7a3b10",
   "oficial.js": "78856bd5f35c31a8965d056e805413a2d7348b4d",
   "om-casa.js": "476b59d2f1911023af0ecbbca2df87293ec14e60",
   "ordenar-pantallas.js": "710df35971523dba6a67f4b274b31a9417fa1372",
