@@ -1,44 +1,4 @@
 {
-"panavidad2026espectaculofamiliarmonpetitci20261227": {
-"cat": "teatro",
-"pq": 2
-},
-"pafestivalsantaspascuas2026conciertosaldel20261227": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadenlacalleactuaciondegaiterosdonib20261227": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdesan20261227": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdulza20261227": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociaciong20261227": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacomparsagig20261227": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacomparsadeg20261227": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupodegaite20261227": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelgrupofolclor20261227": {
-"cat": "danza",
-"pq": 1
-},
 "pateatrolabelladurmienteelmusicaldetusrecu20261228": {
 "cat": "teatro",
 "pq": 0
@@ -363,10 +323,6 @@
 "cat": "concierto",
 "pq": 0
 },
-"panavidadconciertovocesahotsakgaztelu20261227": {
-"cat": "coro",
-"pq": 0
-},
 "panavidadconciertocuartetonexos20261228": {
 "cat": "concierto",
 "pq": 0
@@ -378,10 +334,6 @@
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"panavidad2026ciclodemagiaeilusionismoinvie20261227": {
-"cat": "teatro",
-"pq": 2
 },
 "panavidad2026tallerinfantildiversilandia20261228": {
 "cat": "taller",
@@ -497,22 +449,6 @@
 },
 "panavidadenlacalleactuaciondelauhaizefanfa20270104": {
 "cat": "concierto",
-"pq": 1
-},
-"rt9655-20261228": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9758-20261228": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9825-20261228": {
-"cat": "teatro",
-"pq": 0
-},
-"rt9729-20261228": {
-"cat": "otros",
 "pq": 1
 },
 "rt9603-20261229": {
@@ -744,6 +680,14 @@
 "pq": 1
 },
 "rt9863-20270130": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9867-20270123": {
+"cat": "teatro",
+"pq": 1
+},
+"rt9866-20270124": {
 "cat": "teatro",
 "pq": 0
 }
