@@ -3,7 +3,8 @@
 name: Precio de la luz
 on:
   schedule:
-    - cron: '31 18,19,20,21,23,4,7 * * *'
+    - cron: '7,23,38,53 18-21 * * *'   # GitHub se salta pasadas: mejor muchas (si ya está el de mañana, no hace nada)
+    - cron: '12 23,3,5,7 * * *'
   push:
     branches: [main]
     paths: ['tools/luz.py', '.github/workflows/luz.yml']
