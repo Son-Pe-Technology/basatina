@@ -1,6 +1,67 @@
 {
  "items": [
   {
+   "id": "2ab93d5b697e",
+   "pub": "2026-12-29T19:05Z",
+   "titulo": "Antiguos jugadores visitan a Osasuna en Tajonar antes del derbi",
+   "texto": "Osasuna recibió la visita de varios exjugadores durante el entrenamiento de este martes en Tajonar. Raúl García, Fran Mérida y Miguel de las Cuevas acudieron a las instalaciones rojillas, en lo que supone un reencuentro con la plantilla que entrena Jagoba Arrasate. No fue la única visita de antiguos integrantes del club: David García y Unai García también se acercaron a Tajonar el lunes.\n\nLa sesión de trabajo incluyó actividades de activación, técnica, fútbol y finalizaciones. El club navarro se prepara para enfrentarse a la Real Sociedad en el derbi del próximo sábado 2 de enero, a las 18:30 horas, en Anoeta. Osasuna tiene programados tres entrenamientos más antes de ese partido.\n\nDos de esas sesiones serán abiertas al público: las de este miércoles y jueves, que comenzarán a las 10:30 horas. El entrenamiento del viernes se realizará a puerta cerrada.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-acelera-en-tajonar-con-la-visita-de-antiguos-rojillos/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/29/raul-garcia-vuelve-tajonar-847550-32.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "fe8579f35150",
+   "pub": "2026-12-29T19:05Z",
+   "titulo": "Irurtzun construirá una rotonda en el acceso al polígono Akaborro",
+   "texto": "El cruce entre la carretera NA-2409 y los viales que dan entrada al polígono industrial Akaborro, en Irurtzun, será sustituido por una glorieta. El Departamento de Cohesión Territorial ha abierto licitación para las obras, presupuestadas en 1.233.534,83 euros con IVA incluido.\n\nEl punto conflictivo es una intersección en forma de cruz donde faltan carriles de incorporación, salida y giro hacia la izquierda. Esta carencia obliga a realizar maniobras complicadas, especialmente a los vehículos de carga pesada. A apenas 40 metros hay otro cruce en T que canaliza todas las entradas y salidas del área industrial, forzando a los camiones a ejecutar curvas muy cerradas y contracurvas para acceder.\n\nLa intervención incluirá la construcción de la rotonda y la remodelación de los viales para conectar adecuadamente la NA-2409 con la zona industrial y los aparcamientos de turismos y camiones. El diseño aprovechará al máximo la infraestructura existente en una zona donde rige un límite de velocidad de 40 kilómetros por hora.\n\nDesde la Administración foral se subraya que este proyecto refuerza la seguridad de las carreteras navarras y mejora el funcionamiento de las conexiones con espacios industriales, lo que beneficia tanto a los conductores como a la actividad de transporte de mercancías.",
+   "pueblo": "Irurtzun",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/cohesion-territorial-licita-la-nueva-glorieta-de-irurtzun-para-mejorar-la-seguridad-vial-y-los-accesos-al-poligono/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/29/irurtzun-tendra-nueva-rotonda-mejorar-acceso-poligono-industrial-847524-25.html"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "a32e42def189",
+   "pub": "2026-12-29T19:05Z",
+   "titulo": "El Interescolar de Osasuna cierra grupos con 145 goles rumbo a eliminatorias",
+   "texto": "La fase de grupos del XLIV Torneo Interescolar de Navidad organizado por CA Osasuna llegó a su fin este martes con una jornada repleta de goles. En total, 30 encuentros disputados, 145 tantos marcados, 748 escolares participantes y 45 centros educativos involucrados en la competición. El comportamiento de los jugadores fue ejemplar: apenas una tarjeta amarilla, mostrada a un entrenador, en toda la jornada.\n\nEn la prueba mixta se jugaron 16 partidos con 90 goles. Las mayores goleadas fueron de 10-0, seguida por dos victorias de 8-0. Hubo encuentros emocionantes, como remontadas y resultados igualados de 3-3. Cinco colegios terminaron invictos en sus respectivos grupos. En uno de los grupos, una igualdad triple a seis puntos dejó eliminado a un colegio a pesar de su victoria por 4-1.\n\nLa categoría femenina ofreció 55 goles repartidos en 14 encuentros. Un colegio aseguró su paso a eliminatorias al ganar 7-1. Otros dos lograron goleadas de 6-0, aunque sin conseguir clasificarse. Cinco centros ganaron todos sus partidos.\n\nLas eliminatorias comenzarán este miércoles 30 de diciembre. La categoría mixta jugará sus dieciseisavos de final entre las 10:00 y las 13:00 con 16 cruces. Por la tarde, la femenina disputará sus octavos a partir de las 10:00, con ocho encuentros programados hasta las 11:00. Las finales de ambas categorías se celebrarán el domingo 5 de enero: la femenina a las 10:00 y la mixta una hora después.",
+   "pueblo": "Pamplona",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/el-interescolar-cierra-la-fase-de-grupos-con-145-goles-y-pone-rumbo-a-las-eliminatorias/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/29/fotos-quinta-jornada-torneo-interescolar-osasuna.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/futbol/osasuna/2026/12/28/fotos-cuarta-jornada-torneo-interescolar-osasuna.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "6355b211dbf9",
    "pub": "2026-12-29T17:05Z",
    "titulo": "El Polo IRIS multiplica por cinco las empresas que se benefician de sus servicios",
@@ -2513,72 +2574,7 @@
      "u": "https://navarracapital.es/la-navarra-reduce-celebra-20-anos-mudandose-a-una-nave-casi-tres-veces-mayor-en-beriain/"
     }
    ]
-  },
-  {
-   "id": "09af5842993f",
-   "pub": "2026-12-15T19:05Z",
-   "titulo": "Navascués acoge un encuentro sobre emprendimiento y retorno rural",
-   "texto": "El municipio de Navascués reunió el martes a una decena de emprendedores que han apostado por desarrollar sus proyectos en pueblos navarros. La jornada, organizada por el Departamento de Cohesión Territorial con apoyo de Nasuvinsa-Lursarea, formó parte de la iniciativa 'Martes de Re_Población – Bir_populazio Astearteak' y se centró en reflexionar sobre el significado de regresar al territorio rural y elegirlo como lugar para construir una actividad profesional o empresarial.\n\nLa jornada contó con la presencia de Jesús María Rodríguez, director general de Administración Local y Despoblación; Cruz Moriones, alcalde de Navascués; y Gustavo Goiena, presidente de la Junta del Valle de Salazar. Rodríguez subrayó que los pueblos navarros albergan espacios con potencial para crear empresas e innovar, y que los testimonios compartidos evidenciaban una realidad cada vez más diversa de personas que regresan, permanecen o eligen el medio rural para comenzar una nueva etapa.\n\nLa primera mesa de debate reunió a cuatro participantes con trayectorias distintas: una artista y técnica de comunicación, una doctora en Comunicación Audiovisual que desarrolla proyectos en la Ribera, una educadora y terapeuta familiar y un guarda forestal en el valle de Roncal. Después, la jornada dio cabida a otras experiencias más breves de emprendimiento: un proyecto de turismo cultural vinculado al patrimonio, una iniciativa artesanal en la zona norte, y una propuesta de turismo experiencial en Tierra Estella.\n\nEl programa incluyó además actividades participativas, una dinámica visual de conclusiones y un espacio abierto con música, chocolate, aperitivos y talleres. Se habilitó un árbol de los deseos donde los asistentes dejaron propuestas para el futuro de los pueblos navarros.",
-   "pueblo": "Navascués",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/cuando-volver-al-pueblo-es-una-oportunidad-para-emprender/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/sanguesa-merindad/2026/12/15/retorno-medio-rural-espacio-lleno-oportunidades-debate-navascues-845977-26.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "9861dbde6f1e",
-   "pub": "2026-12-15T14:55Z",
-   "titulo": "Comptos critica la gestión del túnel de Belate por generar inseguridad jurídica",
-   "texto": "La Cámara de Comptos ha denunciado en su informe sobre las cuentas de Navarra de 2025 que las obras de ampliación del túnel de Belate se han llevado a cabo de forma \"incoherente\", generando consecuencias tanto legales como económicas para la Hacienda Foral.\n\nLa institución de control ha señalado que el proyecto no cumplió con el rigor esperado para una obra de esta envergadura. Según Comptos, surgieron desavenencias entre los organismos y entidades implicadas que no se resolvieron adecuadamente, afectando tanto al avance de los trabajos como a su tramitación administrativa. Además, la gestión provocó lo que la Cámara denomina \"inseguridad jurídica\".\n\nEl informe destaca una contradicción en las decisiones del Ejecutivo navarro: en noviembre de 2025, la Intervención General formuló un reparo suspensivo, pero el Gobierno ordenó continuar las obras con un proyecto modificado. No obstante, diez meses después el Ejecutivo cambió de criterio, paralizó la obra, rescindió el contrato con la UTE Acciona-Osés y convocó una nueva licitación. Comptos considera que esta secuencia de decisiones fue contradictoria: si el Gobierno pretendía seguir adelante, debería haber levantado el reparo suspensivo.\n\nLa recepción de la obra se efectuó el 12 de noviembre de este año con un 56 % de ejecución. A pesar de que Navarra cierra el ejercicio con un ahorro superior a 700 millones de euros y una reducción de la deuda del 4 %, Comptos advierte de los efectos relevantes que este proyecto ha tenido para las arcas forales.",
-   "pueblo": "Belate",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-comptos-senala-gestion-incoherente-obras-tunel-belate-generado-inseguridad-juridica-20261215152819.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/comptos-advierte-de-las-importantes-consecuencias-economicas-de-la-gestion-incoherente-de-belate/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/15/camara-comptos-concluye-gestion-incoherente-obras-belate-importantes-consecuencias-juridicas-economicas-845917-15.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/15/comptos-califica-de-incoherente-la-gestion-de-las-obras-de-belate-radio-pamplona/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "a489e9bb00d2",
-   "pub": "2026-12-15T14:55Z",
-   "titulo": "Inauguran el nuevo Centro Ambiental de la Comarca de Pamplona",
-   "texto": "La Comarca de Pamplona ha puesto en marcha este martes las instalaciones del Centro Ambiental ubicado en el valle de Elorz, dentro de la Ciudad del Transporte. A partir de 2027, y de manera gradual, aquí se procesarán los residuos municipales que hasta ahora gestiona el centro de Góngora, en funcionamiento desde 1992. La inversión ha alcanzado 94 millones de euros sin IVA, de los que 55 millones provienen de subvenciones europeas y del Gobierno de Navarra.\n\nDesde octubre se realizan ensayos de los equipos e instalaciones. El centro cuenta con naves de recepción y tratamiento mecánico, dieciocho túneles de digestión anaerobia y otras áreas de compostaje. La zona de Pamplona genera unos 150.000 toneladas anuales de residuos: materia orgánica, envases, papel, vidrio, ropa y voluminosos. Con estos nuevos procesos, se prevé recuperar el 70 % de los residuos cuando el centro funcione a máxima capacidad, frente a ningún aprovechamiento de la fracción resto en el modelo anterior.\n\nUna de las principales novedades es el tratamiento de la materia orgánica en instalaciones propias. Los residuos del contenedor marrón se transformarán en compost destinado a agricultura, horticultura y jardinería. También se procesará la fracción resto, residuo heterogéneo que antes se destinaba directamente al vertedero: de ella se recuperará entre un 40 y un 50 %. El proyecto estima que extraerá compost del 90 % de materia orgánica presente en esa fracción.\n\nLa digestión de residuos orgánicos generará biogás que se convertirá en biometano renovable. Según las estimaciones, la planta producirá unos 39 gigavatios-hora al año de esta energía: una cantidad equivalente a suministrar electricidad a 12.000 hogares durante un año. Las obras comenzaron en septiembre de 2023 y finalizaron en junio de este año. El terreno ocupa 100.000 metros cuadrados en el límite sureste de la Ciudad del Transporte.",
-   "pueblo": "Pamplona",
-   "cat": "Medio ambiente",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/el-nuevo-centro-ambiental-de-la-comarca-de-pamplona-arrancara-en-2027/"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/15/la-nueva-planta-de-residuos-de-la-comarca-de-pamplona-empezara-a-funcionar-progresivamente-en-2027-radio-pamplona/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-29T17:05Z"
+ "t": "2026-12-29T19:05Z"
 }
