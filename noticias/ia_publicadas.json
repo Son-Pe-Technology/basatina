@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "6c4ac8e748b4",
+   "pub": "2026-12-29T13:26Z",
+   "titulo": "El Archivo Contemporáneo de Navarra amplía sus colecciones con donaciones históricas",
+   "texto": "El Archivo Contemporáneo de Navarra ha enriquecido su patrimonio documental durante 2026 con nuevas incorporaciones que abarcan desde material sobre el Camino de Santiago hasta documentación sindical y cultural. La institución ha recibido miles de documentos que amplían su cobertura del siglo XX y la actualidad navarra.\n\nEntre las aportaciones más relevantes destaca el legado de investigación sobre la ruta jacobea, que incluye más de mil planos, fotografías aéreas desde los años cincuenta, mapas y encuestas sobre los municipios que atraviesa el camino. También han llegado materiales relacionados con la Comparsa de Pamplona procedentes de su dirección histórica, así como cuatrocientas placas de cristal que se utilizaron para proyectar anuncios en cines navarros entre los años treinta y ochenta.\n\nOtras donaciones comprenden revistas políticas, diapositivas sobre montañismo cedidas por la Filmoteca de Navarra, investigaciones sobre emigración, documentación sobre inmatriculaciones eclesiásticas, manuscritos de poesía, trabajos académicos diversos y archivos de organizaciones sociales y sindicales. El Archivo ha continuado catalogando y organizando fondos de personas e instituciones relevantes de Navarra.\n\nLa plataforma digital de acceso público recoge actualmente fichas de aproximadamente setenta colecciones contemporáneas. En el portal Archivo Abierto de Navarra, la sección dedicada a pegatinas, carteles y folletos ha alcanzado una cifra superior a cinco mil registros, mientras que el total de items catalogados en la plataforma se aproxima a nueve mil, representando más del veinticinco por ciento del contenido disponible del Archivo Contemporáneo.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/los-gigantes-de-pamplona-el-camino-de-santiago-y-la-lucha-sindical-amplian-la-memoria-del-archivo-contemporaneo-de-navarra/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/29/archivo-contemporaneo-navarra-avanza-preservacion-difusion-patrimonio-documental-contemporaneo-847532-104.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "tiempo-2026-12-29",
    "pub": "2026-12-29T13:20Z",
    "titulo": "El tiempo esta tarde y noche: despejado y sin lluvia en toda Navarra",
@@ -21,7 +40,12 @@
     "t": "2026-12-29T13:20Z",
     "q": "Sonia"
    },
-   "clave": "tiempo-2026-12-29-tarde"
+   "clave": "tiempo-2026-12-29-tarde",
+   "eu": {
+    "titulo": "Arratsaldean eta gauean, zerua garbi eta euririk gabe Nafarroa osoan",
+    "texto": "Arratsaldean zerua nagusiki garbi egongo da Nafarroako hegoaldeko eta erdialdeko eskualdeetan. Gehienezko tenperaturak 14 gradukoak izango dira Erriberan eta Erribera Garaian, 12 gradukoak Baztanen, Bidasoan eta Erdialdean, eta 11 gradukoak Iruñean, Pirinioaurrean eta Lizarraldean. Iparraldean, Pirinioetan, Sakanan eta Aralarren 10 gradu izango dira, eta Ultzaman, Esteribarren eta Auritzen 8 graduan geratuko da tenperatura. Ez da euririk espero inon. Pirinioaurrean eta Erriberan haize-boladak izango dira, 54 eta 52 kilometro orduko arte, hurrenez hurren.\n\nGauean, hodeiak sartuko dira Nafarroa ia osoan, Erriberan izan ezik, han behelainoa aurreikusten baita. Tenperaturak orokorrean jaitsiko dira. Auritz izango da gaur gauean lekurik hotzena, 0 graduko minimoarekin. Ez da prezipitaziorik espero.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "bcd98e5fc0"
+   }
   },
   {
    "id": "99ed24f486a7",
@@ -2553,25 +2577,7 @@
      "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/plataforma-0-3-acusa-gimeno-intentar-manipular-opinion-publica-desprestigiar-labor-845693-15.html"
     }
    ]
-  },
-  {
-   "id": "2931501a4de6",
-   "pub": "2026-12-15T13:15Z",
-   "titulo": "Osasuna cae 5-0 ante el Real Madrid en el Santiago Bernabéu",
-   "texto": "Osasuna perdió este domingo por 5-0 contra el Real Madrid en el Santiago Bernabéu en un partido donde los navarros resistieron hasta el descanso con solo un gol de desventaja, pero se derrumbaron en la segunda mitad.\n\nEl encuentro se decidió en torno al minuto 20, cuando el árbitro señaló penalti por una falta sobre Mbappé que el VAR confirmó. El delantero francés transformó la pena máxima para el 1-0, aunque el portero Sergio Herrera llegó a tocar el balón. Osasuna buscó responder al contragolpe, pero no encontró fortuna.\n\nEl Real Madrid aceleró después del descanso. Bernardo Silva marcó el 2-0 en el minuto 51 y los blancos no aflojaron la presión. Güler amplió la ventaja en el 68, seguido de Vinícius en el 76. En los minutos finales, Espí cerró la goleada con el 5-0, en una jugada que el árbitro anuló inicialmente por fuera de juego pero que el VAR validó tras la revisión.\n\nOsasuna tuvo opciones limitadas para atacar. Aimar estuvo cerca de marcar en el 61 después de una asistencia de Raúl Moro, pero su disparo se fue fuera. El entrenador Jagoba Arrasate realizó cambios en el descanso, dando entrada a Arguibide por Rosier, que ya estaba amonestado. Tras el primer tiempo, el capitán rojillo mostró su frustración ante lo que considera un trato desigual en las decisiones arbitrales.",
-   "pueblo": "Pamplona",
-   "cat": "Deportes",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/13/osasuna-sale-goleado-del-bernabeu-radio-pamplona/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cae-goleado-en-el-bernabeu-ante-el-real-madrid-5-0/"
-    }
-   ]
   }
  ],
- "t": "2026-12-29T13:05Z"
+ "t": "2026-12-29T13:26Z"
 }
