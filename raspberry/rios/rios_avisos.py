@@ -3,8 +3,8 @@
 
 Corre en el mini PC HP cada 10 minutos (rios-avisos.timer). En cada pasada:
  1. Lee en el SAIH Ebro los valores actuales de todas las estaciones de aforo que enseña la app (Arga, Irati, Ega,
-    Aragón y Ebro, con sus afluentes) y, de la rama «rios-norte» del repositorio, las del Bidasoa, Baztan y Urumea
-    (red del Gobierno de Navarra).
+    Aragón y Ebro, con sus afluentes) y, en la web del Gobierno de Navarra, las del Bidasoa, Baztan y Urumea (con rios_norte.py,
+    en esta misma carpeta; las deja también en «rutas_casa»/radar/norte.json). Si no contesta, mira la rama «rios-norte».
  2. Compara el nivel del agua con los UMBRALES OFICIALES de la Confederación (aviso amarillo, naranja y rojo). En los
     ríos del norte se usa el estado oficial de cada estación (prealerta / alerta).
  3. Mira cuánto ha subido en la última hora («sube rápido»).
@@ -43,6 +43,7 @@ SAIH = "https://www.saihebro.com"
 NORTE = "https://raw.githubusercontent.com/Son-Pe-Technology/basatina/rios-norte/norte.json"
 DATOS = "/datos/radar"
 PUBLICO = os.path.join(DATOS, "publico", "rios_avisos.json")
+NORTE_PUB = os.path.join(DATOS, "publico", "norte.json")   # Bidasoa, Baztan y Urumea, leídos desde casa (29 dic. 2026)
 REGISTRO = os.path.join(DATOS, "registro.log")
 CASA = os.path.expanduser("~/rios")
 ESTADO = os.path.join(CASA, "rios_estado.json")
@@ -369,10 +370,36 @@ def lecturas_saih(E, ahora):
     return out
 
 
-def lecturas_norte(ahora):
-    """Las estaciones del Bidasoa, Baztan y Urumea (rama rios-norte, la publica GitHub Actions cada 10 minutos)."""
+def norte_casa():
+    """Lee desde casa la web del Gobierno de Navarra y publica norte.json para la app y la web. None si no se puede."""
     try:
-        J = json.loads(pide(NORTE + "?t=%d" % (ahora // 60000)).decode("utf-8"))
+        import contextlib, io
+        import rios_norte as rn                                        # tools/rios_norte.py, copiado a esta carpeta
+        if not hasattr(rn, "_get"):
+            rn._get = rn.get
+            rn.get = lambda u, t=60: rn._get(u, min(t, 30))            # sin esperas largas: la pasada tiene 5 minutos
+        with contextlib.redirect_stdout(io.StringIO()):
+            J = rn.lee()
+        if not J:
+            apunta("ríos del norte: la web del Gobierno de Navarra no contesta"); return None
+    except Exception as e:
+        apunta("ríos del norte: no se pudo leer desde casa (%s)" % e); return None
+    try:
+        os.makedirs(os.path.dirname(NORTE_PUB), exist_ok=True)
+        with open(NORTE_PUB + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(J, f, ensure_ascii=False, separators=(",", ":"))
+        os.replace(NORTE_PUB + ".tmp", NORTE_PUB)
+    except Exception as e:
+        apunta("ríos del norte: no se pudo guardar norte.json (%s)" % e)
+    return J
+
+
+def lecturas_norte(ahora):
+    """Las estaciones del Bidasoa, Baztan y Urumea: leídas desde casa y, si no se puede, de la rama rios-norte."""
+    J = norte_casa()
+    try:
+        if J is None:
+            J = json.loads(pide(NORTE + "?t=%d" % (ahora // 60000)).decode("utf-8"))
     except Exception as e:
         apunta("ríos del norte: no se pudo leer norte.json (%s)" % e); return []
     if ahora - J.get("t", 0) > NORTE_VIEJO_MIN * 60e3:
@@ -383,7 +410,7 @@ def lecturas_norte(ahora):
         if re.search(r"fuera de servicio|aver", st, re.I):
             continue
         lv = 3 if re.search(r"alerta", st, re.I) and not re.search(r"pre", st, re.I) else \
-            1 if re.search(r"prealerta|aviso|precauci", st, re.I) else 0
+            1 if re.search(r"prealerta|aviso|precauci", st, re.I) else 0 if st else None   # None: no se ha podido leer el estado
         out.append(dict(id="N-" + e["id"], rio="bidasoa", n=e.get("n") or e["id"], v_n=e.get("nv"), v_q=e.get("q"),
                         t=e.get("h") or 0, oficial=lv, estado=st))
     return out
@@ -424,7 +451,7 @@ def pasada():
         v_n, v_q = x["v_n"], x["v_q"]
         antes = s.get("lv", 0)
         if "oficial" in x:
-            lv = x["oficial"]
+            lv = antes if x["oficial"] is None else x["oficial"]       # sin estado, se queda como estaba (no dar por normal)
         elif x.get("umb") and es_num(v_n):
             lv = nivel_aviso(v_n, x["umb"], antes)
         else:

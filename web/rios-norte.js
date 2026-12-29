@@ -44,7 +44,7 @@ const ref=$('cauRef');if(ref)ref.addEventListener('click',()=>{if(vista.style.di
 
 /* ---------- datos ---------- */
 async function carga(fuerza){if(D&&!fuerza&&Date.now()-DT<5*60e3){pinta();return;}
-  try{const r=await fetch(URL_J+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();DT=Date.now();}
+  try{if(window.norteJSON)D=await norteJSON();else{const r=await fetch(URL_J+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();}DT=Date.now();}
   catch(e){if(!D){$('bidList').innerHTML='<div class="note">❌ No he podido leer los datos del Bidasoa. Prueba en un rato.</div>';return;}}
   pinta();previsión();}
 async function previsión(){const L=(D&&D.est||[]).filter(e=>!GF[e.id]);if(!L.length||typeof getJSON!=='function')return;

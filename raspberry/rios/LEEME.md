@@ -35,6 +35,15 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now rios-avisos.timer
 ```
 
+## El Bidasoa, leído desde casa (29 dic. 2026)
+La web del Gobierno de Navarra no contesta a los ordenadores de GitHub desde el 23 de diciembre de 2026, pero sí desde aquí.
+`rios_avisos.py` la lee ahora él mismo con `rios_norte.py` (el de `tools/`, copiado a su carpeta) y deja
+`<rutas_casa>/radar/norte.json` para la app y la web. Si falta ese archivo o la web no contesta, mira la rama `rios-norte`, como antes.
+```
+sudo -u basatina curl -fsSL -o /home/basatina/rios/rios_norte.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/tools/rios_norte.py
+sudo -u basatina curl -fsSL -o /home/basatina/rios/rios_avisos.py https://raw.githubusercontent.com/Son-Pe-Technology/basatina/main/raspberry/rios/rios_avisos.py
+```
+
 ## Probar
 Con la app 6.7 y el río marcado en Ajustes:
 ```

@@ -55,7 +55,13 @@ const dName=i=>{const d=new Date();d.setDate(d.getDate()+i);return i===0?'Hoy':i
 /* 9 dic. 2026 (Pedro): el Bidasoa no está en el SAIH Ebro (va al Cantábrico): sus estaciones salen de la red del
    Gobierno de Navarra, las mismas que en Caudal › Bidasoa (rios-norte.js, robot tools/rios_norte.py → rama rios-norte) */
 const NORTE_J='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/rios-norte/norte.json';
-async function norteEst(){try{const r=await fetch(NORTE_J+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)return [];const j=await r.json();return (j.est||[]).filter(e=>e.tipo!=='otro'&&e.pt);}catch(e){return [];}}
+// 29 dic. 2026: la web del Gobierno de Navarra no contesta a GitHub desde el 23 dic. El servidor de casa la lee cada 10 min y
+// deja «rutas_casa»/radar/norte.json. Se piden los dos y se usa el más nuevo.
+window.norteJSON=async function(){const t='?t='+Math.floor(Date.now()/60000);
+  const uno=async u=>{const c=new AbortController(),tm=setTimeout(()=>c.abort(),8000);try{const r=await fetch(u+t,{cache:'no-store',signal:c.signal});return r.ok?await r.json():null;}catch(e){return null;}finally{clearTimeout(tm);}};
+  const casa=async()=>{try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';return b.startsWith('https://')?await uno(b+'/radar/norte.json'):null;}catch(e){return null;}};
+  const L=(await Promise.all([casa(),uno(NORTE_J)])).filter(j=>j&&j.est).sort((a,b)=>(b.t||0)-(a.t||0));if(!L.length)throw new Error('sin datos del norte');return L[0];};
+async function norteEst(){try{const j=await norteJSON();return (j.est||[]).filter(e=>e.tipo!=='otro'&&e.pt);}catch(e){return [];}}
 async function prStations(r){if(PST[r])return PST[r];let L=[];
   if(r==='bidasoa'){const E=await norteEst();L=E.map(e=>({code:'N:'+e.id,name:e.n,pt:e.pt,nb:e,io:e.tipo==='afl'?'in':''}));PST[r]=L;return L;}
   if(r==='arga'){L=CAU_ARGA.concat(CAU_AFL).map(([c,n])=>{const e=CAU&&CAU[c];let pt=ARGA_PT[c];if(e&&e.x&&typeof utm2ll==='function'){try{pt=utm2ll(+e.x,+e.y);}catch(x){}}return {code:c,name:n,pt};});}
