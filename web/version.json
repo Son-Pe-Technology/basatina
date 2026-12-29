@@ -1,5 +1,5 @@
 {
- "version": 1265,
+ "version": 1266,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -320,7 +320,7 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "idiomas.js": "1485fdef5cd605d129ed0274f8f24d17abd274aa",
-  "index.html": "b3ef3a77fe14a423329fc2bca3ca487199213772",
+  "index.html": "0109739b85cc356df305e9e1e9b2f87dc1faef38",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
@@ -343,6 +343,7 @@
   "logo-fed-montana.webp": "9b38ce1e08d394fe3c232de15a9140571604646a",
   "logo.jpg": "442927f2c4c5495089c0bd56e454ddc6a4223411",
   "logo.png": "5a4acff3ebac8e7b2e2be74d99bf5a3652086fe3",
+  "luz.js": "a3a75941b36f77e5e8f3f15791b68ac1542baa2c",
   "manifest.webmanifest": "e557b94eae344696ce6388a6b8a6067694937b0a",
   "mapa-elevado.js": "9e3bae6222c198cdabbcd93a099f0634b4ade856",
   "mapa-estilo.js": "1fd27915209dcd2fb4d39399e0e1c3f2e7a4dfa5",
@@ -373,7 +374,7 @@
   "novedades.js": "793e93c24812c0d2c10f939909ffe57e5f74ec73",
   "ocio-ui.js": "c5c7e3bdf568be51afa367953ad999a94c6af381",
   "ocio.js": "f3d55c179382e6bda3031a89d11e3fb6d8b12b9e",
-  "oficial.js": "1ebbcad2df4b60d5121882b5a07988a17ea20daf",
+  "oficial.js": "78856bd5f35c31a8965d056e805413a2d7348b4d",
   "om-casa.js": "476b59d2f1911023af0ecbbca2df87293ec14e60",
   "ordenar-pantallas.js": "710df35971523dba6a67f4b274b31a9417fa1372",
   "padel-ui.js": "01d5e4f8fe38311537d1ca87866800a44211b38d",
