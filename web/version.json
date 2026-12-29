@@ -1,5 +1,5 @@
 {
- "version": 1272,
+ "version": 1273,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -20,7 +20,7 @@
   "avisos-iphone.js": "155ecc35416ca5f7176286ecd3e1c9db36dd8b33",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
   "batidas.js": "219b7db4c97ef28a16964848f4dc8e724c7f1485",
-  "bici.js": "f4a5187c98d4affdfa5e07a558a14d7a4ea1cc60",
+  "bici.js": "70a44542b1d5edf72a55ffe20ffd1c4e73997758",
   "bienvenida.js": "5cd14996cfc75fb5aaca6d6a2653cf1c4c4c0052",
   "bna-lato-400.woff2": "fcd4136085f2a03481d9958cc6793a5ed98e714c",
   "bna-lato-700.woff2": "2ac78601179c3a63ba3f3f3081556b12ddcaf655",
