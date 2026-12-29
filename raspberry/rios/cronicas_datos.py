@@ -26,6 +26,7 @@ Uso:
   python3 cronicas_datos.py --siembra    intenta rellenar las últimas horas/días de cada río con la gráfica del SAIH
   python3 cronicas_datos.py --rehacer-lluvia   recalcula la lluvia de cada día pasado con las imágenes del radar guardadas
   python3 cronicas_datos.py --balance     enseña cómo saldría ahora el balance del agua (sin guardar nada)
+  python3 cronicas_datos.py --embalses    lee ahora los embalses, los publica (embalses.json, para la web) y los enseña
   python3 cronicas_datos.py --ver        enseña lo que saldría ahora (sin guardar nada en las crónicas)
 
 Va en la misma carpeta que rios_avisos.py (/home/basatina/rios) porque usa sus piezas para leer el SAIH.
@@ -165,10 +166,10 @@ def embalses_lista(E, ahora):
     return out
 
 
-def lee_embalse(code):
-    """(volumen hm³, % de llenado) de un embalse, de la tabla de valores actuales del SAIH."""
+def lee_embalse_todo(code):
+    """Lo que da el SAIH de un embalse: {vol hm³, pct %, qin y qout m³/s, t (hora del dato, ms)}. Lo que no dé, no sale."""
     h = ra.saih("/api/ficha/procesarTablaValoresActuales?estacion=" + code).get("VALORES_ACTUALES") or ""
-    vol = pct = None
+    d = {}
     for fila in re.split(r"<tr>", h, flags=re.I)[1:]:
         g = lambda rx: (re.search(rx, fila).group(1).strip() if re.search(rx, fila) else "")
         desc = g(r"aria-label='Señal ([^']*)'").upper()
@@ -181,33 +182,102 @@ def lee_embalse(code):
         except ValueError:
             continue
         uni = m.group(2).lower()
-        if vol is None and "VOLUMEN" in desc and "hm" in uni:
-            vol = v
-        elif pct is None and ("PORCENT" in desc or uni.startswith("%")):
-            pct = v
-    return vol, pct
+        caudal = "m3/s" in uni or "m³/s" in uni
+        k = "vol" if "VOLUMEN" in desc and "hm" in uni else \
+            "pct" if "PORCENT" in desc or uni.startswith("%") else \
+            "qin" if caudal and re.search("ENTRADA|APORTA", desc) else \
+            "qout" if caudal and re.search("SALIDA|DESAG|DESEMB|TURBIN|ALIVI", desc) else None
+        if not k or k in d:
+            continue
+        d[k] = v
+        fm = re.search(r"(\d\d)/(\d\d)/(\d{4}) (\d\d):(\d\d)", g(r"aria-label='Fecha ([^']*)'"))
+        if k == "vol" and fm:
+            dd, mo, y, hh, mi = map(int, fm.groups())
+            d["t"] = int(datetime.datetime(y, mo, dd, hh, mi, tzinfo=ra.MAD).timestamp() * 1000)
+    return d
+
+
+def lee_embalse(code):
+    """(volumen hm³, % de llenado) de un embalse, de la tabla de valores actuales del SAIH."""
+    d = lee_embalse_todo(code)
+    return d.get("vol"), d.get("pct")
+
+
+def lee_embalses(E, ahora):
+    """{código: {n, vol, pct, qin, qout, t}} de todos los embalses de la lista que den volumen."""
+    out = {}
+    for x in embalses_lista(E, ahora):
+        try:
+            d = lee_embalse_todo(x["c"])
+        except Exception:
+            continue
+        if d.get("vol") is not None:
+            out[x["c"]] = dict(d, n=x["n"])
+    return out
 
 
 def apunta_embalses(E, ahora):
-    if ahora - E.get("emb_t", 0) < EMB_CADA_MIN * 60e3:
+    if ahora - E.get("emb_t", 0) < EMB_CADA_MIN * 60e3 and E.get("emb_det"):
         return
     E["emb_t"] = ahora
     try:
-        L = embalses_lista(E, ahora)
+        D = lee_embalses(E, ahora)
     except Exception as e:
         apunta("no se pudo leer la lista de embalses: %s" % e); return
-    e = {}
-    for x in L:
-        try:
-            vol, pct = lee_embalse(x["c"])
-        except Exception:
-            continue
-        if vol is not None:
-            e[x["c"]] = [x["n"], vol, pct]
-    if e:
-        anade_linea(H_EMB, {"t": ahora, "e": e})
-    else:
-        apunta("embalses: el SAIH no ha dado ningún volumen")
+    if not D:
+        apunta("embalses: el SAIH no ha dado ningún volumen"); return
+    anade_linea(H_EMB, {"t": ahora, "e": {c: [d["n"], d["vol"], d.get("pct")] for c, d in D.items()}})
+    E["emb_det"] = D
+    publica_embalses(D, ahora)
+
+
+# 29 dic. 2026 (Pedro): los embalses para la web y el iPhone, y cómo han ido cambiando (web/embalses-plus.js)
+EMB_PUB = os.path.join(DATOS, "publico", "embalses.json")
+EMB_GRAFICA_D = 60       # días de historia que se publican…
+EMB_GRAFICA_H = 6        # …con un punto cada 6 horas
+# si el embalse no da lo que sale, la estación de aforo de justo debajo de la presa
+EMB_DEBAJO = [(re.compile("EUG[UI]", re.I), "A152"), (re.compile("YESA", re.I), "A101"), (re.compile("ITOIZ", re.I), "A277")]
+
+
+def publica_embalses(D, ahora):
+    H = lee_lineas(H_EMB, ahora - EMB_GRAFICA_D * 86400e3)
+    est = (lee_json(RIOS_PUB) or {}).get("est") or {}
+    out = {}
+    for c, d in D.items():
+        s, tramo = [], None
+        for x in H:
+            v = (x.get("e") or {}).get(c)
+            if not v or not ra.es_num(v[1]):
+                continue
+            tr = x["t"] // (EMB_GRAFICA_H * 3600000)
+            p = [x["t"], v[1]]
+            if tr != tramo:
+                s.append(p); tramo = tr
+        if H and s and (H[-1].get("e") or {}).get(c) and s[-1][0] != H[-1]["t"]:
+            s.append([H[-1]["t"], H[-1]["e"][c][1]])
+        o = dict(d, s=s)
+        if o.get("qout") is None:
+            for rx, a in EMB_DEBAJO:
+                e = est.get(a) or {}
+                if rx.search(d["n"]) and ra.es_num(e.get("q")) and ahora - (e.get("t") or 0) < 3 * 3600e3:
+                    o["qdeb"] = e["q"]
+        out[c] = o
+    guarda_json(EMB_PUB, {"gen": ahora // 1000, "emb": out, "fuente": "SAIH Ebro (Confederación Hidrográfica del Ebro)"})
+
+
+def ver_embalses():
+    """Lee ahora los embalses, los publica y los enseña (sin tocar el historial)."""
+    ahora = int(time.time() * 1000)
+    D = lee_embalses(lee_json(ESTADO, {}), ahora)
+    if not D:
+        print("El SAIH no contesta ahora. Prueba en un rato."); return
+    publica_embalses(D, ahora)
+    P = lee_json(EMB_PUB)["emb"]
+    f = lambda v, u: ("%.1f %s" % (v, u)).replace(".", ",") if v is not None else "-"
+    for d in sorted(P.values(), key=lambda x: -x["vol"]):
+        print("  %-10s %-11s %-8s entra %-11s sale %-11s %d puntos de historia" % (d["n"][:10], f(d["vol"], "hm³"), f(d.get("pct"), "%"),
+              f(d.get("qin"), "m³/s"), f(d.get("qout", d.get("qdeb")), "m³/s"), len(d["s"])))
+    print("Publicado en %s" % EMB_PUB)
 
 
 def apunta_lluvia(ahora):
@@ -795,6 +865,8 @@ if __name__ == "__main__":
         X = balance(lee_json(ESTADO, {}), int(time.time() * 1000), ya=True) or {}
         X.pop("_balance", None)
         print(json.dumps(X, ensure_ascii=False, indent=1) if X else "Aún no hay datos para el balance.")
+    elif "--embalses" in sys.argv:
+        ver_embalses()
     elif "--ver" in sys.argv:
         pasada(guardar=False)
     else:
