@@ -97,7 +97,10 @@ def ficha(i):
                 q=(ms(q.group(1)), num(q.group(2))) if q else None, n=(ms(n.group(1)), num(n.group(2))) if n else None)
 
 
-def main():
+def lee():
+    """Lee todas las estaciones. Devuelve el contenido de norte.json, o None si no contesta ninguna.
+    Lo usan GitHub (main) y el servidor de casa (raspberry/rios/rios_avisos.py, 29 dic. 2026: la web del Gobierno
+    de Navarra dejó de contestar a los ordenadores de GitHub el 23 de diciembre)."""
     try:
         S = series()
     except Exception as e:
@@ -127,6 +130,14 @@ def main():
         print(e["id"], d.get("q"), d.get("nv"), d.get("estado"), len(d.get("s", [])), "puntos")
         out.append(d)
     if not any(x.get("q") is not None for x in out):
+        return None
+    return dict(t=ahora, fuente="Gobierno de Navarra · El agua en Navarra / Datos abiertos (CC BY 4.0)", est=out)
+
+
+def main():
+    J = lee()
+    if J is None:
+        ahora = int(datetime.datetime.now(datetime.timezone.utc).timestamp() * 1000)
         # La web del Gobierno de Navarra a veces no responde un rato. La app sigue con lo último publicado.
         # Solo se marca como fallo (y llega correo) UNA vez: en la pasada en que lo publicado cumple 6 h.
         try:
@@ -137,7 +148,6 @@ def main():
         if 6 * 3600e3 <= edad < 6 * 3600e3 + 10 * 60e3:
             raise SystemExit("Los ríos del norte llevan 6 horas sin datos nuevos")
         return
-    J = dict(t=ahora, fuente="Gobierno de Navarra · El agua en Navarra / Datos abiertos (CC BY 4.0)", est=out)
     os.makedirs("pub", exist_ok=True)
     nuevo = json.dumps(J, ensure_ascii=False, separators=(",", ":"))
     viejo = ""
