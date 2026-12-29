@@ -143,6 +143,13 @@ IDENA = {  # capa de IDENA -> (clave en la app, tolerancia de simplificación)
 NOMBRE = ["NOMBRE", "NOM_RUTA", "RUTA", "DENOMINACI", "ETAPA", "TRAMO", "DESCRIPCIO", "TIPO", "SERVICIO", "DENOMINA"]
 FUERA = {"FEATURE", "BEGINLIFE", "GEOM_LONG", "GEOM_AREA", "GEOM_PERI", "OBJECTID", "FID", "ID", "X25830", "Y25830", "SHAPE_LENG", "SHAPE_AREA"}
 
+# Webs que nos han pedido que no usemos nada suyo, aunque sus rutas vengan en IDENA. NO QUITAR DE AQUÍ.
+# «Mis escapadas por Navarra»: lo pidió su autor por correo el 29 dic. 2026.
+VETADAS = ("misescapadaspornavarra",)
+
+def vetada(at):
+    return any(w in re.sub(r"[^a-z0-9]", "", str(v).lower()) for v in at.values() for w in VETADAS)
+
 def idena():
     """Capas oficiales de bici de IDENA (Gobierno de Navarra, CC BY 4.0), en shapefile UTM 30N."""
     import io, zipfile, sys, collections, shapefile
@@ -156,10 +163,11 @@ def idena():
         z = zipfile.ZipFile(io.BytesIO(b)); names = z.namelist(); base = [n[:-4] for n in names if n.lower().endswith(".shp")][0]
         g = lambda ext: io.BytesIO(z.read([n for n in names if n.lower() == (base + ext).lower()][0]))
         sf = shapefile.Reader(shp=g(".shp"), dbf=g(".dbf"), encoding="cp1252"); campos = [f[0] for f in sf.fields[1:]]
-        n0 = len(out[clave]); ej = None
+        n0 = len(out[clave]); ej = None; fuera = 0
         for sr in sf.iterShapeRecords():
             at = {k: (v.strip() if isinstance(v, str) else v) for k, v in zip(campos, sr.record)}
             at = {k: v for k, v in at.items() if k not in FUERA and v not in ("", None, "-") and not (isinstance(v, (int, float)) and v == 0)}
+            if vetada(at): fuera += 1; continue
             ej = ej or at
             a = ficha_idena(clave, at)
             if a is None: continue
@@ -174,6 +182,7 @@ def idena():
                 if len(pts) >= 2: rings.append(pts)
             if rings: out[clave].append({"a": a, "r": rings})
         INFO.append("IDENA %s -> %s: %d elementos · campos %s · ejemplo %s" % (capa, clave, len(out[clave]) - n0, campos, json.dumps(ej, ensure_ascii=False, default=str)[:400]))
+        if fuera: INFO.append("IDENA %s: %d descartadas a petición de su autor" % (capa, fuera))
     return dict(out)
 
 def txt_cod(v):
