@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '23 3,6,9,15,19 * * *'
   push:
-    branches: [main, tiempo-valioso]
+    branches: [main]
     paths: ['tools/estaciones_mar.py', '.github/workflows/estaciones.yml']
   workflow_dispatch:
 permissions:
