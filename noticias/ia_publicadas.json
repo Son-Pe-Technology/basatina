@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "c0505b5bba8d",
+   "pub": "2026-12-29T11:05Z",
+   "titulo": "Navarra invierte 108.823 euros para mejorar alertas de inundaciones en Elizondo",
+   "texto": "El Gobierno de Navarra destinará 108.823 euros a reforzar las medidas de protección contra crecidas del río Baztan en la zona de Elizondo. Para ello, demolerá un azud situado en Erratzu y construirá una nueva infraestructura de control que permitirá medir con mayor precisión el caudal del río y activar las alarmas con tiempo.\n\nLa estructura actual se dañó durante anteriores avenidas, lo que ha causado que las mediciones registren valores inferiores a los reales. Este fallo afecta directamente al Plan Municipal de Actuación frente a Riesgos de Inundaciones de Elizondo, que depende de estos datos para funcionar correctamente. La nueva instalación tendrá una altura de 40 centímetros y contará con un rebaje específico en el punto de medición. También se colocarán instrumentos en la orilla izquierda para registrar la velocidad y el nivel del agua.\n\nUna de las mejoras principales es que el nuevo diseño permitirá que los peces y otros organismos acuáticos transiten libremente por el río, algo que el azud anterior impedía. Los trabajos incluirán además la limpieza de sedimentos acumulados y el rebaje del lecho del cauce. Las obras, ya en proceso de licitación, deberán completarse entre el 1 de julio y el 15 de noviembre para evitar interferencias con la época de reproducción de especies protegidas como el desmán y el salmón.\n\nEsta intervención se enmarca en la segunda fase de un plan regional más amplio contra inundaciones que moviliza 17,5 millones de euros en total. El proyecto está impulsado por la Oficina de Cambio Climático de Navarra y se alinea con la estrategia ENERKLINA 2050. El Fondo Europeo de Desarrollo Regional cofinanciará el 40% de los gastos a través del Programa FEDER Navarra 2021-2027. Durante 2027 también está previsto eliminar otro obstáculo en el río Bidasoa, en Sunbilla, con financiación comunitaria.",
+   "pueblo": "Elizondo, Erratzu",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/29/medio-ambiente-intervendra-rio-baztan-erratzu-mejorar-alerta-frente-inundaciones-elizondo-847507-25.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/navarra-invertira-108823-euros-en-el-rio-baztan-para-mejorar-la-alerta-ante-inundaciones-en-elizondo/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "66c21955bcd1",
+   "pub": "2026-12-29T11:05Z",
+   "titulo": "El Hospital Reina Sofía de Tudela renueva su certificado de calidad en seguridad",
+   "texto": "El Hospital Reina Sofía de Tudela ha conseguido por sexta vez consecutiva la renovación de su certificación AENOR en materia de seguridad del paciente, conforme a la norma UNE 179003. La acreditación, obtenida inicialmente en diciembre de 2020, se somete a revisión anual y este año ha sido objeto de una comprobación exhaustiva que ha validado los servicios de urgencias, hospitalización y quirófanos.\n\nEn su evaluación, los auditores de AENOR han reconocido la ampliación de espacios quirúrgicos realizados en el centro y la adecuación de habitaciones con presión positiva. También han valorado positivamente el refuerzo del control biológico en los procesos de esterilización mediante autoclaves. Entre otros méritos, el hospital ha obtenido la Fase 4D IHAN y acreditación en análisis hematológicos, además de participar en la V Jornada Navarra de Seguridad del Paciente.\n\nEsta renovación se alinea con la estrategia del Servicio Navarro de Salud-Osasunbidea de crear espacios seguros para todos los que allí trabajan y reciben atención. El centro ha priorizado tanto la minimización de incidentes como la adopción de medidas que fortalezcan la asistencia en cada fase del proceso médico: desde el diagnóstico hasta el seguimiento posterior. Esta orientación se extiende también a la prevención de riesgos laborales del personal.\n\nLos principales procesos del hospital están acreditados, incluyendo su laboratorio y servicio de radiología. Las empresas externas que colaboran —limpieza, mantenimiento, lavandería, cocina y seguridad— cuentan también con auditorías independientes, lo que amplía la garantía de calidad a todas las operaciones del centro.",
+   "pueblo": "Tudela",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/29/hospital-reina-sofia-tudela-renueva-certificacion-calidad-sistema-gestion-seguridad-paciente-847508-22.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/el-hospital-reina-sofia-de-tudela-renueva-la-certificacion-de-calidad-en-el-sistema-de-gestion-de-seguridad-del-paciente/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "85bb0dc40587",
    "pub": "2026-12-29T09:05Z",
    "titulo": "Alerta por estafas a mayores en domicilios con falsos comerciales",
@@ -2506,40 +2544,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "78c16036296b",
-   "pub": "2026-12-13T05:00Z",
-   "titulo": "Fangoria cierra 2026 con concierto electropop en Navarra Arena",
-   "texto": "El dúo Alaska y Nacho Canut actuó el sábado en Pamplona para despedir el año con una propuesta que combinó electrónica, pop y grandes éxitos. Miles de personas llenaron Navarra Arena en un evento que comenzó a las 19.30 con sesión de DJ y continuó con el concierto de Fangoria a las 21.30.\n\nEl escenario apostó por la sencillez visual pero brilló por sus efectos de iluminación y la presencia de bailarines que acompañaron toda la actuación. El repertorio mezcló canciones del nuevo trabajo discográfico con clásicos que el público recordaba. Entre los temas sonaron 'La verdad o la imaginación', 'Espectacular', 'Bailo', 'El fin del mundo', 'A quién le importa' y temas de su etapa con Alaska y Dinarama como 'Perlas ensangrentadas' o 'Héroes', en la versión que Parálisis Permanente grabó del clásico de David Bowie.\n\nAlaska aprovechó para agradecer a la promotora In & Out y realizó un homenaje a Jokin Zamarbide, recordando que fue una de las últimas presencias del grupo en Pamplona durante Sanfermines. Señaló que este concierto tenía especial significado por ser el último de 2026 para la banda. Durante el recital incluyeron también una versión techno sin voz de 'I promise myself', la canción que hizo famoso Nick Kamen en los años 90.\n\nFangoria cerró el año apostando por una propuesta que alternó su producción más reciente con composiciones que se han convertido en himnos para varias generaciones de seguidores.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-fangoria-convierte-el-navarra-arena-en-una-fiesta-electropop-en-su-ultimo-concierto-del-ano/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/12/arena-todos-fangoria-845666-104.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "95b610442b24",
-   "pub": "2026-12-12T22:09Z",
-   "titulo": "Un chorizo de Tafalla gana medalla de plata en los London Tasting Awards",
-   "texto": "Un chorizo sarta curado elaborado en Tafalla ha recibido la medalla de plata en los London Tasting Awards 2026, un certamen internacional de cata y valoración de productos alimentarios celebrado en Londres. El galardón reconoce la calidad del embutido y el proceso de elaboración de la empresa Hortanco, con sede en la localidad de la Ribera de Navarra.\n\nLa distinción supone un reconocimiento a nivel internacional para un producto tradicional navarro. Según la empresa, el premio valida el trabajo realizado en cada fase de la elaboración del chorizo sarta curado y da visibilidad a la tradición agroalimentaria de Navarra fuera de sus fronteras.\n\nDesde Hortanco han agradecido el apoyo de quienes han acompañado su trayectoria y han destacado en un comunicado su identidad basada en los valores de tradición y procedencia navarra.",
-   "pueblo": "Tafalla",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/negocios-al-dia/un-chorizo-de-navarra-conquista-londres-con-una-medalla-de-plata-en-los-london-tasting-awards-2026/"
-    }
-   ]
   }
  ],
- "t": "2026-12-29T09:05Z"
+ "t": "2026-12-29T11:05Z"
 }
