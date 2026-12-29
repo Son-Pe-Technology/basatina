@@ -1,0 +1,33 @@
+# 📏 Lo que midieron ayer las estaciones de Meteo Navarra y ☁️ mar de nubes (tools/estaciones_mar.py).
+# Publica estaciones.json en la rama «estaciones» (un solo commit que se sustituye). La app lo lee con web/tiempo-plus.js.
+name: Estaciones y mar de nubes
+on:
+  schedule:
+    - cron: '23 3,6,9,15,19 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/estaciones_mar.py', '.github/workflows/estaciones.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: estaciones
+jobs:
+  estaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Leer las estaciones y calcular el mar de nubes
+        run: python3 tools/estaciones_mar.py
+      - name: Publicar en la rama «estaciones»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b estaciones
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Estaciones y mar de nubes"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" estaciones

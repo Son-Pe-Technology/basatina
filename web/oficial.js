@@ -59,7 +59,7 @@
   // Para una pantalla nueva con datos de otros: una línea más (pestaña → texto).
   const DATOS={
     mtiempo:'mapa © IGN · tiempo: Open‑Meteo · ríos: SAIH Ebro',
-    tiempo:'Open‑Meteo (modelos de AEMET, ECMWF y otros) · avisos: Meteoalarm/AEMET · aire y polen: Copernicus CAMS',
+    tiempo:'Open‑Meteo (modelos de AEMET, ECMWF y otros) · avisos: Meteoalarm/AEMET · aire y polen: Copernicus CAMS · medidas de ayer: Meteo Navarra',
     radar:'RainViewer (uso personal y no comercial) y Euskalmet (radar de Kapildui) · fondos: © OpenStreetMap © CARTO, satélite PNOA cedido por © IGN, mapa © IGN',
     salud:'Open‑Meteo (CC BY 4.0) y Copernicus CAMS',
     hist:'Ayuntamiento de Pamplona, CHE (SAIH y notas de prensa), MITECO, Gobierno de Navarra, Plan de inundaciones de Huarte, Consorcio de Compensación de Seguros, Universidad de Zaragoza y prensa (Noticias de Navarra, Onda Vasca)',
