@@ -61,7 +61,7 @@ function pinta(){if(!vis)return;
   const a=O[0].filter(k=>E[k]),b=O[1].filter(k=>E[k]).concat(todas.filter(k=>!usa.has(k)));
   vis.innerHTML=`<div class="card"><b>🌊 ${NOM[R]} (de arriba abajo)</b>${a.map(k=>fila(k,E[k])).join('')||'<div class="note">Sin datos ahora.</div>'}</div>
    ${b.length?`<div class="card"><b>🏞️ Afluentes</b>${b.map(k=>fila(k,E[k],1)).join('')}</div>`:''}
-   <div class="note">Datos provisionales: SAIH Ebro (Confederación Hidrográfica del Ebro), leídos a las ${hora(D.gen*1000)}. Se miran cada 10 minutos.<br>📱 En la app de Android, además: la gráfica de cada estación, los embalses y la previsión.</div>`;}
+   <div class="note">Datos provisionales: SAIH Ebro (Confederación Hidrográfica del Ebro), leídos a las ${hora(D.gen*1000)}. Se miran cada 10 minutos.<br>📱 En la app de Android, además: la gráfica de cada estación y la previsión.</div>`;}
 async function carga(f){if(vis&&!D)vis.innerHTML='<div class="card note">Cargando los ríos…</div>';await lee(f);resumen();pinta();}
 
 if(WEB){

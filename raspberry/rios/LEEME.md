@@ -93,6 +93,13 @@ sudo systemctl enable --now cronicas-datos.timer
 ```
 `--siembra` intenta rellenar las últimas horas de cada río con la gráfica del SAIH, para no empezar de cero.
 
+## Embalses para la web (29 dic. 2026)
+Cada hora deja `<rutas_casa>/radar/embalses.json`: volumen, % de llenado, lo que entra y sale, y la historia (60 días, un punto cada 6 h).
+Lo pinta `web/embalses-plus.js` (en la web, todo; en la app, la gráfica y la ficha de cada uno).
+```
+sudo -u basatina python3 /home/basatina/rios/cronicas_datos.py --embalses
+```
+
 ## Mirar
 - Lo que saldría ahora, sin guardar nada: `sudo -u basatina python3 /home/basatina/rios/cronicas_datos.py --ver`
 - Registro: `/datos/radar/registro.log` (líneas «crónicas:»).
