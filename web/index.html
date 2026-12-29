@@ -417,6 +417,7 @@ body.bna table.ph{border-collapse:separate;border-spacing:0;border-radius:14px;o
 body.bna table.ph td{border-bottom:1px solid rgba(29,45,35,.06);padding:8px 8px}body.bna table.ph tr:nth-child(odd) td{background:rgba(29,45,35,.03)}
 body.bna .dayr{border-bottom:1px solid rgba(29,45,35,.07);padding:9px 0}
 body.bna ul.hs li{border-bottom:1px solid rgba(29,45,35,.07);padding:7px 0}
+body.bna ul.hs li.hit{color:#b3261e;font-weight:700}
 body.bna .card>b:first-child{font-size:16px;letter-spacing:-.01em}
 body.bna .hist{border-left:none;position:relative;overflow:hidden}body.bna .hist:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,#0a7aa8,#3D7031)}
 body.bna .note{line-height:1.5}
@@ -575,7 +576,7 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
   <div class="row"><button class="btn" id="zin">＋</button><button class="btn" id="zout">－</button><button class="btn" id="zfit">Pamplona</button><button class="btn" id="zall">Río entero</button><button class="btn" id="gridb"># Cuadrícula</button><button class="btn" id="satb">🗺️ Ver plano</button><span class="note">Arrastra para moverte · toca un punto para ver qué es</span></div>
   <div class="card"><b>Zonas afectadas</b> <span class="note" id="hcount"></span><ul class="hs" id="hlist"></ul><div class="note" style="margin-top:6px">* Estimado solo con el modelo (no hay datos de riadas reales). Los caudales son siempre los de Pamplona; en el valle el río lleva menos.</div></div>
   <div class="card note">
-    <b>Qué es esto:</b> el Arga entero, 147 km desde su nacimiento en Quinto Real hasta Funes, donde se junta con el Aragón. Trazado oficial del IGN (servicio de hidrografía) salvo de Eugui a San Jorge, que está marcado a mano por Pedro. <b>En la comarca de Pamplona la mancha de agua se calcula con las alturas reales del terreno</b> (MDT25 del IGN): para cada celda de 25 m se mira cuántos metros tendría que subir el río para llegar hasta ella sin pasar por terreno más alto, y el caudal se pasa a altura con la fórmula de Manning calibrada con las riadas de 2013 y 2021. En el valle se tiene en cuenta que el Arga lleva solo una parte del caudal de Pamplona (~40 %, como en 2013: 177 m³/s en Huarte frente a 492 en Burlada). Todo el río, del nacimiento a Funes, se calcula con el terreno real (MDT25 del IGN, 14 trozos de hoja). Fondo con la ortofoto oficial del PNOA (más detallada en la comarca de Pamplona) (© Instituto Geográfico Nacional, CC BY 4.0). El trazado del río lo ha marcado a mano Pedro sobre la foto (gracias 🙌) y la ubicación de los puntos es aproximada. Las fases de alerta son las del Plan municipal de Pamplona y los caudales de los botones son reales (2013: 492 m³/s; dic. 2021: 608 m³/s, máximo registrado). Los umbrales a los que se inunda cada punto son <b>estimaciones</b> sacadas de las crónicas de esas riadas, no un mapa oficial. Aguas arriba de Villava el caudal es menor (el Ultzama aún no se ha sumado), así que la mancha se dibuja más estrecha; en los pueblos del valle (Zubiri, Larrasoaña) no hay umbrales porque no he encontrado datos fiables. Para el oficial: visor de zonas inundables (SNCZI) del Ministerio.
+    <b>Qué es esto:</b> el Arga entero, 147 km desde su nacimiento en Quinto Real hasta Funes, donde se junta con el Aragón. Trazado oficial del IGN (servicio de hidrografía) salvo de Eugui a San Jorge, que está marcado a mano por Pedro. <b>En la comarca de Pamplona la mancha de agua se calcula con las alturas reales del terreno</b> (MDT25 del IGN): para cada celda de 25 m se mira cuántos metros tendría que subir el río para llegar hasta ella sin pasar por terreno más alto, y el caudal se pasa a altura con la fórmula de Manning calibrada con las riadas de 2013 y 2021. En el valle se tiene en cuenta que el Arga lleva solo una parte del caudal de Pamplona (~40 %, como en 2013: 177 m³/s en Huarte frente a 492 en Burlada). Todo el río, del nacimiento a Funes, se calcula con el terreno real (MDT25 del IGN, 14 trozos de hoja). Fondo con la ortofoto oficial del PNOA (más detallada en la comarca de Pamplona) (© Instituto Geográfico Nacional, CC BY 4.0). La ubicación de los puntos es aproximada. Las fases de alerta son las del Plan municipal de Pamplona y los caudales de los botones son reales (2013: 492 m³/s; dic. 2021: 608 m³/s, máximo registrado). Los umbrales a los que se inunda cada punto son <b>estimaciones</b> sacadas de las crónicas de esas riadas, no un mapa oficial. Aguas arriba de Villava el caudal es menor (el Ultzama aún no se ha sumado), así que la mancha se dibuja más estrecha. Los límites con asterisco (Urdaniz, Zubiri y Puente la Reina) salen solo del modelo, sin datos de riadas reales. El mapa oficial es el de zonas inundables del Ministerio (SNCZI): está en Riadas.
   </div>
 </section>
 
@@ -646,7 +647,6 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
   <div class="card hist"><h3>Febrero 2024 · previsión ~400 m³/s</h3><div class="note">Alerta máxima: se pidió retirar coches de los Corralillos, Club Natación, Rochapea, San Jorge, Aranzadi y Txantrea.</div><div class="row"><button class="btn pri" data-hq="400">Ver en el mapa</button></div></div>
   <div class="card"><b>Fases de alerta del Ayuntamiento de Pamplona</b>
     <table class="ph"><tr><td>🟢 Normal</td><td>menos de 150 m³/s</td></tr><tr><td>🟡 Alerta</td><td>150 – 250</td></tr><tr><td>🟠 Emergencia 01</td><td>250 – 300</td></tr><tr><td>🟠 Emergencia 02</td><td>300 – 350</td></tr><tr><td>🔴 Emergencia 1</td><td>más de 350</td></tr></table></div>
-  <div class="card"><b>Embalse de Eugui</b><div class="note">Construido entre 1968 y 1973 · cuenca de 69 km² · 21,4 hm³ · abastece a la Comarca de Pamplona y también lamina avenidas.</div></div>
 </section>
 <!-- ============ PREVISIONES ============ -->
 <section id="t-prev">
@@ -1283,7 +1283,7 @@ function drawMap(){
 }
 let sel=null;
 function setQ(q){Q=Math.round(q);document.getElementById('q').value=Q;document.getElementById('qv').textContent=Q;setPill(document.getElementById('phase'),Q);
-  const hl=document.getElementById('hlist');let n=0;hl.innerHTML=HOTS.map(h=>{const hit=Q>=h[2];if(hit)n++;return `<li class="${hit?'hit':''}"><span>${hit?'🔴':'⚪'} ${h[3]}</span><span>${h[5]?'≈':''}${h[2]} m³/s${h[5]?' *':''}</span></li>`}).join('');
+  const hl=document.getElementById('hlist');let n=0;hl.innerHTML=HOTS.slice().sort((a,b)=>a[2]-b[2]).map(h=>{const hit=Q>=h[2];if(hit)n++;return `<li class="${hit?'hit':''}"><span>${hit?'🔴':'⚪'} ${h[3]}</span><span>${h[5]?'≈':''}${h[2]} m³/s${h[5]?' *':''}</span></li>`}).join('');
   document.getElementById('hcount').textContent=`(${n} de ${HOTS.length})`;}
 document.getElementById('q').oninput=e=>setQ(+e.target.value);
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{stopPlay();animateQ(+b.dataset.q)});
@@ -5308,8 +5308,9 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="antes-ahora.js?v=e4c3e532"></script>
 <script src="fotos-admin.js?v=7dac9da7"></script>
 <script src="rios-norte.js?v=1b9f0791"></script>
-<script src="rios-web.js?v=6512544c"></script>
+<script src="rios-web.js?v=58fbcf40"></script>
 <script src="embalses-plus.js?v=fffe9b9d"></script>
+<script src="riadas.js?v=0fcd1757"></script>
 <script src="gps.js?v=8cb0655e"></script>
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=f4f2a57e"></script>

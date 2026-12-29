@@ -78,5 +78,5 @@ if(WEB){
 const _t=showTab;showTab=function(t){const x=_t.apply(this,arguments);if(t==='caudal')carga(false);return x;};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&sec.classList.contains('on'))carga(false);});
 setInterval(()=>{if(!document.hidden&&sec.classList.contains('on'))carga(false);},5*60e3);
-window.riosWeb={carga};
+window.riosWeb={carga,lee};
 })();
