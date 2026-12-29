@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "32d65edbe9f0",
+   "pub": "2026-12-29T11:56Z",
+   "titulo": "Navarra cuenta con casi 144.000 migrantes, liderados por marroquíes y latinoamericanos",
+   "texto": "La población nacida en el extranjero que reside en Navarra ha alcanzado los 143.601 personas según el último censo del Instituto Nacional de Estadística de principios de 2026, lo que supone aproximadamente uno de cada cinco habitantes de la comunidad. Esta cifra ha crecido significativamente en el último lustro: en 2021 representaban el 16,25% del total, mientras que ahora alcanzan el 20,81%.\n\nMarruecos lidera de forma clara entre los países de origen, con 23.854 residentes marroquíes empadronados en Navarra. Les siguen las naciones latinoamericanas: Colombia cuenta con 18.803 personas, Ecuador con 17.207 y Perú con 8.695. Rumania completa el top cinco con 6.059 empadronados. En el último año, Marruecos ha sumado 1.414 nuevos residentes respecto a 2025.\n\nAl agrupar por regiones geográficas, América Latina destaca como origen mayoritario: poco más de 77.000 personas proceden de allí, lo que representa más de la mitad de toda la población migrante en Navarra y ya supera el 10% de los residentes totales de la comunidad. El Magreb ocupa el segundo lugar con 28.100 personas (19,56%), seguido por países de la Unión Europea con 19.076 (13,28%).\n\nAlgeria ha experimentado el crecimiento más rápido: pasó de 3.423 residentes en enero de 2025 a 4.111 un año después, un aumento del 20%. Ucrania también registra incremento con 2.642 empadronados, recuperándose tras la reducción que sufrió después de 2022. Por el contrario, Rumania y Bulgaria son los únicos países que pierden población año tras año, principalmente por el regreso de migrantes a sus territorios de origen.\n\nSegún datos provisionales del Gobierno de Navarra, la cifra de migrantes se elevaba hasta el 21,33% de la población a octubre de 2026, alcanzando 148.006 personas de un total de 693.687 residentes.",
+   "pueblo": "Navarra",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/marruecos-colombia-ecuador-y-peru-continuan-encabezando-el-ranking-de-paises-de-origen-mas-numerosos-entre-la-comunidad/"
+    },
+    {
+     "f": "Cadena SER",
+     "u": "https://cadenaser.com/navarra/2026/12/29/marruecos-colombia-ecuador-y-peru-siguen-a-la-cabeza-en-el-ranking-de-comunidades-migrantes-en-navarra-radio-pamplona/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/marruecos-colombia-ecuador-peru-encabezan-ranking-poblacion-migrante-navarra-847505-15.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-29T11:56Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "c0505b5bba8d",
    "pub": "2026-12-29T11:05Z",
    "titulo": "Navarra invierte 108.823 euros para mejorar alertas de inundaciones en Elizondo",
@@ -2522,25 +2548,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/dos-personas-atendidas-por-inhalar-humo-en-el-incendio-de-una-vivienda-en-badostain/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "e8682036a125",
-   "pub": "2026-12-13T09:04Z",
-   "titulo": "Camión articulado causa corte parcial en la N-121-A en Olave",
-   "texto": "Un vehículo pesado ha colisionado en la N-121-A a la altura de Olave este domingo, provocando una reducción del tráfico en sentido norte. Según la Policía Foral, no hay personas heridas en el suceso.\n\nEl incidente se localizó en el kilómetro 9,700 de la carretera Pamplona-Behobia. Desde entonces, la circulación se canaliza por el arcén mientras operarios despejan la vía. Las autoridades han establecido desvíos alternativos para facilitar el flujo de vehículos, aunque se prevén posibles atascos en la zona durante las labores de recuperación.\n\nAgentes de Tráfico y trabajadores de grúa permanecen en el lugar atendiendo la retirada del vehículo accidentado. Se recomienda a los conductores que transiten por este tramo mantener especial atención a las señalizaciones instaladas y obedecer las indicaciones del personal presente.",
-   "pueblo": "Olave",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-norte/un-accidente-de-un-camion-articulado-obliga-a-estrechar-la-n-121-a-en-olave/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/13/accidente-camion-articulado-provoca-estrechamiento-calzada-n-121-olave-845682-25.html"
     }
    ],
    "auto": true
