@@ -38,6 +38,7 @@ NB = {"s": 41.88, "w": -2.55, "n": 43.47, "e": -0.70}
 ANCHO_NAVARRA = 1200          # puntos de ancho de la imagen de Navarra (~130 m por punto)
 DIAS_MOSAICO = 20             # días hacia atrás para buscar lo más limpio de nubes
 DIAS_EMBALSE = 15
+ESPERAS = [30, 90, 240]       # segundos entre intentos si Copernicus falla al entrar o al pedir el catálogo
 
 # 8 dic. 2026: Eugi y Alloz recolocados con las coordenadas de sus presas (inventario del MITECO).
 # Mairaga quitado (Pedro): es muy pequeño y entre montes, y en invierno las sombras falseaban el dato.
@@ -112,6 +113,21 @@ def catalogo(tk, b, desde, hasta, nubes=80):
     return sorted(set(out))
 
 
+def entrar_y_catalogo(b, desde, hasta):
+    """Entra en Copernicus y pide las pasadas, con reintentos: a veces falla un rato y luego va bien
+    (29 dic. 2026: dio 403 «Invalid or expired account» con la cuenta en regla). Pide una llave nueva cada vez.
+    Devuelve (llave, pasadas), o (None, []) si faltan los secretos."""
+    for i, espera in enumerate(ESPERAS + [None], 1):
+        try:
+            tk = token()
+            return (tk, catalogo(tk, b, desde, hasta)) if tk else (None, [])
+        except requests.RequestException as ex:
+            if espera is None:
+                raise
+            log("intento %d fallido (%s): se prueba otra vez en %d s" % (i, ex, espera))
+            time.sleep(espera)
+
+
 def alto_para(b, ancho):
     import math
     k = math.cos(math.radians((b["s"] + b["n"]) / 2))
@@ -132,7 +148,7 @@ def proceso(tk, b, ev, ancho, alto, desde, hasta, fmt, nubes=70):
             log("  PU gastadas:", r.headers.get("x-processingunits-spent", "?"))
             return r.content
         log("  proceso:", r.status_code, r.text[:300])
-        if r.status_code in (429, 500, 502, 503, 504):
+        if r.status_code in (403, 429, 500, 502, 503, 504):
             time.sleep(20 * (intento + 1))
             continue
         r.raise_for_status()
@@ -147,10 +163,6 @@ def guarda_jpg(datos, nombre, calidad=82):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    tk = token()
-    if not tk:
-        log("Faltan los secretos CDSE_CLIENT_ID y CDSE_CLIENT_SECRET: no se hace nada.")
-        return
     prev = {}
     try:
         with open(os.path.join(PREV, "satelite.json"), encoding="utf-8") as f:
@@ -161,7 +173,10 @@ def main():
     hoy = dt.date.today()
     desde = (hoy - dt.timedelta(days=DIAS_MOSAICO)).isoformat()
     hasta = hoy.isoformat()
-    pasadas = catalogo(tk, NB, desde, hasta)
+    tk, pasadas = entrar_y_catalogo(NB, desde, hasta)
+    if not tk:
+        log("Faltan los secretos CDSE_CLIENT_ID y CDSE_CLIENT_SECRET: no se hace nada.")
+        return
     log("pasadas con menos del 80 % de nubes:", len(pasadas), pasadas[-6:])
     ultima = pasadas[-1][0] if pasadas else ""
     forzar = os.environ.get("FORZAR") == "1"
