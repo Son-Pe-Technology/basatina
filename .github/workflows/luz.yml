@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '31 18,19,20,21,23,4,7 * * *'
   push:
-    branches: [main, energia-luz]
+    branches: [main]
     paths: ['tools/luz.py', '.github/workflows/luz.yml']
   workflow_dispatch:
 permissions:
