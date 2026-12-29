@@ -1,0 +1,33 @@
+# 💡 Precio de la luz por horas, PVPC de Red Eléctrica (tools/luz.py). El de mañana sale hacia las 20:15: por eso se mira varias veces de tarde.
+# Publica luz.json en la rama «luz». La app lo lee con web/luz.js.
+name: Precio de la luz
+on:
+  schedule:
+    - cron: '31 18,19,20,21,23,4,7 * * *'
+  push:
+    branches: [main, energia-luz]
+    paths: ['tools/luz.py', '.github/workflows/luz.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: luz
+jobs:
+  luz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Leer el precio de la luz
+        run: python3 tools/luz.py
+      - name: Publicar en la rama «luz»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b luz
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Precio de la luz"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" luz
