@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "8d4c55a96533",
+   "pub": "2026-12-29T13:29Z",
+   "titulo": "Pamplona rebaja la contribución urbana un 40% para viviendas de la Bolsa de Alquiler",
+   "texto": "El Ayuntamiento de Pamplona ha aprobado una nueva ordenanza de bonificaciones en la contribución urbana que amplía el número de beneficiarios a partir del 1 de enero. Entre las principales novedades figura una desgravación del 40% para propietarios que alquilen sus inmuebles a través de la Bolsa de Alquiler del Gobierno de Navarra, así como para quienes cedan viviendas a asociaciones y cooperativas donde residan sus socios de forma estable.\n\nLas bonificaciones tradicionales, dirigidas a familias numerosas, monoparentales y perceptores de pensiones no contributivas o Ingreso Mínimo Vital, se mantienen con descuentos que varían entre el 10% y el 90% según el nivel de ingresos. La desgravación máxima del 90% corresponde a unidades familiares con rentas por debajo del Salario Mínimo Interprofesional.\n\nPara solicitar la bonificación, los interesados deberán estar empadronados en la vivienda como domicilio habitual, ser propietarios de la totalidad o parte del inmueble, estar al corriente de pagos con el consistorio, y acreditar que sus ingresos no superan el SMI en cuatro. En el caso de las viviendas de la Bolsa de Alquiler, deberán presentar una copia del contrato de cesión firmado con Nasuvinsa.\n\nEl plazo para presentar solicitudes vence el 31 de enero. Los interesados pueden hacerlo de forma presencial en los registros municipales, a través de la Sede Electrónica o en la Oficina de Atención al Contribuyente, en la calle del Mercado, previa cita llamando al 010 (948 420 100). La ayuda se aplicará desde el periodo impositivo en que se solicite y se mantendrá mientras se cumplan las condiciones exigidas.",
+   "pueblo": "Pamplona",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/29/pamplona-amplia-bonificaciones-contribucion-urbana-solicitarlas-847515-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-bonificara-con-un-descuento-del-40-en-la-contribucion-a-las-viviendas-de-la-bolsa-de-alquiler/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-29T13:29Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "6c4ac8e748b4",
    "pub": "2026-12-29T13:26Z",
    "titulo": "El Archivo Contemporáneo de Navarra amplía sus colecciones con donaciones históricas",
@@ -2553,28 +2575,6 @@
     {
      "f": "Europa Press",
      "u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-publica-nueva-licitacion-aerea-conectar-directamente-pamplona-malaga-20261214111557.html"
-    }
-   ]
-  },
-  {
-   "id": "0b4c763881a4",
-   "pub": "2026-12-15T13:18Z",
-   "titulo": "La Plataforma 0-3 rechaza las explicaciones de Gimeno sobre educación infantil",
-   "texto": "La Asociación Plataforma 0-3 de Navarra ha criticado duramente al consejero de Educación, Carlos Gimeno, acusándolo de intentar desacreditar su trabajo ante la opinión pública durante su intervención sobre el conflicto laboral en las siete escuelas infantiles del Gobierno foral. La organización ha respondido punto por punto a sus argumentos y mantiene su apoyo a la huelga convocada para este lunes.\n\nSegún la plataforma, sus contactos con la administración se limitaron a su participación como invitada sin derecho a voto en la mesa de negociación creada durante la huelga indefinida de 2022. En ese foro, afirma, se intentó engañarla de múltiples formas sin resultados prácticos. La asociación atribuye los logros conseguidos en esta legislatura —como la paridad de salarios y el refuerzo de personal educativo— exclusivamente al trabajo y la presión de las trabajadoras, no a negociaciones institucionales.\n\nLa plataforma subraya que hace más de cuatro años se firmó un compromiso para avanzar hacia las proporciones que marca Europa y la gestión conjunta de los centros, algo que considera incumplido. Defiende su rol en la modificación del Real Decreto 1052/2026, que fija esa ratio europea, argumentando que negoció en Madrid y redactó personalmente los apartados sobre este aspecto. Respecto a las acusaciones del consejero de que ha mentido, dice desconocer a qué se refiere.\n\nUn aspecto clave de su crítica es que los presupuestos de 2027, que se cierran en unos días, no contemplan la dotación económica para implementar la reducción de ratios. Por eso, sostiene, la única garantía real es lo que Gimeno prometa verbalmente. La plataforma ha señalado que impedimentos de carácter administrativo le han impedido sumarse directamente al paro, aunque acudirá a la concentración prevista por la tarde.\n\nSobre el canal participativo que el Ejecutivo foral ha abierto con la Red Foral, la organización opina que sería más eficaz dialogar sin intermediarios. Critica que ese mecanismo no permite una conversación igualitaria y lo ve como una forma de eludir el contacto directo con quienes trabajan en estos centros. La plataforma aprovecha para reclamar al Gobierno navarro una norma legal que asegure un sistema público, sin coste, accesible y de calidad en esta etapa educativa. Sin ello, advierte, los responsables políticos serían cómplices de los recortes que podría impulsar un futuro ejecutivo de derechas en el Estado.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2026/12/14/gimeno-escucha-0-3-lucha.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-educacion/la-plataforma-0-3-carga-contra-gimeno-al-que-acusa-de-manipular-y-mantiene-la-huelga-de-este-lunes/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/13/plataforma-0-3-acusa-gimeno-intentar-manipular-opinion-publica-desprestigiar-labor-845693-15.html"
     }
    ]
   }
