@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-29",
+   "pub": "2026-12-29T13:20Z",
+   "titulo": "El tiempo esta tarde y noche: despejado y sin lluvia en toda Navarra",
+   "texto": "Esta tarde el cielo será mayormente despejado en las comarcas del sur y centro de Navarra, con máximas de 14 grados en la Ribera y Ribera Alta, 12 grados en Baztan y Bidasoa y Zona Media, y 11 grados en Pamplona, Prepirineo y Tierra Estella. En el norte, Pirineo, Sakana y Aralar alcanzarán 10 grados, mientras que Ultzama, Esteribar y Auritz se quedarán en 8 grados. No se esperan lluvias en ningún punto. En el Prepirineo y la Ribera habrá rachas de viento de hasta 54 y 52 kilómetros por hora respectivamente.\n\nDurante la noche, el cielo se nublará en casi toda Navarra, excepto en la Ribera donde se prevé niebla. Las temperaturas bajarán de forma generalizada. Auritz será el lugar más frío esta noche, con mínima de 0 grados. No se prevén precipitaciones.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-29T13:20Z",
+    "q": "Sonia"
+   },
+   "clave": "tiempo-2026-12-29-tarde"
+  },
+  {
    "id": "99ed24f486a7",
    "pub": "2026-12-29T13:05Z",
    "titulo": "Pamplona ofrece tres becas de 1.500 euros para expedición a Tailandia en verano",
@@ -2548,25 +2571,6 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/osasuna-cae-goleado-en-el-bernabeu-ante-el-real-madrid-5-0/"
     }
    ]
-  },
-  {
-   "id": "32294dc48268",
-   "pub": "2026-12-15T13:05Z",
-   "titulo": "Enhol asegura 243,5 millones para financiar diez parques eólicos y dos plantas solares",
-   "texto": "Grupo Enhol ha logrado cerrar una operación de financiación por 243,5 millones de euros destinada a sus activos renovables repartidos por España. La iniciativa, llamada Santa Ana y estructurada como project finance, respalda una cartera compuesta por diez instalaciones eólicas y dos complejos fotovoltaicos que cuentan con una potencia conjunta de 405,3 megavatios.\n\nRabobank, Banco Santander y Caja Rural de Navarra han participado como entidades cofinanciadoras en esta operación. Los tres bancos también han proporcionado coberturas financieras, mientras que Santander desempeña funciones adicionales de banco agente, supervisor de garantías y custodio de las cuentas del proyecto.\n\nSegún el grupo tudelano, esta estructura permite integrar la deuda dispersa entre los diversos activos bajo un único marco, lo que simplifica su administración y mejora la disposición del capital invertido en el negocio energético español. Roberto Aguado, responsable financiero de Enhol, destacó que la operación facilita \"optimizar costes operativos, gestionar la energía del conjunto de instalaciones de manera integrada y extraer mayor rentabilidad por cada unidad de energía producida\".\n\nLa transacción ha contado con la intervención de múltiples asesores especializados: Herbert Smith Freehills Kramer en materia legal por parte de Enhol; Watson Farley & Williams asesorando a los bancos; DNV en aspectos técnicos; EY en auditoría financiera; Baringa evaluando escenarios de mercado; Marsh en gestión de riesgos, y Kenta en la coordinación general.",
-   "pueblo": "Tudela",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "COPE",
-     "u": "https://www.cope.es/emisoras/navarra/navarra-provincia/tudela/noticias/grupo-enhol-impulsa-cartera-renovables-espana-financiacion-243-5-millones-euros-20261215_3494072.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/grupo-enhol-cierra-una-financiacion-de-2435-millones-para-su-cartera-renovable-en-espana/"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-29T13:05Z"
