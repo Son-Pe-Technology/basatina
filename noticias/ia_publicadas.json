@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "85bb0dc40587",
+   "pub": "2026-12-29T09:05Z",
+   "titulo": "Alerta por estafas a mayores en domicilios con falsos comerciales",
+   "texto": "La Policía Nacional ha alertado sobre el incremento de fraudes dirigidos contra personas de edad avanzada en Navarra. Los delincuentes llegan a las casas fingiendo trabajar para empresas de comercio o de servicios técnicos, frecuentemente ofreciendo libros, enciclopedias, colchones o artículos relacionados con la salud. Tras entrar en las viviendas, utilizan manipulación, presión emocional o amenazas para lograr que firmen acuerdos de compra, adquieran productos innecesarios a valores muy elevados, o revelen información personal y datos financieros.\n\nPara evitar ser víctima, la Policía sugiere no permitir la entrada a personas sin identificación verificable. Antes de cualquier compromiso de gasto, recomienda leer íntegramente los términos, hablar con allegados de confianza y esperar varios días antes de decidirse. También es fundamental no firmar documentos de forma precipitada.\n\nDurante la época navideña, aumentan además los engaños por teléfono y redes digitales. Frecuentes son las llamadas de supuestos banqueros que advierten sobre movimientos sospechosos para conseguir contraseñas, códigos de verificación o números de cuenta. Según la Policía, las instituciones financieras jamás solicitan estos datos por teléfono. Ante tal contacto, lo correcto es colgar e intentar comunicarse con el banco a través de su línea oficial o visitando una oficina, preferiblemente en horario laboral, ya que los estafadores aprovechan momentos fuera de horario.\n\nEn compras online hay que desconfiar de dispositivos, gadgets o artículos de marca con precios anormalmente reducidos, así como de plataformas que reclaman pagos adelantados sin protección del comprador. Lo más seguro es usar webs certificadas y tiendas consolidadas, evitando hacer clic en enlaces dudosos recibidos por SMS o mensaje instantáneo.\n\nSi alguien sospecha haber caído en una estafa, debe contactar al banco para suspender operaciones sospechosas y presentar denuncia policial. La Policía advierte que filtraciones de información personal y vulneraciones informáticas están permitiendo engaños cada vez más elaborados y convincentes.",
+   "pueblo": "Navarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/alertan-aumento-navarra-estafas-domicilio-falsos-vendedores-libros-enciclopedias-colchones-productos-salud-847501-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/espacio-especial/la-voz-del-mayor/la-policia-nacional-alerta-en-navarra-de-un-repunte-de-estafas-y-ventas-agresivas-a-personas-mayores/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "ef3a0398ed8d",
    "pub": "2026-12-29T06:18Z",
    "titulo": "Una historiadora continúa con las conservas navarras en Lodosa tras 40 años",
@@ -2520,25 +2539,7 @@
      "u": "https://pamplonaactual.com/negocios-al-dia/un-chorizo-de-navarra-conquista-londres-con-una-medalla-de-plata-en-los-london-tasting-awards-2026/"
     }
    ]
-  },
-  {
-   "id": "c1ad4292731d",
-   "pub": "2026-12-12T18:11Z",
-   "titulo": "Ciclista herido grave tras atropello en la NA-2310 de Ardanaz de Egüés",
-   "texto": "Un ciclista resultó herido de gravedad este viernes tras ser atropellado por un vehículo en la carretera NA-2310, a su paso por Ardanaz de Egüés, en el Valle de Egüés. El suceso ocurrió en el punto kilométrico 17,4 de la vía.\n\nSOS Navarra 112 recibió el aviso a las 16:07 horas y desplegó en el lugar una ambulancia medicalizada de soporte vital avanzado y patrullas de la Policía Foral. El herido fue trasladado al Hospital Universitario de Navarra en Pamplona con pronóstico grave, presentando politraumatismos.\n\nLa Policía Foral está instruyendo las diligencias del accidente. Hasta el momento no se han ofrecido más detalles sobre las circunstancias en que se produjo el atropello.",
-   "pueblo": "Ardanaz de Egüés",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/11/herido-grave-ciclista-41-anos-sufrir-atropello-ardanaz-eguees-845541-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/herido-grave-un-ciclista-de-41-anos-tras-ser-atropellado-en-la-na-2310-en-ardanaz-de-eges/"
-    }
-   ]
   }
  ],
- "t": "2026-12-28T19:05Z"
+ "t": "2026-12-29T09:05Z"
 }
