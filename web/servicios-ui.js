@@ -116,7 +116,13 @@ const AS_LL=[[0,3,'Cuadrántidas','Hasta 80 meteoros por hora en el máximo, per
   [7,12,'Perseidas','La más famosa: hasta 100 por hora en cielo oscuro. Mejor de madrugada, mirando al noreste.'],[9,8,'Dracónidas','Suele ser floja, pero a veces sorprende. Mejor al anochecer.'],
   [9,21,'Oriónidas','Restos del cometa Halley, unos 20 por hora. Mejor de madrugada.'],[10,17,'Leónidas','Unos 15 por hora, muy rápidas. Mejor de madrugada.'],
   [11,14,'Gemínidas','La mejor del año: hasta 150 por hora y desde las 22 h. Abrígate bien.'],[11,22,'Úrsidas','Lluvia pequeña cerca del solsticio de invierno.']];
-const AS_FIJOS=[['2026-12-21','☀️','Solsticio de invierno','La noche más larga del año. Empieza el invierno.'],['2027-03-20','🌱','Equinoccio de primavera','Día y noche duran casi lo mismo. Empieza la primavera.'],
+const AS_FIJOS=[['2026-12-21','☀️','Solsticio de invierno','La noche más larga del año. Empieza el invierno.'],// 29 dic. 2026 (Pedro): eclipses de Luna que se ven desde Navarra (horas peninsulares, calculadas; se miran sin protección)
+  ['2027-02-20','🌘','Eclipse de Luna (penumbral)','La noche del 20 al 21, sobre todo de 23:30 a 1:00, la Luna llena se ve algo más apagada por un lado. Se nota poco.','https://astronomia.ign.es/web/guest/eclipses-de-luna'],
+  ['2028-01-12','🌘','Eclipse de Luna (parcial, muy pequeño)','De madrugada, de 4:45 a 5:40, la sombra de la Tierra muerde apenas el borde de la Luna.'],
+  ['2028-12-31','🌕','Eclipse total de Luna','En Nochevieja la Luna sale ya roja, hacia las 17:40, y sigue así hasta las 18:25. Muy baja, al noreste: busca un sitio sin montes en esa dirección. La parte parcial acaba a las 19:35.'],
+  ['2029-06-26','🌕','Eclipse total de Luna','De madrugada, la Luna se pone roja de 4:35 a 6:10, baja hacia el suroeste. Empieza a oscurecerse a las 3:35.'],
+  ['2029-12-20','🌕','Eclipse total de Luna','La noche del 20 al 21, la Luna se pone roja de 23:15 a 0:05, muy alta. Empieza a las 21:55.'],
+  ['2027-03-20','🌱','Equinoccio de primavera','Día y noche duran casi lo mismo. Empieza la primavera.'],
   ['2027-06-21','☀️','Solsticio de verano','El día más largo del año. Empieza el verano.'],['2027-08-02','🌒','Eclipse total de Sol','La totalidad se verá en el extremo sur de la península; en Navarra será un eclipse parcial por la mañana. Mira solo con gafas homologadas para eclipses.','https://eclipses.ign.es'],
   ['2027-09-23','🍂','Equinoccio de otoño','Empieza el otoño.'],['2027-12-22','☀️','Solsticio de invierno','La noche más larga del año.'],
   ['2028-01-26','💍','Eclipse anular de Sol («anillo de fuego»)','Al atardecer. El anillo se verá en una franja del sur y oeste de España; en Navarra, parcial. Nunca mires al Sol sin gafas homologadas.','https://eclipses.ign.es'],
