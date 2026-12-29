@@ -3240,7 +3240,7 @@ const _showTabPb=showTab;showTab=function(t){_showTabPb(t);if(t==='pueblos')pbLo
      ajustada (k) para que cuadre con lo que REE dice que se produjo de verdad.
    ===================================================================== */
 let ENL=false,ENM=null,ENSEL=null,ENW=null,ENDAY=1,ENMES=null,ENON={eol:1,aer:0,sol:1,otr:1};
-const ENC={'Eólica':'#1e88e5','Solar fotovoltaica':'#ffb300','Hidráulica':'#00acc1','Otras renovables':'#7cb342','Cogeneración':'#8d6e63','Ciclo combinado':'#9e9e9e'};
+const ENC={'Eólica':'#1e88e5','Solar fotovoltaica':'#ffb300','Hidráulica':'#00acc1','Otras renovables':'#7cb342','Biocombustibles':'#7cb342','Cogeneración':'#8d6e63','Ciclo combinado':'#9e9e9e'};
 function enLoad(cb){if(window.ENERGIA)return cb();if(ENL)return;ENL=true;const s=document.createElement('script');s.src='energia.js';s.onload=()=>{ENL=false;cb();};s.onerror=()=>{ENL=false;document.getElementById('enNow').innerHTML='<div class="note">No se pudieron cargar los datos de energía.</div>';};document.body.appendChild(s);}
 function enCurva(v){if(v==null||v<3||v>25)return 0;if(v>=12)return 1;return (v*v*v-27)/(1728-27);}
 const enMWt=k=>(window.ENERGIA[k]||[]).reduce((s,p)=>s+(p.mw||0),0);
@@ -3271,6 +3271,8 @@ async function enNow(){const el=document.getElementById('enNow'),E=window.ENERGI
    <div class="note">Estimación hecha con la previsión de viento y sol en cada parque, ajustada para que cuadre con la producción real que publica Red Eléctrica (ajuste eólica ×${fmtN(E.cal.eol||1.04,2)}, solar ×${fmtN(E.cal.sol||.75,2)}). No es la medida real de cada hora.</div>`;
   el.querySelectorAll('#enDays button').forEach(b=>b.onclick=()=>{ENDAY=+b.dataset.k;el.querySelectorAll('#enDays button').forEach(x=>x.classList.toggle('pri',x===b));enHours();});
   enHours();enFicha();}
+// redondeado: es una estimación, no tiene sentido dar los hogares uno a uno
+const enHog=n=>n>=1e6?`unos ${fmtN(n/1e6,1).replace(/,0$/,'')} ${n<1.05e6?'millón':'millones'} de hogares`:`unos ${fmtN(Math.round(n/1e4)*1e4,0)} hogares`;
 function enHours(){const W=ENW;if(!W)return;const cv=document.getElementById('enHc');if(!cv)return;const x=fitCanvas(cv),Wd=cv.clientWidth,H=LH(cv);x.fillStyle='#fff';x.fillRect(0,0,Wd,H);
   const d0=new Date();d0.setDate(d0.getDate()+ENDAY-1);const day=ymd(d0),I=W.time.map((t,i)=>t.startsWith(day)?i:-1).filter(i=>i>=0);
   const MWe=enMWt('par'),MWs=enMWt('sol'),max=Math.max(200,...I.map(i=>W.eol[i]+W.sol[i]))*1.1,L=34,B=18,bw=(Wd-L-4)/24;
@@ -3283,16 +3285,17 @@ function enHours(){const W=ENW;if(!W)return;const cv=document.getElementById('en
   const se=I.reduce((s,i)=>s+W.eol[i],0),ss=I.reduce((s,i)=>s+W.sol[i],0),n=I.length||24;
   document.getElementById('enDayTot').innerHTML=`<div class="st"><span>🌬️ Eólica ${['ayer','hoy','mañana'][ENDAY]}</span><span><b>${fmtN(se,0)} MWh</b> <span class="note">· factor ${fmtN(100*se/(MWe*n),0)} %</span></span></div>
    <div class="st"><span>☀️ Solar ${['ayer','hoy','mañana'][ENDAY]}</span><span><b>${fmtN(ss,0)} MWh</b> <span class="note">· factor ${fmtN(100*ss/(MWs*n),0)} %</span></span></div>
-   <div class="note">Para hacerte una idea: ${fmtN(se+ss,0)} MWh equivale a lo que gastan en un día unos ${fmtN((se+ss)*1000/9,0)} hogares (unos 9 kWh al día cada uno).</div>`;}
+   <div class="note">Para hacerte una idea: ${fmtN(se+ss,0)} MWh equivale a lo que gastan en un día ${enHog((se+ss)*1000/9)} (unos 9 kWh al día cada uno).</div>`;}
 // ---------- datos reales de REE, mes a mes ----------
 function enReal(){const E=window.ENERGIA,R=E.ree,el=document.getElementById('enReal');if(!R||!R.meses.length){el.innerHTML='<b>📊 Producción real</b><div class="note">Sin datos de Red Eléctrica ahora.</div>';return;}
   if(ENMES==null)ENMES=R.meses.length-1;const m=R.meses[ENMES],[yy,mm]=m.split('-').map(Number),hrs=new Date(yy,mm,0).getDate()*24;
   const tecs=Object.keys(R.tec).filter(t=>t!=='Generación total'),tot=(R.tec['Generación total']||[])[ENMES]||tecs.reduce((s,t)=>s+(R.tec[t][ENMES]||0),0);
   const cap={'Eólica':enMWt('par'),'Solar fotovoltaica':enMWt('sol')};
   for(const [t,d] of Object.entries(E.pot||{})){const ks=Object.keys(d).sort().filter(k=>k<=m);if(ks.length&&!cap[t])cap[t]=d[ks[ks.length-1]];}
-  const ren=['Eólica','Solar fotovoltaica','Hidráulica','Otras renovables'].reduce((s,t)=>s+((R.tec[t]||[])[ENMES]||0),0);
+  // 29 dic. 2026: REE llama ahora «Biocombustibles» (renovable) a lo que antes era «Otras renovables»; sin él, el % salía corto
+  const ren=['Eólica','Solar fotovoltaica','Solar térmica','Hidráulica','Otras renovables','Biocombustibles','Residuos renovables'].reduce((s,t)=>s+((R.tec[t]||[])[ENMES]||0),0);
   const yr=R.meses.map((x,i)=>[x,i]).filter(([x])=>x.startsWith(String(yy))).map(([,i])=>i);
-  el.innerHTML=`<b>📊 Producción real en Navarra</b><div class="note">Por meses. Toca una barra para ver ese mes.</div>
+  el.innerHTML=`<b>📊 Producción real en Navarra</b><div class="note">Por meses, en GWh. Toca una barra para ver ese mes.</div>
    <canvas id="enM" height="200" style="width:100%;margin-top:6px;background:#fff;border:1px solid #e0e6e2"></canvas>
    <div style="display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin:4px 0 8px">${tecs.map(t=>`<span><b style="color:${ENC[t]||'#ccc'}">■</b> ${t}</span>`).join('')}</div>
    <div class="row" style="align-items:center"><button class="btn" id="enPrev">‹</button><b style="flex:1;text-align:center">${MES[mm-1]} ${yy}</b><button class="btn" id="enNext">›</button></div>
@@ -3306,7 +3309,6 @@ function enReal(){const E=window.ENERGIA,R=E.ree,el=document.getElementById('enR
   const tots=R.meses.map((_,i)=>tecs.reduce((s,t)=>s+((R.tec[t]||[])[i]||0),0)),max=Math.max(...tots.slice(i0))*1.08;
   x.fillStyle='#fff';x.fillRect(0,0,Wd,H);x.font='10px sans-serif';x.strokeStyle='#b0bec5';x.fillStyle='#455a64';x.setLineDash([2,4]);
   for(let k=0;k<=4;k++){const y=H-B-(H-B-6)*k/4;x.beginPath();x.moveTo(L,y);x.lineTo(Wd,y);x.stroke();x.fillText(Math.round(max*k/4/1000),2,y+3);}x.setLineDash([]);
-  x.fillText('GWh',2,10);
   for(let j=0;j<N;j++){const i=i0+j;let y=H-B;for(const t of tecs){const v=(R.tec[t]||[])[i]||0,h=(H-B-6)*v/max;x.fillStyle=ENC[t]||'#ccc';x.fillRect(L+j*bw+1,y-h,bw-2,h);y-=h;}
     if(i===ENMES){x.strokeStyle='#263238';x.lineWidth=1.5;x.setLineDash([3,3]);x.strokeRect(L+j*bw+.5,6,bw-1,H-B-6);x.setLineDash([]);x.lineWidth=1;}
     const [a,b]=R.meses[i].split('-');if(b==='01'||j===0){x.fillStyle='#455a64';x.fillText(a,L+j*bw,H-4);}}
@@ -3348,7 +3350,7 @@ function enList(){const E=window.ENERGIA,q=(document.getElementById('enQ').value
   const el=document.getElementById('enList');el.innerHTML=L.slice(0,q?80:30).map((o,i)=>`<div class="st" data-i="${i}" style="cursor:pointer"><div><b>${o.k==='eol'?'🌬️':'☀️'} ${o.p.n}</b><div class="s">${o.p.emp}${o.p.ano?' · '+o.p.ano:''}</div></div><b>${fMW(o.p.mw)} MW</b></div>`).join('')+(!q&&L.length>30?`<div class="note">Y ${L.length-30} más: usa el buscador.</div>`:'');
   el.querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{const o=L[+d.dataset.i];ENSEL=o;const ps=o.p.r.flat();ENM.fit(Math.min(...ps.map(q=>q[0])),Math.max(...ps.map(q=>q[0])),Math.min(...ps.map(q=>q[1])),Math.max(...ps.map(q=>q[1])));enFicha();document.getElementById('enc').scrollIntoView({behavior:'smooth'});});}
 function enInit(){enLoad(()=>{const E=window.ENERGIA;if(!E._ok){const seen=new Set();E.otras=(E.otras||[]).filter(o=>{if(o.mw==='yes')o.mw='';const k=o.pt.join()+o.src;if(seen.has(k))return false;seen.add(k);return true;});E._ok=1;}
-  document.getElementById('enSum').innerHTML=`<b>⚡ Energía en Navarra</b><div class="note">${E.par.length} parques eólicos (${E.aer.length} molinos, ${fMW(enMWt('par'))} MW) y ${E.sol.length} plantas solares (${fMW(enMWt('sol'))} MW) en servicio. Datos del ${E.t.slice(0,10)}.</div>`;
+  document.getElementById('enSum').innerHTML=`<b>⚡ Energía en Navarra</b><div class="note">${E.par.length} parques eólicos (${E.aer.length} molinos, ${fMW(enMWt('par'))} MW) y ${E.sol.length} plantas solares (${fMW(enMWt('sol'))} MW) en servicio. Datos del ${+E.t.slice(8,10)} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][+E.t.slice(5,7)-1]} de ${E.t.slice(0,4)}.</div>`;
   if(!ENM){ENM=NavMap('enc',enDraw,enTap);document.getElementById('enIn').onclick=()=>ENM.zoom(1.6);document.getElementById('enOut').onclick=()=>ENM.zoom(1/1.6);
     document.querySelectorAll('#enLay input').forEach(c=>c.onchange=()=>{ENON[c.dataset.k]=c.checked?1:0;ENM.draw();});document.getElementById('enQ').oninput=enList;}
   setTimeout(()=>{ENM.draw();ENM.base();},40);enReal();enList();enFicha();enNow();});}
@@ -5246,7 +5248,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="lluvia-web.js?v=b9ae07a7"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
 <script src="padel-ui.js?v=01d5e4f8"></script>
-<script src="oficial.js?v=1ebbcad2"></script>
+<script src="oficial.js?v=78856bd5"></script>
 <script src="legal.js?v=fc47af35"></script>
 <script src="contador-web.js?v=09d4b6fb"></script>
 <script src="voluntariado.js?v=01d599c2"></script>
@@ -5346,6 +5348,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="tiempo-cuadros.js?v=485bdaa0"></script>
 <script src="tiempo-plus.js?v=6468f88b"></script>
 <script src="cielo-noche.js?v=5b815187"></script>
+<script src="luz.js?v=a3a75941"></script>
 <script src="rios-avisos.js?v=3bd68eb7"></script>
 <script src="avisos-iphone.js?v=155ecc35"></script>
 <script src="inocentes.js?v=603609de"></script>
