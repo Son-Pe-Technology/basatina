@@ -52,7 +52,7 @@ window.lcExtra=function(el,y,m,LCS){const F=feMes(y,m),by={};F.forEach(e=>(by[e.
   if(sel&&top)top.insertAdjacentHTML('beforeend',sel.map(e=>`<div class="noFB" style="margin-top:8px;padding:8px 10px;border-radius:10px;background:linear-gradient(90deg,#1a237e,#4a148c);color:#fff;line-height:1.45"><b>${e.ico} ${esc(e.t)}</b><div style="font-size:13px;opacity:.92">${esc(e.d)}</div></div>`).join(''));
   // leyenda y lista del mes, debajo del calendario
   const cal=el.querySelector('.calG:not(.calH)'),card=cal&&cal.closest('.card');
-  if(card)card.insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:4px">🌠 lluvia de estrellas · 🌒💍 eclipse · ☀️🌱🍂 solsticio o equinoccio</div>`+
+  if(card)card.insertAdjacentHTML('beforeend',`<div class="note" style="margin-top:4px">🌠 lluvia de estrellas · 🌒💍 eclipse de Sol · 🌘🌕 eclipse de Luna · ☀️🌱🍂 solsticio o equinoccio</div>`+
     (F.length?`<div style="margin-top:8px"><b>✨ Fenómenos del mes</b>${F.map(e=>`<div class="st" style="align-items:flex-start;padding:6px 0"><div style="font-size:22px;line-height:1">${e.ico}</div><div style="flex:1"><b>${esc(e.t)}</b><div class="s">${cap1(fLarga(e.f))}</div><div class="s">${esc(e.d)}</div></div></div>`).join('')}</div>`
       :`<div class="note" style="margin-top:8px">✨ Este mes no hay lluvias de estrellas importantes, eclipses ni solsticios: solo las fases de la Luna.</div>`));};
 })();

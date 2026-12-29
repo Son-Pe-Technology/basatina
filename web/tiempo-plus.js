@@ -21,6 +21,9 @@ const DL=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 
 const st=document.createElement('style');st.textContent=`
 #tpFrase{margin:10px 2px 0;font-size:15px;line-height:1.4;color:#1d1d1d}
+/* la foto de arriba: el estilo de cristal pintaba «Sensación» y «Humedad» de blanco sobre blanco (29 dic. 2026) */
+html body section#t-tiempo#t-tiempo #tNow#tNow .taMapa .taDer .taPill{background:rgba(20,24,34,.58)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;border-radius:22px!important;padding:7px 13px!important;box-shadow:none!important}
+html body section#t-tiempo#t-tiempo #tNow#tNow .taMapa .taDer .taPill *{color:#fff!important;background:none!important;border:0!important;box-shadow:none!important}
 #tpFrase:empty,#tpMar:empty{display:none}
 html body #t-tiempo #tpMar,html body #t-tiempo #tpFrase{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 html body #t-tiempo #tpMar{margin:10px 0 0!important}
@@ -73,9 +76,19 @@ function ropa(h,ahora,dd){const hoy=ymd(ahora),man=ymd(mas(ahora,1)),hh=ahora.ge
     const nota=!mejor?0:mejor.sum>=200&&mejor.m>=40?3:mejor.sum>=85?2:1;
     return {f,hoy:f===hoy,L,mejor,nota,moja};}
   return null;}
+// 29 dic. 2026: la previsión oficial de AEMET del municipio también cuenta. Si da lluvia de día (60 % o más) y Open‑Meteo no,
+// se dice y no se da por «buen día»: con dos previsiones que no coinciden, mejor avisar.
+const AE={};
+function aemetPide(t){const k=t[0];if(AE[k]&&Date.now()-AE[k].at<30*60e3)return;AE[k]={at:Date.now(),d:AE[k]&&AE[k].d};
+  const va=m=>{if(m)getJSON('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/aemet/m/31'+String(m).padStart(3,'0')+'.json',0).then(r=>{if(r&&r.dias){AE[k].d=r.dias;cuadros();}}).catch(()=>{});};
+  if(t[3])return va(t[3]);
+  if(typeof pbLoad==='function'){const f=()=>{const L=window.PUEBLOS&&PUEBLOS.pueblos;if(!L)return;let b=null,bd=1e9;for(const q of L){const d=(q.pt[0]-t[1])**2+((q.pt[1]-t[2])*.73)**2;if(d<bd){bd=d;b=q;}}va(b&&b.m);};pbLoad(f);}}
+// probabilidad de lluvia de AEMET entre la hora «de» y las 18 h, con los tramos más finos que traiga ese día
+function aemetPp(dias,f,de){const d=(dias||[]).find(x=>x.f===f);if(!d||!d.pp)return null;const L=d.pp.map(([p,v])=>{const [a,b]=p.split('-').map(Number);return {a,b:b||24,v};}).filter(x=>x.v!=null&&x.b>de&&x.a<18);
+  if(!L.length)return null;const w=Math.min(...L.map(x=>x.b-x.a));return Math.max(...L.filter(x=>x.b-x.a===w).map(x=>x.v));}
 const RT=['Mejor dentro','Seca despacio','Se puede','Buen día'],RC=['#b0483a','#c98a1b','#7cb342','#2e7d32'];
-function ropaTxt(R){if(!R)return '';if(!R.nota)return 'lluvia, niebla o humedad casi todo el día';return `de ${R.mejor.a} a ${R.mejor.b} h`+(R.moja?' · fuera de ahí puede mojarse':'');}
-function ropaDet(R,h){return `<div class="card"><b>${R.hoy?'Hoy':'Mañana'}: ${RT[R.nota].toLowerCase()}</b><div class="note" style="margin:4px 0 8px">${R.nota?`Las mejores horas son ${ropaTxt(R)}.`:'No hay tres horas seguidas en las que compense tender fuera.'}</div>
+function ropaTxt(R){if(!R)return '';if(R.ae&&R.nota)return `de ${R.mejor.a} a ${R.mejor.b} h, pero AEMET da lluvia (${R.ae} %)`;if(!R.nota)return 'lluvia, niebla o humedad casi todo el día';return `de ${R.mejor.a} a ${R.mejor.b} h`+(R.moja?' · fuera de ahí puede mojarse':'');}
+function ropaDet(R,h){return `<div class="card"><b>${R.hoy?'Hoy':'Mañana'}: ${(R.ae&&R.nota?'Con cuidado':RT[R.nota]).toLowerCase()}</b><div class="note" style="margin:4px 0 8px">${R.nota?`Las mejores horas son ${ropaTxt(R)}.`:'No hay tres horas seguidas en las que compense tender fuera.'}${R.ae&&R.nota?' Ojo: las dos previsiones no coinciden, así que no la dejes fuera sin mirar el cielo.':''}</div>
   ${R.L.map(x=>`<div class="tpH"><b>${h2(x.H)} h</b><div class="taB"><i style="width:${Math.max(3,x.s)}%;background:${x.s===0?'#b0483a':x.s<17?'#c98a1b':x.s<40?'#7cb342':'#2e7d32'}"></i></div><span>${(h.precipitation[x.i]||0)>=LIM?'lluvia':((h.precipitation_probability||[])[x.i]||0)>=50?'puede llover':[45,48].includes(h.weather_code[x.i])?'niebla':Math.round(h.relative_humidity_2m[x.i])+' % · '+Math.round(h.wind_speed_10m[x.i])+' km/h'}</span></div>`).join('')}
   <div class="note" style="margin-top:8px">Cuanto más larga la barra, antes seca. A la derecha, la humedad y el viento. Es un cálculo de BasatiNA con la previsión de Open‑Meteo.</div></div>`;}
 
@@ -120,8 +133,9 @@ function cuadro(g,k,html,go){let c=g.querySelector(`[data-tp="${k}"]`);if(!html)
   c._go=go;if(c.dataset.h!==html){c.innerHTML=html;c.dataset.h=html;}}
 let ocupado=false;
 function cuadros(){if(ocupado)return;ocupado=true;try{const g=$('tExtra').querySelector('.taG'),t=TOWNS[TOWN];if(!g||!TW||!TW.j||!t||TW.town!==t[0])return;
-    const h=TW.j.hourly,R=h&&h.relative_humidity_2m?ropa(h,new Date(),TW.j.daily):null;
-    cuadro(g,'ropa',R?`<span class="taL">${IR}<span>Tender la ropa</span></span><span class="taV" style="font-size:18px;color:${RC[R.nota]}">${RT[R.nota]}</span><span class="taS">${R.hoy?'hoy':'mañana'}, ${ropaTxt(R)}</span>`:'',()=>abre('👕 Tender la ropa',ropaDet(R,h)));
+    const h=TW.j.hourly,R=h&&h.relative_humidity_2m?ropa(h,new Date(),TW.j.daily):null;aemetPide(t);
+    if(R&&AE[t[0]]&&AE[t[0]].d){const p=aemetPp(AE[t[0]].d,R.f,R.L[0].H);if(p>=60){R.ae=p;R.nota=Math.min(R.nota,1);}}
+    cuadro(g,'ropa',R?`<span class="taL">${IR}<span>Tender la ropa</span></span><span class="taV" style="font-size:18px;color:${RC[R.nota]}">${R.ae&&R.nota?'Con cuidado':RT[R.nota]}</span><span class="taS">${R.hoy?'hoy':'mañana'}, ${ropaTxt(R)}</span>`:'',()=>abre('👕 Tender la ropa',ropaDet(R,h)));
     const b=cercana(t);
     cuadro(g,'med',b?`<span class="taL">${IM}<span>Medido ayer</span></span><span class="taV" style="font-size:18px">${lluviaTxt(b.e.p)||F(b.e.tx,1)+'°'}</span><span class="taS">${[b.e.tx!=null&&b.e.p!=null?'máx '+F(b.e.tx)+'°':'',b.e.r!=null?'racha '+F(b.e.r)+' km/h':''].filter(Boolean).join(' · ')}<br>${E(b.e.n)}</span>`:'',()=>abre('📏 Medido ayer',medDet(b)));
   }catch(e){console.error('tiempo-plus',e);}finally{ocupado=false;}}
@@ -132,5 +146,5 @@ let tm=null;new MutationObserver(()=>{if(!tm)tm=setTimeout(()=>{tm=null;cuadros(
 if(typeof TW!=='undefined'&&TW&&TW.j)todo();
 try{const T={'Tender la ropa':['Arropa zabaldu','Drying clothes','Étendre le linge'],'Medido ayer':['Atzo neurtua','Measured yesterday','Mesuré hier'],'Mejor dentro':['Hobe barruan','Better indoors','Plutôt à l’intérieur'],'Seca despacio':['Poliki lehortzen da','Dries slowly','Sèche lentement'],'Se puede':['Egin daiteke','You can','C’est possible'],'Buen día':['Egun ona','Good day','Bonne journée']};
   ['eu','en','fr'].forEach((l,i)=>Object.keys(T).forEach(k=>{I18N[l][k]=T[k][i];}));}catch(e){}
-window.tpPrueba={textoFrase,resume,ropa,seca,diaAno};
+window.tpPrueba={aemetPp,textoFrase,resume,ropa,seca,diaAno};
 })();
