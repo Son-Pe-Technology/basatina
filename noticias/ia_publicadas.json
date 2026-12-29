@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "ef3a0398ed8d",
+   "pub": "2026-12-29T06:18Z",
+   "titulo": "Una historiadora continúa con las conservas navarras en Lodosa tras 40 años",
+   "texto": "Marian Escrich dirige desde 2015 la tienda Lodosa Gourmet, establecimiento que nació en 1986 como proyecto de la cooperativa local para vender sus elaboraciones. Su madre, María Teresa Roldán, fue quien impulsó inicialmente el negocio, expandiendo progresivamente el catálogo según las demandas de los clientes lodosanos.\n\nEstudiante de Historia en la Universidad de Navarra, Escrich comenzó ayudando a su madre de forma ocasional en el mostrador, pero ese apoyo temporal se convirtió en su ocupación principal. Cuando Roldán se jubiló, ella asumió la dirección del establecimiento, continuando la tradición de ofrecer productos con Denominación de Origen e Indicación Geográfica Protegida de Navarra. El negocio se caracteriza por conocer profundamente a sus clientes: Escrich es capaz de anticipar qué busca cada persona que entra, resultado de décadas de trato continuado.\n\nLa tienda vivió un punto de inflexión en 2024, cuando la cooperativa de Lodosa cerró. Escrich necesitaba mantener su oferta de conservas locales, así que buscó alternativas. Encontró en Conservas Pedro Luis la solución: su propietario, Pedro Luis Antón, había sido vecino suyo en la infancia. La colaboración comenzó en 2025 e incorporó alrededor de 300 referencias nuevas al catálogo. Actualmente, la tienda también comercializa productos de otros elaboradores navarros como nueces de Sesma, encurtidos de Andosilla y pacharán de Abárzuza.\n\nEscrich defiende el modelo de comercializar producciones cercanas, considerando que así se apoya a quienes trabajan la tierra en la región. Esta filosofía coincide con la de su socio comercial. Entre las anécdotas que Escrich guarda está la visita de varios personajes públicos, atraídos por la calidad de los productos que ofrece su tienda.",
+   "pueblo": "Lodosa",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/de-historiadora-a-reinar-en-lodosa-con-las-conservas-gourmet-de-la-tienda-familiar-que-cumple-40-anos/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-29T06:18Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "a54de6b533c0",
    "pub": "2026-12-28T22:01Z",
    "titulo": "Unos 330 navarros en el extranjero solicitan ayuda para regresar a Navarra",
@@ -2518,24 +2536,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-eges/herido-grave-un-ciclista-de-41-anos-tras-ser-atropellado-en-la-na-2310-en-ardanaz-de-eges/"
-    }
-   ]
-  },
-  {
-   "id": "461fe55ced59",
-   "pub": "2026-12-12T18:10Z",
-   "titulo": "El juez Moreno cita a técnicos de Belate y reclama documentos a Comptos",
-   "texto": "La Audiencia Nacional ha ordenado que comparezcan ante el juzgado cuatro personas relacionadas con las obras del túnel de Belate. Tres de ellas integraban la mesa de contratación y emitieron votos en sentido contrario a la mayoría; la cuarta es un auditor de la Cámara de Comptos que alertó sobre posibles irregularidades. El auto judicial, fechado el 30 de noviembre y notificado el 1 de diciembre, también exige al organismo de control que aporte toda la documentación sobre la duplicación de los túneles.\n\nEl magistrado Ismael Moreno ha respondido así a un requerimiento del fiscal de Anticorrupción Luis Pastor. La investigación se centra en cómo el Gobierno de Navarra otorgó el contrato de obras por 62,8 millones de euros a una unión temporal de empresas formada por Acciona y Servinabar. Esta última mantiene vínculos con un exdirigente socialista que está siendo investigado en otra causa sobre supuestos amaños en contratación pública. En noviembre, la Guardia Civil remitió un informe con cinco páginas detallando lo que considera \"posibles irregularidades\".\n\nEn julio de este año, la Cámara de Comptos concluyó que no existían problemas contables. También la comisión de investigación del Parlamento de Navarra desestimó la existencia de presiones políticas. Sin embargo, uno de sus auditores había manifestado su desacuerdo mediante una cláusula de discrepancia en las cuentas generales autonómicas, lo que motivó que el caso llegara al juzgado.\n\nEl Gobierno de Navarra ha manifestado su disposición a colaborar en la investigación y ha señalado que el llamamiento a declarar de personas como testigos es un trámite normal en un proceso judicial que \"no implica conclusión alguna\" sobre posibles responsabilidades. Las fechas concretas de las comparecencias aún no se han fijado y dependerán de las notificaciones que curse el juzgado.",
-   "pueblo": "Belate",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-politica/el-juez-moreno-citara-como-testigos-a-los-tres-vocales-discrepantes-de-la-mesa-de-belate-y-reclama-documentacion-a-comptos/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/11/juez-pedraz-citara-declarar-testigos-tecnicos-juridicos-mesa-belate-auditor-comptos-845526-15.html"
     }
    ]
   }
