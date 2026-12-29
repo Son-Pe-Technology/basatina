@@ -1,12 +1,61 @@
 {
-"t": "2026-12-29T08:50Z",
+"t": "2026-12-29T09:20Z",
 "items": [
+{
+"t": "El futuro de la industria navarra: seis grandes cambios que plantea el Gobierno",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/futuro-industria-navarra-seis-grandes-cambios-plantea-gobierno-847506-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T09:14Z",
+"c": "Economía"
+},
+{
+"t": "Pamplona y Navarra unen fuerzas para optimizar inscripciones en cursos municipales",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/el-gobierno-de-navarra-y-el-ayuntamiento-de-pamplona-colaboran-para-mejorar-la-gestion-de-las-inscripciones-a-cursos-y/",
+"f": "Pamplona Actual",
+"d": "2026-12-29T09:13Z",
+"c": "Navarra"
+},
+{
+"t": "Marruecos, Colombia, Ecuador y Perú encabezan el ranking entre la población migrante de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/marruecos-colombia-ecuador-peru-encabezan-ranking-poblacion-migrante-navarra-847505-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T09:12Z",
+"c": "Navarra"
+},
+{
+"t": "Así será el nuevo sistema de Pamplona para apuntarse a cursos y actividades municipales",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/29/asi-sera-nuevo-sistema-pamplona-apuntarse-cursos-actividades-municipales-847504-16.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T09:08Z",
+"c": "Navarra"
+},
+{
+"t": "Coche vuelca en la NA-115 en Olite y deja a tres personas atrapadas con heridas leves",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-zona-media/tres-heridos-leves-tras-volcar-su-coche-y-quedar-atrapados-en-la-na-115-en-olite/",
+"f": "Pamplona Actual",
+"d": "2026-12-29T09:02Z",
+"c": "Sucesos"
+},
+{
+"t": "Los gigantes de Gartxot animan las calles de Azpilagaña este martes",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-azpilagana/navidad-en-la-calle-actuacion-de-la-comparsa-de-gigantes-gartxot-de-azpilagana/",
+"f": "Pamplona Actual",
+"d": "2026-12-29T08:59Z",
+"c": "Navarra"
+},
 {
 "t": "Alertan del aumento en Navarra de estafas a domicilio con falsos vendedores de libros, enciclopedias, colchones o productos de salud",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/alertan-aumento-navarra-estafas-domicilio-falsos-vendedores-libros-enciclopedias-colchones-productos-salud-847501-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-29T08:43Z",
 "c": "Cultura"
+},
+{
+"t": "AEMET: El tiempo para Nochevieja y el día de Año Nuevo en Pamplona y resto de Navarra",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/aemet-nochevieja-dia-ano-nuevo-pamplona-resto-navarra-847499-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T08:42Z",
+"c": "El tiempo"
 },
 {
 "t": "Detenido un hombre tras estrangular a una mujer en una habitación de un hotel de Madrid",
@@ -63,13 +112,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-29T08:15Z",
 "c": "El tiempo"
-},
-{
-"t": "Detenido un segundo menor por la muerte violenta de la pianista Rosa Capilla el día de Navidad",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/29/detenido-segundo-menor-muerte-violenta-pianista-rosa-capilla-dia-navidad-847497-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-29T08:11Z",
-"c": "Sucesos"
 },
 {
 "t": "El Hospital Reina Sofía de Tudela asegura su calidad con la certificación AENOR en seguridad del paciente",
@@ -135,7 +177,7 @@
 "c": "Navarra"
 },
 {
-"t": "La Navarra global se reúne en casa por Navidad: \"No sé si en 5 o en 10 años, pero algún día volveré. La tierra tira mucho\"",
+"t": "La Navarra global se reúne en casa por Navidad: \"No sé si en 5 o en 30 años, pero algún día volveré. La tierra tira mucho\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/navarra-global-reune-casa-navidad-no-5-10-anos-dia-volvere-tierra-tira-847423-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-29T04:00Z",
@@ -161,20 +203,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-29T04:00Z",
 "c": "Navarra"
-},
-{
-"t": "El peligro de cruzar las pasarelas del Arga",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/29/peligro-cruzar-pasarelas-arga-847458-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-29T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Esto es lo que se puede esperar de Osasuna en 2027",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/29/esto-esperar-osasuna-2027-847146-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-29T04:00Z",
-"c": "Deportes"
 },
 {
 "t": "Izar Ondo, la buena estrella de la cocina",
@@ -219,6 +247,13 @@
 "c": "Cultura"
 },
 {
+"t": "Esto es lo que se puede esperar de Osasuna en 2027",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/29/esto-esperar-osasuna-2027-847146-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T04:00Z",
+"c": "Deportes"
+},
+{
 "t": "Los campeones de Fernando",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/29/campeones-fernando-847468-32.html",
 "f": "Diario de Navarra",
@@ -235,6 +270,13 @@
 {
 "t": "Uno de cada tres navarros pasa al menos ocho horas al día solo",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/29/tres-navarros-pasa-ocho-horas-dia-846280-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-29T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "El peligro de cruzar las pasarelas del Arga",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/29/peligro-cruzar-pasarelas-arga-847458-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-29T04:00Z",
 "c": "Navarra"
@@ -422,13 +464,6 @@
 "c": "Navarra"
 },
 {
-"t": "La Casa de la Juventud de Pamplona inicia inscripciones para torneos de Mario Kart y Super Smash Bros",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-casa-de-la-juventud-de-pamplona-abre-las-inscripciones-para-sus-torneos-de-mario-kart-y-super-smash-bros/",
-"f": "Pamplona Actual",
-"d": "2026-12-28T13:18Z",
-"c": "Navarra"
-},
-{
 "t": "Unos 330 navarros que viven en el extranjero trasladan al Gobierno foral su deseo de regresar",
 "u": "https://navarracapital.es/unos-330-navarros-que-viven-en-el-extranjero-trasladan-al-gobierno-foral-su-deseo-de-regresar/",
 "f": "Navarra Capital",
@@ -447,13 +482,6 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/mamen-sadaba-sobre-centenario-cabalgata-pamplona-seccion-calenrradio-cope-cambian-formas-fondo-20261228_3500566.html",
 "f": "COPE",
 "d": "2026-12-28T12:36Z",
-"c": "Navarra"
-},
-{
-"t": "Pamplona resuelve de mutuo acuerdo la concesión de 20 puntos de recarga de vehículo eléctrico que revertirán al Ayuntamiento",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/pamplona/2026/12/28/pamplona-resuelve-mutuo-acuerdo-concesion-20-puntos-recarga-vehiculo-electrico-revertiran-ayuntamiento-847409-17.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T12:29Z",
 "c": "Navarra"
 },
 {
@@ -602,20 +630,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-28T04:00Z",
 "c": "Cultura"
-},
-{
-"t": "Fotos del Belén Viviente de San Adrián",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tierra-estella/2026/12/28/fotos-belen-viviente-san-adrian.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos del Belén Viviente de Peralta",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tafalla-zona-media/2026/12/28/fotos-belen-viviente-peralta.html",
-"f": "Diario de Navarra",
-"d": "2026-12-28T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "La empresa de Bera que nació en un gallinero y hoy exporta sus máquinas para hacer pan a cinco continentes",
