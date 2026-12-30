@@ -3,7 +3,7 @@
 name: Precio de la luz
 on:
   schedule:
-    - cron: '7,23,38,53 18-21 * * *'   # GitHub se salta pasadas: mejor muchas (si ya está el de mañana, no hace nada)
+    - cron: '7,37 13-21 * * *'   # GitHub se salta pasadas y las retrasa horas (30 dic. 2026): la que entre por la tarde se queda esperando a las 20:16
     - cron: '12 23,3,5,7 * * *'
   push:
     branches: [main]
@@ -11,17 +11,19 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: luz
+concurrency: luz-${{ github.event_name }}   # si una pasada está esperando, un push o una pasada a mano no se quedan en la cola
 jobs:
   luz:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: tools
       - name: Leer el precio de la luz
         run: python3 tools/luz.py
+        env:
+          LUZ_ESPERA: ${{ github.event_name == 'schedule' && '1' || '' }}
       - name: Publicar en la rama «luz»
         run: |
           [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }

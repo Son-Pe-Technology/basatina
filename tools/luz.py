@@ -25,7 +25,18 @@ def lee(j, f):
     return L if len(L) >= 23 and all(-1 < p < 5 for _, p in L) else None
 
 
-def main():
+def espera(hoy):
+    """Solo en las pasadas programadas: si faltan menos de 5 horas para las 20:16, se espera, porque GitHub puede no lanzar otra a su hora."""
+    ya = datetime.datetime.now(ZoneInfo('Europe/Madrid')); q = (ya.replace(hour=20, minute=16, second=0) - ya).total_seconds()
+    if not os.environ.get('LUZ_ESPERA') or not 0 < q < 5 * 3600: return
+    try:
+        if (hoy + datetime.timedelta(days=1)).isoformat() in baja(VIEJO + '?t=%d' % time.time())['dias']: return
+    except Exception: pass
+    print('Espero %d min a que salga el precio de mañana' % (q // 60), flush=True); time.sleep(q)
+
+
+def main(n=0):
+    if not n: espera(datetime.datetime.now(ZoneInfo('Europe/Madrid')).date())
     hoy = datetime.datetime.now(ZoneInfo('Europe/Madrid')).date()
     try: viejo = baja(VIEJO + '?t=%d' % time.time())['dias']
     except Exception as e: viejo = {}; print('Sin archivo anterior:', type(e).__name__)
@@ -37,6 +48,8 @@ def main():
         except Exception as e: print(s, type(e).__name__, e); continue
         if p: out[s] = p
         else: print(s, 'todavía sin precios')
+    if os.environ.get('LUZ_ESPERA') and datetime.datetime.now(ZoneInfo('Europe/Madrid')).hour in (20, 21) and (hoy + datetime.timedelta(days=1)).isoformat() not in out and n < 6:
+        time.sleep(600); return main(n + 1)
     if out == viejo or not out: print('Nada nuevo que publicar'); return
     os.makedirs(PUB, exist_ok=True)
     json.dump({'hecho': datetime.datetime.now(ZoneInfo('Europe/Madrid')).isoformat(timespec='minutes'), 'dias': out},
