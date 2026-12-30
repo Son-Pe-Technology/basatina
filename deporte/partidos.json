@@ -6324,19 +6324,6 @@
    "res": ""
   },
   {
-   "id": "fnb55855",
-   "dep": "balonc",
-   "comp": "1ª Autonómica femenina",
-   "o": 6,
-   "loc": "CB Noain Azul",
-   "vis": "Lagunak",
-   "f": "2027-01-16",
-   "h": "18:30",
-   "lugar": "Pdvo. Mun. Noain, Noain",
-   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
-   "res": ""
-  },
-  {
    "id": "fnb55369",
    "dep": "balonc",
    "comp": "2ª División masculina (fase navarra)",
@@ -8150,6 +8137,19 @@
    "res": "",
    "cat": "Juvenil",
    "gr": ""
+  },
+  {
+   "id": "fnb55855",
+   "dep": "balonc",
+   "comp": "1ª Autonómica femenina",
+   "o": 6,
+   "loc": "CB Noain Azul",
+   "vis": "Lagunak",
+   "f": "2027-01-17",
+   "h": "09:45",
+   "lugar": "Pdvo. Mun. Noain, Noain",
+   "url": "https://www.fnbaloncesto.com/resultados-y-clasificaciones/",
+   "res": ""
   },
   {
    "id": "fnb56071",
