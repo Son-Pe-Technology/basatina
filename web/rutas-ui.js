@@ -123,6 +123,7 @@ document.head.insertAdjacentHTML('beforeend', `<style>
 .ruAcc{display:flex;flex-direction:column;gap:8px;margin:4px 0 12px}
 .ruAcc .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px}
 .ruAcc2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ruFed .btn{width:100%;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:7px}
 .ruAcc3{display:flex;justify-content:center;gap:18px;margin-top:2px}
 .ruAcc3 button{background:none;border:0;color:var(--mut);font-size:12.5px;display:inline-flex;align-items:center;gap:5px;padding:4px}
 .ruSec{font-size:16px;margin:0 0 6px;color:var(--txt);display:flex;align-items:center;gap:7px}
@@ -235,6 +236,8 @@ function ruLista(mas) {
 }
 
 // ---------- ficha de una ruta ----------
+// senderos con ficha en el buscador de la Federación Navarra de Montaña (el enlace lo pone tools/rutas.py)
+const ruFed = r => /^https?:\/\/senderos\.nafarmendi\.org\//.test(r.web || '');
 function ruFicha(r) {
   // puntos de interés: del mismo tipo y a menos de 300 m (p. ej. cinco dólmenes del mismo collado) sale solo el primero
   if (r.wp && !r._wpf) {const o = []; r.wp.forEach(w => {if (!o.some(v => v[1] === w[1] && Math.abs(v[0] - w[0]) < 0.3)) o.push(w);}); r.wp = o; r._wpf = 1;}
@@ -265,7 +268,10 @@ function ruFicha(r) {
     <div><span>${ruI('trend-down', 16)} ${ruT('Bajada')}</span><b>${r.dn} m</b></div></div>
    <div class="ruAcc" id="ruAcc">
     <div class="ruAcc2"><button class="btn" id="ruGpx">${ruI('download-simple', 17)} ${ruT('GPX')}</button><button class="btn" id="ruIr">${ruI('car', 17)} ${ruT('Cómo llegar')}</button></div>
-    <div class="ruAcc3"><button id="ruSh">${ruI('share-network', 15)} ${ruT('Compartir')}</button>${r.osm ? `<button id="ruOsm">${ruI('map-trifold', 15)} OpenStreetMap</button>` : ''}${r.web ? `<button id="ruWeb">${ruI('arrow-square-out', 15)} ${ruT('Web oficial')}</button>` : ''}</div></div>
+    <div class="ruAcc3"><button id="ruSh">${ruI('share-network', 15)} ${ruT('Compartir')}</button>${r.osm ? `<button id="ruOsm">${ruI('map-trifold', 15)} OpenStreetMap</button>` : ''}${r.web && !ruFed(r) ? `<button id="ruWeb">${ruI('arrow-square-out', 15)} ${ruT('Web oficial')}</button>` : ''}</div></div>
+   ${ruFed(r) ? `<div class="card ruFed"><h3 class="ruSec">${ruI('signpost')} ${ruT('Sendero señalizado')}</h3>
+    <div class="note">${ruT('Está en el buscador de senderos de la Federación Navarra de Deportes de Montaña y Escalada. Antes de salir, mira allí si hay avisos o cambios.')}</div>
+    <button class="btn" id="ruWeb">${ruI('arrow-square-out', 17)} ${ruT('Ver en la web de la federación')}</button></div>` : ''}
    <div class="card" style="padding:12px 10px 10px"><h3 class="ruSec">${ruI('mountains')} ${ruT('Perfil')}</h3>${ruPerfil(r)}
     <div id="ruPfT" class="note" style="min-height:2.9em;margin-top:2px">${ruT('Desliza el dedo por la gráfica (o toca la ruta en el mapa) para ver la altitud de cada punto.')}</div>
     ${r.ps ? `<div class="ruPenL">${RU_PEN.map(([m, c], i) => `<span><i style="background:${c}"></i>${i ? (i < 4 ? RU_PEN[i - 1][0] + '–' + m : '+' + RU_PEN[3][0]) : '0–' + m} %</span>`).join('')}</div>` : ''}</div>
