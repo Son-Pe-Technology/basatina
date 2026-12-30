@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 8 dic. 2026: widget grande «BasatiNA · Navarra hoy» (NavarraWidget.java): tiempo, río Arga y titulares -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="14dp"
+    android:background="@drawable/widget_navarra_bg">
+
+    <!-- cabecera -->
+    <LinearLayout android:id="@+id/nwCab" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Basati" android:textColor="#1E2A1C" android:textSize="17sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="NA" android:textColor="#D9432B" android:textSize="17sp" android:textStyle="bold" />
+        <TextView android:id="@+id/nwSitio" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="10dp" android:text="Pamplona" android:textColor="#4A5A48" android:textSize="13sp"
+            android:maxLines="1" android:ellipsize="end" />
+        <TextView android:id="@+id/nwHora" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="" android:textColor="#7A8A78" android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- tiempo -->
+    <LinearLayout android:id="@+id/nwTiempo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@drawable/widget_navarra_caja" android:padding="10dp">
+        <TextView android:id="@+id/nwTemp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="—" android:textColor="#1E2A1C" android:textSize="40sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:orientation="vertical">
+            <TextView android:id="@+id/nwCielo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="" android:textColor="#2E6B34" android:textSize="15sp" android:textStyle="bold" />
+            <TextView android:id="@+id/nwDet" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Cargando el tiempo…" android:textColor="#4A5A48" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- río -->
+    <LinearLayout android:id="@+id/nwRioFila" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/nwRioDot" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="●" android:textColor="#2FA866" android:textSize="14sp" android:layout_marginEnd="6dp" />
+        <TextView android:id="@+id/nwRio" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Arga en Burlada" android:textColor="#1E2A1C" android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- titulares -->
+    <TextView android:id="@+id/nwNotCab" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:text="ÚLTIMAS NOTICIAS" android:textColor="#2E6B34"
+        android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.06" />
+    <TextView android:id="@+id/nwN1" style="@style/WidgetTitular" />
+    <TextView android:id="@+id/nwN2" style="@style/WidgetTitular" />
+    <TextView android:id="@+id/nwN3" style="@style/WidgetTitular" />
+    <TextView android:id="@+id/nwN4" style="@style/WidgetTitular" />
+    <TextView android:id="@+id/nwN5" style="@style/WidgetTitular" />
+</LinearLayout>
