@@ -1,0 +1,25 @@
+# Flora y fauna: lo que ve la gente cada mes, invasoras y protegidas (tools/especies_extra.py). Día 12 de cada mes.
+name: Flora y fauna, vistas e invasoras
+on:
+  push:
+    branches: [main]
+    paths: ['tools/especies_extra.py']
+  schedule:
+    - cron: '41 4 12 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u tools/especies_extra.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add docs/especies/extra.json tools/especies_extra_info.txt
+          git commit -m "Flora y fauna: vistas e invasoras" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase -X theirs && git push && break; sleep $((i*15)); done
