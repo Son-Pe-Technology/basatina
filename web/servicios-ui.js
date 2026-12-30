@@ -362,8 +362,8 @@ svSec('enp',`<div class="card"><b>🏞️ Patrimonio natural protegido</b><div c
   <div class="card"><b>🗺️ Todos los espacios</b><select class="town" id="epFig" style="width:100%;margin-top:6px"></select><input class="town" id="epQ" type="search" placeholder="🔎 Buscar por nombre" style="width:100%;box-sizing:border-box;margin-top:6px">
   <div style="position:relative;margin-top:8px"><canvas id="epc" height="360"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="epcIn">＋</button><button class="btn mtb" id="epcOut">－</button></div></div>
   <div id="epFicha"></div><div id="epList" style="margin-top:6px"></div></div>
-  <div class="card"><b>🥾 Normas al visitar</b><div class="note">Ve por los caminos señalizados, no dejes basura, no hagas fuego, lleva al perro atado, no cojas plantas, rocas ni animales y respeta las zonas de nidificación y los cierres temporales. En las reservas naturales e integrales el acceso puede estar limitado: infórmate antes.</div></div>`);
-const epL=()=>(window.SERVICIOS&&SERVICIOS.enp)||[];
+  <div class="card"><b>🥾 Normas al visitar</b><div class="note">Ve por los caminos señalizados, no dejes basura, no hagas fuego, no cojas plantas, rocas ni animales y respeta los nidos y los cierres temporales. El perro, siempre atado; en muchas reservas naturales no puede entrar. Las normas de cada sitio están en su ficha.</div></div>`);
+const epL=()=>window.epJuntos?epJuntos():(window.SERVICIOS&&SERVICIOS.enp)||[];   // 30 dic. 2026: el mismo sitio con varias figuras, en una sola ficha (enp-plus.js)
 const epCol=f=>/parque/i.test(f)?'#2e7d32':/integral/i.test(f)?'#1b5e20':/reserva/i.test(f)?'#00897b':/enclave/i.test(f)?'#7cb342':/monumento|[áa]rbol/i.test(f)?'#795548':/recreativ/i.test(f)?'#f9a825':/paisaje/i.test(f)?'#8e24aa':/zepa|aves/i.test(f)?'#1e88e5':/zec|lic|natura/i.test(f)?'#26a69a':'#43a047';
 function epFicha(o){const el=document.getElementById('epFicha');if(!o){el.innerHTML='';return;}
   el.innerHTML=`<div class="st" style="align-items:flex-start;border:2px solid ${epCol(o.fig)};border-radius:12px;padding:8px;margin-top:8px"><div style="flex:1"><b>${esc(o.n)}</b><div class="s">${esc(o.fig)}${o.cod?' · '+esc(o.cod):''}${o.ha?' · '+fmtN(o.ha,0)+' ha':''}</div>${o.eu?`<div class="s">Euskaraz: ${esc(o.eu)}</div>`:''}${o.d?`<div class="s">🌳 ${esc(o.d)}</div>`:''}
@@ -384,7 +384,7 @@ function epLista(){const q=SV_N(document.getElementById('epQ').value.trim()),L=e
   const el=document.getElementById('epList');el.innerHTML=(L.length>60?`<div class="note">${L.length} espacios. Busca o elige una figura para ver menos.</div>`:'')+L.slice(0,60).map((o,i)=>`<div class="st" data-i="${i}" style="cursor:pointer"><div style="flex:1"><b><span style="color:${epCol(o.fig)}">●</span> ${esc(o.n)}</b><div class="s">${esc(o.fig)}</div></div></div>`).join('');
   el.querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{const o=L[+d.dataset.i];EPSEL=o;epFicha(o);if(o.r){let s=90,n=-90,w=180,e=-180;o.r.forEach(r=>r.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);}));EPM.fit(s,n,w,e);}else EPM.fit(o.pt[0]-.02,o.pt[0]+.02,o.pt[1]-.03,o.pt[1]+.03);document.getElementById('epc').scrollIntoView({behavior:'smooth'});});}
 function epInit(){svLoad('servicios.js','SERVICIOS',()=>{if(!EPM){EPM=NavMap('epc',epDraw,epTap);mapBtns('epc',EPM);}epRender();setTimeout(()=>{EPM.draw();EPM.base();},60);});}
-svHook('enp',epInit);
+svHook('enp',()=>epInit());
 
 /* ---------- 🦉 FLORA, FAUNA Y SETAS DE NAVARRA (web/especies.js) ---------- */
 let BIQ='',BITP='',BIG='',BIZ='',BIMES=false,BIN=40,BISEL=null;

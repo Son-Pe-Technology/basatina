@@ -488,3 +488,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Comprobado con AEMET (Pamplona, 1981-2010): el cálculo da 11,9° y 723 litros; AEMET mide 12,9° y 674.
 - `om-casa.js`: el plan B ya no responde si se piden más de 7 días atrás (los que faltaban salían como 0 litros).
 - Récords de Pamplona: puestos a mano desde la web de AEMET; revisarlos de vez en cuando.
+
+## Espacios protegidos (30 dic. 2026)
+- `web/enp-plus.js` manda sobre las funciones `ep…` de `servicios-ui.js`. Junta en una ficha el mismo sitio con varias figuras (207 registros de IDENA -> 175 sitios; tabla `IGUAL`).
+- `web/enp-textos.js` (`ENP_TX`): textos propios sacados de los decretos de LexNavarra, normas de visita (`v`), perros (`p`), estado (`e`) y decreto (`r`). No poner una norma que no diga un decreto o la web del parque.
+- `p:'plan'`: reservas con plan de 2017 o 2023 cuyo anexo no esta en LexNavarra; falta leerlo en el Boletin Oficial de Navarra.
+- espaciosnaturales.navarra.es y navarra.es/home_es no responden desde fuera de Espana: comprobar desde un movil de aqui.
