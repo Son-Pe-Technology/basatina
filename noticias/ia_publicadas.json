@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "4f8c4885ab06",
+   "pub": "2026-12-30T15:05Z",
+   "titulo": "Carcastillo inicia los trámites para construir una variante de la NA-128",
+   "texto": "El Gobierno de Navarra ha sacado a licitación la redacción del proyecto constructivo de una variante en la NA-128 a su paso por Carcastillo, con el objetivo de sacar el tráfico pesado del centro del municipio. Según la Dirección General de Obras Públicas e Infraestructuras, unos 2.000 vehículos atraviesan diariamente la localidad, de los cuales 340 son camiones y vehículos de transporte de mercancías, además de maquinaria agrícola que genera congestión.\n\nLa directora general María Torres ha explicado que la variante responderá a varios objetivos: reducir la congestión en el casco urbano, mejorar la seguridad en las carreteras por las que circula ese volumen de tráfico, y disminuir los problemas derivados del ruido y la contaminación que afectan a los residentes. Torres ha subrayado también que la obra contribuirá a fortalecer las conexiones viarias en las áreas rurales de Navarra y a facilitar los desplazamientos en esas zonas.\n\nEl proyecto se apoyará en la memoria técnica elaborada por el Ayuntamiento de Carcastillo, en la que ya se recogía una solución específica para este problema. Ese documento servirá de base para que los redactores del proyecto definan una propuesta viable técnicamente y consensuada con las partes implicadas.",
+   "pueblo": "Carcastillo",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/carcastillo-avanza-hacia-una-variante-para-sacar-del-casco-urbano-el-trafico-pesado-que-va-a-aragon/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tafalla-zona-media/2026/12/30/licitada-redaccion-proyecto-construccion-variante-na-128-paso-carcastillo-847641-24.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "c57d76cb5168",
    "pub": "2026-12-30T14:33Z",
    "titulo": "Navarra invierte 4 millones en trabajos forestales para 2027",
@@ -91,7 +110,12 @@
     "t": "2026-12-30T14:11Z",
     "q": "Sonia"
    },
-   "clave": "tiempo-2026-12-30-tarde"
+   "clave": "tiempo-2026-12-30-tarde",
+   "eu": {
+    "titulo": "Eguraldia arratsaldean eta gauean: hodeiak, euri eskasa iparrean eta haizea Baztanen",
+    "texto": "Ohar horia elurragatik eta izotzagatik Nafarroako Pirineoan, ostegunean 06:00etatik 23:59ra.\n\nArratsaldean zerua hodeitsu egongo da Nafarroa osoan. Tenperatura maximoak 10 gradu inguruan ibiliko dira Pirineoan, Sakanan eta Aralarren, Ultzaman, Esteribarren eta Auritzen, eta Pirineoaurrean, eta Iruñean, Lizarrerrian, Erdialdean eta Erribera aldean, berriz, 8 graduan geratuko dira. Beroena Doneztebe izango da, 14 gradurekin. Ez da euri esanguratsurik egongo eskualde batean ere.\n\nGauean hodei gehiago egongo dira eta lehen euri ahulak helduko dira. Baztanen eta Bidasoan 5,7 litro inguru espero dira, 69 km/h-ra arteko boladekin. Sakanan eta Aralarren 2,1 litro inguru bilduko dira, 58 km/h-ko haizearekin. Ultzaman, Esteribarren eta Auritzen 2,3 litro inguru metatuko dira, eta Pirineoan ere 2,3 litro inguru izango dira. Pirineoaurreak litro 1 besterik ez du jasoko. Iruña, Lizarrerria, Erdialdea eta Erribera ia euririk gabe egongo dira, eta Lizarrerrian eta Erribera Garaian haize moderatua izango da, 53 eta 52 km/h-koa hurrenez hurren.\n\nTenperatura minimoak nabarmen jaitsiko dira. Pikatua izango da herri hotzena, -1 gradurekin. Baztanen 6 gradu inguru izango dira, eta Iruñean, Lizarrerrian eta Erriberan 3 eta 5 gradu artean.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk jasoa.",
+    "h": "558dacb7c9"
+   }
   },
   {
    "id": "91f8a9a88dcd",
@@ -2594,26 +2618,7 @@
      "u": "https://navarracapital.es/la-decoradora-navarra-que-dirige-el-balneario-con-el-agua-mineral-mas-salada-de-europa/"
     }
    ]
-  },
-  {
-   "id": "5384562472fe",
-   "pub": "2026-12-18T18:03Z",
-   "titulo": "Casa Abaigar abrirá como hotel boutique en otoño de 2027",
-   "texto": "Tres Reyes Hoteles inicia la rehabilitación del emblemático edificio neomudéjar Casa Abaigar, en Pamplona, para convertirlo en su cuarto establecimiento hotelero. La apertura está prevista para otoño de 2027, con un alojamiento de cuatro estrellas que dispondrá de 41 habitaciones y suites de diseño clásico y elegante.\n\nEl inmueble, construido en 1899 por el arquitecto pamplonés Ángel Goicoechea Lizarraga, albergó hasta 2023 la sede de la Mancomunidad de la Comarca de Pamplona. Ahora se transformará en el Hotel Boutique Casa Abaigar by Tres Reyes Hoteles, conservando sus elementos más singulares: la fachada neomudéjar, carpinterías originales y escaleras históricas. El proyecto también mejorará la eficiencia energética del edificio e incorporará instalaciones modernas para satisfacer las exigencias del huésped contemporáneo.\n\nLa cadena hotelera, con presencia en Pamplona desde 1963 con el Hotel Tres Reyes Pamplona, gestiona también los Antique Pamplona Tres Reyes Apartments en el Casco Viejo y el Hotel Tres Reyes San Sebastián, inaugurado en diciembre de 2021. Casa Abaigar se ubicará en el centro histórico, frente a Baluarte y El Corte Inglés. El nuevo hotel ofrecerá servicio de desayuno, bar, terraza y room service. El estudio Ilmio Design dirige el proyecto, que busca devolver la vida a un edificio con más de 125 años de historia mientras respeta su valor patrimonial.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/18/comienza-rehabilitacion-casa-abaigar-nuevo-hotel-boutique-pamplona-fecha-apertura-846424-16.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/tres-reyes-hoteles-preve-abrir-casa-abaigar-en-otono-de-2027/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-30T12:44Z"
+ "t": "2026-12-30T15:05Z"
 }
