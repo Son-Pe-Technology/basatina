@@ -6,6 +6,7 @@ const fs=require('fs'),vm=require('vm'),W={};W.window=W;const C=vm.createContext
 for(const f of ['servicios','caza','rutas','enp-textos'])vm.runInContext(fs.readFileSync('web/'+f+'.js','utf8'),C);
 const plus=fs.readFileSync('web/enp-plus.js','utf8'),saca=(a,b)=>{const i=plus.indexOf(a),j=plus.indexOf(b,i);if(i<0||j<0)throw new Error('falta '+a);return plus.slice(i,j);};
 vm.runInContext(saca('const PRE={','const ARB=')+saca('const clave=','const tx=')+';window.JUNTOS=epJuntos();',C);
+const CLA=r=>/^o/.test(r.id)?r.id:r.n+'|'+Math.round(r.km);   // los «o…» son fijos; los «i…» cambian en cada pasada
 const km=(a,b)=>{const r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),y=(b[0]-a[0])*r;return 6371*Math.hypot(x,y);};
 const den=(p,r)=>{let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const [ay,ax]=r[i],[by,bx]=r[j];if((ay>p[0])!==(by>p[0])&&p[1]<(bx-ax)*(p[0]-ay)/(by-ay)+ax)c=!c;}return c;};
 const caja=R=>{let a=99,b=-99,c=99,d=-99;R.forEach(r=>r.forEach(q=>{a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1]);}));return [a,b,c,d];};
@@ -16,8 +17,9 @@ const BU=W.SERVICIOS.bus.filter(o=>/^(tuc|bus|nbus)$/.test(o.k)&&o.pt),PASO=.05,
 for(const r of W.RUTAS.rutas){const M=[];for(let i=1;i<r.lin.length;i++){const a=r.lin[i-1],b=r.lin[i],n=Math.max(1,Math.round(km(a,b)/PASO));for(let k=0;k<n;k++)M.push([a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n]);}
   const f=r.km/M.length,o={},E=EP.map(e=>[e,M.filter(p=>en(p,e)).length*f]).filter(x=>x[1]>=.1).map(([e,k])=>[e.k,e.n,e.p,e.e,+k.toFixed(1)]);if(E.length)o.r=E;
   const c=M.filter(p=>CZ.some(z=>en(p,z))).length*f;if(c>=.2)o.c=+c.toFixed(1);
-  if(!r.circ){const u=r.lin[r.lin.length-1],b=BU.map(s=>[s,km(u,s.pt)]).sort((x,y)=>x[1]-y[1])[0];if(b&&b[1]<2)o.b=[b[0].k==='tuc'?'villavesa':'autobús',Math.round(b[1]*100)*10];}
-  if(Object.keys(o).length)out[r.n+'|'+Math.round(r.km)]=o;}
+  if(!r.circ)[['b',r.lin[r.lin.length-1]],['a',r.lin[0]]].forEach(([q,u])=>{if(q==='a'&&!/^o(7201036|6684758)/.test(r.id))return;   // «a»: el otro extremo, para las etapas que camino-santiago.js da la vuelta
+    const b=BU.map(s=>[s,km(u,s.pt)]).sort((x,y)=>x[1]-y[1])[0];if(b&&b[1]<2)o[q]=[b[0].k==='tuc'?'villavesa':'autobús',Math.round(b[1]*100)*10];});
+  if(Object.keys(o).length)out[CLA(r)]=o;}
 fs.writeFileSync('web/rutas-extra.js','// Lo que cruza cada ruta a pie. Generado por tools/rutas_extra.js\nwindow.RUTAS_X='+JSON.stringify(out)+';\n');
 const V=Object.values(out);console.log(W.RUTAS.rutas.length,'rutas · con espacios',V.filter(o=>o.r).length,'· sin perro',V.filter(o=>(o.r||[]).some(e=>/^(no|prohibido)$/.test(e[2]))).length,'· caza',V.filter(o=>o.c).length,'· lineales con parada',V.filter(o=>o.b).length,'de',W.RUTAS.rutas.filter(r=>!r.circ).length,'· sitios',EP.length,'zonas',CZ.length);
-W.RUTAS.rutas.filter(r=>((out[r.n+'|'+Math.round(r.km)]||{}).r||[]).some(e=>/^(no|prohibido)$/.test(e[2]))).slice(0,40).forEach(r=>console.log(r.n,JSON.stringify(out[r.n+'|'+Math.round(r.km)].r)));
+W.RUTAS.rutas.filter(r=>((out[CLA(r)]||{}).r||[]).some(e=>/^(no|prohibido)$/.test(e[2]))).slice(0,40).forEach(r=>console.log(r.n,JSON.stringify(out[CLA(r)].r)));
