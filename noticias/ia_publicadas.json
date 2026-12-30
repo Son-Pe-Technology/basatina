@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-30",
+   "pub": "2026-12-30T04:40Z",
+   "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte",
+   "texto": "Miércoles de cielo nublado en toda Navarra. El norte húmedo será la zona más afectada por las precipitaciones. Baztan y Bidasoa concentrarán la lluvia más importante, con unos 2.6 litros previstos y máximos puntuales de 5.5 litros, sobre todo por la tarde y la noche, con una probabilidad de lluvia del 90 por ciento.\n\nSakana y Aralar registrarán precipitaciones débiles, con unos 0.8 litros, con probabilidad del 70 por ciento. Ultzama, Esteribar y Auritz tendrán unos 0.9 litros con probabilidad del 65 por ciento. El Pirineo de Roncal y Salazar verá unos 0.3 litros con probabilidad del 35 por ciento. Pamplona y Cuenca apenas tendrán lluvia, con 0.1 litros y probabilidad del 30 por ciento.\n\nEl sur estará prácticamente seco. Prepirineo, Tierra Estella, Zona Media, Ribera Alta y Ribera no registrarán precipitaciones significativas, con probabilidades de lluvia entre el 5 y el 20 por ciento.\n\nLas temperaturas serán suaves. Mínimas entre 2 y 5 grados, con Pikatua como punto más frío con 0 grados. Máximas entre 8 y 13 grados, siendo Doneztebe el más cálido con 14 grados. Cielo nublado en todas las comarcas sin cambios a lo largo del día.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Eguraldia gaur Nafarroan: hodeiak eta euria iparraldean",
+    "texto": "Asteazkena hodeitsua izango da Nafarroa osoan. Iparraldea, hezea, izango da euriek gehien jotako eremua. Baztanen eta Bidasoan egingo du euri gehien: 2.6 litro inguru aurreikusten dira, eta une jakinetan gehienez 5.5 litro, batez ere arratsaldean eta gauean. Euri egiteko probabilitatea ehuneko 90 da.\n\nSakanan eta Aralarren euri ahulak egingo du, 0.8 litro inguru, ehuneko 70eko probabilitatearekin. Ultzaman, Esteribarren eta Auritzen 0.9 litro inguru egingo du, ehuneko 65eko probabilitatearekin. Erronkari eta Zaraitzuko Pirinioan 0.3 litro inguru egingo du, ehuneko 35eko probabilitatearekin. Iruñean eta Iruñerrian ia ez du euririk egingo: 0.1 litro eta ehuneko 30eko probabilitatea.\n\nHegoaldea ia lehor egongo da. Pirinioaurrean, Lizarrerrian, Erdialdean, Erribera Garaian eta Erriberan ez da euri esanguratsurik egingo; euria egiteko probabilitatea ehuneko 5 eta 20 artekoa izango da.\n\nTenperaturak epelak izango dira. Minimoak 2 eta 5 gradu artekoak izango dira, eta Pikatua izango da punturik hotzena, 0 graduan. Maximoak 8 eta 13 gradu artekoak izango dira, eta Doneztebe izango da beroena, 14 graduan. Eskualde guztietan zerua hodeitsu egongo da egun osoan, aldaketarik gabe.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bildurik.",
+    "h": "a8c2bde5c6"
+   }
+  },
+  {
    "id": "456de0da6c69",
    "pub": "2026-12-29T21:05Z",
    "titulo": "Osasuna abre el 82% de sus entrenamientos al público en 2026",
@@ -161,34 +185,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2026-12-29",
-   "pub": "2026-12-29T13:20Z",
-   "titulo": "El tiempo esta tarde y noche: despejado y sin lluvia en toda Navarra",
-   "texto": "Esta tarde el cielo será mayormente despejado en las comarcas del sur y centro de Navarra, con máximas de 14 grados en la Ribera y Ribera Alta, 12 grados en Baztan y Bidasoa y Zona Media, y 11 grados en Pamplona, Prepirineo y Tierra Estella. En el norte, Pirineo, Sakana y Aralar alcanzarán 10 grados, mientras que Ultzama, Esteribar y Auritz se quedarán en 8 grados. No se esperan lluvias en ningún punto. En el Prepirineo y la Ribera habrá rachas de viento de hasta 54 y 52 kilómetros por hora respectivamente.\n\nDurante la noche, el cielo se nublará en casi toda Navarra, excepto en la Ribera donde se prevé niebla. Las temperaturas bajarán de forma generalizada. Auritz será el lugar más frío esta noche, con mínima de 0 grados. No se prevén precipitaciones.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "rev": {
-    "t": "2026-12-29T13:20Z",
-    "q": "Sonia"
-   },
-   "clave": "tiempo-2026-12-29-tarde",
-   "eu": {
-    "titulo": "Arratsaldean eta gauean, zerua garbi eta euririk gabe Nafarroa osoan",
-    "texto": "Arratsaldean zerua nagusiki garbi egongo da Nafarroako hegoaldeko eta erdialdeko eskualdeetan. Gehienezko tenperaturak 14 gradukoak izango dira Erriberan eta Erribera Garaian, 12 gradukoak Baztanen, Bidasoan eta Erdialdean, eta 11 gradukoak Iruñean, Pirinioaurrean eta Lizarraldean. Iparraldean, Pirinioetan, Sakanan eta Aralarren 10 gradu izango dira, eta Ultzaman, Esteribarren eta Auritzen 8 graduan geratuko da tenperatura. Ez da euririk espero inon. Pirinioaurrean eta Erriberan haize-boladak izango dira, 54 eta 52 kilometro orduko arte, hurrenez hurren.\n\nGauean, hodeiak sartuko dira Nafarroa ia osoan, Erriberan izan ezik, han behelainoa aurreikusten baita. Tenperaturak orokorrean jaitsiko dira. Auritz izango da gaur gauean lekurik hotzena, 0 graduko minimoarekin. Ez da prezipitaziorik espero.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "bcd98e5fc0"
-   }
   },
   {
    "id": "99ed24f486a7",
@@ -692,31 +688,6 @@
    "rev": {
     "t": "2026-12-28T13:23Z",
     "q": "Sonia"
-   }
-  },
-  {
-   "id": "tiempo-2026-12-28",
-   "pub": "2026-12-28T13:07Z",
-   "titulo": "El tiempo esta tarde y noche: nublado y vientos fuertes en el norte",
-   "texto": "La tarde de hoy lunes transcurrirá con cielo nublado en la mayor parte de Navarra. En el Pirineo (Roncal y Salazar) se esperan máximas de 8 grados, mientras que en Baztan y Bidasoa llegarán a 11 grados con probabilidad de lluvia ligera. En la zona central y la Ribera Baja los cielos serán más despejados, con máximas de 11 a 15 grados, siendo Cortes donde se alcanzará la mayor temperatura, con máximos de 16 grados. Se prevén rachas de viento fuertes en el Prepirineo (Aoiz, Lumbier, Sangüesa) y en la Ribera (Tudela, Bardenas), con rachas máximas de 72 y 71 km/h respectivamente.\n\nDurante la noche el cielo seguirá nublado en la mayoría de las comarcas, aunque el Pirineo y el Prepirineo se despejarán. No se esperan lluvias significativas, salvo en Baztan y Bidasoa donde podrían caer unos 0,5 litros. Las temperaturas mínimas oscilarán entre 5 grados en el Pirineo y 10 grados en la Ribera, siendo Pikatua donde se registrará el frío más intenso con mínimas de 2 grados. El viento seguirá siendo notable en cotas altas, con rachas máximas de 71 km/h en el Prepirineo y 63 km/h en el Pirineo.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "clave": "tiempo-2026-12-28-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: hodeiak eta haize indartsua iparraldean",
-    "texto": "Gaur, astelehenean, arratsaldean zeru hodeitsua izango da Nafarroako gehienetan. Pirinioetan (Erronkari eta Zaraitzu) gehienez 8 gradu egingo du, eta Baztanen eta Bidasoan 11 gradura iritsiko da, euri apur bat egiteko aukerarekin. Erdialdean eta Erribera Beherean zerua zabalago egongo da, 11 eta 15 gradu bitarteko tenperatura maximoekin. Cortes izango da tenperatura altuena izango duen lekua, 16 graduko maximoarekin. Haize bolada indartsuak aurreikusi dira Pirinioaurrean (Agoitz, Irunberri, Zangoza) eta Erriberan (Tutera, Bardeak): 72 eta 71 km/h izango dira gehienez, hurrenez hurren.\n\nGauean zerua hodeitsu jarraituko du eskualde gehienetan, nahiz eta Pirinioetan eta Pirinioaurrean zerua zabalduko duen. Ez da euri esanguratsurik espero, Baztanen eta Bidasoan izan ezik, han 0,5 litro inguru erori litezke. Tenperatura minimoak 5 gradutik (Pirinioak) 10 graduraino (Erribera) ibiliko dira, eta Pikatuan nabarituko da hotz gehien, 2 graduko minimoarekin. Haizeak nabarmen jarraituko du leku garaietan, 71 km/h-ko boladekin Pirinioaurrean eta 63 km/h-koekin Pirinioetan.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
-    "h": "ff30a06ef7"
    }
   },
   {
