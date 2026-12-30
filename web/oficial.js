@@ -46,7 +46,7 @@
     mapa:['saih','che','sos'], libre:['saih','che','sos'], sim:['saih','che','aemet'], juego:['saih','che'],
     ciencia:['saih','cnig'], hist:['che','saih'], prev:['saih','aemet','che','copernicus'], caudal:['saih','che','sos'],
     emb:['saih','miteco'], saih:['saih','che'],
-    tiempo:['aemet','meteoalarm','copernicus'], radar:['aemet','euskalmet'], clima:['aemet'],
+    tiempo:['aemet','meteoalarm','copernicus'], radar:['aemet','euskalmet'], clima:['aemet','copernicus'],
     incid:['carreteras','dgt'], camaras:['carreteras','dgt'], puertos:['carreteras','dgt'],
     sismo:['ign','igme'], gas:['minetur'],
     caza:['idena','lexnavarra'], pesca:['idena','lexnavarra'], natura:['lexnavarra','espacios'],
@@ -60,6 +60,7 @@
   const DATOS={
     mtiempo:'mapa © IGN · tiempo: Open‑Meteo · ríos: SAIH Ebro',
     tiempo:'Open‑Meteo (modelos de AEMET, ECMWF y otros) · avisos: Meteoalarm/AEMET · aire y polen: Copernicus CAMS · medidas de ayer: Meteo Navarra',
+    clima:'archivo de Open‑Meteo con ERA5 de Copernicus (CC BY 4.0) · récords: © AEMET',
     radar:'RainViewer (últimas 2 horas) · Rainbow.ai (previsión) · rayos: © EUMETSAT (Meteosat) · fondos: © OpenStreetMap © CARTO, satélite PNOA cedido por © IGN, mapa © IGN',
     salud:'Open‑Meteo (CC BY 4.0) y Copernicus CAMS',
     hist:'Ayuntamiento de Pamplona, CHE (SAIH y notas de prensa), MITECO, Gobierno de Navarra, Plan de inundaciones de Huarte, Consorcio de Compensación de Seguros, Universidad de Zaragoza y prensa (Noticias de Navarra, Onda Vasca)',

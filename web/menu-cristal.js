@@ -40,7 +40,7 @@ const GRUPOS=[
 /* nombre y línea corta de cada apartado */
 const N={noticias:['Noticias BasatiNA','Las noticias de Navarra'],titulares:['Titulares de otros medios','Periódicos y radios de Navarra'],
  tiempo:['El tiempo','Ahora y previsión, pueblo a pueblo'],radar:['Radar y satélite','La lluvia en directo'],nieve:['Nieve'],astro:['Astronomía','El cielo y las estrellas'],
- energia:['Energía','El sol y el viento, hoy'],clima:['Histórico del clima','Cómo fue otros años'],caudal:['Ríos','Caudal y previsión'],emb:['Embalses','Entradas, salidas y niveles'],hist:['Riadas','Crecidas antiguas y mapa'],
+ energia:['Energía','El sol y el viento, hoy'],clima:['Histórico del clima','Tu pueblo, desde 1950'],caudal:['Ríos','Caudal y previsión'],emb:['Embalses','Entradas, salidas y niveles'],hist:['Riadas','Crecidas antiguas y mapa'],
  prev:['Previsión de los ríos','Los próximos días'],sismo:['Actividad sísmica','Terremotos y fallas'],
  pueblos:['Localidades','Todos los pueblos de Navarra'],comarcas:['Comarcas y valles','Comarcas, valles y merindades'],
  biodiversidad:['Flora y fauna','Especies y temporada'],ident:['Identificar','Plantas y aves con una foto'],enp:['Espacios protegidos'],

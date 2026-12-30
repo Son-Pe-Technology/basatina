@@ -228,11 +228,13 @@ const MUNI=[["Abáigar",42.6479,-2.1425,"1"],["Abárzuza / Abartzuza",42.7268,-2
 // El 5.º dato distingue en el desplegable dos entradas con el mismo código de municipio.
 MUNI.push(["Zubiri (Esteribar)",42.9306,-1.5039,"98","z"]);MUNI.sort((a,b)=>a[0].localeCompare(b[0],'es'));
 const MK=x=>x[3]+(x[4]||'');
-function llenaMun(){const s=$('tTown');if(!s)return;const t=TOWNS[TOWN]||TOWNS[0];
+function llenaMun(){['tTown','cTown'].forEach(llenaUno);}   // cTown: histórico del clima (30 dic. 2026)
+function llenaUno(id){const s=$(id);if(!s)return;const t=TOWNS[TOWN]||TOWNS[0];
   let sel=MUNI.find(x=>t[3]&&String(t[3])===x[3]&&Math.abs(x[1]-t[1])<.003&&Math.abs(x[2]-t[2])<.003)||MUNI.find(x=>Math.abs(x[1]-t[1])<.012&&Math.abs(x[2]-t[2])<.015&&(norm(x[0]).includes(norm(t[0].split(/[\/(]/)[0].trim()))||norm(t[0]).includes(norm(x[0].split('/')[0].trim()))));
   s.innerHTML=(sel?'':`<option value="x">${E(t[0])}</option>`)+MUNI.map(x=>`<option value="${MK(x)}">${E(x[0])}</option>`).join('');
   s.value=sel?MK(sel):'x';}
-(function(){const s=$('tTown');if(!s)return;
+(function(){const s=$('tTown');if(!s)return;const c=$('cTown');
+  if(c)c.onchange=e=>{const x=MUNI.find(m=>MK(m)===e.target.value);if(x){aMano();ponPueblo({n:x[0],pt:[x[1],x[2]],m:x[3]});climaFetch();}};
   s.onchange=e=>{const v=e.target.value;if(v==='x')return;const x=MUNI.find(m=>MK(m)===v);if(x){aMano();ponPueblo({n:x[0],pt:[x[1],x[2]],m:x[3]});}};
   const _st=setTown;setTown=function(i){_st(i);try{llenaMun();}catch(e){}};llenaMun();})();
 const _tr=tiempoRender;tiempoRender=function(){const r=_tr.apply(this,arguments);try{pinta();}catch(e){}return r;};
