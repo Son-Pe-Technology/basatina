@@ -50,7 +50,7 @@
     incid:['carreteras','dgt'], camaras:['carreteras','dgt'], puertos:['carreteras','dgt'],
     sismo:['ign','igme'], gas:['minetur'],
     caza:['idena','lexnavarra'], pesca:['idena','lexnavarra'], natura:['lexnavarra','espacios'],
-    monte:['idena','espacios'], energia:['idena','ree'], pueblos:['navarra','turismo'],
+    monte:['idena','espacios'], enp:['espacios','lexnavarra'], energia:['idena','ree'], pueblos:['navarra','turismo'],
     patrimonio:['navarra','turismo'], arte:['navarra','turismo','idena'], cultura:['cultura'], agenda:['cultura','pamplona'], cerca:['salud','navarra'],
     desaparecidos:['cndes','sos'], bus:['mcp','idena'], salud:['copernicus']
   };
@@ -77,7 +77,7 @@
     sismo:'IGN (Red Sísmica Nacional) · fallas: base QAFI (IGME‑CSIC) y estudios universitarios',
     farmacia:'Farmacias de Navarra · Departamento de Salud / IDENA (CC BY 4.0)',
     bus:'IDENA (Gobierno de Navarra y Mancomunidad de la Comarca de Pamplona, CC BY 4.0)',
-    enp:'IDENA (Gobierno de Navarra, CC BY 4.0)',
+    enp:'mapa y datos: IDENA (Gobierno de Navarra, CC BY 4.0) · textos nuestros, a partir de los decretos de cada espacio (LexNavarra), de las webs de los parques y de Wikipedia (CC BY-SA 4.0)',
     biodiversidad:'observaciones: GBIF.org (CC0 / CC BY) · textos: Wikipedia (CC BY-SA 4.0) · fotos: Wikimedia Commons e iNaturalist · sonidos: xeno-canto, iNaturalist y Wikimedia Commons (autor y licencia en cada ficha) · amenaza: Lista Roja de la UICN',
     super:'© colaboradores de OpenStreetMap (ODbL)', peques:'parques infantiles: © OpenStreetMap (ODbL)', mascotas:'© OpenStreetMap (ODbL) · IDENA (CC BY 4.0) · Ayuntamiento de Pamplona',
     padel:'© OpenStreetMap (ODbL) · tiempo: Open‑Meteo', centros:'© OpenStreetMap (ODbL) y Gobierno de Navarra (IDENA)',
