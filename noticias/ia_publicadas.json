@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "c57d76cb5168",
+   "pub": "2026-12-30T14:33Z",
+   "titulo": "Navarra invierte 4 millones en trabajos forestales para 2027",
+   "texto": "La Dirección General de Medio Ambiente ha aprobado una dotación de 4,02 millones de euros para la temporada forestal 2026-2027, lo que supone un incremento del 24% respecto al ejercicio anterior. Los fondos irán destinados a mejorar la sostenibilidad de los bosques navarros mediante repoblaciones, labores silvícolas e infraestructuras.\n\nEl dinero se distribuirá entre 91 entidades públicas locales, que recibirán 3,39 millones, y 25 gestores privados, que obtendrán 627.102 euros. Este reparto refleja la estructura de la propiedad forestal de Navarra, donde aproximadamente el 60% de los terrenos boscosos son comunales o de titularidad municipal. Las entidades públicas se llevan así el 84,3% del total de ayudas, aunque representan el 78% de los perceptores.\n\nEl aumento de fondos de este año es de 970.000 euros más que en 2025-2026, cuando se abonaron 3,05 millones. En aquella campaña beneficiaron a 77 ayuntamientos y concejos, por lo que ahora se suma 14 entidades locales más a la convocatoria. Según los datos disponibles de entonces, cada entidad pública recibió una media de 27.400 euros y cada gestor privado unos 17.400 euros.\n\nEstas subvenciones forman parte de los fondos de la Política Agraria Comunitaria y persiguen conservar el medio natural, proteger el suelo boscoso y favorecer el aprovechamiento ordenado de los recursos madereros. Los trabajos incluidos en estas líneas de ayuda también contribuyen a fortalecer la resistencia de los montes frente a fenómenos climáticos extremos y a prevenir potenciales conatos de fuego.",
+   "pueblo": "Navarra",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-medio-ambiente/116-agentes-entre-entidades-locales-y-responsables-privados-realizaran-trabajos-forestales-en-2027/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/navarra-destina-4-millones-euros-mejorar-bosques-2027-847620-15.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T14:33Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "b61c631cd4eb",
    "pub": "2026-12-30T14:32Z",
    "titulo": "Hallazgo: el perfil inflamatorio del hígado graso puede revelar daño coronario oculto",
@@ -2591,20 +2613,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "82d14f5727ac",
-   "pub": "2026-12-18T14:15Z",
-   "titulo": "Anasinf cumple 30 años con 150 clientes y apuesta por la inteligencia artificial",
-   "texto": "La cooperativa navarra Anasinf alcanza su tercer decenio de actividad en diciembre de este año con una trayectoria marcada por el crecimiento sostenido. Desde que iniciara operaciones en 1996 con apenas una docena de clientes, la compañía ha multiplicado por diez su cartera de empresas, que ahora supera los 150 negocios activos repartidos principalmente entre Navarra y País Vasco. Su plantilla también se ha expandido: de las cuatro personas con las que comenzó, ha pasado a contar con catorce trabajadores.\n\nAinhoa Castellano dirige la empresa desde 2010 y destaca cómo la firma ha sabido adaptarse a las necesidades cambiantes del tejido empresarial. \"Hemos acompañado a las organizaciones en sus transformaciones digitales manteniendo una relación cercana\", explica. Entre sus clientes figuran nombres como Cinfa, Talleres Roiri, Navarban y Artain25. La compañía, con sede en Villava, también ha desarrollado proyectos con valor social para entidades como la Asociación de Personas Sordas de Navarra y colectivos de personas con discapacidad.\n\nLa actividad de Anasinf se organiza en cuatro áreas principales. La primera abarca sistemas, infraestructuras y ciberseguridad, con certificación ISO27001. La segunda se centra en implantación de sistemas ERP, particularmente Odoo. El desarrollo de software personalizado constituye la tercera línea, mientras que la cuarta, más reciente, se dedica a soluciones de inteligencia artificial para empresas que buscan automatizar procesos como la elaboración de presupuestos.\n\nDesde su fundación, Anasinf ha optado por un modelo de economía social que permite que sus empleados participen en el proyecto empresarial. Los fundadores fueron Rafael Castellano, su hija Ainhoa, José Luis Jiménez y Eusebio Baños. Rafael llegó a Navarra después de trabajar décadas en puestos directivos de la multinacional Olivetti con la intención de impulsar un negocio más cercano a los clientes. La facturación ha crecido aproximadamente un diez por ciento en años recientes, según Castellano, quien subraya que persiguen \"un crecimiento equilibrado guiado por los valores de la economía social\".",
-   "pueblo": "Villava",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-navarra-anasinf-celebra-su-30-aniversario-cuadruplicando-la-cartera-de-clientes-y-operando-en-tres-regiones/"
-    }
-   ]
   }
  ],
  "t": "2026-12-30T12:44Z"
