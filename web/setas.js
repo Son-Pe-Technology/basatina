@@ -62,13 +62,14 @@ document.head.appendChild(st);
 const sec=svSec('setas',
 `<div class="card"><b>Índice setero</b><div class="note">¿Es buen momento para salir a por setas? Lo calculamos por comarcas con la lluvia de las últimas semanas, la temperatura, la humedad y las heladas. Es orientativo: nunca damos sitios concretos.</div>
  <div id="seEpoca" class="seTend" style="margin-top:8px"></div></div>
+<div id="seMapaC"></div>
 <div class="card"><div id="seL"><div class="note">Calculando…</div></div><div class="seGran" id="seHora"></div></div>
 <div class="card"><b>Antes de salir</b><div class="note" style="line-height:1.55">
  • <b>No comas nunca una seta que no conozcas al cien por cien.</b> Hay setas mortales muy parecidas a las buenas. Si dudas, llévala a una asociación micológica.<br>
  • Si alguien se encuentra mal después de comer setas: <b>112</b> o el Servicio de Información Toxicológica, <a href="tel:915620420">91 562 04 20</a>. Guarda los restos de las setas.<br>
- • En los <b>parques micológicos</b> (Ultzama, Erro-Burguete-Roncesvalles…) hace falta permiso diario o anual. Fuera de ellos, en Navarra el límite general es de unos 3 kg por persona y día.<br>
+ • En los montes <b>acotados</b> hace falta permiso. Más abajo tienes los precios y cuántas se pueden coger.<br>
  • Usa cesta (deja caer las esporas), corta o gira la seta sin arrancar el suelo y no te lleves las pequeñas ni las pasadas.<br>
- • Avisa de a dónde vas y lleva el móvil cargado: con niebla es muy fácil perderse en el bosque.</div></div>`);
+ • Avisa de a dónde vas y lleva el móvil cargado: con niebla es muy fácil perderse en el bosque.</div></div><div id="seExtra"></div>`);
 try{TITLES.setas='Índice setero';PVS_ESC.setas='bosque';}catch(e){}
 try{if(window.BNA_DATOS)BNA_DATOS.setas='lluvia, temperatura y humedad: Open-Meteo (CC BY 4.0) · cálculo orientativo de BasatiNA';}catch(e){}
 
@@ -134,8 +135,9 @@ function seRender(){
      ${r.tend?`<div class="seTend">${E(r.tend)}</div>`:''}</div></div>`).join('');
   el.querySelectorAll('.seIt').forEach(d=>d.querySelector('.h').onclick=()=>{const k=+d.dataset.k;ABIERTO=ABIERTO===k?-1:k;d.classList.toggle('abierto',ABIERTO===k);
     el.querySelectorAll('.seIt').forEach(o=>{if(o!==d)o.classList.remove('abierto');});});
-  const h=new Date(DATOS.t);$('seHora').textContent='Calculado a las '+String(h.getHours()).padStart(2,'0')+':'+String(h.getMinutes()).padStart(2,'0')+'. Toca una comarca para ver el porqué.';}
+  const h=new Date(DATOS.t);$('seHora').textContent='Calculado a las '+String(h.getHours()).padStart(2,'0')+':'+String(h.getMinutes()).padStart(2,'0')+'. Toca una comarca para ver el porqué.';if(window.sePlus)sePlus();}
 
-svHook('setas',()=>seCarga(false));
+svHook('setas',()=>{seCarga(false);if(window.sePlusAbre)sePlusAbre();});
+window.seDatos=()=>DATOS;window.seAbre=k=>{ABIERTO=k;seRender();const e=document.querySelector('#seL .seIt[data-k="'+k+'"]');if(e)e.scrollIntoView({behavior:'smooth',block:'center'});};
 window.seCalc=seCalc;window.SE_Z=SE_Z;
 })();

@@ -12,7 +12,7 @@ const fN=(v,d)=>v==null?'—':typeof fmtN==='function'?fmtN(v,d):Number(v).toFix
 const dia=t=>new Date(t).toLocaleDateString('es-ES',{day:'numeric',month:'short'});
 const hora=t=>{const d=new Date(t);return (d.toDateString()===new Date().toDateString()?'':dia(t)+' ')+d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');};
 // río, capacidad (hm³) y para qué sirve. Fuentes: informes de embalses de la CHE, MITECO (inventario de presas), Mancomunidad de la
-// Comarca de Pamplona, Plan Director del ciclo del agua de Navarra. Mairaga: sin año, no se encontró fuente fiable.
+// Comarca de Pamplona, Plan Director del ciclo del agua de Navarra. Mairaga: portal.chebro.es/mairaga (obra acabada el 31/12/1988).
 const INF=[
  [/yesa/i,'Río Aragón',447,'En marcha desde 1959. Riega las Bardenas, en Navarra y Aragón, por el canal de Bardenas, y da agua de boca a pueblos de las dos comunidades. La mayor parte del agua queda en la provincia de Zaragoza.'],
  [/itoiz/i,'Río Irati, con el Urrobi',418,'Construido a principios de este siglo. Llena el Canal de Navarra: riego y agua de boca, también para la Comarca de Pamplona y la Zona Media. Ayuda a frenar las riadas y produce electricidad.'],
@@ -21,7 +21,7 @@ const INF=[
  [/irabia/i,'Río Irati, en la Selva de Irati',13.8,'De 1925, y ampliado cuatro veces. Nació ligado a la explotación de la madera de Irati. Hoy sirve para producir electricidad.'],
  [/nagore/i,'Río Urrobi',4.7,'Una presa pequeña en la cola de Itoiz, junto al pueblo de Nagore. Mantiene el agua casi siempre al mismo nivel, para que no quede una franja de barro cuando Itoiz baja, y favorece a las plantas de ribera y a las aves.'],
  [/urdalur/i,'Río Altzania',5,'Terminado en 1992. Da agua de boca a Sakana.'],
- [/mairaga/i,'Río Cidacos',null,'Da agua de boca a la Zona Media, que también la recibe de Itoiz.']];
+ [/mairaga/i,'Regata de Mairaga, que va al Cidacos',2.35,'Terminado en 1988, en Olóriz. Da agua de boca a la Zona Media, que también la recibe de Itoiz.']];
 const inf=n=>INF.find(x=>x[0].test(n))||[0,'',null,''];
 let D=null,DT=0,P=null,AB=null;
 async function lee(f){if(D&&!f&&Date.now()-DT<10*60e3)return D;if(P)return P;
