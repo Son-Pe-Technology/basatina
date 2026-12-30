@@ -1120,7 +1120,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
-<script src="fuentes-num.js?v=ae771a06"></script>
+<script src="fuentes-num.js?v=cb724b00"></script>
 <script src="idiomas.js?v=9f5fa8b1"></script>
 <script src="eu.js?v=e39160a2"></script>
 <script src="plegables.js?v=b6359312"></script>
@@ -3179,7 +3179,7 @@ async function pbMine(p){const box=document.getElementById('pbMine');const r=awa
   const M=p.m,kh=document.getElementById('pbKHab'),ka=document.getElementById('pbKAlt'),quien=d.datBy?` por ${d.datBy.replace(/</g,'&lt;')}`:'';
   if(kh&&d.hab!=null&&d.hab!=='')kh.innerHTML=`<span class="note">👥 Habitantes del pueblo${d.habAno?' ('+d.habAno+')':''}</span><b>${(+d.hab).toLocaleString('es-ES')}</b><span class="note">✏️ corregido${quien}${M.hab!=null&&M.n!==p.n?` · municipio de ${M.n}: ${M.hab.toLocaleString('es-ES')}`:''}</span>`;
   if(ka&&d.alt!=null&&d.alt!=='')ka.innerHTML=`<span class="note">📏 Altitud</span><b>${d.alt} m</b><span class="note">✏️ corregido${quien}</span>`;
-  const sec=(ico,t,k)=>d[k]?`<div class="card"><b>${ico} ${t}</b><div style="white-space:pre-wrap;margin-top:6px;font-size:14.5px;line-height:1.5">${d[k].replace(/</g,'&lt;')}${k==='historia'&&Array.isArray(d.fte)&&window.fuN?' '+fuN(d.fte):''}</div></div>`:'';
+  const sec=(ico,t,k)=>d[k]?`<div class="card"><b>${ico} ${t}</b><div style="white-space:pre-wrap;margin-top:6px;font-size:14.5px;line-height:1.5">${k==='historia'&&window.fuPie?fuPie(d[k],d.fte):d[k].replace(/</g,'&lt;')}</div></div>`:'';
   const fotos=(d.fotos||[]);
   box.innerHTML=sec('📜','Historia','historia')+sec('💡','Curiosidades','curiosidades')+sec('🎉','Fiestas y tradiciones','fiestas')+
    (fotos.length?`<div class="card"><b>📷 Fotos</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px">${fotos.map((f,k)=>`<div><img src="${GH_RAW+f.f}" data-k="${k}" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;cursor:pointer"><div class="note" style="font-size:11px">${(f.t||'').replace(/</g,'&lt;')}</div></div>`).join('')}</div></div>`:'')+
