@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "id": "tiempo-2026-12-30",
+   "pub": "2026-12-30T14:11Z",
+   "titulo": "El tiempo esta tarde y noche: nublado, lluvia débil al norte y viento en Baztan",
+   "texto": "Aviso amarillo por nieve y hielo en el Pirineo navarro desde las 06:00 del jueves hasta las 23:59.\n\nEsta tarde el cielo será nublado en toda Navarra. Las máximas rondarán los 10 grados en Pirineo, Sakana y Aralar, Ultzama, Esteribar y Auritz, y Prepirineo, mientras que en Pamplona, Tierra Estella, Zona Media y Ribera se quedarán en 8 grados. La más cálida será Doneztebe con 14 grados. No habrá lluvia significativa en ninguna comarca.\n\nDurante la noche aumentará la nubosidad y llegarán las primeras lluvias débiles. Baztan y Bidasoa tendrán unos 5,7 litros previstos con rachas de hasta 69 km/h. Sakana y Aralar registrarán unos 2,1 litros con vientos de 58 km/h. Ultzama, Esteribar y Auritz acumularán unos 2,3 litros, mientras que Pirineo tendrá unos 2,3 litros. El Prepirineo recibirá apenas 1 litro. Pamplona, Tierra Estella, Zona Media y Ribera permanecerán prácticamente sin lluvia, con vientos moderados en Tierra Estella y Ribera Alta de 53 y 52 km/h respectivamente.\n\nLas mínimas bajarán significativamente. Pikatua será la localidad más fría con -1 grado. Baztan rondrá los 6 grados y Pamplona, Tierra Estella y Ribera se situarán entre 3 y 5 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T14:11Z",
+    "q": "Sonia"
+   },
+   "clave": "tiempo-2026-12-30-tarde"
+  },
+  {
    "id": "91f8a9a88dcd",
    "pub": "2026-12-30T12:44Z",
    "titulo": "Ulma invertirá 10,2 millones en una planta de galvanizado en Galar",
@@ -231,30 +254,6 @@
    "rev": {
     "t": "2026-12-30T06:13Z",
     "q": "Sonia"
-   }
-  },
-  {
-   "id": "tiempo-2026-12-30",
-   "pub": "2026-12-30T04:40Z",
-   "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte",
-   "texto": "Miércoles de cielo nublado en toda Navarra. El norte húmedo será la zona más afectada por las precipitaciones. Baztan y Bidasoa concentrarán la lluvia más importante, con unos 2.6 litros previstos y máximos puntuales de 5.5 litros, sobre todo por la tarde y la noche, con una probabilidad de lluvia del 90 por ciento.\n\nSakana y Aralar registrarán precipitaciones débiles, con unos 0.8 litros, con probabilidad del 70 por ciento. Ultzama, Esteribar y Auritz tendrán unos 0.9 litros con probabilidad del 65 por ciento. El Pirineo de Roncal y Salazar verá unos 0.3 litros con probabilidad del 35 por ciento. Pamplona y Cuenca apenas tendrán lluvia, con 0.1 litros y probabilidad del 30 por ciento.\n\nEl sur estará prácticamente seco. Prepirineo, Tierra Estella, Zona Media, Ribera Alta y Ribera no registrarán precipitaciones significativas, con probabilidades de lluvia entre el 5 y el 20 por ciento.\n\nLas temperaturas serán suaves. Mínimas entre 2 y 5 grados, con Pikatua como punto más frío con 0 grados. Máximas entre 8 y 13 grados, siendo Doneztebe el más cálido con 14 grados. Cielo nublado en todas las comarcas sin cambios a lo largo del día.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "auto": true,
-   "eu": {
-    "titulo": "Eguraldia gaur Nafarroan: hodeiak eta euria iparraldean",
-    "texto": "Asteazkena hodeitsua izango da Nafarroa osoan. Iparraldea, hezea, izango da euriek gehien jotako eremua. Baztanen eta Bidasoan egingo du euri gehien: 2.6 litro inguru aurreikusten dira, eta une jakinetan gehienez 5.5 litro, batez ere arratsaldean eta gauean. Euri egiteko probabilitatea ehuneko 90 da.\n\nSakanan eta Aralarren euri ahulak egingo du, 0.8 litro inguru, ehuneko 70eko probabilitatearekin. Ultzaman, Esteribarren eta Auritzen 0.9 litro inguru egingo du, ehuneko 65eko probabilitatearekin. Erronkari eta Zaraitzuko Pirinioan 0.3 litro inguru egingo du, ehuneko 35eko probabilitatearekin. Iruñean eta Iruñerrian ia ez du euririk egingo: 0.1 litro eta ehuneko 30eko probabilitatea.\n\nHegoaldea ia lehor egongo da. Pirinioaurrean, Lizarrerrian, Erdialdean, Erribera Garaian eta Erriberan ez da euri esanguratsurik egingo; euria egiteko probabilitatea ehuneko 5 eta 20 artekoa izango da.\n\nTenperaturak epelak izango dira. Minimoak 2 eta 5 gradu artekoak izango dira, eta Pikatua izango da punturik hotzena, 0 graduan. Maximoak 8 eta 13 gradu artekoak izango dira, eta Doneztebe izango da beroena, 14 graduan. Eskualde guztietan zerua hodeitsu egongo da egun osoan, aldaketarik gabe.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bildurik.",
-    "h": "a8c2bde5c6"
    }
   },
   {
