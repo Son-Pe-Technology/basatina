@@ -267,7 +267,7 @@ function pinta(){modo();const A=ambito();
   $('ffQ').oninput=e=>{const q=e.target.value;if(N(q).trim().length<2)return;S.q=q;S.v='lista';S.g='';S.n=60;pinta();const i=$('ffQ');i.focus();i.setSelectionRange(q.length,q.length);};}
 function tarj(o,alto){const k=col(o),v=visto()[idv(o)];
   return `<button class="ffE" data-k="${X(idv(o))}" style="background:${k.c}!important;color:${k.t}!important">${o.ph?`<span class="fo" style="height:${alto}px"><img ${FF.img(o.ph,'','lista')} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${o.au?`<span class="son">${I.son}</span>`:''}${v?`<span class="vis">${I.ok}</span>`:''}</span>`:''}
-   <span class="tx"><b>${X(o.n)}</b>${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`<em>${X(o.eu)}</em>`:''}${o.w?`<span class="fu">${X(T(o.es?'España':o.ue?'Europa':'Mundo'))}</span>`:''}${o.inv?`<span class="fu in2">${X(T('Invasora'))}</span>`:''}${o.pro?`<span class="fu pr2">${X(T(PRO[o.pro][0]))}</span>`:''}${(boe(o)||{}).t==='tox'?`<span class="fu tx2">${X(T('Tóxica'))}</span>`:''}</span></button>`;}
+   <span class="tx"><b>${X(o.n)}</b>${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`<em>${X(o.eu)}</em>`:''}${o.w?`<span class="fu">${X(T(o.es?'España':o.ue?'Europa':'Mundo'))}</span>`:''}${o.inv?`<span class="fu in2">${X(T('Invasora'))}</span>`:''}${o.pro?`<span class="fu pr2">${X(T(PRO[o.pro][0]))}</span>`:''}${(boe(o)||{}).t==='tox'||/^[GL]/.test(toxP(o))?`<span class="fu tx2">${X(T('Tóxica'))}</span>`:''}</span></button>`;}
 function muro(R,caja){let i=0;const C=[0,0],D=caja.children;
   const mete=()=>{const f=['',''];for(const o of R.slice(i,i+40)){const a=[178,150,216,190][(o.k||3)%4],c=C[0]<=C[1]?0:1;C[c]+=(o.ph?a:0)+90;f[c]+=tarj(o,a);}i+=40;[0,1].forEach(c=>D[c].insertAdjacentHTML('beforeend',f[c]));};mete();
   caja.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const o=R.find(x=>idv(x)===b.dataset.k);if(o)ficha(o);};
@@ -362,6 +362,8 @@ const cajaBoe=o=>{const b=boe(o);return b?`<div class="boe ${b.t}"><h2>${X(T(b.h
 const enl=(u,t)=>url(u)?`<a href="${url(u)}" target="_blank" rel="noopener">${t}</a>`:t;
 /* invasoras y protegidas: lo que dice la base oficial del Ministerio (EIDOS) */
 const BOEI='https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565',BOEP='https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582',PRO={E:['En peligro','En peligro de extinción en España'],V:['Vulnerable','Vulnerable en España']},GUAR=['646594948','646 594 948'];
+const toxP=o=>window.plantaToxica&&o.tp!=='Setas'&&o.tp!=='Fauna'?plantaToxica(o.s):'';
+const cajaTox=o=>{const t=toxP(o);return t?`<div class="boe ${t==='C'?'ojo':'tox'}"><h2>${X(T(PT_TX[t][0]))}</h2><p>${X(T(PT_TX[t][1]))}</p><p class="fte">${enl(PT_URL[t],X(PT_FTE[t]))}</p></div>`:'';};
 const cajaLey=o=>(o.inv?`<div class="boe inv"><h2>${X(T('Especie invasora'))}</h2><p>${X(T('Está en el catálogo español de especies exóticas invasoras: vino de fuera y daña a la naturaleza de aquí. Está prohibido tenerla, llevarla de un sitio a otro, venderla o soltarla.'))}</p>${o.s==='Vespa velutina'?`<p><b>${X(T('Si ves un nido, no te acerques ni lo toques.'))}</b> ${X(T('En el pueblo o en la ciudad, avisa al ayuntamiento. En el campo, llama al 112 o al Guarderío de Medio Ambiente.'))}</p><div class="tels"><a href="tel:112">112</a><a href="tel:${GUAR[0]}">Guarderío · ${GUAR[1]}</a></div>`:''}<p class="fte">${enl(BOEI,X(T('Real Decreto 630/2013, BOE')))}</p></div>`:'')
  +(o.pro?`<div class="boe pro"><h2>${X(T(PRO[o.pro][1]))}</h2><p>${X(T('Está en el Catálogo Español de Especies Amenazadas. No la molestes ni digas dónde está.'))}</p><p class="fte">${enl(BOEP,X(T('Real Decreto 139/2011, BOE')))}</p></div>`:'');
 /* ¿un animal herido? Teléfonos y consejos del Gobierno de Navarra (navarra.es y navarramasvoluntaria.navarra.es, mirados el 30 dic. 2026) */
@@ -398,8 +400,9 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
   <div class="cu">
    ${o.tp==='Setas'?`<div class="ojo">${X(T('Nunca comas una seta solo por esta ficha. Muchas comestibles tienen gemelas mortales: consulta a un experto o a una sociedad micológica.'))}</div>`:''}
    ${cajaBoe(o)}
+   ${cajaTox(o)}
    ${cajaLey(o)}
-   ${a&&/t[oó]xic|venen/i.test((a.usos||'')+(a.descripcion||''))?`<div class="ojo">${X(T('Planta tóxica: no la comas ni la uses como remedio.'))}</div>`:''}
+   ${a&&!/^[GL]/.test(toxP(o))&&/t[oó]xic|venen/i.test((a.usos||'')+(a.descripcion||''))?`<div class="ojo">${X(T('Planta tóxica: no la comas ni la uses como remedio.'))}</div>`:''}
    ${medi(o)}
    ${mx?curva(o,mx):''}
    ${tot?`<div><h2>${X(T('Dónde se ve'))}</h2>${o.z.map(z=>{const p=Math.round(z[1]/tot*100);return `<div class="zo"><span>${X(z[0].split(' (')[0])}</span><i><i style="width:${Math.max(2,Math.round(z[1]/o.z[0][1]*100))}%"></i></i><b>${p||'<1'} %</b></div>`;}).join('')}</div>`:''}
@@ -433,6 +436,8 @@ window.biRender=function(){if(PARA||S.v==='temporada'||S.v==='jardin')return PAR
     if(BIQ){S.v='lista';S.g='';S.q=BIQ;}}catch(e){}
   pinta();};
 window.biFicha=function(o){if(!o){try{vF(null);}catch(e){}return;}lista();const x=(o.k&&P[o.k])||o;try{BIQ='';}catch(e){}ficha(x);};
+// apuntar o mirar algo de «Mi cuaderno» desde Identificar
+window.bnVisto=(k,cambia)=>{const o={k};return cambia?marcaV(o):!!visto()[idv(o)];};
 window.bnFicha=s=>{const o=lista().find(x=>N(x.s)===N(s));if(o)ficha(o);return !!o;};
 const _st=window.showTab;window.showTab=function(t){if(t==='biodiversidad')FF.mira();const f=$('ffFicha');if(f){calla();f.remove();document.documentElement.style.overflow='';}else calla();
   if(t==='biodiversidad'&&!(typeof BIQ!=='undefined'&&BIQ)&&S.v!=='portada'){Object.assign(S,{v:'portada',q:'',g:'',z:'',sub:'',ord:'vistas'});PARA=1;try{const b=document.querySelector('#biTp button.on');if(b&&/^(Flores|__temp)$/.test(b.dataset.v))tipo('');}finally{PARA=0;}}
