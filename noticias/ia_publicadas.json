@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "ff87627721b6",
+   "pub": "2026-12-30T09:37Z",
+   "titulo": "Detenido en Barcelona por el ciberataque que dejó fuera de servicio la DGT",
+   "texto": "La Guardia Civil arrestó ayer a un hombre en Barcelona, presunto responsable del ataque informático que afectó a los sistemas de la Dirección General de Tráfico. El detenido fue capturado tras un registro domiciliario en el que los agentes hallaron pruebas que vinculan al sospechoso con el incidente, según informó el instituto armado. La operación lleva por nombre GRIDLOCK.\n\nEl ciberataque está paralizando servicios esenciales durante días: la sede electrónica de la DGT, la aplicación miDGT, las matriculaciones de vehículos y los cambios de titularidad. El fallo está repercutiendo en conductores, concesionarios, gestorías y empresas de transporte. Para minimizar daños, la DGT ha ampliado los plazos administrativos relacionados con vehículos, conductores y sanciones hasta recuperar la operatividad total.\n\nLos investigadores sospechan que el ataque utilizó una herramienta de inteligencia artificial ofensiva programada para ejecutar múltiples operaciones de forma automática y simultánea, lo que habría permitido una capacidad de actuación muy superior a la que podría conseguir una única persona. Esta línea de investigación abre la posibilidad de que el detenido esté vinculado con otros ataques perpetrados en recientes semanas contra organismos públicos o compañías de importancia estratégica.\n\nLa investigación contó con la colaboración del Centro Criptológico Nacional, que aportó pericia técnica, y del fiscal delegado de Criminalidad Informática de la Fiscalía Provincial de Madrid. La DGT facilitó información extraída de sus sistemas a la Guardia Civil, lo que permitió rastrear la conexión utilizada, localizar al presunto responsable e intervenir evidencias antes de que se difundieran datos sustraídos.",
+   "pueblo": "Barcelona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/30/detenido-barcelona-presunto-autor-ciberataque-afectado-servicios-dgt-847611-122.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-dgt/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T09:37Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "9f8a951cef70",
    "pub": "2026-12-30T09:05Z",
    "titulo": "Desmantelan una banda especializada en robar cajas fuertes en comercios",
@@ -2581,24 +2603,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "2f7c5b6b9b20",
-   "pub": "2026-12-16T17:48Z",
-   "titulo": "Navarra aprueba la ley de vivienda colaborativa con tres modelos distintos",
-   "texto": "El Gobierno navarro ha dado luz verde este miércoles al proyecto de Ley Foral de Vivienda Colaborativa, un nuevo marco normativo destinado a impulsar un modelo residencial cooperativo, sin fines lucrativos y con espacios de convivencia compartida. La iniciativa responde a transformaciones demográficas profundas que enfrenta Navarra: las proyecciones del Observatorio de la Realidad Social prevén que en 2037 habrá más de 70.000 personas con más de 80 años (frente a 41.000 en la actualidad) y una cuarta parte de la población superará los 65 años.\n\nLa ley contempla tres modalidades específicas. La vivienda colaborativa asequible busca ampliar la oferta de residencias protegidas a través de cooperativas sin ánimo de lucro, que podrán acceder a subvenciones y desarrollarse en suelo público. La destinada a personas mayores incluirá servicios asistenciales, sanitarios y espacios comunes como comedores y zonas de actividades; los socios fundadores tendrán entre 50 y 70 años, y al menos el 50 % de las plazas las ocuparán mayores de 65. La tercera modalidad se enfoca en rehabilitar edificios singulares como caseríos, molinos o conventos para darles nuevo uso residencial.\n\nEl modelo se sustenta en que las cooperativas son propietarias de los inmuebles, mientras que cada socio dispone de derecho de uso exclusivo sobre su vivienda. Esta estructura representa un término medio entre la propiedad tradicional y el alquiler, basado en la compra al valor de coste sin especulación en el acceso ni en las transferencias de derechos. Las cooperativas funcionarán con gestión democrática y asamblearia, sometidas a auditoría en casos como promociones de más de 50 viviendas o con gestoras profesionales, cuyos honorarios quedarán limitados al 10 % del valor total del proyecto.\n\nLos conjuntos residenciales obligatoriamente incluirán espacios comunes, con reserva mínima del 10 % de la superficie útil total. Estos espacios albergarán servicios compartidos como cocinas comunitarias, bibliotecas, huertos, gimnasios, lavanderías y zonas de trabajo. Tras completar su proceso de consulta pública y obtener el dictamen del Consejo de Navarra, la norma será remitida al Parlamento foral para su debate y votación en pleno. Según indicó la vicepresidenta tercera y consejera de Vivienda, Begoña Alfaro, la iniciativa busca garantizar vivienda digna y asequible mientras refuerza la vida comunitaria y los cuidados compartidos entre residentes.",
-   "pueblo": "Navarra",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/16/navarra-prepara-un-blindaje-juridico-para-mantener-el-tope-al-precio-del-alquiler-radio-pamplona/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/las-tres-modalidades-de-vivienda-colaborativa-que-recoge-la-nueva-ley-navarra/"
-    }
-   ]
   }
  ],
  "t": "2026-12-30T09:05Z"
