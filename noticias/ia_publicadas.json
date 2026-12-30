@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "b61c631cd4eb",
+   "pub": "2026-12-30T14:32Z",
+   "titulo": "Hallazgo: el perfil inflamatorio del hígado graso puede revelar daño coronario oculto",
+   "texto": "Investigadores de la Clínica Universidad de Navarra han identificado que los cambios inflamatorios en el hígado graso podrían servir como indicador de problemas arteriales aún sin síntomas. El descubrimiento, lanzado por la revista Nutrition, Metabolism and Cardiovascular Diseases, abre una vía para detectar precozmente el deterioro de las arterias del corazón en pacientes que el médico consideraría de bajo riesgo usando métodos convencionales.\n\nEl estudio se concentró en la enfermedad hepática de tipo esteatósica asociada a disfunción metabólica (MASLD), comúnmente denominada hígado graso. Esta dolencia guarda estrecha relación con exceso de peso, obesidad y otros factores de riesgo metabólico. Las dolencias del corazón constituyen la principal causa de muerte y discapacidad en quienes la sufren.\n\nEl equipo reclutó a 144 individuos entre los 40 y 80 años con exceso de peso u obesidad, sin enfermedad cardiovascular previa. A cada participante se le realizó un análisis de sangre con la técnica lipidómica, que identifica moléculas grasas para clasificar el estado del hígado,  escáner de las arterias coronarias. Los resultados revelaron que el estrechamiento coronario del 25% o superior aparecía en el 30% de quienes presentaban solo acumulación de grasa hepática. Esta cifra ascendía al 47% cuando la inflamación estaba presente y alcanzaba el 70% en el grupo de máximo riesgo inflamatorio.\n\nLos investigadores subrayan que dos personas con idénticos factores de riesgo cardiovascular pueden padecer grados muy distintos de enfermedad arterial. Profundizar en cómo se relacionan el hígado, el metabolismo y las arterias permitiría identificar quién necesita vigilancia más intensiva. El equipo multidisciplinar incluyó especialistas en medicina interna, endocrinología, hepatología, cardiología y radiología.\n\nAunque los resultados son prometedores, el centro advierte que se trata de un trabajo piloto exploratorio. Para confirmar estas conclusiones y determinar su valor en la prevención de infartos, será necesario ampliar la investigación a grupos más grandes y con seguimiento a largo plazo. La Clínica recomienda vigilancia especial del corazón en personas con presión arterial alta, colesterol elevado, diabetes, obesidad, fumadores o quienes tengan antecedentes familiares de enfermedades del corazón.",
+   "pueblo": "Pamplona",
+   "cat": "Salud",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/la-inflamacion-del-higado-graso-puede-alertar-de-una-mayor-afectacion-de-las-arterias-coronarias/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/30/estudio-clinica-universidad-navarra-relaciona-inflamacion-higado-graso-dano-arterial-847625-118.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T14:32Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "7be915fa849c",
    "pub": "2026-12-30T14:25Z",
    "titulo": "Pamplona modifica el recorrido de la Cabalgata de Reyes para su centenario",
@@ -2581,24 +2603,6 @@
     {
      "f": "Navarra Capital",
      "u": "https://navarracapital.es/la-navarra-anasinf-celebra-su-30-aniversario-cuadruplicando-la-cartera-de-clientes-y-operando-en-tres-regiones/"
-    }
-   ]
-  },
-  {
-   "id": "9a2031cc1fea",
-   "pub": "2026-12-18T14:12Z",
-   "titulo": "Reybesa abre sus puertas en Tudela para conmemorar su primer cuarto de siglo",
-   "texto": "Grupo Reybesa organizó una jornada de puertas abiertas este viernes en su sede del polígono Las Labradas para celebrar veinticinco años de presencia en Tudela. Durante el acto reunió a representantes de empresas de la zona, proveedores e instituciones locales para mostrar su evolución y las nuevas soluciones tecnológicas que ofrece al mercado.\n\nEl alcalde Alejandro Toquero inauguró el evento y subrayó la importancia de que empresas familiares como Reybesa «mantengan valores como el esfuerzo y la responsabilidad sin renunciar a la modernización e innovación». También destacó que la compañía recibió en noviembre el X Premio Empresa Familiar Navarra de ADEFAN. Toquero tuvo, además, palabras de cariño en recuerdo de Telesforo Redín, fundador de la empresa, que falleció recientemente.\n\nLa delegación tudelana nació en 2001 con el propósito de acercar servicios técnicos y comerciales a negocios del sur de Navarra. Según Fernando Redín, director comercial, «la proximidad con las empresas de la Ribera es lo que sigue identificándonos después de estos veinticinco años». Los visitantes pudieron recorrer dos naves donde conocieron equipos de las marcas Linde, Hikrobot y Pudu: carretillas eléctricas, vehículos de guiado automático, robots de limpieza y sistemas de alquiler a corto plazo, además de soluciones Nilfisk de limpieza profesional.\n\nRedín explicó que la exhibición de tecnología responde a su apuesta por la automatización, con el objetivo de que las empresas de la zona aumenten su seguridad y rapidez operativa. «Estas soluciones permiten que los equipos se concentren en labores que aportan mayor valor», precisó. Durante la jornada también intervino Jordi Ríos, responsable de producto de Pudu Robotics, con una charla sobre automatización en limpieza industrial.",
-   "pueblo": "Tudela",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/grupo-reybesa-celebra-25-anos-de-arraigo-en-tudela-con-el-foco-en-la-automatizacion/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/18/reybesa-celebra-25-anos-arraigo-tudela-mirada-puesta-automatizacion-846373-84.html"
     }
    ]
   }
