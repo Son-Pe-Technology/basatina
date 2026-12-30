@@ -1,4 +1,5 @@
 Vistas por la gente: 4572 de 5464 especies · meses fallidos: 0
+FOSIL Mesoparapylocheles michaeljacksoni · Mesoparapylocheles michaeljacksoni · 16 de 17 -> fuera
 Con situación legal mirada: 3888 de 3888
   LESRPE: En régimen de protección especial · Nacional · : 273
   Especie de interés especial · Nacional · Castilla-La Mancha: 255
@@ -25,104 +26,81 @@ Con situación legal mirada: 3888 de 3888
   Extinguida en todo el medio natural español · Nacional · : 2
   En situación crítica (SC) · Nacional · : 2
   Incluido · Nacional · : 2
-  Extinguida · Autonómico · Comunidad Foral de Navarra: 1
   CEEEI: Excluido · Nacional · : 1
   En peligro de extinción · Autonómico · Comunidad Foral de Navarra: 1
+  Extinguida · Autonómico · Comunidad Foral de Navarra: 1
 INVASORA Vespa velutina · Avispa asiática · origen 3 · Vespa spp. (especies no europeas) · 
-INVASORA Dysdera crocata · Araña caza cochinillas · origen 2 · Dysdera crocata C. L. Koch, 1838 · Ámbito de aplicación: Canarias
-INVASORA Branta canadensis · Barnacla canadiense · origen 3 · Branta canadensis (Linnaeus, 1758) · 
-INVASORA Myiopsitta monachus · Cotorra argentina · origen 3 · Myiopsitta monachus (Boddaert, 1783) · 
-INVASORA Psittacula krameri · Cotorra de Kramer · origen 3 · Psittacula krameri (Scopoli, 1769) · 
-INVASORA Alopochen aegyptiaca · Ganso del Nilo · origen 3 · Alopochen aegyptiacus Linnaeus, 1766 · 
-INVASORA Leiothrix lutea · Leiótrix piquirrojo · origen 3 · Leiothrix lutea (Scopoli, 1786) · 
-INVASORA Oxyura jamaicensis · Malvasía canela · origen 3 · Oxyura jamaicensis (Gmelin, 1789) · 
-INVASORA Procambarus clarkii · Cangrejo rojo americano · origen 3 · Procambarus clarkii (Girard, 1852) · 
-INVASORA Pacifastacus leniusculus · Cangrejo señal · origen 3 · Pacifastacus leniusculus (Dana, 1852) · 
-INVASORA Armadillidium vulgare · Cochinilla mediterránea · origen 3 · Armadillidium vulgare Latreille, 1804 · Ámbito de aplicación: Canarias
-INVASORA Potamopyrgus antipodarum · Potamopyrgus antipodarum · origen 3 · Potamopyrgus antipodarum (J.E.Gray, 1853) · 
-INVASORA Leptoglossus occidentalis · Chinche americana del pino · origen 3 · Leptoglossus occidentalis Heidemann, 1910 · 
-INVASORA Harmonia axyridis · Harmonia axyridis · origen 3 · Harmonia axyridis (Pallas, 1773) · 
-INVASORA Marmota marmota · Marmota alpina · origen 2 · Marmota marmota (Linnaeus, 1758) · 
-INVASORA Ondatra zibethicus · Rata almizclera · origen 3 · Ondatra zibethicus (Linnaeus, 1766) · 
-INVASORA Rattus rattus · Rata negra · origen 2 · Rattus rattus (Linnaeus, 1758) · Ámbito de aplicación: Canarias
-INVASORA Cydalima perspectalis · Polilla del boj · origen 3 · Cydalima perspectalis (Walker, 1859) · 
 INVASORA Aedes albopictus · Mosquito tigre · origen 3 · Aedes albopictus (Skuse, 1895) · 
+INVASORA Pacifastacus leniusculus · Cangrejo señal · origen 3 · Pacifastacus leniusculus (Dana, 1852) · 
+INVASORA Procambarus clarkii · Cangrejo rojo americano · origen 3 · Procambarus clarkii (Girard, 1852) · 
+INVASORA Silurus glanis · Siluro · origen 3 · Silurus glanis Linnaeus, 1758 · 
+INVASORA Ameiurus melas · Pez gato negro · origen 3 · Ameiurus melas (Rafinésque, 1820) · 
+INVASORA Esox lucius · Lucio · origen 3 · Esox lucius Linnaeus, 1758 · 
+INVASORA Scardinius erythrophthalmus · Gardí · origen 3 · Scardinius erythrophthalmus (Linnaeus, 1758) · 
 INVASORA Alburnus alburnus · Alburno común · origen 3 · Alburnus alburnus (Linnaeus, 1758) · 
 INVASORA Micropterus salmoides · Black bass (perca americana) · origen 3 · Micropterus salmoides (Lacépède, 1802) · 
-INVASORA Cyprinus carpio · Carpa común europea · origen 3 · Cyprinus carpio · 
-INVASORA Scardinius erythrophthalmus · Gardí · origen 3 · Scardinius erythrophthalmus (Linnaeus, 1758) · 
-INVASORA Esox lucius · Lucio · origen 3 · Esox lucius Linnaeus, 1758 · 
-INVASORA Perca fluviatilis · Perca de río · origen 3 · Perca fluviatilis Linnaeus, 1758 · 
-INVASORA Ameiurus melas · Pez gato negro · origen 3 · Ameiurus melas (Rafinésque, 1820) · 
-INVASORA Silurus glanis · Siluro · origen 3 · Silurus glanis Linnaeus, 1758 · 
-INVASORA Oncorhynchus mykiss · Trucha arcoiris · origen 3 · Oncorhynchus mykiss · 
-INVASORA Malpolon monspessulanus · Culebra bastarda · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Natrix natrix · Culebra de collar · origen None · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Natrix helvetica · Culebra de collar barrada · origen None · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Natrix astreptophora · Culebra de collar mediterránea · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Zamenis scalaris · Culebra de escalera · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear. Con excepción de las especies nativas Macroprotodon mauritanicus y Natrix maura en Mallorca y en Menorca, y de Zamenis s
-INVASORA Zamenis longissimus · Culebra de Esculapio · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Coronella austriaca · Culebra lisa europea · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Coronella girondica · Culebra lisa meridional · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Hierophis viridiflavus · Culebra verdiamarilla · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear.
-INVASORA Natrix maura · Culebra viperina · origen 2 · Todas las especies de la Familia Colubridae sensu lato · Canarias y todo el archipiélago balear. Con excepción de las especies nativas Macroprotodon mauritanicus y Natrix maura en Mallorca y en Menorca, y de Zamenis s
 INVASORA Trachemys scripta · Galápago de Florida · origen 3 · Trachemys scripta (Schoepff, 1792) · 
-INVASORA Ailanthus altissima · Ailanto · origen 3 · Ailanthus altissima (Mill.) Swingle · 
-INVASORA Buddleja davidii · Arbusto de las mariposas · origen 3 · Buddleja davidii Franchet · 
-INVASORA Ulex europaeus · Argoma (tojo) · origen 2 · Ulex europaeus L. · Ámbito de aplicación: Canarias
-INVASORA Arundo donax · Carrizo asiático gigante · origen 3 · Arundo donax L. · Ámbito de aplicación: Canarias
-INVASORA Cytisus scoparius · Escoba rubia · origen 2 · Cytisus scoparius (L.) Link · Ámbito de aplicación: Canarias
-INVASORA Fallopia baldschuanica · Fallopia baldschuanica · origen 3 · Fallopia baldschuanica (Regel) Holub · 
-INVASORA Arbutus unedo · Madroño · origen 2 · Arbutus unedo L. · Ámbito de aplicación: Canarias
-INVASORA Agave americana · Maguey americano · origen 3 · Agave americana L. · 
+INVASORA Psittacula krameri · Cotorra de Kramer · origen 3 · Psittacula krameri (Scopoli, 1769) · 
+INVASORA Myiopsitta monachus · Cotorra argentina · origen 3 · Myiopsitta monachus (Boddaert, 1783) · 
+INVASORA Alopochen aegyptiaca · Ganso del Nilo · origen 3 · Alopochen aegyptiacus Linnaeus, 1766 · 
+INVASORA Oxyura jamaicensis · Malvasía canela · origen 3 · Oxyura jamaicensis (Gmelin, 1789) · 
 INVASORA Cortaderia selloana · Pasto pampa · origen 3 · Cortaderia spp. · 
-INVASORA Spartium junceum · Retama de olor · origen 2 · Spartium junceum L. · Ámbito de aplicación: Canarias
+INVASORA Agave americana · Maguey americano · origen 3 · Agave americana L. · 
 INVASORA Helianthus tuberosus · Tupinambo · origen 3 · Helianthus tuberosus · 
-INVASORA Centranthus ruber · Valeriana roja · origen 3 · Centranthus ruber (L.) DC. · Ámbito de aplicación: Canarias
-PROTEGIDA E Bombus confusus · Bombus confusus · Bombus confusus (Schenck, 1859) · 
+INVASORA Buddleja davidii · Arbusto de las mariposas · origen 3 · Buddleja davidii Franchet · 
+INVASORA Ailanthus altissima · Ailanto · origen 3 · Ailanthus altissima (Mill.) Swingle · 
+INVASORA Cyprinus carpio · Carpa común europea · origen 3 · Cyprinus carpio · 
+INVASORA Cydalima perspectalis · Polilla del boj · origen 3 · Cydalima perspectalis (Walker, 1859) · 
+INVASORA Harmonia axyridis · Harmonia axyridis · origen 3 · Harmonia axyridis (Pallas, 1773) · 
+INVASORA Leptoglossus occidentalis · Chinche americana del pino · origen 3 · Leptoglossus occidentalis Heidemann, 1910 · 
+INVASORA Potamopyrgus antipodarum · Potamopyrgus antipodarum · origen 3 · Potamopyrgus antipodarum (J.E.Gray, 1853) · 
+INVASORA Oncorhynchus mykiss · Trucha arcoiris · origen 3 · Oncorhynchus mykiss · 
+INVASORA Ondatra zibethicus · Rata almizclera · origen 3 · Ondatra zibethicus (Linnaeus, 1766) · 
+INVASORA Leiothrix lutea · Leiótrix piquirrojo · origen 3 · Leiothrix lutea (Scopoli, 1786) · 
+INVASORA Branta canadensis · Barnacla canadiense · origen 3 · Branta canadensis (Linnaeus, 1758) · 
+INVASORA Fallopia baldschuanica · Fallopia baldschuanica · origen 3 · Fallopia baldschuanica (Regel) Holub · 
+INVASORA Perca fluviatilis · Perca de río · origen 3 · Perca fluviatilis Linnaeus, 1758 · 
 PROTEGIDA E Bombus cullumanus · Bombus cullumanus · Bombus cullumanus (Kirby, 1802) · 
-PROTEGIDA V Rana pyrenaica · Rana pirenaica · Rana pyrenaica · 
+PROTEGIDA E Bombus confusus · Bombus confusus · Bombus confusus (Schenck, 1859) · 
 PROTEGIDA V Rana dalmatina · Rana ágil · Rana dalmatina · 
+PROTEGIDA V Rana pyrenaica · Rana pirenaica · Rana pyrenaica · 
 PROTEGIDA V Ichthyosaura alpestris · Tritón alpino · Mesotriton alpestris (antes Triturus alpestris) · 
-PROTEGIDA V Circus pygargus · Aguilucho cenizo · Circus pygargus · 
-PROTEGIDA V Neophron percnopterus · Alimoche común · Neophron percnopterus majorensis;Neophron percnopterus · Península y Baleares
-PROTEGIDA E Chersophilus duponti · Alondra de Dupont · Chersophilus duponti (Vieillot, 1820). · 
-PROTEGIDA E Botaurus stellaris · Avetoro común · Botaurus stellaris · 
-PROTEGIDA V Aegypius monachus · Buitre negro · Aegypius monachus · 
-PROTEGIDA V Charadrius alexandrinus · Chorlitejo patinegro · Charadrius alexandrinus · Canarias
-PROTEGIDA V Charadrius morinellus · Chorlito carambolo · Charadrius (Eudromias) morinellus · 
-PROTEGIDA V Ciconia nigra · Cigüeña negra · Ciconia nigra · 
-PROTEGIDA V Phoenicurus phoenicurus · Colirrojo real · Phoenicurus phoenicurus · 
-PROTEGIDA E Chlidonias niger · Fumarel común · Chlidonias niger · 
-PROTEGIDA V Pterocles alchata · Ganga ibérica · Pterocles alchata · 
-PROTEGIDA V Pterocles orientalis · Ganga ortega · Pterocles orientalis · 
-PROTEGIDA V Ardeola ralloides · Garcilla cangrejera · Ardeola ralloides · 
-PROTEGIDA V Ichthyaetus audouinii · Gaviota de Audouin · Larus audouinii · 
-PROTEGIDA E Oxyura leucocephala · Malvasía cabeciblanca · Oxyura leucocephala · 
-PROTEGIDA E Milvus milvus · Milano real · Milvus milvus · 
-PROTEGIDA E Dendrocopos leucotos · Pico dorsiblanco · Dendrocopos leucotos · 
-PROTEGIDA E Aythya nyroca · Porrón pardo · Aythya nyroca · 
-PROTEGIDA E Gypaetus barbatus · Quebrantahuesos · Gypaetus barbatus · 
-PROTEGIDA E Tetrax tetrax · Sisón común · Tetrax tetrax (Linnaeus, 1758). · 
+PROTEGIDA V Myotis blythii · Murciélago ratonero mediano · Myotis blythii · 
+PROTEGIDA V Myotis myotis · Murciélago ratonero grande · Myotis myotis · 
+PROTEGIDA V Myotis bechsteinii · Murciélago ratonero forestal · Myotis bechsteinii · 
+PROTEGIDA V Rhinolophus ferrumequinum · Murciélago grande de herradura · Rhinolophus ferrumequinum · 
+PROTEGIDA E Ursus arctos · Oso pardo · Ursus arctos · 
+PROTEGIDA V Iberolacerta bonnali · Lagartija pirenaica · Iberolacerta bonnali (antes Lacerta bonnali) · 
 PROTEGIDA E Tetrao urogallus · Urogallo común · Tetrao urogallus (Linnaeus 1758). · 
-PROTEGIDA E Numenius arquata · Zarapito real · Numenius arquata · Galicia
+PROTEGIDA E Dendrocopos leucotos · Pico dorsiblanco · Dendrocopos leucotos · 
+PROTEGIDA V Pterocles orientalis · Ganga ortega · Pterocles orientalis · 
+PROTEGIDA V Pterocles alchata · Ganga ibérica · Pterocles alchata · 
+PROTEGIDA V Charadrius morinellus · Chorlito carambolo · Charadrius (Eudromias) morinellus · 
+PROTEGIDA V Circus pygargus · Aguilucho cenizo · Circus pygargus · 
 PROTEGIDA E Aquila adalberti · Águila imperial ibérica · Aquila adalberti · 
-PROTEGIDA V Aquila fasciata · Águila perdicera · Hieraaetus fasciatus · 
+PROTEGIDA E Gypaetus barbatus · Quebrantahuesos · Gypaetus barbatus · 
+PROTEGIDA V Neophron percnopterus · Alimoche común · Neophron percnopterus majorensis;Neophron percnopterus · Península y Baleares
 PROTEGIDA V Pandion haliaetus · Águila pescadora · Pandion haliaetus · 
-PROTEGIDA V Austropotamobius fulcisianus · Cangrejo de río autóctono · Austropotamobius pallipes · 
-PROTEGIDA V Oxygastra curtisii · Oxigastra · Oxygastra curtisii · 
+PROTEGIDA V Ardeola ralloides · Garcilla cangrejera · Ardeola ralloides · 
+PROTEGIDA E Botaurus stellaris · Avetoro común · Botaurus stellaris · 
+PROTEGIDA E Chlidonias niger · Fumarel común · Chlidonias niger · 
+PROTEGIDA V Ciconia nigra · Cigüeña negra · Ciconia nigra · 
+PROTEGIDA E Chersophilus duponti · Alondra de Dupont · Chersophilus duponti (Vieillot, 1820). · 
+PROTEGIDA E Aythya nyroca · Porrón pardo · Aythya nyroca · 
+PROTEGIDA E Oxyura leucocephala · Malvasía cabeciblanca · Oxyura leucocephala · 
+PROTEGIDA V Nyctalus noctula · Nóctulo mediano · Nyctalus noctula · 
+PROTEGIDA V Nyctalus lasiopterus · Nóctulo mayor · Nyctalus lasiopterus · 
+PROTEGIDA E Mustela lutreola · Visón europeo · Mustela lutreola · 
 PROTEGIDA E Galemys pyrenaicus · Desmán ibérico · Galemys pyrenaicus (É. Geoffroy Saint-Hilaire, 1811) · Todas
+PROTEGIDA E Tetrax tetrax · Sisón común · Tetrax tetrax (Linnaeus, 1758). · 
+PROTEGIDA V Aegypius monachus · Buitre negro · Aegypius monachus · 
+PROTEGIDA E Milvus milvus · Milano real · Milvus milvus · 
+PROTEGIDA V Phoenicurus phoenicurus · Colirrojo real · Phoenicurus phoenicurus · 
+PROTEGIDA V Aquila fasciata · Águila perdicera · Hieraaetus fasciatus · 
+PROTEGIDA V Ichthyaetus audouinii · Gaviota de Audouin · Larus audouinii · 
+PROTEGIDA V Oxygastra curtisii · Oxigastra · Oxygastra curtisii · 
+PROTEGIDA V Emys orbicularis · Galápago europeo · Emys orbicularis (Linnaeus, 1758). · 
+PROTEGIDA V Austropotamobius fulcisianus · Cangrejo de río autóctono · Austropotamobius pallipes · 
 PROTEGIDA V Myotis mystacinus · Murciélago bigotudo · Myotis mystacinus · 
 PROTEGIDA V Miniopterus schreibersii · Murciélago de cueva · Miniopterus schreibersii · 
-PROTEGIDA V Rhinolophus ferrumequinum · Murciélago grande de herradura · Rhinolophus ferrumequinum · 
-PROTEGIDA V Myotis bechsteinii · Murciélago ratonero forestal · Myotis bechsteinii · 
-PROTEGIDA V Myotis myotis · Murciélago ratonero grande · Myotis myotis · 
-PROTEGIDA V Myotis blythii · Murciélago ratonero mediano · Myotis blythii · 
-PROTEGIDA V Nyctalus lasiopterus · Nóctulo mayor · Nyctalus lasiopterus · 
-PROTEGIDA V Nyctalus noctula · Nóctulo mediano · Nyctalus noctula · 
-PROTEGIDA E Ursus arctos · Oso pardo · Ursus arctos · 
-PROTEGIDA E Mustela lutreola · Visón europeo · Mustela lutreola · 
-PROTEGIDA V Emys orbicularis · Galápago europeo · Emys orbicularis (Linnaeus, 1758). · 
-PROTEGIDA V Iberolacerta bonnali · Lagartija pirenaica · Iberolacerta bonnali (antes Lacerta bonnali) · 
-PROTEGIDA E Alyssum montanum · Alyssum montanum · Alyssum fastigiatum · 
-PROTEGIDA E Gentiana angustifolia · Gentiana angustifolia ·  · 
+Nombres añadidos: 301 en castellano, 166 en euskera
