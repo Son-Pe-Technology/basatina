@@ -5,6 +5,12 @@ Guía para cualquier persona o asistente de IA (Claude, ChatGPT, Gemini…) que 
 
 Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 
+## Identificar y plantas tóxicas (30 dic. 2026)
+- `web/ident-plus.js` sustituye a `idGo()`: enlaza el resultado de Pl@ntNet con nuestra ficha (clave de GBIF o nombre científico), «¡Lo he visto!» (`bnVisto` en `flora-fauna.js`) y avisos de tóxica, invasora y amenazada. `idPinta(j,b64)` pinta un resultado: sirve para probar sin foto.
+- En la web no se puede mandar la foto (`postImage` solo está en la app): se ofrece la app y la web de Pl@ntNet.
+- `web/plantas-toxicas.js`: `plantaToxica(nombre)` da G (guía del Ministerio de Sanidad, 2022), L (Orden SCO/190/2004, anulada por un trámite, no por las plantas) o C (con usos de cocina o tradicionales). También sale en las fichas de Flora y fauna. No se dice qué parte es la tóxica, a propósito.
+- Setas: no se identifican por foto. No añadirlo.
+
 ## Flora y fauna: repaso del 30 dic. 2026
 - `tools/especies_extra.py` (robot `especies-extra.yml`, día 12) escribe `web/flora-extra.js`: `v` = observaciones de la gente por mes (iNaturalist, eBird y Observation.org, vía GBIF; sin anillamientos ni trampeos), `inv` = invasoras (RD 630/2013), `pro` = E/V del Catálogo de Especies Amenazadas, `fos` = fósiles, `n` = nombres repasados a mano.
 - Lo legal sale de EIDOS (iepnb.gob.es/api/especie/rpc/…), guardado un año en `tools/especies_extra.json`. Se descarta lo que solo vale en Canarias, Baleares o Galicia. `TAMB` son las que están en el BOE y EIDOS no da con ese nombre.
