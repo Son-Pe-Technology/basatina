@@ -1,68 +1,4 @@
 {
-"pateatrolabelladurmienteelmusicaldetusrecu20261228": {
-"cat": "teatro",
-"pq": 0
-},
-"pafestivalsantaspascuas2026conciertoenaute20261228": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadenlacalleactuaciondegaiteroserren20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdulza20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeiruneaabesbat20261228": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeoberenadantza20261228": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeoihartzunakga20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261228": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionm20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelapiauniondea20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadtallerdeartesanialossimbolosperdi20261228": {
-"cat": "otros",
-"pq": 2
-},
-"panavidadteatroartilusiolamaquinadegreta20261228": {
-"cat": "teatro",
-"pq": 2
-},
-"panavidad2026teatroeluniversodebrubujadisl20261226": {
-"cat": "teatro",
-"pq": 0
-},
-"panavidadenlacalleactuaciondeensembledechi20261228": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidad2026conciertovocesporlapaz28122620261228": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidad2026espectaculoinfantilpicapicaba20261228": {
-"cat": "teatro",
-"pq": 2
-},
 "paexposicionfiesta19262026ernesthemingwayb20261209": {
 "cat": "expo",
 "pq": 0
@@ -323,10 +259,6 @@
 "cat": "concierto",
 "pq": 0
 },
-"panavidadconciertocuartetonexos20261228": {
-"cat": "concierto",
-"pq": 0
-},
 "panavidadconciertotemporecoroensemble20261229": {
 "cat": "coro",
 "pq": 0
@@ -334,10 +266,6 @@
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"panavidad2026tallerinfantildiversilandia20261228": {
-"cat": "taller",
-"pq": 2
 },
 "panavidad2026tallerinfantiltarjetanavidena20261229": {
 "cat": "taller",
