@@ -681,11 +681,58 @@ def oficiales(capas, hay):
     return out
 
 
+def balcon_buitres(capas, osm):
+    """SL-NA 138, Balcón de los Buitres (30 dic. 2026). IDENA solo publica la variante corta (SL-NA 138.1, 2,4 km). La vuelta
+    completa se monta con tramos publicados: salida y regreso (IDENA), vuelta por arriba (OSM 11948370) y enlace (PR-NA 210).
+    El ramal de ida y vuelta que dibuja la federación no está en los datos libres: no se inventa. Si algo no encaja, None."""
+    o = next((r["lin"] for r in osm if r.get("osm") == 11948370), None)
+    if not o or "SLNA138" not in capas or "PRNA210" not in capas: return None
+    c = capas["SLNA138"]["f"][0]["r"][0]; p = max((f["r"][0] for f in capas["PRNA210"]["f"]), key=largo)
+    cer = lambda L, q, a=0, b=None: min(range(a, b or len(L)), key=lambda i: km(L[i], q))
+    i = min(range(len(o)), key=lambda k: o[k][0]); m = len(c) // 2      # punto más al sur de OSM: ahí se separan las dos vueltas
+    j1, j2 = cer(c, o[i], 0, m), cer(c, o[0], m); a, b = cer(p, o[-1]), cer(p, c[j2])
+    T = [c[:j1 + 1], o[i:], p[a:b + 1] if a <= b else p[b:a + 1][::-1], c[j2:]]
+    lin = [list(q[:2]) for t in T for q in t]
+    if any(km(x[-1], y[0]) > 0.05 for x, y in zip(T, T[1:])) or not 3.3 < largo(lin) < 4.1: return None
+    return {"fuente": "idena", "capa": "SLNA138", "id": "sSLNA138", "n": "Balcón de los Buitres / Saien balkoia", "ref": "SL-NA 138", "tipo": "SL",
+            "lin": lin, "circ": True, "desde": "", "hasta": "", "lugar": "Irurtzun", "osm": 11948370, "web": "https://senderos.nafarmendi.org/ruta/ver/10446",
+            "txt": "Pasa por el túnel del Plazaola, en la carretera NA-1300, que tiene semáforo. La federación le da 4,9 km: en su mapa hay "
+                   "además un ramal de ida y vuelta que aquí no está dibujado"}
+
+
+# Ficha de cada sendero en el buscador de la Federación Navarra de Deportes de Montaña y Escalada (comprobado el 30 dic. 2026).
+# Solo hacen falta los que vienen de OpenStreetMap: los de IDENA ya traen su enlace.
+FED = {"PR-NA133": 10724, "SL-NA12": 130, "SL-NA54C": 10585, "SL-NA72": 239, "SL-NA78": 10497, "SL-NA79": 10519, "SL-NA131": 257,
+       "SL-NA137": 10541, "SL-NA140": 265, "SL-NA172": 251}
+FED_GR = {"GR1", "GR11", "GR12", "GR20", "GR220", "GR225", "GR321", "GR322", "GR323", "GR324",
+          "GRT3", "GRT5", "GRT7", "GRT8", "GRT9", "GRT10", "GRT12"}
+
+
+def web_federacion(r):
+    w = r.get("web") or ""; m = re.search(r"nafarmendi\.org/(?:detalle\.aspx\?i=|ruta/ver/)(\d+)", w)
+    if m: return "https://senderos.nafarmendi.org/ruta/ver/" + m.group(1)
+    k = FED.get((r["ref"] or "").upper().replace(" ", "")); g = num_ref(r["ref"])
+    if k: return f"https://senderos.nafarmendi.org/ruta/ver/{k}"
+    if g in FED_GR and not w:   # los GR, por etapas: a la lista de ese GR en el buscador, si la ruta va sobre todo por Navarra
+        mu = muestrear(r["lin"], paso=0.5)
+        if sum(1 for q in mu if en_navarra(q)) >= 0.5 * len(mu):
+            return "https://senderos.nafarmendi.org/buscador?txtMatricula=" + re.sub(r"(\D+)(\d+)", r"\1+\2", g)
+    return w
+
+
 ofic = []
 try:
     CAP_OF = json.load(open("rutas/senderos_idena.json", encoding="utf-8"))["capas"]
+    buitres = balcon_buitres(CAP_OF, osm)
+    if buitres: osm = [r for r in osm if r.get("osm") not in (11948370, 21153028)]
     osm = [r for r in osm if num_ref(r["ref"]) not in CAMBIA_OSM or not (CAP_OF.get(num_ref(r["ref"])) or {}).get("f")]
-    ofic = oficiales(CAP_OF, osm + idena); idena += ofic
+    ofic = oficiales(CAP_OF, osm + idena)
+    if buitres:
+        for r in ofic:
+            if r["capa"] == "SLNA138": r.update(id="sSLNA138v1", ref="SL-NA 138.1", n="Balcón de los Buitres, variante corta", lugar="Irurtzun", web=buitres["web"])
+        ofic.append(buitres)
+    log("Balcón de los Buitres:", "vuelta completa" if buitres else "no encaja, se queda como estaba")
+    idena += ofic
 except Exception as e:   # sin el archivo, las rutas salen como antes
     log("Sin senderos oficiales:", type(e).__name__, e)
 log("Senderos oficiales añadidos:", len(ofic))
@@ -825,7 +872,7 @@ for n_, r in enumerate(finales, 1):
         "km": round(kms, 1), "up": up, "dn": dn, "mx": mx, "mn": mn, "circ": 1 if r["circ"] else 0,
         "h": round(horas, 1), "mide": mide_esfuerzo(horas), "dif": dificultad(horas, up, mx, sac), "pasa": paso_por[:12], "desc": t,
         "ps": psub, "pb": pbaj, "comp": comp or "", "sac": sac or "", "wp": wp,
-        "destaca": r.get("destaca", ""), "web": r.get("web", ""), "osm": r.get("osm") or "", "gpx_oficial": r.get("gpx", ""), "fuente": fuentes,
+        "destaca": r.get("destaca", ""), "web": web_federacion(r), "osm": r.get("osm") or "", "gpx_oficial": r.get("gpx", ""), "fuente": fuentes,
         "lin": [[round(p[0], 5), round(p[1], 5)] for p in simplificar(lin, 0.00008)], "pf": pf,
     })
 salida.sort(key=lambda x: (x["grupo"], x["zona"], x["n"]))

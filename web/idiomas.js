@@ -2385,6 +2385,9 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
     'Subida': ['Igoera', 'Ascent', 'Montée'], 'Bajada': ['Jaitsiera', 'Descent', 'Descente'],
     'GPX': ['GPX', 'GPX', 'GPX'], 'Cómo llegar': ['Nola iritsi', 'Directions', 'Itinéraire'], 'Web oficial': ['Web ofiziala', 'Official website', 'Site officiel'],
     'Perfil': ['Profila', 'Profile', 'Profil'], 'Ficha técnica': ['Fitxa teknikoa', 'Technical data', 'Fiche technique'],
+    'Sendero señalizado': ['Bide seinaleztatua', 'Waymarked trail', 'Sentier balisé'],
+    'Está en el buscador de senderos de la Federación Navarra de Deportes de Montaña y Escalada. Antes de salir, mira allí si hay avisos o cambios.': ['Nafarroako Mendi eta Eskalada Kirolen Federazioaren bidezidorren bilatzailean dago. Irten aurretik, begiratu han abisurik edo aldaketarik dagoen.', 'It is in the trail finder of the Navarre Mountain Sports and Climbing Federation. Before you set out, check there for warnings or changes.', 'Il figure dans le moteur de recherche de sentiers de la Fédération navarraise des sports de montagne et d’escalade. Avant de partir, vérifiez-y les avis et les changements.'],
+    'Ver en la web de la federación': ['Ikusi federazioaren webgunean', 'See it on the federation website', 'Voir sur le site de la fédération'],
     'Esfuerzo MIDE': ['MIDE ahalegina', 'MIDE effort', 'Effort MIDE'], 'sube': ['igo', 'up', 'montée'], 'baja': ['jaitsi', 'down', 'descente'],
     'Altitud': ['Altitudea', 'Altitude', 'Altitude'], 'Terreno': ['Lurra', 'Terrain', 'Terrain']
   };

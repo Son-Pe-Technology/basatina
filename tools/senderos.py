@@ -66,6 +66,7 @@ CAPAS = {
     'SLNA229': ('SL-NA 229', 'Atarrabiako Bide Botanikoa / Senda Botánica de Villava'),
     'SLNA290': ('SL-NA 290', 'Morterutxo'),
     'SLNA291': ('SL-NA 291', "Sendero de Zelaiaundi - 'Hayedo Encantado'"),
+    'SLNA294': ('SL-NA 294', 'Chabolas cupulares de Mirueta / Miruetako txabola kupularrak'),   # 30 dic. 2026: puede no estar aún en IDENA
     'SLNA316': ('SL-NA 316', 'Los Fuertes - Gotorlekua'),
     'SLNA320': ('SL-NA 320', 'Camino Etxebakar'),
 }
