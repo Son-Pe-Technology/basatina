@@ -1,6 +1,48 @@
 {
-"t": "2026-12-30T12:50Z",
+"t": "2026-12-30T13:20Z",
 "items": [
+{
+"t": "El Sindicato Médico exige médicos preparados y descansados con autonomía para el bienestar del paciente",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/el-sindicato-medico-reclama-profesionales-formados-descansados-estables-y-con-libertad-para-decidir-que-es-lo-mejor-para-sus-pacientes/",
+"f": "Pamplona Actual",
+"d": "2026-12-30T13:08Z",
+"c": "Navarra"
+},
+{
+"t": "Carcastillo planea desviar el tráfico pesado de Aragón fuera del casco urbano",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/carcastillo-avanza-hacia-una-variante-para-sacar-del-casco-urbano-el-trafico-pesado-que-va-a-aragon/",
+"f": "Pamplona Actual",
+"d": "2026-12-30T13:03Z",
+"c": "Navarra"
+},
+{
+"t": "Una concentración en Pamplona rechaza la \"inaceptable agresión militar\" de EEUU contra Cuba",
+"u": "https://www.europapress.es/navarra/noticia-concentracion-pamplona-rechaza-inaceptable-agresion-militar-eeuu-contra-cuba-20261230140334.html",
+"f": "Europa Press",
+"d": "2026-12-30T13:03Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra impulsa una nueva regulación del deporte de rendimiento",
+"u": "https://cadenaser.com/navarra/2026/12/30/navarra-impulsa-una-nueva-regulacion-del-deporte-de-rendimiento-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-30T13:03Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra invierte 25 millones y alcanza 150 kilómetros de vías ciclables",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-orkoien/navarra-supera-los-150-kilometros-de-vias-ciclables-tras-invertir-mas-de-25-millones-en-infraestructuras/",
+"f": "Pamplona Actual",
+"d": "2026-12-30T12:54Z",
+"c": "Economía"
+},
+{
+"t": "El economista Álvaro Bañón denuncia el fraude en las ayudas: \"No sale a cuenta trabajar\"",
+"u": "https://www.cope.es/emisoras/navarra/noticias/economista-alvaro-banon-denuncia-fraude-ayudas-no-sale-cuenta-trabajar-20261230_3501823.html",
+"f": "COPE",
+"d": "2026-12-30T12:53Z",
+"c": "Navarra"
+},
 {
 "t": "París 365: 106 menús diarios y un lapso de 7 meses para recuperar la autonomía",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/paris-365-106-menus-diarios-lapso-7-meses-recuperar-autonomia-847647-16.html",
@@ -77,6 +119,13 @@
 "f": "Cadena SER",
 "d": "2026-12-30T12:04Z",
 "c": "Economía"
+},
+{
+"t": "Aierdi ve en indefensión al Departamento de Medio Ambiente por la investigación judicial y apoya a su directora general",
+"u": "https://www.europapress.es/navarra/noticia-aierdi-ve-indefension-departamento-medio-ambiente-investigacion-judicial-apoya-directora-general-20261230130027.html",
+"f": "Europa Press",
+"d": "2026-12-30T12:00Z",
+"c": "Navarra"
 },
 {
 "t": "Grupo Virto invertirá 33,4 millones en ampliar y automatizar su planta de Funes",
@@ -352,20 +401,6 @@
 "c": "Navarra"
 },
 {
-"t": "La policía arresta en Barcelona al sospechoso del ciberataque a la DGT que sacudió sus servicios",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-dgt/",
-"f": "Pamplona Actual",
-"d": "2026-12-30T07:27Z",
-"c": "Sucesos"
-},
-{
-"t": "Pamplona afronta cambios de tráfico este miércoles que podrían sorprenderte",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/alteraciones-de-trafico-30122026/",
-"f": "Pamplona Actual",
-"d": "2026-12-30T07:22Z",
-"c": "Navarra"
-},
-{
 "t": "Sumisión química en Pamplona: el peligro invisible de la fiesta",
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/sumision-quimica-pamplona-peligro-invisible-fiesta-847322-16.html",
 "f": "Diario de Navarra",
@@ -387,13 +422,6 @@
 "c": "Navarra"
 },
 {
-"t": "Una nueva norma de la FIFA protegerá Tajonar",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/30/nueva-norma-fifa-protegera-tajonar-847579-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-30T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Cargar tu coche eléctrico con energía solar: la fórmula del ahorro",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/cargar-coche-electrico-energia-solar-formula-ahorro-847381-15.html",
 "f": "Diario de Navarra",
@@ -410,6 +438,13 @@
 {
 "t": "Notable ascenso de la reserva de agua de Navarra para cerrar el año 2026: así están los embalses de Yesa, Alloz, Eugi e Itoiz",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/notable-ascenso-reserva-agua-navarra-cerrar-ano-2026-asi-embalses-yesa-alloz-eugi-e-itoiz-847537-15.html",
+"f": "Diario de Navarra",
+"d": "2026-12-30T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Una nueva norma de la FIFA protegerá Tajonar",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/30/nueva-norma-fifa-protegera-tajonar-847579-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-30T04:00Z",
 "c": "Navarra"
@@ -616,13 +651,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-29T10:32Z",
 "c": "Navarra"
-},
-{
-"t": "Irujo dice que su prioridad es el \"arraigo\" de la industria en Navarra: \"Soy de Osasuna, no del Athletic\"",
-"u": "https://www.europapress.es/navarra/noticia-irujo-dice-prioridad-arraigo-industria-navarra-soy-osasuna-no-athletic-20261229112423.html",
-"f": "Europa Press",
-"d": "2026-12-29T10:24Z",
-"c": "Deportes"
 },
 {
 "t": "Torraspapel ha invertido 60 millones en su fábrica de Leitza durante la última década",
