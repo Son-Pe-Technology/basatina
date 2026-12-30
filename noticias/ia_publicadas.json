@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "69f7e76dca7a",
+   "pub": "2026-12-30T07:58Z",
+   "titulo": "Los ríos suben tras el paso del temporal; los embalses ganan 12,5 hectómetros",
+   "texto": "Entre el lunes 28 y el martes 29 de diciembre, Navarra ha recibido lluvia en las comarcas del norte, mientras el sur se mantuvo seco. Los embalses han ganado agua en conjunto, aunque de forma desigual.\n\nLluvia. Baztan y Bidasoa fue la comarca más lluviosa, con 14 litros por metro cuadrado en Goizueta. Le siguieron Ultzama, Esteribar y Auritz con 12 litros en Irabia, y Sakana y Aralar también con 12 litros en Aralar. En el Pirineo (Roncal y Salazar) cayeron 8 litros en Belagua. Pamplona y la cuenca sur no registraron precipitación: Pamplona tuvo 0 litros por metro cuadrado.\n\nViento, temperaturas y nieve. El viento fue intenso el lunes 28: Bardenas (Loma Negra) marcó una racha de 94 kilómetros por hora, Arangoiti de 89 y Belagua de 83. La temperatura máxima se midió en Tudela el lunes con 16,6 grados, y la mínima en Erremendia el martes con −2,9 grados.\n\nPantanos. Los embalses navarros ganaron 12,5 hectómetros cúbicos (un 3,0 %) entre el lunes 28 de diciembre a las 07:00 y el miércoles 30. Itoiz subió 6,9 hectómetros (4,0 %), hasta los 181,5 y el 43,5 % de capacidad. Yesa ganó 4,9 hectómetros (2,8 %), llegando a 182,8 y el 40,9 %. Alloz subió 0,6 hectómetros (1,8 %), Eugui 0,4 (2,1 %) y Urdalur 0,1 (1,6 %). Mairaga se mantuvo sin cambios en 1,8 hectómetros. Irabia fue el único que bajó, perdiendo 0,4 hectómetros (−4,0 %), hasta 11,2 y el 80,8 % de llenado.\n\nRíos. El Arga en Funes subió 0,48 metros desde el lunes, con un crecimiento del caudal del 142 %, alcanzando un máximo de 1,9 metros el martes a las 09:00. Ahora está en 1,59 metros y ya baja. El Aragón en Caparroso subió 0,32 metros (caudal +398 %), con máximo de 0,61 metros el martes a las 09:00; ahora en 0,4 metros y bajando. El Ebro en Castejón ganó 0,3 metros (caudal +27 %), con máximo de 2,76 metros el martes a las 23:00; ahora en 2,69 metros y bajando. El Arga en Burlada subió 0,2 metros (caudal +92 %) y ahora está estable en 0,64 metros. El Irati en Oroz en Betelu subió 0,25 metros el lunes, con máximo de 0,8 metros a las 20:00; ahora en 0,48 metros y bajando.\n\nDatos: Meteo Navarra (Gobierno de Navarra), SAIH Ebro (Confederación Hidrográfica del Ebro), Gobierno de Navarra (ríos del norte).",
+   "pueblo": "Navarra",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Meteo Navarra (Gobierno de Navarra)",
+     "u": "https://meteo.navarra.es"
+    },
+    {
+     "f": "SAIH Ebro (Confederación Hidrográfica del Ebro)",
+     "u": "https://www.saihebro.com"
+    },
+    {
+     "f": "Gobierno de Navarra (ríos del norte)",
+     "u": "https://basatina.es"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T07:58Z",
+    "q": "Sonia"
+   },
+   "clave": "agua-2026-12-30",
+   "cifras": [
+    [
+     "14 litros",
+     "por metro cuadrado, en Goizueta"
+    ],
+    [
+     "+12,5 hm³",
+     "de agua en los pantanos"
+    ],
+    [
+     "94 km/h",
+     "la racha más fuerte, en Bardenas (Loma Negra)"
+    ],
+    [
+     "−2,9 °C",
+     "la mínima, en Erremendia"
+    ]
+   ]
+  },
+  {
    "id": "da1a5ed5bceb",
    "pub": "2026-12-30T06:13Z",
    "titulo": "Dos empresas navarras multiplican su presencia en mercados internacionales",
@@ -2546,25 +2591,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/concluye-la-rehabilitacion-de-etxezuria-casa-soto-en-el-parque-de-arantzadi"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "5ba730555168",
-   "pub": "2026-12-16T09:05Z",
-   "titulo": "Pamplona reparte 25.000 calendarios municipales 2027 desde este jueves",
-   "texto": "El Ayuntamiento de Pamplona distribuirá mañana, jueves 18 de diciembre, un total de 25.000 ejemplares del calendario municipal 2027 en trece puntos habilitados por toda la ciudad. La entrega será gratuita y cada persona podrá llevarse un máximo de dos unidades.\n\nLa distribución se realizará en dos franjas horarias: de 10 a 14 horas en todos los puntos, y de 17 a 20 horas únicamente en los civivox. Los lugares de recogida incluyen la trasera de la Casa Consistorial, el área de Cultura y la Casa de la Juventud en el centro, además de los centros comunitarios de Salesianas, Etxabakoitz, Ermitagaña y Buztingune, y los civivox de Mendillorri, Iturrama, Jus la Rocha, San Jorge, Milagrosa y Pompelo repartidos por los distintos barrios.\n\nEl calendario de 2027 tiene como protagonista el río Arga. Las imágenes de cada mes proceden de los fondos del Archivo Municipal y muestran el cauce en diferentes momentos históricos, estableciendo una conexión entre el pasado y el presente de Pamplona. La edición digital está disponible en la web municipal, donde también se pueden visualizar fotografías con comparativas del antes y después de los lugares retratados.\n\nEl Ayuntamiento informará a través de su canal de WhatsApp sobre el estado del reparto, dónde se agoten los ejemplares y de posibles incidencias. Además, los mercados municipales de Santo Domingo, Ensanche y Ermitagaña han editado 8.000 unidades adicionales que repartirán entre sus clientes a partir del viernes.",
-   "pueblo": "Pamplona",
-   "cat": "Pamplona",
-   "fuentes": [
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-ayuntamiento-pamplona-reparte-jueves-25000-ejemplares-calendario-municipal-2027-20261216094426.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/los-25000-calendarios-municipales-se-repartiran-este-jueves-partir-de-las-10"
     }
    ],
    "auto": true
