@@ -1,5 +1,5 @@
 {
- "version": 1314,
+ "version": 1316,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -31,7 +31,7 @@
   "c12.jpg": "ac3fa4c4bc823c0b64c7c69990cf891eb00e6319",
   "c14.jpg": "00f5a26af1b6c701d5ffd8b64b9832f8c3b3fe03",
   "cabeceras-fotos.js": "a97b99ece2ab803e4c5cd6ae1f7cfa231b88606b",
-  "camino-santiago.js": "4303535ecbb118e7fb0b51fccd6425d16f296c36",
+  "camino-santiago.js": "44ec8dca1c97d9f7d9ccaa543c8ccf1113d01ce9",
   "caza.js": "823219a3c62b9d3576d0f1ea2090d76876ced2da",
   "chinchon.js": "b45c8fb64fd79aa3e3993f1dc4e6ade151490161",
   "cielo-noche.js": "5b81518770f1edefeabb3c51d9d70001bf9016b4",
@@ -327,7 +327,7 @@
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "211af7ca9f4bd81b050046ea4d29774861524ecc",
+  "index.html": "f8d7336e7387ab58c70120f23b3ecf16f31124a6",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
@@ -425,7 +425,7 @@
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
   "ruta-trabajo.js": "fdfbe234ad7bcadee3b94f54464a1d302c2c248c",
-  "rutas-ui.js": "40b205f52dfa790ab4f6c6ae4e4bb29487c98452",
+  "rutas-ui.js": "b1eb9a2c908e8a22fd9369e4224bf9bf9b8d1f31",
   "rutas.js": "2de9bb79932618ba1e982bf74866916729b18472",
   "sansilvestres.js": "1a328d49f08c1a9111aafac0bcd46acb1566e11e",
   "satelite.js": "50a94cee077bb11529d8b40a696ba7efb07cd19d",
