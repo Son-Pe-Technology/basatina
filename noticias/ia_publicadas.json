@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "90b3bea0fbd6",
+   "pub": "2026-12-30T15:16Z",
+   "titulo": "Navarra rechaza la intervención militar de EE.UU. en Cuba",
+   "texto": "El Gobierno foral emitió este miércoles una declaración institucional para expresar su rechazo a la acción militar estadounidense en territorio cubano, calificándola de \"grave escalada de tensión\" que aumenta el riesgo de inestabilidad regional. Ana Ollo, vicepresidenta segunda y consejera de Memoria y Convivencia, Acción Exterior y Euskera, trasladó la posición del Ejecutivo contra el empleo unilateral de la fuerza como método para resolver diferencias políticas, ideológicas o diplomáticas entre naciones.\n\nSegún el comunicado, la paz y la seguridad internacional deben cimentarse en el reconocimiento de la independencia de cada Estado, en la observancia de las normas internacionales y en los postulados de la Carta de Naciones Unidas. El Gobierno navarro subraya su adhesión a los valores de la democracia, las libertades fundamentales, los derechos de las personas y el sistema político plural, principios que considera deben respetarse tanto en Cuba como en cualquier otra región del planeta.\n\nLa declaración sostiene que cualquier cambio político en una sociedad debe alcanzarse a través de caminos pacíficos y negociación, alertando sobre cómo las operaciones militares generan sufrimiento entre los civiles y deterioran sus condiciones de existencia. El texto advierte que invocar la defensa de valores democráticos \"no justifica la vulneración de las normas internacionales\".\n\nDesde Navarra se insta a todas las partes implicadas a detener nuevas operaciones bélicas, bajar la intensidad del conflicto y retornar a la mesa de negociaciones. El Ejecutivo foral también manifestó su cercanía con la ciudadanía cubana y, particularmente, con quienes nacidos en Navarra viven en la isla y sus familias. La declaración resalta que solo los organismos internacionales y las estrategias de cooperación pueden resolver de manera legítima los conflictos globales, alertando de que sustituirlos por acciones militares aisladas pone en peligro la paz mundial.",
+   "pueblo": "Pamplona",
+   "cat": "Navarra",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gobierno-de-navarra-rechaza-la-accion-militar-de-estados-unidos-contra-cuba-y-pide-recuperar-la-via-diplomatica/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-condena-accion-militar-contra-cuba-reclama-respeto-derecho-internacional-paz-20261230120844.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T15:16Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "4f8c4885ab06",
    "pub": "2026-12-30T15:05Z",
    "titulo": "Carcastillo inicia los trámites para construir una variante de la NA-128",
@@ -2604,20 +2626,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "2710044946ca",
-   "pub": "2026-12-18T19:00Z",
-   "titulo": "Una decoradora navarra dirige el balneario con el agua más salada de Europa",
-   "texto": "Cristina Guelbenzu, ganadora del Premio Empresaria de Navarra 2026, es la gerente del Balneario Elgorriaga desde 2020. El establecimiento, ubicado en Elgorriaga, posee un manantial cuyas aguas tienen una concentración de sal que las convierte en las más elevadas del continente. Visitantes de distintas regiones acuden al lugar, algunos recorriendo cientos de kilómetros, atraídos por las propiedades de este recurso natural.\n\nLa historia del balneario comienza mucho antes de que se convirtiera en un centro de turismo. En los terrenos donde hoy funciona, existía una venta que ofrecía hospedaje y comida a viajeros y gentes de pueblos cercanos. Sus antiguos propietarios observaron un patrón curioso: los animales de la zona regresaban constantemente a un mismo punto para beber. Aquella conducta animal fue la clave que llevó al descubrimiento de un manantial subterráneo con características extraordinarias. La fama de estas aguas se extendió rápidamente, incluso más allá de Navarra.\n\nGuelbenzu se incorporó al proyecto en sus inicios. Tras trabajar como decoradora durante una década, se sumó como socia cuando el balneario aún estaba en fase de desarrollo. Contribuyó al diseño de las instalaciones del establecimiento, que finalmente abrió en 2009. Su primer rol fue como camarera, trabajo que le permitió conocer el funcionamiento del negocio desde la perspectiva del cliente. A lo largo de los años ocupó distintas posiciones: Compras, Recursos Humanos, hasta que en 2020 asumió la dirección general.\n\nActualmente, la plantilla del balneario alcanza las 70 personas en temporada alta, cuando en sus comienzos apenas llegaba a veinticinco empleados. Los visitantes provienen fundamentalmente de Navarra y País Vasco, aunque también llegan de Cataluña, Madrid, Andalucía y Francia. Muchos acuden buscando beneficios para su salud, ya que estas aguas se asocian con el tratamiento de dolencias específicas.\n\nEl galardón que recibió recientemente la reconoce por su trayectoria empresarial. Lo otorgó la Asociación de Mujeres Empresarias y Directivas de Navarra (AMEDNA-NEEZE), valorando su gestión del establecimiento y su contribución al sector turístico navarro.",
-   "pueblo": "Elgorriaga",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-decoradora-navarra-que-dirige-el-balneario-con-el-agua-mineral-mas-salada-de-europa/"
-    }
-   ]
   }
  ],
  "t": "2026-12-30T15:05Z"
