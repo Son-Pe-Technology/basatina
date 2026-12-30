@@ -40,6 +40,7 @@ const G=[['aves','Aves','foto-fondo-biodiversidad.webp','50% 40%',1,o=>o.g==='Av
  ['pez','Peces y cangrejos','',0,0,o=>['Peces','Cangrejos','Tiburones y rayas'].includes(o.g)],
  ['hel','Helechos y musgos','',0,0,o=>o.g==='Helechos'||o.g==='Musgos'],
  ['car','Caracoles','',0,0,o=>o.g==='Caracoles y babosas'],
+ ['inv','Especies invasoras','',0,1,o=>!!o.inv,'Traídas de fuera, dañan lo de aquí'],
  ['mar','Pulpos, medusas y corales','',0,0,o=>['Pulpos y calamares','Almejas y mejillones','Medusas y corales','Estrellas y erizos de mar'].includes(o.g)]];
 
 /* ---------- estilos ---------- */
@@ -119,6 +120,15 @@ const st=document.createElement('style');st.textContent=`
 #ffFicha .mas{min-height:44px;padding:0;border:0;background:none;color:var(--co);font-size:16px;font-weight:700}
 #ffFicha .bl{border-top:1px solid #d5d9dc;padding-top:20px}#ffFicha .bl.osc{border:0;border-radius:14px;padding:16px 18px;background:#11151c;color:#fff}#ffFicha .bl.osc h2{color:#fff}
 #ffFicha .boe{border-radius:14px;padding:16px 18px;background:#e9ecec;color:#1c2020;border-left:7px solid #6b7474}#ffFicha .boe h2{color:inherit;margin:0 0 6px}#ffFicha .boe p{color:inherit}#ffFicha .boe .fte{margin-top:8px;font-size:14px}#ffFicha .boe .fte a{color:inherit;text-decoration:underline}#ffFicha .boe.tox{background:#a3210f;color:#fff;border-left-color:#5c0f05}#ffFicha .boe.ojo{background:#ffe3b0;color:#3a2600;border-left-color:#c46a00;font-weight:400}#ffFicha .boe.ven{background:#dcebdc;color:#142a17;border-left-color:#2f7a3a}.ffE .fu.tx2{background:#a3210f!important;color:#fff!important;margin-left:6px}
+#ffFicha .boe.inv{background:#5a1f57;color:#fff;border-left-color:#e58adf}#ffFicha .boe.pro{background:#11151c;color:#fff;border-left-color:#f2b632}#ffFicha .boe p+p{margin-top:8px}#ffFicha .tels{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}#ffFicha .tels a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:24px;background:#fff;color:#11151c;font-size:17px;font-weight:800;text-decoration:none}
+#ffFicha .heri{width:100%;min-height:54px;padding:10px 18px;border:2px solid #c5cbd0;border-radius:27px;background:#fff;color:#11151c;font-size:16.5px;font-weight:700}
+.ffE .fu.in2{background:#5a1f57!important;color:#fff!important;margin-right:6px}.ffE .fu.pr2{background:#11151c!important;color:#fff!important;margin-right:6px}
+.ffHoy{margin:20px 0 4px}.ffHoy h3{font-size:29px;line-height:1;color:#fff;margin:0 2px 3px}.ffHoy>p{margin:0 2px 11px;font-size:15.5px;line-height:1.35;color:#d3ddd5}
+.ffTi{display:flex;gap:10px;overflow-x:auto;margin:0 -14px;padding:0 14px 4px;scrollbar-width:none;scroll-snap-type:x proximity}.ffTi::-webkit-scrollbar{display:none}
+#ffRoot .ffTi>div{position:relative;flex:0 0 156px;scroll-snap-align:start;scroll-margin-left:14px}html body #t-biodiversidad.ffOn #ffRoot .ffTi .ve{display:block!important;width:100%!important;height:206px!important;min-height:206px!important;max-height:none!important;background:#22372b!important;padding:0!important;border:0!important;border-radius:20px;overflow:hidden;text-align:left;position:relative}
+.ffTi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ffTi .ve:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,20,14,0) 42%,rgba(12,20,14,.88) 100%)}.ffTi .ve b{position:absolute;z-index:1;left:12px;right:12px;bottom:11px;color:#fff;font:700 21px/1.04 'ffBarlow','Montserrat',sans-serif;overflow-wrap:anywhere}
+#ffRoot .ffTi .oi{position:absolute;z-index:2;top:8px;right:8px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;padding:0}html body #t-biodiversidad.ffOn #ffRoot .ffTi .oi{background:#fff!important;color:#11151c!important;border:0!important}
+.ffHe{color:#fff}.ffHe .ffCaja{margin-top:14px}.ffHe .ffCaja p{font-size:16.5px;line-height:1.45}.ffHe .ffCaja p+p{margin-top:9px}.ffHe .tels{display:grid;gap:10px;margin-top:14px}.ffHe .tels a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:8px 20px;border-radius:20px;background:#fff;color:#14221a;font-size:16.5px;font-weight:700;line-height:1.2;text-decoration:none}.ffHe .tels b{font:700 26px/1 'ffBarlow','Montserrat',sans-serif;white-space:nowrap}.ffHe ol{margin:8px 0 0;padding-left:22px;font-size:16.5px;line-height:1.45}.ffHe li+li{margin-top:7px}.ffHe .fte{margin:14px 4px 0;font-size:14px;line-height:1.45;color:#d3ddd5}
 #ffFicha .ojo{background:#a3210f;color:#fff;border-radius:14px;padding:16px 18px;font-weight:600}#ffFicha .ojo+.boe{margin-top:-18px}
 #ffFicha .med{display:flex;border-top:1px solid #d5d9dc;border-bottom:1px solid #d5d9dc}#ffFicha .med div{flex:1;padding:15px 0;font-size:15px;color:#4b5258}#ffFicha .med div+div{padding-left:12px}#ffFicha .med b{display:block;margin-bottom:5px;font:700 clamp(21px,6.7vw,27px)/1 'ffBarlow','Montserrat',sans-serif;color:#11151c;white-space:nowrap}
 #ffFicha .cur{display:block;width:100%;height:auto;margin-top:12px;overflow:visible}#ffFicha .cur text{font:600 14px 'Lato',system-ui,sans-serif;fill:#2c3135}
@@ -169,12 +179,20 @@ const vars=o=>{const k=col(o);return `--c:${k.c};--ct:${k.t};--co:${k.co};backgr
 
 /* ---------- datos ---------- */
 let L=null,P={};
+/* web/flora-extra.js (robot tools/especies_extra.py): v = lo que ve la gente cada mes, inv = invasoras del catálogo oficial, pro = E en peligro / V vulnerable, fos = solo fósiles */
+const EX=window.FLORA_EXTRA||{},EXV=EX.v||{},EXI=new Set(EX.inv||[]),EXP=EX.pro||{},EXF=new Set(EX.fos||[]);
+// de granja y de casa: no son fauna de Navarra
+const DOM=new Set(['Bos taurus','Equus caballus','Equus asinus','Ovis aries','Capra hircus','Felis catus','Cairina moschata','Pavo cristatus','Anser cygnoides']);
+const sum=a=>a.reduce((s,x)=>s+x,0),orden=(a,b)=>(b.gv||0)-(a.gv||0)||b.c-a.c;
 function lista(){const E=(window.ESPECIES&&ESPECIES.e)||[];if(L&&L._de===E)return L;
+  // nombres repasados a mano, para las que solo tenían el científico
+  if(EX.n)E.forEach(o=>{const n=EX.n[o.k];if(n){if(n[0]&&o.n===o.s)o.n=n[0];if(n[1]&&!o.eu)o.eu=n[1];}});
   // los arbustos escritos a mano se juntan con su especie, para no salir dos veces
   const nm=s=>N(s).split(' ').slice(0,2).join(' '),por=new Map();E.forEach(o=>{if(!o.arb)por.set(nm(o.s),o);});
   L=E.filter(o=>{if(!o.arb)return true;const q=por.get(nm(o.s));if(q){q.arb=o.arb;return false;}return true;});// la misma especie con dos nombres científicos (Sylvia / Curruca melanocephala): se queda la que tiene más observaciones
   const vis=new Map(),fin=s=>(s.split(' ')[1]||'').slice(0,6);L.slice().sort((a,b)=>b.c-a.c).forEach(o=>{const c=o.g+'|'+N(o.n)+'|'+fin(o.s);if(vis.has(c))o._rep=1;else vis.set(c,o);});L=L.filter(o=>!o._rep);
   L._de=E;
+  L=L.filter(o=>!DOM.has(o.s)&&!EXF.has(o.k));L.forEach(o=>{const v=EXV[o.k];o.gv=v?sum(v):0;o.mg=v;o.mc=o.gv>=40?v:o.m;if(EXI.has(o.k))o.inv=1;if(EXP[o.k])o.pro=EXP[o.k];});
   P={};L.forEach(o=>{if(o.k)P[o.k]=o;const c=CASA[o.s];if(c){o.ph=c[0];o.cl=c[2];o.casa=c;}});return L;}
 // las de fuera de Navarra: {t, e} de mundo.json, una vez por visita
 const CONMU=true;    // docs/especies/mundo.json ya está publicado (27 dic. 2026)
@@ -229,22 +247,27 @@ function ponAmb(){root.querySelectorAll('[data-amb]').forEach(b=>b.onclick=async
   S.amb=k;S.z='';S.sub='';S.n=60;if(S.ord==='mes'&&k!=='na')S.ord='vistas';pinta();});}
 function pinta(){modo();const A=ambito();
   if(!A.length){pon(`<p class="ffVac">${X(T('Las fichas se están preparando y llegarán con la próxima actualización de datos.'))}</p>`);return;}
-  if(S.v==='lista')return pLista(A);if(S.v==='juego')return pJuego(A);if(S.v==='cuaderno')return pCuaderno(A);
+  if(S.v==='lista')return pLista(A);if(S.v==='juego')return pJuego(A);if(S.v==='cuaderno')return pCuaderno(A);if(S.v==='herido')return pHerido();
   if(S.v==='temporada'||S.v==='jardin'){pon(cab(S.v==='temporada'?'Temporada de setas y frutos':'Flores para tu jardín').replace('margin-bottom','m'));root.querySelector('[data-at]').onclick=atras;return;}
   const nv=Object.keys(visto()).length,hay=A.filter(o=>o.au&&o.ph&&o.g==='Aves').length>=8;
-  pon(`${bus()}${bAmb()}<div class="ffGr">${G.map(([k,n,f,pos,an,fn,sub])=>{const E=A.filter(fn);if(!E.length)return '';let im=S.amb==='mu'&&k!=='aves'?'':f;const f2=im;if(!im){const W=S.amb==='mu'?E.filter(o=>o.w&&!o.es&&o.ph):[],o=(W.length?W:E.filter(o=>o.ph)).slice().sort((a,b)=>b.c-a.c)[0];im=o?o.ph:'';}
+  const AH=ahora(A);
+  pon(`${bus()}${bAmb()}${AH.length?`<div class="ffHoy"><h3>${X(T('Ahora en Navarra'))}</h3><p>${X(T('Fáciles de ver en'))} ${X(T(MES[new Date().getMonth()]))}. ${X(T('Cada día salen otras.'))}</p><div class="ffTi">${AH.map(o=>`<div><button class="ve" data-ah="${X(idv(o))}"><img ${FF.img(o.ph,'','lista')} alt="" referrerpolicy="no-referrer"><b>${X(o.n)}</b></button>${o.au?`<button class="oi" data-oi="${X(idv(o))}" aria-label="${X(T('Escuchar'))}">${I.play}</button>`:''}</div>`).join('')}</div></div>`:''}<div class="ffGr">${G.map(([k,n,f,pos,an,fn,sub])=>{const E=A.filter(fn);if(!E.length)return '';let im=S.amb==='mu'&&k!=='aves'?'':f;const f2=im;if(!im){const W=S.amb==='mu'?E.filter(o=>o.w&&!o.es&&o.ph):[],o=(W.length?W:E.filter(o=>o.ph)).slice().sort(W.length?(a,b)=>b.c-a.c:orden)[0];im=o?o.ph:'';}
       const s=k==='aves'&&!hay?'':sub;return `<button class="ffG${an?' ancho':''}" data-g="${k}" style="${im?`background:#2b4435 url('${url(im)}') ${/\//.test(pos||'')?pos:(pos||'50% 50%')+'/cover'} no-repeat!important`:''}"><span>${X(T(n))}${s?`<small>${X(T(s))}</small>`:''}</span></button>`;}).join('')}</div>
    ${hay?`<div class="ffCaja ffAmar"><h3>${X(T('¿Quién canta?'))}</h3><p>${X(T('Escucha un canto y acierta de qué pájaro es.'))}</p><button class="ffBt" data-v="juego">${X(T('Jugar'))}</button></div>`:''}
    <button class="ffCaja ffVerde ffFila" data-v="cuaderno"><div><h3>${X(T('Mi cuaderno'))}</h3><p>${X(T('Marca lo que has visto y mira cuántas especies llevas.'))}</p></div><span class="ffNum">${nv}</span></button>
+   <button class="ffCaja ffVerde ffFila" data-v="herido"><div><h3>${X(T('¿Un animal herido?'))}</h3><p>${X(T('Qué hacer y a quién llamar.'))}</p></div></button>
    <button class="ffCaja ffVerde ffFila" data-v="temporada"><div><h3>${X(T('Temporada'))}</h3><p>${X(T('Qué setas y frutos se recogen cada mes.'))}</p></div></button>
    <button class="ffCaja ffVerde ffFila" data-v="jardin"><div><h3>${X(T('Flores para tu jardín'))}</h3><p>${X(T('Cuáles van bien en tu zona y cómo cuidarlas.'))}</p></div></button>
    <p class="ffCnt" style="margin-top:18px">${A.length.toLocaleString('es-ES')} ${X(T(S.amb==='na'?'fichas de especies vistas en Navarra. No damos sitios exactos de ninguna.':'fichas de Navarra y del resto del mundo.'))}</p>`);ponAmb();
+  root.querySelectorAll('[data-ah]').forEach(b=>b.onclick=()=>{const o=AH.find(x=>idv(x)===b.dataset.ah);if(o)ficha(o);});
+  root.querySelectorAll('[data-oi]').forEach(b=>b.onclick=async()=>{if(b.dataset.s){calla();return;}const o=AH.find(x=>idv(x)===b.dataset.oi),d=await detalle(o),a=d&&(d.au||[]).find(x=>url(x.u));if(!b.isConnected)return;if(!a){avisa('No se ha podido escuchar. Mira si tienes conexión.');return;}
+    suena(a.u,(p,s)=>{if(!b.isConnected)return;b.innerHTML=s?I.stop:I.play;b.dataset.s=s?'1':'';b.setAttribute('aria-label',T(s?'Parar':'Escuchar'));});});
   root.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>ir('lista',{g:b.dataset.g,q:'',z:'',sub:''}));
   root.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>ir(b.dataset.v));
   $('ffQ').oninput=e=>{const q=e.target.value;if(N(q).trim().length<2)return;S.q=q;S.v='lista';S.g='';S.n=60;pinta();const i=$('ffQ');i.focus();i.setSelectionRange(q.length,q.length);};}
 function tarj(o,alto){const k=col(o),v=visto()[idv(o)];
   return `<button class="ffE" data-k="${X(idv(o))}" style="background:${k.c}!important;color:${k.t}!important">${o.ph?`<span class="fo" style="height:${alto}px"><img ${FF.img(o.ph,'','lista')} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${o.au?`<span class="son">${I.son}</span>`:''}${v?`<span class="vis">${I.ok}</span>`:''}</span>`:''}
-   <span class="tx"><b>${X(o.n)}</b>${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`<em>${X(o.eu)}</em>`:''}${o.w?`<span class="fu">${X(T(o.es?'España':o.ue?'Europa':'Mundo'))}</span>`:''}${(boe(o)||{}).t==='tox'?`<span class="fu tx2">${X(T('Tóxica'))}</span>`:''}</span></button>`;}
+   <span class="tx"><b>${X(o.n)}</b>${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`<em>${X(o.eu)}</em>`:''}${o.w?`<span class="fu">${X(T(o.es?'España':o.ue?'Europa':'Mundo'))}</span>`:''}${o.inv?`<span class="fu in2">${X(T('Invasora'))}</span>`:''}${o.pro?`<span class="fu pr2">${X(T(PRO[o.pro][0]))}</span>`:''}${(boe(o)||{}).t==='tox'?`<span class="fu tx2">${X(T('Tóxica'))}</span>`:''}</span></button>`;}
 function muro(R,caja){let i=0;const C=[0,0],D=caja.children;
   const mete=()=>{const f=['',''];for(const o of R.slice(i,i+40)){const a=[178,150,216,190][(o.k||3)%4],c=C[0]<=C[1]?0:1;C[c]+=(o.ph?a:0)+90;f[c]+=tarj(o,a);}i+=40;[0,1].forEach(c=>D[c].insertAdjacentHTML('beforeend',f[c]));};mete();
   caja.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const o=R.find(x=>idv(x)===b.dataset.k);if(o)ficha(o);};
@@ -270,14 +293,14 @@ function pLista(A){const g=G.find(x=>x[0]===S.g),B=g?A.filter(g[5]):A,subs=[...n
   const op=(v,t,s)=>`<option value="${X(v)}"${v===s?' selected':''}>${X(T(t))}</option>`;
   pon(cab(g?g[1]:'Todas las especies')+bus()+bAmb()+`<div class="ffFil">${subs.length>1?`<label class="todo">${X(T('Grupo'))}<select id="ffS">${op('','Todos',S.sub)}${subs.map(s=>op(s,s,S.sub)).join('')}</select></label>`:''}
     ${S.amb!=='na'?'':`<label>${X(T('Zona'))}<select id="ffZ">${op('','Toda Navarra',S.z)}${Z.map(z=>op(z,z.split(' (')[0],S.z)).join('')}</select></label>`}
-    <label${S.amb!=='na'?' class="todo"':''}>${X(T('Orden'))}<select id="ffO">${op('vistas','Más vistas',S.ord)}${op('az','De la A a la Z',S.ord)}${S.amb==='na'?op('mes','Se ven este mes',S.ord):''}${B.some(o=>o.au)?op('canto','Con canto',S.ord):''}</select></label></div><div id="ffMon"></div><div id="ffR"></div>`);monte(g,B);
+    <label${S.amb!=='na'?' class="todo"':''}>${X(T('Orden'))}<select id="ffO">${op('vistas','Más vistas',S.ord)}${op('az','De la A a la Z',S.ord)}${S.amb==='na'?op('mes','Se ven este mes',S.ord):''}${B.some(o=>o.au)?op('canto','Con canto',S.ord):''}</select></label></div>${S.g==='inv'?`<p class="ffCnt">${X(T('Las del catálogo español de especies exóticas invasoras que se han visto en Navarra. No sueltes ninguna en el campo ni la lleves de un sitio a otro.'))}</p>`:''}<div id="ffMon"></div><div id="ffR"></div>`);monte(g,B);
   root.querySelector('[data-at]').onclick=atras;ponAmb();
   const R=()=>{if(OBS){OBS.disconnect();OBS=null;}const q=N(S.q).trim(),mes=new Date().getMonth();
     let F=B.filter(o=>(!S.sub||o.g===S.sub)&&(!S.z||o.z.some(z=>z[0]===S.z))&&(!q||N(o.n+' '+o.s+' '+(o.eu||'')+' '+(o.f||'')).includes(q)));
     if(S.ord==='canto')F=F.filter(o=>o.au);
-    if(S.ord==='mes')F=F.filter(o=>o.m&&o.m[mes]>0&&o.m[mes]>=Math.max(...o.m)*.25).sort((a,b)=>b.m[mes]-a.m[mes]);
+    if(S.ord==='mes'){const de=EX.v?'mg':'m';F=F.filter(o=>o[de]&&o[de][mes]>0&&o[de][mes]>=Math.max(...o[de])*.25).sort((a,b)=>b[de][mes]-a[de][mes]);}
     else if(S.ord==='az')F.sort((a,b)=>(a.n===a.s)-(b.n===b.s)||a.n.localeCompare(b.n,'es'));
-    else F.sort((a,b)=>q?(punt(b,q)-punt(a,q)||(a.w||0)-(b.w||0)||b.c-a.c):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):b.c-a.c);
+    else F.sort((a,b)=>q?(punt(b,q)-punt(a,q)||(a.w||0)-(b.w||0)||orden(a,b)):S.amb==='mu'?((b.w&&!b.es?1:0)-(a.w&&!a.es?1:0)||b.c-a.c):orden(a,b));
     $('ffR').innerHTML=F.length?`<div class="ffCnt">${F.length.toLocaleString('es-ES')} ${X(T(F.length===1?'especie':'especies'))}</div>${MURO}`:`<p class="ffVac">${X(T('No hay fichas con esa búsqueda. Prueba con otro nombre o quita algún filtro.'))}</p>`+(CONMU&&q&&S.amb!=='mu'?`<button class="ffBt ambar" id="ffFu">${X(T('Buscar en todo el mundo'))}</button>`:'');
     if($('ffFu'))$('ffFu').onclick=()=>{const b=root.querySelector('[data-amb="mu"]');if(b)b.click();};
     if(F.length)muro(F,$('ffR').querySelector('.ffMu'));};
@@ -289,7 +312,7 @@ function pCuaderno(){const v=visto(),A=MU?lista().concat(MU.e):lista();if(!MU&&C
 
 /* ---------- ¿Quién canta? ---------- */
 const J={b:0,t:0,ya:[]},baraja=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
-async function pJuego(){const A=lista(),C=A.filter(o=>o.g==='Aves'&&o.au&&o.ph).sort((a,b)=>b.c-a.c).slice(0,110);
+async function pJuego(){const A=lista(),C=A.filter(o=>o.g==='Aves'&&o.au&&o.ph).sort(orden).slice(0,110);
   let pos=C.filter(o=>!J.ya.includes(o.k));if(!pos.length){J.ya=[];pos=C;}
   pon(cab('¿Quién canta?')+`<p class="ffVac">${X(T('Buscando un canto…'))}</p>`);root.querySelector('[data-at]').onclick=atras;
   const marca=root.firstChild,o=baraja(pos)[0],d=await detalle(o);if(S.v!=='juego'||!marca.isConnected)return;
@@ -337,6 +360,21 @@ function boe(o){if(o.tp!=='Setas'||o.g==='Líquenes')return null;if(o._boe)retur
    :{t:'nos',h:'Comestibilidad sin confirmar',x:'No está entre las setas que el BOE permite vender, y por eso la ley la considera sospechosa de ser tóxica. No la comas.'};}
 const cajaBoe=o=>{const b=boe(o);return b?`<div class="boe ${b.t}"><h2>${X(T(b.h))}</h2><p>${X(T(b.x))}</p>${b.mas?`<p style="margin-top:8px">${X(T('Otras fuentes avisan de que puede ser tóxica en algunos casos.'))}</p>`:''}${b.no?'':`<p class="fte">${enl(BOE,X(T('Real Decreto 30/2009, BOE')))}</p>`}</div>`:'';};
 const enl=(u,t)=>url(u)?`<a href="${url(u)}" target="_blank" rel="noopener">${t}</a>`:t;
+/* invasoras y protegidas: lo que dice la base oficial del Ministerio (EIDOS) */
+const BOEI='https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565',BOEP='https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582',PRO={E:['En peligro','En peligro de extinción en España'],V:['Vulnerable','Vulnerable en España']},GUAR=['646594948','646 594 948'];
+const cajaLey=o=>(o.inv?`<div class="boe inv"><h2>${X(T('Especie invasora'))}</h2><p>${X(T('Está en el catálogo español de especies exóticas invasoras: vino de fuera y daña a la naturaleza de aquí. Está prohibido tenerla, llevarla de un sitio a otro, venderla o soltarla.'))}</p>${o.s==='Vespa velutina'?`<p><b>${X(T('Si ves un nido, no te acerques ni lo toques.'))}</b> ${X(T('En el pueblo o en la ciudad, avisa al ayuntamiento. En el campo, llama al 112 o al Guarderío de Medio Ambiente.'))}</p><div class="tels"><a href="tel:112">112</a><a href="tel:${GUAR[0]}">Guarderío · ${GUAR[1]}</a></div>`:''}<p class="fte">${enl(BOEI,X(T('Real Decreto 630/2013, BOE')))}</p></div>`:'')
+ +(o.pro?`<div class="boe pro"><h2>${X(T(PRO[o.pro][1]))}</h2><p>${X(T('Está en el Catálogo Español de Especies Amenazadas. No la molestes ni digas dónde está.'))}</p><p class="fte">${enl(BOEP,X(T('Real Decreto 139/2011, BOE')))}</p></div>`:'');
+/* ¿un animal herido? Teléfonos y consejos del Gobierno de Navarra (navarra.es y navarramasvoluntaria.navarra.es, mirados el 30 dic. 2026) */
+function pHerido(){pon(cab('¿Un animal herido?')+`<div class="ffHe"><div class="tels"><a href="tel:${GUAR[0]}"><span>${X(T('Guarderío de Medio Ambiente'))}</span><b>${GUAR[1]}</b></a><a href="tel:112"><span>${X(T('Emergencias'))}</span><b>112</b></a></div>
+  <div class="ffCaja ffAmar"><h3>${X(T('Está herido'))}</h3><ol><li>${X(T('Llama y di dónde estás. Te pueden pedir la ubicación y una foto por WhatsApp.'))}</li><li>${X(T('Tápalo con una toalla o una prenda: a oscuras se calma.'))}</li><li>${X(T('Si puedes hacerlo sin peligro, mételo en una caja de cartón con agujeros y déjalo en un sitio tranquilo.'))}</li><li>${X(T('Si es grande o se defiende, no intentes cogerlo.'))}</li></ol></div>
+  <div class="ffCaja ffVerde"><h3>${X(T('Un pollo caído del nido'))}</h3><p>${X(T('Si no está herido, déjalo en un árbol o en un sitio alto allí mismo. Sus padres lo siguen alimentando.'))}</p><p>${X(T('Si está herido o no puedes subirlo, llama.'))}</p></div>
+  <div class="ffCaja ffVerde"><h3>${X(T('Una cría de corzo sola'))}</h3><p>${X(T('No está abandonada: su madre la deja escondida y vuelve. No la toques y aléjate.'))}</p><p>${X(T('Si alguien ya la ha tocado, llama al 112.'))}</p></div>
+  <p class="fte">${X(T('Fuente'))}: Gobierno de Navarra.</p></div>`);root.querySelector('[data-at]').onclick=atras;}
+/* Ahora en Navarra: fáciles de ver este mes, según lo que apunta la gente. Cambian cada día. */
+function ahora(A){if(!EX.v||S.amb!=='na')return [];const h=new Date(),m=h.getMonth(),dia=Math.floor((h-new Date(h.getFullYear(),0,0))/864e5),v=visto();
+  const de=(fn,n,q)=>{const C=A.filter(o=>o.mg&&o.ph&&o.n!==o.s&&!o.sens&&!o.pro&&!o.inv&&fn(o)&&o.mg[m]>=2).map(o=>[o.mg[m]*Math.pow(o.mg[m]/Math.max(...o.mg),1.5),o]).sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>x[1]);return C.length?Array.from({length:Math.min(q,C.length)},(_,i)=>C[(dia*q+i)%C.length]):[];};
+  const av=de(o=>o.g==='Aves'&&o.au,24,3),r=[av[0],de(o=>o.g==='Plantas con flor'||esArb(o),12,1)[0],av[1],de(o=>o.g==='Mamíferos',8,1)[0],de(o=>o.tp==='Setas'&&o.g!=='Líquenes',10,1)[0],av[2],de(o=>BICH.includes(o.g)||/^(Reptiles|Anfibios)$/.test(o.g),12,1)[0]].filter(Boolean);
+  return r.length>=4?r:[];}
 /* guía de campo: marcas sobre la foto, parecidos y medidas (web/flora-guia.js) */
 const GU=window.FLORA_GUIA||{marcas:{},pares:[],medidas:{}};
 const marcas=o=>{const g=o.tp!=='Setas'&&o.casa&&GU.marcas[o.s];return g?`<svg viewBox="0 0 ${g.tam[0]} ${g.tam[1]}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${X(g.m.map(m=>m[4].join(' ')).join('. '))}">${g.m.map(([x,y,a,b,t])=>{const ab=b>y,w=Math.max(...t.map(l=>l.length))*13,cx=a+w/2-(ab?w*.18:0),px=x<a?a-8:x>a+w?a+w+8:cx,py=ab?b-32:x<a||x>a+w?b+8:b+42;return `<path d="M${px} ${py}L${x} ${y}" stroke="#11151c" stroke-width="2.4"/><circle cx="${x}" cy="${y}" r="7.5" fill="#fff" stroke="#11151c" stroke-width="2.4"/>${t.map((l,i)=>`<text x="${a}" y="${b+i*32}">${X(T(l))}</text>`).join('')}`;}).join('')}</svg>`:'';};
@@ -344,15 +382,15 @@ const marcas=o=>{const g=o.tp!=='Setas'&&o.casa&&GU.marcas[o.s];return g?`<svg v
 const corto=x=>{if(x.length<330)return `<p>${X(x)}</p>`;const F=x.split(/(?<=[a-záéíóú0-9)»%][.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])/);let a='',i=0;while(i<F.length&&(!a||a.length+F[i].length<270))a+=(a?' ':'')+F[i++];const b=F.slice(i).join(' ');return b.length<60?`<p>${X(x)}</p>`:`<p>${X(a)}<span hidden> ${X(b)}</span></p><button class="mas" aria-expanded="false">${X(T('Leer más'))}</button>`;};
 const medi=o=>{const M=!o.w&&GU.medidas[o.s];return M?`<div class="med">${M.map(([v,t])=>`<div><b>${X(v)}</b>${X(T(t))}</div>`).join('')}</div>`:'';};
 // curva del año, con un punto en el mes de hoy
-function curva(o,mx){const x=i=>+(8+i*334/11).toFixed(1),y=v=>+(112-v/mx*94).toFixed(1),P2=o.m.map((v,i)=>[x(i),y(v)]),h=new Date().getMonth(),pro=o.c>=60?o.m[h]/mx:-1,todo=o.c>=60&&o.m.every(v=>v>=mx*.12);let d=`M${P2[0]}`;for(let i=1;i<12;i++){const m=((P2[i-1][0]+P2[i][0])/2).toFixed(1);d+=` C${m} ${P2[i-1][1]} ${m} ${P2[i][1]} ${P2[i]}`;}
-  const arb=esArb(o)||['Helechos','Musgos','Líquenes'].includes(o.g),mej=T(MES[o.m.indexOf(mx)]),tx=arb?T('Está todo el año. Se apunta más en')+' '+mej+'.':(pro<0||(o.tp==='Flora'&&pro<.12)?'':pro>=.12?T('Ahora se puede ver.')+' ':T('Ahora es difícil de ver.')+' ')+T('El mejor mes es')+' '+mej+'.',f=h>9?'end':h<2?'start':'middle';
-  return `<div><h2>${X(T(todo||arb?'Se ve todo el año':'Cuándo se ve en Navarra'))}</h2><p>${X(tx)}</p><svg class="cur" viewBox="0 0 350 146" role="img" aria-label="${X(T('Mes en que más se ve'))}: ${X(T(MES[o.m.indexOf(mx)]))}"><path d="${d} L342 114 L8 114Z" fill="var(--co)" opacity=".13"/><path d="${d}" fill="none" stroke="var(--co)" stroke-width="2.5"/><path d="M0 114H350" stroke="#aab1b7"/><circle cx="${x(h)}" cy="${y(o.m[h])}" r="6" fill="#11151c" stroke="#fff" stroke-width="2"/><text x="${f==='end'?350:f==='start'?0:x(h)}" y="${Math.max(10,y(o.m[h])-13)}" text-anchor="${f}">${X(T('hoy'))}</text>${M12.map((m,i)=>`<text x="${x(i)}" y="138" text-anchor="middle">${m}</text>`).join('')}</svg></div>`;}
+function curva(o,mx){const nc=Math.max(o.c,o.gv||0);const x=i=>+(8+i*334/11).toFixed(1),y=v=>+(112-v/mx*94).toFixed(1),P2=o.mc.map((v,i)=>[x(i),y(v)]),h=new Date().getMonth(),pro=nc>=60?o.mc[h]/mx:-1,todo=nc>=60&&o.mc.every(v=>v>=mx*.12);let d=`M${P2[0]}`;for(let i=1;i<12;i++){const m=((P2[i-1][0]+P2[i][0])/2).toFixed(1);d+=` C${m} ${P2[i-1][1]} ${m} ${P2[i][1]} ${P2[i]}`;}
+  const arb=esArb(o)||['Helechos','Musgos','Líquenes'].includes(o.g),mej=T(MES[o.mc.indexOf(mx)]),tx=arb?T('Está todo el año. Se apunta más en')+' '+mej+'.':(pro<0||(o.tp==='Flora'&&pro<.12)?'':pro>=.12?T('Ahora se puede ver.')+' ':T('Ahora es difícil de ver.')+' ')+T('El mejor mes es')+' '+mej+'.',f=h>9?'end':h<2?'start':'middle';
+  return `<div><h2>${X(T(todo||arb?'Se ve todo el año':'Cuándo se ve en Navarra'))}</h2><p>${X(tx)}</p><svg class="cur" viewBox="0 0 350 146" role="img" aria-label="${X(T('Mes en que más se ve'))}: ${X(T(MES[o.mc.indexOf(mx)]))}"><path d="${d} L342 114 L8 114Z" fill="var(--co)" opacity=".13"/><path d="${d}" fill="none" stroke="var(--co)" stroke-width="2.5"/><path d="M0 114H350" stroke="#aab1b7"/><circle cx="${x(h)}" cy="${y(o.mc[h])}" r="6" fill="#11151c" stroke="#fff" stroke-width="2"/><text x="${f==='end'?350:f==='start'?0:x(h)}" y="${Math.max(10,y(o.mc[h])-13)}" text-anchor="${f}">${X(T('hoy'))}</text>${M12.map((m,i)=>`<text x="${x(i)}" y="138" text-anchor="middle">${m}</text>`).join('')}</svg></div>`;}
 const parecidos=o=>o.tp==='Setas'?'':GU.pares.filter(p=>p[0]===o.s||p[1]===o.s).map(p=>{const v=p[1]===o.s,q=L.find(x=>x.s===p[v?0:1]);if(!q)return '';
   return `<div><h2>¿${X(o.n)} ${X(T('o'))} ${X(q.n[0].toLowerCase()+q.n.slice(1))}?</h2><div class="cmp"><span></span><span>${X(o.n)}</span><button data-q="${X(idv(q))}">${X(q.n)}</button>${p[2].map(([a,b,c])=>`<span>${X(T(a))}</span><span>${X(v?c:b)}</span><span>${X(v?b:c)}</span>`).join('')}</div></div>`;}).join('');
 function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).concat(D.ph&&D.ph.length?D.ph:(o.ph&&!o.casa?[{u:o.ph}]:[])),au=(D.au||[]).filter(a=>url(a.u)),a=o.arb,rev=D.rev||o.rev;
-  f.classList.toggle('sinFoto',!F.length);const mx=o.m?Math.max(...o.m):0,tot=o.z.reduce((s,z)=>s+z[1],0),tm=tempo(o),v=!!visto()[idv(o)];
+  f.classList.toggle('sinFoto',!F.length);if(o.m&&!o.mc)o.mc=o.m;const mx=o.mc?Math.max(...o.mc):0,tot=o.z.reduce((s,z)=>s+z[1],0),tm=tempo(o),v=!!visto()[idv(o)];
   const tx=(D.tx||[]).map(([t,x])=>`<div><h2>${X(T(t||'Qué es'))}</h2>${corto(x)}</div>`).join(''),gu=marcas(o),h1=`<h1${o.n.length>20?' class="lar"':''}>${X(o.n)}</h1>`;
-  const pa=(o.w&&MU?L.concat(MU.e):L).filter(x=>x!==o&&x.ph&&x.s.split(' ')[0]===o.s.split(' ')[0]).sort((p,q)=>q.c-p.c).slice(0,10);
+  const pa=(o.w&&MU?L.concat(MU.e):L).filter(x=>x!==o&&x.ph&&x.s.split(' ')[0]===o.s.split(' ')[0]).sort(orden).slice(0,10);
   const cre=p=>p&&p.a?`${X(T('Foto'))}: ${p.s?enl(p.s,`${X(autor(p.a))} · ${X(p.l)}`):X(p.a)}`:'';
   f.querySelector('.dentro').innerHTML=`${F.length?`<div class="foto${gu?' guia':''}"><div class="tira">${F.map((p,i)=>`<figure><img ${FF.img(url(p.u)?p.u:'',i?'':o.ph)} alt="${X(o.n)}" ${i?'loading="lazy"':''} referrerpolicy="no-referrer">${i?'':gu}</figure>`).join('')}</div>${F.length>1?`<span class="cuenta">1 / ${F.length}</span>`:''}${h1}</div>`:''}
   <div class="cab">${F.length?`<div class="cre">${cre(F[0])}</div>`:h1}<div class="sub">${o.n!==o.s?`<i>${X(o.s)}</i>`:''}${o.eu?`${o.n!==o.s?' · ':''}<b>${X(o.eu)}</b>`:''}</div><div class="fam">${X(T(o.g))}${o.f?` · ${X(T('familia'))} ${X(o.f)}`:''}</div>${o.w?`<div class="fuera">${X(T(o.es?'Vive en España. No está entre las fichas de Navarra':o.ue?'Vive en Europa':'De otras partes del mundo'))}</div>`:''}
@@ -360,6 +398,7 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
   <div class="cu">
    ${o.tp==='Setas'?`<div class="ojo">${X(T('Nunca comas una seta solo por esta ficha. Muchas comestibles tienen gemelas mortales: consulta a un experto o a una sociedad micológica.'))}</div>`:''}
    ${cajaBoe(o)}
+   ${cajaLey(o)}
    ${a&&/t[oó]xic|venen/i.test((a.usos||'')+(a.descripcion||''))?`<div class="ojo">${X(T('Planta tóxica: no la comas ni la uses como remedio.'))}</div>`:''}
    ${medi(o)}
    ${mx?curva(o,mx):''}
@@ -374,6 +413,7 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
    ${o.sens||IU[o.iu]?`<div class="bl osc"><h2>${X(T(IU[o.iu]||'Especie delicada'))}</h2><p>${X(T('No la molestes ni digas dónde está.'))}</p></div>`:''}
    ${au.length?`<div class="bl"><p>${X(T('No pongas estos sonidos en el monte para atraer animales: los asusta y les hace gastar fuerzas.'))}</p></div>`:''}
    ${pa.length?`<div><h2>${X(T(o.w?'Parientes':'Parientes en Navarra'))}</h2><div class="pa">${pa.map(x=>`<button data-k="${X(idv(x))}"><img ${FF.img(x.ph)} alt="" loading="lazy" referrerpolicy="no-referrer"><span>${X(x.n)}</span></button>`).join('')}</div></div>`:''}
+   ${/^(Aves|Mamíferos|Reptiles|Anfibios)$/.test(o.g)&&!o.w?`<button class="heri">${X(T('¿Has encontrado uno herido?'))}</button>`:''}
    <button class="vi" aria-pressed="${v}">${X(T(v?'Visto, en Mi cuaderno':'¡Lo he visto!'))}</button>
    <div class="pie">${o.c?`${o.w?'':`${o.c.toLocaleString('es-ES')} ${X(T('observaciones en Navarra'))}`}${o.w?'':' · '}`:''}${o.k?enl('https://www.gbif.org/species/'+o.k,'GBIF'):''}${D.u?` · ${X(T('Textos'))}: ${enl(D.u,'Wikipedia')} (CC BY-SA 4.0)`:''}. ${X(T(o.w?'El autor y la licencia de cada foto y sonido salen en su sitio.':'El autor y la licencia de cada foto y sonido salen en su sitio. Los meses y las zonas dependen de cuánta gente sale a mirar.'))}</div>
   </div>`;
@@ -382,6 +422,7 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
   f.querySelectorAll('.mas').forEach(b=>b.onclick=()=>{const s=b.previousElementSibling.querySelector('span'),ab=s.hidden;s.hidden=!ab;b.textContent=T(ab?'Leer menos':'Leer más');b.setAttribute('aria-expanded',ab);});
   f.querySelectorAll('.cmp button').forEach(b=>b.onclick=()=>{const x=L.find(y=>idv(y)===b.dataset.q);if(x)ficha(x);});
   f.querySelectorAll('.pa button').forEach(b=>b.onclick=()=>{const x=pa.find(y=>idv(y)===b.dataset.k);if(x)ficha(x);});
+  const he=f.querySelector('.heri');if(he)he.onclick=()=>{calla();f.remove();document.documentElement.style.overflow='';ir('herido');};
   f.querySelector('.vi').onclick=e=>{const s=marcaV(o);e.target.textContent=T(s?'Visto, en Mi cuaderno':'¡Lo he visto!');e.target.setAttribute('aria-pressed',s);if(s&&navigator.vibrate)try{navigator.vibrate(30);}catch(x){}};}
 
 /* ---------- enganche con lo de siempre ---------- */
@@ -399,6 +440,40 @@ const _st=window.showTab;window.showTab=function(t){if(t==='biodiversidad')FF.mi
 
 /* ---------- idiomas ---------- */
 try{const D={
+"Especies invasoras":["Espezie inbaditzaileak","Invasive species","Espèces invasives"],
+"Traídas de fuera, dañan lo de aquí":["Kanpotik ekarriak, hemengoari kalte egiten diote","Brought from outside, they harm local nature","Venues d’ailleurs, elles nuisent à la nature d’ici"],
+"Especie invasora":["Espezie inbaditzailea","Invasive species","Espèce invasive"],
+"Invasora":["Inbaditzailea","Invasive","Invasive"],
+"En peligro":["Arriskuan","Endangered","En danger"],
+"Vulnerable":["Kaltebera","Vulnerable","Vulnérable"],
+"En peligro de extinción en España":["Espainian galtzeko arriskuan","In danger of extinction in Spain","En danger d’extinction en Espagne"],
+"Vulnerable en España":["Kaltebera Espainian","Vulnerable in Spain","Vulnérable en Espagne"],
+"Las del catálogo español de especies exóticas invasoras que se han visto en Navarra. No sueltes ninguna en el campo ni la lleves de un sitio a otro.":["Espezie exotiko inbaditzaileen Espainiako katalogokoak, Nafarroan ikusiak. Ez askatu bat ere landan, ez eraman leku batetik bestera.","Those in the Spanish catalogue of invasive alien species that have been seen in Navarre. Do not release any of them or move them from place to place.","Celles du catalogue espagnol des espèces exotiques envahissantes vues en Navarre. N’en relâche aucune et ne les déplace pas."],
+"Está en el catálogo español de especies exóticas invasoras: vino de fuera y daña a la naturaleza de aquí. Está prohibido tenerla, llevarla de un sitio a otro, venderla o soltarla.":["Espezie exotiko inbaditzaileen Espainiako katalogoan dago: kanpotik etorri zen eta hemengo naturari kalte egiten dio. Debekatuta dago edukitzea, garraiatzea, saltzea edo askatzea.","It is in the Spanish catalogue of invasive alien species: it came from outside and harms local nature. Keeping, moving, selling or releasing it is banned.","Elle figure au catalogue espagnol des espèces exotiques envahissantes : venue d’ailleurs, elle nuit à la nature d’ici. Il est interdit de la détenir, transporter, vendre ou relâcher."],
+"Si ves un nido, no te acerques ni lo toques.":["Habia bat ikusten baduzu, ez hurbildu eta ez ukitu.","If you see a nest, do not go near it or touch it.","Si tu vois un nid, ne t’approche pas et n’y touche pas."],
+"En el pueblo o en la ciudad, avisa al ayuntamiento. En el campo, llama al 112 o al Guarderío de Medio Ambiente.":["Herrian edo hirian, abisatu udalari. Mendian, deitu 112ra edo Ingurumeneko Basozaingora.","In a town or city, tell the town council. In the countryside, call 112 or the environmental rangers.","Au village ou en ville, préviens la mairie. À la campagne, appelle le 112 ou les gardes de l’environnement."],
+"Está en el Catálogo Español de Especies Amenazadas. No la molestes ni digas dónde está.":["Espezie Mehatxatuen Espainiako Katalogoan dago. Ez molestatu eta ez esan non dagoen.","It is in the Spanish Catalogue of Threatened Species. Do not disturb it or say where it is.","Elle figure au Catalogue espagnol des espèces menacées. Ne la dérange pas et ne dis pas où elle est."],
+"Real Decreto 630/2013, BOE":["630/2013 Errege Dekretua, BOE","Royal Decree 630/2013, BOE","Décret royal 630/2013, BOE"],
+"Real Decreto 139/2011, BOE":["139/2011 Errege Dekretua, BOE","Royal Decree 139/2011, BOE","Décret royal 139/2011, BOE"],
+"¿Un animal herido?":["Animalia zauritua?","An injured animal?","Un animal blessé ?"],
+"Qué hacer y a quién llamar.":["Zer egin eta nori deitu.","What to do and who to call.","Que faire et qui appeler."],
+"¿Has encontrado uno herido?":["Zauritutako bat aurkitu duzu?","Have you found an injured one?","Tu en as trouvé un blessé ?"],
+"Guarderío de Medio Ambiente":["Ingurumeneko Basozaingoa","Environmental rangers","Gardes de l’environnement"],
+"Emergencias":["Larrialdiak","Emergencies","Urgences"],
+"Está herido":["Zaurituta dago","It is injured","Il est blessé"],
+"Llama y di dónde estás. Te pueden pedir la ubicación y una foto por WhatsApp.":["Deitu eta esan non zauden. Kokapena eta argazki bat eska diezazkizukete WhatsAppez.","Call and say where you are. They may ask for your location and a photo by WhatsApp.","Appelle et dis où tu es. On peut te demander la position et une photo par WhatsApp."],
+"Tápalo con una toalla o una prenda: a oscuras se calma.":["Estali eskuoihal edo arropa batekin: ilunpetan lasaitzen da.","Cover it with a towel or a garment: darkness calms it.","Couvre-le d’une serviette ou d’un vêtement : l’obscurité le calme."],
+"Si puedes hacerlo sin peligro, mételo en una caja de cartón con agujeros y déjalo en un sitio tranquilo.":["Arriskurik gabe egin badezakezu, sartu zuloak dituen kartoizko kutxa batean eta utzi leku lasai batean.","If you can do it safely, put it in a cardboard box with holes and leave it somewhere quiet.","Si tu peux le faire sans danger, mets-le dans un carton percé de trous, au calme."],
+"Si es grande o se defiende, no intentes cogerlo.":["Handia bada edo bere burua defendatzen badu, ez saiatu hartzen.","If it is big or defends itself, do not try to pick it up.","S’il est gros ou se défend, n’essaie pas de le prendre."],
+"Un pollo caído del nido":["Habiatik eroritako txita","A chick fallen from the nest","Un oisillon tombé du nid"],
+"Si no está herido, déjalo en un árbol o en un sitio alto allí mismo. Sus padres lo siguen alimentando.":["Zaurituta ez badago, utzi zuhaitz batean edo leku altu batean, bertan. Gurasoek elikatzen jarraituko dute.","If it is not injured, leave it in a tree or a high spot right there. Its parents keep feeding it.","S’il n’est pas blessé, pose-le dans un arbre ou en hauteur, sur place. Ses parents continuent de le nourrir."],
+"Si está herido o no puedes subirlo, llama.":["Zaurituta badago edo ezin baduzu igo, deitu.","If it is injured or you cannot lift it up, call.","S’il est blessé ou si tu ne peux pas le remonter, appelle."],
+"Una cría de corzo sola":["Orkatz-kume bat bakarrik","A roe deer fawn on its own","Un faon de chevreuil seul"],
+"No está abandonada: su madre la deja escondida y vuelve. No la toques y aléjate.":["Ez dago abandonatuta: amak ezkutatuta uzten du eta itzultzen da. Ez ukitu eta aldendu.","It is not abandoned: its mother leaves it hidden and comes back. Do not touch it and move away.","Il n’est pas abandonné : sa mère le laisse caché et revient. N’y touche pas et éloigne-toi."],
+"Si alguien ya la ha tocado, llama al 112.":["Norbaitek ukitu badu, deitu 112ra.","If someone has already touched it, call 112.","Si quelqu’un l’a déjà touché, appelle le 112."],
+"Ahora en Navarra":["Orain Nafarroan","Now in Navarre","En ce moment en Navarre"],
+"Fáciles de ver en":["Ikusteko errazak:","Easy to see in","Faciles à voir en"],
+"Cada día salen otras.":["Egunero aldatzen dira.","They change every day.","Elles changent chaque jour."],
 'Busca: milano, haya, Fagus…':['Bilatu: mirua, pagoa, Fagus…','Search: kite, beech, Fagus…','Cherche : milan, hêtre, Fagus…'],'Aves':['Hegaztiak','Birds','Oiseaux'],'con su canto':['beren kantuarekin','with their song','avec leur chant'],'Mamíferos':['Ugaztunak','Mammals','Mammifères'],'Flores y plantas':['Loreak eta landareak','Flowers and plants','Fleurs et plantes'],'Árboles y arbustos':['Zuhaitzak eta zuhaixkak','Trees and shrubs','Arbres et arbustes'],'Setas':['Perretxikoak','Mushrooms','Champignons'],'Mariposas, insectos y arañas':['Tximeletak, intsektuak eta armiarmak','Butterflies, insects and spiders','Papillons, insectes et araignées'],'Reptiles y anfibios':['Narrastiak eta anfibioak','Reptiles and amphibians','Reptiles et amphibiens'],'Peces y cangrejos':['Arrainak eta karramarroak','Fish and crayfish','Poissons et écrevisses'],'Helechos y musgos':['Iratzeak eta goroldioak','Ferns and mosses','Fougères et mousses'],'Caracoles':['Barraskiloak','Snails','Escargots'],
 '¿Quién canta?':['Nor ari da kantuan?','Who is singing?','Qui chante ?'],'Escucha un canto y acierta de qué pájaro es.':['Entzun kantua eta asmatu zein txorirena den.','Listen to a song and guess the bird.','Écoute un chant et devine l’oiseau.'],'Jugar':['Jokatu','Play','Jouer'],'Mi cuaderno':['Nire koadernoa','My notebook','Mon carnet'],'Marca lo que has visto y mira cuántas especies llevas.':['Markatu ikusi duzuna eta begiratu zenbat espezie dituzun.','Mark what you have seen and see how many species you have.','Marque ce que tu as vu et regarde combien d’espèces tu as.'],'Temporada':['Sasoia','Season','Saison'],'Qué setas y frutos se recogen cada mes.':['Zer perretxiko eta fruitu biltzen diren hilero.','Which mushrooms and fruits are picked each month.','Quels champignons et fruits se cueillent chaque mois.'],'Flores para tu jardín':['Zure lorategirako loreak','Flowers for your garden','Des fleurs pour ton jardin'],
 'Qué es':['Zer da','What it is','Ce que c’est'],'Cómo es':['Nolakoa da','What it looks like','À quoi il ressemble'],'Dónde vive':['Non bizi da','Where it lives','Où il vit'],'Qué come':['Zer jaten du','What it eats','Ce qu’il mange'],'Cómo se reproduce':['Nola ugaltzen da','How it reproduces','Comment il se reproduit'],'Cómo se comporta':['Nola jokatzen du','How it behaves','Comment il se comporte'],'Usos y tradición':['Erabilerak eta tradizioa','Uses and tradition','Usages et tradition'],'Cómo está':['Nola dago','How it is doing','Son état'],'De dónde viene su nombre':['Nondik datorkio izena','Where its name comes from','D’où vient son nom'],

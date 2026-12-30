@@ -5,6 +5,12 @@ Guía para cualquier persona o asistente de IA (Claude, ChatGPT, Gemini…) que 
 
 Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 
+## Flora y fauna: repaso del 30 dic. 2026
+- `tools/especies_extra.py` (robot `especies-extra.yml`, día 12) escribe `web/flora-extra.js`: `v` = observaciones de la gente por mes (iNaturalist, eBird y Observation.org, vía GBIF; sin anillamientos ni trampeos), `inv` = invasoras (RD 630/2013), `pro` = E/V del Catálogo de Especies Amenazadas, `fos` = fósiles, `n` = nombres repasados a mano.
+- Lo legal sale de EIDOS (iepnb.gob.es/api/especie/rpc/…), guardado un año en `tools/especies_extra.json`. Se descarta lo que solo vale en Canarias, Baleares o Galicia. `TAMB` son las que están en el BOE y EIDOS no da con ese nombre.
+- Nombres: candidatos con fuente en `tools/especies_comunes.json` (`especies_comunes.py`); los buenos, a mano, en `especies_nombres.json` y `especies_euskera.json`. No inventar ninguno.
+- En `flora-fauna.js`: `ahora()` (Ahora en Navarra), `pHerido()` (teléfonos del Gobierno de Navarra), `cajaLey()` (invasora / amenazada), `DOM` (animales de granja y casa, fuera).
+
 ## 1. Qué es
 
 - **BasatiNA** es una app Android para Navarra: ríos y riadas (SAIH Ebro), el tiempo, radar, carreteras, cámaras, energía, monte, caza, pesca, naturaleza, terremotos, pueblos…

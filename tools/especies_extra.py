@@ -53,6 +53,7 @@ for off in range(0, 5000, 1000):
     if len(c) < 1000: break
 C = {str(o["k"]): o for o in E}
 fosil = sorted(k for k, n in fos.items() if k in C and n >= C[k]["c"] * .9 and k not in v)
+fosil += [k for k, o in C.items() if o["s"] == "Chelydropsis apellanizi"]     # tortuga del Mioceno, dada de alta en GBIF como si no fuera fósil
 INFO += ["FOSIL %s · %s · %d de %d%s" % (C[k]["s"], C[k]["n"], n, C[k]["c"], " -> fuera" if k in fosil else "") for k, n in fos.items() if k in C]
 
 # 2) situación legal
@@ -81,6 +82,8 @@ with cf.ThreadPoolExecutor(8) as ex:
         if i % 200 == 0: print(i, len(D), round(time.time() - INI), "s", flush=True)
 FUERA = re.compile(r"Canarias|Galicia|balear(?!es)", re.I)
 NOPRO = {"Alyssum montanum", "Gentiana angustifolia"}      # la protegida es otra especie o subespecie, que no está en Navarra
+# en el catálogo del BOE (repasado entero el 30 dic. 2026, con la Orden TED/1096/2026) están, pero EIDOS no las da con ese nombre
+TAMB = {"Mustela vison", "Myocastor coypus"}
 N = {str(o["k"]): o for o in E}; cta = collections.Counter(); inv, pro = {}, {}
 for k, r in LEG.items():
     if k not in N: continue
@@ -91,6 +94,8 @@ for k, r in LEG.items():
         elif est.startswith("CEEA") and amb == "Nacional" and N[k]["s"] not in NOPRO and re.search("peligro|vulnerable", est, re.I):
             x = "E" if "eligro" in est else "V"
             if pro.get(k, ["V"])[0] != "E": pro[k] = [x, nom, obs]
+for o in E:
+    if o["s"] in TAMB: inv.setdefault(str(o["k"]), [o["s"], "a mano, del BOE", 3])
 INFO.append("Con situación legal mirada: %d de %d" % (sum(k in LEG for k in map(lambda o: str(o["k"]), D)), len(D)))
 INFO += ["  %s · %s · %s: %d" % (*a, n) for a, n in cta.most_common(60)]
 INFO += ["INVASORA %s · %s · origen %s · %s · %s" % (N[k]["s"], N[k]["n"], o, nom, obs) for k, (nom, obs, o) in inv.items()]
