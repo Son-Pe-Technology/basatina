@@ -468,3 +468,11 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Rayos: capa `mtg_fd:li_afa` de EUMETSAT, cada 5 minutos; se juntan 6 (media hora) sobre el infrarrojo. Son zonas, no impactos exactos.
 - Se quitó la imagen del radar de AEMET (blanco y negro y con horas de retraso); queda un enlace a su web.
 - RainViewer exige crédito con enlace a rainviewer.com: no quitarlo. Es gratis solo para uso personal, educativo o de comunidades pequeñas.
+
+## 📈 Histórico del clima (30 dic. 2026)
+- Pantalla: `web/clima-plus.js` (sustituye a `climaFetch`; `climaRender` sigue en index.html). Desplegable con los 272 municipios: `llenaUno('cTown')` en `tiempo-detalle.js`.
+- Datos desde 1950: rama «clima» (`indice.json` y un archivo por municipio), que prepara `tools/clima_historico.py` (`clima.yml`, 2 pasadas al día de 7 municipios; en enero añade el año terminado). No pedir series largas desde los móviles: una de 76 años gasta cientos de consultas del cupo.
+- Comparar siempre con el mismo modelo (`era5_seamless`): el de por defecto cambia en 2017 y falsea la tendencia.
+- Comprobado con AEMET (Pamplona, 1981-2010): el cálculo da 11,9° y 723 litros; AEMET mide 12,9° y 674.
+- `om-casa.js`: el plan B ya no responde si se piden más de 7 días atrás (los que faltaban salían como 0 litros).
+- Récords de Pamplona: puestos a mano desde la web de AEMET; revisarlos de vez en cuando.

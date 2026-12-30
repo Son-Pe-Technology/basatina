@@ -45,6 +45,7 @@ function planB(j,q,la,lo){if(!j||!j.por||!j.pts)return null;
   const lista=k=>(q.get(k)||'').split(',').filter(Boolean);
   let pide=0,hay=0;const cuenta=(L,o)=>L.forEach(v=>{pide++;if(o&&o[v]!==undefined)hay++;});
   const past=+(q.get('past_days')||0),fd=+(q.get('forecast_days')||7);
+  if(past>7)return null;   // 30 dic. 2026: el archivo solo tiene 7 días atrás; el histórico tomaba los que faltan por 0 litros
   const out={latitude:la,longitude:lo,plan_b:true,timezone:(a||h||{}).timezone||'Europe/Madrid',utc_offset_seconds:(a||h||{}).utc_offset_seconds||0};
   // ahora
   if(q.has('current')){const L=lista('current'),c=(a&&a.current)||{};cuenta(L,c);

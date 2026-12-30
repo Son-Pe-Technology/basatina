@@ -2039,7 +2039,7 @@ function climaRender(){if(!CL)return;const {dates,D,prev}=CL,V=dates.map(x=>D[x]
   let cmp='';if(prev){const pr=ok(prev.precipitation_sum).reduce((a,b)=>a+b,0),pm=ok(prev.temperature_2m_mean);
     cmp=`<div><span class="note">Lluvia, mismo periodo del año pasado</span><b>${fmtN(pr,0)} mm</b><span class="note">${rain>=pr?'▲ '+fmtN(rain-pr,0)+' mm más':'▼ '+fmtN(pr-rain,0)+' mm menos'}</span></div>
       <div><span class="note">Temp. media del año pasado</span><b>${pm.length?fmtN(pm.reduce((a,b)=>a+b,0)/pm.length,1)+'°':'—'}</b></div>`;}
-  document.getElementById('cKpi').innerHTML=`<div><span class="note">💧 Lluvia total</span><b>${fmtN(rain,1)} mm</b><span class="note">${wet} días de lluvia</span></div>
+  document.getElementById('cKpi').innerHTML=`<div><span class="note">💧 Lluvia total</span><b>${fmtN(rain,1)} mm</b><span class="note">${wet===1?'1 día':wet+' días'} de lluvia</span></div>
     <div><span class="note">🌡️ Temperatura media</span><b>${me.length?fmtN(me.reduce((a,b)=>a+b,0)/me.length,1)+'°':'—'}</b><span class="note">${fd(dates[0])} – ${fd(dates[dates.length-1])}</span></div>
     <div><span class="note">🔥 Máxima</span><b>${imx>=0?fmtN(V[imx].mx,1)+'°':'—'}</b><span class="note">${imx>=0?fd(dates[imx]):''}</span></div>
     <div><span class="note">❄️ Mínima</span><b>${imn>=0?fmtN(V[imn].mn,1)+'°':'—'}</b><span class="note">${imn>=0?fd(dates[imn]):''}</span></div>${cmp}`;
@@ -5206,7 +5206,7 @@ function pvsShow(t){const el0=document.getElementById('pvSec');if(!isBna()||t===
   let el=el0;if(!el){el=document.createElement('div');el.id='pvSec';el.innerHTML='<canvas></canvas><div class="pvsC"></div><div class="pvsT"></div>';}
   if(el.parentNode!==sec)sec.insertBefore(el,sec.firstChild);
   const tit=(TITLES[t]||'').replace(typeof EMO!=='undefined'?EMO:/^\W+/,'').replace(/^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+/,'').trim()||'BasatiNA';
-  el.querySelector('.pvsT').innerHTML=`${bnTile(t,24,46)}<div><b>${esc==='aurora'&&!TITLES[t]?'BasatiNA':arEsc(tit)}</b><small>${t==='peques'?'Planes para ir con niños':PVS_SUB[esc]}</small></div>`;el.querySelector('.pvsC').innerHTML=pvsChip(t,esc);
+  el.querySelector('.pvsT').innerHTML=`${bnTile(t,24,46)}<div><b>${esc==='aurora'&&!TITLES[t]?'BasatiNA':arEsc(tit)}</b><small>${t==='peques'?'Planes para ir con niños':t==='clima'?'Tu pueblo, desde 1950':PVS_SUB[esc]}</small></div>`;el.querySelector('.pvsC').innerHTML=pvsChip(t,esc);
   const cv=el.querySelector('canvas'),dpr=Math.min(2,window.devicePixelRatio||1),W=el.clientWidth||360,H=el.clientHeight||150;cv.width=W*dpr;cv.height=H*dpr;cv.getContext('2d').setTransform(dpr,0,0,dpr,0,0);
   if(!PVS||PVS.esc!==esc||PVS.W!==W)PVS=Object.assign(pvsInit(esc,W,H),{W});
   if(!PVSraf)PVSraf=requestAnimationFrame(pvsTick);}
@@ -5218,7 +5218,7 @@ function pvsDrawer(){const h=document.querySelector('#drawer .dhead');if(!h||h.q
   h.insertAdjacentHTML('afterbegin',`<svg class="pvDM" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true"><path d="${pvRidge(7,80,26,10)}" fill="rgba(255,255,255,.16)"/><path d="${pvRidge(31,104,12,2)}" fill="rgba(255,255,255,.22)"/><path d="${pvRidge(97,128,6,0,true)}" fill="#eef4ef"/></svg>`);}
 pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();pvsShow(BNTAB);}catch(e){}};
 </script>
-<script src="om-casa.js?v=476b59d2"></script>
+<script src="om-casa.js?v=10c407f2"></script>
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
 <script src="servicios-ui.js?v=a8f3efa6"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
@@ -5248,7 +5248,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="lluvia-web.js?v=b9ae07a7"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
 <script src="padel-ui.js?v=01d5e4f8"></script>
-<script src="oficial.js?v=a8e035a6"></script>
+<script src="oficial.js?v=24717f1c"></script>
 <script src="legal.js?v=fc47af35"></script>
 <script src="contador-web.js?v=09d4b6fb"></script>
 <script src="voluntariado.js?v=01d599c2"></script>
@@ -5311,12 +5311,13 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="rios-web.js?v=58fbcf40"></script>
 <script src="embalses-plus.js?v=fffe9b9d"></script>
 <script src="riadas.js?v=0fcd1757"></script>
+<script src="clima-plus.js?v=d89d9a10"></script>
 <script src="radar-plus.js?v=003dbe2b"></script>
 <script src="gps.js?v=8cb0655e"></script>
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=f4f2a57e"></script>
 <script src="vista3d.js?v=6218ec5d"></script>
-<script src="tiempo-detalle.js?v=a8625ca9"></script>
+<script src="tiempo-detalle.js?v=015aa1f1"></script>
 <script src="tiempo-mapa.js?v=21deb063"></script>
 <script src="relieve-inicio.js?v=b3fadec7"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>
@@ -5343,7 +5344,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="batidas.js?v=219b7db4"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
-<script src="menu-cristal.js?v=8c60a880"></script>
+<script src="menu-cristal.js?v=a1835e73"></script>
 <script src="estilo-cristal.js?v=90cf8f40"></script>
 <script src="eventos-gente.js?v=467e8026"></script>
 <script src="comparte-ruta.js?v=ff3557c0"></script>
