@@ -204,7 +204,7 @@ const NV_P=[['Piedra de San Martín (Larra-Belagua)',42.9737,-0.7608,1760],['Bel
 const ALUD=[[1,'Débil','#43a047'],[2,'Limitado','#fbc02d'],[3,'Notable','#fb8c00'],[4,'Fuerte','#e53935'],[5,'Muy fuerte','#6d1b1b']];
 svSec('nieve',`<div class="card"><b>🏔️ Nieve y aludes</b><div class="note">Nieve en el suelo, nevadas de los próximos días y el boletín oficial de peligro de aludes del Pirineo navarro.</div></div>
  <div class="card"><b>❄️ Nieve ahora y próximos días</b><div id="nvAhora" style="margin-top:6px"></div><div id="nvL" style="margin-top:6px"><div class="note">Cargando…</div></div>
-  <div class="note" style="margin-top:6px">Mira siempre el estado real antes de salir.</div></div>
+  <div class="note" style="margin-top:6px">La nieve del suelo es un cálculo, no una medida. Mira siempre el estado real antes de salir.</div></div>
  <div class="card nvPl"><button class="nvPlH" aria-expanded="false"><b>⚠️ Peligro de aludes · AEMET</b><span class="nvFl">▸</span></button><div class="nvPlB">
   <div id="nvA" style="margin-top:6px"><div class="note">Cargando…</div></div>
   <div class="note" style="margin-top:8px">Escala europea: ${ALUD.map(a=>`<span class="tmLvl" style="background:${a[2]};font-size:12px;padding:1px 7px;margin:2px 2px 0 0">${a[0]} ${a[1]}</span>`).join('')}</div>
@@ -247,13 +247,16 @@ async function nvRender(){
   const t=(A&&A.aludes)||'';
   const fuera=t&&/finalizada la campana|fin de la campana/.test(nrm(t));
   if(fuera)$('nvA').innerHTML=`<div class="note">❄️ Ahora mismo <b>no hay boletín de aludes en vigor</b>: AEMET lo publica en temporada de nieve (más o menos de diciembre a abril). Último aviso de AEMET:</div><div class="tmBol" style="margin-top:6px">${E(t)}</div>`;
-  else if(t){const m=nrm(t).match(/(debil|limitado|notable|fuerte|muy fuerte)\s*\(?\s*([1-5])/)||nrm(t).match(/nivel\s*(?:de peligro)?\s*:?\s*([1-5])/);
-    const n=m?+(m[2]||m[1]):0,a=ALUD.find(x=>x[0]===n);
-    $('nvA').innerHTML=(a?`<div style="margin-bottom:6px">Nivel citado en el boletín: <span class="tmLvl" style="background:${a[2]}">${a[0]} · ${a[1]}</span></div>`:'')+
+  else if(t){
+    // 30 dic. 2026: el boletín suele dar DOS niveles, según la altura («Débil (1), por debajo de 1800 m, y Limitado (2) por encima»). Se enseña arriba el más alto y debajo la frase entera.
+    const pt=(t.match(/nivel de peligro\s*:?\s*([\s\S]*?)(?=\n\s*2\s*\.\s*-|$)/i)||[])[1]||t.slice(0,900),
+      L=[...nrm(pt).matchAll(/(muy fuerte|debil|limitado|notable|fuerte)\s*\(?\s*([1-5])\b/g)].map(m=>+m[2]),
+      n=L.length?Math.max(...L):0,a=ALUD.find(x=>x[0]===n),fr=pt.replace(/\s+/g,' ').trim();
+    $('nvA').innerHTML=(a?`<div style="margin-bottom:6px">${new Set(L).size>1?'Hasta':'Nivel'}: <span class="tmLvl" style="background:${a[2]}${n===2?';color:#1d1d1d':''}">${a[0]} · ${a[1]}</span><div style="margin-top:6px;line-height:1.45"><b>${E(fr.length<400?fr:'')}</b></div></div>`:'')+
       `<div class="tmBol">${E(t)}</div><div class="note" style="margin-top:4px">Boletín oficial de AEMET · recogido ${A.t?hace(A.t):''}. Lee el boletín completo: el nivel puede cambiar según la orientación y la altura.</div>`;}
   else $('nvA').innerHTML='<div class="note">AEMET publica el boletín de peligro de aludes del Pirineo navarro solo en temporada de nieve (más o menos de diciembre a abril). Ahora mismo no hay boletín en vigor.</div>';
   const M=(A&&A.montana)||[];$('nvM').style.display=M.length?'':'none';
-  $('nvMt').innerHTML=M.map(x=>`<div style="margin-top:8px"><b style="font-size:14px">${x.dia?'Mañana':'Hoy'}</b><div class="tmBol">${E(x.txt)}</div></div>`).join('');}
+  $('nvMt').innerHTML=M.map(x=>`<div style="margin-top:8px"><b style="font-size:14px">${x.dia?'Mañana':'Hoy'}</b><div class="tmBol">${E(x.txt.replace(/(Viento en atm[oó]sfera libre a 3000 metros\n[^\n]*)[\s\S]*$/i,'$1'))}</div></div>`).join('');}
 hook('nieve',nvRender);
 
 /* =====================================================================
