@@ -26,6 +26,7 @@ const E=s=>(typeof esc==='function'?esc(s):String(s==null?'':s));
 function jabali(){return (typeof CAZA_CAL!=='undefined'?CAZA_CAL:[]).find(c=>/Jabal/.test(c.sp));}
 function habil(day){const c=jabali();if(!c||typeof cazaEstado!=='function')return false;const t=ymd(day);if(t<c.a||t>c.b)return false;
   return cazaEstado(c,day)[0]==='si'||(c.f&&BT_FEST.includes(t));}
+window.btHabil=habil;   // lo usa rutas-plus.js (30 dic. 2026)
 function proxHabil(){const d=new Date();for(let i=1;i<10;i++){d.setDate(d.getDate()+1);if(habil(d))return new Date(d);}return null;}
 
 /* ---------- datos ---------- */
