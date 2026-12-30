@@ -17,7 +17,7 @@ const st=document.createElement('style');st.textContent=`
 #t-ident .idA{margin-top:10px;padding:11px 13px;border-radius:12px;font-size:15.5px;line-height:1.4;color:#fff;background:#a3210f}#t-ident .idA b{display:block;font-size:17px;color:inherit}#t-ident .idA a{color:inherit;text-decoration:underline;font-size:13.5px}
 #t-ident .idA.c{background:#ffe3b0;color:#3a2600}#t-ident .idA.i{background:#5a1f57}#t-ident .idA.p{background:#11151c}
 #t-ident .idN{margin:12px 2px 0;font-size:15px;line-height:1.45}
-#t-ident .idT{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#t-ident .idT a{flex:1 1 110px;display:flex;align-items:center;justify-content:center;min-height:50px;padding:4px 16px;border-radius:25px;background:#a3210f;color:#fff;font-size:16px;font-weight:700;text-decoration:none;text-align:center}#t-ident .idT a+a{background:#fff;color:#1b231d;border:2px solid #a3210f}`;document.head.appendChild(st);
+#t-ident .idT{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#t-ident .idT a{flex:1 1 110px;display:flex;align-items:center;justify-content:center;min-height:50px;padding:4px 16px;border-radius:25px;background:#a3210f;color:#fff;font-size:16px;font-weight:700;text-decoration:none;text-align:center}#t-ident .idT a+a{flex-basis:100%;white-space:nowrap;background:#fff;color:#1b231d;border:2px solid #a3210f}`;document.head.appendChild(st);
 
 /* ---------- consejos y setas ---------- */
 const c1=sec.querySelector('.card');

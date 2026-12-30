@@ -1,5 +1,5 @@
 {
- "version": 1298,
+ "version": 1299,
  "apk": 47,
  "files": {
   "abiertos.js": "0d89521d36b641451bde461768c8a20edcc293ea",
@@ -322,9 +322,9 @@
   "icono-192.png": "9512a3ff26acc162a9f0fe116d654e832f30ab33",
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
-  "ident-plus.js": "90e64caa92f22277c687528b4a16cedfa887b054",
+  "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "f8d05d4b7109d57b5e605b652c215c4c86f301b4",
+  "index.html": "ac0c1e8d5a02b0996a911fa3419186c9a23c8d53",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "18cfabcf556113486dd56e2f812b03803a16b435",
