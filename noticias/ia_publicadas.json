@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "446c9c1de56e",
+   "pub": "2026-12-30T11:05Z",
+   "titulo": "La San Silvestre obligará a cambios en el transporte urbano de Pamplona el jueves",
+   "texto": "El jueves 31 de diciembre, la carrera de la San Silvestre forzará modificaciones en el servicio de autobuses urbanos de Pamplona. Según Moventis TCC, diez líneas (4, 7, 8, 9, 10, 12, 15, 17, 18 y 21) tendrán alterados sus recorridos y frecuencias entre las 18.00 y las 20.30 horas aproximadamente, mientras la prueba discurra por las calles del centro de la capital.\n\nAnteriormente, a partir de las 15.00 horas ya comenzarán los primeros ajustes. Tres estaciones quedarán fuera de servicio desde ese momento: la ubicada junto al hotel Tres Reyes, la de Padre Moret y la del número 1 de Yanguas y Miranda. Durante las horas de la carrera, también desaparecerán las paradas en los tramos que cierren para el evento, aunque los viajeros podrán utilizar las estaciones habilitadas en los recorridos alternativos.\n\nAl anochecer del 31, el transporte urbano experimentará otra interrupción. El servicio se suspenderá desde las 21.00 horas del jueves hasta aproximadamente la 01.00 del viernes 1 de enero, coincidiendo con la Nochevieja. Los usuarios que necesiten llegar a celebraciones familiares o eventos deberán planificar sus desplazamientos con antelación.\n\nMoventis TCC pone a disposición de los ciudadanos toda la información detallada sobre paradas cerradas, desvíos específicos y cambios horarios. Pueden consultar estos datos a través del portal www.tuvillavesa.es, la aplicación móvil o contactando con el teléfono de Atención Ciudadana de la Mancomunidad (948 42 32 42). Las propias estaciones mostrarán carteles informativos para los pasajeros.",
+   "pueblo": "Pamplona",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/cambios-villavesas-jueves-31-san-silvestre-nochevieja-pamplona-847624-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/cambios-en-las-villavesas-por-la-celebracion-de-la-san-silvestre-en-pamplona/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "06650434a480",
    "pub": "2026-12-30T09:46Z",
    "titulo": "Cuatro detenidos por apuñalamiento en Pamplona la madrugada de Navidad",
@@ -2587,30 +2606,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "a426f23329c6",
-   "pub": "2026-12-17T11:05Z",
-   "titulo": "Hithium abre centro europeo de I+D de baterías en Navarra",
-   "texto": "Hithium Energy Storage ha avanzado en sus planes para establecer un centro de investigación y desarrollo en Navarra, según confirmó este jueves el Gobierno foral. El consejero de Industria, Mikel Irujo, se reunió recientemente en Xiamen con Jeff Wu, máximo ejecutivo de la compañía, para impulsar la iniciativa. En la reunión participaron también representantes de Sodena, el organismo navarro de captación de inversiones.\n\nEl futuro centro se especializará en baterías y tecnologías de almacenamiento energético. Constituye un proyecto diferenciado pero vinculado a la planta de fabricación que Hithium tiene previsto construir en Navarra, probablemente en las antiguas instalaciones de BSH Esquíroz. De momento, aún no está definida la ubicación de ambas sedes.\n\nEl Gobierno navarro ha mantenido diferentes encuentros con Hithium en los últimos meses para perfilar la estructura del centro, sus líneas de trabajo y posibles colaboraciones con instituciones científicas navarras, entre ellas el Centro Nacional de Energías Renovables (CENER). La compañía, que emplea alrededor de 13.000 personas, ha planteado investigar nuevas generaciones de baterías, materiales innovadores, sistemas de almacenamiento de largo plazo, eficiencia de las celdas y soluciones avanzadas para integrar el almacenamiento en las redes eléctricas.\n\nDesde el Ejecutivo foral destacan que esta iniciativa refuerza su estrategia de impulsar la competitividad a través de la innovación y la transición energética y digital. El Gobierno considera que atraer proyectos tecnológicos internacionales conectados con las capacidades científicas e industriales navarras puede generar nuevas oportunidades de empleo y desarrollo económico.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/17/hithium-estudia-instalar-navarra-centro-europeo-i-d-baterias-846200-84.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/17/navarra-avanza-para-convertirse-en-el-centro-europeo-de-id-de-hithium-referente-del-almacenamiento-energetico-radio-pamplona/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/hithium-ya-trabaja-para-abrir-su-centro-europeo-de-id-en-navarra/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-30T09:05Z"
+ "t": "2026-12-30T11:05Z"
 }
