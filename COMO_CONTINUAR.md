@@ -522,3 +522,10 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - El parte de Larra-Belagua no se copia: solo teléfono y enlace. Para enseñarlo dentro de la app hay que pedir permiso.
 - Colores de Tráfico: campaña 2026-2027, repasar cada otoño. Precios de esquí: tarifas 2025/2026.
 - Si Tráfico no avisa de nada, no se dice «no hay nieve»: el aviso vacío no lo demuestra.
+
+## Rutas a pie: etapas con el camino entero (30 dic. 2026)
+- `tools/rutas.py`: `trozo()` corta la línea original. Antes `partir` y `recortar_navarra` devolvían un punto cada 250 o 500 m: la etapa se iba hasta 200 m del camino y salía más corta.
+- Campo `hue`: huecos de más de 100 m tapados con una recta. La ficha avisa (`ruHueco` en `web/rutas-ui.js`).
+- Si cambian las etapas, `web/camino-santiago.js` reconoce los caminos repetidos por la relación de OpenStreetMap, no por el número de etapa.
+- 74 rutas de IDENA enlazan al blog de Julio Asunción: no es web oficial, y sus textos y fotos tienen todos los derechos reservados. Solo se enlaza.
+- Si el robot falla con «Ningún servidor de Overpass contestó», no es del código: relanzarlo.

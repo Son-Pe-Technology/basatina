@@ -38,10 +38,9 @@ sec.insertAdjacentHTML('beforeend',`<div class="card"><b>🐚 El Camino de Santi
    - se ocultan las repetidas (el Aragonés por Ezperun y Aldunate, Los Arcos–Estella, el Sakana hasta Irurtzun —el mismo
      recorrido que el «Camino de las Asturias»—, la variante desde Saint-Jean por Luzaide —ya es la etapa 1 del Francés— y un trozo de 1,2 km);
    - se dan la vuelta las del Baztán (de Dantxarinea a Arre, como se camina hacia Santiago) y la variante del Aragonés por Javier. */
-const CS_OCULTA=new Set(['o2163937e1','o2163937e2','o2163937e3','o2163569e2','o18013057e1','o18013057e2','o4625660','o14386699']);
-const CS_GIRA={o7201036e4:'Baztango Donejakue bidea · etapa 1: Dantxarinea – Urdazubi',o7201036e3:'Baztango Donejakue bidea · etapa 2: Urdazubi – Irurita',
-  o7201036e2:'Baztango Donejakue bidea · etapa 3: Irurita – Aritzu',o7201036e1:'Baztango Donejakue bidea · etapa 4: Aritzu – Trinidad de Arre',
-  o6684758:'Camino Aragonés · variante por Javier: Javier – Sangüesa/Zangoza'};
+// 30 dic. 2026: se reconocen por la relación de OpenStreetMap y no por la etapa, porque el robot puede cortar las etapas por otro pueblo
+const CS_REL=id=>String(id).replace(/e\d+$/,''),CS_OCULTA=new Set(['o2163937','o2163569','o18013057','o4625660','o14386699']),CS_BAZTAN='o7201036';
+const CS_GIRA={o6684758:'Camino Aragonés · variante por Javier: Javier – Sangüesa/Zangoza'};
 const fmt=v=>String(v).replace('.',',');
 function gira(r,n){r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
   if(Array.isArray(r.lin))r.lin.reverse();if(Array.isArray(r.pf))r.pf.reverse();if(Array.isArray(r.pasa))r.pasa.reverse();
@@ -53,7 +52,9 @@ function gira(r,n){r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
   r.desc=`Sale de ${r.pueblo}${h0!=null?' ('+h0+' m)':''} y llega a ${r.fin}${h1!=null?' ('+h1+' m)':''}.`+(r.pasa&&r.pasa.length?` Pasa por ${r.pasa.slice(0,-1).join(', ')}${r.pasa.length>1?' y ':''}${r.pasa[r.pasa.length-1]}.`:'')+
     (r.mx!=null?` Punto más alto: ${r.mx} m.`:'')+` Sube ${r.up} m y baja ${r.dn} m en ${fmt(r.km.toFixed(1))} km.`;}
 function arregla(){const R=window.RUTAS;if(!R||!R.rutas||R._cs)return;R._cs=1;
-  R.rutas.forEach(r=>{if(CS_OCULTA.has(r.id))r.csOculta=true;if(CS_GIRA[r.id])try{gira(r,CS_GIRA[r.id]);}catch(e){}});}
+  const nB=R.rutas.filter(r=>CS_REL(r.id)===CS_BAZTAN).length;
+  R.rutas.forEach(r=>{if(CS_OCULTA.has(CS_REL(r.id)))r.csOculta=true;try{if(CS_GIRA[r.id])gira(r,CS_GIRA[r.id]);
+    else if(CS_REL(r.id)===CS_BAZTAN)gira(r,'Baztango Donejakue bidea · etapa '+(nB+1-(+(r.id.match(/e(\d+)$/)||[0,1])[1]))+': '+r.fin+' – '+r.pueblo);}catch(e){}});}
 window.csArregla=arregla;arregla();setInterval(arregla,1500);   // por si las rutas se cargan desde otra pantalla
 const etapa=n=>{const m=String(n).match(/etapa\s*(\d+)/i);return m?+m[1]:99;};
 let HECHO=false,ABIERTOS=new Set([0]);

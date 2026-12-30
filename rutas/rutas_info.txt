@@ -1,132 +1,137 @@
 RUTAS DE NAVARRA PARA ESCAPADAS (2026-12-30)
-Total: 410 rutas · OSM recibidas 263 · IDENA 176 · repetidas quitadas 24
+Total: 424 rutas · OSM recibidas 263 · IDENA 176 · repetidas quitadas 19
 Rutas de OSM descartadas: {'casi toda fuera de Navarra': 24, 'menos de 1 km': 8}
 Senderos de IDENA sin GPX descargable (0): 
 Senderos de IDENA con la línea de la vez anterior (el servidor no contestó) (76): Errea - Measkoitz - Castros de Measkoitz y Otamendi; Uitzi - Dolmen Goldaburu - Mergelu - Atume; Arrarats - Begaña; Alto de Moncayuelo; Elosta y Malkorraundi desde Gorriti; San Cristóbal - Ezkaba desde Berriosuso; Sierra del Perdón - Paseo a la ermita de Santa Águeda; Madalen desde Hiriberri; Senda de San Virila - Monasterio de Leyre; Migoleta desde Igal - vértice de Bioleta; Zarrantz – Zarrantzmendi. Valle de Imotz; Idoate - Ermita de San Miguel; Camino de Santiago baztanés y dolmen de Lantz; Sima de Igúzquiza y Monte de la Purísima; Ermita de la Trinidad - Acantilados de la Piedra y San Adrián - Foz de Lumbier; Foz de Lumbier; Montejurra desde Dicastillo, descenso por Arellano; Recorrido botánico de la Universidad de Navarra; Larragueta - cerro de La Fuente - Monte Ezkidi; Alto de Santa Cruz desde Beriáin; Dolmen de Armaria - Baratxueta - Oiartzabal - dolmen de Usetxi; Mañeru - Markalagain - Dolmen de Morea y Menhir de Markalagain; Olcoz - castro de Murugain - Ermita del Santo Cristo - Muruarte de Reta; Ascenso a Montarraga - Santa María de Eunate (Obanos - Eunate); Arriaundi - ruinas del Monasterio de San Esteban (Osinaga); Ruta en Caparroso - Iglesia del Santo Cristo - Vértice geodésico de Caparroso; Narval - Fuente de Txindelapea y torreón; Peña de Etxauri desde Azanza; Labiano - Cerro de Bizkaia - panorámicas sobre el Valle de Elorz y la sierra de Alaiz; Foz de Aspurz y Foz de Santa Colomba SL.NA - 111; Tajonar y castro de San Salvador; Peña de Unzué; Trinidad de Erga desde Irurtzun; Sierra del Perdón desde Subiza; Eltxumendi desde Oteiza; Alto de Ekoien desde Belascoáin; Miravalles desde Gazólaz; Monte Santo Domingo; Parque fluvial del río Elorz; Rura por la Sierra de Bizkai - Atondo - Ochovi; Parque Arantzadi - recorrido botánico; Bardenas Reales - Castildetierra - Castillo de Peñaflor; Monte San Pesdro - Cáseda; Higa de Monreal - subida directa; La Vuelta de Belate; Castillo de Aixita - Dos Hermanas; Torre de Celigüeta e Iglesia de Guerguitiáin desde Induráin; Ruta a la ermita del Calvario de Los Arcos; Ezkaba - San Cristóbal desde Berriozar; Ruta de Eguíllor - Castillo de Garaño; Cascada de Xorroxin - Gorostapalo (Baztan); Sierra Saldise - Cima de Mortxe; Cueva y cascada de Azanzorea. Vidángoz; Ruta en el Valle de Ollo - Saleras, Arteta y Ultzurrun; Manantial de Arteta y cascada de Artazul; San Pelayo y castro de Muruzar - La Valdorba; Ujué - Txutxu Alto; Sierra del Perdón oriental - Bordatxar y Aitzkibel; San Bernabé y Peña del Abrigo - Unzué; Anie y Añelarra - bordeando la Reserva Natural de Larra; Parque Natural Señorío de Bertiz – Subida a Aizkolegi; Alto de las Ripas y Farrandillo desde Javier; Tres hayas - Irupagoeta desde Auritz / Burguete; Vértice geodésico de Frain - Lesaka - Cinco Villas; Igantzi - Reserva Natural de San Juan Xar; Despoblado de Mendinueta y castillo de Legin - Cinco Villas; Ermita de San Román y el nevero de Aoiz; Mirador de Zamariain desde Garaioa - Valle de Aezkoa; Cascada de Garralda; Mirador de Lazkua y castro de Altikogaña; Encina de Eraul / Eraulgo arteal - Monumento Natural 1; Selva de Irati - Malgorra; Roble milenario de Orkin - MN43; Nagore - Peñas de Uroa - Ermita románica de Santa María de Arce; Egukizko Muinoa - Leitza - Ezkurra; Barranco de Obantzea
 Senderos oficiales añadidos (49): GR 15 Etapa 2. Burgui / Burgi – Navascués / Nabaskoze; GR 15 GR 15.3 · Burgui / Burgi – Las Coronas; GR 15 GR 15.4 · Navascués / Nabaskoze – Paco de Claverito; GR 15 Etapa 1. Burgui / Burgi – Ansó; GR 15 GR 15.2 · Sasi – Burgui / Burgi; GR 20 GR 20.2 · Aupeta – Arrate por Larrazpil; GR 20 GR 20 D.2 · Lakuntza – Arangun; GR 20 GR 20 D.3 · Arruatzu – Uztoki; GR 20 GR 20 D.4 · Uharte Arakil – Luperta; GR 20 GR 20 D.5 · Irañeta – Lizarazu Olazabal; GR 20 GR 20 D.6 · Hiriberri Arakil – Altxorrotx; GR 225 Variante Leranotz – Usetxi; GR 322 Etapa 1. Zubiri – Urkiaga; GR 322 Etapa 2. Collado de Urkiaga – Lantz (poste itxesola); GR 322 Etapa 3. Lantz – Zubiri; GR 324 Etapa 1. Pikatua – Ezcároz / Ezkaroze; GR 324 Etapa 2. Ezcároz / Ezkaroze – Jaurrieta; GR 324 Etapa 3. Jaurrieta – Sarriés / Sarze; GR 324 Etapa 4. Sarriés / Sarze – Iciz / Izize; GR 324 Etapa 5. Iciz / Izize – Uscarrés / Uskartze; GRT 12 Belagua – Col de Eraize – Sainte-Engrâce;  Vuelta a Malerreka / Malerreka ibilbide zirkularra; PR-NA 121 Kornieta; PR-NA 194 Iturrixikin - Monte de Arriba; PR-NA 201 Subida a San Donato; PR-NA 202 Ruta del Zumaque; PR-NA 203 Mata de Haya - Larreria - Zemeto; PR-NA 205 Arga - Nekeas - Cañada Real; PR-NA 206 Uñesa; PR-NA 208 Fitero – Atalaya de Olmiguete; PR-NA 209 Azagra - Desembocadura del Ega; PR-NA 210 Ergaren bira; PR-NA 211 Ruta del Agua; SL-NA 70 Ermita de Idoia / Idoiako baseliza; SL-NA 71 Rincones de Uztarroz / Uztarrozeko Txokoak; SL-NA 73 Murmullos del Eska / Ezkaren Xuxurlak; SL-NA 74 Ermita de Zuberoa / Zuberoako Baseliza; SL-NA 76 Camino de La Boca / La Boca Bidea; SL-NA 80 Arrako; SL-NA 81 Mata de Haya - Dronda; SL-NA 82 Zemeto; SL-NA 138.1 Balcón de los Buitres, variante corta; SL-NA 228 Tierra roya; SL-NA 229 Atarrabiako Bide Botanikoa / Senda Botánica de Villava; SL-NA 290 Morterutxo; SL-NA 291 Sendero de Zelaiaundi - 'Hayedo Encantado'; SL-NA 316 Los Fuertes - Gotorlekua; SL-NA 320 Camino Etxebakar; SL-NA 138 Balcón de los Buitres / Saien balkoia
-Alturas: {'ign5': 469115, 'cop30': 989} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)
-Con tipo de camino: 228 · con puntos de interés: 363 · puntos de interés en total: 2153
+Alturas: {'ign5': 494964, 'cop30': 1022} (ign5 = MDT de 5 m del IGN, cop30 = Copernicus 30 m, om = Open-Meteo)
+Con tipo de camino: 290 · con puntos de interés: 377 · puntos de interés en total: 2280
 
 ## Por grupo
 - Senderos y paseos: 240
-- Grandes travesías: 132
-- Camino de Santiago: 29
+- Grandes travesías: 137
+- Camino de Santiago: 38
 - Vías verdes: 9
 
 ## Por tipo
 - Local: 122
-- GR: 106
+- GR: 110
 - SL: 71
 - PR: 47
-- Camino de Santiago: 29
-- Gran recorrido: 18
+- Camino de Santiago: 38
+- Gran recorrido: 19
 - Vía verde: 9
 - GRT: 8
 
 ## Por zona
-- Pirineo: 127
-- Plazaola-Sakana-Ultzama: 79
-- Baztan-Bidasoa: 62
-- Tierra Estella: 41
-- Pamplona y Comarca: 39
-- Zona Media: 26
-- Sangüesa-Prepirineo: 24
-- La Ribera: 12
+- Pirineo: 129
+- Plazaola-Sakana-Ultzama: 80
+- Baztan-Bidasoa: 63
+- Tierra Estella: 45
+- Pamplona y Comarca: 41
+- Zona Media: 27
+- Sangüesa-Prepirineo: 26
+- La Ribera: 13
 
 ## Por dificultad (estimada)
-- Fácil: 188
-- Moderada: 137
-- Difícil: 68
-- Muy difícil: 17
+- Fácil: 189
+- Moderada: 152
+- Difícil: 69
+- Muy difícil: 14
 
 ## Por distancia
 - menos de 5 km: 117
-- 10-20 km: 109
-- 5-10 km: 105
-- 20-30 km: 68
+- 10-20 km: 116
+- 5-10 km: 106
+- 20-30 km: 74
 - más de 30 km: 11
 
 ## Esfuerzo MIDE (1-5)
-- 2: 162
-- 3: 121
-- 4: 71
+- 2: 163
+- 3: 136
+- 4: 70
 - 1: 46
-- 5: 10
+- 5: 9
 
 ## Escala SAC más alta
-- sin dato: 290
-- T2: 89
-- T1: 27
-- T3: 3
+- sin dato: 273
+- T2: 108
+- T1: 35
+- T3: 7
 - T4: 1
 
 ## Circular o lineal
-- lineal: 231
+- lineal: 245
 - circular: 179
 
-Tamaño de rutas.json: 1553 KB
+Tamaño de rutas.json: 1734 KB
 
 ## Repetidas quitadas (se queda · se quita)
 - Etapa 4. Olite / Erriberri - Larraga [idena] · Sendero Histórico: Navarra · etapa 3: Olite – Berbinzana [osm]
 - Etapa 1. Burgui / Burgi - Isaba / Izaba [idena] · E1. Errege bidea: Burgi - Izaba [osm]
+- Etapa 6. Aztakarri - Azpegi [idena] · Euskal Herriko ibilaldia · etapa 2: Sorogain-Lastur – Orbaizetako Ola [osm]
 - Etapa 5. Larraga - Allo [idena] · Sendero Histórico: Navarra · etapa 4: Berbinzana – Allo [osm]
 - Etapa 321.1 Ruta de los Contrabandistas / Kontrabandisteen Bidea [idena] · Kontrabandisten bidea [osm]
-- Etapa 3. Uxue / Ujué - Olite / Erriberri [idena] · Sendero Histórico: Navarra · etapa 2: Ujué – Olite [osm]
 - Etapa 1. Etxegarate - Lizarrusti [idena] · E06 Gaztaren Ibilbidea: Etzegarate - Lizarrusti [osm]
 - Etapa D.1. Burgui / Burgi - Vidángoz / Bidankoze [idena] · Errege bidea: Burgi-Bidankoze bide-adarra [osm]
 - Etapa D.2. Roncal / Erronkari - Garde [idena] · Errege bidea: Erronkari - Garde bide-adarra [osm]
 - GR 12 D. Etapa 2. Aztakarri - Sorogain-Lastur [idena] · Sorogaingo ibilbide megalitikoa [osm]
 - Etapa E.2. Ekialterrea [idena] · Errege bidea: Lotura 2. Ekialterrea [osm]
 - Etapa E.1. Martiaberroa [idena] · Errege bidea: Lotura 1. Martiaberroa [osm]
-- Camino francés · etapa 4: Pamplona – Puente la Reina/Gares [idena] · Camino Francés - 01 · etapa 4: Puente la Reina – Pamplona [osm]
 - Camino francés · etapa 2: Orreaga/Roncesvalles – Zubiri [idena] · European long distance path E3 - part Spain [osm]
-- Camino francés · etapa 2: Orreaga/Roncesvalles – Zubiri [idena] · Camino Francés - 01 · etapa 6: Zubiri – Orreaga [osm]
-- Camino francés · etapa 5: Puente la Reina/Gares – Estella-Lizarra [idena] · Camino Francés - 01 · etapa 3: Estella-Lizarra – Puente la Reina [osm]
-- Camino francés · etapa 3: Zubiri – Pamplona [idena] · Camino Francés - 01 · etapa 5: Pamplona – Zubiri [osm]
-- Camino francés · etapa 7: Los Arcos – Viana [idena] · Camino Francés - 01 · etapa 1: Viana – Los Arcos [osm]
 - Ermita de la Trinidad - Acantilados de la Piedra y San Adrián - Foz de Lumbier [idena] · Foz de Lumbier [idena]
 - La Vuelta de Belate [idena] · Belateko itzulia [osm]
 - Monte Santo Domingo [idena] · Parque fluvial del río Elorz [idena]
 - Igantzi - Reserva Natural de San Juan Xar [idena] · San Juan Xar [osm]
 - Cascada de Garralda [idena] · Garralda-Kadea-Garralda [osm]
 - Camino Francés (Alternative) [osm] · Voie du Puy [osm]
-- Saint-Jean-Pied-de-Port – Roncesvalles [osm] · Camino Francés - 01 · etapa 7: Orreaga – Pekotxeta [osm]
+- Saint-Jean-Pied-de-Port – Roncesvalles [osm] · Camino Francés - 01 · etapa 8: Orreaga – Pekotxeta [osm]
 
 ## Lista (grupo · zona · nombre · km · desnivel + · dificultad · sale de)
-- Camino de Santiago · Baztan-Bidasoa · Baztango Donejakue bidea · etapa 3: Irurita – Urdazubi · 20.0 km · +599 m · Difícil · MIDE 4 · máx. 52 % · Irurita · 14 puntos
-- Camino de Santiago · Baztan-Bidasoa · Baztango Donejakue bidea · etapa 4: Urdazubi – Dantxarinea · 9.1 km · +337 m · Fácil · MIDE 2 · máx. 39 % · Urdazubi
+- Camino de Santiago · Baztan-Bidasoa · Baztango Donejakue bidea · etapa 3: Berroeta – Amaiur · 20.0 km · +299 m · Moderada · MIDE 3 · máx. 18 % · Berroeta · senda/pista/asfalto [15, 16, 69] · 15 puntos
+- Camino de Santiago · Baztan-Bidasoa · Baztango Donejakue bidea · etapa 4: Amaiur – Dantxarinea · 19.8 km · +611 m · Difícil · MIDE 4 · máx. 34 % · Amaiur · senda/pista/asfalto [15, 30, 55] · 5 puntos
 - Camino de Santiago · Baztan-Bidasoa · Belateko ekialdeko aldaera (Baztango Donejakue bidea) · 9.4 km · +550 m · Moderada · MIDE 3 · máx. 29 % · Berroeta · senda/pista/asfalto [22, 71, 7] · 4 puntos
-- Camino de Santiago · Pamplona y Comarca · Baztango Donejakue bidea · etapa 1: Trinidad de Arre – Aritzu · 19.7 km · +356 m · Moderada · MIDE 3 · máx. 22 % · Trinidad de Arre · 6 puntos
-- Camino de Santiago · Pamplona y Comarca · Camino Aragonés · etapa 2: Ezperun – Aldunate · 20.0 km · +525 m · Difícil · MIDE 4 · máx. 24 % · Ezperun · 10 puntos
+- Camino de Santiago · Pamplona y Comarca · Baztango Donejakue bidea · etapa 1: Trinidad de Arre – Olague · 20.0 km · +231 m · Moderada · MIDE 3 · máx. 13 % · Trinidad de Arre · senda/pista/asfalto [30, 18, 52] · 8 puntos
+- Camino de Santiago · Pamplona y Comarca · Camino Aragonés · etapa 2: Guerendiáin – Izco · 20.0 km · +449 m · Moderada · MIDE 3 · máx. 16 % · Guerendiáin · senda/pista/asfalto [42, 33, 25] · 8 puntos
+- Camino de Santiago · Pamplona y Comarca · Camino Francés - 01 · etapa 6: Zabaldika – Lintzoain · 20.0 km · +549 m · Moderada · MIDE 3 · máx. 24 % · Zabaldika · senda/pista/asfalto [49, 29, 22] · 16 puntos
+- Camino de Santiago · Pamplona y Comarca · Camino de las Asturias · etapa 4: Berrioplano – Pamplona · 7.8 km · +50 m · Fácil · MIDE 2 · máx. 11 % · Berrioplano · senda/pista/asfalto [16, 25, 59] · 9 puntos
 - Camino de Santiago · Pamplona y Comarca · Camino francés · etapa 4: Pamplona – Puente la Reina/Gares · 23.8 km · +405 m · Difícil · MIDE 4 · máx. 26 % · Pamplona · 22 puntos
 - Camino de Santiago · Pirineo · Camino Francés (Alternative) · 23.1 km · +1409 m · Difícil · MIDE 4 · máx. 30 % · Pekotxeta · senda/pista/asfalto [19, 5, 76] · 9 puntos
+- Camino de Santiago · Pirineo · Camino Francés - 01 · etapa 7: Lintzoain – Orreaga · 15.5 km · +516 m · Moderada · MIDE 3 · máx. 21 % · Lintzoain · senda/pista/asfalto [10, 68, 22] · 13 puntos
 - Camino de Santiago · Pirineo · Camino francés · etapa 1: Entrada en Navarra – Orreaga/Roncesvalles · 15.8 km · +1014 m · Difícil · MIDE 3 · máx. 41 % · Pekotxeta · 6 puntos
 - Camino de Santiago · Pirineo · Camino francés · etapa 2: Orreaga/Roncesvalles – Zubiri · 20.8 km · +332 m · Difícil · MIDE 4 · máx. 20 % · Orreaga · 20 puntos
 - Camino de Santiago · Pirineo · Camino francés · etapa 3: Zubiri – Pamplona · 19.3 km · +242 m · Moderada · MIDE 3 · máx. 20 % · Zubiri · 21 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Baztango Donejakue bidea · etapa 2: Aritzu – Irurita · 20.0 km · +809 m · Difícil · MIDE 4 · máx. 39 % · Aritzu · 15 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 1: Ziordia – Etxarri Aranatz · 20.4 km · +160 m · Moderada · MIDE 3 · máx. 19 % · Ziordia · 4 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 2: Etxarri Aranatz – Etxeberri · 20.0 km · +83 m · Moderada · MIDE 3 · máx. 11 % · Etxarri Aranatz · 6 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 3: Etxeberri – Pamplona · 22.0 km · +252 m · Difícil · MIDE 4 · máx. 37 % · Etxeberri · 10 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Sakanako Donejakue bidea · etapa 1: Ziordia – Arbizu · 20.0 km · +102 m · Moderada · MIDE 3 · máx. 16 % · Ziordia · 4 puntos
-- Camino de Santiago · Plazaola-Sakana-Ultzama · Sakanako Donejakue bidea · etapa 2: Arbizu – Irurtzun · 20.2 km · +101 m · Moderada · MIDE 3 · máx. 21 % · Arbizu · 4 puntos
-- Camino de Santiago · Sangüesa-Prepirineo · Camino Aragonés · etapa 3: Aldunate – Urbanización Náutica de Leire · 26.4 km · +649 m · Difícil · MIDE 4 · máx. 35 % · Aldunate · 5 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Baztango Donejakue bidea · etapa 2: Olague – Berroeta · 20.0 km · +583 m · Difícil · MIDE 4 · máx. 20 % · Olague · senda/pista/asfalto [28, 50, 22] · 14 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 1: Ziordia – Bakaiku · 20.0 km · +135 m · Moderada · MIDE 3 · máx. 10 % · Ziordia · senda/pista/asfalto [5, 41, 54] · 5 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 2: Bakaiku – Hiriberri Arakil · 20.0 km · +33 m · Moderada · MIDE 3 · máx. 8 % · Bakaiku · senda/pista/asfalto [0, 9, 91] · 6 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Camino de las Asturias · etapa 3: Hiriberri Arakil – Berrioplano · 20.8 km · +217 m · Moderada · MIDE 3 · máx. 12 % · Hiriberri Arakil · senda/pista/asfalto [0, 51, 49] · 2 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Sakanako Donejakue bidea · etapa 1: Ziordia – Etxarri Aranatz · 20.1 km · +67 m · Moderada · MIDE 3 · máx. 10 % · Ziordia · senda/pista/asfalto [6, 28, 66] · 5 puntos
+- Camino de Santiago · Plazaola-Sakana-Ultzama · Sakanako Donejakue bidea · etapa 2: Etxarri Aranatz – Irurtzun · 25.4 km · +192 m · Difícil · MIDE 4 · máx. 11 % · Etxarri Aranatz · senda/pista/asfalto [7, 33, 60] · 6 puntos
+- Camino de Santiago · Sangüesa-Prepirineo · Camino Aragonés · etapa 3: Izco – Sangüesa · 18.8 km · +221 m · Moderada · MIDE 3 · máx. 25 % · Izco · senda/pista/asfalto [21, 65, 14] · 7 puntos
+- Camino de Santiago · Sangüesa-Prepirineo · Camino Aragonés · etapa 4: Sangüesa – Urbanización Náutica de Leire · 13.5 km · +447 m · Moderada · MIDE 3 · máx. 20 % · Sangüesa · senda/pista/asfalto [7, 82, 11]
 - Camino de Santiago · Sangüesa-Prepirineo · Camino aragonés · etapa 1: Entrada en Navarra – Sangüesa/Zangoza · 7.5 km · +0 m · Fácil · MIDE 2 · máx. 8 % · Javier · 3 puntos
 - Camino de Santiago · Sangüesa-Prepirineo · Camino aragonés · etapa 2: Sangüesa/Zangoza – Monreal/Elo · 25.3 km · +564 m · Difícil · MIDE 4 · máx. 33 % · Sangüesa · 8 puntos
 - Camino de Santiago · Sangüesa-Prepirineo · Camino aragonés · etapa 3: Monreal/Elo – Puente la Reina/Gares · 30.6 km · +527 m · Difícil · MIDE 4 · máx. 27 % · Monreal · 13 puntos
 - Camino de Santiago · Sangüesa-Prepirineo · Camino de Santiago · 12.4 km · +345 m · Moderada · MIDE 3 · máx. 20 % · Sangüesa · senda/pista/asfalto [4, 71, 25] · 3 puntos
-- Camino de Santiago · Tierra Estella · Camino Francés - 01 · etapa 2: Los Arcos – Estella-Lizarra · 20.1 km · +391 m · Moderada · MIDE 3 · máx. 27 % · Los Arcos · 11 puntos
+- Camino de Santiago · Tierra Estella · Camino Francés - 01 · etapa 1: Viana – Sansol · 19.3 km · +332 m · Moderada · MIDE 3 · máx. 17 % · Viana · senda/pista/asfalto [15, 45, 40] · 12 puntos
+- Camino de Santiago · Tierra Estella · Camino Francés - 01 · etapa 2: Sansol – Ázqueta · 20.0 km · +284 m · Moderada · MIDE 3 · máx. 14 % · Sansol · senda/pista/asfalto [4, 87, 9] · 6 puntos
+- Camino de Santiago · Tierra Estella · Camino Francés - 01 · etapa 3: Ázqueta – Cirauqui · 20.5 km · +294 m · Moderada · MIDE 3 · máx. 19 % · Ázqueta · senda/pista/asfalto [33, 38, 29] · 15 puntos
+- Camino de Santiago · Tierra Estella · Camino Francés - 01 · etapa 4: Cirauqui – Zariquiegui · 20.5 km · +530 m · Difícil · MIDE 4 · máx. 22 % · Cirauqui · senda/pista/asfalto [12, 59, 29] · 17 puntos
 - Camino de Santiago · Tierra Estella · Camino de Santiago · 1.2 km · +0 m · Fácil · MIDE 1 · máx. 0 % · Caserío de Echávarri · senda/pista/asfalto [100, 0, 0]
 - Camino de Santiago · Tierra Estella · Camino francés · etapa 6: Estella-Lizarra – Los Arcos · 19.7 km · +383 m · Moderada · MIDE 3 · máx. 22 % · Estella-Lizarra · 9 puntos
 - Camino de Santiago · Tierra Estella · Camino francés · etapa 7: Los Arcos – Viana · 17.2 km · +308 m · Moderada · MIDE 3 · máx. 23 % · Los Arcos · senda/pista/asfalto [10, 72, 18] · 6 puntos
 - Camino de Santiago · Tierra Estella · Camino francés · etapa 8: Viana – Salida de Navarra · 5.7 km · +27 m · Fácil · MIDE 2 · máx. 16 % · Viana · 6 puntos
-- Camino de Santiago · Tierra Estella · Inaziotar bidea (Navarra): Genevilla – Meano · 28.3 km · +670 m · Difícil · MIDE 4 · máx. 46 % · Genevilla · 3 puntos
-- Camino de Santiago · Zona Media · Camino Aragonés · etapa 1: Puente la Reina – Ezperun · 20.1 km · +558 m · Moderada · MIDE 3 · máx. 33 % · Puente la Reina · 10 puntos
+- Camino de Santiago · Tierra Estella · Inaziotar bidea · etapa 1: Genevilla – Lapoblación · 20.0 km · +472 m · Moderada · MIDE 3 · máx. 26 % · Genevilla · senda/pista/asfalto [15, 71, 14] · 3 puntos
+- Camino de Santiago · Tierra Estella · Inaziotar bidea · etapa 2: Lapoblación – Meano · 11.5 km · +132 m · Moderada · MIDE 3 · máx. 20 % · Lapoblación · senda/pista/asfalto [7, 67, 26] · 1 puntos
+- Camino de Santiago · Zona Media · Camino Aragonés · etapa 1: Puente la Reina – Guerendiáin · 20.3 km · +423 m · Moderada · MIDE 3 · máx. 20 % · Puente la Reina · senda/pista/asfalto [15, 50, 35] · 10 puntos
+- Camino de Santiago · Zona Media · Camino Francés - 01 · etapa 5: Zariquiegui – Zabaldika · 20.0 km · +143 m · Moderada · MIDE 3 · máx. 14 % · Zariquiegui · senda/pista/asfalto [59, 5, 36] · 23 puntos
 - Camino de Santiago · Zona Media · Camino francés · etapa 5: Puente la Reina/Gares – Estella-Lizarra · 20.3 km · +408 m · Moderada · MIDE 3 · máx. 23 % · Puente la Reina · 11 puntos
 - Grandes travesías · Baztan-Bidasoa · E.GR 11-GR 12 · Bustitza - Uztakorta · 21.3 km · +1176 m · Difícil · MIDE 4 · máx. 29 % · Aurtitz · senda/pista/asfalto [48, 39, 13] · 16 puntos
 - Grandes travesías · Baztan-Bidasoa · E.GR 11-GR 12 · Lesaka-Bustitza · 14.3 km · +279 m · Moderada · MIDE 3 · máx. 25 % · Aurtitz · senda/pista/asfalto [60, 6, 34] · 8 puntos
 - Grandes travesías · Baztan-Bidasoa · E11-12 · Lakaingo lepoa - Bustitza · 25.8 km · +1791 m · Muy difícil · MIDE 4 · máx. 40 % · Lakain-Apezborro · senda/pista/asfalto [48, 36, 16] · 21 puntos
-- Grandes travesías · Baztan-Bidasoa · GR 10 · La traversée des Pyrénées - sec.9 · etapa 1: Telleria – Azkar · 20.0 km · +658 m · Difícil · MIDE 4 · máx. 39 % · Telleria · 1 puntos
-- Grandes travesías · Baztan-Bidasoa · GR 10 · La traversée des Pyrénées - sec.9 · etapa 2: Azkar – Endarlatsa · 20.5 km · +1516 m · Muy difícil · MIDE 4 · máx. 44 % · Azkar · 1 puntos
+- Grandes travesías · Baztan-Bidasoa · GR 10 · La traversée des Pyrénées - sec.9 · etapa 1: Telleria – Azkar · 20.0 km · +301 m · Difícil · MIDE 4 · máx. 21 % · Telleria · senda/pista/asfalto [19, 60, 21] · 1 puntos
+- Grandes travesías · Baztan-Bidasoa · GR 10 · La traversée des Pyrénées - sec.9 · etapa 2: Azkar – Eltzaurdia · 20.0 km · +959 m · Difícil · MIDE 4 · máx. 28 % · Azkar · senda/pista/asfalto [50, 24, 26]
+- Grandes travesías · Baztan-Bidasoa · GR 10 · La traversée des Pyrénées - sec.9 · etapa 3: Eltzaurdia – Endarlatsa · 10.5 km · +453 m · Moderada · MIDE 3 · máx. 26 % · Eltzaurdia · senda/pista/asfalto [49, 20, 31] · 3 puntos
 - Grandes travesías · Baztan-Bidasoa · GR 11 · Senda Pirenaica - E35 · 35.4 km · +1822 m · Muy difícil · MIDE 5 · máx. 38 % · Elizondo · senda/pista/asfalto [50, 46, 4] · 30 puntos
 - Grandes travesías · Baztan-Bidasoa · GR 11 · Senda Pirenaica - E36 · 30.5 km · +1089 m · Muy difícil · MIDE 5 · máx. 26 % · Elizondo · senda/pista/asfalto [28, 62, 10] · 30 puntos
 - Grandes travesías · Baztan-Bidasoa · GR 11 · Senda Pirenaica - E37 · 31.6 km · +809 m · Muy difícil · MIDE 4 · máx. 23 % · Bera · senda/pista/asfalto [13, 43, 44] · 11 puntos
@@ -144,15 +149,16 @@ Tamaño de rutas.json: 1553 KB
 - Grandes travesías · Baztan-Bidasoa · Étape 01 · 24.9 km · +1105 m · Difícil · MIDE 4 · máx. 41 % · Garaitarreta · senda/pista/asfalto [30, 38, 32] · 19 puntos
 - Grandes travesías · Baztan-Bidasoa · Étape 02 · 27.1 km · +917 m · Difícil · MIDE 4 · máx. 26 % · Elizondo · senda/pista/asfalto [23, 67, 10] · 29 puntos
 - Grandes travesías · Baztan-Bidasoa · Étape 03 · 14.4 km · +745 m · Moderada · MIDE 3 · máx. 30 % · Elizondo · senda/pista/asfalto [41, 33, 26] · 11 puntos
-- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 1: Milagro – Castejón · 14.7 km · +24 m · Moderada · MIDE 3 · máx. 10 % · Milagro · 1 puntos
-- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 2: Castejón – Fontellas · 20.9 km · +58 m · Moderada · MIDE 3 · máx. 10 % · Castejón · 9 puntos
-- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 3: Fontellas – Cortes · 26.8 km · +60 m · Difícil · MIDE 4 · máx. 10 % · Fontellas · 2 puntos
-- Grandes travesías · La Ribera · GR 99 · Camino natural de Ebro - Tramo central · etapa 1: Azagra – San Adrián · 15.8 km · +64 m · Moderada · MIDE 3 · máx. 18 % · Azagra
-- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 1: Muniáin de Guesálaz – Arlegui · 21.7 km · +1141 m · Difícil · MIDE 4 · máx. 51 % · Muniáin de Guesálaz · 13 puntos
-- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 2: Arlegui – Yelz · 20.1 km · +844 m · Difícil · MIDE 4 · máx. 51 % · Arlegui · 14 puntos
-- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 3: Yelz – Azoz · 20.0 km · +684 m · Difícil · MIDE 4 · máx. 42 % · Yelz · 11 puntos
-- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 4: Azoz – Lete · 20.0 km · +1093 m · Difícil · MIDE 4 · máx. 41 % · Azoz · 7 puntos
-- Grandes travesías · Pamplona y Comarca · GR 225 · 1938ko Ezkabako Ihesa · etapa 1: Garrués – Leranotz · 20.2 km · +888 m · Difícil · MIDE 4 · máx. 40 % · Garrués · 10 puntos
+- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 1: Milagro – Castejón · 15.8 km · +24 m · Moderada · MIDE 3 · máx. 5 % · Milagro · senda/pista/asfalto [0, 30, 70] · 1 puntos
+- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 2: Castejón – Tudela · 19.3 km · +24 m · Moderada · MIDE 3 · máx. 7 % · Castejón · senda/pista/asfalto [0, 76, 24] · 7 puntos
+- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 3: Tudela – Cortes · 25.0 km · +8 m · Difícil · MIDE 4 · máx. 5 % · Tudela · senda/pista/asfalto [0, 62, 38] · 4 puntos
+- Grandes travesías · La Ribera · Camino Jacobeo del Ebro · etapa 4: Cortes – Cortes · 8.5 km · +25 m · Fácil · MIDE 2 · máx. 6 % · Cortes · senda/pista/asfalto [4, 44, 52] · 1 puntos
+- Grandes travesías · La Ribera · GR 99 · Camino natural de Ebro - Tramo central · etapa 1: Azagra – San Adrián · 18.5 km · +58 m · Moderada · MIDE 3 · máx. 12 % · Azagra · senda/pista/asfalto [5, 73, 22]
+- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 1: Muniáin de Guesálaz – Arlegui · 25.5 km · +1039 m · Difícil · MIDE 4 · máx. 21 % · Muniáin de Guesálaz · senda/pista/asfalto [36, 57, 7] · 14 puntos
+- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 2: Arlegui – Laquidáin · 20.8 km · +708 m · Difícil · MIDE 4 · máx. 45 % · Arlegui · senda/pista/asfalto [33, 52, 15] · 12 puntos
+- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 3: Laquidáin – Zabaldika · 20.0 km · +497 m · Difícil · MIDE 4 · máx. 26 % · Laquidáin · senda/pista/asfalto [21, 55, 24] · 16 puntos
+- Grandes travesías · Pamplona y Comarca · GR 220 · Iruñerriko itzulia · etapa 4: Zabaldika – Sarasa · 21.0 km · +968 m · Difícil · MIDE 4 · máx. 29 % · Zabaldika · senda/pista/asfalto [55, 31, 14] · 12 puntos
+- Grandes travesías · Pamplona y Comarca · GR 225 · 1938ko Ezkabako Ihesa · etapa 1: Garrués – Inbuluzketa · 21.8 km · +648 m · Difícil · MIDE 4 · máx. 27 % · Garrués · senda/pista/asfalto [16, 77, 7] · 11 puntos
 - Grandes travesías · Pirineo · GR 11 · Senda Pirenaica - E31 · 10.6 km · +112 m · Moderada · MIDE 3 · máx. 18 % · Isaba · senda/pista/asfalto [64, 33, 3] · 3 puntos
 - Grandes travesías · Pirineo · GR 11 · Senda Pirenaica - E32 · 20.9 km · +686 m · Difícil · MIDE 4 · máx. 15 % · Ochagavía · senda/pista/asfalto [20, 76, 4] · 9 puntos
 - Grandes travesías · Pirineo · GR 11 · Senda Pirenaica - E33 · 20.4 km · +743 m · Difícil · MIDE 4 · máx. 24 % · Hiriberri · senda/pista/asfalto [48, 50, 2] · 19 puntos
@@ -163,15 +169,16 @@ Tamaño de rutas.json: 1553 KB
 - Grandes travesías · Pirineo · GR 12 · Etapa 7. Azpegi - Iturzaeta · 29.6 km · +1820 m · Muy difícil · MIDE 5 · máx. 50 % · Orbaizetako Ola · senda/pista/asfalto [70, 24, 6] · 6 puntos
 - Grandes travesías · Pirineo · GR 12 · Etapa 8. Iturzaeta - Belagua · 15.8 km · +631 m · Moderada · MIDE 3 · máx. 52 % · Pikatua · 13 puntos
 - Grandes travesías · Pirineo · GR 12 · Etapa 9. Belagua - Belagua · 21.0 km · +1130 m · Difícil · MIDE 4 · máx. 35 % · Uztárroz · 7 puntos
-- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 1: Kintoa – Orreaga · 20.1 km · +1370 m · Difícil · MIDE 4 · máx. 58 % · Kintoa · 30 puntos
-- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 2: Orreaga – Irabiako Uharka · 20.0 km · +1116 m · Difícil · MIDE 4 · máx. 51 % · Orreaga · 24 puntos
-- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 3: Irabiako Uharka – Pikatua · 22.9 km · +2167 m · Muy difícil · MIDE 5 · máx. 65 % · Irabiako Uharka · 3 puntos
+- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 1: Kintoa – Sorogain-Lastur · 20.0 km · +756 m · Difícil · MIDE 4 · máx. 32 % · Kintoa · senda/pista/asfalto [53, 47, 0] · 30 puntos
+- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 3: Orbaizetako Ola – Pikatua · 20.0 km · +1347 m · Difícil · MIDE 4 · máx. 37 % · Orbaizetako Ola · senda/pista/asfalto [75, 22, 3] · 1 puntos
+- Grandes travesías · Pirineo · GR 12 · Euskal Herriko ibilaldia · etapa 4: Pikatua – Pikatua · 13.0 km · +545 m · Moderada · MIDE 3 · máx. 32 % · Pikatua · senda/pista/asfalto [78, 15, 7] · 3 puntos
 - Grandes travesías · Pirineo · GR 15 · Etapa 1. Burgui / Burgi – Ansó · 22.3 km · +1089 m · Difícil · MIDE 4 · máx. 33 % · Burgui · 3 puntos
 - Grandes travesías · Pirineo · GR 15 · Etapa 2. Burgui / Burgi – Navascués / Nabaskoze · 17.8 km · +683 m · Moderada · MIDE 3 · máx. 25 % · Burgui · 10 puntos
 - Grandes travesías · Pirineo · GR 15.2 · Sasi – Burgui / Burgi · 5.9 km · +570 m · Moderada · MIDE 2 · máx. 32 % · Burgui · 1 puntos
 - Grandes travesías · Pirineo · GR 15.3 · Burgui / Burgi – Las Coronas · 9.3 km · +480 m · Moderada · MIDE 3 · máx. 20 % · Burgui · 5 puntos
 - Grandes travesías · Pirineo · GR 15.4 · Navascués / Nabaskoze – Paco de Claverito · 4.5 km · +287 m · Fácil · MIDE 2 · máx. 29 % · Navascués
-- Grandes travesías · Pirineo · GR 225 · 1938ko Ezkabako Ihesa · etapa 2: Leranotz – Kintoa · 23.6 km · +1555 m · Muy difícil · MIDE 4 · máx. 49 % · Leranotz · 11 puntos
+- Grandes travesías · Pirineo · GR 225 · 1938ko Ezkabako Ihesa · etapa 2: Inbuluzketa – Sorogain-Lastur · 20.3 km · +916 m · Difícil · MIDE 4 · máx. 42 % · Inbuluzketa · senda/pista/asfalto [29, 50, 21] · 11 puntos
+- Grandes travesías · Pirineo · GR 225 · 1938ko Ezkabako Ihesa · etapa 3: Sorogain-Lastur – Kintoa · 11.0 km · +246 m · Moderada · MIDE 3 · máx. 21 % · Sorogain-Lastur · senda/pista/asfalto [58, 24, 18] · 5 puntos
 - Grandes travesías · Pirineo · GR 225 · Variante Leranotz – Usetxi · 4.6 km · +184 m · Fácil · MIDE 2 · máx. 25 % · Leranotz · senda/pista/asfalto [20, 76, 4] · 4 puntos
 - Grandes travesías · Pirineo · GR 321 · Etapa 1. Burgui / Burgi - Isaba / Izaba · 21.2 km · +782 m · Difícil · MIDE 4 · máx. 49 % · Burgui · senda/pista/asfalto [77, 14, 9] · 5 puntos
 - Grandes travesías · Pirineo · GR 321 · Etapa 2. Isaba / Izaba - Refugio Ángel Olorón. Belagua · 13.9 km · +882 m · Moderada · MIDE 3 · máx. 39 % · Isaba · senda/pista/asfalto [78, 7, 15] · 5 puntos
@@ -199,8 +206,8 @@ Tamaño de rutas.json: 1553 KB
 - Grandes travesías · Pirineo · Saint-Jean-Pied-de-Port – Roncesvalles · 24.1 km · +558 m · Difícil · MIDE 4 · máx. 30 % · Orreaga · senda/pista/asfalto [5, 37, 58] · 12 puntos
 - Grandes travesías · Pirineo · Variante 3.1 · 12.8 km · +547 m · Moderada · MIDE 3 · máx. 24 % · Beartzun · senda/pista/asfalto [28, 53, 19] · 13 puntos
 - Grandes travesías · Pirineo · Variante 4.2 · 3.7 km · +258 m · Fácil · MIDE 2 · máx. 32 % · Orbaizetako Ola · senda/pista/asfalto [26, 0, 74]
-- Grandes travesías · Pirineo · Via Sancti Martini - Camino de Zaragoza / Chemin de Saragosse · etapa 1: Uztárroz – San Martín · 16.2 km · +322 m · Moderada · MIDE 3 · máx. 40 % · Uztárroz · 6 puntos
-- Grandes travesías · Pirineo · Via Sancti Martini - Camino de Zaragoza / Chemin de Saragosse · etapa 2: San Martín – Castillonuevo · 19.6 km · +1058 m · Difícil · MIDE 4 · máx. 77 % · San Martín
+- Grandes travesías · Pirineo · Via Sancti Martini - Camino de Zaragoza / Chemin de Saragosse · etapa 1: Uztárroz – San Martín · 17.3 km · +16 m · Moderada · MIDE 3 · máx. 6 % · Uztárroz · senda/pista/asfalto [1, 0, 99] · 6 puntos
+- Grandes travesías · Pirineo · Via Sancti Martini - Camino de Zaragoza / Chemin de Saragosse · etapa 2: San Martín – Castillonuevo · 23.8 km · +589 m · Difícil · MIDE 4 · máx. 39 % · San Martín · senda/pista/asfalto [28, 15, 57] · 2 puntos
 - Grandes travesías · Pirineo · Étape 04 · 33.3 km · +1449 m · Muy difícil · MIDE 5 · máx. 35 % · Beartzun · senda/pista/asfalto [23, 36, 41] · 27 puntos
 - Grandes travesías · Pirineo · Étape 05 · 22.2 km · +1736 m · Muy difícil · MIDE 4 · máx. 38 % · Orbaizetako Ola · senda/pista/asfalto [66, 20, 14]
 - Grandes travesías · Pirineo · Étape 06 · 18.7 km · +1055 m · Difícil · MIDE 4 · máx. 41 % · Pikatua · senda/pista/asfalto [80, 19, 1] · 5 puntos
@@ -218,13 +225,14 @@ Tamaño de rutas.json: 1553 KB
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 D.4 · Uharte Arakil – Luperta · 4.4 km · +418 m · Moderada · MIDE 2 · máx. 28 % · Uharte Arakil
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 D.5 · Irañeta – Lizarazu Olazabal · 5.4 km · +343 m · Fácil · MIDE 2 · máx. 36 % · Irañeta · 1 puntos
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 D.6 · Hiriberri Arakil – Altxorrotx · 3.4 km · +336 m · Fácil · MIDE 2 · máx. 34 % · Hiriberri Arakil · 2 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 1: Azkarate – Alli · 19.9 km · +1296 m · Difícil · MIDE 4 · máx. 47 % · Azkarate · 5 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 2: Alli – San Migel · 20.1 km · +1064 m · Difícil · MIDE 4 · máx. 50 % · Alli · 6 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 3: San Migel – Lizarragabengoa · 13.1 km · +635 m · Moderada · MIDE 3 · máx. 64 % · San Migel · 11 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 1: Azkarate – Albiasu · 20.0 km · +1095 m · Difícil · MIDE 4 · máx. 26 % · Azkarate · senda/pista/asfalto [40, 34, 26] · 4 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 2: Albiasu – Egiarreta · 20.0 km · +557 m · Difícil · MIDE 4 · máx. 26 % · Albiasu · senda/pista/asfalto [31, 44, 25] · 8 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 20 · Aralarko bira · etapa 3: Egiarreta – Lizarragabengoa · 24.5 km · +1097 m · Difícil · MIDE 4 · máx. 39 % · Egiarreta · senda/pista/asfalto [74, 22, 4] · 16 puntos
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 20.2 · Aupeta – Arrate por Larrazpil · 5.5 km · +280 m · Fácil · MIDE 2 · máx. 20 % · Madotz · 3 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 1: Gaintza – Unanu · 20.1 km · +1011 m · Difícil · MIDE 4 · máx. 42 % · Gaintza · 12 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 2: Unanu – Andía · 22.6 km · +1013 m · Difícil · MIDE 4 · máx. 32 % · Unanu · 11 puntos
-- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 4: Venta de Urbasa – Ziordia · 17.5 km · +395 m · Moderada · MIDE 3 · máx. 25 % · Venta de Urbasa · 1 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 1: Gaintza – Uharte Arakil · 18.5 km · +440 m · Moderada · MIDE 3 · máx. 27 % · Gaintza · senda/pista/asfalto [32, 38, 30] · 14 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 2: Uharte Arakil – Dorrao · 20.0 km · +907 m · Difícil · MIDE 4 · máx. 25 % · Uharte Arakil · senda/pista/asfalto [16, 79, 5] · 6 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 3: Dorrao – Urra · 20.0 km · +492 m · Difícil · MIDE 4 · máx. 22 % · Dorrao · senda/pista/asfalto [69, 31, 0] · 10 puntos
+- Grandes travesías · Plazaola-Sakana-Ultzama · GR 282 · Artzaintza naturbidea · etapa 5: Venta de Urbasa – Ziordia · 19.3 km · +335 m · Moderada · MIDE 3 · máx. 17 % · Venta de Urbasa · senda/pista/asfalto [61, 34, 5] · 4 puntos
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 322 · Etapa 3. Lantz – Zubiri · 25.0 km · +1355 m · Muy difícil · MIDE 4 · máx. 37 % · Lantz · senda/pista/asfalto [74, 23, 3] · 20 puntos
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 323 · Bernoako Galtzada: Etxarri Aranatz - Urdiain · 18.2 km · +417 m · Moderada · MIDE 3 · máx. 25 % · Urdiain · senda/pista/asfalto [52, 23, 25] · 5 puntos
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 323 · Bernoako Galtzada: Urdiain - Etxarri Aranatz · 14.6 km · +665 m · Moderada · MIDE 3 · máx. 26 % · Urdiain · senda/pista/asfalto [58, 22, 20] · 10 puntos
@@ -237,23 +245,24 @@ Tamaño de rutas.json: 1553 KB
 - Grandes travesías · Plazaola-Sakana-Ultzama · GR 323.9 · Bernoako Galtzada: Bakaiku - Santa Marina · 3.6 km · +537 m · Moderada · MIDE 2 · máx. 29 % · Bakaiku · senda/pista/asfalto [56, 30, 14] · 2 puntos
 - Grandes travesías · Sangüesa-Prepirineo · GR 1 · Etapa 1. Sos del Rey Católico / Cáseda · 18.7 km · +179 m · Moderada · MIDE 3 · máx. 20 % · Gabarderal · 2 puntos
 - Grandes travesías · Sangüesa-Prepirineo · GR 1 · Etapa 2. Cáseda - Uxue / Ujué · 14.2 km · +740 m · Moderada · MIDE 3 · máx. 42 % · Cáseda · senda/pista/asfalto [22, 34, 44] · 6 puntos
-- Grandes travesías · Sangüesa-Prepirineo · GR 1 · Sendero Histórico: Navarra · etapa 1: Torre de Peña – Ujué · 20.7 km · +793 m · Difícil · MIDE 4 · máx. 58 % · Torre de Peña · 4 puntos
-- Grandes travesías · Sangüesa-Prepirineo · GR 1 · Sendero Histórico: Zaragoza (Navarra): Petilla de Aragón – Petilla de Aragón · 12.5 km · +559 m · Moderada · MIDE 3 · máx. 39 % · Petilla de Aragón · 2 puntos
+- Grandes travesías · Sangüesa-Prepirineo · GR 1 · Sendero Histórico: Navarra · etapa 1: Torre de Peña – Gallipienzo · 17.3 km · +411 m · Moderada · MIDE 3 · máx. 23 % · Torre de Peña · senda/pista/asfalto [19, 66, 15] · 4 puntos
+- Grandes travesías · Sangüesa-Prepirineo · GR 1 · Sendero Histórico: Navarra · etapa 2: Gallipienzo – Olite · 23.8 km · +452 m · Difícil · MIDE 4 · máx. 20 % · Gallipienzo · senda/pista/asfalto [17, 48, 35] · 4 puntos
+- Grandes travesías · Sangüesa-Prepirineo · GR 1 · Sendero Histórico: Zaragoza (Navarra): Petilla de Aragón – Petilla de Aragón · 15.1 km · +347 m · Moderada · MIDE 3 · máx. 20 % · Petilla de Aragón · senda/pista/asfalto [31, 60, 9] · 5 puntos
 - Grandes travesías · Tierra Estella · GR 1 · Etapa 6. Allo - Los Arcos · 22.4 km · +392 m · Difícil · MIDE 4 · máx. 20 % · Allo · 5 puntos
 - Grandes travesías · Tierra Estella · GR 1 · Etapa 7. Los Arcos - Codés · 17.3 km · +636 m · Moderada · MIDE 3 · máx. 19 % · Los Arcos · 2 puntos
 - Grandes travesías · Tierra Estella · GR 1 · Etapa 8. Codés - Portillo de Nazar - Santa Cruz de Campezo / Santikurutze Kanpezu · 11.5 km · +537 m · Moderada · MIDE 3 · máx. 55 % · Nuestra Señora de Codés · 3 puntos
-- Grandes travesías · Tierra Estella · GR 1 · Ibilbide historikoa: Araba · etapa 1: Meano – Genevilla · 20.0 km · +733 m · Difícil · MIDE 4 · máx. 36 % · Meano
-- Grandes travesías · Tierra Estella · GR 1 · Ibilbide historikoa: Araba · etapa 2: Genevilla – Otiñano · 12.0 km · +829 m · Moderada · MIDE 3 · máx. 63 % · Genevilla
-- Grandes travesías · Tierra Estella · GR 1 · Sendero Histórico: Navarra · etapa 5: Allo – Los Arcos · 20.0 km · +183 m · Moderada · MIDE 3 · máx. 28 % · Allo · 2 puntos
-- Grandes travesías · Tierra Estella · GR 1 · Sendero Histórico: Navarra · etapa 6: Los Arcos – Otiñano · 21.0 km · +1175 m · Difícil · MIDE 4 · máx. 64 % · Los Arcos · 3 puntos
-- Grandes travesías · Tierra Estella · GR 282 · Artzaintza naturbidea · etapa 3: Andía – Venta de Urbasa · 22.1 km · +485 m · Difícil · MIDE 4 · máx. 34 % · Andía · 8 puntos
-- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 2: San Adrián – Lodosa · 20.0 km · +145 m · Moderada · MIDE 3 · máx. 21 % · San Adrián
-- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 3: Lodosa – Recajo · 26.8 km · +65 m · Difícil · MIDE 4 · máx. 11 % · Lodosa
-- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 4: Recajo – Viana · 12.6 km · +84 m · Moderada · MIDE 3 · máx. 15 % · Recajo
+- Grandes travesías · Tierra Estella · GR 1 · Ibilbide historikoa: Araba · etapa 1: Meano – Genevilla · 20.0 km · +668 m · Difícil · MIDE 4 · máx. 22 % · Meano · senda/pista/asfalto [0, 90, 10]
+- Grandes travesías · Tierra Estella · GR 1 · Ibilbide historikoa: Araba · etapa 2: Genevilla – Otiñano · 19.0 km · +779 m · Moderada · MIDE 3 · máx. 46 % · Genevilla · senda/pista/asfalto [33, 54, 13]
+- Grandes travesías · Tierra Estella · GR 1 · Sendero Histórico: Navarra · etapa 5: Allo – Los Arcos · 21.8 km · +167 m · Moderada · MIDE 3 · máx. 14 % · Allo · senda/pista/asfalto [0, 86, 14]
+- Grandes travesías · Tierra Estella · GR 1 · Sendero Histórico: Navarra · etapa 6: Los Arcos – Otiñano · 25.5 km · +1098 m · Difícil · MIDE 4 · máx. 34 % · Los Arcos · senda/pista/asfalto [19, 62, 19] · 5 puntos
+- Grandes travesías · Tierra Estella · GR 282 · Artzaintza naturbidea · etapa 4: Urra – Venta de Urbasa · 17.8 km · +378 m · Moderada · MIDE 3 · máx. 32 % · Urra · senda/pista/asfalto [38, 39, 23] · 8 puntos
+- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 2: San Adrián – Lodosa · 20.3 km · +150 m · Moderada · MIDE 3 · máx. 11 % · San Adrián · senda/pista/asfalto [5, 79, 16] · 1 puntos
+- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 3: Lodosa – Mendavia · 20.0 km · +16 m · Moderada · MIDE 3 · máx. 8 % · Lodosa · senda/pista/asfalto [7, 74, 19]
+- Grandes travesías · Tierra Estella · GR 99 · Camino natural de Ebro - Tramo central · etapa 4: Mendavia – Viana · 27.3 km · +109 m · Difícil · MIDE 4 · máx. 11 % · Mendavia · senda/pista/asfalto [3, 88, 9]
 - Grandes travesías · Zona Media · GR 1 · Etapa 3. Uxue / Ujué - Olite / Erriberri · 15.0 km · +18 m · Moderada · MIDE 3 · máx. 13 % · Ujué · senda/pista/asfalto [7, 79, 14] · 3 puntos
 - Grandes travesías · Zona Media · GR 1 · Etapa 4. Olite / Erriberri - Larraga · 26.0 km · +193 m · Difícil · MIDE 4 · máx. 17 % · Olite · senda/pista/asfalto [5, 86, 9] · 2 puntos
 - Grandes travesías · Zona Media · GR 1 · Etapa 5. Larraga - Allo · 18.8 km · +249 m · Moderada · MIDE 3 · máx. 13 % · Larraga · senda/pista/asfalto [0, 97, 3] · 1 puntos
-- Grandes travesías · Zona Media · GR 220 · Iruñerriko itzulia · etapa 5: Lete – Muniáin de Guesálaz · 11.4 km · +870 m · Moderada · MIDE 3 · máx. 37 % · Lete · 11 puntos
+- Grandes travesías · Zona Media · GR 220 · Iruñerriko itzulia · etapa 5: Sarasa – Muniáin de Guesálaz · 24.5 km · +1237 m · Difícil · MIDE 4 · máx. 30 % · Sarasa · senda/pista/asfalto [51, 28, 21] · 13 puntos
 - Senderos y paseos · Baztan-Bidasoa · Arrarats - Begaña · 10.1 km · +444 m · Moderada · MIDE 3 · máx. 23 % · Arrarats · 4 puntos
 - Senderos y paseos · Baztan-Bidasoa · Aurkidiko itzulia · 9.7 km · +567 m · Moderada · MIDE 3 · máx. 31 % · Zubieta · senda/pista/asfalto [36, 23, 41] · 3 puntos
 - Senderos y paseos · Baztan-Bidasoa · Cascada de Xorroxin - Gorostapalo (Baztan) · 1.3 km · +25 m · Fácil · MIDE 1 · máx. 16 % · Gorostapalo · senda/pista/asfalto [16, 82, 2] · 2 puntos
