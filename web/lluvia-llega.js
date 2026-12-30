@@ -17,7 +17,7 @@ css.textContent=`#llLlega{display:flex;gap:12px;align-items:center;background:li
 #llLlega .llT{font-weight:900;font-size:15px;line-height:1.25}#llLlega .llS{font-size:12px;opacity:.9;margin-top:2px}`;
 document.head.appendChild(css);
 
-async function base(){if(BASE!==null)return BASE;try{BASE=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){BASE='';}return BASE;}
+async function base(){if(BASE)return BASE;try{BASE=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){BASE='';}return BASE;}
 function sitio(){try{const l=(typeof CFG!=='undefined'&&CFG.lluvia)||{};if(l.pos&&l.pos.length>=2)return {la:+l.pos[0],lo:+l.pos[1],n:l.pos[2]||'tu zona'};
   const t=TOWNS[TOWN];return {la:+t[1],lo:+t[2],n:t[0]};}catch(e){return null;}}
 async function carga(){if(DAT&&Date.now()-DATt<120e3)return DAT;const b=await base();if(!b.startsWith('https://'))return null;
@@ -48,6 +48,16 @@ async function pinta(){const H=$('bnaHome'),now=H&&H.querySelector('.bnaNow');le
   el.innerHTML=`<div class="llMin">${min}<small>min</small></div><div><div class="llT">${r.nv?'🌨️':r.n>=3?'⛈️':'🌧️'} ${NOM[r.nv][r.n]} en ${esc(s.n)} hacia las ${hs}</div>
     <div class="llS">${r.rb>=0&&r.kmh>=5?'Viene del '+RB[r.rb]+' a unos '+r.kmh+' km/h · ':''}${dura(r)}Radar en directo (RainViewer) · previsión BasatiNA</div></div>`;}
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+/* 📍 «¿Llega lluvia a tu pueblo?» encima del radar (30 dic. 2026, Pedro). Lo pide web/radar-plus.js.
+   e: 'nada' (no se ve lluvia en 90 min) · 'ya' (está lloviendo) · 'llega' (min, hora) · null (sin cálculo o fuera de Navarra) */
+window.lluviaSitio=async function(){const s=sitio(),d=await carga();if(!s||!d||Date.now()/1000-d.gen>20*60||d.edad>35)return null;const c=d.celda;
+  const i=Math.floor((s.la-c.lat0)/c.paso),j=Math.floor((s.lo-c.lon0)/c.paso);if(i<0||j<0||i>=c.filas||j>=c.cols)return null;
+  const x=d.c[i+'_'+j],t=d.fr*1000;if(!x)return {e:'nada',s:s.n,t};
+  const nv=x[2]?1:0,n=Math.max(1,Math.min(4,x[1]));
+  if(!x[0])return {e:'ya',s:s.n,t,q:NOM[nv][n],nv,du:dura({d1:x[3]||0,d2:x[4]||0,df:x[5]||0}).replace(/ · $/,'')};
+  const r=calcula(d,s),min=r?Math.round((r.ll-Date.now())/60e3):-1;if(!r||min>90)return {e:'nada',s:s.n,t};
+  return {e:'llega',s:s.n,t,min:Math.max(1,min),h:r.ll,q:NOM[nv][n],nv,n,de:r.rb>=0&&r.kmh>=5?RB[r.rb]:'',kmh:r.kmh,du:dura(r).replace(/ · $/,'')};};
 
 setTimeout(pinta,2500);setInterval(()=>{if(!document.hidden)pinta();},30e3);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)pinta();});

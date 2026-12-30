@@ -928,10 +928,10 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <div class="note" style="margin:0 6px 10px">Los precios se actualizan varias veces al día. Puede faltar algún punto de recarga.</div>
 </section>
 <section id="t-radar">
-<div class="card"><b>🌧️ Radar de lluvia</b><div class="note">Dónde está lloviendo (o nevando) ahora y en las últimas 2 horas. Dale a ▶️ para ver hacia dónde se mueve.</div>
+<div class="card"><b>🌧️ Radar de lluvia</b><div class="note">Dónde está lloviendo (o nevando) ahora, en las últimas 2 horas y, si hay lluvia cerca, en las 4 siguientes (🔮 previsión). Dale a ▶️ para ver hacia dónde se mueve.</div>
 <div class="row" style="align-items:center;margin-top:6px"><button class="btn pri" id="rdPlay">▶️</button><input type="range" id="rdT" min="0" max="0" value="0" style="flex:1"><b id="rdLbl" style="min-width:64px;text-align:right"></b></div></div>
 <div class="card"><div style="position:relative"><canvas id="rdc" height="420"></canvas><div style="position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px"><button class="btn mtb" id="rdcIn">＋</button><button class="btn mtb" id="rdcOut">－</button></div></div><div class="rdLeg" style="display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:14px"><span>🟨 Nubes bajas</span><span>🟦 Nubes con precipitación</span><span>🟥 Tormentas</span></div><div class="note" style="margin-top:6px">🟪 La zona morada es <b>Petilla de Aragón</b> (municipio navarro dentro de Zaragoza): ese color no tiene nada que ver con el radar de lluvia.</div></div>
-<div id="ekNote" style="display:none"></div><div id="rdEusN" style="display:none"></div><div class="card" id="rdAemet"><b>📡 Radar de AEMET · Cantábrico</b><div class="note" id="rdAeNote">Cargando…</div><div id="rdAeImgs"></div><div class="row"><button class="btn" id="rdRayos">⚡ Abrir el mapa de rayos de AEMET</button></div></div>
+<div id="ekNote" style="display:none"></div><div id="rdEusN" style="display:none"></div><div class="card" id="rdAemet"><b>⚡ Rayos</b><div class="note" id="rdRayE">Mirando si hay rayos…</div><div class="row"><button class="btn pri" id="rdRayV">⚡ Ver los rayos en el mapa</button></div></div><div class="card" id="rdAeW"><b>📡 Radar y rayos de AEMET</b><div class="note">En su web, con sus mapas oficiales.</div><div class="row"><button class="btn" id="rdAeR">Abrir el radar</button><button class="btn" id="rdRayos">Abrir los rayos</button></div></div>
 <div class="card tech" style="display:none"><b>🔧 Claves de radar y rayos</b>
  <div class="note">Rainbow.ai (radar con previsión de 4 horas) y AEMET OpenData (rayos y radar oficial). Se guardan en el repositorio para que todos los móviles las usen.</div>
  <label style="display:block;margin-top:8px">Clave de Rainbow.ai<input id="kyRain" class="town" autocomplete="off" placeholder="Pega aquí la clave de Rainbow" style="width:100%;box-sizing:border-box"></label>
@@ -3738,7 +3738,7 @@ async function aeLoad(){const n=document.getElementById('rdAeNote'),box=document
   n.textContent=rz?'Mapa oficial de AEMET. Tócalo para verlo en grande.':'AEMET no responde ahora. Prueba en un rato.';
   box.innerHTML=[[rz,'📡 Radar de AEMET del Cantábrico (País Vasco y Navarra)']].filter(x=>x[0]).map(([u,t])=>`<div style="margin-top:8px"><b style="font-size:14px">${t}</b><img src="${u}" style="width:100%;border-radius:8px;margin-top:4px;background:#fff;cursor:zoom-in" data-t="${t}" onerror="this.parentNode.remove()"></div>`).join('');
   box.querySelectorAll('img').forEach(im=>im.onclick=()=>pbFoto(im.src,im.dataset.t));}
-const _rdInit0=rdInit;rdInit=function(){_rdInit0();aeLoad();};
+// 30 dic. 2026: AEMET da su radar en blanco y negro y con horas de retraso: fuera la imagen (aeLoad), queda un enlace a su web
 
 
 /* ---------- 📡 radar de Kapildui (Euskalmet): imágenes cada 10 min, más detalle sobre Navarra ---------- */
@@ -5244,11 +5244,11 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="juegos-peques.js?v=906c0843"></script>
 <script src="curiosas.js?v=4a16e0be"></script>
 <script src="lluvia-aviso.js?v=0f8365f7"></script>
-<script src="lluvia-llega.js?v=caa625be"></script>
+<script src="lluvia-llega.js?v=7fd60847"></script>
 <script src="lluvia-web.js?v=b9ae07a7"></script>
 <script src="menu-emojis.js?v=3535bfce"></script>
 <script src="padel-ui.js?v=01d5e4f8"></script>
-<script src="oficial.js?v=78856bd5"></script>
+<script src="oficial.js?v=a8e035a6"></script>
 <script src="legal.js?v=fc47af35"></script>
 <script src="contador-web.js?v=09d4b6fb"></script>
 <script src="voluntariado.js?v=01d599c2"></script>
@@ -5311,6 +5311,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="rios-web.js?v=58fbcf40"></script>
 <script src="embalses-plus.js?v=fffe9b9d"></script>
 <script src="riadas.js?v=0fcd1757"></script>
+<script src="radar-plus.js?v=003dbe2b"></script>
 <script src="gps.js?v=8cb0655e"></script>
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=f4f2a57e"></script>
@@ -5328,7 +5329,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="tarjeta-3d.js?v=91c8ba51"></script>
 <script src="modo-aitona.js?v=6164872e"></script>
 <script src="notif-aviso.js?v=a5ecd0ff"></script>
-<script src="satelite.js?v=7bd919f3"></script>
+<script src="satelite.js?v=50a94cee"></script>
 <script src="contador.js?v=6d48c76e"></script>
 <script src="ahora-botones.js?v=b2c9c648"></script>
 <script src="filtros-hamburguesa.js?v=9cd67cd4"></script>

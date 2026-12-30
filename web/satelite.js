@@ -42,6 +42,7 @@ const CIU=[
 const EUM_L=[
  ['rgb_geocolour','Color real','De día, como se vería desde el espacio. De noche, las nubes salen en tonos fríos sobre las luces de las ciudades.'],
  ['ir105_hrfi','Infrarrojo','Las nubes según lo frías que están: cuanto más blancas, más altas y más frías (las de tormenta salen muy blancas). Sirve igual de día que de noche.'],
+ ['rayos','Rayos','Los puntos amarillos, naranjas y rojos son los rayos de la última media hora, encima de las nubes. El satélite puede no ver alguno o situarlo unos kilómetros más allá. Si oyes truenos, ponte a cubierto aunque aquí no salga nada.'],
  ['rgb_fog','Niebla','Resalta las nieblas y las nubes bajas, como las de la Ribera y la Cuenca de Pamplona en invierno. Va mejor de noche y de madrugada.'],
  ['rgb_cloudtype','Tipo de nube','Distingue las nubes bajas, medias y altas por su color. Solo de día: de noche sale negra.']];
 /* capas de la NASA: [capa, nombre, explicación] */
@@ -189,16 +190,22 @@ const bbox=b=>`${b.s.toFixed(4)},${b.w.toFixed(4)},${b.n.toFixed(4)},${b.e.toFix
 
 /* ================================================================ 1. METEOSAT */
 const EU={capa:'rgb_geocolour',vista:'nav',ult:{},fr:[],i:0,anim:0,M:null,bordes:null,gen:0};
-function euUrl(b,W,H,t){return `${EUM}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtg_fd:${EU.capa}&STYLES=&CRS=EPSG:4326&BBOX=${bbox(b)}&WIDTH=${W}&HEIGHT=${H}&FORMAT=image/jpeg${t?'&TIME='+iso(t):''}`;}
+/* ⚡ rayos (30 dic. 2026, Pedro): capa li_afa del «Lightning Imager» del Meteosat, un dato cada 5 minutos, encima del infrarrojo */
+const RAY='li_afa';
+const rayUrl=(b,W,H,t)=>`${EUM}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtg_fd:${RAY}&STYLES=&CRS=EPSG:4326&BBOX=${bbox(b)}&WIDTH=${W}&HEIGHT=${H}&FORMAT=image/png&TRANSPARENT=TRUE&TIME=${iso(t)}`;
+const rayCapas=t=>Array.from({length:6},(_,k)=>new Date(t.getTime()-k*5*60e3));
+function euUrl(b,W,H,t){const ry=EU.capa==='rayos';return `${EUM}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=${ry?'mtg_fd:ir105_hrfi,mtg_fd:'+RAY:'mtg_fd:'+EU.capa}&STYLES=${ry?',':''}&CRS=EPSG:4326&BBOX=${bbox(b)}&WIDTH=${W}&HEIGHT=${H}&FORMAT=image/jpeg${t?'&TIME='+iso(t):''}`;}
 function euBordes(b,W,H){return `${EUM}?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=backgrounds:ne_boundary_lines_land,backgrounds:ne_10m_coastline&STYLES=&CRS=EPSG:4326&BBOX=${bbox(b)}&WIDTH=${W}&HEIGHT=${H}&FORMAT=image/png&TRANSPARENT=TRUE`;}
 async function euUltima(capa){
+  if(capa==='rayos')capa='ir105_hrfi';
   const c=EU.ult[capa];if(c&&Date.now()-c.t<4*60e3)return c.d;
   let d=null;
   try{const r=await fetch(EUM_CAPS(capa),{cache:'no-store'});const tx=await r.text();const m=tx.match(/name="time"[^>]*default="([^"]+)"/);if(m)d=new Date(m[1]);}catch(e){}
   if(!d||isNaN(d)){d=new Date(Date.now()-35*60e3);d.setUTCMinutes(Math.floor(d.getUTCMinutes()/10)*10,0,0);}
   EU.ult[capa]={t:Date.now(),d};return d;}
 function euPinta(){const M=EU.M;if(!M)return;const f=EU.fr[EU.i];
-  M.capas=[f&&f.im?{im:f.im,b:f.b}:null,EU.bordes&&EU.bordes.im?{im:EU.bordes.im,b:EU.bordes.b,a:.8}:null];M.draw();
+  const ry=EU.capa==='rayos'&&EU.ray&&EU.i===EU.fr.length-1&&EU.fr.length?EU.ray:[];
+  M.capas=[f&&f.im?{im:f.im,b:f.b}:null,...ry,EU.bordes&&EU.bordes.im?{im:EU.bordes.im,b:EU.bordes.b,a:.8}:null];M.draw();
   $('stEuHora').textContent=f?(EU.fr.length>1?`${hhmm(f.t)} · ${EU.i+1}/${EU.fr.length}`:`${hhmm(f.t)} (hora de aquí)`):'';}
 async function euCarga(anim){
   const M=EU.M,g=++EU.gen;euPara();
@@ -211,7 +218,9 @@ async function euCarga(anim){
   const ultIm=await cargaImg(euUrl(bb,W,H,ult));if(g!==EU.gen)return;
   EU.fr=[{t:ult,im:ultIm,b:q}];EU.i=0;euPinta();
   if(!ultIm){$('stEuCarga').style.display='none';$('stEuNota').textContent='EUMETSAT no ha enviado la imagen. Prueba de nuevo en unos minutos.';return;}
-  euNota();
+  euNota();EU.ray=[];
+  if(EU.capa==='rayos'){const ur=await euUltima(RAY);if(g!==EU.gen)return;
+    await Promise.all(rayCapas(ur).map(t=>cargaImg(rayUrl(bb,W,H,t)).then(im=>{if(im&&g===EU.gen){EU.ray.push({im,b:q});euPinta();}})));if(g!==EU.gen)return;}
   if(anim){const L=await Promise.all(tiempos.slice(0,-1).map(t=>cargaImg(euUrl(bb,W,H,t)).then(im=>({t,im,b:q}))));if(g!==EU.gen)return;
     EU.fr=L.filter(x=>x.im).concat(EU.fr);EU.i=0;euAnima();}
   $('stEuCarga').style.display='none';}
@@ -228,6 +237,17 @@ function euInit(){
     $('stEuAnim').onclick=()=>{if(EU.anim){euPara();EU.i=EU.fr.length-1;euPinta();}else if(EU.fr.length>1)euAnima();else euCarga(true);};
     $('stEuFull').onclick=()=>{euPara();abreFS(EU.M,'Nubes ahora · Meteosat','© EUMETSAT',()=>{euVista();euCarga(false);});};}
   euVista();euCarga(false);}
+/* ¿hay rayos cerca de Navarra? Mira los puntos de color de la última media hora en un recuadro algo mayor que Navarra.
+   Devuelve {n: puntos, t: hora del último dato} o null si no se ha podido saber. */
+async function rayEstado(){
+  const t=await euUltima(RAY);if(!t||Date.now()-t>60*60e3)return null;
+  const b={s:41.7,w:-2.75,n:43.5,e:-0.5};let n=0,ok=0;
+  const L=await Promise.all(rayCapas(t).map(x=>cargaImg(rayUrl(b,225,180,x),true)));
+  for(const im of L){if(!im)continue;try{const c=document.createElement('canvas');c.width=225;c.height=180;const x=c.getContext('2d');x.drawImage(im,0,0,225,180);const d=x.getImageData(0,0,225,180).data;
+      for(let i=0;i<d.length;i+=4)if(d[i+3]>40&&Math.max(d[i],d[i+1],d[i+2])-Math.min(d[i],d[i+1],d[i+2])>40)n++;ok++;}catch(e){}}
+  return ok>=4?{n,t}:null;}
+window.satRayos={estado:rayEstado,abre(){showTab('satelite');setTimeout(()=>{const a=$('stEuV').querySelector('[data-k=norte]'),r=$('stEuL').querySelector('[data-k=rayos]');
+  if(a){EU.vista='norte';$('stEuV').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===a));euVista();}if(r)r.click();const c=$('stEuBox');if(c)c.scrollIntoView({block:'center'});},350);}};
 
 /* ================================================================ 2. NASA GIBS */
 const GI={capa:GIBS_L[0][0],fuego:false,dia:null,M:null,gen:0,img:null,fu:null};
