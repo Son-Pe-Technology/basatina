@@ -99,6 +99,8 @@ const st=document.createElement('style');st.textContent=`
 document.head.appendChild(st);
 
 const el=document.createElement('div');el.className='ssC';el.id='ssCard';S.prepend(el);
+// dentro de la app de Android los enlaces se abren con su función propia
+el.addEventListener('click',e=>{const l=e.target.closest('a');if(l&&typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.openUrl){e.preventDefault();e.stopPropagation();window.AndroidNet.openUrl(l.href);}});
 let ab=false,q='',f='Todas';
 const ya=r=>{const [d,h]=hoy();return d===FECHA&&[r.i,r.a].filter(Boolean).sort().pop()<h;};
 const orden=()=>[...R].sort((x,y)=>ya(x)-ya(y)||x.h.localeCompare(y.h)||x.p.localeCompare(y.p,'es'));
