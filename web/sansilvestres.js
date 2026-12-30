@@ -32,6 +32,7 @@ const R=[
 ['Falces','','11:30','3,6 km','','3.ª edición.'],
 ['Fitero','','17:00','','Paseo de San Raimundo','Solidaria.'],
 ['Fontellas','','16:00','','Calle Norte, en la Casa de Cultura','Inscripción a las 15:30.'],
+['Funes','16:30','17:45','4,2 km','','17.ª edición, a favor de la Asociación Navarra de Autismo (ANA). Cadetes a las 17:15.'],
 ['Fustiñana','11:15','10:30','','','Inscripción infantil a las 10:30 en el Ayuntamiento.'],
 ['Irurtzun','16:30','17:00','4,5 km','Calle Lizarra','10.ª edición.'],
 ['Isaba / Izaba','18:00','','Unos 2 km','Paseo de los Donantes','25.ª edición.'],
@@ -50,11 +51,11 @@ const R=[
 ['Olaz (Egüés)','10:15','11:30','4,9 km','Plaza San Sebastián','26.ª edición. Carrera inclusiva a las 11:00 y almuerzo a las 12:00.'],
 ['Olazagutía / Olazti','18:00','','','Frontón','23.ª edición. Inscripción desde las 17:00.'],
 ['Olite / Erriberri','17:00','18:00','5,7 km','Plaza Carlos III','26.ª edición. Inscripción el mismo día en el Ayuntamiento. Marcha de 2 km a las 16:30.'],
-['Orkoien','','11:30','','Plaza Iturgain','Infantil, hasta 12 años, y absoluta. Chistorrada.'],
+['Orkoien','','11:30','','Plaza Iturgain','Infantil, hasta 12 años, y absoluta. Premios a los mejores disfraces. Chistorrada.'],
 ['Pamplona / Iruña','16:45','18:30','Unos 4,5 km','Navas de Tolosa','43.ª edición. 15 € adultos y 4 € menores. La inscripción cierra el 30 a las 14:00. Dorsales hasta las 19:30 del 30 en 4XKM, calle Tafalla 22.'],
 ['Pamplona, Buztintxuri','11:00','12:15','1 milla','Paseo Santa Lucía','15.ª edición. Familiar a las 11:45. 1 €, el 31 de 9:15 a 10:45.'],
 ['Ribaforada','','12:30','','Barranco',''],
-['San Adrián','11:30','12:00','2,8 km','Plaza Fructuoso Muerza','3.ª edición. Gratuita; la inscripción era hasta el 29. Premio al disfraz.'],
+['San Adrián','11:30','12:00','2,8 km','Plaza Fructuoso Muerza','4.ª edición. Gratuita; la inscripción era hasta el 29. Premio al disfraz.'],
 ['Sangüesa / Zangoza','17:00','18:00','4,5 km','Arcadas del Ayuntamiento','13.ª edición. Inscripción el 31 de 12:00 a 14:00 y desde las 15:30. Patinaje a las 17:30.'],
 ['Santesteban / Doneztebe','18:00','18:10','3,5 km','Puerta de la iglesia','19.ª edición. 5 €.'],
 ['Sartaguda','','11:30','','Plaza de los Fueros','Inscripción desde las 11:00.'],
@@ -63,7 +64,7 @@ const R=[
 ['Uharte Arakil','12:00','12:30','Unos 5 km','Vuelta de San Vicente','8.ª edición, por monte. Adultos 2 €, desde las 11:30 en el bar de las piscinas.'],
 ['Valtierra','','12:30','','Paseo de la Ribera',''],
 ['Viana','18:00','18:20','3 km','Plaza del Ayuntamiento','17.ª edición, con opción de 1 km. 3 €, inscripción una hora antes.'],
-['Villafranca','11:30','18:00','','Plaza Calahorra (infantil) y Plaza España (adultos)','Inscripción infantil a las 10:30 y adultos a las 17:45.'],
+['Villafranca','11:30','18:00','4,3 km','Plaza Calahorra (infantil) y Plaza España (adultos)','Inscripción infantil a las 10:30 y adultos a las 17:45.'],
 ['Zizur','10:30','11:30','4,75 km','Polideportivo','1.ª edición, a favor del Comedor Social París 365. Menores gratis a cambio de leche o aceite.']
 ].map(r=>({p:r[0],i:r[1],a:r[2],k:r[3],s:r[4],n:r[5],h:[r[1],r[2]].filter(Boolean).sort()[0]}));
 window.SANSILVESTRES=R;
