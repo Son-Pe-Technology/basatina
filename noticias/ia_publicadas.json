@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "id": "06650434a480",
+   "pub": "2026-12-30T09:46Z",
+   "titulo": "Cuatro detenidos por apuñalamiento en Pamplona la madrugada de Navidad",
+   "texto": "La madrugada del 25 de diciembre, poco después de las 6.30 horas, un hombre fue atacado con arma blanca en las calles cercanas a la calle Aralar de Pamplona. La agresión ocurrió después de que la víctima saliera de un local de ocio nocturno donde había tenido un enfrentamiento con sus agresores. Ya fuera del establecimiento fue sorprendido y recibió tres heridas de navaja antes de que sus atacantes escaparan.\n\nLa Policía Foral detuvo a cuatro varones, de edades 17, 25, 26 y 28 años, como presuntos responsables de un delito de homicidio en grado de tentativa. Uno de ellos ha sido ingresado en prisión por decisión judicial. Según Pamplona Actual, todos los implicados era  latinoamericanos.\n\nUna enfermera fuera de servicio, el personal de seguridad del bar y agentes de la Policía Foral fueron los primeros en auxiliarle. Cuando llegaron los servicios sanitarios, lo estabilizaron y trasladaron de urgencia al Hospital Universitario de Navarra.\n\nLa búsqueda comenzó inmediatamente basándose en las descripciones que dio el herido. El dispositivo de vigilancia reforzado por las fechas navideñas permitió localizar a tres de los sospechosos en el Ensanche. La Brigada de Delitos contra las Personas asumió la investigación y logró identificar y detener al cuarto implicado. Las diligencias siguen abiertas para esclarecer todos los aspectos del caso.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-detenidos-cuatro-varones-pamplona-presunto-delito-homicidio-grado-tentativa-navidad-20261230094418.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/cuatro-detenidos-17-25-26-28-anos-asestar-tres-navajazos-joven-habian-tenido-altercado-bar-madrugada-navidad-847618-16.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/cuatro-detenidos-uno-ya-en-prision-por-acuchillar-a-un-hombre-en-pamplona-el-dia-de-navidad/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T09:46Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "ff87627721b6",
    "pub": "2026-12-30T09:37Z",
    "titulo": "Detenido en Barcelona por el ciberataque que dejó fuera de servicio la DGT",
@@ -2581,25 +2607,6 @@
     {
      "f": "Navarra Capital",
      "u": "https://navarracapital.es/hithium-ya-trabaja-para-abrir-su-centro-europeo-de-id-en-navarra/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "358e0504a519",
-   "pub": "2026-12-16T19:05Z",
-   "titulo": "Catorce bodegas cooperativas navarras buscan estrategias frente al cambio climático",
-   "texto": "Las cooperativas vinícolas de Navarra reunidas en La Unánime celebraron ayer en Muruzábal una jornada dedicada a la adaptación de los viñedos ante los efectos del cambio climático. El encuentro, que cerró un ciclo de tres eventos iniciado en Cintruénigo y continuado en Olite, abordó cómo los productores pueden mantener la calidad y la identidad de sus territorios frente a nuevos desafíos ambientales.\n\nLa gerente de UCAN, Eva Aoiz, inauguró la sesión recordando que el cambio climático dejó de ser una preocupación lejana para convertirse en un problema inmediato que las cooperativas deben resolver. Durante la jornada, especialistas como el master of Wine Pedro Ballesteros y profesionales de la Estación de Viticultura y Enología de Navarra (EVENA) analizaron fenómenos como el adelanto de las fases del cultivo y debatieron sobre qué variedades plantar o cómo gestionar los viñedos en este nuevo contexto. Los investigadores Fernando Martínez de Toda y Gonzaga Santesteban también participaron en el programa, junto con el enólogo Juan Carlos Sancha.\n\nUn panel práctico trasladó estas reflexiones al día a día de las bodegas. Enólogos y gerentes de cooperativas explicaron cómo las plantaciones antiguas y las variedades locales pueden ser una ventaja competitiva para sus socios, especialmente cuando se transmite la historia y el origen del producto. Según Viticultura Viva, la suma de esfuerzos resulta más efectiva que la adaptación individual de cada bodega.\n\nEl consejero de Desarrollo Rural del Gobierno de Navarra, José María Aierdi, cerró el acto destacando que el trabajo coordinado y la defensa del viñedo constituyen pilares para el futuro del sector. La Unánime agrupa a catorce bodegas cooperativas ubicadas en municipios como Sada, Mañeru, Cascante, Artajona y Azagra, entre otros. El proyecto, impulsado por UCAN y financiado por la administración foral, lleva por lema «Un siglo respondiendo» y subraya su trayectoria histórica protegiendo los viñedos locales.",
-   "pueblo": "Muruzábal",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/16/vina-origen-futuro-vino-protagoniza-jornada-14-bodegas-cooperativas-navarras-unidas-unanime-846090-84.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/unidad-y-el-conocimiento-compartido-para-adaptar-los-vinedos-navarros-al-cambio-climatico/"
     }
    ],
    "auto": true
