@@ -1,6 +1,34 @@
 {
-"t": "2026-12-30T07:59Z",
+"t": "2026-12-30T08:20Z",
 "items": [
+{
+"t": "Salud pide a la población navarra un \"uso responsable\" de los servicios de Urgencias ante el aumento de virus respiratorios",
+"u": "https://cadenaser.com/navarra/2026/12/30/salud-pide-a-la-poblacion-navarra-un-uso-responsable-de-los-servicios-de-urgencias-ante-el-aumento-de-virus-respiratorios-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-30T08:16Z",
+"c": "Navarra"
+},
+{
+"t": "Robo en Pamplona revela red kosovar experta en asaltar cajas fuertes en toda España",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/un-robo-en-pamplona-destapa-a-una-banda-kosovar-que-asaltaba-cajas-fuertes-por-todo-el-pais/",
+"f": "Pamplona Actual",
+"d": "2026-12-30T08:06Z",
+"c": "Sucesos"
+},
+{
+"t": "Un fichaje navarro desde Salamanca para Osasuna Promesas",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/30/fichaje-navarro-salamanca-osasuna-promesas-847612-32.html",
+"f": "Diario de Navarra",
+"d": "2026-12-30T08:01Z",
+"c": "Deportes"
+},
+{
+"t": "Muere el actor Carlos Robles ('Águila Roja') tras caer desde un tejado mientras trabajaba",
+"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/30/muere-actor-carlos-robles-aguila-roja-caer-tejado-trabajaba-847614-122.html",
+"f": "Diario de Navarra",
+"d": "2026-12-30T08:00Z",
+"c": "Sucesos"
+},
 {
 "t": "Iberfruta Muerza y Argal obtienen los Chalecos Solidarios 2026 del Banco de Alimentos de Navarra",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/iberfruta-muerza-y-argal-reciben-los-chalecos-solidarios-2026-del-banco-de-alimentos-de-navarra/",
@@ -107,13 +135,6 @@
 "c": "Navarra"
 },
 {
-"t": "Así comen los navarros: a qué hora se sientan a la mesa y con quién",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/asi-comen-navarros-hora-sientan-mesa-846279-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-30T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Este jueves, con Diario de Navarra, suplemento 'Expectativas 2027': más de 150 visiones para el nuevo año",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/30/jueves-diario-navarra-suplemento-expectativas-2027-150-visiones-nuevo-ano-847573-84.html",
 "f": "Diario de Navarra",
@@ -156,15 +177,15 @@
 "c": "Navarra"
 },
 {
-"t": "“Lléveme, por favor, a la Navidad”",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/lleveme-favor-navidad-847587-16.html",
+"t": "Así comen los navarros: a qué hora se sientan a la mesa y con quién",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/asi-comen-navarros-hora-sientan-mesa-846279-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-30T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "Trasteando: 20 años de buen oído y mejor corazón",
-"u": "https://www.diariodenavarra.es/noticias/navarra/zona-norte/2026/12/30/trasteando-20-anos-buen-oido-mejor-corazon-847576-25.html",
+"t": "“Lléveme, por favor, a la Navidad”",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/lleveme-favor-navidad-847587-16.html",
 "f": "Diario de Navarra",
 "d": "2026-12-30T04:00Z",
 "c": "Navarra"
@@ -408,13 +429,6 @@
 "c": "Deportes"
 },
 {
-"t": "Salud insta a un uso responsable de Urgencias en Navarra por el avance de la gripe",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/salud-pide-un-uso-responsable-de-las-urgencias-en-navarra-ante-el-avance-de-la-gripe/",
-"f": "Pamplona Actual",
-"d": "2026-12-29T12:09Z",
-"c": "Navarra"
-},
-{
 "t": "Salud pide a la población un \"uso responsable\" de los servicios de Urgencias ante el aumento de virus respiratorios",
 "u": "https://www.europapress.es/navarra/noticia-salud-pide-poblacion-uso-responsable-servicios-urgencias-aumento-virus-respiratorios-20261229130415.html",
 "f": "Europa Press",
@@ -553,13 +567,6 @@
 "f": "Europa Press",
 "d": "2026-12-29T08:18Z",
 "c": "Navarra"
-},
-{
-"t": "Detenido un segundo menor por la muerte violenta de la pianista Rosa Capilla el día de Navidad",
-"u": "https://www.diariodenavarra.es/noticias/sucesos/2026/12/29/detenido-segundo-menor-muerte-violenta-pianista-rosa-capilla-dia-navidad-847497-122.html",
-"f": "Diario de Navarra",
-"d": "2026-12-29T08:11Z",
-"c": "Sucesos"
 },
 {
 "t": "Izar Ondo, la buena estrella de la cocina",
