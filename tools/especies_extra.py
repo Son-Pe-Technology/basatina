@@ -79,13 +79,16 @@ with cf.ThreadPoolExecutor(8) as ex:
     for i, (k, r) in enumerate(ex.map(legal, D)):
         if r: LEG[k] = r
         if i % 200 == 0: print(i, len(D), round(time.time() - INI), "s", flush=True)
+FUERA = re.compile(r"Canarias|Galicia|balear(?!es)", re.I)
+NOPRO = {"Alyssum montanum", "Gentiana angustifolia"}      # la protegida es otra especie o subespecie, que no está en Navarra
 N = {str(o["k"]): o for o in E}; cta = collections.Counter(); inv, pro = {}, {}
 for k, r in LEG.items():
     if k not in N: continue
     for est, amb, ca, nom, obs in r.get("l", []):
         if amb == "Nacional" or "avarra" in ca: cta[(est, amb, ca)] += 1
-        if est.startswith("CEEEI"): inv[k] = [nom, obs, r.get("o")]
-        elif est.startswith("CEEA") and amb == "Nacional" and re.search("peligro|vulnerable", est, re.I):
+        if FUERA.search(obs): continue      # solo vale para otro sitio
+        if est.startswith("CEEEI") and "Incluido" in est: inv[k] = [nom, obs, r.get("o")]
+        elif est.startswith("CEEA") and amb == "Nacional" and N[k]["s"] not in NOPRO and re.search("peligro|vulnerable", est, re.I):
             x = "E" if "eligro" in est else "V"
             if pro.get(k, ["V"])[0] != "E": pro[k] = [x, nom, obs]
 INFO.append("Con situación legal mirada: %d de %d" % (sum(k in LEG for k in map(lambda o: str(o["k"]), D)), len(D)))
