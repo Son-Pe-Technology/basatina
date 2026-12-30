@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "da1a5ed5bceb",
+   "pub": "2026-12-30T06:13Z",
+   "titulo": "Dos empresas navarras multiplican su presencia en mercados internacionales",
+   "texto": "Dos compañías navarras consolidaron durante 2026 su estrategia de expansión global. Muxunav, que diseña sistemas de pago para comercios y servicios, cerró el año con ingresos próximos a los 3 millones de euros, lo que supone un crecimiento superior al 70 % respecto a 2025. Por su parte, Kamiku, quesería de Legasa, ya distribuye sus productos en siete países tras incorporar cuatro nuevos destinos durante el último año.\n\nMuxunav arrancó en 2021 con una facturación de apenas 80.000 euros y una plantilla de tres personas. Hoy cuenta con trece trabajadores y opera en veintiséis países. Su presencia internacional abarca distintas zonas de Europa y América Latina, donde ha sellado acuerdos con el Grupo Financiero Inbursa para comenzar actividades en México y República Dominicana a partir de 2027. El fundador y CEO de la firma subraya que el crecimiento se ha logrado \"con ingeniería propia y desarrollada íntegramente desde Pamplona\" y que los planes para 2027 apuntan a ampliar significativamente esa cifra de facturación. La compañía mantiene colaboraciones con proveedores del tejido navarro y ofrece salarios por encima de convenio.\n\nKamiku, fundada en 2006 en Legasa, ha pasado de 500 ovejas a 4.000 cabezas de ganado y produce 200.000 kilos de queso anuales. Sus elaboraciones están presentes en Estados Unidos, Finlandia, Taiwán, Líbano, Francia, Canadá y México. La quesería adaptó su estrategia a cada mercado: mientras en Estados Unidos apostó por tiendas especializadas y eventos de degustación —como el celebrado en Boston en julio—, en Taiwán enfatiza el queso tierno con bífidus ante el desarrollo incipiente de la cultura quesera local. Uno de los socios comerciales canadienses, un diplomático aficionado a sus productos, fue clave para la entrada en ese mercado.\n\nAmbas empresas han recibido reconocimiento por su trayectoria. Kamiku ganó el premio al Mejor Producto Local en los XVIII Premios Anuales de la Academia Navarra de Gastronomía y el XI Premio Alimenta Navarra en Internacionalización. La quesería abrió además una tienda-restaurante en Madrid en 2025, gestionada por uno de los hijos de los fundadores, lo que refleja el relevo generacional del proyecto. Muxunav, que cuenta con una cooperativa vasca como socio industrial desde 2022, mantiene al fundador como principal accionista.",
+   "pueblo": "Pamplona, Legasa",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-navarra-muxunav-prepara-su-salto-industrial-tras-crecer-mas-de-un-70-en-2026/"
+    },
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/la-navarra-kamiku-ya-exporta-sus-premiados-quesos-a-siete-paises/"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-30T06:13Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "tiempo-2026-12-30",
    "pub": "2026-12-30T04:40Z",
    "titulo": "El tiempo hoy en Navarra: nublado y lluvia en el norte",
