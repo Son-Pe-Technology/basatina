@@ -25,9 +25,16 @@ OUT = "carreteras/vialidad.json"
 def local(t): return t.rsplit("}", 1)[-1]
 try:
     raw = urllib.request.urlopen(urllib.request.Request(URL, headers=UA), timeout=180).read()
+    root = ET.fromstring(raw)
 except Exception as e:
-    print("La DGT no contesta:", e); sys.exit(0)        # se deja el archivo como estaba
-root = ET.fromstring(raw)
+    print("La DGT no contesta:", e)        # 30 dic. 2026: se apunta el fallo, para que la app no diga «no hay avisos» con datos viejos
+    try:
+        d = json.load(open(OUT, encoding="utf-8"))
+        if not d.get("fallo"):
+            d["fallo"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+            json.dump(d, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    except Exception as e2: print(e2)
+    sys.exit(0)
 XSI = "{http://www.w3.org/2001/XMLSchema-instance}type"
 L = []
 for el in root.iter():
@@ -56,7 +63,7 @@ print("Navarra, tiempo:", len(L))
 for r in L[:8]: print(" ", r)
 viejo = None
 if os.path.exists(OUT):
-    try: viejo = json.load(open(OUT, encoding="utf-8")).get("L")
+    try: d = json.load(open(OUT, encoding="utf-8")); viejo = None if d.get("fallo") else d.get("L")
     except Exception: pass
 if viejo == L:
     print("Sin cambios"); sys.exit(0)

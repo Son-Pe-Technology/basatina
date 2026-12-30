@@ -15,7 +15,7 @@ const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>
 const CAMINOS=[
   [/franc/i,'Camino Francés','El más conocido: entra por Orreaga/Roncesvalles y sale por Viana.'],
   [/arag/i,'Camino Aragonés','Entra desde Jaca por Sangüesa y se une al Francés en Puente la Reina.'],
-  [/baztan/i,'Camino del Baztán','El antiguo camino desde Baiona: Dantxarinea, Urdazubi, Baztan y Belate hasta Arre.'],
+  [/bazt[aá]n/i,'Camino del Baztán','El antiguo camino desde Baiona: Dantxarinea, Urdazubi, Baztan y Belate hasta Arre.'],
   [/asturias|sakana/i,'Camino por Sakana','Desde Álava por Ziordia y la Sakana hasta Pamplona.'],
   [/inazio|ignac/i,'Camino Ignaciano','El de San Ignacio de Loyola, por Tierra Estella.'],
   [/.*/,'Otros tramos','Variantes y trozos sueltos del Camino.']];
@@ -53,8 +53,10 @@ function gira(r,n){r.csGiro=1;r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
     (r.mx!=null?` Punto más alto: ${r.mx} m.`:'')+` Sube ${r.up} m y baja ${r.dn} m en ${fmt(r.km.toFixed(1))} km.`;}
 function arregla(){const R=window.RUTAS;if(!R||!R.rutas||R._cs)return;R._cs=1;
   const nB=R.rutas.filter(r=>CS_REL(r.id)===CS_BAZTAN).length;
-  R.rutas.forEach(r=>{if(CS_OCULTA.has(CS_REL(r.id)))r.csOculta=true;try{if(CS_GIRA[r.id])gira(r,CS_GIRA[r.id]);
-    else if(CS_REL(r.id)===CS_BAZTAN)gira(r,'Baztango Donejakue bidea · etapa '+(nB+1-(+(r.id.match(/e(\d+)$/)||[0,1])[1]))+': '+r.fin+' – '+r.pueblo);}catch(e){}});}
+  R.rutas.forEach(r=>{if(CS_OCULTA.has(CS_REL(r.id)))r.csOculta=true;   // y los nombres que solo venían en euskera, en castellano
+    if(/^o6076801/.test(r.id))r.n=r.n.replace(/^Inaziotar bidea/,'Camino Ignaciano');if(r.id==='o18003755')r.n='Camino del Baztán · variante este de Belate: '+r.pueblo+' – '+r.fin;
+    try{if(CS_GIRA[r.id])gira(r,CS_GIRA[r.id]);
+    else if(CS_REL(r.id)===CS_BAZTAN)gira(r,'Camino del Baztán · etapa '+(nB+1-(+(r.id.match(/e(\d+)$/)||[0,1])[1]))+': '+r.fin+' – '+r.pueblo);}catch(e){}});}
 window.csArregla=arregla;arregla();setInterval(arregla,1500);   // por si las rutas se cargan desde otra pantalla
 const etapa=n=>{const m=String(n).match(/etapa\s*(\d+)/i);return m?+m[1]:99;};
 let HECHO=false,ABIERTOS=new Set([0]);
@@ -64,7 +66,7 @@ function pinta(){const el=$('csL');if(!el||!window.RUTAS)return;arregla();
   const G=CAMINOS.map(c=>({c,L:[]}));
   R.forEach(r=>{const g=G.find(x=>x.c[0].test(r.n));g.L.push(r);});
   G.forEach(g=>g.L.sort((a,b)=>etapa(a.n)-etapa(b.n)||a.n.localeCompare(b.n,'es')));
-  el.innerHTML=G.map((g,k)=>!g.L.length?'':`<div class="card csCaja${ABIERTOS.has(k)?' abierta':''}" data-k="${k}"><button type="button" class="csCab"><span class="csN"><b>${X(g.c[1])}</b><small>${X(g.c[2])}</small></span>
+  el.innerHTML=G.map((g,k)=>!g.L.length?'':`<div class="card csCaja${ABIERTOS.has(k)?' abierta':''}" data-k="${k}"><button type="button" class="csCab"><span class="csN"><b>${X(g.c[1])}</b><small>${X(g.c[2])}</small>${(h=>h?`<small style="color:#2e6b34!important;font-weight:700">✓ Llevas ${h} de ${g.L.length} etapas</small>`:'')(window.ruHecha?g.L.filter(ruHecha).length:0)}</span>
       <span class="csK">${g.L.length} ${g.L.length===1?'etapa':'etapas'}<br>${String(Math.round(g.L.reduce((s,r)=>s+r.km,0))).replace('.',',')} km</span><span class="csF" aria-hidden="true">▾</span></button>
       <div class="csL">${typeof ruCardHtml==='function'?g.L.map(ruCardHtml).join(''):g.L.map(r=>`<div class="card ruCard" data-i="${r.i}"><b>${X(r.n)}</b></div>`).join('')}</div></div>`).join('');
   el.querySelectorAll('.csCaja').forEach(c=>{c.querySelector('.csCab').onclick=()=>{const k=+c.dataset.k,o=!c.classList.contains('abierta');c.classList.toggle('abierta',o);if(o)ABIERTOS.add(k);else ABIERTOS.delete(k);minis(c);};});

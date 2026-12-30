@@ -95,7 +95,7 @@ async function vPinta(){const sec=$('t-incid');if(!sec)return;await vCarga();
   const L=(V&&V.L)||[];
   c.innerHTML=`<b>❄️ Nieve, hielo y mal tiempo en las carreteras</b>`+(L.length?`<div class="note">${L.length} tramo${L.length>1?'s':''} afectado${L.length>1?'s':''} ahora (en azul en el mapa).</div>`+
     L.map((r,i)=>`<div class="st" data-vi="${i}" style="cursor:pointer"><div><b>${vIco(r)} ${E(r.car||'Carretera')} · ${E(vTxt(r))}</b><div class="s">${E([vPk(r),(r.mun||[]).join(', ')].filter(Boolean).join(' · '))}</div></div><span>›</span></div>`).join(''):
-    '<div class="note">Ahora mismo Tráfico no avisa de nieve, hielo ni niebla en las carreteras de Navarra. Puede haber algo y no salir aquí: si vas a un puerto, pregunta antes en el 011 o en el 848 423 500.</div>')+
+    !V||!V.t||V.fallo?'<div class="note">No hemos podido mirar los avisos de Tráfico. Pregunta en el 011 o en el 848 423 500.</div>':'<div class="note">Ahora mismo Tráfico no avisa de nieve, hielo ni niebla en las carreteras de Navarra. Puede haber algo y no salir aquí: si vas a un puerto, pregunta antes en el 011 o en el 848 423 500.</div>')+
     `<div class="note" style="margin-top:6px">Datos en tiempo real ${fuTxt('DGT, datos abiertos en tiempo real')}${V&&V.t&&L.length?' · '+E(new Date(V.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})):''}.</div>`;
   c.querySelectorAll('[data-vi]').forEach(d=>d.onclick=()=>{const r=L[+d.dataset.vi];VSEL=r;vFicha(r);
     try{const p=r.pts[0],q=r.pts[r.pts.length-1];INM&&INM.fit(Math.min(p[0],q[0])-.03,Math.max(p[0],q[0])+.03,Math.min(p[1],q[1])-.045,Math.max(p[1],q[1])+.045);}catch(e){}
