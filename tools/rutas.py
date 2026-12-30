@@ -127,6 +127,9 @@ def nombre_corto(n): return n.split(" / ")[0]
 
 
 # ------------------------------------------------------------------ una sola línea por ruta
+COSIDOS = set()   # rectas que se inventan para tapar un hueco entre dos trozos (se marcan en la ficha)
+
+
 def coser(tramos, junta=1.5):
     """Une tramos sueltos en una sola línea. Cada punto es un nudo y cada tramo, una arista.
     Los huecos de menos de «junta» km entre trozos se cosen. Devuelve (línea, circular)."""
@@ -163,7 +166,7 @@ def coser(tramos, junta=1.5):
                     d = km(V[i], V[it[2]])
                     if d < junta and (mejor is None or d < mejor[0]): mejor = (d, i, it[2])
         if not mejor: break
-        d, a, b = mejor; adj[a][b] = d; adj[b][a] = d; gs = grupos()
+        d, a, b = mejor; adj[a][b] = d; adj[b][a] = d; COSIDOS.add(frozenset((tuple(V[a]), tuple(V[b])))); gs = grupos()
     if not gs: return None, False
     gs.sort(key=len, reverse=True); vivo = set(gs[0])
 
@@ -739,6 +742,20 @@ log("Senderos oficiales añadidos:", len(ofic))
 
 
 # ------------------------------------------------------------------ 3. rutas largas: etapas
+def trozo(lin, d0, d1):
+    """El trozo de la línea ORIGINAL entre los km d0 y d1, con todos sus puntos (30 dic. 2026: antes se devolvían los
+    puntos de muestreo, uno cada 250 o 500 m, y las etapas atajaban las curvas)."""
+    d = acum(lin); out = []
+    def en(x):
+        for k in range(1, len(d)):
+            if d[k] >= x:
+                q = (x - d[k - 1]) / (d[k] - d[k - 1]) if d[k] > d[k - 1] else 0
+                a, b = lin[k - 1], lin[k]; return [a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q]
+        return list(lin[-1][:2])
+    out.append(en(d0)); out += [list(p[:2]) for p, x in zip(lin, d) if d0 + 1e-6 < x < d1 - 1e-6]; out.append(en(d1))
+    return out
+
+
 def recortar_navarra(lin):
     """Se queda con el trozo más largo que va por Navarra (admite salidas de menos de 2 km)."""
     m = muestrear(lin, paso=0.5); dentro = [en_navarra(p) for p in m] + [False] * 6
@@ -753,20 +770,20 @@ def recortar_navarra(lin):
                 if fin - ini > mejor[1] - mejor[0]: mejor = (ini, fin)
                 ini = None
     if mejor[1] <= mejor[0]: return None
-    return m[mejor[0]:mejor[1] + 1]
+    paso = largo(lin) / (len(m) - 1); return trozo(lin, mejor[0] * paso, mejor[1] * paso)
 
 
 def partir(lin, objetivo=20, mini=12, maxi=28):
     """Parte una línea larga en etapas que acaban en un pueblo (a menos de 1 km del camino)."""
-    m = muestrear(lin, paso=0.25); d = acum(m); etapas, i0 = [], 0
+    m = muestrear(lin, paso=0.25); T = largo(lin); d = [T * k / (len(m) - 1) for k in range(len(m))]; cortes, i0 = [0.0], 0
     while d[-1] - d[i0] > maxi:
         cand = [i for i in range(i0, len(m)) if mini <= d[i] - d[i0] <= maxi and pueblo_cerca(m[i])[1] < 1.0]
         i1 = (min(cand, key=lambda i: abs(d[i] - d[i0] - objetivo)) if cand
               else min(range(i0, len(m)), key=lambda i: abs(d[i] - d[i0] - objetivo)))
-        etapas.append(m[i0:i1 + 1]); i0 = i1
-    etapas.append(m[i0:])
-    if len(etapas) > 1 and largo(etapas[-1]) < 6: etapas[-2] = etapas[-2] + etapas[-1][1:]; etapas.pop()
-    return etapas
+        cortes.append(d[i1]); i0 = i1
+    cortes.append(T)
+    if len(cortes) > 2 and cortes[-1] - cortes[-2] < 6: cortes.pop(-2)
+    return [trozo(lin, a, b) for a, b in zip(cortes, cortes[1:])]
 
 
 refs = collections.defaultdict(list)
@@ -835,6 +852,11 @@ for n_, r in enumerate(finales, 1):
     except Exception as e:
         log("sin alturas:", r["n"], e); continue
     if n_ % 25 == 0: log("fichas", n_, "/", len(finales))
+    hue, da = [], 0.0   # huecos de más de 100 m tapados con una recta: [km donde empieza, km que mide]
+    for a, b in zip(lin, lin[1:]):
+        q = km(a, b)
+        if q > 0.1 and frozenset((tuple(a[:2]), tuple(b[:2]))) in COSIDOS: hue.append([round(da, 1), round(q, 2)])
+        da += q
     kms = r["km"]; horas = tiempo_din(kms, up, dn); mx, mn = max(pf), min(pf)
     comp, sac = composicion(lin); wp = puntos_interes(lin)
     for w in wp:   # altitud de cada punto de interés con el mismo modelo del terreno
@@ -871,7 +893,7 @@ for n_, r in enumerate(finales, 1):
         "pueblo": ini, "muni": MUNIS.get(p0["m"], {}).get("n", ""), "fin": fin,
         "km": round(kms, 1), "up": up, "dn": dn, "mx": mx, "mn": mn, "circ": 1 if r["circ"] else 0,
         "h": round(horas, 1), "mide": mide_esfuerzo(horas), "dif": dificultad(horas, up, mx, sac), "pasa": paso_por[:12], "desc": t,
-        "ps": psub, "pb": pbaj, "comp": comp or "", "sac": sac or "", "wp": wp,
+        "hue": hue, "ps": psub, "pb": pbaj, "comp": comp or "", "sac": sac or "", "wp": wp,
         "destaca": r.get("destaca", ""), "web": web_federacion(r), "osm": r.get("osm") or "", "gpx_oficial": r.get("gpx", ""), "fuente": fuentes,
         "lin": [[round(p[0], 5), round(p[1], 5)] for p in simplificar(lin, 0.00008)], "pf": pf,
     })
