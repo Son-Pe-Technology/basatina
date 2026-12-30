@@ -42,7 +42,7 @@ sec.insertAdjacentHTML('beforeend',`<div class="card"><b>🐚 El Camino de Santi
 const CS_REL=id=>String(id).replace(/e\d+$/,''),CS_OCULTA=new Set(['o2163937','o2163569','o18013057','o4625660','o14386699']),CS_BAZTAN='o7201036';
 const CS_GIRA={o6684758:'Camino Aragonés · variante por Javier: Javier – Sangüesa/Zangoza'};
 const fmt=v=>String(v).replace('.',',');
-function gira(r,n){r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
+function gira(r,n){r.csGiro=1;r.n=n;const a=r.pueblo;r.pueblo=r.fin;r.fin=a;
   if(Array.isArray(r.lin))r.lin.reverse();if(Array.isArray(r.pf))r.pf.reverse();if(Array.isArray(r.pasa))r.pasa.reverse();
   if(Array.isArray(r.wp))r.wp=r.wp.map(w=>{const x=w.slice();x[0]=Math.max(0,Math.round((r.km-x[0])*10)/10);return x;}).reverse();
   const u=r.up;r.up=r.dn;r.dn=u;

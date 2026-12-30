@@ -9,7 +9,7 @@
 (()=>{'use strict';
 if(typeof ruFicha!=='function'||typeof RU==='undefined')return;
 const $=i=>document.getElementById(i),T=(t,v)=>ruT(t,v),E=ruE;
-const X=r=>(window.RUTAS_X||{})[r.n+'|'+Math.round(r.km)]||{},carga=f=>window.RUTAS_X?f():svLoad('rutas-extra.js','RUTAS_X',f);
+const X=r=>{const o=(window.RUTAS_X||{})[/^o/.test(r.id)?r.id:r.n+'|'+Math.round(r.km)]||{};return r.csGiro?Object.assign({},o,{b:o.a}):o;},carga=f=>window.RUTAS_X?f():svLoad('rutas-extra.js','RUTAS_X',f);
 const PERRO={no:'no puede entrar, ni atado',prohibido:'no puede entrar','1m':'atado, con correa de 1 metro como mucho','3m':'atado, con correa de 3 metros como mucho',correa:'siempre atado',bertiz:'atado, con correa de 1,5 metros como mucho',control:'controlado y sin molestar al ganado'};
 const NOP=/^(no|prohibido)$/;
 const tiene=(r,...k)=>(r.wp||[]).some(w=>k.includes(w[1]));
