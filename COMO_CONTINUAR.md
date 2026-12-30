@@ -494,3 +494,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - `web/enp-textos.js` (`ENP_TX`): textos propios sacados de los decretos de LexNavarra, normas de visita (`v`), perros (`p`), estado (`e`) y decreto (`r`). No poner una norma que no diga un decreto o la web del parque.
 - `p:'plan'`: reservas con plan de 2017 o 2023 cuyo anexo no esta en LexNavarra; falta leerlo en el Boletin Oficial de Navarra.
 - espaciosnaturales.navarra.es y navarra.es/home_es no responden desde fuera de Espana: comprobar desde un movil de aqui.
+
+## Fuentes con número (30 dic. 2026, idea de Pedro)
+- `web/fuentes-num.js`: lista `FU` con números FIJOS (no reordenar ni borrar; las nuevas, al final). `fuTxt('texto')` saca los números de las fuentes que nombra; `fuN([[nombre,url]])` para una web concreta.
+- En una pantalla nueva no se escribe «Fuente: …»: se usa una de las dos. Se quedan a la vista la «Fuente oficial» del pie (Google Play), el © de los mapas, el autor de fotos y sonidos, Pl@ntNet y los medios de las noticias.
+## Plantas medicinales (30 dic. 2026)
+- `web/medic-plus.js` sustituye a `meRender`; la lista `ME_P` sigue en `servicios-ui.js`. `Q` sale de las fichas de la Agencia Europea de Medicamentos: no cambiar edades ni avisos sin leer la ficha. Hiperico: leido en el borrador de 2021 y en la opinion de 2022.

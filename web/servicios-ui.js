@@ -170,7 +170,7 @@ svSec('farmacia',`<div class="card" style="border-left:4px solid #2e7d32" id="gd
   <div id="gdMsg" class="note"></div><div id="gdList" style="margin-top:6px"><div class="note">Cargando…</div></div>
   <div class="note" style="margin-top:8px">De noche, algunas farmacias atienden por ventanilla o hay que llamar al timbre, y pueden pedir receta. Llama antes si puedes. <b>Si es una urgencia, llama al 112.</b></div>
   <div class="row" style="margin-top:6px"><a class="btn" href="tel:948222111">📞 Colegio de Farmacéuticos: 948 22 21 11</a></div>
-  <div class="note" id="gdFte" style="margin-top:6px;font-size:12px">Datos: Gobierno de Navarra (datos abiertos, CC BY 4.0).</div></div>
+  <div class="note" id="gdFte" style="margin-top:6px;font-size:12px">Fuente ${fuTxt('Gobierno de Navarra (datos abiertos, CC BY 4.0)')}</div></div>
   <div class="card"><b>📍 Farmacias cerca</b><div class="row" style="margin-top:6px"><button class="btn pri" id="faNear">📍 Las más cercanas a mí</button></div>
   <input class="town" id="faQ" type="search" placeholder="🔎 Buscar por pueblo o nombre (p. ej. Elizondo)" style="width:100%;box-sizing:border-box;margin-top:8px">
   <div id="faMsg" class="note"></div><div id="faList" style="margin-top:6px"></div></div>
@@ -316,7 +316,7 @@ const ME_P=[
  ['Ortiga','Urtica dioica','Hojas tiernas','Tradicional «depurativa»; también en sopas y tortillas.','Junto a cuadras, huertas y bordes de bosque, sobre todo en el norte.','Marzo–mayo','Usa guantes. Es diurética: cuidado si tomas medicamentos.'],
  ['Saúco','Sambucus nigra','Flores (y frutos maduros, siempre cocinados)','Infusión de flores para resfriados.','Setos, riberas y bordes de pueblo de toda Navarra.','Flores: mayo–junio','Hojas, tallos y frutos verdes o crudos son tóxicos. No confundir con el yezgo (Sambucus ebulus), que es tóxico.'],
  ['Tilo','Tilia platyphyllos','Flores con su hoja alada','Infusión relajante para dormir mejor.','Bosques mixtos del norte; plantado en paseos y plazas.','Junio–julio','Usa flores del año.'],
- ['Espino albar','Crataegus monogyna','Flores y hojas','Tradicional para los nervios y «el corazón».','Setos y bordes de bosque en toda Navarra.','Abril–mayo','Puede interaccionar con medicamentos para el corazón y la tensión: consulta a tu médico.'],
+ ['Espino albar','Crataegus monogyna','Flores y hojas','Tradicional para los nervios y «el corazón».','Setos y bordes de bosque en toda Navarra.','Abril–mayo','Consulta a tu médico, sobre todo si tomas algo para el corazón o la tensión. Dolor en el pecho, piernas hinchadas o falta de aire: llama al 112.'],
  ['Hipérico (hierba de San Juan)','Hypericum perforatum','Ramitas con flor','Aceite de hipérico para quemaduras leves y golpes (uso externo).','Prados, claros y cunetas de toda Navarra.','Junio–julio','Tomado, interacciona con muchos medicamentos (anticonceptivos, antidepresivos, anticoagulantes…) y hace la piel sensible al sol.'],
  ['Milenrama','Achillea millefolium','Ramitas con flor','Infusión digestiva; uso externo en pequeñas heridas.','Prados y cunetas, sobre todo en el norte y la montaña.','Junio–septiembre','Alergia a compuestas. No en el embarazo.'],
  ['Llantén','Plantago lanceolata y P. major','Hojas','Hoja machacada sobre picaduras; jarabe para la tos.','Caminos, prados y bordes de toda Navarra.','Abril–septiembre','Recógelo en sitios limpios.'],
@@ -331,18 +331,18 @@ const ME_P=[
  ['Valeriana','Valeriana officinalis','Raíz','Tradicional para dormir.','Bordes húmedos de bosque, sobre todo en el norte.','Otoño','Da sueño: no conduzcas. No mezclar con sedantes ni alcohol.'],
  ['Gayuba','Arctostaphylos uva-ursi','Hojas','Tradicional para infecciones de orina.','Matorrales y pinares de montaña (Pirineo y sierras).','Todo el año','No más de una semana. No en embarazo, lactancia ni niños.'],
  ['Genciana','Gentiana lutea','Raíz','Amargo para abrir el apetito; licores.','Pastos de montaña del Pirineo y Urbasa.','Otoño','Arrancar la raíz mata la planta: no la recolectes. Confusión mortal con el eléboro blanco (Veratrum album).'],
- ['Laurel','Laurus nobilis','Hojas','Digestivo y para cocinar.','Cultivado y asilvestrado en zonas templadas del norte.','Todo el año','No confundir con el laurel cerezo de los jardines, que es tóxico.']];
+ ['Laurel','Laurus nobilis','Hojas','Digestivo y para cocinar.','Cultivado y asilvestrado en zonas templadas del norte.','Todo el año','Se confunde con el laurel cerezo de los jardines, que es tóxico.']];
 svSec('medic',`<div class="card" style="border-left:4px solid #c62828"><b>⚠️ Antes de nada</b><div class="note">Aquí contamos los <b>usos tradicionales</b> de estas plantas en Navarra. No es un consejo médico ni sustituye al médico o al farmacéutico. Si estás embarazada, das el pecho, es para un niño o tomas medicación, pregunta antes.
   Recoge solo lo que conozcas con total seguridad, lejos de carreteras y campos tratados, corta solo una parte y nunca en espacios protegidos donde esté prohibido.</div></div>
   <div class="card"><b>🌱 Plantas medicinales de Navarra</b><input class="town bnBusca" id="meQ" type="search" placeholder="🔎 Buscar (p. ej. tos, digestión, té de roca)" style="width:100%;box-sizing:border-box;margin-top:8px"><div id="meList" style="margin-top:6px"></div></div>
-  <div class="note">Textos de divulgación redactados para BasatiNA. Sin fotos: para identificarlas, usa «Identificar plantas o aves» o una guía de campo.</div>`);
+  <div class="note">Textos de divulgación redactados para BasatiNA. Las fotos ayudan, pero no bastan para estar seguro: confírmalo con alguien que conozca la planta.</div>`);
 function meRender(){const q=SV_N(document.getElementById('meQ').value.trim());
   const L=ME_P.filter(p=>!q||SV_N(p.join(' ')).includes(q));
   document.getElementById('meList').innerHTML=L.length?L.map(([n,s,pa,u,d,e,o])=>`<details class="st" style="display:block"><summary><b>${esc(n)}</b> <i class="note">${esc(s)}</i></summary>
     <div class="s" style="margin-top:6px"><b>Se usa:</b> ${esc(pa)}</div><div class="s"><b>Uso tradicional:</b> ${esc(u)}</div><div class="s"><b>Dónde crece:</b> ${esc(d)}</div><div class="s"><b>Cuándo:</b> ${esc(e)}</div>
     <div class="s" style="color:#c62828"><b>⚠️ Ojo:</b> ${esc(o)}</div><div class="s"><a href="#" data-bio="${esc(s.split(' (')[0])}">🦉 Ver su ficha y dónde se ha visto</a></div></details>`).join(''):'<div class="note">No hay ninguna planta con eso.</div>';
   document.querySelectorAll('#meList [data-bio]').forEach(a=>a.onclick=e=>{e.preventDefault();BIQ=a.dataset.bio;showTab('biodiversidad');});}
-document.getElementById('meQ').oninput=meRender;svHook('medic',meRender);
+document.getElementById('meQ').oninput=meRender;svHook('medic',()=>meRender());
 
 /* ---------- 🏞️ ESPACIOS NATURALES PROTEGIDOS ---------- */
 const EP_TOP=[['🏞️','Parque Natural Señorío de Bertiz','Bertizarana (Baztan-Bidasoa)','Jardín histórico y bosque atlántico de robles y hayas junto al Bidasoa.',43.146,-1.613],
@@ -406,7 +406,7 @@ function biFicha(o){const el=document.getElementById('biFicha');if(!o){el.style.
    ${o.tp==='Setas'?'<div class="note" style="color:#c62828;margin-top:6px">⚠️ Nunca comas una seta solo por esta ficha. Muchas comestibles tienen gemelas mortales: consulta a un experto o a una sociedad micológica.</div>':''}
    ${o.w?`<div style="margin-top:8px;line-height:1.5">${esc(o.w.x)}</div><div class="note">${o.w.u?svLink(o.w.u,'📖 Seguir leyendo en Wikipedia'):''}</div>`:''}
    ${o.rev?`<details style="margin-top:8px" open><summary><b>✅ Ficha revisada por BasatiNA</b></summary>${Object.entries(o.rev.campos||{}).map(([k,v])=>`<div class="s" style="margin-top:6px"><b>${esc(k)}:</b> ${esc(v)}</div>`).join('')}
-     ${(o.rev.fuentes||[]).length?'<div class="note" style="margin-top:6px">Fuentes: '+o.rev.fuentes.map(([n,u])=>svLink(u,esc(n))).join(' · ')+'</div>':''}</details>`:''}
+     ${(o.rev.fuentes||[]).length?'<div class="note" style="margin-top:6px">Fuentes '+fuN(o.rev.fuentes)+'</div>':''}</details>`:''}
    ${o.z.length?`<div style="margin-top:10px"><b>📍 Dónde se ve en Navarra</b>${o.z.map(([z,n])=>`<div class="s" style="display:flex;align-items:center;gap:6px;margin-top:3px"><span style="flex:1">${esc(z)}</span><span style="width:90px;height:8px;background:rgba(127,127,127,.18);border-radius:4px;overflow:hidden"><span style="display:block;height:100%;width:${Math.round(n/tot*100)}%;background:#2e7d32"></span></span></div>`).join('')}
      <div class="note" style="margin-top:4px">Barras: parte de las observaciones en cada zona (zonas aproximadas).${o.sens?' 🔒 Especie sensible: no la molestes ni difundas dónde la ves.':''}</div></div>`:''}
    ${o.m&&o.m.some(Boolean)?`<div style="margin-top:10px"><b>📅 Meses en que más se observa</b>${biMeses(o.m)}</div>`:''}

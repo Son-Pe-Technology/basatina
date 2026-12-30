@@ -73,7 +73,7 @@ function efDraw(){const el=$('efCard');if(!el||!EF)return;const r=efElegir(EF);E
   const fu=x.fuente||r.fuente;
   el.innerHTML=`<div class="efH"><div class="efI">${r.tipo==='sem'?'⭐':CAT_IC[x.cat]||(r.tipo==='dia'?'📜':'💡')}</div><div><div class="efK">${E(cab)}</div>${r.tipo==='sem'?`<div class="efF" style="margin:0;font-weight:700">${E(r.p)}</div>`:''}<b>${E(x.t)}</b></div></div>
    <p class="efT">${E(x.txt)}</p>
-   <div class="efMas" style="display:none">${fu&&/^https?:\/\//i.test(fu)?`<div class="efF">Fuente: <a href="${E(fu)}" target="_blank" rel="noopener">${E(fu.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])}</a></div>`:''}
+   <div class="efMas" style="display:none">${fu&&/^https?:\/\//i.test(fu)?`<div class="efF">Fuente ${fuN([[fu.replace(/^https?:\/\/(www\.)?/,'').split('/')[0],fu]])}</div>`:''}
     ${typeof TECH!=='undefined'&&TECH&&r.tipo==='sem'?`<div class="efF">Personaje de la semana (desde ${E(r.k)}). Se edita en GitHub, en «semanas».</div>`:''}
     ${typeof TECH!=='undefined'&&TECH&&r.tipo!=='sem'?`<div class="efF">${x.ok?'✅ Revisado':'⚠️ Sin revisar todavía'} · clave ${r.k}${r.tipo==='cur'?' (curiosidad: hoy no hay dato propio)':''}</div>
     <div class="efA"><button class="btn" data-a="ed">✏️ ${r.tipo==='dia'?'Editar':'Añadir'} el dato de hoy</button>${r.tipo==='dia'&&!x.ok?'<button class="btn" data-a="ok">✅ Marcar revisado</button>':''}</div><div id="efEd"></div>`:''}</div>`;

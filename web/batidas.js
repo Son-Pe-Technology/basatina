@@ -70,7 +70,7 @@ card.innerHTML=`<summary><b>🐗 Zonas de caza y batidas</b> <span class="note">
    <li>Si ves carteles de <b>«Cacería en curso»</b> o «Batida», cambia de ruta. Si oyes disparos o perros, <b>habla alto</b> para que sepan que estás.</li>
    <li>Las batidas suelen ser por la <b>mañana</b>, hasta primera hora de la tarde.</li>
    <li>Si un cazador te pide que esperes o te apartes, hazle caso. Ante cualquier peligro, <b>112</b>.</li></ul></details>
- <div class="note" style="margin-top:6px">Fuente: Planes de Ordenación Cinegética (© Gobierno de Navarra · IDENA) y Orden Foral 195E/2026 de vedas. Los festivos locales no los conocemos: esos días también puede haber batidas.</div>
+ <div class="note" style="margin-top:6px">Los festivos locales no los conocemos: esos días también puede haber batidas. ${fuTxt('Planes de Ordenación Cinegética (© Gobierno de Navarra · IDENA) y Orden Foral 195E/2026 de vedas')}</div>
  <div class="tech" style="display:none;margin-top:8px;border:1px dashed #d32f2f;border-radius:10px;padding:8px 10px" id="btAdm"></div>`;
 const ref=$('ruBox')||$('moViejo');if(ref)ref.before(card);else sec.appendChild(card);
 

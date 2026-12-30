@@ -22,7 +22,7 @@ svSec('desa',`<div class="card" style="border-left:4px solid #009640"><b style="
   <input class="town" id="deQ" type="search" placeholder="🔎 Buscar por pueblo o sitio (p. ej. polideportivo)" style="width:100%;box-sizing:border-box;margin-top:8px">
   <div id="deMsg" class="note"></div><div id="deL" style="margin-top:6px"><div class="note">Cargando…</div></div></div>
  <div class="card"><b>✍️ ¿Falta alguno?</b><div class="note" style="line-height:1.55">Puede faltar alguno, haber cambiado de sitio o estar fuera de servicio.<br>¿Conoces uno que no sale o que no funciona? <a href="#" id="deAvisa">Avísanos por el buzón</a>.</div></div>
- <div class="note" style="margin:0 6px 12px">Datos: IDENA, Gobierno de Navarra (CC BY 4.0), © colaboradores de OpenStreetMap (ODbL), Ayuntamiento de Pamplona, BOE y app RÁPIDA (Gobierno de Navarra).</div>`);
+ <div class="note" style="margin:0 6px 12px">Fuentes ${fuTxt('IDENA, Gobierno de Navarra (CC BY 4.0), © colaboradores de OpenStreetMap (ODbL), Ayuntamiento de Pamplona, BOE y app RÁPIDA (Gobierno de Navarra)')}</div>`);
 try{window.amNuevo('desa','Servicios','❤️ Puntos DESA','pueblo','i-hosp','r');}catch(e){}
 const L=()=>(window.DESA&&DESA.p)||[];
 function fila(p,d){const h=[p.h||'Horario sin confirmar',p.ac,p.dentro?'Está dentro de un edificio':''].filter(Boolean).join(' · ');

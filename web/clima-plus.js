@@ -111,7 +111,6 @@ pon(cR,'<div class="note">Estos sí son de un termómetro: el del aeropuerto, de
   +'<div class="note" style="margin-top:6px">© AEMET, datos hasta noviembre de 2026. <a href="#" id="cpAe">Ver en su web</a></div>');
 const abre=u=>{if(typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.openUrl)window.AndroidNet.openUrl(u);else window.open(u,'_blank','noopener');};
 $('cpAe').onclick=e=>{e.preventDefault();abre(AE);};
-pon(cF,'<b>ℹ️ De dónde salen los datos</b><div class="note">Los de cada pueblo son un cálculo hecho con las medidas de toda la zona, no los de un termómetro en la plaza: sirven sobre todo para comparar unos años con otros. En Pamplona, por ejemplo, salen de media 1 grado más frío que lo que mide AEMET en el aeropuerto, y las tormentas fuertes se quedan cortas. Llegan hasta ayer. 1 mm de lluvia es 1 litro por metro cuadrado.<br>Fuente: archivo de <a href="#" id="cpOm">Open-Meteo</a> con datos ERA5 de Copernicus (CC BY 4.0).</div>');
-$('cpOm').onclick=e=>{e.preventDefault();abre('https://open-meteo.com/');};
+pon(cF,'<b>ℹ️ De dónde salen los datos</b><div class="note">Los de cada pueblo son un cálculo hecho con las medidas de toda la zona, no los de un termómetro en la plaza: sirven sobre todo para comparar unos años con otros. En Pamplona, por ejemplo, salen de media 1 grado más frío que lo que mide AEMET en el aeropuerto, y las tormentas fuertes se quedan cortas. Llegan hasta ayer. 1 mm de lluvia es 1 litro por metro cuadrado.'+fuTxt('Archivo de Open-Meteo con datos ERA5 de Copernicus (CC BY 4.0)')+'</div>');
 document.querySelectorAll('#cSeg button').forEach(b=>b.onclick=()=>{CP=b.dataset.p;document.querySelectorAll('#cSeg button').forEach(x=>x.classList.toggle('on',x===b));climaFetch();});
 })();

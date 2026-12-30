@@ -410,7 +410,7 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
    ${d===undefined?`<p>${X(T('Cargando la ficha…'))}</p>`:d===null?`<p>${X(T('No se ha podido cargar la ficha entera. Mira si tienes conexión y vuelve a abrirla.'))}</p>`:tx}
    ${(D.ra||[]).length?`<div class="bl"><h2>${X(T('Rasgos'))}</h2>${D.ra.map(([k,v])=>`<p style="margin-top:9px"><b>${X(T(k))}.</b> ${X(T(v))}</p>`).join('')}<p class="pie" style="margin-top:10px">${X(T('Datos orientativos de Wikidata: no sirven para identificar una seta.'))}</p></div>`:''}
    ${a?`<div><h2>${X(T('En Navarra'))}</h2><p>${X(a.descripcion)}</p><p style="margin-top:8px">${X(a.zona)}</p></div><div><h2>${X(T('Floración'))}</h2><p>${X(a.floracion)}</p></div><div><h2>${X(T('Usos y tradición'))}</h2><p>${X(a.usos)}</p></div>`:''}
-   ${rev?`<div class="bl"><h2>${X(T('Revisado por BasatiNA'))}</h2>${Object.entries(rev.campos||{}).map(([k,t])=>`<p style="margin-top:9px"><b>${X(k)}.</b> ${X(t)}</p>`).join('')}${(rev.fuentes||[]).length?`<p class="pie" style="margin-top:10px">${X(T('Fuentes'))}: ${rev.fuentes.map(([n,u])=>enl(u,X(n))).join(' · ')}</p>`:''}</div>`:''}
+   ${rev?`<div class="bl"><h2>${X(T('Revisado por BasatiNA'))}</h2>${Object.entries(rev.campos||{}).map(([k,t])=>`<p style="margin-top:9px"><b>${X(k)}.</b> ${X(t)}</p>`).join('')}${(rev.fuentes||[]).length?`<p class="pie" style="margin-top:10px">${X(T('Fuentes'))} ${fuN(rev.fuentes)}</p>`:''}</div>`:''}
    ${tm?`<div class="bl"><h2>${X(T('Temporada de recogida'))}</h2><p>${X(tm)}</p></div>`:''}
    ${o.w&&(o.iu==='EX'||o.iu==='EW')?`<div class="bl osc"><h2>${X(T(o.iu==='EX'?'Extinguida':'Extinguida en libertad'))}</h2><p>${X(T('Solo queda su recuerdo o ejemplares en cautividad.'))}</p></div>`:''}
    ${o.sens||IU[o.iu]?`<div class="bl osc"><h2>${X(T(IU[o.iu]||'Especie delicada'))}</h2><p>${X(T('No la molestes ni digas dónde está.'))}</p></div>`:''}
@@ -418,7 +418,7 @@ function dentro(f,o,d){const D=d||{},F=(o.casa?[{u:o.casa[0],a:o.casa[1]}]:[]).c
    ${pa.length?`<div><h2>${X(T(o.w?'Parientes':'Parientes en Navarra'))}</h2><div class="pa">${pa.map(x=>`<button data-k="${X(idv(x))}"><img ${FF.img(x.ph)} alt="" loading="lazy" referrerpolicy="no-referrer"><span>${X(x.n)}</span></button>`).join('')}</div></div>`:''}
    ${/^(Aves|Mamíferos|Reptiles|Anfibios)$/.test(o.g)&&!o.w?`<button class="heri">${X(T('¿Has encontrado uno herido?'))}</button>`:''}
    <button class="vi" aria-pressed="${v}">${X(T(v?'Visto, en Mi cuaderno':'¡Lo he visto!'))}</button>
-   <div class="pie">${o.c?`${o.w?'':`${o.c.toLocaleString('es-ES')} ${X(T('observaciones en Navarra'))}`}${o.w?'':' · '}`:''}${o.k?enl('https://www.gbif.org/species/'+o.k,'GBIF'):''}${D.u?` · ${X(T('Textos'))}: ${enl(D.u,'Wikipedia')} (CC BY-SA 4.0)`:''}. ${X(T(o.w?'El autor y la licencia de cada foto y sonido salen en su sitio.':'El autor y la licencia de cada foto y sonido salen en su sitio. Los meses y las zonas dependen de cuánta gente sale a mirar.'))}</div>
+   <div class="pie">${o.c?`${o.w?'':`${o.c.toLocaleString('es-ES')} ${X(T('observaciones en Navarra'))}`}${o.w?'':' · '}`:''}${fuN([o.k&&['GBIF: '+o.s,'https://www.gbif.org/species/'+o.k],D.u&&['Wikipedia: '+decodeURIComponent(D.u.split('/wiki/')[1]||o.s).replace(/_/g,' '),D.u]])}. ${X(T(o.w?'El autor y la licencia de cada foto y sonido salen en su sitio.':'El autor y la licencia de cada foto y sonido salen en su sitio. Los meses y las zonas dependen de cuánta gente sale a mirar.'))}</div>
   </div>`;
   au.forEach((s,i)=>{const b=f.querySelector(`.au[data-a="${i}"]`);enchufa(b.querySelector('.play'),b,s.u);});
   const ti=f.querySelector('.tira'),cu=f.querySelector('.cuenta');if(cu)ti.onscroll=()=>{const n=Math.round(ti.scrollLeft/ti.clientWidth);cu.textContent=(n+1)+' / '+F.length;f.querySelector('.cre').innerHTML=cre(F[n]);ti.parentNode.classList.toggle('otra',n>0);};
@@ -438,6 +438,7 @@ window.biRender=function(){if(PARA||S.v==='temporada'||S.v==='jardin')return PAR
 window.biFicha=function(o){if(!o){try{vF(null);}catch(e){}return;}lista();const x=(o.k&&P[o.k])||o;try{BIQ='';}catch(e){}ficha(x);};
 // apuntar o mirar algo de «Mi cuaderno» desde Identificar
 window.bnVisto=(k,cambia)=>{const o={k};return cambia?marcaV(o):!!visto()[idv(o)];};
+window.bnDetalle=s=>{const o=lista().find(x=>N(x.s)===N(s));return o?detalle(o).then(d=>[o,d||{}]):Promise.resolve(null);};   // foto y autor, para Plantas medicinales
 window.bnFicha=s=>{const o=lista().find(x=>N(x.s)===N(s));if(o)ficha(o);return !!o;};
 const _st=window.showTab;window.showTab=function(t){if(t==='biodiversidad')FF.mira();const f=$('ffFicha');if(f){calla();f.remove();document.documentElement.style.overflow='';}else calla();
   if(t==='biodiversidad'&&!(typeof BIQ!=='undefined'&&BIQ)&&S.v!=='portada'){Object.assign(S,{v:'portada',q:'',g:'',z:'',sub:'',ord:'vistas'});PARA=1;try{const b=document.querySelector('#biTp button.on');if(b&&/^(Flores|__temp)$/.test(b.dataset.v))tipo('');}finally{PARA=0;}}
