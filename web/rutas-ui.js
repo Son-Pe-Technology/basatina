@@ -269,7 +269,7 @@ function ruFicha(r) {
    <div class="ruAcc" id="ruAcc">
     <div class="ruAcc2"><button class="btn" id="ruGpx">${ruI('download-simple', 17)} ${ruT('GPX')}</button><button class="btn" id="ruIr">${ruI('car', 17)} ${ruT('Cómo llegar')}</button></div>
     <div class="ruAcc3"><button id="ruSh">${ruI('share-network', 15)} ${ruT('Compartir')}</button>${r.osm ? `<button id="ruOsm">${ruI('map-trifold', 15)} OpenStreetMap</button>` : ''}${r.web && !ruFed(r) ? `<button id="ruWeb">${ruI('arrow-square-out', 15)} ${ruT('Web oficial')}</button>` : ''}</div></div>
-   ${ruFed(r) ? `<div class="card ruFed"><h3 class="ruSec">${ruI('signpost')} ${ruT('Sendero señalizado')}</h3>
+   ${ruFed(r) ? `<div class="card ruFed"><h3 class="ruSec">${ruI('path')} ${ruT('Sendero señalizado')}</h3>
     <div class="note">${ruT('Está en el buscador de senderos de la Federación Navarra de Deportes de Montaña y Escalada. Antes de salir, mira allí si hay avisos o cambios.')}</div>
     <button class="btn" id="ruWeb">${ruI('arrow-square-out', 17)} ${ruT('Ver en la web de la federación')}</button></div>` : ''}
    <div class="card" style="padding:12px 10px 10px"><h3 class="ruSec">${ruI('mountains')} ${ruT('Perfil')}</h3>${ruPerfil(r)}
