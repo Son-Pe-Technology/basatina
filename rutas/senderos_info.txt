@@ -1,6 +1,6 @@
-SENDEROS OFICIALES DE IDENA (2026-12-28): 51 de 51 capas
+SENDEROS OFICIALES DE IDENA (2026-12-30): 51 de 52 capas
 Con los datos de la vez anterior (0): 
-Sin datos (0): 
+Sin datos (1): SLNA294 (HTTP Error 404: Not Found)
 
 ## GR 11 · Senda Pirenaica (GR11): 12 elementos
   - 996 puntos en 1 líneas · {"FEATURE": 7400039, "IDRUTA": "GR 11", "NOMBRE": "Senda Pirenaica", "TRAMO": "GR 11. Etapa 3. Elizondo - Urkiaga", "LUGARINI": "Elizondo", "LUGARFIN": "Urkiaga", "ALTITUDINI": 200, "ALTITUDFIN": 918, "ALTITUDMAX": 1174, "ALTITUDMIN": 198, "DESNIPOSI": 1371, "DESNINEGA": 614, "URL": "http://senderos.nafarmendi.org/detalle.aspx?i=38", "URLPDF": "http://senderos.nafarmendi.org/docs/otros/doc_16.pdf", "DESCARGA": "https://senderos.nafarmendi.org/docs/gpx/38.gpx", "GEOM_LONG": 18159.79, "BEGINLIFE": "23/10/2024"}
