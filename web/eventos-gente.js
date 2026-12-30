@@ -85,5 +85,8 @@ function pinta(caja,lista,hecho){if(!caja)return;
     if((o.ff||o.f)<hoyYmd())return m('❌ Ese día ya ha pasado.');
     q('ok').disabled=true;m('💾 Publicando…');
     try{await publicar(r.id,o);toast('✅ Publicado en la Agenda');hecho();}catch(x){m('❌ '+x.message);q('ok').disabled=false;}};};});}
-window.EVG={pendientes,pinta};
+// para otros formularios (San Silvestres): manda el evento por los dos caminos; vale con que llegue uno
+async function manda(e){const [a,c]=await Promise.allSettled([enviar(e),correo(e)]);if(a.status==='rejected')console.log('eventos_gente',a.reason);
+ return a.status==='fulfilled'||(c.status==='fulfilled'&&!!c.value);}
+window.EVG={pendientes,pinta,manda,enlace,enlaceOk};
 })();

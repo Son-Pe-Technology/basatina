@@ -3,6 +3,8 @@
    - Datos: hoja de Pedro, Agenda de la app, ayuntamientos y lasterketak.eus.
    - Sale el 30 y el 31 de diciembre y se quita sola a medianoche. El 31, las que ya han salido pasan al final.
    - Para otro año: cambiar DIAS, FECHA y la lista R. Para probarla otro día: localStorage.bnaSilvestre='1'.
+   - «¿Falta la tuya? Añádela»: usa el camino de eventos-gente.js (panel de administración y correo). Al publicarla en la
+     Agenda, sale sola en esta lista (eventos «evg…» del día con «San Silvestre» en el título).
    R = [pueblo, hora infantil, hora adultos, distancia, salida, notas]  («» = no se sabe; no se inventa)
    ===================================================================== */
 (function(){
@@ -71,9 +73,9 @@ const toca=()=>{try{if(localStorage.getItem('bnaSilvestre')==='1')return true;}c
 if(!toca())return;
 const S=document.getElementById('t-mtiempo');if(!S)return;
 
-const TX={eu:{'San Silvestres de Navarra':'Nafarroako San Silbestreak','31 de diciembre':'abenduaren 31','carreras':'lasterketa','Ver las {n} carreras':'Ikusi {n} lasterketak','Recoger la lista':'Itxi zerrenda','Busca tu pueblo':'Bilatu zure herria','Todas':'Guztiak','Mañana':'Goizez','Tarde':'Arratsaldez','Con infantil':'Haurrentzat','Infantil':'Haurrak','Adultos':'Helduak','Salida':'Irteera','Cómo llegar':'Nola iritsi','Ya ha salido':'Hasita','No hay ninguna con ese nombre.':'Ez dago izen horretako lasterketarik.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Orduak alda daitezke: begiratu Udalaren edo antolatzaileen webgunea joan aurretik.','¿Falta la de tu pueblo? Escríbenos a comunicacion@basatina.es.':'Zure herrikoa falta da? Idatzi comunicacion@basatina.es helbidera.'},
-en:{'San Silvestres de Navarra':'San Silvestre runs in Navarre','31 de diciembre':'31 December','carreras':'runs','Ver las {n} carreras':'See all {n} runs','Recoger la lista':'Close the list','Busca tu pueblo':'Find your town','Todas':'All','Mañana':'Morning','Tarde':'Afternoon','Con infantil':'With children’s run','Infantil':'Children','Adultos':'Adults','Salida':'Start','Cómo llegar':'Directions','Ya ha salido':'Already started','No hay ninguna con ese nombre.':'No run with that name.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Times may change: check the town council or organiser’s website before you go.','¿Falta la de tu pueblo? Escríbenos a comunicacion@basatina.es.':'Is your town missing? Write to comunicacion@basatina.es.'},
-fr:{'San Silvestres de Navarra':'Les Saint-Sylvestre de Navarre','31 de diciembre':'31 décembre','carreras':'courses','Ver las {n} carreras':'Voir les {n} courses','Recoger la lista':'Fermer la liste','Busca tu pueblo':'Cherchez votre village','Todas':'Toutes','Mañana':'Matin','Tarde':'Après-midi','Con infantil':'Avec course enfants','Infantil':'Enfants','Adultos':'Adultes','Salida':'Départ','Cómo llegar':'Itinéraire','Ya ha salido':'Déjà partie','No hay ninguna con ese nombre.':'Aucune course à ce nom.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Les horaires peuvent changer : consultez le site de la mairie ou de l’organisation avant d’y aller.','¿Falta la de tu pueblo? Escríbenos a comunicacion@basatina.es.':'Il manque votre village ? Écrivez à comunicacion@basatina.es.'}};
+const TX={eu:{'San Silvestres de Navarra':'Nafarroako San Silbestreak','31 de diciembre':'abenduaren 31','carreras':'lasterketa','Ver las {n} carreras':'Ikusi {n} lasterketak','Recoger la lista':'Itxi zerrenda','Busca tu pueblo':'Bilatu zure herria','Todas':'Guztiak','Mañana':'Goizez','Tarde':'Arratsaldez','Con infantil':'Haurrentzat','Infantil':'Haurrak','Adultos':'Helduak','Salida':'Irteera','Cómo llegar':'Nola iritsi','Ya ha salido':'Hasita','No hay ninguna con ese nombre.':'Ez dago izen horretako lasterketarik.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Orduak alda daitezke: begiratu Udalaren edo antolatzaileen webgunea joan aurretik.','¿Falta la tuya? Añádela':'Zurea falta da? Gehitu','Añade tu San Silvestre':'Gehitu zure San Silbestrea','Pueblo':'Herria','Sitio de salida':'Irteera lekua','Hora':'Ordua','Enlace o cartel (si lo hay)':'Esteka edo kartela (badago)','Algo más: distancia, precio, inscripción, hora infantil…':'Besterik: distantzia, prezioa, izen-ematea, haurren ordua…','Tengo 14 años o más y no he puesto datos personales.':'14 urte edo gehiago ditut eta ez dut datu pertsonalik jarri.','La revisamos y, si está bien, la añadimos a la lista.':'Berrikusi eta, ondo badago, zerrendan jarriko dugu.','Enviar':'Bidali','Cancelar':'Utzi','Enviando…':'Bidaltzen…','Falta: {n}':'Falta da: {n}','El enlace no parece correcto. Revísalo o déjalo vacío.':'Esteka ez dirudi zuzena. Berrikusi edo utzi hutsik.','Marca la casilla para poder enviarla.':'Markatu laukitxoa bidali ahal izateko.','Espera un minuto antes de mandar otra.':'Itxaron minutu bat beste bat bidali aurretik.','¡Gracias! La revisamos y la añadimos.':'Eskerrik asko! Berrikusi eta gehituko dugu.','No se ha podido enviar. Revisa la conexión e inténtalo de nuevo.':'Ezin izan da bidali. Begiratu konexioa eta saiatu berriro.'},
+en:{'San Silvestres de Navarra':'San Silvestre runs in Navarre','31 de diciembre':'31 December','carreras':'runs','Ver las {n} carreras':'See all {n} runs','Recoger la lista':'Close the list','Busca tu pueblo':'Find your town','Todas':'All','Mañana':'Morning','Tarde':'Afternoon','Con infantil':'With children’s run','Infantil':'Children','Adultos':'Adults','Salida':'Start','Cómo llegar':'Directions','Ya ha salido':'Already started','No hay ninguna con ese nombre.':'No run with that name.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Times may change: check the town council or organiser’s website before you go.','¿Falta la tuya? Añádela':'Is yours missing? Add it','Añade tu San Silvestre':'Add your San Silvestre','Pueblo':'Town','Sitio de salida':'Start point','Hora':'Time','Enlace o cartel (si lo hay)':'Link or poster (if any)','Algo más: distancia, precio, inscripción, hora infantil…':'Anything else: distance, price, registration, children’s time…','Tengo 14 años o más y no he puesto datos personales.':'I am 14 or older and have not included personal data.','La revisamos y, si está bien, la añadimos a la lista.':'We check it and, if it is right, we add it to the list.','Enviar':'Send','Cancelar':'Cancel','Enviando…':'Sending…','Falta: {n}':'Missing: {n}','El enlace no parece correcto. Revísalo o déjalo vacío.':'The link does not look right. Check it or leave it empty.','Marca la casilla para poder enviarla.':'Tick the box to send it.','Espera un minuto antes de mandar otra.':'Wait a minute before sending another.','¡Gracias! La revisamos y la añadimos.':'Thank you! We will check it and add it.','No se ha podido enviar. Revisa la conexión e inténtalo de nuevo.':'It could not be sent. Check your connection and try again.'},
+fr:{'San Silvestres de Navarra':'Les Saint-Sylvestre de Navarre','31 de diciembre':'31 décembre','carreras':'courses','Ver las {n} carreras':'Voir les {n} courses','Recoger la lista':'Fermer la liste','Busca tu pueblo':'Cherchez votre village','Todas':'Toutes','Mañana':'Matin','Tarde':'Après-midi','Con infantil':'Avec course enfants','Infantil':'Enfants','Adultos':'Adultes','Salida':'Départ','Cómo llegar':'Itinéraire','Ya ha salido':'Déjà partie','No hay ninguna con ese nombre.':'Aucune course à ce nom.','Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.':'Les horaires peuvent changer : consultez le site de la mairie ou de l’organisation avant d’y aller.','¿Falta la tuya? Añádela':'Il manque la vôtre ? Ajoutez-la','Añade tu San Silvestre':'Ajoutez votre Saint-Sylvestre','Pueblo':'Village','Sitio de salida':'Lieu de départ','Hora':'Heure','Enlace o cartel (si lo hay)':'Lien ou affiche (s’il y en a)','Algo más: distancia, precio, inscripción, hora infantil…':'Autre chose : distance, prix, inscription, heure des enfants…','Tengo 14 años o más y no he puesto datos personales.':'J’ai 14 ans ou plus et je n’ai pas mis de données personnelles.','La revisamos y, si está bien, la añadimos a la lista.':'Nous la vérifions et, si tout est bon, nous l’ajoutons à la liste.','Enviar':'Envoyer','Cancelar':'Annuler','Enviando…':'Envoi…','Falta: {n}':'Il manque : {n}','El enlace no parece correcto. Revísalo o déjalo vacío.':'Le lien ne semble pas correct. Vérifiez-le ou laissez-le vide.','Marca la casilla para poder enviarla.':'Cochez la case pour pouvoir l’envoyer.','Espera un minuto antes de mandar otra.':'Attendez une minute avant d’en envoyer une autre.','¡Gracias! La revisamos y la añadimos.':'Merci ! Nous la vérifions et l’ajoutons.','No se ha podido enviar. Revisa la conexión e inténtalo de nuevo.':'L’envoi a échoué. Vérifiez la connexion et réessayez.'}};
 const T=(s,n)=>((TX[window.LANG]||{})[s]||s).replace('{n}',n);
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),N=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 
@@ -95,6 +97,12 @@ const st=document.createElement('style');st.textContent=`
 .ssF button.on{background:#173a5e;border-color:#173a5e;color:#fff}
 .ssQ{width:100%;box-sizing:border-box;margin:12px 0 0;padding:12px 14px;border-radius:12px;border:1px solid #b9c4cc;background:#fff;color:#22302a;font-size:16px}
 .ssV{display:block;width:100%;min-height:50px;margin:14px 0 0;border:0;border-radius:14px;background:#173a5e;color:#fff;font:800 16px/1.2 Montserrat,system-ui,sans-serif}
+.ssA{display:block;width:100%;min-height:48px;margin:10px 0 0;border:2px solid #173a5e;border-radius:14px;background:#fff;color:#173a5e;font:800 15px/1.2 Montserrat,system-ui,sans-serif}
+.ssG h3{margin:18px 0 4px;font:900 18px/1.2 Montserrat,system-ui,sans-serif;color:#173a5e}
+.ssG label{display:block;margin-top:12px;font-weight:700;font-size:14px;color:#22302a}
+.ssG input:not([type=checkbox]),.ssG textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:12px;border-radius:12px;border:1px solid #8b99a3;background:#fff;color:#22302a;font:400 16px system-ui,sans-serif}
+.ssG .ck{display:flex;gap:10px;align-items:flex-start;font-weight:500;line-height:1.4}.ssG .ck input{flex:0 0 22px;width:22px;height:22px;margin:0}
+.ssM{font-weight:800;font-size:15px;color:#14598f;margin:12px 0 0}.ssM:empty{display:none}
 .ssN{font-size:13px;line-height:1.45;color:#55625c;margin:12px 0 0}`;
 document.head.appendChild(st);
 
@@ -109,19 +117,48 @@ const fila=(r,det)=>{const hs=[r.i&&T('Infantil')+' '+r.i,r.a&&(r.i?T('Adultos')
   return `<div class="ssR${ya(r)?' ya':''}"><div class="t">${r.h}</div><div class="d"><b>${E(r.p)}</b>${ya(r)?`<span>${T('Ya ha salido')}</span>`:''}${lin?`<span>${E(lin)}</span>`:''}${r.s?`<span>${T('Salida')}: ${E(r.s)}</span>`:''}${det&&r.n?`<span>${E(r.n)}</span>`:''}${det?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.s?r.s.split(' (')[0]+', ':'')+r.p.split(/ \/|,| –| \(/)[0]+', Navarra')}" target="_blank" rel="noopener">${T('Cómo llegar')}</a>`:''}</div></div>`;};
 const lista=()=>{const L=orden().filter(r=>(!q||N(r.p).includes(N(q)))&&(f==='Todas'||(f==='Con infantil'?r.i:f==='Mañana'?[r.i,r.a].some(h=>h&&h<'15:00'):[r.i,r.a].some(h=>h>='15:00'))));
   el.querySelector('.ssL').innerHTML=L.map(r=>fila(r,true)).join('')||`<p class="ssN">${T('No hay ninguna con ese nombre.')}</p>`;};
+// formulario para mandar la que falta
+function anade(){const G=el.querySelector('.ssG'),A=el.querySelector('.ssA');A.style.display='none';
+  const c=(id,t,x,ob)=>`<label>${T(t)}${ob?' *':''}<input id="${id}" ${x}></label>`;
+  G.innerHTML=`<h3>${T('Añade tu San Silvestre')}</h3>${c('ssP','Pueblo','type="text" maxlength="60" autocomplete="off"',1)}${c('ssS','Sitio de salida','type="text" maxlength="100" autocomplete="off"',1)}${c('ssO','Hora','type="time"',1)}${c('ssU','Enlace o cartel (si lo hay)','type="text" inputmode="url" maxlength="300" placeholder="https://"')}
+   <label>${T('Algo más: distancia, precio, inscripción, hora infantil…')}<textarea id="ssD" rows="3" maxlength="400"></textarea></label><input id="ssW" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
+   <label class="ck"><input id="ssK" type="checkbox"><span>${T('Tengo 14 años o más y no he puesto datos personales.')}</span></label>
+   <p class="ssN">${T('La revisamos y, si está bien, la añadimos a la lista.')}</p><p class="ssM" role="status" aria-live="polite"></p>
+   <button class="ssV" type="button" id="ssE">${T('Enviar')}</button><button class="ssA" type="button" id="ssX">${T('Cancelar')}</button>`;
+  const v=i=>G.querySelector('#'+i).value.trim(),m=t=>{G.querySelector('.ssM').textContent=t;};
+  G.querySelector('#ssX').onclick=()=>{G.innerHTML='';A.style.display='';};
+  G.querySelector('#ssE').onclick=async()=>{if(G.querySelector('#ssW').value||!window.EVG)return;
+    const e={t:('San Silvestre de '+v('ssP')).slice(0,120),p:v('ssP'),l:v('ssS'),f:FECHA,h:v('ssO'),u:EVG.enlace(v('ssU')).slice(0,300),d:v('ssD')};
+    const falta=e.p.length<2?['ssP','Pueblo']:e.l.length<2?['ssS','Sitio de salida']:!e.h?['ssO','Hora']:null;
+    if(falta){m(T('Falta: {n}',T(falta[1]).toLowerCase()));G.querySelector('#'+falta[0]).focus();return;}
+    if(!EVG.enlaceOk(e.u))return m(T('El enlace no parece correcto. Revísalo o déjalo vacío.'));
+    if(!G.querySelector('#ssK').checked)return m(T('Marca la casilla para poder enviarla.'));
+    let ult=0;try{ult=+localStorage.getItem('ssUlt')||0;}catch(x){}
+    if(Date.now()-ult<60000)return m(T('Espera un minuto antes de mandar otra.'));
+    const b=G.querySelector('#ssE');b.disabled=true;m(T('Enviando…'));let ok=false;try{ok=await EVG.manda(e);}catch(x){}
+    if(!ok){b.disabled=false;return m(T('No se ha podido enviar. Revisa la conexión e inténtalo de nuevo.'));}
+    try{localStorage.setItem('ssUlt',Date.now());}catch(x){}
+    G.innerHTML=`<p class="ssM">${T('¡Gracias! La revisamos y la añadimos.')}</p>`;A.style.display='';};
+  G.querySelector('h3').scrollIntoView({block:'center'});}
+// las que habéis publicado en la Agenda desde el panel
+async function deGente(){let A=null;try{A=await jsLoad('agenda/cultura.json',{eventos:[]});}catch(e){}
+  const L=((A&&A.eventos)||[]).filter(e=>/^evg/.test(e.id)&&e.f===FECHA&&e.h&&/san sil[bv]estre/i.test(e.t)&&!R.some(r=>r.id===e.id));
+  L.forEach(e=>R.push({id:e.id,p:e.pueblo||e.t,i:'',a:e.h,k:'',s:e.lugar||'',n:e.desc||'',h:e.h}));
+  if(L.length&&!el.querySelector('.ssG h3')){if(ab)lista();else pinta();}}
 function pinta(){
   el.innerHTML=`<div class="ssH"><small>${T('31 de diciembre')} · ${R.length} ${T('carreras')}</small><b>${T('San Silvestres de Navarra')}</b></div><div class="ssB">
    ${ab?`<input class="ssQ" type="search" placeholder="${T('Busca tu pueblo')}" aria-label="${T('Busca tu pueblo')}" value="${E(q)}"><div class="ssF">${['Todas','Mañana','Tarde','Con infantil'].map(x=>`<button type="button" data-f="${x}" class="${x===f?'on':''}">${T(x)}</button>`).join('')}</div><div class="ssL"></div>
-     <p class="ssN">${T('Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.')}</p><p class="ssN">${T('¿Falta la de tu pueblo? Escríbenos a comunicacion@basatina.es.')}</p>`:orden().slice(0,3).map(r=>fila(r)).join('')}
-   <button class="ssV" type="button">${ab?T('Recoger la lista'):T('Ver las {n} carreras',R.length)}</button></div>`;
+     <p class="ssN">${T('Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.')}</p>`:orden().slice(0,3).map(r=>fila(r)).join('')}
+   <button class="ssV" type="button">${ab?T('Recoger la lista'):T('Ver las {n} carreras',R.length)}</button><button class="ssA" type="button">${T('¿Falta la tuya? Añádela')}</button><div class="ssG"></div></div>`;
+  el.querySelector('.ssA').onclick=anade;
   if(ab){lista();const i=el.querySelector('.ssQ');i.oninput=()=>{q=i.value.trim();lista();};
     el.querySelectorAll('.ssF button').forEach(b=>b.onclick=()=>{f=b.dataset.f;el.querySelectorAll('.ssF button').forEach(x=>x.classList.toggle('on',x===b));lista();});}
   el.querySelector('.ssV').onclick=()=>{ab=!ab;q='';f='Todas';pinta();if(!ab)el.scrollIntoView({block:'center'});};}
-pinta();
+pinta();setTimeout(deGente,2500);setInterval(deGente,600000);
 let lg=window.LANG,min=hoy()[1].slice(0,4);
 // otras tarjetas se ponen arriba después: esta sube, pero deja delante cumpleaños y comunicados del equipo
 let n=0;const sube=setInterval(()=>{if(!el.isConnected||++n>8){clearInterval(sube);return;}
   const L=S.querySelectorAll(':scope>.znC,:scope>.cmC'),u=L[L.length-1];if((u?u.nextElementSibling:S.firstElementChild)!==el){if(u)u.after(el);else S.prepend(el);}},700);
 const vig=setInterval(()=>{if(!toca()){el.remove();clearInterval(vig);return;}
-  const m=hoy()[1].slice(0,4);if(window.LANG!==lg||(m!==min&&!ab)){lg=window.LANG;min=m;pinta();}},5000);
+  const m=hoy()[1].slice(0,4);if(window.LANG!==lg||(m!==min&&!ab&&!el.querySelector('.ssG h3'))){lg=window.LANG;min=m;pinta();}},5000);
 })();
