@@ -202,7 +202,7 @@ const NV_P=[['Piedra de San Martín (Larra-Belagua)',42.9737,-0.7608,1760],['Bel
   ['Ori / Orhi',42.988,-1.007,1900],['Ochagavía / Otsagabia',42.906,-1.088,765],['Roncesvalles / Orreaga',43.0093,-1.3195,952],
   ['Puerto de Velate',43.048,-1.640,847],['Aralar (San Miguel)',42.947,-1.969,1235],['Urbasa',42.85,-2.17,930]];
 const ALUD=[[1,'Débil','#43a047'],[2,'Limitado','#fbc02d'],[3,'Notable','#fb8c00'],[4,'Fuerte','#e53935'],[5,'Muy fuerte','#6d1b1b']];
-svSec('nieve',`<div class="card"><b>🏔️ Nieve y aludes</b><div class="note">Nieve en el suelo, nevadas de los próximos días y el boletín oficial de peligro de aludes del Pirineo navarro.</div></div>
+svSec('nieve',`<div class="card"><b>🏔️ Nieve y aludes</b><div class="note">Nieve en el suelo, nevadas de los próximos días y el boletín oficial de peligro de aludes del Pirineo navarro.</div></div><div id="nvMapaC"></div><div id="nvCota"></div>
  <div class="card"><b>❄️ Nieve ahora y próximos días</b><div id="nvAhora" style="margin-top:6px"></div><div id="nvL" style="margin-top:6px"><div class="note">Cargando…</div></div>
   <div class="note" style="margin-top:6px">La nieve del suelo es un cálculo, no una medida. Mira siempre el estado real antes de salir.</div></div>
  <div class="card nvPl"><button class="nvPlH" aria-expanded="false"><b>⚠️ Peligro de aludes · AEMET</b><span class="nvFl">▸</span></button><div class="nvPlB">
@@ -210,7 +210,7 @@ svSec('nieve',`<div class="card"><b>🏔️ Nieve y aludes</b><div class="note">
   <div class="note" style="margin-top:8px">Escala europea: ${ALUD.map(a=>`<span class="tmLvl" style="background:${a[2]};font-size:12px;padding:1px 7px;margin:2px 2px 0 0">${a[0]} ${a[1]}</span>`).join('')}</div>
   <div class="row" style="margin-top:8px"><button class="btn" id="nvAem">🌐 Predicción de montaña en AEMET</button></div></div></div>
  <div class="card nvPl" id="nvM" style="display:none"><button class="nvPlH" aria-expanded="false"><b>🥾 Predicción de montaña · Pirineo navarro</b><span class="nvFl">▸</span></button><div class="nvPlB"><div id="nvMt"></div></div></div>
- <div class="card" style="border-color:#ffb020"><div class="note">⚠️ <b>ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES.</b> En invierno lleva crampones, piolet, ARVA, pala y sonda si vas a terreno de aludes, y di a alguien adónde vas. Emergencias: <a href="tel:112">112</a>.</div></div>`);
+ <div class="card" style="border-color:#ffb020"><div class="note">⚠️ <b>ANTE EL RIESGO, HAZ CASO SIEMPRE A LOS AVISOS OFICIALES.</b> En invierno lleva crampones, piolet, ARVA, pala y sonda si vas a terreno de aludes, y di a alguien adónde vas. Emergencias: <a href="tel:112">112</a>.</div></div><div id="nvExtra"></div>`);
 nuevo('nieve','El tiempo','🏔️ Nieve y aludes','topo','i-nieve','b');
 // 21 nov. 2026: aludes y predicción de montaña se despliegan al tocar la cabecera (flechita ▸/▾)
 (function(){const st=document.createElement('style');st.textContent=`.nvPlH{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;background:none;border:0;padding:2px 0;margin:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -219,11 +219,11 @@ nuevo('nieve','El tiempo','🏔️ Nieve y aludes','topo','i-nieve','b');
  .nvDia b{display:block;font-size:12.5px}.nvDia.si{background:rgba(66,165,245,.28)}`;document.head.appendChild(st);
   document.querySelectorAll('#t-nieve .nvPlH').forEach(h=>h.onclick=()=>{const c=h.closest('.nvPl'),a=c.classList.toggle('abierto');h.setAttribute('aria-expanded',a?'true':'false');});})();
 $('nvAem').onclick=()=>abre('https://www.aemet.es/es/eltiempo/prediccion/montana');
-let NVD=null;
+let NVD=null,NVA=null;window.nvDatos=()=>({P:NV_P,D:NVD,A:NVA});   // lo usa nieve-plus.js
 async function nvRender(){
   if(!NVD||Date.now()-NVD.t>30*60e3){$('nvL').innerHTML='<div class="note">Cargando…</div>';
     try{const q=k=>NV_P.map(p=>p[k]).join(',');
-      const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q(1)}&longitude=${q(2)}&elevation=${q(3)}&current=temperature_2m,snow_depth,snowfall,weather_code&hourly=freezing_level_height&daily=snowfall_sum,temperature_2m_min,temperature_2m_max&timezone=Europe%2FMadrid&forecast_days=7`);
+      const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q(1)}&longitude=${q(2)}&elevation=${q(3)}&current=temperature_2m,snow_depth,snowfall,weather_code&hourly=freezing_level_height,precipitation&daily=snowfall_sum,temperature_2m_min,temperature_2m_max&timezone=Europe%2FMadrid&forecast_days=7`);
       const j=await r.json();NVD={t:Date.now(),d:Array.isArray(j)?j:[j]};}catch(e){NVD=null;}}
   if(NVD){const ya=[],pr=[];NV_P.forEach((p,i)=>{const d=NVD.d[i]||{},c=d.current||{},sn=((d.daily||{}).snowfall_sum||[]).slice(0,7);
       if(c.snowfall>0||[71,73,75,77,85,86].includes(c.weather_code))ya.push(p[0].split(' (')[0]);
@@ -243,6 +243,7 @@ async function nvRender(){
       ${nah?'<div class="note" style="color:#1e88e5;font-weight:700">❄️ Está nevando ahora</div>':''}
       ${tot>=0.5?`<div class="nvDias">${dias}</div>`:'<div class="note">🌨️ Sin nevadas previstas en 7 días</div>'}</div>
       <div class="big">${sd==null?'—':sd<0.01?'<span style="font-size:14px;font-weight:600">sin nieve</span>':fmtN(sd*100,0)+' cm'}</div></div>`;}).join('');
+  if(window.nvPlus)nvPlus();
   let A=null;try{A=await jsLoad('nieve/aludes.json',{},true);}catch(e){}
   const t=(A&&A.aludes)||'';
   const fuera=t&&/finalizada la campana|fin de la campana/.test(nrm(t));
@@ -255,6 +256,7 @@ async function nvRender(){
     $('nvA').innerHTML=(a?`<div style="margin-bottom:6px">${new Set(L).size>1?'Hasta':'Nivel'}: <span class="tmLvl" style="background:${a[2]}${n===2?';color:#1d1d1d':''}">${a[0]} · ${a[1]}</span><div style="margin-top:6px;line-height:1.45"><b>${E(fr.length<400?fr:'')}</b></div></div>`:'')+
       `<div class="tmBol">${E(t)}</div><div class="note" style="margin-top:4px">Boletín oficial de AEMET · recogido ${A.t?hace(A.t):''}. Lee el boletín completo: el nivel puede cambiar según la orientación y la altura.</div>`;}
   else $('nvA').innerHTML='<div class="note">AEMET publica el boletín de peligro de aludes del Pirineo navarro solo en temporada de nieve (más o menos de diciembre a abril). Ahora mismo no hay boletín en vigor.</div>';
+  NVA=A;if(window.nvPlus)nvPlus();
   const M=(A&&A.montana)||[];$('nvM').style.display=M.length?'':'none';
   $('nvMt').innerHTML=M.map(x=>`<div style="margin-top:8px"><b style="font-size:14px">${x.dia?'Mañana':'Hoy'}</b><div class="tmBol">${E(x.txt.replace(/(Viento en atm[oó]sfera libre a 3000 metros\n[^\n]*)[\s\S]*$/i,'$1'))}</div></div>`).join('');}
 hook('nieve',nvRender);
