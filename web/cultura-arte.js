@@ -45,7 +45,7 @@ const sec=svSec('arte',`<div class="card arCab"><b style="font-size:18px">Cultur
  <div class="arMapa" id="arMapW"><div class="note" style="padding:14px">Cargando el mapa…</div></div>
  <div class="card arFicha" id="arFicha" style="display:none"></div>
  <div class="card" id="arList"><div class="note">Cargando…</div></div>
- <div class="card"><div class="note" id="arPie">Datos: Gobierno de Navarra (Turismo y datos abiertos) e IDENA (CC BY 4.0), y Wikidata (CC0). Fotos de las fichas: Wikimedia Commons. Foto aérea: © IGN (PNOA). Se actualiza cada semana.</div></div>`);
+ <div class="card"><div class="note" id="arPie">Se actualiza cada semana. ${fuTxt('Datos: Gobierno de Navarra (Turismo y datos abiertos) e IDENA (CC BY 4.0), y Wikidata (CC0). Fotos de las fichas: Wikimedia Commons. Foto aérea: © IGN (PNOA)')}</div></div>`);
 try{Object.assign(TITLES,{arte:'🏛️ Cultura y arte'});if(typeof PVS_ESC!=='undefined')PVS_ESC.arte='pueblo';}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-arte .arFil{position:relative}

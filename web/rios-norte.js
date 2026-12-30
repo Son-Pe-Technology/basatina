@@ -70,7 +70,7 @@ function fila(e){const [et,col,gris]=estado(e),afl=e.tipo==='afl';
 function pinta(){if(!D)return;const E=D.est||[];
   $('bidList').innerHTML=(D.t&&Date.now()-D.t>3*3600e3?`<div class="note"><b>⚠️ La web del Gobierno de Navarra no nos da estos datos desde el ${hora(D.t)}.</b> Volverán solos en cuanto responda.</div>`:'')+E.filter(e=>e.tipo!=='otro').map(fila).join('');
   $('bidOtros').innerHTML=E.filter(e=>e.tipo==='otro').map(fila).join('')||'<div class="note">—</div>';
-  $('bidFuente').innerHTML=`Datos: Gobierno de Navarra («El agua en Navarra» y Datos abiertos, CC BY 4.0), provisionales y sujetos a revisión · leídos ${D.t?hora(D.t):''}. Previsión: GloFAS (Copernicus) vía Open‑Meteo. <b>⚠️ Ante el riesgo, haz caso siempre a los avisos oficiales.</b>`;
+  $('bidFuente').innerHTML=`Datos provisionales y sujetos a revisión ${fuTxt('Caudal y nivel: Gobierno de Navarra («El agua en Navarra» y Datos abiertos, CC BY 4.0). Previsión: GloFAS (Copernicus) vía Open-Meteo')} · leídos ${D.t?hora(D.t):''}. <b>⚠️ Ante el riesgo, haz caso siempre a los avisos oficiales.</b>`;
   mapa();}
 vista.addEventListener('click',ev=>{const r=ev.target.closest('.st[data-b]');if(!r||!D)return;const e=D.est.find(x=>x.id===r.dataset.b);if(e){SEL=e.id;if(MAP)MAP.draw();grafica(e);}});
 

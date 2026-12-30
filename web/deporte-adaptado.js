@@ -73,7 +73,7 @@ async function adRender(){
     return `<div class="adC"><div class="d"><small>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><small>${dt.getFullYear()}</small></div>
     <div style="flex:1;min-width:0"><b>${E(x.texto)}</b><div class="s">${E(q)}</div><div class="s">${[x.fecha,x.lugar].filter(Boolean).map(E).join(' · ')}</div></div><div class="r adP${x.podio?' po':''}">${E(String(x.puesto).replace(/\s*selec\.?/,''))}</div></div>`;};
   let verF=12;const pintaF=()=>{$('adF').innerHTML=FR.length?FR.slice(0,verF).map(filaF).join('')+(FR.length>verF?`<div class="row" style="margin-top:6px"><button class="btn" id="adFm">Ver más resultados (${FR.length-verF}) ›</button></div>`:'')
-      +(urlOk(F.fuente)?`<div class="note" style="margin-top:6px">Fuente: registro «Mejores resultados» del Gobierno de Navarra y la Fundación Miguel Induráin. <a href="#" data-u="${E(F.fuente)}">Ver todos ›</a></div>`:''):'<div class="note">Pronto.</div>';
+      +(urlOk(F.fuente)?`<div class="note" style="margin-top:6px">${fuTxt('Registro «Mejores resultados» del Gobierno de Navarra y la Fundación Miguel Induráin')} <a href="#" data-u="${E(F.fuente)}">Ver todos ›</a></div>`:''):'<div class="note">Pronto.</div>';
     const b=$('adFm');if(b)b.onclick=()=>{verF+=20;pintaF();};
     $('adF').querySelectorAll('[data-u]').forEach(a=>a.onclick=e=>{e.preventDefault();abre(a.dataset.u);});};
   pintaF();

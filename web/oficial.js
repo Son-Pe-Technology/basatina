@@ -88,8 +88,9 @@
     picnic:'Gobierno de Navarra (IDENA): áreas recreativas y red ciclista',
     comarcas:'Gobierno de Navarra (IDENA, CC BY 4.0) y Wikidata (CC0)', pueblos:'Gobierno de Navarra (IDENA, CC BY 4.0) y Wikidata (CC0)'
   };
-  const datosTxt=t=>DATOS[t]?`<br>📚 Datos: ${DATOS[t]}.`:'';
+  const datosTxt=t=>DATOS[t]?`<br>📚 Fuentes ${fuTxt(DATOS[t])}`:'';   // 30 dic. 2026 (Pedro): solo los números; el texto sale al tocar
   window.BNA_DATOS=DATOS;
+  {const s=document.getElementById('fuSis');if(s)s.innerHTML=fuTxt('Terremotos: EMSC (Centro Sismológico Euromediterráneo), que reúne los de la Red Sísmica Nacional del IGN y redes vecinas · Fallas: base de datos QAFI del IGME-CSIC');}
   /* 30 nov. 2026 (Pedro): en positivo, sin «app no oficial»; sigue cumpliendo Google Play (decir que no somos un organismo público + enlazar las fuentes) */
   const AVISO='BasatiNA es un proyecto independiente de Son&amp;Pe Technology Systems. No representa ni está vinculada al Gobierno de Navarra, a la Confederación Hidrográfica del Ebro, a AEMET ni a ningún otro organismo público.';
   const AVISO2='Los datos públicos se toman de sus fuentes oficiales, que puedes consultar en los enlaces. Ante cualquier riesgo, haz caso siempre a los avisos oficiales.';
@@ -146,7 +147,7 @@
     if(!d){d=document.createElement('div');d.className='bnaPie';
       /* 26 nov. 2026 (Pedro): más discreto: dos líneas cortas (el aviso entero está en «Fuentes oficiales» y al abrir la app por primera vez) */
       const fu=k=>`<a href="#" data-url="${FUENTES[k][1]}" class="bnaSrcA">${FUENTES[k][0].split(' · ')[0]}</a>`;
-      d.innerHTML=`ℹ️ BasatiNA es un proyecto independiente, sin relación con ningún organismo público. <a href="#" onclick="showTab('fuentes');return false">Fuentes oficiales</a>: ${['aemet','saih','navarra'].map(fu).join(' · ')}${DATOS.mtiempo?`<br>Datos: ${DATOS.mtiempo}.`:''}`;}
+      d.innerHTML=`ℹ️ BasatiNA es un proyecto independiente, sin relación con ningún organismo público. <a href="#" onclick="showTab('fuentes');return false">Fuentes oficiales</a>: ${['aemet','saih','navarra'].map(fu).join(' · ')}${DATOS.mtiempo?`<br>Fuentes ${fuTxt(DATOS.mtiempo)}`:''}`;}
     s.appendChild(d);}
   const _st=showTab;showTab=function(t){_st(t);try{if(t==='mtiempo')pie();if(t==='about')tarjeta('t-about');franjaLuego(t);}catch(e){}};
   pie();setTimeout(pie,1500);setTimeout(pie,5000);tarjeta('t-about');

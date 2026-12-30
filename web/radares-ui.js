@@ -31,7 +31,7 @@ function dibuja(x,P){vDibuja(x,P);if(!ON)return;L().forEach(r=>{const [a,b]=P(r.
 function ficha(r){const el=$('inFicha');if(!el||!r)return;const t=radTxt(r);
   el.innerHTML=`<div style="border-left:4px solid #263238;padding-left:10px"><b style="font-size:16px">📸 ${E(t.tit)}</b><div class="note">${E(t.sub)}</div>
    ${r.n&&r.n!==t.tit?`<div style="margin:6px 0;line-height:1.45">${E(r.n)}</div>`:''}
-   <div class="note">Fuente: ${r.f==='DGT'?'DGT (datos abiertos)':'© OpenStreetMap (ODbL)'} · actualizado ${E((window.RADARES||{}).t||'')}</div></div>`;}
+   <div class="note">Actualizado ${E((window.RADARES||{}).t||'')} ${fuTxt(r.f==='DGT'?'DGT (datos abiertos)':'© OpenStreetMap (ODbL)')}</div></div>`;}
 if(typeof inDraw==='function'){const _d=inDraw;inDraw=function(x,P,b,M){_d.apply(this,arguments);try{dibuja(x,P);}catch(e){}};}
 if(typeof inTap==='function'){const _t=inTap;inTap=function(px,py,M){
   {const v=vToca(px,py,M);if(v){SEL=null;try{INSEL=null;}catch(e){}M.draw();vFicha(v);return;}}
@@ -53,7 +53,7 @@ function pinta(){const sec=$('t-incid');if(!sec)return;
   c.innerHTML=`<b>📸 Radares (${nF} fijos y de tramo · ${nM} tramos de radar móvil)</b><div class="note">Los que publica Tráfico. Los «tramos de radar móvil» (en naranja en el mapa) son los tramos donde la DGT vigila más a menudo con radar móvil: no dicen dónde está el radar cada día. Respeta siempre los límites.</div>`+
     // 9 dic. 2026 (Pedro): por carreteras (A-15, A-1…) o, los de dentro de un pueblo, por pueblo (Pamplona…); sin repetidos
     `<select class="town" id="radGr"><option value="">Elige carretera o pueblo…</option>${radGrupos(R).map(([g,L])=>`<option value="${E(g)}"${g===RADG?' selected':''}>${E(g)} (${L.length})</option>`).join('')}</select><div id="radLi"></div>`+
-    `<div class="note" style="margin-top:8px">Fuentes: DGT (datos abiertos, Punto de Acceso Nacional) y © OpenStreetMap (ODbL). Actualizado ${E((window.RADARES||{}).t||'')}.</div>`;
+    `<div class="note" style="margin-top:8px">Actualizado ${E((window.RADARES||{}).t||'')}. ${fuTxt('DGT (datos abiertos, Punto de Acceso Nacional) y © OpenStreetMap (ODbL)')}</div>`;
   const gs=$('radGr');gs.onchange=()=>{RADG=gs.value;radLista(R);};if(window.bnHmSel)try{window.bnHmSel(gs,'Carretera o pueblo');}catch(e){}radLista(R);}
 let RADG='';
 const radNat=a=>String(a).replace(/\d+/g,n=>n.padStart(4,'0'));
@@ -89,14 +89,14 @@ function vFicha(r){const el=$('inFicha');if(!el)return;
   el.innerHTML=`<div style="border-left:4px solid #1565c0;padding-left:10px"><b style="font-size:16px">${vIco(r)} ${E(r.car||'Carretera')} · ${E(vTxt(r))}</b>
    <div class="note">${E([vPk(r),(r.mun||[]).join(', '),r.dest?'hacia '+r.dest:''].filter(Boolean).join(' · '))}</div>
    ${r.desde?`<div class="note">Desde ${E(new Date(r.desde).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</div>`:''}
-   <div class="note">Fuente: DGT (datos abiertos, tiempo real). Antes de salir, consulta siempre el 011 o el 848 423 500.</div></div>`;}
+   <div class="note">Antes de salir, consulta siempre el 011 o el 848 423 500. ${fuTxt('DGT (datos abiertos, tiempo real)')}</div></div>`;}
 async function vPinta(){const sec=$('t-incid');if(!sec)return;await vCarga();
   let c=$('vialCard');if(!c){c=document.createElement('div');c.className='card';c.id='vialCard';const s0=$('inSum');(s0||sec.firstElementChild).after(c);}
   const L=(V&&V.L)||[];
   c.innerHTML=`<b>❄️ Nieve, hielo y mal tiempo en las carreteras</b>`+(L.length?`<div class="note">${L.length} tramo${L.length>1?'s':''} afectado${L.length>1?'s':''} ahora (en azul en el mapa).</div>`+
     L.map((r,i)=>`<div class="st" data-vi="${i}" style="cursor:pointer"><div><b>${vIco(r)} ${E(r.car||'Carretera')} · ${E(vTxt(r))}</b><div class="s">${E([vPk(r),(r.mun||[]).join(', ')].filter(Boolean).join(' · '))}</div></div><span>›</span></div>`).join(''):
     '<div class="note">✅ Ahora mismo no hay carreteras de Navarra afectadas por nieve, hielo o niebla según la DGT.</div>')+
-    `<div class="note" style="margin-top:6px">Fuente: DGT, datos abiertos en tiempo real${V&&V.t?' · '+E(new Date(V.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})):''}.</div>`;
+    `<div class="note" style="margin-top:6px">Datos en tiempo real ${fuTxt('DGT, datos abiertos en tiempo real')}${V&&V.t?' · '+E(new Date(V.t).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})):''}.</div>`;
   c.querySelectorAll('[data-vi]').forEach(d=>d.onclick=()=>{const r=L[+d.dataset.vi];VSEL=r;vFicha(r);
     try{const p=r.pts[0],q=r.pts[r.pts.length-1];INM&&INM.fit(Math.min(p[0],q[0])-.03,Math.max(p[0],q[0])+.03,Math.min(p[1],q[1])-.045,Math.max(p[1],q[1])+.045);}catch(e){}
     const m=$('inc');if(m)m.scrollIntoView({behavior:'smooth',block:'center'});});
