@@ -462,3 +462,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 **🎉 Inocentada (28 dic. 2026, Pedro).** `web/inocentes.js`: tarjeta en el Inicio con una ruta falsa («GR 28-12 · La Senda del Basajaun») que acaba en «¡Inocente, inocente!». Solo el 28 dic. 2026; se quita sola a medianoche. No sale en Escapadas ni en Noticias. Para otro año, cambiar `DIA` y los textos.
 
 **🥾 Comparte tu ruta (28 dic. 2026, Pedro). EN PRUEBAS: solo la ven Pedro y Sonia.** `web/comparte-ruta.js` (pantalla `comparteruta`; botón en Menú → Rutas y Escapadas y atajos en Escapadas, En bici y En moto). Tipos: a pie (sale en Escapadas), BTT, gravel y carretera (En bici) y moto (En moto); «Apta para niños» la saca además en Para los peques → Paseos. Las de moto se comprueban con Valhalla (`trace_attributes`): si van por pistas, no se pueden enviar. El móvil lee el GPX, quita horas y datos sueltos y recorta 200 m alrededor de la salida y la llegada antes de enviar. Firestore `rutas_gente` → ⭐ Panel de administración → «Rutas de la gente» → `rutas/gente.json`. Para abrirla a todos: publicar `firestore.rules` en Firebase, lanzar «Probar reglas» (pruebas 59 a 77), publicar la política de privacidad (rama `abrir-comparte-ruta`) y poner `ABIERTA=true`.
+
+## 📡 Radar y satélite (30 dic. 2026)
+- `web/radar-plus.js`: tarjeta «¿llega lluvia a tu pueblo?» encima del radar (`window.lluviaSitio()`, en `lluvia-llega.js`, datos del servidor de casa) y tarjeta de rayos (`window.satRayos`, en `satelite.js`). Sin datos no se dice nunca «no llueve» ni «no hay rayos».
+- Rayos: capa `mtg_fd:li_afa` de EUMETSAT, cada 5 minutos; se juntan 6 (media hora) sobre el infrarrojo. Son zonas, no impactos exactos.
+- Se quitó la imagen del radar de AEMET (blanco y negro y con horas de retraso); queda un enlace a su web.
+- RainViewer exige crédito con enlace a rainviewer.com: no quitarlo. Es gratis solo para uso personal, educativo o de comunidades pequeñas.
