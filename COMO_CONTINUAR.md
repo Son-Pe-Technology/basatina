@@ -508,3 +508,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Navarra no tiene tope en kilos: el Reglamento de Montes (DF 59/1992) cuenta setas, 30 por persona y día en las especies que diga el Gobierno.
 - Perros en las 12 reservas con plan propio: leído en sus decretos (DF 14, 15, 16 y 120/2017; Valdorba, DF 360/2004 y 270/2023). RN13 con correa de 1 m; Bardenas atado; el resto, no.
 - Las tres fotos del Inicio sin autor se han cambiado por fotos nuestras o con licencia. Los archivos viejos siguen en `web/` sin usar.
+
+## Historias de los pueblos, reescritas (30 dic. 2026)
+- 70 historias se parecían demasiado a la Gran Enciclopedia de Navarra. Se han contado de otra forma, con los mismos datos. Las viejas están en el historial de git.
+- Una historia nueva: empezar por lo más llamativo del pueblo, frases cortas, palabras de la calle y nada de copiar frases de la fuente.
+- El apartado «FUENTES» del final del texto se escribe igual que siempre («Navarchivo; Wikipedia.»); la app lo enseña como números (`fuPie` en `web/fuentes-num.js`).
+- Pendiente: contrastar con Navarchivo, y mirar el resto de historias (unas 200) contra la enciclopedia.

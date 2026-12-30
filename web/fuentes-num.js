@@ -59,6 +59,10 @@ const busca=t=>FU.map((f,i)=>f&&f[4].test(t)?i:0).filter(Boolean);
 const G=[];                                     // lo que se enseña al tocar cada número: {n:[números], t:texto, l:[[nombre,url]]}
 const pon=(N,t,l)=>{const s=JSON.stringify([N,t,l]);let i=G.findIndex(x=>x.s===s);if(i<0)i=G.push({n:N,t,l,s})-1;return N.map(n=>`<button type="button" class="fuN" style="color:#1f5a29!important;background:#e3efe4!important" data-fu="${n}" data-g="${i}" aria-label="${E(T('Fuente'))} ${n}">${n}</button>`).join('');};
 window.fuTxt=function(t){const p=String(t).replace(/<[^>]+>/g,''),N=busca(p);return `<span class="fuS" data-no-tr>${N.length?pon(N,p,null):pon([1],p,null)}</span>`;};
+// historia de un pueblo: el apartado «FUENTES» del final (separado por «;») se cambia por sus números. fte = [[nombre,url]] del propio pueblo
+window.fuPie=function(t,fte){const p=String(t||'').split(/\n\s*FUENTES\s*\n/),L=[];
+  if(p[1])p[1].trim().replace(/\.$/,'').split(';').map(x=>x.trim()).filter(Boolean).forEach(x=>L.push([x,/^[a-z0-9.-]+\.[a-z]{2,}$/.test(x)?'https://'+x:'']));
+  return E(p[0].trim())+(L.length||(fte||[]).length?' '+fuN([...L,...(fte||[])]):'');};
 window.fuN=function(L,nota){L=(L||[]).filter(x=>x&&x[0]);const M=new Map();L.forEach(x=>{const n=busca(x[0]+' '+String(x[1]||'').replace(/[/.-]/g,' '))[0]||1;M.set(n,[...(M.get(n)||[]),[x[0],x[1]||'']]);});
   return `<span class="fuS">${[...M].sort((a,b)=>a[0]-b[0]).map(([n,l])=>pon([n],nota||'',l)).join('')}</span>`;};
 const abre=u=>{const A=window.AndroidNet;if(A&&A.openUrl)A.openUrl(u);else window.open(u,'_blank','noopener');};
