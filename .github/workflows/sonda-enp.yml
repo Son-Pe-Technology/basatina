@@ -1,0 +1,16 @@
+name: sonda-enp
+on:
+  push:
+    branches: [sonda-enp]
+    paths: ['tools/sonda_enp.py']
+permissions: {contents: write}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: python3 tools/sonda_enp.py
+      - run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add sonda; git commit -m "sonda"; git push
