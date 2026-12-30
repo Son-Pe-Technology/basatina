@@ -125,7 +125,7 @@ document.head.insertAdjacentHTML('beforeend', `<style>
 .ruAcc2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ruFed .btn{width:100%;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:7px}
 .ruAcc3{display:flex;justify-content:center;gap:18px;margin-top:2px}
-.ruAcc3 button{background:none;border:0;color:var(--mut);font-size:12.5px;display:inline-flex;align-items:center;gap:5px;padding:4px}
+.ruAcc3 button{background:#fff;border:0;border-radius:18px;color:#33463a;font-size:13.5px;min-height:36px;display:inline-flex;align-items:center;gap:6px;padding:6px 14px}
 .ruSec{font-size:16px;margin:0 0 6px;color:var(--txt);display:flex;align-items:center;gap:7px}
 .ruTec>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px;color:var(--txt)}
 .ruTec>div:first-of-type{border-top:0}

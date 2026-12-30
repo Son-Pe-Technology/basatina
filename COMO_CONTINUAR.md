@@ -529,3 +529,8 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Si cambian las etapas, `web/camino-santiago.js` reconoce los caminos repetidos por la relación de OpenStreetMap, no por el número de etapa.
 - 74 rutas de IDENA enlazan al blog de Julio Asunción: no es web oficial, y sus textos y fotos tienen todos los derechos reservados. Solo se enlaza.
 - Si el robot falla con «Ningún servidor de Overpass contestó», no es del código: relanzarlo.
+
+## A pie: añadidos del 30 dic. 2026
+- `web/rutas-plus.js`: «¿Qué te apetece?», «Mis rutas» (solo en el móvil, `ruGuard`), «¿Se puede hoy?», «¿Puedo ir con perro?» y «¿Y para volver?».
+- `tools/rutas_extra.js` → `web/rutas-extra.js`: reservas, zonas de batida y paradas que toca cada ruta. Lo lanza `rutas.yml` después de `rutas.py`. Clave: «nombre|km».
+- Si no conocemos norma de perros, se dice así; nunca «puedes».

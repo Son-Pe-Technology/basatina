@@ -19,12 +19,14 @@ jobs:
       - name: Bajar los senderos oficiales de IDENA (si falla, valen los de la vez anterior)
         run: python3 tools/senderos.py || true
       - name: Descargar y preparar las rutas
-        run: python3 tools/rutas.py
+        run: |
+          python3 tools/rutas.py
+          node tools/rutas_extra.js
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add rutas/ web/rutas.js
+          git add rutas/ web/rutas.js web/rutas-extra.js
           git commit -m "Rutas de Navarra para Escapadas (OSM + IDENA)" || exit 0
           git pull --rebase -X theirs
           python3 tools/make_version.py
