@@ -29,8 +29,7 @@ const conFig=o=>!EPFIG||o.m.some(x=>x.fig===EPFIG),forma=o=>(EPFIG&&o.m.find(x=>
 
 /* ---- perros y paso: solo lo que dice una norma ---- */
 const PERRO={no:'La norma general de las reservas no deja entrar con animales domésticos, ni atados.',prohibido:'No pueden entrar perros.','1m':'Sí, con correa de 1 metro como mucho.','3m':'Sí, identificado y con correa de 3 metros como mucho.',correa:'Sí, siempre atado.',
-  bertiz:'Sí, con correa de 1,5 metros como mucho. No puede entrar en el jardín histórico, los edificios ni la campa del aparcamiento.',control:'Sí, siempre controlado y sin molestar al ganado ni a la fauna.',
-  plan:'La norma general de las reservas naturales no deja, pero este sitio tiene un plan más nuevo que no hemos podido leer. Pregunta antes de ir.'};
+  bertiz:'Sí, con correa de 1,5 metros como mucho. No puede entrar en el jardín histórico, los edificios ni la campa del aparcamiento.',control:'Sí, siempre controlado y sin molestar al ganado ni a la fauna.'};
 const PNO={no:1,prohibido:1};
 const EST={cerrado:['⛔','Cerrado al público','#b3401f'],reserva:['🎟️','Hace falta reserva','#9a5b00'],senda:['🚶','Solo por el camino señalado','#9a5b00'],horario:['🕗','Con horario de visita','#9a5b00']};
 const arbol=o=>{const [sp,lu]=String(o.d||'').split(' · '),c=(Object.entries(ARB).find(([a])=>(sp||'').startsWith(a))||[])[1],bi=(sp||'').split(' ').slice(0,2).join(' ');return {l:lu||'',d:(c?c.charAt(0).toUpperCase()+c.slice(1)+' ('+bi+')':bi)+'. '+(/s de |^Álamos|^Encinas|^Robles|^Pinos|^Abetos/.test(o.n)&&/^\S+s /.test(o.n)?'Árboles protegidos':'Árbol protegido')+' por ley, por su tamaño, su edad o su historia.',v:['No se puede subir al árbol, cortar ramas ni coger sus frutos.','No aparques ni hagas fuego debajo.'],r:29923};};

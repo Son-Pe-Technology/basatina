@@ -500,3 +500,11 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - En una pantalla nueva no se escribe «Fuente: …»: se usa una de las dos. Se quedan a la vista la «Fuente oficial» del pie (Google Play), el © de los mapas, el autor de fotos y sonidos, Pl@ntNet y los medios de las noticias.
 ## Plantas medicinales (30 dic. 2026)
 - `web/medic-plus.js` sustituye a `meRender`; la lista `ME_P` sigue en `servicios-ui.js`. `Q` sale de las fichas de la Agencia Europea de Medicamentos: no cambiar edades ni avisos sin leer la ficha. Hiperico: leido en el borrador de 2021 y en la opinion de 2022.
+
+## Índice setero, segunda parte (30 dic. 2026)
+- `web/setas.js` calcula; `web/setas-plus.js` pinta el mapa por zonas, las setas que se ven este mes (citas de GBIF en Navarra), las que matan con su foto y los permisos.
+- Nunca decir «comestible». La etiqueta «Se puede vender» solo sale si `bnBoe(o).t==='ven'`; las que solo se venden cultivadas lo dicen aparte.
+- Permisos y precios: vistos el 30 dic. 2026 (los de Aezkoa y Salazar son de ordenanzas de 2014 y 2019). Repasar cada otoño.
+- Navarra no tiene tope en kilos: el Reglamento de Montes (DF 59/1992) cuenta setas, 30 por persona y día en las especies que diga el Gobierno.
+- Perros en las 12 reservas con plan propio: leído en sus decretos (DF 14, 15, 16 y 120/2017; Valdorba, DF 360/2004 y 270/2023). RN13 con correa de 1 m; Bardenas atado; el resto, no.
+- Las tres fotos del Inicio sin autor se han cambiado por fotos nuestras o con licencia. Los archivos viejos siguen en `web/` sin usar.

@@ -32,8 +32,8 @@ const ifEst=()=>{const m=new Date().getMonth()+1;return m>=3&&m<=5?'primavera':m
 const IF_ACC={tiempo:'foto-inicio-acc-tiempo.webp',caudal:'foto-inicio-acc-rios.webp',incid:'foto-inicio-acc-carreteras.webp',cerca:'foto-inicio-acc-cerca.webp',
   monte:'foto-inicio-acc-pie.webp',deporte:'foto-inicio-acc-deporte.webp',cultura:'foto-inicio-acc-agenda.webp',natura:'foto-inicio-acc-recol.webp',
   // 23 nov. 2026: para los accesos que se pueden añadir con «Editar»
-  mtiempo:'foto-inicio-acc-inicio.webp',noticias:'foto-inicio-acc-prensa.webp',curiosas:'foto-inicio-acc-prensa.webp',sismo:'foto-inicio-acc-sismo.webp',
-  gas:'foto-inicio-acc-gas.webp',pueblos:'foto-inicio-acc-localidades.webp',cocina:'foto-inicio-acc-comidas.webp',comer:'foto-inicio-acc-comidas.webp',salud:'foto-inicio-acc-salud.webp',farmacia:'foto-inicio-acc-salud.webp',centros:'foto-inicio-acc-salud.webp',voluntariado:'foto-inicio-acc-voluntariado.webp',
+  mtiempo:'foto-inicio-acc-inicio.webp',noticias:'foto-menu-noticias.webp',curiosas:'foto-menu-noticias.webp',sismo:'foto-inicio-acc-sismo.webp',
+  gas:'foto-inicio-acc-gas.webp',pueblos:'foto-inicio-acc-localidades.webp',cocina:'foto-inicio-acc-comidas.webp',comer:'foto-inicio-acc-comidas.webp',salud:'foto-farmacia-botica.webp',farmacia:'foto-farmacia-botica.webp',centros:'foto-farmacia-botica.webp',voluntariado:'foto-volunt-haya.webp',
   // 27 nov. 2026: fotos vuestras que ya estaban en la app, para los que no tenían
   temporada:'foto-temporada-miren.webp',semana:'foto-inicio-primavera.webp',psombras:'foto-cab2-astro.webp'};
 // río del carrusel (RZ_RIOS de novedades.js + arga) → foto
@@ -53,13 +53,13 @@ const IF_CRED=[
  ['NA a Pie: camino en el bosque','Pedrito','foto propia',''],
  ['Deporte: estadio de El Sadar','Pedrito','foto propia',''],
  ['Inicio: Ayuntamiento de Pamplona con los gigantes','Pedrito','foto propia',''],
- ['Noticias: vendedor de periódicos (foto antigua)','[autor por confirmar]','[licencia por confirmar]',''],
+ ['Noticias: máquina de escribir antigua','Miren I.G.','foto propia',''],
  ['Actividad sísmica: cueva','Pedrito','foto propia',''],
  ['Gasolineras: gasolinera de noche','Pedrito','foto propia',''],
  ['Localidades: pueblo al pie del monte','Pedrito','foto propia',''],
  ['Comidas: chistorra, morcilla y panceta','Embutidos Arrieta','foto cedida',''],
- ['Salud: cruz de farmacia y su sombra','[autor por confirmar]','[licencia por confirmar]',''],
- ['Voluntariado: recogiendo basura junto al agua','[autor por confirmar]','[licencia por confirmar]',''],
+ ['Salud: botica antigua','Pixabay','licencia de Pixabay, uso libre','https://pixabay.com'],
+ ['Voluntariado: haya recién plantada','Pedrito','foto propia',''],
  ['Productos de temporada: campo de trigo','Miren I.G.','foto propia',''],
  ['La semana: doble arcoíris','Pedrito','foto propia',''],
  ['Las sombras: Luna entre los árboles','Pedrito','foto propia',''],
