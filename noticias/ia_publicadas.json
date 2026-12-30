@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "9f8a951cef70",
+   "pub": "2026-12-30T09:05Z",
+   "titulo": "Desmantelan una banda especializada en robar cajas fuertes en comercios",
+   "texto": "Un robo en Pamplona fue el punto de partida de una investigación que ha permitido a la Guardia Civil desbaratar una red criminal dedicada a asaltar establecimientos comerciales y de restauración en varias comunidades autónomas. La operación Arale ha resultado en la detención de seis hombres, quienes permanecerán en prisión sin fianza mientras avanzan las diligencias.\n\nLa banda está investigada por cometer al menos 16 sustracciones empleando herramientas de precisión para abrir cajas fuertes. Los robos documentados se distribuyen por toda España: cinco en Barcelona, dos en Navarra, cuatro en Valencia y uno en cada provincia de Zaragoza, Castellón, Tarragona, Sevilla y Huelva. El botín alcanzó aproximadamente 300.000 euros, mientras que los daños en los locales superan los 200.000 euros.\n\nSegún la Guardia Civil, la organización funcionaba con una estructura compleja y jerarquizada. Unos miembros se responsabilizaban del transporte y los desplazamientos, otros vigilaban desde el exterior y el resto ejecutaba los robos. Disponían de tecnología sofisticada para monitorizar las operaciones y sistemas para interferir en las alarmas de seguridad. Además, controlaban los movimientos de patrullas policiales y empresas privadas de vigilancia.\n\nCuatro de los detenidos tenían antecedentes penales en España relacionados con actividades delictivas similares. Durante tres registros coordinados en Sevilla, Barcelona y Tarragona, los agentes hallaron casi 4.920 euros en efectivo, herramientas especializadas, dispositivos electrónicos, prendas utilizadas en los delitos, diez teléfonos móviles y quince tarjetas SIM. Los arrestados fueron capturados en una vivienda de Arahal, en Sevilla.\n\nLa investigación, coordinada por el juzgado de instrucción número 3 de Tudela, continúa abierta. Los agentes de Navarra, con el apoyo de unidades de otras provincias, analizan posibles vínculos con otros delitos que podrían estar conectados con esta organización.",
+   "pueblo": "Pamplona",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/video-asi-actuaba-la-banda-kosovar-detenida-y-que-cometio-al-menos-dos-robos-en-navarra/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/denuncia-pamplona-destapa-banda-robo-300-000-euros-cajas-fuertes-actuaba-comando-militar-847616-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/un-robo-en-pamplona-destapa-a-una-banda-kosovar-que-asaltaba-cajas-fuertes-por-todo-el-pais/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "774ebefb7893",
+   "pub": "2026-12-30T09:05Z",
+   "titulo": "Iberfruta Muerza y Argal reciben los Chalecos Solidarios 2026 del Banco de Alimentos",
+   "texto": "La Fundación Banco de Alimentos de Navarra distinguió el martes 29 de diciembre a las empresas Iberfruta Muerza y Argal con los Chalecos Solidarios 2026, su reconocimiento más importante. El acto tuvo lugar durante la Fiesta de Navidad de la entidad en el Hotel Luze El Toro, donde la presidenta de la organización resaltó cómo el voluntariado, el apoyo de empresas y el trabajo de asociaciones sociales permiten distribuir alimentos entre familias en situación vulnerable.\n\nEl Banco de Alimentos también reconoció a varias entidades por su gestión de la ayuda. Fénix Asociación para la Inclusión y el Desarrollo Social recibió una distinción por su labor no solo en la distribución, sino también en la organización de talleres y charlas que favorecen la inclusión social. La parroquia Nuestra Señora de Lourdes de Tudela fue galardonada por asumir la atención de familias que quedaron sin referencia tras el cierre de otra parroquia.\n\nDos centros educativos también fueron homenajeados: el IES Barañáin y el colegio Jesuitas de Tudela. La fundación subrayó su contribución en formar a las nuevas generaciones en valores como la solidaridad y el rechazo al desperdicio de comida. En el ámbito de las Grandes Recogidas, se reconoció a dos personas por años coordinando campañas en Tafalla y pueblos cercanos, así como en la selección de alimentos, y por su trayectoria como coordinadora y su constante disponibilidad para asumir nuevas tareas.\n\nEl momento más emotivo llegó con el homenaje a seis voluntarios que llevan diez años trabajando en la fundación. Procedentes de distintas áreas —Tudela, Entidades, Etiquetas, Mancomunidad y Pedidos—, estos colaboradores fueron reconocidos por su prolongada dedicación a la organización.",
+   "pueblo": "Navarra",
+   "cat": "Sociedad",
+   "fuentes": [
+    {
+     "f": "Navarra Capital",
+     "u": "https://navarracapital.es/iberfruta-muerza-y-argal-reciben-los-chalecos-solidarios-2026-del-banco-de-alimentos-de-navarra/"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/iberfruta-muerza-y-argal-reciben-los-chalecos-solidarios-2026-del-banco-de-alimentos-de-navarra/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "69f7e76dca7a",
    "pub": "2026-12-30T07:58Z",
    "titulo": "Los ríos suben tras el paso del temporal; los embalses ganan 12,5 hectómetros",
@@ -2557,44 +2599,7 @@
      "u": "https://navarracapital.es/las-tres-modalidades-de-vivienda-colaborativa-que-recoge-la-nueva-ley-navarra/"
     }
    ]
-  },
-  {
-   "id": "29eade9e1244",
-   "pub": "2026-12-16T13:21Z",
-   "titulo": "Navarra refuerza vínculos comerciales con industrias chinas de tecnología",
-   "texto": "El Gobierno de Navarra ha organizado esta semana una misión institucional y empresarial en China para fortalecer relaciones con compañías del sector industrial y tecnológico. La delegación, encabezada por el consejero de Industria y de Transición Ecológica y Digital Empresarial Mikel Irujo, se ha centrado en sectores considerados clave para el futuro económico navarro: vehículos eléctricos, almacenamiento de energía, renovables y procesos de producción más sostenibles.\n\nLa agenda de trabajo, que se desarrolla entre el 12 y el 17 de diciembre, incluye visitas a varias compañías chinas. Una de ellas es Kunlun New Materials, dedicada a investigar y producir componentes químicos para baterías de ion-litio e ion-sodio, materiales fundamentales tanto para automóviles con propulsión eléctrica como para instalaciones que almacenan electricidad. La delegación ha tenido acceso a las plantas de Yichang para conocer en profundidad los procedimientos de fabricación.\n\nEl viaje también contempla encuentros con Anhui Heli, una de las grandes empresas chinas en el sector de máquinas de elevación e izado para almacenes y fábricas. Esta compañía trabaja en soluciones tecnológicas para adaptar esos equipos a sistemas de energía limpia, además de en automatización de procesos y mejora del rendimiento energético en operaciones de manufactura y distribución.\n\nLa misión incluye además reuniones con representantes del Consejo Chino para la Promoción del Comercio Internacional (CCPIT) en la provincia de Anhui. Durante estos encuentros se ha dado seguimiento al acuerdo de entendimiento firmado este año y se ha dialogado sobre cómo acercar posibles alianzas empresariales, especialmente en innovación tecnológica y descarbonización de la industria. Sodena participa mediante Invest in Navarra, su área de captación de inversión internacional.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/16/el-gobierno-de-navarra-refuerza-sus-relaciones-con-empresas-industriales-chinas-radio-pamplona/"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/navarra-estrecha-lazos-con-empresas-chinas-de-energia-electrificacion-industrial-y-movilidad-electrica/"
-    }
-   ]
-  },
-  {
-   "id": "13fba932321b",
-   "pub": "2026-12-16T11:05Z",
-   "titulo": "Etxezuria reabre como centro de formación en agricultura ecológica",
-   "texto": "El edificio conocido como Casa Soto, ubicado en el parque de Arantzadi de Pamplona, ha concluido su rehabilitación tras un año de obras y se convierte a partir de ahora en un centro de experiencias y formación dedicado a la agricultura ecológica y la educación ambiental. La inversión en esta restauración ha alcanzado 861.180,75 euros, con la obra entregada el pasado 2 de diciembre.\n\nEl inmueble, que históricamente ha estado vinculado a las huertas que lo rodean, mantiene su conexión con esa tradición agrícola. Dispone de 445,5 metros cuadrados distribuidos en planta baja y dos pisos. La planta inferior, de 180 metros cuadrados, albergará actividades de divulgación sobre productos ecológicos y trabajos agrícolas sostenibles. Contará con zona de recepción, talleres, sala para eventos y conferencias, y servicios. Los pisos superiores funcionarán como apartamentos para jóvenes que estudien agricultura ecológica o medio ambiente, con cuatro dormitorios en la primera planta y espacios comunes —cocina, comedor, sala de estar y estudio— en la segunda.\n\nLa rehabilitación ha respetado en gran medida la estructura original del edificio: se mantuvieron los huecos de ventanas y balcones, así como la posición de las escaleras, aunque estas fueron adaptadas a la normativa actual. Se reforzó la seguridad sustituyendo elementos estructurales dañados y se aplicaron tratamientos contra plagas de madera. Además, se construyó una nueva dependencia independiente en la zona donde antes estaban el gallinero y el almacén, que servirá como vestuario para las personas que trabajen en las huertas adyacentes.\n\nLa Asociación Navarra de Asuntos Relacionados con la Ecología (LANDARE) ha recibido una concesión de 25 años para gestionar tanto los 11.600 metros cuadrados de huertas ecológicas contiguas como la programación de la planta baja. El Ayuntamiento tramitará posteriormente un convenio para regular el alojamiento de los participantes en los programas formativos, de modo que puedan realizar prácticas en la finca agrícola durante su estancia.",
-   "pueblo": "Pamplona",
-   "cat": "Educación",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/16/casa-soto-pamplona-siembra-futuro-agricultura-ecologica-846041-16.html"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/concluye-la-rehabilitacion-de-etxezuria-casa-soto-en-el-parque-de-arantzadi"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-29T21:05Z"
+ "t": "2026-12-30T09:05Z"
 }
