@@ -60,6 +60,8 @@ INVASORA Leiothrix lutea · Leiótrix piquirrojo · origen 3 · Leiothrix lutea 
 INVASORA Branta canadensis · Barnacla canadiense · origen 3 · Branta canadensis (Linnaeus, 1758) · 
 INVASORA Fallopia baldschuanica · Fallopia baldschuanica · origen 3 · Fallopia baldschuanica (Regel) Holub · 
 INVASORA Perca fluviatilis · Perca de río · origen 3 · Perca fluviatilis Linnaeus, 1758 · 
+INVASORA Myocastor coypus · Coipo · origen 3 · Myocastor coypus · a mano, del BOE
+INVASORA Mustela vison · Visón americano · origen 3 · Mustela vison · a mano, del BOE
 PROTEGIDA E Bombus cullumanus · Bombus cullumanus · Bombus cullumanus (Kirby, 1802) · 
 PROTEGIDA E Bombus confusus · Bombus confusus · Bombus confusus (Schenck, 1859) · 
 PROTEGIDA V Rana dalmatina · Rana ágil · Rana dalmatina · 
@@ -103,4 +105,4 @@ PROTEGIDA V Emys orbicularis · Galápago europeo · Emys orbicularis (Linnaeus,
 PROTEGIDA V Austropotamobius fulcisianus · Cangrejo de río autóctono · Austropotamobius pallipes · 
 PROTEGIDA V Myotis mystacinus · Murciélago bigotudo · Myotis mystacinus · 
 PROTEGIDA V Miniopterus schreibersii · Murciélago de cueva · Miniopterus schreibersii · 
-Nombres añadidos: 301 en castellano, 166 en euskera
+Nombres añadidos: 303 en castellano, 166 en euskera
