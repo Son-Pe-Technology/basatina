@@ -400,6 +400,9 @@ body.bna .seg button.on,body.bna .seg .btn.on{background:var(--verde);border-col
 /* formularios */
 body.bna select.town,body.bna input[type=text],body.bna input[type=search],body.bna input[type=number],body.bna input[type=email],body.bna input[type=date],body.bna input[type=time],body.bna textarea,body.bna input.town{
   background:#fff!important;color:#1D1D1D!important;border:1px solid rgba(29,45,35,.12)!important;border-radius:14px!important;box-shadow:inset 0 1px 2px rgba(29,45,35,.05);transition:border-color .2s,box-shadow .2s}
+/* 30 dic. 2026: muchos buscadores salían aplastados; todos con la misma altura cómoda para el dedo */
+#t-caza{overflow-x:clip}
+body.bna input.town:not([type=checkbox]):not([type=radio]){min-height:48px;padding:10px 14px!important;font-size:16px!important;box-sizing:border-box}
 /* 21 dic. 2026 (Sonia): al volver de un enlace, el móvil le dejaba un marco redondeado partido entre dos líneas */
 body.bna a{-webkit-tap-highlight-color:transparent}body.bna a:focus:not(:focus-visible){outline:none}
 .agMas{flex-wrap:wrap;gap:8px}.agMas .btn{flex:1 1 auto;text-decoration:none}
@@ -4634,6 +4637,16 @@ const abZonas=L=>[...new Set(L)].filter(Boolean).sort((a,b)=>a.localeCompare(b,'
 /* ---------- 🛏️ DÓNDE DORMIR ---------- */
 const DO_T=[['','Todo','🛏️'],['hotel','Hoteles','🏨'],['rural','Casas rurales','🏡'],['apart','Apartamentos','🏢'],['albergue','Albergues','🎒'],['camping','Campings','⛺']];
 let DOT='',DOCERCA=false;
+/* 30 dic. 2026: el registro escribe las categorías en siglas (CRV, HsG, P*…) y repite cocinas («Asador, Asador»): se ponen en palabras */
+const abCat=(t,c)=>{c=String(c||'').trim();if(!c||c==='Desconocido')return {hotel:'Hotel u hostal',rural:'Casa rural',apart:'Apartamento turístico',albergue:'Albergue',camping:'Camping'}[t]||'';let m;
+  if(m=c.match(/^P(\*+)$/))return 'Pensión de '+m[1].length+(m[1].length>1?' estrellas':' estrella');if(c==='HsG')return 'Hostal';if(c==='HsRural')return 'Hostal rural';
+  if(m=c.match(/^CR([VH])\s+(.*)/i))return 'Casa rural '+(m[1].toUpperCase()==='V'?'entera':'por habitaciones')+' · '+m[2].toLowerCase();
+  if(t==='apart'&&(m=c.match(/\/\s*(\d)\s*Llave/i)))return 'Apartamento · '+m[1]+(m[1]==='1'?' llave':' llaves');
+  if(t==='rest'&&(m=c.match(/\/\s*(\d)\s*tenedor/i)))return m[1]+(m[1]==='1'?' tenedor':' tenedores');
+  if(t==='albergue')return /camino/i.test(c)?'Albergue del Camino de Santiago':'Albergue de '+c.replace(/categoria/i,'categoría');
+  if(t==='hotel')return 'Hotel de '+c.toLowerCase();if(t==='camping')return 'Camping de '+c.toLowerCase();return c;};
+const abDir=s=>String(s||'').replace(/\s+0$/,'').trim();   // «Francia 0» = sin número
+const abCoc=s=>[...new Set(String(s||'').split(/\s*,\s*/).filter(x=>x&&x!=='Desconocido'))];
 function doRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getElementById('doList').innerHTML='<div class="note">❌ No se pudieron cargar los datos. Prueba con 🔄.</div>';return;}
   const s=document.getElementById('doT');if(!s.dataset.ok){s.dataset.ok=1;s.innerHTML=DO_T.map(t=>`<button class="btn${t[0]===DOT?' on':''}" data-v="${t[0]}">${t[2]} ${t[1]}</button>`).join('');
     s.querySelectorAll('button').forEach(b=>b.onclick=()=>{DOT=b.dataset.v;s.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));doRender();});
@@ -4646,7 +4659,7 @@ function doRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getEleme
   if(!DOCERCA)L.sort((a,b)=>a[4].localeCompare(b[4],'es')||a[1].localeCompare(b[1],'es'));
   const ico=t=>(DO_T.find(x=>x[0]===t)||DO_T[0])[2];
   abLista(document.getElementById('doList'),L,a=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${ico(a[0])} ${esc(a[1])}</b>
-    <div class="s">${esc(a[2])}${a[6]?' · '+a[6]+' plazas':''}</div><div class="s">📍 ${esc(a[3])}, ${esc(a[4])}${abKmT(a._k)}</div>
+    <div class="s">${esc(abCat(a[0],a[2]))}${a[6]?' · '+a[6]+' plazas':''}</div><div class="s">📍 ${esc(abDir(a[3]))}, ${esc(a[4])}${abKmT(a._k)}</div>
     <div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMaps(a[1]+' '+a[3]+' '+a[4]+' Navarra'))}">🗺️ Cómo llegar</button>${a[9]?`<button class="btn" data-url="${esc(abWeb(a[9]))}">🌐 Web</button>`:''}${a[10]?`<button class="btn" data-tel="${esc(a[10])}">📞 Llamar</button>`:''}</div></div></div>`,DOCERCA,40);});}
 
 /* ---------- 🍽️ DÓNDE COMER Y RECETAS ---------- */
@@ -4655,7 +4668,7 @@ function coRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getEleme
   const v=document.getElementById('coV');if(!v.dataset.ok){v.dataset.ok=1;
     v.querySelectorAll('button').forEach(b=>b.onclick=()=>{COVISTA=b.dataset.v;v.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));coRender();});
     document.getElementById('coZ').innerHTML='<option value="">Toda Navarra</option>'+abZonas(A.rest.map(a=>a[5])).map(z=>`<option>${esc(z)}</option>`).join('');
-    document.getElementById('coE').innerHTML='<option value="">Cualquier cocina</option>'+abZonas(A.rest.map(a=>a[2])).map(z=>`<option>${esc(z)}</option>`).join('');
+    document.getElementById('coE').innerHTML='<option value="">Cualquier cocina</option>'+abZonas(A.rest.flatMap(a=>abCoc(a[2]))).map(z=>`<option>${esc(z)}</option>`).join('');
     ['coZ','coE'].forEach(id=>document.getElementById(id).onchange=coRender);document.getElementById('coQ').oninput=()=>{clearTimeout(coRender.t);coRender.t=setTimeout(coRender,250);};
     document.getElementById('coC').onclick=e=>abCerca(e.target,()=>{COCERCA=true;coRender();});}
   document.getElementById('coFiltros').style.display=COVISTA==='rest'?'':'none';
@@ -4666,10 +4679,10 @@ function coRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getEleme
       '<div class="note" style="margin-top:8px">Textos de Turismo de Navarra (datos abiertos del Gobierno de Navarra).</div>';return;}
   const z=document.getElementById('coZ').value,e=document.getElementById('coE').value,q=abNorm(document.getElementById('coQ').value.trim());
   const VI=new Set();   // 28 nov. 2026: el registro trae algunos repetidos (mismo nombre y dirección): sale una vez
-  const L=A.rest.filter(a=>(!z||a[5]===z)&&(!e||a[2]===e)&&(!q||abNorm(a[0]+' '+a[4]).includes(q))).filter(a=>{const k=abNorm(a[0]+'|'+a[3]+'|'+a[4]);if(VI.has(k))return false;VI.add(k);return true;}).map(a=>{a._k=abKm(a[6],a[7]);return a;});
+  const L=A.rest.filter(a=>(!z||a[5]===z)&&(!e||abCoc(a[2]).includes(e))&&(!q||abNorm(a[0]+' '+a[4]).includes(q))).filter(a=>{const k=abNorm(a[0]+'|'+a[3]+'|'+a[4]);if(VI.has(k))return false;VI.add(k);return true;}).map(a=>{a._k=abKm(a[6],a[7]);return a;});
   if(!COCERCA)L.sort((a,b)=>a[4].localeCompare(b[4],'es')||a[0].localeCompare(b[0],'es'));
   abLista(el,L,a=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>🍽️ ${esc(a[0])}</b>
-    <div class="s">${esc(a[1])}${a[2]?' · '+esc(a[2]):''}</div><div class="s">📍 ${esc(a[3])}, ${esc(a[4])}${abKmT(a._k)}</div>
+    <div class="s">${esc([abCat('rest',a[1]),...abCoc(a[2])].filter(Boolean).join(' · '))}</div><div class="s">📍 ${esc(abDir(a[3]))}, ${esc(a[4])}${abKmT(a._k)}</div>
     <div class="row" style="margin-top:4px"><button class="btn" data-url="${esc(abMaps(a[0]+' '+a[3]+' '+a[4]+' Navarra'))}">🗺️ Cómo llegar</button>${a[8]?`<button class="btn" data-url="${esc(abWeb(a[8]))}">🌐 Web</button>`:''}${a[9]?`<button class="btn" data-tel="${esc(a[9])}">📞 Llamar</button>`:''}</div></div></div>`,COCERCA,40);});}
 
 /* ---------- 🏛️ MUSEOS Y MONUMENTOS ---------- */
@@ -5226,7 +5239,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="efemerides.js?v=a54b71c7"></script>
 <script src="rutas-ui.js?v=cca4b642"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=3e8c7fb9"></script>
+<script src="mejoras.js?v=1047eb2f"></script>
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=57a22c09"></script>
 <script src="claves.js?v=223e9a46"></script>
@@ -5234,8 +5247,8 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="mapas-rutas.js?v=86f362d5"></script>
 <script src="radar-viva.js?v=a98485ee"></script>
 <script src="rios-plus.js?v=791bc593"></script>
-<script src="ocio-ui.js?v=c5c7e3bd"></script>
-<script src="en-furgo.js?v=2dcf9401"></script>
+<script src="ocio-ui.js?v=02229204"></script>
+<script src="en-furgo.js?v=d2ecd53f"></script>
 <script src="btt-plus.js?v=8ee47242"></script>
 <script src="juegos.js?v=146763b4"></script>
 <script src="temas.js?v=9270f789"></script>
@@ -5301,7 +5314,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="retoques-28nov.js?v=d335f34f"></script>
 <script src="botones-mapas.js?v=21c66af8"></script>
 <script src="filas-botones.js?v=ef77c16c"></script>
-<script src="radares-ui.js?v=9200fc9d"></script>
+<script src="radares-ui.js?v=968266a4"></script>
 <script src="reyno-datos.js?v=9f5087e4"></script>
 <script src="reyno.js?v=8ae61b13"></script>
 <script src="voces.js?v=9d250c31"></script>
@@ -5344,16 +5357,17 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="enp-plus.js?v=6978a789"></script>
 <script src="medic-plus.js?v=a756f13e"></script>
 <script src="setas-plus.js?v=b7c634e0"></script>
-<script src="nieve-plus.js?v=e9d846d8"></script>
-<script src="rutas-plus.js?v=b3a52d07"></script>
+<script src="nieve-plus.js?v=43974019"></script>
+<script src="rutas-plus.js?v=913ef952"></script>
+<script src="escapadas-plus.js?v=2188d3bf"></script>
 <script src="ruta-trabajo.js?v=fdfbe234"></script>
-<script src="camino-santiago.js?v=56f27a89"></script>
+<script src="camino-santiago.js?v=36ca5fa6"></script>
 <script src="apartados.js?v=020314ec"></script>
 <script src="batidas.js?v=321f8d4a"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
 <script src="menu-cristal.js?v=a1835e73"></script>
-<script src="estilo-cristal.js?v=90cf8f40"></script>
+<script src="estilo-cristal.js?v=eb6540f7"></script>
 <script src="eventos-gente.js?v=467e8026"></script>
 <script src="comparte-ruta.js?v=ff3557c0"></script>
 <script src="agenda-cultural.js?v=d39be194"></script>

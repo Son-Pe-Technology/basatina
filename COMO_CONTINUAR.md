@@ -534,3 +534,6 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - `web/rutas-plus.js`: «¿Qué te apetece?», «Mis rutas» (solo en el móvil, `ruGuard`), «¿Se puede hoy?», «¿Puedo ir con perro?» y «¿Y para volver?».
 - `tools/rutas_extra.js` → `web/rutas-extra.js`: reservas, zonas de batida y paradas que toca cada ruta. Lo lanza `rutas.yml` después de `rutas.py`. Clave: «nombre|km».
 - Si no conocemos norma de perros, se dice así; nunca «puedes».
+- `web/escapadas-plus.js`: albergues por etapa del Camino y avisos de Tráfico en «En moto». Filtros nuevos de bici, picnic y furgo en `ocio-ui.js` y `en-furgo.js`.
+- General: buscadores a 48 px, notas sueltas sobre foto con franja oscura, siglas del Registro de Turismo en palabras (`abCat`, `abCoc`, `abDir` en index.html), cartelera según la fecha de los datos.
+- `carreteras/vialidad.json`: si la DGT no contesta lleva `fallo` y la app no dice «sin avisos».

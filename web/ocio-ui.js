@@ -34,14 +34,15 @@ function ciRender(){const O=window.OCIO,el=$('ciL');
   if(!O||!O.cines||!O.cines.length){$('ciC').innerHTML='';el.innerHTML=falta('La cartelera')+`<div class="card"><b>Cines de Navarra</b>${CINES0.map(c=>`<div class="st"><div><b>${c[0]}</b><div class="s">${c[1]}</div></div><a href="${c[2]}" target="_blank">Cartelera ›</a></div>`).join('')}</div>`;return;}
   $('ciC').innerHTML=[['','Todos'],...O.cines.map(c=>[c.id,c.n.replace(/^Cines?\s+/i,'')])].map(c=>`<button class="btn${c[0]===CIC?' on':''}" data-c="${c[0]}">${esc(c[1])}</button>`).join('');
   $('ciC').querySelectorAll('button').forEach(b=>b.onclick=()=>{CIC=b.dataset.c;ciRender();});
-  const q=N($('ciQ').value),SK=CID?'s1':'s';
+  /* 30 dic. 2026: las sesiones son del día en que se bajó la cartelera; si ese día ya pasó, «Hoy» no puede enseñarlas */
+  const hoyT=new Date(),des=Math.round((Date.UTC(hoyT.getFullYear(),hoyT.getMonth(),hoyT.getDate())-Date.parse(String(O.t||'').slice(0,10)+'T00:00Z'))/864e5)||0,q=N($('ciQ').value),SK=['s','s1'][CID+des]||'no';
   el.innerHTML=O.cines.filter(c=>!CIC||c.id===CIC).map(c=>{const P=c.p.filter(p=>(!q||N(p.t).includes(q))&&(p[SK]||[]).length);
     if(!c.p.length&&!q)return `<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b>🎬 ${esc(c.n)}</b><a href="${esc(c.u)}" target="_blank" class="note">ver cartelera ›</a></div><div class="note">Este cine no publica aquí sus sesiones: mira su cartelera en la web.${c.tel?' ☎️ <a href="tel:'+esc(c.tel.replace(/\s/g,''))+'">'+esc(c.tel)+'</a>':''}</div></div>`;
     if(!P.length)return '';
     return `<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">🎬 ${esc(c.n)}</b><a href="${esc(c.u)}" target="_blank" class="note">web ›</a></div>${c.d?`<div class="note">📍 ${esc(c.d)}${c.tel?' · ☎️ <a href="tel:'+esc(c.tel.replace(/\s/g,''))+'">'+esc(c.tel)+'</a>':''}</div>`:''}
      ${P.map(p=>`<div class="amRow" style="align-items:flex-start"><div style="flex:1;min-width:0"><b>${esc(p.t)}</b>
        <div class="note">${[p.min?p.min+' min':'',p.g,p.e].filter(Boolean).map(esc).join(' · ')}</div>
-       <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px">${(p[SK]||[]).map(s=>`<a href="${esc(c.u)}" target="_blank" class="amPill" style="background:#ad1457;color:#fff;text-decoration:none;font-size:13px;padding:3px 10px">${esc(s)}</a>`).join('')}</div></div></div>`).join('')}</div>`;}).join('')||'<div class="card"><div class="note">No hay sesiones ese día (o ninguna película con ese nombre).</div></div>';
+       <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:4px">${(p[SK]||[]).map(s=>`<a href="${esc(c.u)}" target="_blank" class="amPill" style="background:#ad1457;color:#fff;text-decoration:none;font-size:13px;padding:3px 10px">${esc(s)}</a>`).join('')}</div></div></div>`).join('')}</div>`;}).join('')||(SK==='no'?'<div class="card"><div class="note">Todavía no tenemos las sesiones de ese día. Mira la web de tu cine.</div></div>':'<div class="card"><div class="note">No hay sesiones ese día (o ninguna película con ese nombre).</div></div>');
   el.insertAdjacentHTML('beforeend',`<div class="note" style="margin:0 6px">Actualizada: ${esc(O.t||'')}</div>`);}
 $('ciQ').oninput=ciRender;$('ciD').querySelectorAll('button').forEach(b=>b.onclick=()=>{CID=+b.dataset.d;$('ciD').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));ciRender();});
 svHook('cines',()=>svLoad('ocio.js','OCIO',ciRender));
@@ -58,18 +59,18 @@ const deGente=g=>{const L=window.CRX?CRX[g]():[];return OCP&&(g==='moto')===!!OC
 const gTxt=r=>r.gente?`<div class="s" style="color:#a34a00"><b>Ruta de la gente</b> · ${esc(r.gente)}${r.dib?' · Dibujada en el mapa':''}${r.nin?' · Apta para niños':''}</div>`:'';
 function moRender(){const O=window.OCIO,el=$('moL');if(!O||!O.moto||!O.moto.length){el.innerHTML=falta('Las rutas en moto');$('moF').innerHTML='';return;}
   const LM=O.moto.concat(deGente('moto'));if(MOSEL){const r=LM.find(x=>x.id===MOSEL);if(r)return moFicha(r);}
-  $('moF').innerHTML='';
+  $('moF').innerHTML='<div class="card" id="moVia"></div>';if(window.escVia)escVia($('moVia'));else $('moVia').remove();
   el.innerHTML=LM.filter(r=>!r._prev).map(r=>`<div class="card" data-id="${r.id}" style="cursor:pointer"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">🏍️ ${esc(r.n)}</b><span class="amPill" style="background:#d35400">${esc(r.zona)}</span></div>
-    <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,0)} km</b></div><div><span class="note">Tiempo</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>${r.mx!=null?`<div><span class="note">Punto más alto</span><b>${r.mx} m</b></div>`:''}</div>
+    <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,0)} km</b></div><div><span class="note">Tiempo</span><b>${r.min<60?r.min+' min':Math.floor(r.min/60)+' h '+String(r.min%60).padStart(2,'0')}</b></div>${r.mx!=null?`<div><span class="note">Punto más alto</span><b>${r.mx} m</b></div>`:''}</div>
     <div class="note" style="margin-top:4px">${esc(r.via.join(' → '))}</div>${gTxt(r)}</div>`).join('');
   el.querySelectorAll('[data-id]').forEach(c=>c.onclick=()=>{MOSEL=c.dataset.id;moRender();window.scrollTo(0,0);});}
 function moFicha(r){$('moF').innerHTML=`<div class="card" id="moHr"></div><div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:17px">🏍️ ${esc(r.n)}</b><button class="btn" id="moX">✕</button></div>
-   <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div><div><span class="note">Tiempo (sin paradas)</span><b>${Math.floor(r.min/60)} h ${String(r.min%60).padStart(2,'0')}</b></div>
-   ${r.up!=null?`<div><span class="note">Subida acumulada</span><b>${fmtN(r.up,0)} m</b></div>`:''}${r.mx!=null?`<div><span class="note">Altitud</span><b>${r.mn}–${r.mx} m</b></div>`:''}</div>
+   <div class="kpi" style="margin-top:6px"><div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div><div><span class="note">Tiempo (sin paradas)</span><b>${r.min<60?r.min+' min':Math.floor(r.min/60)+' h '+String(r.min%60).padStart(2,'0')}</b></div>
+   ${r.up!=null?`<div><span class="note">Subida acumulada</span><b>${fmtN(r.up,0)} m</b></div>`:''}${r.mx!=null?`<div><span class="note">Altitud</span><b>${r.mn}–${r.mx} m</b></div>`:''}</div><div id="moVia"></div>
    <canvas id="moMap" class="amMap" style="margin-top:8px"></canvas>${perfil(r.alt)}<div style="margin-top:6px;white-space:pre-line">${esc(r.txt)}</div>${r.gente?CRX.aviso(r,'moto'):''}
    <div class="note" style="margin-top:6px">📍 ${esc(r.via.join(' → '))}</div>
    <div class="row" style="flex-wrap:wrap"><button class="btn pri" id="moGo">🧭 Abrir en el navegador</button><button class="btn" id="moGpx">⬇️ GPX</button><button class="btn" id="moWx">🌦️ Tiempo en la ruta</button></div><div id="moW"></div></div>`;
-  $('moL').innerHTML='';$('moX').onclick=()=>{OCP=null;MOSEL=null;MOM=null;moRender();};
+  $('moL').innerHTML='';if(window.escVia)escVia($('moVia'),r);$('moX').onclick=()=>{OCP=null;MOSEL=null;MOM=null;moRender();};
   MOM=NavMap('moMap',(x,P)=>{x.lineCap='round';x.lineJoin='round';ring(x,P,r.line);x.strokeStyle='#fff';x.lineWidth=7;x.stroke();ring(x,P,r.line);x.strokeStyle='#d35400';x.lineWidth=4;x.stroke();
     (r.wp||[]).forEach((p,i)=>{const [px,py]=P(p[0],p[1]);x.beginPath();x.arc(px,py,6,0,7);x.fillStyle=i===0?'#2e7d32':i===r.wp.length-1?'#c62828':'#fff';x.fill();x.strokeStyle='#000';x.lineWidth=1.5;x.stroke();});},()=>{});
   // 26 dic. 2026 (Pedro): el tiempo por horas arriba, en cada pueblo o puerto de la ruta (rutas-ui.js)
@@ -87,23 +88,26 @@ svHook('moto',()=>svLoad('ocio.js','OCIO',()=>{moRender();if(window.CRX&&CRX.ve(
 svSec('pedalea',`<div class="card"><b>🚴 En bici</b><div class="note">Rutas en bici por Navarra: BTT señalizadas, carretera, gravel, vías verdes y EuroVelo.</div>
  <div class="seg amSeg" id="peT"><button class="btn on" data-v="">Todas</button><button class="btn" data-v="btt">🚵 BTT</button><button class="btn" data-v="carretera">🚴 Carretera</button><button class="btn" data-v="gravel">🪨 Gravel</button><button class="btn" data-v="vv">🛤️ Vías verdes</button></div>
  <div class="seg amSeg" id="peD"><button class="btn on" data-v="">Cualquier dificultad</button><button class="btn" data-v="f">Fácil</button><button class="btn" data-v="m">Media</button><button class="btn" data-v="d">Difícil</button></div>
+ <div class="seg amSeg" id="peKm"><button class="btn on" data-v="">Cualquier distancia</button><button class="btn" data-v="0-15">Hasta 15 km</button><button class="btn" data-v="15-30">De 15 a 30</button><button class="btn" data-v="30-999">Más de 30</button></div>
+ <button class="btn" id="peYo" style="width:100%;margin-top:6px;min-height:46px">📍 Las más cercanas a mí</button>
  <input id="peQ" class="town" placeholder="🔎 Buscar ruta o pueblo…" style="width:100%;box-sizing:border-box;margin-top:6px"></div>
  <div id="peF"></div><div id="peL">${cargando}</div>`);
 nuevo('pedalea','Qué hacer','🚴 En bici','bosque','i-bici','g');
-let PET='',PED='',PESEL=null,PEM=null;
+let PEKM='',PEYO=false,PET='',PED='',PESEL=null,PEM=null;
 const peDif=s=>{s=N(s);return /muy facil|facil|baja/.test(s)?'f':/media|moderad/.test(s)?'m':/dificil|alta|muy alta/.test(s)?'d':'';};
 const lineKm=R=>R.reduce((t,r)=>t+r.slice(1).reduce((s,p,i)=>s+km(r[i][0],r[i][1],p[0],p[1]),0),0);
 function peList(){const B=window.BICI,M=window.MONTE_GEO,L=[];if(!B)return L;
-  ((B.idena||{}).btt||[]).forEach((x,i)=>L.push({id:'b'+i,t:'btt',n:x.a.N,p:x.a.D||'',km:parseFloat(x.a.BKM)||lineKm(x.r),des:parseFloat(x.a.BDES)||null,dif:x.a.BDIF||'',dur:x.a.BDUR||'',url:x.a.URL,gpx:x.a.DESCARGA,r:x.r}));
+  ((B.idena||{}).btt||[]).forEach((x,i)=>L.push({id:'b'+i,t:'btt',n:x.a.N,p:String(x.a.D||'').replace(/\bd ela\b/g,'de la'),km:parseFloat(x.a.BKM)||lineKm(x.r),des:parseFloat(x.a.BDES)||null,dif:x.a.BDIF||'',dur:x.a.BDUR||'',url:x.a.URL,gpx:x.a.DESCARGA,r:x.r}));
   (B.salidas||[]).forEach((x,i)=>L.push({id:'s'+i,t:x.tipo,n:x.n,p:x.ini,km:x.km,des:x.des,dif:x.dif,url:x.url,pt:x.pt}));
-  ((B.idena||{}).ev||[]).forEach((x,i)=>L.push({id:'e'+i,t:'vv',n:x.a.N,p:x.a.D||'',km:lineKm(x.r),url:x.a.URL,gpx:x.a.DESCARGA,r:x.r,dif:'Fácil'}));
+  ((B.idena||{}).ev||[]).forEach((x,i)=>L.push({id:'e'+i,t:'vv',n:x.a.N,p:String(x.a.D||'').replace(/^Developed with signs$/i,'Hecha y señalizada'),km:lineKm(x.r),url:x.a.URL,gpx:x.a.DESCARGA,r:x.r,dif:'Fácil'}));
   if(M)Object.keys(M).filter(k=>/^DOTACI_Lin_VV/.test(k)).forEach(k=>(M[k].f||[]).forEach((x,i)=>{if(!L.find(y=>y.n===x.a.NOMBRE))L.push({id:k+i,t:'vv',n:x.a.NOMBRE,p:'',km:lineKm(x.r),url:x.a.URL1||x.a.URL,r:x.r,dif:'Fácil'});}));
   return L.concat(deGente('bici'));}
 function peRender(){const el=$('peL');if(!window.BICI){el.innerHTML=falta('Las rutas en bici');return;}
   const all=peList();if(PESEL){const r=all.find(x=>x.id===PESEL);if(r)return peFicha(r);}$('peF').innerHTML='';
-  const q=N($('peQ').value),L=all.filter(r=>!r._prev&&(!PET||r.t===PET)&&(!PED||peDif(r.dif)===PED)&&(!q||N(r.n+' '+r.p).includes(q)));
+  const q=N($('peQ').value),[k0,k1]=PEKM?PEKM.split('-').map(Number):[0,1e9];let L=all.filter(r=>!r._prev&&(!PEKM||r.km&&r.km>k0&&r.km<=k1)&&(!PET||r.t===PET)&&(!PED||peDif(r.dif)===PED)&&(!q||N(r.n+' '+r.p).includes(q)));
+  const sal=r=>r.pt||(r.r&&r.r[0]&&r.r[0][0]);if(PEYO&&MYPOS)L=L.map(r=>{const s=sal(r);r.dk=s?km(MYPOS.la,MYPOS.lo,s[0],s[1]):1e9;return r;}).sort((a,b)=>a.dk-b.dk);
   const ic={btt:'🚵',carretera:'🚴',gravel:'🪨',vv:'🛤️'};
-  el.innerHTML=`<div class="card"><b>${L.length} rutas</b>${L.map(r=>`<div class="st" data-id="${esc(r.id)}" style="cursor:pointer"><div><b>${ic[r.t]||'🚲'} ${esc(r.n)}</b><div class="s">${[r.p,r.km?fmtN(r.km,0)+' km':'',r.des?fmtN(r.des,0)+' m de desnivel':'',r.dif].filter(Boolean).map(esc).join(' · ')}</div>${gTxt(r)}</div><span>›</span></div>`).join('')}</div>`;
+  el.innerHTML=`<div class="card"><b>${L.length} rutas</b>${L.map(r=>`<div class="st" data-id="${esc(r.id)}" style="cursor:pointer"><div><b>${ic[r.t]||'🚲'} ${esc(r.n)}</b><div class="s">${[r.p,r.km?fmtN(r.km,0)+' km':'',r.des?fmtN(r.des,0)+' m de desnivel':'',r.dif,PEYO&&r.dk<1e8?'empieza a '+fmtN(r.dk,0)+' km de ti':''].filter(Boolean).map(esc).join(' · ')}</div>${gTxt(r)}</div><span>›</span></div>`).join('')}</div>`;
   el.querySelectorAll('[data-id]').forEach(d=>d.onclick=()=>{PESEL=d.dataset.id;peRender();window.scrollTo(0,0);});}
 function peFicha(r){$('peL').innerHTML='';$('peF').innerHTML=`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">${esc(r.n)}</b><button class="btn" id="peX">✕</button></div>
   <div class="kpi" style="margin-top:6px">${r.km?`<div><span class="note">Distancia</span><b>${fmtN(r.km,1)} km</b></div>`:''}${r.des?`<div><span class="note">Desnivel</span><b>${fmtN(r.des,0)} m</b></div>`:''}${r.dif?`<div><span class="note">Dificultad</span><b>${esc(r.dif)}</b></div>`:''}${r.dur?`<div><span class="note">Tiempo</span><b>${esc(r.dur)} h</b></div>`:''}</div>
@@ -118,12 +122,12 @@ function peFicha(r){$('peL').innerHTML='';$('peF').innerHTML=`<div class="card">
   if($('peC'))$('peC').onclick=()=>abre(`https://www.google.com/maps/dir/?api=1&destination=${st[0]},${st[1]}`);
   try{if(window.btPlus)btPlus(r,PEM);}catch(e){}}
 (function(){const seg=(id,set)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.v);$(id).querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));PESEL=null;peRender();});
-  seg('peT',v=>PET=v);seg('peD',v=>PED=v);$('peQ').oninput=()=>{PESEL=null;peRender();};})();
+  seg('peKm',v=>PEKM=v);$('peYo').onclick=async()=>{try{if(!PEYO)await myPos();PEYO=!PEYO;$('peYo').classList.toggle('on',PEYO);PESEL=null;peRender();}catch(e){toast(e.message);}};seg('peT',v=>PET=v);seg('peD',v=>PED=v);$('peQ').oninput=()=>{PESEL=null;peRender();};})();
 svHook('pedalea',()=>svLoad('bici.js','BICI',()=>svLoad('monte.js','MONTE_GEO',()=>{peRender();if(window.CRX&&CRX.ve())CRX.datos().then(()=>{if(!PESEL&&CRX.bici().length||PESEL&&!$('peMap'))peRender();});})));
 
 /* ---------- 🧺 NA DE PICNIC ---------- */
 svSec('picnic',`<div class="card"><b>🧺 NA de Picnic</b><div class="note">Merenderos y áreas recreativas de Navarra para comer en el campo.</div>
- <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:6px"><label class="note"><input type="checkbox" id="piB"> 🔥 Con barbacoa</label><label class="note"><input type="checkbox" id="piS"> 🌳 Con sombra</label></div>
+ <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:6px"><label class="note"><input type="checkbox" id="piB"> 🔥 Con barbacoa</label><label class="note"><input type="checkbox" id="piS"> 🌳 Con sombra</label><label class="note"><input type="checkbox" id="piA"> ⛲ Con fuente</label><label class="note"><input type="checkbox" id="piM"> 🪑 Con mesas</label></div>
  <div class="row"><input id="piQ" class="town" placeholder="🔎 Buscar pueblo o sitio…" style="flex:1;box-sizing:border-box"><button class="btn" id="piYo">📍 Cerca de mí</button></div></div>
  <div class="card" style="padding:6px"><canvas id="piMap" class="amMap"></canvas><div class="note" style="padding:4px 6px">🟢 área recreativa del Gobierno de Navarra · 🟠 merendero</div></div><div id="piF"></div><div id="piL">${cargando}</div>
  <div class="card" style="border-color:#ffb020"><div class="note">🔥 Antes de encender fuego mira si está permitido: en verano suele estar prohibido por riesgo de incendio. Llévate la basura y deja el sitio como lo encontraste.</div></div>`);
@@ -132,10 +136,12 @@ let PIM=null,PISEL=null,PIYO=false;
 function piList(){const M=window.MONTE_GEO,B=window.BICI,L=[];
   ((M&&M.FOREST_Sym_AreasRecForest&&M.FOREST_Sym_AreasRecForest.f)||[]).forEach(x=>L.push({k:'a',n:x.a.NOMBRE||'Área recreativa',pt:x.pt,barb:/s[ií]/i.test(x.a.BARBACOA||''),som:/sombra/i.test(x.a.VEGETACION||''),eq:x.a.EQUIPAMIEN||'',park:x.a.PARKING||'',veg:x.a.VEGETACION||'',pais:x.a.ELEPAISAJE||'',dem:x.a.DEMARCACIO||''}));
   ((B&&B.idena&&B.idena.serv)||[]).filter(x=>/merendero/i.test(x.a.N)).forEach(x=>{if(!L.some(y=>Math.abs(y.pt[0]-x.pt[0])<.0015&&Math.abs(y.pt[1]-x.pt[1])<.002))L.push({k:'m',n:'Merendero',pt:x.pt,p:x.a.D||''});});
-  return L;}
+  /* 30 dic. 2026: el Gobierno no dice en qué pueblo está cada área: se pone el más cercano */
+  const PB=(window.PUEBLOS&&PUEBLOS.pueblos)||[];if(PB.length)L.forEach(x=>{if(x.p)return;let b=null,m=99;PB.forEach(q=>{const d=km(x.pt[0],x.pt[1],q.pt[0],q.pt[1]);if(d<m){m=d;b=q;}});if(b){x.p=m<1?b.n:'a '+fmtN(m,m<10?1:0)+' km de '+b.n;x.pu=b.n;}});
+  return L.sort((a,b)=>(a.pu||a.p||'').localeCompare(b.pu||b.p||'','es')||a.n.localeCompare(b.n,'es'));}
 let PIL=null;
 function piRender(){if(!window.MONTE_GEO){$('piL').innerHTML=falta('Los merenderos');return;}if(!PIL)PIL=piList();
-  const q=N($('piQ').value),b=$('piB').checked,s=$('piS').checked;let L=PIL.filter(x=>(!b||x.barb)&&(!s||x.som)&&(!q||N(x.n+' '+x.p+' '+x.dem).includes(q)));
+  const q=N($('piQ').value),b=$('piB').checked,s=$('piS').checked,fa=$('piA').checked,ms=$('piM').checked;let L=PIL.filter(x=>(!fa||/fuente/i.test(x.eq))&&(!ms||/mesa/i.test(x.eq))&&(!b||x.barb)&&(!s||x.som)&&(!q||N(x.n+' '+x.p+' '+x.dem).includes(q)));
   if(PIYO&&MYPOS)L=L.map(x=>Object.assign(x,{dk:km(MYPOS.la,MYPOS.lo,x.pt[0],x.pt[1])})).sort((a,c)=>a.dk-c.dk);
   if(!PIM){PIM=NavMap('piMap',(x,P)=>{(window.__piV||[]).forEach(p=>{const [px,py]=P(p.pt[0],p.pt[1]);x.beginPath();x.arc(px,py,PISEL===p?8:p.k==='a'?5:3.5,0,7);x.fillStyle=p.k==='a'?'#2e7d32':'#ef6c00';x.fill();x.strokeStyle='#fff';x.lineWidth=PISEL===p?3:1;x.stroke();});},
     (px,py,M)=>{let best=null,bd=18;(window.__piV||[]).forEach(p=>{const [x,y]=M.P(p.pt[0],p.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=p;}});if(best){PISEL=best;M.draw();piFicha(best);}});setTimeout(()=>PIM.fit(41.9,43.3,-2.5,-0.7),30);}
@@ -151,9 +157,9 @@ function piFicha(p){$('piF').innerHTML=`<div class="card" id="piHr"></div><div c
     $('piW').innerHTML='<div class="row" style="margin-top:6px">'+j.daily.time.map((d,i)=>`<div style="flex:1;text-align:center"><div class="note">${i?new Date(d+'T12:00').toLocaleDateString(LOC,{weekday:'short'}):'Hoy'}</div><div style="font-size:24px">${wxIcon(j.daily.weather_code[i],12)}</div><b>${Math.round(j.daily.temperature_2m_max[i])}°</b><div class="note">☔ ${j.daily.precipitation_probability_max[i]}%</div></div>`).join('')+'</div>';};
   if(typeof ruHorasLugar==='function')ruHorasLugar($('piHr'),[[p.n,p.pt[0],p.pt[1]]],[p.n,p.p].filter(Boolean).join(' · '));else $('piHr').remove();
   $('piF').scrollIntoView({behavior:'smooth',block:'nearest'});}
-(function(){['piB','piS'].forEach(i=>$(i).onchange=piRender);$('piQ').oninput=piRender;
+(function(){['piB','piS','piA','piM'].forEach(i=>$(i).onchange=piRender);$('piQ').oninput=piRender;
   $('piYo').onclick=async()=>{try{await myPos();PIYO=true;piRender();PIM.fit(MYPOS.la-.12,MYPOS.la+.12,MYPOS.lo-.16,MYPOS.lo+.16);}catch(e){toast(e.message);}};})();
-svHook('picnic',()=>svLoad('monte.js','MONTE_GEO',()=>svLoad('bici.js','BICI',piRender)));
+svHook('picnic',()=>svLoad('monte.js','MONTE_GEO',()=>svLoad('bici.js','BICI',()=>svLoad('pueblos.js','PUEBLOS',piRender))));
 
 /* ---------- 🗺️ LOCALIDADES: comarcas, merindades y valles ---------- */
 const POI=[['cueva','🕳️','Cuevas','#5d4037'],['fuente','⛲','Fuentes','#0288d1'],['ruta','🥾','Rutas (salida)','#2e7d32'],['albergue','🎒','Albergues y campings','#00897b'],

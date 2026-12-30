@@ -40,6 +40,8 @@ const vuelve=()=>{RU.n=25;nota();ruLista();};
 if($('rpC1'))$('rpC1').onclick=e=>{const b=e.target.closest('button');if(!b)return;AP=b.dataset.a;$('rpC1').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(AP==='perro')carga(vuelve);else vuelve();};
 if($('rpC2'))$('rpC2').onclick=e=>{const b=e.target.closest('button');if(!b)return;MIAS=MIAS===b.dataset.m?'':b.dataset.m;mias();vuelve();};
 mias();
+window.ruHecha=r=>!!(lee()[cla(r)]||{}).h;
+const ca0=ruCardHtml;ruCardHtml=function(r){const h=ca0(r);return ruHecha(r)?h.replace('</b>',' <span style="color:#2e7d32">✓</span></b>'):h;};
 
 /* ---- ficha ---- */
 const HM=d=>String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');

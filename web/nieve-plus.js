@@ -65,7 +65,8 @@ function cota(){const {A,D}=nvDatos(),L=(A&&A.montana)||[],hoy=new Date().toDate
       return `<span><span>${E(k===0?T('Hoy'):k===1?T('Mañana'):new Date(f+'T12:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric'}))}</span><b>${m==null?E(T('Sin lluvia ni nieve')):m>2400?E(T('Lluvia, casi sin nieve')):m<=300?E(T('Hasta el fondo de los valles')):E(T('Hasta unos'))+' '+miles(Math.round(m/100)*100)+' m'}</b></span>`;});
     h+=`<details class="nvC"><summary style="cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center">${E(T('Los próximos 7 días, calculado'))} ▾</summary><div class="nvS7">${R.join('')}</div></details>`;}
   el.innerHTML=h?`<div class="card"><b>${E(T('¿Hasta dónde baja la nieve?'))}</b>${h}</div>`:'';}
-async function via(){let L=null;try{if(window.vialCarga)L=(await vialCarga()).L||[];}catch(e){}
+async function via(){let L=null;try{if(window.vialCarga){const v=await vialCarga();if(v&&v.t&&!v.fallo)L=v.L||[];}}catch(e){}
+  if(!L){$('nvVia').innerHTML=E(T('No hemos podido mirar los avisos de Tráfico. Pregunta en el 011 o en el 848 423 500.'));return;}
   const n=(L||[]).filter(r=>/snow|ice|Chains|Tyres|Icy|frost/i.test((r.que||[]).join()));
   $('nvVia').innerHTML=n.length?`<b>❄️ ${E(T('Ahora hay carreteras con nieve o hielo'))}:</b> ${E(n.slice(0,6).map(r=>(r.car||'')+(r.mun&&r.mun[0]?' ('+r.mun[0]+')':'')).join(', '))}${n.length>6?'…':''}`:E(T('Ahora Tráfico no avisa de nieve en ninguna carretera de Navarra. Puede haberla y no salir aquí: si vas a un puerto, llama antes.'));}
 let visto=false;

@@ -341,7 +341,7 @@ svSec('super',`<div class="card"><b>🛒 Mercados, mercadillos y supermercados</
   <div class="note" style="margin:0 6px 10px">Puede faltar alguno o haber cambiado el horario: si ves un error, avísanos por el buzón.</div>`);
 function suHorario(h){if(!h)return '';return esc(h).replace(/\bMo\b/g,'lun').replace(/\bTu\b/g,'mar').replace(/\bWe\b/g,'mié').replace(/\bTh\b/g,'jue').replace(/\bFr\b/g,'vie').replace(/\bSa\b/g,'sáb').replace(/\bSu\b/g,'dom').replace(/\bPH\b/g,'festivos').replace(/\boff\b/g,'cerrado').replace(/;\s*/g,' · ');}
 function suRender(){const el=$('suList');$('suSeg').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===SUV));
-  svLoad('tiendas.js','TIENDAS',ok=>{const T=window.TIENDAS;if(!ok||!T){el.innerHTML='<div class="note">Los supermercados llegarán con la próxima actualización de datos.</div>';return;}
+  svLoad('tiendas.js','TIENDAS',ok=>{const T=window.TIENDAS;if(!ok||!T){el.innerHTML='<div class="note">No se han podido cargar los mercados. Prueba en un rato.</div>';return;}
     const sm=$('suM');sm.style.display=SUV==='super'?'':'none';
     if(SUV==='super'&&!sm.dataset.ok){sm.dataset.ok=1;const C={};T.super.forEach(a=>{const k=a[1]||'';if(k)C[k]=(C[k]||0)+1;});
       sm.innerHTML='<option value="">Todas las cadenas</option>'+Object.entries(C).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<option value="${esc(k)}">${esc(k)} (${n})</option>`).join('');sm.value=SUM;}

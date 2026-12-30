@@ -42,7 +42,7 @@ html body section.ecOn>#pvSec .cfFirma{bottom:18px!important}
 html body section.ecOn>.note,html body section.ecOn>p,html body section.ecOn>h2,html body section.ecOn>h3,html body section.ecOn>.cfCred,html body section.ecOn>.cfCred a,html body section.ecOn>.fsCred{color:rgba(255,255,255,.82)!important}
 /* 21 dic. 2026 (Sonia: «los textos de final de página, casi siempre fuentes, no suelen verse»): el pie (fuente oficial, datos,
    proyecto independiente y crédito de la foto) en letra blanca sobre una franja oscura, para que se lea con cualquier foto detrás */
-html body section.ecOn>.bnaPie,html body section.ecOn>.bnaLeg,html body section.ecOn>.cfCred,html body section.ecOn>.fsCred{color:#fff!important;opacity:1!important;background:rgba(12,22,16,.62)!important;border:0!important;border-radius:14px!important;padding:10px 12px!important;margin-left:0!important;margin-right:0!important;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+html body section.ecOn>.note:not(:empty),html body section.ecOn>.bnaPie,html body section.ecOn>.bnaLeg,html body section.ecOn>.cfCred,html body section.ecOn>.fsCred{color:#fff!important;opacity:1!important;background:rgba(12,22,16,.62)!important;border:0!important;border-radius:14px!important;padding:10px 12px!important;margin-left:0!important;margin-right:0!important;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 html body section.ecOn>.bnaPie *,html body section.ecOn>.bnaLeg *,html body section.ecOn>.cfCred *{color:#fff!important;opacity:1!important}
 html body section.ecOn>.bnaPie .na,html body section.ecOn>.bnaLeg .na,html body section.ecOn>.note .na{color:#ff9d80!important}
 /* 21 dic. 2026 (Sonia): las notas y los rótulos sueltos que van directamente sobre la foto (no dentro de un cuadro), en blanco */
