@@ -514,3 +514,11 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Una historia nueva: empezar por lo más llamativo del pueblo, frases cortas, palabras de la calle y nada de copiar frases de la fuente.
 - El apartado «FUENTES» del final del texto se escribe igual que siempre («Navarchivo; Wikipedia.»); la app lo enseña como números (`fuPie` en `web/fuentes-num.js`).
 - Pendiente: contrastar con Navarchivo, y mirar el resto de historias (unas 200) contra la enciclopedia.
+
+## Nieve, segunda parte (30 dic. 2026)
+- `web/nieve-plus.js` (mapa, hasta dónde baja, esquí, ir en coche, con críos). Los datos siguen en `web/temas.js` (`nvRender`, `window.nvDatos`).
+- Aludes: AEMET suele dar dos niveles según la altura; se enseña el más alto y la frase entera.
+- La cota sale de la frase de «Precipitaciones» de la predicción de montaña (`nvCotaMin`). Los 7 días son un cálculo: altura de los 0 °C menos 300 m.
+- El parte de Larra-Belagua no se copia: solo teléfono y enlace. Para enseñarlo dentro de la app hay que pedir permiso.
+- Colores de Tráfico: campaña 2026-2027, repasar cada otoño. Precios de esquí: tarifas 2025/2026.
+- Si Tráfico no avisa de nada, no se dice «no hay nieve»: el aviso vacío no lo demuestra.
