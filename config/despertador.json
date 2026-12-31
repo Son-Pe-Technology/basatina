@@ -1,0 +1,37 @@
+{
+ "nota": "Robots que lanza el despertador del HP (raspberry/despertador). Lo lee cada 5 minutos. Horas de Madrid, en múltiplos de 5. dias: 0 = lunes … 6 = domingo. fecha: solo ese día.",
+ "cada": [
+  {"robot": "noticias.yml", "minutos": 30, "desfase": 17},
+  {"robot": "ia.yml", "minutos": 120, "desfase": 5, "de_a": [6, 23], "entradas": {"tarea": "noticias"}},
+  {"robot": "ia.yml", "minutos": 1440, "desfase": 340, "entradas": {"tarea": "hoy"}},
+  {"robot": "admin-avisos.yml", "minutos": 10, "desfase": 3},
+  {"robot": "rios-norte.yml", "minutos": 10, "desfase": 3},
+  {"robot": "radar.yml", "minutos": 30, "desfase": 7},
+  {"robot": "vialidad.yml", "minutos": 30, "desfase": 7},
+  {"robot": "lluvia.yml", "minutos": 60, "desfase": 12},
+  {"robot": "curiosas.yml", "minutos": 360, "desfase": 23, "de_a": [6, 20]},
+  {"robot": "aemet-municipios.yml", "minutos": 240, "desfase": 37},
+  {"robot": "tiempo-mapa.yml", "minutos": 180, "desfase": 41},
+  {"robot": "pages.yml", "minutos": 180, "desfase": 41},
+  {"robot": "deporte.yml", "minutos": 10080, "desfase": 5640},
+  {"robot": "deporte.yml", "minutos": 10080, "desfase": 6180},
+  {"robot": "deporte.yml", "minutos": 10080, "desfase": 9060},
+  {"robot": "viaje.yml", "minutos": 360, "desfase": 23, "de_a": [6, 22]}
+ ],
+ "fijos": [
+  {"robot": "reyno.yml", "horas": ["10:05"], "dias": [5]},
+  {"robot": "guardias.yml", "horas": ["02:25", "08:10", "13:40", "18:35"]},
+  {"robot": "luz.yml", "horas": ["20:20", "20:35", "20:55", "21:30"]},
+  {"robot": "agenda-cultural.yml", "horas": ["06:30"]},
+  {"robot": "abiertos.yml", "horas": ["06:25"]},
+  {"robot": "energia.yml", "horas": ["06:15"]},
+  {"robot": "voluntariado.yml", "horas": ["06:55"]},
+  {"robot": "ocio.yml", "horas": ["07:35"]},
+  {"robot": "satelite.yml", "horas": ["08:25"]},
+  {"robot": "aludes.yml", "horas": ["08:45", "16:45"]},
+  {"robot": "estaciones.yml", "horas": ["04:25", "07:25", "10:25", "16:25", "20:25"]},
+  {"robot": "comunidad.yml", "horas": ["03:25"]},
+  {"robot": "copia.yml", "horas": ["04:15"], "dias": [6]},
+  {"robot": "frescura.yml", "horas": ["09:50"]}
+ ]
+}
