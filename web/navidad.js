@@ -6,12 +6,16 @@
    - Para gastar poca batería: pocos copos, 30 imágenes por segundo, y parada fuera del Inicio o con la app tapada.
    - Con «reducir movimiento» en el móvil: luces fijas y sin nieve. En el Modo Aitona, sin nieve.
    Del 24 de diciembre al 6 de enero (incluidos), todos los años. Se quita sola.
+   🍇 Nochevieja y Año Nuevo (31 dic. 2026, lo pidió Pedro): el 31 de diciembre y el 1 de enero caen racimos y uvas sueltas en vez de copos.
+   El 2 de enero vuelven los copos solos. Para probar las uvas otro día: localStorage.bnaUvas='1'.
    Para probarlo otro día: localStorage.bnaNavidad='1' (y quitarlo luego).
    ===================================================================== */
 (function(){
 const toca=()=>{let p=false;try{p=localStorage.getItem('bnaNavidad')==='1';}catch(e){}
   const d=new Date(),m=d.getMonth(),n=d.getDate();return p||(m===11&&n>=24)||(m===0&&n<=6);};
 if(!toca())return;
+const esUvas=()=>{try{if(localStorage.getItem('bnaUvas')==='1')return true;}catch(e){}const d=new Date(),m=d.getMonth(),n=d.getDate();return(m===11&&n===31)||(m===0&&n===1);};
+let uvas=esUvas();
 const sec=document.getElementById('t-mtiempo');if(!sec)return;
 const quieto=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 let nieve=true;try{nieve=localStorage.getItem('bnaNieve')!=='0';}catch(e){}
@@ -50,20 +54,32 @@ const dib=copo=>{const c=document.createElement('canvas');c.width=c.height=48;co
   if(!copo){q.beginPath();q.arc(0,0,13,0,7);q.fillStyle='#fff';q.fill();q.lineWidth=3;q.strokeStyle='#9cc4e2';q.stroke();return c;}
   [['#8dbbdd',6],['#fff',2.4]].forEach(([s,g])=>{q.strokeStyle=s;q.lineWidth=g;for(let i=0;i<6;i++){q.save();q.rotate(i*Math.PI/3);q.beginPath();q.moveTo(0,0);q.lineTo(0,-19);q.moveTo(-6,-16);q.lineTo(0,-10);q.lineTo(6,-16);q.stroke();q.restore();}});return c;};
 const DB=[dib(true),dib(false)];
+// 🍇 racimo y uva suelta, de uva blanca (la de las campanadas)
+const uva=(q,a,b,R)=>{const g=q.createRadialGradient(a-R*.35,b-R*.4,R*.1,a,b,R);g.addColorStop(0,'#eef7b4');g.addColorStop(.5,'#b5d25a');g.addColorStop(1,'#7fa32f');
+  q.beginPath();q.ellipse(a,b,R*.92,R,0,0,7);q.fillStyle=g;q.fill();q.lineWidth=R*.13;q.strokeStyle='#5f7f22';q.stroke();
+  q.beginPath();q.ellipse(a-R*.32,b-R*.42,R*.16,R*.27,.5,0,7);q.fillStyle='rgba(255,255,255,.85)';q.fill();};
+const dibUva=racimo=>{const c=document.createElement('canvas');c.width=c.height=144;const q=c.getContext('2d');q.lineCap='round';q.strokeStyle='#7a5a2e';
+  if(!racimo){q.lineWidth=7;q.beginPath();q.moveTo(72,34);q.quadraticCurveTo(74,18,86,10);q.stroke();uva(q,72,84,50);return c;}
+  q.lineWidth=6;q.beginPath();q.moveTo(72,36);q.quadraticCurveTo(70,18,80,5);q.stroke();
+  q.beginPath();q.moveTo(74,26);q.bezierCurveTo(84,4,112,4,124,16);q.bezierCurveTo(118,34,94,40,74,26);q.fillStyle='#4f9a3a';q.fill();q.lineWidth=2.5;q.strokeStyle='#2f6b24';q.stroke();
+  q.beginPath();q.moveTo(76,26);q.quadraticCurveTo(98,16,118,17);q.stroke();
+  [[4,42],[3,62],[4,80],[3,98],[2,114],[1,129]].forEach(([n,b])=>{for(let i=0;i<n;i++)uva(q,72+(i-(n-1)/2)*24,b,13.5);});return c;};
+const DU=[dibUva(true),dibUva(false)];
 const nuevo=arr=>({x:Math.random()*W,y:arr?-20:Math.random()*H,r:az(5,11),v:az(22,52),o:az(0,6.3),a:az(8,22),g:az(-.6,.6),t:Math.random()<.6?0:1,p:az(.55,.95)});
-function mide(){D=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;const n=Math.min(46,Math.round(W*H/9000));F=Array.from({length:n},()=>nuevo(false));}
+function mide(){D=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;const n=uvas?Math.min(26,Math.round(W*H/15000)):Math.min(46,Math.round(W*H/9000));F=Array.from({length:n},()=>nuevo(false));}
 function pinta(t){raf=requestAnimationFrame(pinta);const dt=t-ant;if(dt<32)return;ant=t;const s=Math.min(dt,100)/1000;
   x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);
   for(let i=0;i<F.length;i++){const f=F[i];f.y+=f.v*s;f.o+=s*.9;if(f.y>H+20){F[i]=nuevo(true);continue;}
-    const l=f.t?f.r*1.3:f.r*2;x.save();x.globalAlpha=f.p;x.translate(f.x+Math.sin(f.o)*f.a,f.y);x.rotate(f.o*f.g);x.drawImage(DB[f.t],-l/2,-l/2,l,l);x.restore();}}
+    const l=uvas?(f.t?f.r*1.9:f.r*4.2):(f.t?f.r*1.3:f.r*2);x.save();x.globalAlpha=uvas?Math.max(.85,f.p):f.p;x.translate(f.x+Math.sin(f.o)*f.a,f.y);x.rotate(uvas?Math.sin(f.o)*.35:f.o*f.g);x.drawImage((uvas?DU:DB)[f.t],-l/2,-l/2,l,l);x.restore();}}
 const enInicio=()=>sec.offsetParent!==null;
-function mira(){const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
+function mira(){const u=esUvas();if(u!==uvas){uvas=u;F=[];ponBot();}const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
   const si=!quieto&&nieve&&!document.hidden&&enInicio()&&!document.body.classList.contains('aitona')&&toca();
   if(si&&!raf){if(!cv.isConnected)document.body.appendChild(cv);cv.style.display='';if(!F.length||W!==innerWidth||H!==innerHeight)mide();ant=performance.now();raf=requestAnimationFrame(pinta);}
   else if(!si&&raf){cancelAnimationFrame(raf);raf=0;cv.style.display='none';}}
 const bot=document.getElementById('nvBot');
-if(bot){const pon=()=>{bot.classList.toggle('no',!nieve);bot.setAttribute('aria-label',nieve?'Quitar la nieve':'Poner la nieve');bot.setAttribute('aria-pressed',String(nieve));};pon();
-  bot.onclick=()=>{nieve=!nieve;try{localStorage.setItem('bnaNieve',nieve?'1':'0');}catch(e){}pon();mira();};}
+function ponBot(){if(!bot)return;bot.textContent=uvas?'🍇':'❄️';bot.classList.toggle('no',!nieve);const q=uvas?'las uvas':'la nieve';bot.setAttribute('aria-label',(nieve?'Quitar ':'Poner ')+q);bot.setAttribute('aria-pressed',String(nieve));}
+if(bot){ponBot();
+  bot.onclick=()=>{nieve=!nieve;try{localStorage.setItem('bnaNieve',nieve?'1':'0');}catch(e){}ponBot();mira();};}
 addEventListener('resize',()=>{if(raf&&(W!==innerWidth||Math.abs(H-innerHeight)>120))mide();ancho=0;mira();});
 document.addEventListener('visibilitychange',mira);
 if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(){const r=_st.apply(this,arguments);setTimeout(mira,60);return r;};}
