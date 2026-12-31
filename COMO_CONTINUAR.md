@@ -547,3 +547,9 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - Gasolineras: el Ministerio pasó a `energia.serviciosmin.gob.es` el 2 de diciembre. Desde GitHub no contesta y `tools/viaje.py` usa el fichero del Geoportal de Gasolineras. El móvil y la web piden los precios en directo (`gsLive`). «Abiertas ahora»: `gsAbre`.
 - Autobuses entre pueblos: `nbus.navarra.es`. Paradas de villavesa: `tuvillavesa.es/es/qr-stops?parada=N`.
 - Teléfono de carreteras: 848 423 500 (en «El tiempo en las carreteras» estaba 948).
+
+## Pueblos y turismo, y vigilancia de datos (31 dic. 2026)
+- `web/turismo-plus.js`: recetas de temporada, aviso de festivo en los mercadillos y «¿Cuántos sois?» en Dónde dormir.
+- `tools/frescura.py` + `frescura.yml`: cada día mira la fecha de los datos y la última copia de seguridad. Si algo está viejo, falla y llega el correo de GitHub.
+- La copia de seguridad fallaba desde el 6 de diciembre por un nombre con ñ (`tools/firestore_copia.py`).
+- Desde el 21-25 de diciembre, varias webs de navarra.es no contestan a GitHub: guardias, restaurantes y alojamientos, agenda cultural.
