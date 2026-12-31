@@ -16,6 +16,11 @@ P = 'basatina-9a8b5'
 RAIZ = f'https://firestore.googleapis.com/v1/projects/{P}/databases/(default)/documents'
 
 
+def q(ruta):
+    """31 dic. 2026: los nombres con ñ, tildes o espacios («Peñas»…) hay que codificarlos; si no, la copia fallaba entera desde el 6 de diciembre"""
+    return urllib.parse.quote(ruta, safe='/')
+
+
 def pide(url, datos=None, tok=None):
     h = {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + tok}
     r = urllib.request.Request(url, data=json.dumps(datos).encode() if datos is not None else None, headers=h)
@@ -44,7 +49,7 @@ def colecciones(padre, tok):
 def documentos(padre, col, tok):
     out, page = [], ''
     while True:
-        j = pide(f'{padre}/{col}?pageSize=300&showMissing=false' + (f'&pageToken={urllib.parse.quote(page)}' if page else ''), tok=tok)
+        j = pide(f'{padre}/{q(col)}?pageSize=300&showMissing=false' + (f'&pageToken={urllib.parse.quote(page)}' if page else ''), tok=tok)
         out += j.get('documents', [])
         page = j.get('nextPageToken')
         if not page: return out
@@ -56,7 +61,7 @@ def copia(padre, tok, todo, cuenta):
         for d in docs:
             nombre = d['name'].split('/documents/', 1)[1]
             todo[nombre] = d.get('fields', {})
-            copia(f'{RAIZ}/{nombre}', tok, todo, cuenta)          # subcolecciones, si las hubiera
+            copia(f'{RAIZ}/{q(nombre)}', tok, todo, cuenta)          # subcolecciones, si las hubiera
         cuenta[col] = cuenta.get(col, 0) + len(docs)
 
 
@@ -68,7 +73,7 @@ def main():
     tok = token(json.loads(sa))
     todo, cuenta = {}, {}
     copia(RAIZ, tok, todo, cuenta)
-    with open(salida, 'w') as f:
+    with open(salida, 'w', encoding='utf-8') as f:
         json.dump({'proyecto': P, 'fecha': datetime.datetime.now(datetime.timezone.utc).isoformat(),
                    'documentos': todo}, f, ensure_ascii=False)
     print('Copia hecha:', sum(cuenta.values()), 'documentos ·', dict(sorted(cuenta.items())))

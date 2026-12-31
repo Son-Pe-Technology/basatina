@@ -27,7 +27,7 @@ BASE = f'projects/{P}/databases/(default)/documents'
 def main():
     if len(sys.argv) < 2:
         print(__doc__); sys.exit(1)
-    datos = json.load(open(sys.argv[1]))
+    datos = json.load(open(sys.argv[1], encoding='utf-8'))
     de_verdad = '--de-verdad' in sys.argv
     solo = sys.argv[sys.argv.index('--solo') + 1] if '--solo' in sys.argv else None
     docs = {k: v for k, v in datos['documentos'].items() if not solo or k.split('/')[0] == solo}
