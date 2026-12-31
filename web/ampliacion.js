@@ -388,7 +388,7 @@ window.amTerri=cb=>svLoad('territorio.js','TERRI',cb);
 /* ---------- 6. CARRETERAS: el tiempo en los próximos 3 días ---------- */
 svSec('vias3',`<div class="card"><b>🌨️ El tiempo en las carreteras (próximos 3 días)</b><div class="note">Nieve, hielo, niebla, viento fuerte y lluvia intensa previstos en los puertos y en las principales zonas de Navarra. Es una previsión: antes de salir mira las incidencias de verdad.</div>
  <div class="seg amSeg" id="v3D"></div></div><div class="card" style="padding:6px"><canvas id="v3Map" class="amMap"></canvas><div class="note" id="v3Leg" style="padding:4px 6px"></div></div><div id="v3L"><div class="card"><div class="note">Cargando previsión…</div></div></div>
- <div class="card"><div class="st"><b>Estado de las carreteras (Gobierno de Navarra)</b><a href="tel:948423500">948 423 500</a></div><div class="row"><button class="btn" onclick="showTab('incid')">🚧 Incidencias de ahora</button><button class="btn" onclick="showTab('puertos')">🏔️ Puertos</button></div></div>`);
+ <div class="card"><div class="st"><b>Estado de las carreteras (Gobierno de Navarra)</b><a href="tel:848423500">848 423 500</a></div><div class="row"><button class="btn" onclick="showTab('incid')">🚧 Incidencias de ahora</button><button class="btn" onclick="showTab('puertos')">🏔️ Puertos</button></div></div>`);
 nuevo('vias3','Carreteras','🌨️ El tiempo en las carreteras (3 días)','carretera','i-vias3','r');
 const V3R=[['nieve','❄️','Nieve','#1e88e5'],['hielo','🧊','Hielo','#00acc1'],['niebla','🌫️','Niebla','#78909c'],['viento','💨','Viento fuerte','#8e24aa'],['lluvia','🌧️','Lluvia intensa','#3949ab']];
 let V3=null,V3D=0,V3M=null;

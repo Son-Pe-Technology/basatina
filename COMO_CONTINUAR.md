@@ -542,3 +542,8 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - `web/salud-plus.js`: «¿Dónde voy ahora?» (`saDonde`), 5 centros de urgencias y 45 puntos de atención continuada (`SNU`, `PAC`), limpieza de repetidos y fecha de las guardias. `FEST` lleva los festivos de 2027: renovarlos cada año, también `BT_FEST` en `batidas.js`.
 - La lista de centros usaba el id `ceList`, el mismo que Cerca, y no se veía: ahora es `hsList`. Antes de poner un id nuevo, comprobar que no existe.
 - Guardias: datosabiertos.navarra.es no contesta al robot desde el 25 dic. 2026; hay datos hasta el 3 de enero.
+
+## Carreteras y transporte: repaso del 31 dic. 2026
+- Gasolineras: el Ministerio pasó a `energia.serviciosmin.gob.es` el 2 de diciembre. Desde GitHub no contesta y `tools/viaje.py` usa el fichero del Geoportal de Gasolineras. El móvil y la web piden los precios en directo (`gsLive`). «Abiertas ahora»: `gsAbre`.
+- Autobuses entre pueblos: `nbus.navarra.es`. Paradas de villavesa: `tuvillavesa.es/es/qr-stops?parada=N`.
+- Teléfono de carreteras: 848 423 500 (en «El tiempo en las carreteras» estaba 948).
