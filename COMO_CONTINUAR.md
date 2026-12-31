@@ -554,3 +554,7 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - La copia de seguridad fallaba desde el 6 de diciembre por un nombre con ñ (`tools/firestore_copia.py`).
 - Desde el 21-25 de diciembre, varias webs de navarra.es no contestan a GitHub: guardias, restaurantes y alojamientos, agenda cultural.
 - **Datos de Navarra desde el HP (31 dic. 2026)**: `raspberry/navarra/` (con `instalar.sh`) baja farmacias de guardia y turismo y los deja en `<rutas_casa>/radar/navarra-….dat`. `tools/casa.py` los usa si la web no contesta a GitHub.
+
+**⚠️ Avisos de AEMET en Navarra, al móvil (31 dic. 2026, Pedro).** `tools/avisos_aemet.py` + `avisos-aemet.yml`: lee Meteoalarm y manda al tema «avisos» (y a los iPhone por `cola_push`) una sola notificación por aviso (tipo + zona); se repite solo si sube de color. De 23 a 7 h solo los rojos. Lo ya avisado, en Firestore `admin/push_aemet`, que se guarda antes de mandar. Sale con `workflow_run` detrás de «Avisos de lo pendiente (administradores)», cada 10 min. Para ver el texto sin mandar nada: Actions → «Avisos de AEMET al móvil» → modo «ver».
+
+**🔑 Llave del despertador del HP:** renovada el 31 dic. 2026, caduca el **1 ene. 2028**. Con la llave mala el despertador no lanza ningún robot (pasó el 31 dic. 2026 de 5:35 a 14:25). Se ve en el HP con `grep despertador /datos/radar/registro.log | tail -n 3` (FALLOS … 401).

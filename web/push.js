@@ -12,7 +12,7 @@
 (function(){
 const $=id=>document.getElementById(id);
 const PU_T=[['desaparecidos','🔎 Desaparecidos en Navarra','En cuanto sale una alerta de «se busca» (personas o animales) en los medios navarros.'],
-            ['avisos','📢 Avisos importantes de BasatiNA','Muy pocos: novedades grandes de la app o algo que debas saber.']];
+            ['avisos','📢 Avisos importantes de BasatiNA','Los avisos de AEMET en Navarra (nieve, viento, lluvia…), una vez cada uno, y muy de vez en cuando alguna novedad de la app.']];
 const nat=()=>typeof APP!=='undefined'&&APP&&window.AndroidNet&&typeof window.AndroidNet.setPush==='function';
 const P=()=>Object.assign({desaparecidos:false,avisos:false,admin:false},CFG.push||{});
 /* 🔔 26 nov. 2026: aviso a los administradores de lo pendiente (tema «admin», necesita la app 5.7 / código 37).

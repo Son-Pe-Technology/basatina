@@ -1,0 +1,39 @@
+# ⚠️ Avisos de AEMET en Navarra, al móvil (31 dic. 2026, lo pidió Pedro). Programa: tools/avisos_aemet.py
+# Sale detrás de «Avisos de lo pendiente», que el despertador del HP lanza cada 10 minutos. Si se cambia el «name» de
+# admin-avisos.yml, hay que cambiarlo aquí. El horario de GitHub es la reserva.
+name: Avisos de AEMET al móvil
+on:
+  workflow_run:
+    workflows: ['Avisos de lo pendiente (administradores)']
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '4,34 * * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'ver (solo enseña el texto), prueba (tema «avisos-prueba») o de-verdad'
+        default: 'ver'
+        type: choice
+        options: [ver, prueba, de-verdad]
+permissions:
+  contents: read
+concurrency: avisos-aemet
+jobs:
+  avisos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: tools
+      - name: Mirar los avisos y mandarlos
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          MODO: ${{ github.event.inputs.modo }}
+        run: |
+          pip install --quiet google-auth requests
+          if [ "$MODO" = "ver" ]; then python3 tools/avisos_aemet.py --ver; exit; fi
+          if [ "$MODO" = "prueba" ]; then export PUSH_PRUEBA=1; fi
+          python3 tools/avisos_aemet.py
