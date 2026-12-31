@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "cb5cdc8ac5c8",
+   "pub": "2026-12-31T19:05Z",
+   "titulo": "Sofocado un incendio en la cocina de una vivienda en Milagro",
+   "texto": "Las llamas en la cocina de una vivienda de Milagro fueron extinguidas ayer por la tarde tras aproximadamente una hora de trabajo de los equipos de emergencia. El aviso llegó alrededor de las 16:30 y no se registraron personas afectadas.\n\nAl lugar acudieron una patrulla de la Guardia Civil de Castejón, junto con los servicios de emergencia, que desplegaron dos autobombas, un vehículo todoterreno y una ambulancia a modo de precaución. Durante la intervención, los agentes colaboraron con los bomberos en las labores de extinción y recogida de información sobre las circunstancias del suceso.\n\nLos daños quedaron limitados a la cocina donde se originó el fuego, sin que se apreciaran otras afecciones en el resto de la vivienda.",
+   "pueblo": "Milagro",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/31/extinguido-heridos-incendio-cocina-vivienda-milagro-847790-22.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-incendio-en-la-cocina-de-una-vivienda-de-milagro-causa-danos-materiales-sin-dejar-heridos/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "b35529b44e9e",
+   "pub": "2026-12-31T19:05Z",
+   "titulo": "Pamplona adjudica las obras de transformación de la plaza Santa Ana",
+   "texto": "El Ayuntamiento de Pamplona ha formalizado el contrato para remodelar la plaza de Santa Ana del Casco Antiguo. Una empresa ejecutará el proyecto por 1.492.985,12 euros, con inicio previsto en febrero de 2027 y una duración de nueve meses.\n\nEl nuevo diseño, conocido como Basoa, contempla una plaza de 3.430 metros cuadrados en la que casi la mitad del espacio se destinará a vegetación. Se plantarán más de 75 árboles para crear un entorno naturalizado que actúe como zona de refugio ante el cambio climático. Las obras incluirán también pavimentación, redes de servicios, sistemas de drenaje ecológico, iluminación, mobiliario y señalización.\n\nLa intervención preservará elementos históricos del lugar, como dos estructuras medievales: los pozos antiguos y la noria de sangre. Ambas se recuperarán parcialmente para integrarse en el nuevo conjunto, manteniendo su valor cultural y patrimonial. Alrededor de las áreas de actividad se creará un perímetro vegetal que mejorará la privacidad de los locales comerciales y viviendas colindantes.\n\nDurante la ejecución se realizará seguimiento arqueológico continuo, con especial atención a la gestión de residuos, seguridad y salud en la obra. La remodelación forma parte de los planes municipales para revitalizar el Casco Antiguo.",
+   "pueblo": "Pamplona",
+   "cat": "Pamplona",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-casco-viejo/adjudicado-el-contrato-para-ejecutar-las-obras-de-reurbanizacion-de-la-plaza-de-santa-ana-que-se-preven-iniciar-durante/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/31/obras-reurbanizacion-plaza-santa-ana-comenzaran-febrero-duraran-9-meses-847744-16.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "e14a2a06b983",
    "pub": "2026-12-31T17:32Z",
    "titulo": "Refuerzo de seguridad en las San Silvestres y Nochevieja en toda Navarra",
@@ -2574,48 +2612,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "b2d7dd7aaf69",
-   "pub": "2026-12-22T15:05Z",
-   "titulo": "Sanitarios de FP reclaman igualdad en la clasificación profesional navarra",
-   "texto": "El Sindicato de Técnicos de Enfermería (SAE) ha convocado este martes concentraciones en cinco centros sanitarios navarros para protestar contra lo que considera una discriminación en el Anteproyecto de Ley Foral del Estatuto del Personal al servicio de las Administraciones Públicas de Navarra. Los técnicos sanitarios reclaman que se les incluya en el mismo sistema de encuadramiento profesional que reciben otros funcionarios con formación de nivel medio o superior.\n\nSegún la secretaria autonómica de SAE, Begoña Ruiz, el artículo 15 del anteproyecto expulsa a estos profesionales del régimen foral general, remitiendo su clasificación a la normativa estatal. Las movilizaciones se han producido en el Hospital García Orcoyen de Estella, el Hospital Reina Sofía de Tudela, la Clínica Ubarmin de Elcano, y en Pamplona en el Centro San Francisco Javier y la explanada del Centro de Consultas Príncipe de Viana.\n\nEl sindicato denuncia un agravio comparativo: funcionarios públicos con titulación de Formación Profesional Grado Medio accederían al subnivel C1, y los de Grado Superior al nivel B. Sin embargo, los sanitarios con idéntica formación quedarían excluidos de este reconocimiento. Ruiz advierte de que remitir a estos profesionales a la legislación estatal los dejaría en una situación de incertidumbre jurídica, sin claridad sobre si una eventual reforma estatal se aplicaría inmediatamente en Navarra o requeriría ajustes posteriores.\n\nEl sindicato subraya que, a diferencia de otras regiones, los sanitarios navarros son funcionarios forales cuya regulación profesional corresponde exclusivamente a Navarra, no al Estado. Por ello, SAE considera innecesario remitirlos a la normativa estatal para derechos que ya se regulan en la comunidad foral. La organización ha presentado una propuesta de modificación a los grupos políticos y ha fijado una reunión para el 8 de enero de 2027 con el consejero de Salud para abordar esta cuestión y la deuda pendiente en los niveles C y D.\n\nRuiz ha señalado que las movilizaciones continuarán hasta conseguir cambios en el texto: \"Entendemos que el sistema sanitario público navarro debe velar por la dignidad de los profesionales y por un trato igualitario, evitando que dentro de la Administración Foral exista personal de categorías distintas por razones injustificadas\".",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/los-tecnicos-sanitarios-exigen-estar-incluidos-en-la-clasificacion-profesional-foral-de-navarra/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/tecnicos-sanitarios-exigen-inclusion-regimen-general-clasificacion-navarra-846845-15.html"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "56278332e7b3",
-   "pub": "2026-12-22T13:15Z",
-   "titulo": "Dos atropellos en Pamplona dejan a dos mujeres hospitalizadas",
-   "texto": "Pamplona ha registrado dos accidentes de tráfico en menos de veinte minutos este martes por la mañana que han dejado a dos mujeres ingresadas en el Hospital Universitario de Navarra. El primero ocurrió a las 09:55 en la calle Arrieta, donde un vehículo atropelló a una mujer que sufrió múltiples contusiones. Poco después, alrededor de las 10:15, una motocicleta impactó contra otra mujer en la calle Serafín Olave, causándole un traumatismo en la zona de la cadera.\n\nEn ambos casos, la Policía Municipal acudió al lugar de los hechos. La primera víctima fue atendida por una ambulancia de soporte vital avanzado, mientras que en el segundo caso se movilizó un equipo de soporte vital básico. Las dos fueron trasladadas al hospital con pronóstico reservado.\n\nLos accidentes ponen de relieve los riesgos en las vías de Pamplona, donde los atropellos afectan a peatones de muy diferentes edades. Las autoridades no han ofrecido información sobre las circunstancias exactas de ambos sucesos ni sobre las causas que los provocaron.",
-   "pueblo": "Pamplona",
-   "cat": "Sucesos",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/dos-heridas-28-84-anos-sendos-atropellos-pamplona-846830-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-iturrama/herida-una-mujer-de-84-anos-tras-ser-atropellada-por-una-moto-en-iturrama/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ensanches/una-mujer-de-28-anos-herida-tras-ser-atropellada-en-la-calle-arrieta-de-pamplona/"
-    }
-   ]
   }
  ],
- "t": "2026-12-31T17:05Z"
+ "t": "2026-12-31T19:05Z"
 }
