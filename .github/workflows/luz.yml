@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '7,37 13-21 * * *'   # GitHub se salta pasadas y las retrasa horas (30 dic. 2026): la que entre por la tarde se queda esperando a las 20:16
     - cron: '12 23,3,5,7 * * *'
+  workflow_run:   # 31 dic. 2026: GitHub no lanzó ninguna pasada de tarde. Sale detrás del radar, que lanza el HP cada 30 minutos
+    workflows: ['Radar Rainbow (caché central)']
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths: ['tools/luz.py', '.github/workflows/luz.yml']
