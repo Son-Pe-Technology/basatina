@@ -1,18 +1,38 @@
 # 📜 Aviso al móvil el sábado que sale cada tomo de «Historia de un Reyno» (tools/reyno_aviso.py).
-# Los sábados a las 9:05 UTC (10:05 en Madrid en invierno) o a mano desde Actions.
+# A las 10:05 lo lanza el despertador del HP (config/despertador.json); el horario de GitHub, que se retrasa horas, queda de reserva.
+# Si hoy ya ha salido bien una vez, no se repite: así no llega el aviso dos veces. Para repetirlo a mano: «forzar».
 name: Historia de un Reyno (aviso)
 on:
   schedule:
     - cron: '5 9 * * 6'
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Mandarlo aunque hoy ya haya salido'
+        type: boolean
+        default: false
+concurrency: reyno-aviso
+permissions:
+  contents: read
+  actions: read
 jobs:
   aviso:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - run: pip install google-auth requests
+      - name: ¿Ha salido ya hoy?
+        id: ya
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh api "repos/${{ github.repository }}/actions/workflows/reyno.yml/runs?status=success&created=%3E%3D$(date -u +%F)&per_page=1" --jq .total_count)
+          echo "Veces que ha salido hoy: $N"; echo "n=$N" >> "$GITHUB_OUTPUT"
+      - if: steps.ya.outputs.n == '0' || inputs.forzar
+        uses: actions/checkout@v4
+      - if: steps.ya.outputs.n == '0' || inputs.forzar
+        run: pip install google-auth requests
       - name: Avisar
+        if: steps.ya.outputs.n == '0' || inputs.forzar
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
         run: python3 tools/reyno_aviso.py

@@ -13,14 +13,22 @@ guardan solo si hay cambios.
 
 La llave (token de GitHub con permiso SOLO para «Actions» del repositorio basatina) está en /etc/basatina/despertador.token,
 que solo puede leer el usuario basatina. No se imprime nunca.
+31 dic. 2026: la lista de robots se lee de config/despertador.json (en GitHub), así que para añadir o cambiar uno ya no hay
+que tocar el HP. Si no se puede leer, usa la última copia buena (~/.despertador-lista.json) y, si no la hay, la lista ROBOTS
+de aquí abajo. Además de «cada tantos minutos» admite horas fijas (de Madrid) y días concretos.
+Para ver qué lista tiene y qué toca, sin lanzar nada:  python3 despertador.py --ver
+
 Lo que ha lanzado lo apunta en /datos/radar/registro.log. Recuerda en /home/basatina/.despertador.json la última vuelta de cada uno.
 """
-import json, os, time, urllib.request
+import datetime, json, os, re, sys, time, urllib.request
 
 REPO = "Son-Pe-Technology/basatina"
 TOKEN = "/etc/basatina/despertador.token"
 ESTADO = os.path.expanduser("~/.despertador.json")
 REGISTRO = "/datos/radar/registro.log"
+LISTA = "https://raw.githubusercontent.com/%s/main/config/despertador.json" % REPO
+COPIA = os.path.expanduser("~/.despertador-lista.json")
+MARGEN = 120   # minutos: si el HP estaba apagado a la hora fija, aún lo lanza hasta 2 horas después
 
 # (archivo del robot, cada cuántos minutos, minuto de desfase, horas de Madrid en que se lanza o None = siempre, entradas)
 ROBOTS = [
@@ -64,7 +72,67 @@ def lanza(tok, archivo, entradas):
         return f.status
 
 
+HORA = re.compile(r"([01]\d|2[0-3]):[0-5]\d")
+
+
+def valida(J):
+    """Devuelve (cada, fijos) o lanza un error si la lista no está bien: así una errata no deja al HP sin robots."""
+    cada, fijos = [], []
+    for x in J["cada"]:
+        h = x.get("de_a")
+        cada.append((x["robot"], int(x["minutos"]), int(x["desfase"]), range(int(h[0]), int(h[1]) + 1) if h else None, x.get("entradas")))
+    for x in J["fijos"]:
+        if not x["horas"] or not all(HORA.fullmatch(h) for h in x["horas"]):
+            raise ValueError("hora mal escrita en " + x["robot"])
+        if x.get("fecha"):
+            datetime.date.fromisoformat(x["fecha"])
+        if any(d not in range(7) for d in x.get("dias") or []):
+            raise ValueError("día mal escrito en " + x["robot"])
+        fijos.append((x["robot"], x["horas"], x.get("dias"), x.get("fecha"), x.get("entradas")))
+    if not cada or any(c[1] < 5 for c in cada) or not all(re.fullmatch(r"[a-z0-9_-]+\.yml", c[0]) for c in cada + fijos):
+        raise ValueError("lista vacía o con un robot mal escrito")
+    return cada, fijos
+
+
+def lista():
+    try:
+        with urllib.request.urlopen(urllib.request.Request(LISTA, headers={"User-Agent": "BasatiNA-despertador"}), timeout=20) as f:
+            J = json.loads(f.read())
+        v = valida(J)
+        with open(COPIA + ".tmp", "w") as f:
+            json.dump(J, f)
+        os.replace(COPIA + ".tmp", COPIA)
+        return v + ("GitHub",)
+    except Exception as e:
+        try:
+            return valida(json.load(open(COPIA))) + ("copia guardada (%s)" % type(e).__name__,)
+        except Exception:
+            return ROBOTS, [], "lista de reserva (%s)" % type(e).__name__
+
+
+def toca_fijo(ahora, horas, dias, fecha):
+    """La última hora fija que ha llegado en los últimos MARGEN minutos, o None. dias: 0 = lunes … 6 = domingo"""
+    m = None
+    for atras in (1, 0):   # ayer también, por las horas de poco antes de medianoche
+        d = ahora.date() - datetime.timedelta(days=atras)
+        if (dias and d.weekday() not in dias) or (fecha and d.isoformat() != fecha):
+            continue
+        for h in sorted(horas):
+            t = datetime.datetime.combine(d, datetime.time(int(h[:2]), int(h[3:])))
+            if 0 <= (ahora - t).total_seconds() < MARGEN * 60:
+                m = t
+    return m
+
+
 def main():
+    cada_x, fijos, origen = lista()
+    if "--ver" in sys.argv:
+        print("Lista leída de: %s\n%d robots cada cierto tiempo y %d a horas fijas" % (origen, len(cada_x), len(fijos)))
+        for f, h, d, fe, _ in fijos:
+            print("  %-24s %s%s%s" % (f, ", ".join(h), "  días " + ",".join("LMXJVSD"[i] for i in d) if d else "", "  el " + fe if fe else ""))
+        return
+    if origen != "GitHub":
+        apunta("no he podido leer la lista de GitHub: uso la " + origen)
     try:
         tok = open(TOKEN).read().strip()
     except Exception:
@@ -76,7 +144,7 @@ def main():
     t = time.localtime()   # el HP está en hora de Madrid
     minutos = int(time.time() // 60) + (t.tm_gmtoff // 60)   # minutos desde 1970 en hora de aquí
     lanzados, fallos = [], []
-    for archivo, cada, desfase, horas, entradas in ROBOTS:
+    for archivo, cada, desfase, horas, entradas in cada_x:
         if horas is not None and t.tm_hour not in horas:
             continue
         turno = (minutos - desfase) // cada          # cambia una vez cada «cada» minutos, en el minuto «desfase»
@@ -91,6 +159,19 @@ def main():
             lanza(tok, archivo, entradas)
             est[clave] = turno
             lanzados.append(archivo + (" (%s)" % entradas["tarea"] if entradas else ""))
+        except Exception as e:
+            fallos.append("%s: %s" % (archivo, getattr(e, "code", type(e).__name__)))
+        time.sleep(1)
+    ahora = datetime.datetime.fromtimestamp(time.time())
+    for archivo, horas, dias, fecha, entradas in fijos:
+        m = toca_fijo(ahora, horas, dias, fecha)
+        clave = "fijo|" + archivo + ("|" + json.dumps(entradas, sort_keys=True) if entradas else "")
+        if not m or est.get(clave, "") >= m.isoformat():
+            continue
+        try:
+            lanza(tok, archivo, entradas)
+            est[clave] = m.isoformat()
+            lanzados.append(archivo + " (de las %s)" % m.strftime("%H:%M"))
         except Exception as e:
             fallos.append("%s: %s" % (archivo, getattr(e, "code", type(e).__name__)))
         time.sleep(1)
