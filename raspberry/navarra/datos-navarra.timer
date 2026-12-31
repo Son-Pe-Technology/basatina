@@ -1,0 +1,14 @@
+# Tres veces al día, un rato antes de los robots de GitHub (guardias.yml)
+[Unit]
+Description=BasatiNA: datos de Navarra tres veces al día
+
+[Timer]
+OnCalendar=*-*-* 02:05
+OnCalendar=*-*-* 07:50
+OnCalendar=*-*-* 13:20
+AccuracySec=1min
+# si el HP estaba apagado a esa hora, lo hace al encenderse
+Persistent=true
+
+[Install]
+WantedBy=timers.target

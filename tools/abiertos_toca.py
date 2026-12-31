@@ -27,6 +27,10 @@ def contesta():
             print("  responde, pero no con los datos", flush=True)
         except Exception as e: print("  intento", i + 1, e, flush=True)
         if i < 2: time.sleep(10)
+    try:   # 31 dic. 2026: la copia que baja el HP (tools/casa.py)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import casa
+        if b'"success"' in casa._casa(URL): print("  la web no contesta, pero la copia de casa sí"); return True
+    except Exception as e: print("  casa:", e, flush=True)
     return False
 
 

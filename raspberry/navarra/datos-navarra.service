@@ -1,0 +1,13 @@
+# Datos abiertos del Gobierno de Navarra para BasatiNA: lo llama datos-navarra.timer
+[Unit]
+Description=BasatiNA: farmacias de guardia y turismo de Navarra
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/navarra/datos_navarra.py
+TimeoutStartSec=2400
