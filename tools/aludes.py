@@ -32,7 +32,8 @@ def aemet(path):
             j = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read().decode("utf-8", "replace"))
             if j.get("estado") != 200:
                 print("  ", path, "→", j.get("estado"), j.get("descripcion"))
-                if j.get("estado") == 404: return None      # no hay nada publicado
+                # ojo: medio caída, AEMET contesta «404 Error al obtener los datos» con el boletín publicado (31 dic. 2026):
+                # un 404 NO demuestra que no haya boletín. Solo lo sustituye uno nuevo.
                 raise RuntimeError("estado %s" % j.get("estado"))
             raw = urllib.request.urlopen(urllib.request.Request(j["datos"], headers=UA), timeout=40).read()
             for enc in ("utf-8", "latin-1"):
@@ -84,13 +85,13 @@ if not KEY:
 else:
     a = limpia(aemet("prediccion/especifica/nivologica/1"))
     out["aludes"] = a
-    FALLO_A, CAIDA = CAIDA, False
+    FALLO_A, CAIDA = not a, False
     info.append("Aludes: %s" % ("%d caracteres" % len(a) if a else "no publicado (fuera de temporada o sin servicio)"))
     for dia in (0, 1):
         m = limpia(aemet("prediccion/especifica/montaña/pasada/area/nav1/dia/%d" % dia))
         if m: out["montana"].append({"dia": dia, "txt": m})
         info.append("Montaña día %d: %s" % (dia, "%d caracteres" % len(m) if m else "sin datos"))
-    FALLO_M = CAIDA
+    FALLO_M = len(out["montana"]) < 2 and not (out["montana"] and not CAIDA)
 # 31 dic. 2026: AEMET estuvo caída, el boletín llegó vacío y se guardó ENCIMA del bueno. Ahora cada parte conserva la suya, con
 # su fecha: «t» es la de la predicción de montaña y «aludes_t» la del boletín. «falta» = algo no se ha podido leer (se reintenta).
 out["aludes_t"] = out["t"]

@@ -266,7 +266,8 @@ async function nvRender(){
   else if(!A||!A.t||[11,0,1,2,3].includes(new Date().getMonth()))/* de diciembre a abril, un boletín vacío es que no ha llegado, no que no haya peligro */$('nvA').innerHTML='<div class="note"><b>⚠️ No hemos podido leer el boletín de aludes.</b> No quiere decir que no haya peligro: míralo en AEMET antes de salir.</div>';
   else $('nvA').innerHTML='<div class="note">AEMET publica el boletín de peligro de aludes del Pirineo navarro solo en temporada de nieve (más o menos de diciembre a abril). Ahora mismo no hay boletín en vigor.</div>';
   NVA=A;if(window.nvPlus)nvPlus();
-  const M=(A&&A.montana)||[];$('nvM').style.display=M.length?'':'none';
+  // si AEMET falla se conserva la predicción de ayer: su «mañana» es hoy, y lo pasado no se enseña
+  const ed=A&&A.t?Math.round((new Date().setHours(0,0,0,0)-new Date(A.t).setHours(0,0,0,0))/864e5):0,M=((A&&A.montana)||[]).map(x=>({...x,dia:x.dia-ed})).filter(x=>x.dia>=0);$('nvM').style.display=M.length?'':'none';
   $('nvMt').innerHTML=M.map(x=>`<div style="margin-top:8px"><b style="font-size:14px">${x.dia?'Mañana':'Hoy'}</b><div class="tmBol">${E(x.txt.replace(/(Viento en atm[oó]sfera libre a 3000 metros\n[^\n]*)[\s\S]*$/i,'$1'))}</div></div>`).join('');}
 hook('nieve',nvRender);
 
