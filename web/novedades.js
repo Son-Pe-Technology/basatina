@@ -360,7 +360,7 @@ if(typeof checkUpdate==='function'&&APP&&window.AndroidNet.updateWeb){let PEND=f
     if(Date.now()-LAST<60e3)return;LAST=Date.now();
     const r=await updWeb().catch(()=>({ok:false}));if(!r||!r.ok)return;
     if(r.apk>r.myApk&&r.apkUrl){if(typeof bnMudanza==='function'&&bnMudanza())return;
-      if(r.play)return;   // Google Play ya actualiza la app sola
+      if(r.play){if(r.changed>0)PEND=true;return;}   // Google Play ya actualiza la app sola. 31 dic. 2026: pero la pantalla ya descargada sí se aplica (antes no se veía hasta cerrar la app del todo)
       if(window.AndroidNet.installApk&&typeof apkInstalar==='function'){toast('📲 Hay una versión nueva de la app ('+r.apk+')','Instalar',()=>apkInstalar(r.apkUrl));return;}   // app 21+: se instala desde dentro
       toast('📲 Hay una versión nueva de la app ('+r.apk+')','Descargar',()=>window.AndroidNet.openUrl(r.apkUrl));return;}
     if(r.changed>0)PEND=true;};   // descargada: se aplicará en silencio (ver arriba)
