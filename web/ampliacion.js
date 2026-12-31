@@ -350,6 +350,7 @@ function amSimL(){const L=SIPTS().map(t=>{const d=km(SIMQ.pt[0],SIMQ.pt[1],t[1],
 // el simulador y las fallas se redibujan al volver a la pantalla
 svHook('sismo',()=>{if(SIT!=='q')amSiShow();});
 
+// 31 dic. 2026: la lista se llamaba «ceList», igual que la de la pestaña Cerca, y se pintaba allí: aquí no se veía nunca
 /* ---------- 5. NA SALUD: centros de salud y urgencias ---------- */
 svSec('centros',`<div class="card"><b>🏥 Centros de salud y urgencias</b><div class="note">Centros de salud, consultorios, hospitales y urgencias de Navarra. En una emergencia llama siempre al <b>112</b>. Fuera del horario de tu centro de salud, para dudas: Consejo Sanitario <a href="tel:948290290">948 290 290</a>.</div>
  <div class="seg amSeg" id="ceT"><button class="btn on" data-k="">Todo</button><button class="btn" data-k="urg">🚑 Urgencias</button><button class="btn" data-k="hosp">🏥 Hospitales</button><button class="btn" data-k="cs">🩺 Centros de salud</button><button class="btn" data-k="cons">🏠 Consultorios</button></div>
@@ -357,29 +358,30 @@ svSec('centros',`<div class="card"><b>🏥 Centros de salud y urgencias</b><div 
  <div class="card" style="padding:6px"><canvas id="ceMap" class="amMap"></canvas></div>
  <div class="card"><b>📞 Teléfonos útiles</b><div class="st"><b>Emergencias</b><a href="tel:112">112</a></div><div class="st"><b>Consejo Sanitario (enfermería)</b><a href="tel:948290290">948 290 290</a></div>
  <div class="st"><b>Cita previa en tu centro de salud</b><a href="#" id="ceCita">Carpeta Personal de Salud</a></div></div>
- <div id="ceList"></div><div class="note" style="margin:0 6px 12px">Los horarios de urgencias pueden cambiar: confírmalos en el Servicio Navarro de Salud.</div>`);
+ <div id="hsList"></div><div class="note" style="margin:0 6px 12px">Los horarios de urgencias pueden cambiar: confírmalos en el Servicio Navarro de Salud.</div>`);
 nuevo('centros','NA Salud','🏥 Centros de salud y urgencias','pueblo','i-hosp','r');
 const CEK={urg:['🚑','Urgencias','#c62828'],sm:['🧠','Salud mental','#00897b'],hosp:['🏥','Hospital','#6a1b9a'],cs:['🩺','Centro de salud','#1565c0'],cons:['🏠','Consultorio','#2e7d32'],otro:['➕','Centro sanitario','#546e7a']};
 let CEF='',CEM=null,CESEL=null;
 function ceL(){const T=window.TERRI;if(!T)return [];const q=N($('ceQ').value.trim());let L=(T.salud||[]).filter(s=>(!CEF||s.k===CEF||(CEF==='urg'&&s.urg))&&(!q||N(s.n+' '+s.p).includes(q)));
   if(MYPOS&&$('ceYo').classList.contains('on'))L=L.map(s=>Object.assign({},s,{dk:km(MYPOS.la,MYPOS.lo,s.pt[0],s.pt[1])})).sort((a,b)=>a.dk-b.dk);return L;}
-function ceRender(){const T=window.TERRI;if(!T){$('ceList').innerHTML='<div class="card"><div class="note">⏳ Los datos de centros llegan con la próxima actualización de la app.</div></div>';return;}
+function ceRender(){const T=window.TERRI;if(!T){$('hsList').innerHTML='<div class="card"><div class="note">⏳ Los datos de centros llegan con la próxima actualización de la app.</div></div>';return;}
   const L=ceL();
   if(!CEM){CEM=NavMap('ceMap',(x,P)=>{ceL().forEach(s=>{const [px,py]=P(s.pt[0],s.pt[1]),c=CEK[s.k]||CEK.otro,sel=CESEL===s;x.beginPath();x.arc(px,py,sel?9:6,0,7);x.fillStyle=c[2];x.fill();x.strokeStyle='#fff';x.lineWidth=sel?3:1.5;x.stroke();});},
     (px,py,M)=>{let best=null,bd=20;ceL().forEach(s=>{const [x,y]=M.P(s.pt[0],s.pt[1]),d=Math.hypot(x-px,y-py);if(d<bd){bd=d;best=s;}});CESEL=best;M.draw();if(best)ceFicha(best);});
     setTimeout(()=>CEM.fit(41.9,43.3,-2.5,-0.7),30);}else CEM.draw();
-  $('ceList').innerHTML=`<div class="card"><b>${L.length} centros</b>${L.slice(0,150).map((s,i)=>{const c=CEK[s.k]||CEK.otro;return `<div class="st" data-i="${i}" style="cursor:pointer"><div><b>${c[0]} ${esc(s.n)}</b><div class="s">${c[1]} · ${esc(s.p)}${s.dk!=null?' · '+fmtN(s.dk,1)+' km':''}</div></div><span>›</span></div>`;}).join('')}${L.length>150?'<div class="note">Escribe para ver más…</div>':''}</div>`;
-  $('ceList').querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{const s=L[+d.dataset.i];CESEL=s;CEM.fit(s.pt[0]-.03,s.pt[0]+.03,s.pt[1]-.04,s.pt[1]+.04);ceFicha(s);});}
-function ceFicha(s){const c=CEK[s.k]||CEK.otro;let f=$('ceF');if(!f){$('ceList').insertAdjacentHTML('beforebegin','<div id="ceF"></div>');f=$('ceF');}
+  $('hsList').innerHTML=`<div class="card"><b>${L.length} centros</b>${L.slice(0,150).map((s,i)=>{const c=CEK[s.k]||CEK.otro;return `<div class="st" data-i="${i}" style="cursor:pointer"><div><b>${c[0]} ${esc(s.n)}</b><div class="s">${s.pac?'🚑 Con urgencias · ':''}${c[1]} · ${esc(s.p)}${s.dk!=null?' · '+fmtN(s.dk,1)+' km':''}</div></div><span>›</span></div>`;}).join('')}${L.length>150?'<div class="note">Escribe para ver más…</div>':''}</div>`;
+  $('hsList').querySelectorAll('[data-i]').forEach(d=>d.onclick=()=>{const s=L[+d.dataset.i];CESEL=s;CEM.fit(s.pt[0]-.03,s.pt[0]+.03,s.pt[1]-.04,s.pt[1]+.04);ceFicha(s);});}
+function ceFicha(s){const c=CEK[s.k]||CEK.otro;let f=$('ceF');if(!f){$('hsList').insertAdjacentHTML('beforebegin','<div id="ceF"></div>');f=$('ceF');}
   f.innerHTML=`<div class="card" style="border-color:${c[2]}"><div class="row" style="justify-content:space-between;align-items:center"><b style="font-size:16px">${c[0]} ${esc(s.n)}</b><button class="btn" id="ceX">✕</button></div>
-   <div class="note">${c[1]} · ${esc(s.p)}</div>${s.d?`<div class="st"><b>Dirección</b><span>${esc(s.d)}</span></div>`:''}${s.h?`<div class="st"><b>Horario</b><span style="text-align:right">${esc(s.h)}</span></div>`:''}
+   <div class="note">${c[1]} · ${esc(s.p)}</div>${s.d?`<div class="st"><b>Dirección</b><span>${esc(s.d)}</span></div>`:''}${s.uh?`<div style="margin-top:10px;font-size:15px;line-height:1.5"><b>🚑 Urgencias</b><br>${esc(s.uh)}</div>`:''}${s.h?`<div class="st"><b>Horario</b><span style="text-align:right">${esc(s.h)}</span></div>`:''}
    ${s.tel?`<div class="st"><b>Teléfono</b><a href="tel:${esc(s.tel.replace(/\s/g,''))}">${esc(s.tel)}</a></div>`:''}${s.cita?`<div class="st"><b>Cita</b><a href="tel:${esc(s.cita.replace(/\s/g,''))}">${esc(s.cita)}</a></div>`:''}${s.t?`<div class="st"><b>Tipo</b><span>${esc(s.t)}</span></div>`:''}
-   <div class="row"><button class="btn pri" id="ceGo">🧭 Cómo llegar</button>${urlOk(s.web)?'<button class="btn" id="ceWeb">🌐 Web</button>':''}</div></div>`;
-  $('ceX').onclick=()=>{f.innerHTML='';CESEL=null;CEM.draw();};$('ceGo').onclick=()=>abre(`https://www.google.com/maps/dir/?api=1&destination=${s.pt[0]},${s.pt[1]}`);
+   <div class="row"><button class="btn pri" id="hsGo">🧭 Cómo llegar</button>${urlOk(s.web)?'<button class="btn" id="ceWeb">🌐 Web</button>':''}</div></div>`;
+  $('ceX').onclick=()=>{f.innerHTML='';CESEL=null;CEM.draw();};$('hsGo').onclick=()=>abre(s.q?'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(s.q):`https://www.google.com/maps/dir/?api=1&destination=${s.pt[0]},${s.pt[1]}`);
   if($('ceWeb'))$('ceWeb').onclick=()=>abre(s.web);f.scrollIntoView({behavior:'smooth',block:'nearest'});}
 (function(){document.querySelectorAll('#ceT button').forEach(b=>b.onclick=()=>{CEF=b.dataset.k;document.querySelectorAll('#ceT button').forEach(x=>x.classList.toggle('on',x===b));ceRender();});
   $('ceQ').oninput=()=>ceRender();$('ceYo').onclick=async()=>{try{await myPos();$('ceYo').classList.add('on');ceRender();CEM.fit(MYPOS.la-.15,MYPOS.la+.15,MYPOS.lo-.2,MYPOS.lo+.2);}catch(e){toast(e.message);}};
   $('ceCita').onclick=e=>{e.preventDefault();abre('https://carpetadesalud.navarra.es/');};})();
+window.ceRender=ceRender;
 svHook('centros',()=>svLoad('territorio.js','TERRI',()=>ceRender()));
 window.amTerri=cb=>svLoad('territorio.js','TERRI',cb);
 

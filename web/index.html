@@ -3301,13 +3301,13 @@ function enReal(){const E=window.ENERGIA,R=E.ree,el=document.getElementById('enR
   el.innerHTML=`<b>📊 Producción real en Navarra</b><div class="note">Por meses, en GWh. Toca una barra para ver ese mes.</div>
    <canvas id="enM" height="200" style="width:100%;margin-top:6px;background:#fff;border:1px solid #e0e6e2"></canvas>
    <div style="display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;margin:4px 0 8px">${tecs.map(t=>`<span><b style="color:${ENC[t]||'#ccc'}">■</b> ${t}</span>`).join('')}</div>
-   <div class="row" style="align-items:center"><button class="btn" id="enPrev">‹</button><b style="flex:1;text-align:center">${MES[mm-1]} ${yy}</b><button class="btn" id="enNext">›</button></div>
+   <div class="row" style="align-items:center"><button class="btn" id="enMesAnt">‹</button><b style="flex:1;text-align:center">${MES[mm-1]} ${yy}</b><button class="btn" id="enNext">›</button></div>
    <div class="kpi" style="margin:8px 0"><div><span class="note">Producción total</span><b>${fGWh(tot)} GWh</b></div><div><span class="note">Renovable</span><b>${fmtN(100*ren/tot,0)} %</b></div></div>
    <div class="st" style="font-size:12px"><span class="note">Tecnología</span><span class="note">Producción · % · factor de capacidad</span></div>
    ${tecs.map(t=>{const v=(R.tec[t]||[])[ENMES]||0;return `<div class="st"><span><b style="color:${ENC[t]||'#ccc'}">■</b> ${t}</span><span><b>${fGWh(v)} GWh</b> <span class="note">· ${fmtN(100*v/tot,0)} %${cap[t]?` · <b>${fmtN(100*v/(cap[t]*hrs),0)} %</b> (${fMW(cap[t])} MW)`:''}</span></span></div>`;}).join('')}
    ${yr.length?`<div class="note" style="margin-top:8px">En ${yy} (${yr.length} meses): eólica ${fGWh(yr.reduce((s,i)=>s+((R.tec['Eólica']||[])[i]||0),0))} GWh · solar ${fGWh(yr.reduce((s,i)=>s+((R.tec['Solar fotovoltaica']||[])[i]||0),0))} GWh · hidráulica ${fGWh(yr.reduce((s,i)=>s+((R.tec['Hidráulica']||[])[i]||0),0))} GWh.</div>`:''}
    <div class="note">Factor de capacidad: lo producido dividido entre lo que se habría producido funcionando al 100 % todo el mes. La eólica y la solar usan la potencia de los parques del Gobierno de Navarra (IDENA). REE publica los datos con unos meses de retraso.</div>`;
-  document.getElementById('enPrev').onclick=()=>{if(ENMES>0){ENMES--;enReal();}};document.getElementById('enNext').onclick=()=>{if(ENMES<R.meses.length-1){ENMES++;enReal();}};
+  document.getElementById('enMesAnt').onclick=()=>{if(ENMES>0){ENMES--;enReal();}};document.getElementById('enNext').onclick=()=>{if(ENMES<R.meses.length-1){ENMES++;enReal();}};
   const cv=document.getElementById('enM'),x=fitCanvas(cv),Wd=cv.clientWidth,H=LH(cv),N=Math.min(24,R.meses.length),i0=R.meses.length-N,L=30,B=16,bw=(Wd-L-2)/N;
   const tots=R.meses.map((_,i)=>tecs.reduce((s,t)=>s+((R.tec[t]||[])[i]||0),0)),max=Math.max(...tots.slice(i0))*1.08;
   x.fillStyle='#fff';x.fillRect(0,0,Wd,H);x.font='10px sans-serif';x.strokeStyle='#b0bec5';x.fillStyle='#455a64';x.setLineDash([2,4]);
@@ -5243,7 +5243,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=57a22c09"></script>
 <script src="claves.js?v=223e9a46"></script>
-<script src="ampliacion.js?v=cd481f2e"></script>
+<script src="ampliacion.js?v=e6096693"></script>
 <script src="mapas-rutas.js?v=86f362d5"></script>
 <script src="radar-viva.js?v=a98485ee"></script>
 <script src="rios-plus.js?v=791bc593"></script>
@@ -5319,7 +5319,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="reyno.js?v=8ae61b13"></script>
 <script src="voces.js?v=9d250c31"></script>
 <script src="antes-ahora.js?v=e4c3e532"></script>
-<script src="fotos-admin.js?v=7dac9da7"></script>
+<script src="fotos-admin.js?v=307add5b"></script>
 <script src="rios-norte.js?v=406aca9e"></script>
 <script src="rios-web.js?v=58fbcf40"></script>
 <script src="embalses-plus.js?v=468ae59c"></script>
@@ -5360,10 +5360,11 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="nieve-plus.js?v=43974019"></script>
 <script src="rutas-plus.js?v=913ef952"></script>
 <script src="escapadas-plus.js?v=2188d3bf"></script>
+<script src="salud-plus.js?v=f8e625a6"></script>
 <script src="ruta-trabajo.js?v=fdfbe234"></script>
 <script src="camino-santiago.js?v=36ca5fa6"></script>
 <script src="apartados.js?v=020314ec"></script>
-<script src="batidas.js?v=321f8d4a"></script>
+<script src="batidas.js?v=437a181a"></script>
 <script src="avisos-cinta.js?v=c8fab009"></script>
 <script src="bienvenida.js?v=5cd14996"></script>
 <script src="menu-cristal.js?v=a1835e73"></script>

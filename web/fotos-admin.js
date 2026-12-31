@@ -65,7 +65,7 @@ const sec=svSec('fotosadm',`<div class="noFB">
   <input type="text" id="faOtro" placeholder="Nombre del autor" style="display:none;margin-top:6px">
   <label class="faL" for="faQue">¿Qué se ve? (opcional)</label><input type="text" id="faQue" maxlength="80" placeholder="Ej.: hayedo de Irati en otoño">
   <button class="faBig" id="faPub" type="button">📤 Publicar foto</button>
-  <div class="faMsg" id="faMsg"></div>
+  <div class="faMsg" id="fdMsg"></div>
  </div>
  <div class="faMsg" id="faSinLlave" style="display:none">❌ Este móvil no tiene la llave de GitHub. Entra en «Mi cuenta» con tu correo de administradora.</div>
 </div>
@@ -100,8 +100,8 @@ function pinta(){if(!BMP)return;const cv=$('faCv'),[w,h]=TAM[tipo()];$('faMarco'
   const fin=e=>{p=null;};m.addEventListener('pointerup',fin,true);m.addEventListener('pointercancel',fin,true);})();
 
 $('faElegir').onclick=()=>{if(!tok()){$('faSinLlave').style.display='block';return;}$('faFile').click();};
-$('faFile').onchange=async()=>{const f=$('faFile').files[0];if(!f)return;$('faMsg').textContent='';
-  try{BMP=await createImageBitmap(f,{imageOrientation:'from-image'});}catch(e){try{BMP=await createImageBitmap(f);}catch(e2){$('faMsg').textContent='❌ No he podido abrir esa foto.';return;}}
+$('faFile').onchange=async()=>{const f=$('faFile').files[0];if(!f)return;$('fdMsg').textContent='';
+  try{BMP=await createImageBitmap(f,{imageOrientation:'from-image'});}catch(e){try{BMP=await createImageBitmap(f);}catch(e2){$('fdMsg').textContent='❌ No he podido abrir esa foto.';return;}}
   ZX=ZY=.5;$('faZoom').value=1;opciones();$('faPaso').style.display='block';pinta();};
 $('faZoom').oninput=pinta;
 $('faDonde').onchange=()=>{ZX=ZY=.5;pinta();};
@@ -144,7 +144,7 @@ async function commit(cambia){for(let intento=0;intento<3;intento++){
   throw new Error('GitHub ocupado, prueba otra vez');}
 const viejos=x=>x?[x.f&&'web/'+x.f,x.full&&'web/'+x.full].filter(Boolean):[];
 
-$('faPub').onclick=async()=>{const b=$('faPub'),m=$('faMsg');if(!BMP)return;
+$('faPub').onclick=async()=>{const b=$('faPub'),m=$('fdMsg');if(!BMP)return;
   const [t,k]=[tipo(),$('faDonde').value.slice($('faDonde').value.indexOf(':')+1)];
   let autor=$('faAutor').value;if(autor==='__otro')autor=$('faOtro').value.trim();if(!autor){m.textContent='Pon de quién es la foto.';return;}
   const que=$('faQue').value.trim(),nom=$('faDonde').selectedOptions[0].textContent;
