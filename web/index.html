@@ -1091,7 +1091,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
  <div style="display:flex;gap:6px;margin-top:8px"><select id="doZ" class="town" style="flex:1"></select><input id="doQ" class="town" placeholder="🔎 Pueblo o nombre" style="flex:1;min-width:0"></div>
  <div class="row" style="margin-top:6px"><button class="btn" id="doC">📍 Cerca de mí</button></div></div>
 <div class="card" id="doList"><div class="note">Cargando…</div></div>
-<div class="card"><div class="note">Datos abiertos del Gobierno de Navarra (Registro de Turismo), actualizados cada semana. La web y el teléfono solo salen si el establecimiento ha autorizado publicarlos. La distancia es aproximada (al centro del pueblo).</div></div>
+<div class="card"><div class="note">Datos abiertos del Gobierno de Navarra (Registro de Turismo). Pueden tener unas semanas: llama antes de ir. La web y el teléfono solo salen si el establecimiento ha autorizado publicarlos. La distancia es aproximada (al centro del pueblo).</div></div>
 </section>
 <section id="t-comer">
 <div class="card"><b>🍽️ Dónde comer en Navarra</b>
@@ -1107,7 +1107,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
  <div style="display:flex;gap:6px;margin-top:8px"><select id="paT" class="town" style="flex:1;min-width:0"></select><select id="paZ" class="town" style="flex:1;min-width:0"></select></div>
  <div class="row" style="margin-top:6px"><button class="btn" id="paC">📍 Cerca de mí</button></div></div>
 <div class="card" id="paList"></div>
-<div class="card"><div class="note">Datos abiertos del Gobierno de Navarra (Turismo de Navarra y museos), actualizados cada semana.</div></div>
+<div class="card"><div class="note">Datos abiertos del Gobierno de Navarra (Turismo de Navarra y museos). Pueden tener unas semanas: llama antes de ir.</div></div>
 </section>
 
 <section id="t-saih">
@@ -4665,7 +4665,7 @@ function doRender(){abLoad(()=>{const A=window.ABIERTOS;if(!A){document.getEleme
     document.getElementById('doC').onclick=e=>abCerca(e.target,()=>{DOCERCA=true;doRender();});}
   const z=document.getElementById('doZ').value,q=abNorm(document.getElementById('doQ').value.trim());
   const VI=new Set();
-  const L=A.aloj.filter(a=>(!DOT||a[0]===DOT)&&(!z||a[5]===z)&&(!q||abNorm(a[1]+' '+a[4]).includes(q))).filter(a=>{const k=abNorm(a[1]+'|'+a[3]+'|'+a[4]);if(VI.has(k))return false;VI.add(k);return true;}).map(a=>{a._k=abKm(a[7],a[8]);return a;});
+  const L=A.aloj.filter(a=>(!DOT||a[0]===DOT)&&(!window.DON||(+a[6]||0)>=DON)&&(!z||a[5]===z)&&(!q||abNorm(a[1]+' '+a[4]).includes(q))).filter(a=>{const k=abNorm(a[1]+'|'+a[3]+'|'+a[4]);if(VI.has(k))return false;VI.add(k);return true;}).map(a=>{a._k=abKm(a[7],a[8]);return a;});
   if(!DOCERCA)L.sort((a,b)=>a[4].localeCompare(b[4],'es')||a[1].localeCompare(b[1],'es'));
   const ico=t=>(DO_T.find(x=>x[0]===t)||DO_T[0])[2];
   abLista(document.getElementById('doList'),L,a=>`<div class="st" style="align-items:flex-start"><div style="flex:1"><b>${ico(a[0])} ${esc(a[1])}</b>
@@ -5249,7 +5249,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="efemerides.js?v=a54b71c7"></script>
 <script src="rutas-ui.js?v=cca4b642"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
-<script src="mejoras.js?v=1047eb2f"></script>
+<script src="mejoras.js?v=5aafab3d"></script>
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=57a22c09"></script>
 <script src="claves.js?v=223e9a46"></script>
@@ -5370,7 +5370,8 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="nieve-plus.js?v=43974019"></script>
 <script src="rutas-plus.js?v=913ef952"></script>
 <script src="escapadas-plus.js?v=2188d3bf"></script>
-<script src="salud-plus.js?v=f8e625a6"></script>
+<script src="salud-plus.js?v=4db20a47"></script>
+<script src="turismo-plus.js?v=0a0c2618"></script>
 <script src="ruta-trabajo.js?v=fdfbe234"></script>
 <script src="camino-santiago.js?v=36ca5fa6"></script>
 <script src="apartados.js?v=020314ec"></script>

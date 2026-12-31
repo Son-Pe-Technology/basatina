@@ -1,0 +1,21 @@
+# 🩺 ¿Están al día los datos? (tools/frescura.py). Una vez al día. Si algo está viejo, falla y GitHub manda un correo.
+name: "Datos al día"
+on:
+  push:
+    paths: ['tools/frescura.py', '.github/workflows/frescura.yml']
+  schedule:
+    - cron: '52 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirar las fechas de los datos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/frescura.py

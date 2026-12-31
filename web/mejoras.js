@@ -283,6 +283,7 @@ const CO_R=[
   ['Coge las endrinas en otoño, cuando estén maduras (azul oscuro) y mejor después de alguna helada. Lávalas y sécalas.','Mételas en una botella de boca ancha con el café y la canela y cubre con el anís.','Cierra y guárdala en un sitio oscuro 2-3 meses, dándole la vuelta de vez en cuando.','Cuando tenga un color rojo oscuro, cuela y embotella.'],
   'El Pacharán Navarro tiene Indicación Geográfica Protegida. Es una bebida alcohólica: con moderación y solo para adultos.']];
 let COV='rec',COSEL=null,COQ='';
+window.CO_R=CO_R;window.coAbre=i=>{COV='rec';COQ='';$('ckQ').value='';COSEL=i;coRenderC();};   // turismo-plus.js
 function coRecHTML(r){const [n,z,tp,t,d,rac,ing,pas,tr]=r;
   return `<div style="display:flex;justify-content:space-between;gap:8px"><div><b style="font-size:17px">🥘 ${esc(n)}</b><div class="note">📍 ${esc(z)} · ${esc(tp)}</div></div><button class="btn" data-cox="1">✕</button></div>
    <div class="kpi" style="margin-top:8px"><div><span class="note">⏱️ Tiempo</span><b style="font-size:14px">${esc(t)}</b></div><div><span class="note">👩‍🍳 Dificultad</span><b style="font-size:14px">${esc(d)}${rac?' · '+rac+' personas':''}</b></div></div>
@@ -345,7 +346,7 @@ function suRender(){const el=$('suList');$('suSeg').querySelectorAll('button').f
     const sm=$('suM');sm.style.display=SUV==='super'?'':'none';
     if(SUV==='super'&&!sm.dataset.ok){sm.dataset.ok=1;const C={};T.super.forEach(a=>{const k=a[1]||'';if(k)C[k]=(C[k]||0)+1;});
       sm.innerHTML='<option value="">Todas las cadenas</option>'+Object.entries(C).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<option value="${esc(k)}">${esc(k)} (${n})</option>`).join('');sm.value=SUM;}
-    const q=N(SUQ);let L=(SUV==='super'?T.super.map(a=>({n:a[0],m:a[1],la:a[2],lo:a[3],p:a[4],c:a[5],h:a[6],w:a[7],t:a[8]})):T.mercado.map(a=>({n:a[0],m:'',la:a[1],lo:a[2],p:a[3],c:a[4],h:a[5],w:a[6],t:''})))
+    const q=N(SUQ);let L=(SUV==='super'?T.super.map(a=>({n:a[0],m:a[1],la:a[2],lo:a[3],p:a[4],c:a[5],h:a[6],w:a[7],t:a[8]})):T.mercado.filter((a,i)=>!(a[0]==='Mercado'&&T.mercado.some((b,j)=>j!==i&&km(a[1],a[2],b[1],b[2])<.08))).map(a=>({n:a[0]==='Mercado'?'Mercado de '+a[3].split(' /')[0]:a[0],m:'',la:a[1],lo:a[2],p:a[3],c:a[4],h:a[5],w:a[6],t:''})))
       .filter(o=>(!SUM||SUV!=='super'||o.m===SUM)&&(!q||N(o.n+' '+o.m+' '+o.p+' '+o.c).includes(q)));
     if(SUC&&MYPOS){L.forEach(o=>o.k=km(MYPOS.la,MYPOS.lo,o.la,o.lo));L.sort((a,b)=>a.k-b.k);}
     // 8 dic. 2026 (Pedro): los supermercados, por cadenas; sin elegir cadena (ni buscar ni «cerca de mí») no sale la lista entera
@@ -359,7 +360,7 @@ $('suSeg').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.dataset.v==
 $('suQ').oninput=e=>{SUQ=e.target.value;SUN=40;clearTimeout(suRender.t);suRender.t=setTimeout(suRender,250);};
 $('suM').onchange=e=>{SUM=e.target.value;SUN=40;suRender();};
 $('suC').onclick=e=>abCerca(e.target,()=>{SUC=true;suRender();});
-svHook('super',suRender);
+svHook('super',()=>window.msSuVista?msSuVista(SUV):suRender());   // 31 dic. 2026: se quedaba en «Mercadillos» con «Mercados» marcado
 
 /* =====================================================================
    6. ⭐ DEPORTE: favoritos y Mi calendario deportivo

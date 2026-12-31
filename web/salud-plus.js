@@ -13,6 +13,7 @@ const N=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLower
 const D=(a,b)=>111.2*Math.hypot(a[0]-b[0],(a[1]-b[1])*.735);
 /* festivos de Navarra (BOE, 13 oct. 2026); las fiestas de cada pueblo no están */
 const FEST=['2026-12-08','2026-12-25','2027-01-01','2027-01-06','2027-03-19','2027-03-25','2027-03-26','2027-03-29','2027-05-01','2027-10-12','2027-11-01','2027-12-03','2027-12-06','2027-12-08','2027-12-25'];
+window.FEST_NA=FEST;
 const PAC=['Abárzuza','Allo','Altsasu/Alsasua','Zudaire','Ancín','Andosilla','Aoiz','Arribe','Auritz/burguete','Elizondo','Oronoz-Mugairi','Buñuel','Caparroso','Carcastillo','Cascante','Cintruénigo','Corella','Doneztebe/Santesteban','Etxarri-Aranatz','Ezcároz','Fustiñana','Goizueta','Huarte','Irurtzun','Isaba','Larraga','Leitza','Lesaka','Lodosa','Los Arcos','Luzaide/Valcarlos','Mendavia','Milagro','Noáin','Olite','Orkoien','Peralta','Puente la Reina','San Adrián','Sangüesa','Larraintzar','Urdazubi/Urdax','Valtierra','Viana','Villatuerta'];
 const LAB='De lunes a viernes, de 15:00 a 8:00. Sábados, domingos y festivos, todo el día.';
 const SNU=[
