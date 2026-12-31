@@ -46,7 +46,7 @@ def _cola_iphone(sa, tema, titulo, texto, tab):
         print("No se pudo dejar el aviso para los iPhone:", e)
 
 
-def enviar(tema, titulo, texto, tab="", prueba=None):
+def enviar(tema, titulo, texto, tab="", prueba=None, horas=6):
     """Manda un aviso a todos los móviles apuntados a `tema`. Devuelve True si Firebase lo aceptó."""
     if tema not in TEMAS:
         print("Tema desconocido:", tema); return False
@@ -61,7 +61,7 @@ def enviar(tema, titulo, texto, tab="", prueba=None):
         "topic": destino,
         # solo datos: el móvil (PushService) pinta el aviso con su canal y abre la pantalla `tab`
         "data": {"tema": tema, "titulo": titulo, "texto": texto, "tab": tab or ""},
-        "android": {"priority": "high", "ttl": "21600s"},   # si el móvil está apagado, se entrega durante 6 h
+        "android": {"priority": "high", "ttl": "%ds" % (horas * 3600)},   # si el móvil está apagado o sin cobertura, se entrega durante estas horas (6)
     }}
     try:
         tok = _token(json.loads(sa))

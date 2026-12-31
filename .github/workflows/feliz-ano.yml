@@ -1,0 +1,21 @@
+# 🍇 Felicitación de Año Nuevo 2027 a todos los que tienen los avisos de BasatiNA, a las 00:00 (tools/feliz_ano.py).
+# Sale varias veces la tarde del 31 por si GitHub se retrasa; solo una la manda (las otras esperan en cola).
+name: Feliz Año
+on:
+  schedule:
+    - cron: '11,41 18-22 31 12 *'
+  workflow_dispatch:
+concurrency: { group: feliz-ano, cancel-in-progress: false }
+permissions:
+  contents: read
+jobs:
+  feliz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet google-auth requests
+      - name: Esperar a las 00:00 y felicitar
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: python3 tools/feliz_ano.py
