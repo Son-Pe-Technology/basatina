@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "e14a2a06b983",
+   "pub": "2026-12-31T17:32Z",
+   "titulo": "Refuerzo de seguridad en las San Silvestres y Nochevieja en toda Navarra",
+   "texto": "La Policía Foral de Navarra ha activado un despliegue ampliado para vigilar y garantizar el orden durante las celebraciones de fin de año de hoy, jueves 31 de diciembre, y mañana, viernes 1 de enero. El dispositivo trabaja en colaboración con municipios y cuerpos de seguridad locales para controlar el tránsito, prevenir incidentes y proteger a corredores, espectadores y conductores.\n\nEn Pamplona, la División de Intervención aportará equipos de respuesta rápida que se sumarán al dispositivo global de la prueba. En el Valle de Egüés, agentes regularán la circulación y controlarán la seguridad en Olaz y Huarte, tanto en categorías menores como en la carrera abierta. La San Silvestre Popular de Burlada contará con patrullaje coordinado entre los cuerpos municipales de Burlada y Villava. El Valle de Ulzama tendrá control de tráfico en todo el recorrido que atraviesa Lizaso, Larraintzar y las intersecciones del área.\n\nDurante la jornada de Año Nuevo se mantendrá vigilancia preventiva y ordenación del tránsito en carreteras y entradas de núcleos urbanos. La Policía Foral pide a conductores y peatones que respeten la señalética temporal, sigan las instrucciones de agentes y organizadores, y preparen sus desplazamientos considerando posibles embotelllamientos o cambios de ruta.\n\nQuienes necesiten ayuda o detecten problemas pueden contactar con el 112, disponible las 24 horas, o usar la aplicación My112.",
+   "pueblo": "Navarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/policia-foral-refuerza-la-seguridad-en-las-san-silvestres-de-navarra-junto-a-las-policias-locales/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-foral-colabora-policias-locales-municipales-garantizar-seguridad-san-silvestres-20261231131816.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-foral-despliega-dispositivo-especial-prevencion-vigilancia-motivo-nochevieja-20261231111610.html"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-celebracion-san-silvestre-pamplona-provocara-cortes-restricciones-trafico-20261231091101.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-31T17:32Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "c7864118e681",
    "pub": "2026-12-31T17:05Z",
    "titulo": "Navarra distribuye 5 millones de euros en ayudas a ganaderos por la sequía de 2023",
@@ -2583,28 +2613,6 @@
     {
      "f": "Pamplona Actual",
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-ensanches/una-mujer-de-28-anos-herida-tras-ser-atropellada-en-la-calle-arrieta-de-pamplona/"
-    }
-   ]
-  },
-  {
-   "id": "ae29f0550119",
-   "pub": "2026-12-22T13:14Z",
-   "titulo": "El Olentzero modifica el servicio de autobuses urbanos en Pamplona este jueves",
-   "texto": "La celebración del Olentzero en Pamplona este jueves, 24 de diciembre, obligará a reorganizar el transporte urbano de la ciudad. Desde las 17:30 hasta las 21:00, aproximadamente, la kalejira afectará a la mayoría de líneas de villavesas, con cambios de trayectos y frecuencias que se extenderán por todo el centro de la capital.\n\nEl cierre de circulación entre plaza Príncipe de Viana y Merindades será el eje de los cambios. Las líneas L4, L5, L6, L9, L10, L11, L12, L17, L18 y L23 serán divididas en dos ramales, invirtiendo su dirección en ambas plazas. Las líneas L1, L2 y L8 terminarán en Príncipe de Viana sin alcanzar sus destinos habituales, mientras que L20 y L25 llegarán solo hasta Merindades. Las líneas L3 y L21 dejarán de prestar servicio circular, con nuevas cabeceras en la Cuesta de Labrit y avenida de San Ignacio. Las líneas L7, L14, L15, L16 y L19 no sufrirán afectaciones.\n\nLas paradas en las zonas cerradas al tráfico desaparecerán temporalmente, pero se habilitarán otras en los recorridos alternativos. Los usuarios encontrarán información en las paradas clausuradas y podrán consultar detalles en www.tuvillavesa.es o llamando al 948 42 32 42. Además, entre las 21:00 y la 01:00, no habrá servicio por la celebración de Nochebuena.\n\nLos Olentzeros de la Comarca también generarán retrasos y cambios puntuales en municipios como Noáin, Burlada, Barañáin y Ansoáin. Previamente, este martes se celebraron las kalejiras escolares, con recorridos de colegios como Hegoalde, Elorri, Escuelas de San Francisco e Ikastola Jaso por diferentes barrios de Pamplona. La Policía Municipal ha pedido a los conductores que circulen con precaución durante todos estos eventos.",
-   "pueblo": "Pamplona",
-   "cat": "Navarra",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/la-cabalgata-de-olentzero-modificara-el-recorrido-de-las-villavesas-este-jueves-en-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/22/llegada-olentzero-provocara-retenciones-modificaciones-todas-villavesas-pamplona-846802-16.html"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/los-olentzeros-de-los-colegios-toman-las-calles-de-pamplona/"
     }
    ]
   }
