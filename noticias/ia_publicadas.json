@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "id": "de41767d4fc1",
+   "pub": "2026-12-31T01:39Z",
+   "titulo": "Los Gigantes de Pamplona actúan en el Navarra Arena con música de Suakai",
+   "texto": "La Comparsa de Gigantes y Cabezudos de Pamplona protagonizó anoche una función especial junto al colectivo musical Suakai en el Navarra Arena. Se trató de una propuesta escénica inédita concebida expresamente para el recinto cubierto, que llevó a las tablas figuras emblemáticas de la tradición navarra en una experiencia de nueva factura.\n\nEl espectáculo reunió en el centro de la pista a las figuras tradicionales —gigantes, kilikis, zaldikos y cabezudos— junto a músicos, bailarines y un aizkolari. La trama partía de una premisa: imaginar cómo sería perder la música durante veinticuatro horas. Este planteamiento funcionaba tanto como aventura para el público infantil como invitación para los adultos a replantearse la importancia de escuchar y conectar.\n\nIván Carmona compuso la partitura original, que sonó en directo durante la función. La banda sonora mezclaba instrumentos tradicionales navarros —txistu, txalaparta y acordeón— con formaciones orquestales más amplias de cuerdas, trombones y percusión. Patxi Barco dirigió la escena y Claudia Osés la parte artística. Con más de cien personas sobre el escenario, la producción requirió una coordinación compleja para sincronizar música, coreografías, iluminación y efectos.\n\nEl resultado fue una reinterpretación de las figuras carnavaleras, que habitualmente recorren las calles de Pamplona durante las festividades, ahora insertas en un relato contemporáneo bajo estructura cubierta. La función marcó un punto de inflexión en la forma de presentar estos elementos del patrimonio navarro.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/cultura-ocio/cultura/2026/12/30/fotos-concierto-suakai-comparsa-navarra-arena.html"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/30/arena-mundo-magico-suakai-gigantes-847687-104.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-cultura/galeria-los-gigantes-de-pamplona-desfilan-por-la-navarra-arena-al-ritmo-de-suakai/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "138454c33aa8",
+   "pub": "2026-12-31T01:39Z",
+   "titulo": "Xota abre venta de abonos para la segunda vuelta de la temporada",
+   "texto": "Gvtarra Magna Xota ha iniciado la comercialización de bonos de media temporada para que los aficionados sigan en directo los encuentros del Torneo Clausura en la Liga Prime Futsal 2026-2027. El plazo para adquirirlos vence el 31 de enero, a través de entradas.xota.es en formato digital.\n\nLa estructura de precios varía según la zona de la grada. En general, el carné de un adulto cuesta 105 euros y el de menores 60 euros. Quienes opten por la zona de preferencia desembolsarán 130 euros los mayores y 95 los jóvenes. Los abonos familiares se fijan en 155 euros (o 195 en preferencia). Con cualquiera de estas opciones es posible asistir a siete encuentros como local hasta el cierre de la temporada, salvo el partido ante el Barça, que se enmarca en la iniciativa del Día de Ayuda al Club.\n\nEl equipo navarro ha establecido descuentos de 10 euros para jubilados, personas sin empleo y quienes tengan dificultades de movilidad, así como rebajas de 5 euros para suscriptores de Diario de Navarra o Diario de Noticias. Estos descuentos no pueden combinarse. Además, cada abonado puede recomendar a hasta cinco nuevos simpatizantes con ventajas adicionales: 10 euros menos en la entrada de adulto, 5 en la de menor y 20 en los bonos familiares.\n\nLa entidad aprovecha esta campaña para lanzar una nueva plataforma web con mejor navegación e interactividad. La página ofrece acceso a venta de entradas, información de horarios y calendarios, seguimiento del equipo y opciones para colaborar con el club como patrocinador o simpatizante. Con el tiempo incorporará tienda oficial y experiencias con los jugadores. Los colaboradores empresariales dispondrán de un espacio propio, con especial protagonismo para las empresas de Irurtzun.",
+   "pueblo": "Irurtzun",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/futbol-sala/2026/12/30/gvtarra-magna-xota-despide-ano-cruel-derrota-dos-segundos-final-847686-41.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/gvtarra-magna-xota-lanza-su-abono-de-media-temporada-para-el-torneo-clausura/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "3edb3603451b",
    "pub": "2026-12-30T21:05Z",
    "titulo": "Osasuna Promesas incorpora a dos futbolistas navarros",
@@ -2580,53 +2622,7 @@
      "u": "https://navarracapital.es/la-tatuadora-pamplonesa-tania-irujo-abre-su-propio-estudio-en-ansoain/"
     }
    ]
-  },
-  {
-   "id": "524c339a8e2e",
-   "pub": "2026-12-22T12:35Z",
-   "titulo": "Volotea abre ruta directa Pamplona-Málaga a partir de abril de 2027",
-   "texto": "La aerolínea Volotea ha anunciado una nueva conexión aérea entre Pamplona y Málaga que comenzará a funcionar el 1 de abril de 2027. Los viajes serán dos veces por semana: los lunes saldrán de Pamplona a las 11:10 llegando a Málaga a las 12:40, y los jueves partirán a las 20:50 con llegada a las 22:20. En total, la compañía ofrecerá casi 30.000 plazas repartidas entre 158 vuelos.\n\nMálaga se convierte en el segundo destino que Volotea opera desde el aeropuerto pamplonés, después de la ruta con Sevilla que inauguró en noviembre. Esta conexión supone el regreso de los vuelos directos entre ambas ciudades tras más de dos décadas sin servicio aéreo regular. Según Gabriel Schmilovich, director general de Estrategia de Volotea, la decisión responde a la identificación de oportunidades de crecimiento en Navarra y el potencial de conectar ciudades españolas que llevan años sin esta conexión directa.\n\nEl anuncio se produce apenas semanas después de que Volotea iniciase sus operaciones en Pamplona. La compañía ha expresado su intención de seguir ampliando su presencia en la región navarra con nuevas rutas que amplíen la oferta de conectividad desde el aeropuerto local.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/volotea-conectara-pamplona-y-malaga-con-dos-vuelos-directos-a-la-semana/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/anuncian-primeros-vuelos-pamplona-malaga-fechas-precios-846809-15.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/22/volotea-anuncia-vuelos-entre-pamplona-y-malaga-a-partir-de-esta-primavera-radio-pamplona/"
-    }
-   ],
-   "auto": true,
-   "rev": {
-    "t": "2026-12-22T17:55Z",
-    "q": "Sonia"
-   }
-  },
-  {
-   "id": "e40ac8870381",
-   "pub": "2026-12-21T15:05Z",
-   "titulo": "Lurberri duplica las incorporaciones de jóvenes al sector agrario navarro",
-   "texto": "Navarra ha registrado este año 131 nuevas incorporaciones de personas jóvenes al sector agrario y ganadero, una cifra que duplica con creces los 60 ingresos anuales que se contabilizaban antes de poner en marcha el programa de apoyo Lurberri. Con las 95 altas de la primera convocatoria en 2025, el total acumulado alcanza las 226 personas que han accedido al sector primario a través de estas ayudas a la primera instalación.\n\nEl lunes se entregaron diplomas a veintisiete jóvenes que completaron la formación especializada en agricultura o ganadería impartida por INTIA, la sociedad pública navarra dedicada a la innovación tecnológica agroalimentaria. De ellos, diecinueve cursaron estudios en ganadería y ocho en agricultura. Entre los graduados, dieciséis ya cuentan con las subvenciones aprobadas para comenzar su actividad. El consejero de Desarrollo Rural y Medio Ambiente, José Mari Aierdi, asistió a la ceremonia en el Hotel Don Carlos de Huarte para entregar los certificados oficialmente.\n\nAierdi subrayó que estos números reflejan un cambio significativo en la atracción que ejercen las actividades agroalimentarias entre las nuevas generaciones navarras, así como la efectividad de los estímulos económicos activados desde las administraciones públicas. La cifra de duplicación demuestra, según el consejero, que el sector primario posee suficiente potencial para garantizar un relevo generacional sólido.\n\nA lo largo de 2026, INTIA ha prestado asesoramiento a 187 jóvenes en diferentes etapas del programa y ha tramitado las solicitudes de ayudas de 76 de los 131 beneficiarios que finalmente se incorporaron al sector este año. Según INTIA, la directora gerente, Natalia Bellostas, destacó la relevancia de ofrecer apoyo continuado a quienes se inician en la profesión agraria, garantizando que reciban formación práctica y transferencia de conocimientos durante todo su desarrollo profesional futuro.\n\nEl acto incluyó catas de productos locales, con participación de dos emprendedores jóvenes: una viticultora de Arizkun y un ganadero de ovino con quesería en Azpilkueta. Caja Rural de Navarra colaboró en la organización del encuentro.",
-   "pueblo": "Navarra",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/21/sergio-vela-mecanico-cultivar-tomate-rosa-brocoli-bunuel-idea-dedicarme-campo-me-atraia-vez-846706-84.html"
-    },
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/mas-de-220-jovenes-navarros-han-accedido-al-sector-primario-a-traves-de-lurberri/"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-30T21:05Z"
+ "t": "2026-12-31T01:39Z"
 }
