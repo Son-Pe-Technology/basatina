@@ -257,8 +257,12 @@ async function nvRender(){
     const pt=(t.match(/nivel de peligro\s*:?\s*([\s\S]*?)(?=\n\s*2\s*\.\s*-|$)/i)||[])[1]||t.slice(0,900),
       L=[...nrm(pt).matchAll(/(muy fuerte|debil|limitado|notable|fuerte)\s*\(?\s*([1-5])\b/g)].map(m=>+m[2]),
       n=L.length?Math.max(...L):0,a=ALUD.find(x=>x[0]===n),fr=pt.replace(/\s+/g,' ').trim();
-    $('nvA').innerHTML=(a?`<div style="margin-bottom:6px">${new Set(L).size>1?'Hasta':'Nivel'}: <span class="tmLvl" style="background:${a[2]}${n===2?';color:#1d1d1d':''}">${a[0]} · ${a[1]}</span><div style="margin-top:6px;line-height:1.45"><b>${E(fr.length<400?fr:'')}</b></div></div>`:'')+
-      `<div class="tmBol">${E(t)}</div><div class="note" style="margin-top:4px">Boletín oficial de AEMET · recogido ${A.t?hace(A.t):''}. Lee el boletín completo: el nivel puede cambiar según la orientación y la altura.</div>`;}
+    // hasta cuándo vale, según el propio boletín («válida hasta las 24 horas del jueves, día 31»); si no lo pone, 36 horas
+    const T0=new Date(A.aludes_t||A.t),dv=+(t.match(/hasta las 24 horas del[^\d]{0,30}(\d{1,2})/i)||[])[1];let fin=new Date(+T0+36*36e5);
+    if(dv)for(let i=-2;i<4;i++){const d=new Date(T0);d.setDate(d.getDate()+i);if(d.getDate()===dv){d.setHours(23,59,59,0);fin=d;break;}}
+    const vieja=Date.now()>+fin;
+    $('nvA').innerHTML=(vieja?'<div class="note" style="margin-bottom:6px"><b>⚠️ Este boletín ya ha caducado y AEMET no nos ha dado uno nuevo.</b> Míralo en su web antes de salir.</div>':'')+(a?`<div style="margin-bottom:6px">${new Set(L).size>1?'Hasta':'Nivel'}: <span class="tmLvl" style="background:${a[2]}${n===2?';color:#1d1d1d':''}">${a[0]} · ${a[1]}</span><div style="margin-top:6px;line-height:1.45"><b>${E(fr.length<400?fr:'')}</b></div></div>`:'')+
+      `<div class="tmBol">${E(t)}</div><div class="note" style="margin-top:4px">Boletín oficial de AEMET · recogido ${A.t?hace(A.aludes_t||A.t):''}. Lee el boletín completo: el nivel puede cambiar según la orientación y la altura.</div>`;}
   else if(!A||!A.t||[11,0,1,2,3].includes(new Date().getMonth()))/* de diciembre a abril, un boletín vacío es que no ha llegado, no que no haya peligro */$('nvA').innerHTML='<div class="note"><b>⚠️ No hemos podido leer el boletín de aludes.</b> No quiere decir que no haya peligro: míralo en AEMET antes de salir.</div>';
   else $('nvA').innerHTML='<div class="note">AEMET publica el boletín de peligro de aludes del Pirineo navarro solo en temporada de nieve (más o menos de diciembre a abril). Ahora mismo no hay boletín en vigor.</div>';
   NVA=A;if(window.nvPlus)nvPlus();

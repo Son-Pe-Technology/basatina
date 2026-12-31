@@ -561,6 +561,6 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 ## Sin datos no se tranquiliza a nadie (31 dic. 2026)
 - Regla: si una fuente falla o llega a medias, la pantalla dice que no hay datos. Nunca «no va a nevar», «sin problemas» o «sin peligro».
 - Nieve (`web/temas.js`): con Open-Meteo en «límite diario superado» decía «No se esperan nevadas». Ahora usa `getJSON` y `nvHay`.
-- Aludes: de diciembre a abril, un boletín vacío en `nieve/aludes.json` es que no ha llegado; se dice así. Pendiente saber por qué AEMET no lo da por `nivologica/1`.
+- Aludes: de diciembre a abril, un boletín vacío en `nieve/aludes.json` es que no ha llegado; se dice así. Pasó el 31 dic.: AEMET estaba caída y `tools/aludes.py` guardó el vacío encima del bueno. Ahora conserva cada parte con su fecha (`t` montaña, `aludes_t` boletín), marca `falta` y reintenta detrás del robot del radar.
 - El tiempo en las carreteras (`ampliacion.js`), «¿Se puede hoy?» (`rutas-plus.js`), mapa y cota de nieve (`nieve-plus.js`) y viento de los 7 días (`tiempo-detalle.js`): igual.
 - Avisos de AEMET en la web y los iPhone: `tools/avisos_json.py` deja lo de Navarra en `avisos.json` (rama `tiempo-casa`). Con más de 3 horas no vale.
