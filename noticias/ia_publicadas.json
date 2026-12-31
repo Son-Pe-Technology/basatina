@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "87267b83b3ec",
+   "pub": "2026-12-31T12:59Z",
+   "titulo": "La Policía Foral alerta sobre sumisión química en Nochevieja",
+   "texto": "La Policía Foral de Navarra ha lanzado una campaña preventiva ante los riesgos de sumisión química durante las celebraciones de Nochevieja, cuando desplegará dispositivos reforzados en toda la región. Las autoridades recomiendan mantener control constante sobre las bebidas, rechazar recipientes de desconocidos y evitar dejarlas sin vigilancia.\n\nEl cuerpo policial aconseja disfrutar del ocio nocturno en grupo y observar con atención a los compañeros. Quien note cambios bruscos como confusión, vértigo, cansancio extremo u otras anomalías repentinas debe permanecer junto a esa persona y no permitir que se quede aislada.\n\nAnte la sospecha de que una bebida ha sido alterada o de cualquier agresión, es fundamental avisar sin demora al personal del local, a los sanitarios y a las patrullas. Para situaciones críticas está disponible el 112, activo permanentemente, además de la aplicación My112, que facilita la ubicación exacta del solicitante y acelera el auxilio.\n\nLa Policía Foral incrementará el patrullaje en Pamplona, la comarca y el resto de Navarra en colaboración con los cuerpos locales para frenar delitos y garantizar regresos seguros. También insta al respeto de la tranquilidad de los vecinos, del patrimonio colectivo y de las instrucciones del personal de seguridad, además de evitar confrontaciones que puedan derivar en altercados.\n\nEn vialidad, recuerdan que la única cifra segura de alcohol al conducir es cero. Quienes vayan a beber deben prever transporte público, taxi o un acompañante abstemio. Subrayan además no conducir fatigados, cumplir con los límites de velocidad, ajustar la marcha a la meteorología y conservar espacios de seguridad entre vehículos.",
+   "pueblo": "Navarra",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/consejos-policia-foral-evitar-victima-sumision-quimica-847738-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-advierte-en-nochevieja-sobre-la-sumision-quimica-no-perder-de-vista-la-bebida/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "278877f2de5a",
+   "pub": "2026-12-31T12:59Z",
+   "titulo": "Puro Relajo actúa en el Hospital Universitario de Navarra",
+   "texto": "El grupo musical Puro Relajo ofreció este miércoles una actuación en el Hospital Universitario de Navarra (HUN) ante pacientes ingresados, sus familiares y el personal del centro, en el marco de las celebraciones navideñas.\n\nLa formación, nacida en Aibar en 2013, se especializa en música mexicana, rancheras y mariachi, aunque su repertorio incluye también canciones populares y en euskera. Desde el Departamento de Salud se agradeció públicamente a los integrantes del grupo su participación desinteresada en la actividad.\n\nLa iniciativa permitió compartir un momento de entretenimiento musical con pacientes y trabajadores del hospital durante las fechas de Navidad.",
+   "pueblo": "Pamplona",
+   "cat": "Cultura",
+   "fuentes": [
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/puro-relajo-lleva-musica-alegrias-hospital-universitario-navarra-plenas-navidades-847721-15.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-salud-y-bienestar/puro-relajo-lleva-su-musica-al-hospital-universitario-de-navarra/"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "de41767d4fc1",
    "pub": "2026-12-31T01:39Z",
    "titulo": "Los Gigantes de Pamplona actúan en el Navarra Arena con música de Suakai",
@@ -2569,60 +2607,7 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "fc30d509c677",
-   "pub": "2026-12-22T12:57Z",
-   "titulo": "Pamplona gana un quinto premio de 6.000 euros en la Lotería de Navidad",
-   "texto": "El Sorteo Extraordinario de la Lotería de Navidad ha dejado un premio en Navarra este 22 de diciembre. Un establecimiento situado en el barrio de Santa María la Real-Milagrosa ha vendido un décimo del número 09.445, que ha resultado agraciado en la categoría de quinto premio con 6.000 euros por décimo.\n\nSe trata de un bar ubicado en la calle José María Beovide. Es el único premio que ha recaído en Navarra en este sorteo, donde el primer premio (400.000 euros por décimo) ha correspondido al número 11.076 y se ha distribuido entre administraciones de Aranda de Duero, Cádiz, Málaga y Plasencia. El segundo premio (125.000 euros por décimo) ha sido el número 41.078.\n\nEn la categoría de cuartos premios, dotados con 20.000 euros cada uno, han resultado agraciados los números 83.256 y 63.042. Respecto a los ocho quintos premios de 6.000 euros, además del 09.445 vendido en Pamplona, han ganado también los números 46.081, 80.438, 94.529, 91.256, 54.028, 68.127 y 42.599.\n\nNavarra no ha contado con el primer premio en esta edición 2026 del sorteo navideño, aunque el establecimiento pamplonés ha logrado llevar parte de la fortuna al territorio. El número 11.076 se ha repartido entre varios puntos de venta españoles: en Aranda de Duero estaba en el número 6 de la calle Las Boticas; en Cádiz, en el 13 de la calle José del Toro; en Málaga, en el 5 de la calle Granada, y en Plasencia se comercializó en el centro comercial Carrefour de la calle Julián Besteiro.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/22/error-loteria-campana-navidad-pueblo-navarra-termina-premio-846836-22.html"
-    },
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/22/un-decimo-de-un-quinto-premio-el-unico-agraciado-en-navarra-en-la-loteria-de-navidad-radio-pamplona/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/el-gordo-el-11076-pasa-de-largo-por-navarra-pero-un-quinto-premio-cae-en-la-milagrosa/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/22/son-premios-loteria-navidad-han-tocado-navarra-846819-15.html"
-    },
-    {
-     "f": "Europa Press",
-     "u": "https://www.europapress.es/navarra/noticia-venido-pamplona-decimo-9445-quintos-premio-sorteo-navidad-2026-20261222103712.html"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/actualidad/nacional/2026/12/22/9-445-quinto-premio-sorteo-navidad-2026-repartido-tocado-pamplona-846801-28.html"
-    }
-   ],
-   "auto": true,
-   "rev": {
-    "t": "2026-12-22T17:54Z",
-    "q": "Sonia"
-   }
-  },
-  {
-   "id": "16be9dcf83a4",
-   "pub": "2026-12-22T12:49Z",
-   "titulo": "Una tatuadora de Pamplona abre su estudio en Ansoáin",
-   "texto": "Una artista pamplonesa ha inaugurado recientemente un espacio dedicado al tatuaje en la localidad de Ansoáin. El nuevo local, bautizado como Tanitattoo Studio y ubicado en la calle José María Jimeno Jurío, representa el culminación de un trayecto profesional que comenzó de forma inesperada durante la pandemia.\n\nAntes de dedicarse al tatuaje, esta profesional cursó una licenciatura en Biología por la Universidad de Navarra y trabajó en el Centro Nacional de Tecnología y Seguridad Alimentaria (CNTA). La crisis sanitaria marcó un punto de inflexión en su carrera: descubrió el mundo del arte manual y decidió adquirir una máquina de tatuar para aprender. Sus primeros ensayos fueron en frutas de su propia casa antes de pasar a la piel humana. En 2022 se incorporó a un estudio en la capital navarra, donde permaneció tres años perfeccionando su técnica hasta dar el salto empresarial.\n\nEl proyecto inicial contemplaba ubicarse en Pamplona, pero los trámites administrativos resultaron tan complicados que finalmente buscó alternativas. Encontró un local de 100 metros cuadrados en Ansoáin que adquirió en marzo de este año. Las reformas comenzaron en agosto, y el espacio ya atiende a clientes. La profesional se encargó personalmente de trabajos como la pintura de paredes y la colocación de baldosas, reflejando su compromiso con cada detalle del proyecto.\n\nLa artista se especializa en línea fina y microrealismo, dos estilos que, aunque a menudo se asocian con piezas pequeñas, permiten composiciones de gran tamaño. El diseño del estudio prioriza la intimidad y la comodidad: en lugar de un espacio abierto, ha optado por separar el local en diferentes salas para garantizar privacidad a quienes acuden a tatuarse. Su oferta va más allá del tatuaje convencional: también realiza minitatuajes en eventos especiales como bodas y participa en experiencias de tatuaje combinadas con degustaciones de vino en Olite.\n\nAunque actualmente trabaja en solitario, el estudio tiene ambiciones de crecimiento. A medio plazo, pretende incorporar servicios complementarios como piercing o láser, así como compartir el espacio con otros profesionales y recibir artistas invitados de otras ciudades. También planea desarrollar talleres y eventos propios. El logotipo del negocio, una hormiga, sintetiza su filosofía: pequeñas acciones sostenidas que construyen algo propio y duradero.",
-   "pueblo": "Ansoáin",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/la-tatuadora-pamplonesa-tania-irujo-abre-su-propio-estudio-en-ansoain/"
-    }
-   ]
   }
  ],
- "t": "2026-12-31T01:39Z"
+ "t": "2026-12-31T12:59Z"
 }
