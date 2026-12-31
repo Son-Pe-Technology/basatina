@@ -2,7 +2,7 @@
 #  - Gasolineras de Navarra con precios del día (Ministerio para la Transición Ecológica)
 #  - Puntos de recarga de coche eléctrico (OpenStreetMap)
 #  - Puertos de montaña en carreteras (OpenStreetMap)
-import json, time, urllib.request, urllib.parse
+import json, time, urllib.request, urllib.parse, unicodedata
 UA = {"User-Agent": "BasatiNA/3.0 (+https://github.com/Son-Pe-Technology/basatina)", "Accept": "application/json, */*"}
 info = []
 def log(*a):
@@ -20,10 +20,38 @@ except Exception:
 out = {"t": time.strftime("%Y-%m-%d %H:%M"), "gas": prev.get("gas", []), "gasT": prev.get("gasT", ""), "rec": prev.get("rec", []), "pue": prev.get("pue", [])}
 
 # 1) gasolineras
-GAS = "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/31"
-for i in range(3):
+# 31 dic. 2026: el 2 de diciembre el Ministerio cambió la dirección (la antigua, sedeaplicaciones.minetur.gob.es, da 503). La nueva a veces no
+# contesta a GitHub: entonces se usa el fichero que el propio Ministerio publica para descargar en su Geoportal de Gasolineras.
+GAS = "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/31"
+XLS = "https://geoportalgasolineras.es/resources/files/preciosEESS_es.xls"
+def nrm(s): return " ".join(unicodedata.normalize("NFD", str(s or "")).encode("ascii", "ignore").decode().lower().split())
+def geoportal():
+    b = get(XLS, timeout=180)
+    if b[:4] == b"PK\x03\x04":
+        import io, openpyxl
+        F = [list(r) for r in openpyxl.load_workbook(io.BytesIO(b), read_only=True).active.iter_rows(values_only=True)]
+    else:
+        import xlrd
+        h = xlrd.open_workbook(file_contents=b).sheet_by_index(0); F = [h.row_values(i) for i in range(h.nrows)]
+    k = next(i for i, r in enumerate(F[:15]) if "provincia" in [nrm(x) for x in r]); C = [nrm(x) for x in F[k]]; log("geoportal", len(F), C)
+    fecha = next((str(x) for r in F[:k] for x in r if x and any(ch.isdigit() for ch in str(x))), "")
+    def col(r, *pal):
+        for i, c in enumerate(C):
+            if all(p in c for p in pal): return r[i]
+        return None
+    L = []
+    for r in F[k + 1:]:
+        if nrm(col(r, "provincia")) != "navarra": continue
+        if nrm(col(r, "tipo venta")) == "r": log("restringida", col(r, "rotulo"), col(r, "localidad")); continue   # solo para socios
+        la, lo = num(col(r, "latitud")), num(col(r, "longitud"))
+        if la is None or lo is None: continue
+        P = lambda *p: (lambda v: v if v and v > 0 else None)(num(col(r, *p)))
+        L.append({"id": "%s,%s" % (la, lo), "n": str(col(r, "rotulo") or "").strip(), "dir": str(col(r, "direccion") or "").title(), "mun": str(col(r, "localidad") or col(r, "municipio") or "").title(),
+                  "h": str(col(r, "horario") or ""), "pt": [la, lo], "g95": P("gasolina 95 e5"), "g98": P("gasolina 98 e5"), "dA": P("gasoleo a"), "dP": P("gasoleo premium"), "glp": P("gases licuados")})
+    return L, fecha
+for i in range(2):
     try:
-        j = json.loads(get(GAS, timeout=180)); L = []
+        j = json.loads(get(GAS, timeout=40)); L = []
         for e in j.get("ListaEESSPrecio", []):
             la, lo = num(e.get("Latitud")), num(e.get("Longitud (WGS84)"))
             if la is None or lo is None: continue
@@ -32,7 +60,14 @@ for i in range(3):
                       "dA": num(e.get("Precio Gasoleo A")), "dP": num(e.get("Precio Gasoleo Premium")), "glp": num(e.get("Precio Gases licuados del petróleo"))})
         if L: out["gas"] = L; out["gasT"] = j.get("Fecha", ""); log("gasolineras", len(L), out["gasT"]); break
     except Exception as e:
-        log("fallo gasolineras", e); time.sleep(15)
+        log("fallo gasolineras", e); time.sleep(5)
+else:
+    try:
+        L, f = geoportal()
+        if len(L) > 100: out["gas"] = L; out["gasT"] = f or time.strftime("%d/%m/%Y %H:%M"); log("gasolineras (geoportal)", len(L), out["gasT"])
+        else: log("::error::geoportal con pocas gasolineras", len(L))
+    except Exception as e:
+        log("::error::fallo geoportal", repr(e))
 
 def overpass(q):
     for s in ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://overpass.kumi.systems/api/interpreter"] * 2:

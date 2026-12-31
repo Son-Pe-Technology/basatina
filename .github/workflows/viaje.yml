@@ -14,7 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Descargar
-        run: python3 tools/viaje.py
+        run: |
+          pip install -q xlrd openpyxl
+          python3 tools/viaje.py
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions"

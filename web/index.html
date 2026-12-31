@@ -3505,7 +3505,15 @@ let GSEMP='',GSTOP=[];
 const GS_MARCAS=[[/REPSOL/,'Repsol'],[/CAMPSA/,'Campsa'],[/PETRONOR/,'Petronor'],[/CEPSA|MOEVE/,'Moeve (Cepsa)'],[/\bGALP\b/,'Galp'],[/\bBP\b/,'BP'],[/SHELL/,'Shell'],[/PLENERGY/,'Plenergy'],[/BALLENOIL/,'Ballenoil'],[/PETROPRIX/,'Petroprix'],[/\bAVIA\b/,'Avia'],[/EROSKI/,'Eroski'],[/CARREFOUR/,'Carrefour'],[/ALCAMPO/,'Alcampo'],[/BON\s?[AÀ]REA/,'bonÀrea'],[/GM\s?OIL/,'GM Oil'],[/\bDISA\b/,'Disa'],[/ESCLATOIL/,'Esclatoil'],[/\bQ8\b/,'Q8']];
 function gsMarca(n){const u=String(n||'').toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();for(const [re,m] of GS_MARCAS)if(re.test(u))return m;
   return u?u.toLowerCase().replace(/(^|[\s-])\S/g,c=>c.toUpperCase()):'Sin nombre';}
-const gsOk=g=>!GSEMP||(GSEMP==='__otras'?!GSTOP.includes(gsMarca(g.n)):gsMarca(g.n)===GSEMP);
+/* 31 dic. 2026: «Abiertas ahora», con el horario que da el Ministerio («L-V: 06:00-22:00; S: 07:00-14:00»). null = no se entiende. Los festivos no los trae */
+let GSAB=false;
+function gsAbre(h,d){d=d||new Date();const D='LMXJVSD',hoy=(d.getDay()+6)%7,mn=d.getHours()*60+d.getMinutes(),T=String(h||'').toUpperCase().split(';').map(s=>s.trim()).filter(Boolean);if(!T.length)return null;let bien=false,ab=false;
+  const dia=(s,k)=>{const m=s.match(/^([LMXJVSD])(?:\s*-\s*([LMXJVSD]))?\s*:/);if(!m)return false;const a=D.indexOf(m[1]),b=m[2]?D.indexOf(m[2]):a;return a<=b?k>=a&&k<=b:k>=a||k<=b;};
+  for(const s of T){const r=s.replace(/^[LMXJVSD](\s*-\s*[LMXJVSD])?\s*:/,'');if(/24\s*H/.test(r)){bien=true;if(dia(s,hoy))ab=true;continue;}
+    for(const m of r.matchAll(/(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/g)){bien=true;const a=+m[1]*60+ +m[2],b=+m[3]*60+ +m[4];
+      if(b>a){if(dia(s,hoy)&&mn>=a&&mn<b)ab=true;}else if(dia(s,hoy)&&mn>=a||dia(s,(hoy+6)%7)&&mn<b)ab=true;}}
+  return bien?ab:null;}
+const gsOk=g=>(!GSAB||gsAbre(g.h)===true)&&(!GSEMP||(GSEMP==='__otras'?!GSTOP.includes(gsMarca(g.n)):gsMarca(g.n)===GSEMP));
 function gsEmpUI(f){let el=document.getElementById('gsEmp');if(!el){const ref=document.getElementById('gsFuelBc')||document.getElementById('gsNear').parentNode;ref.insertAdjacentHTML('afterend','<div class="bcTit" id="gsEmpT">Empresa</div><div class="gsChips" id="gsEmp"></div>');el=document.getElementById('gsEmp');}
   const et=document.getElementById('gsEmpT');if(f==='rec'){el.style.display='none';if(et)et.style.display='none';return;}el.style.display='';if(et)et.style.display='';
   const C={};(window.VIAJE.gas||[]).filter(g=>g[f]).forEach(g=>{const m=gsMarca(g.n);C[m]=(C[m]||0)+1;});
@@ -3515,7 +3523,8 @@ function gsEmpUI(f){let el=document.getElementById('gsEmp');if(!el){const ref=do
   el.innerHTML=B.map(([v,t])=>`<button class="btn${v===GSEMP?' on':''}" data-e="${v.replace(/"/g,'&quot;')}">${t}</button>`).join('');
   el.querySelectorAll('button').forEach(b=>b.onclick=()=>{GSEMP=b.dataset.e;GSSEL=null;gsFicha();gsRender();});}
 const gsNum=s=>{const v=parseFloat(String(s||'').replace(',','.'));return isNaN(v)?null:Math.round(v*1000)/1000;};
-async function gsLive(){if(!APP||GSLIVE)return;try{const r=await netGet('https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/31');if(r.code!==200)return;
+async function gsLive(){if(GSLIVE)return;try{const GU='https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroProvincia/31',r=APP?await netGet(GU):await fetch(GU,{signal:conTope(20000)}).then(async x=>({code:x.status,body:await x.text()}));if(r.code!==200)return;   // 31 dic. 2026: dirección nueva del Ministerio; en la web también se piden en directo
+
   const j=JSON.parse(r.body),L=(j.ListaEESSPrecio||[]).map(e=>({id:e.IDEESS,n:(e['Rótulo']||'').trim(),dir:(e['Dirección']||'').toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()),mun:(e.Localidad||e.Municipio||'').toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase()),h:e.Horario||'',
     pt:[gsNum(e.Latitud),gsNum(e['Longitud (WGS84)'])],g95:gsNum(e['Precio Gasolina 95 E5']),g98:gsNum(e['Precio Gasolina 98 E5']),dA:gsNum(e['Precio Gasoleo A']),dP:gsNum(e['Precio Gasoleo Premium']),glp:gsNum(e['Precio Gases licuados del petróleo'])})).filter(x=>x.pt[0]);
   if(L.length){window.VIAJE.gas=L;window.VIAJE.gasT=j.Fecha||'';GSLIVE=Date.now();}}catch(e){}}
@@ -3529,12 +3538,13 @@ function gsRender(){const V=window.VIAJE,f=document.getElementById('gsFuel').val
   gsEmpUI(f);const EN=GSEMP?(GSEMP==='__otras'?' (otras empresas)':' · '+GSEMP):'';
   const L=V.gas.filter(x=>x[f]&&gsOk(x)).map(x=>({...x,d:GSPOS?km(GSPOS.la,GSPOS.lo,x.pt[0],x.pt[1]):null})),pr=L.map(x=>x[f]).sort((a,b)=>a-b),avg=pr.reduce((s,v)=>s+v,0)/(pr.length||1),min=pr[0],max=pr[pr.length-1];
   const S=GSPOS?L.filter(x=>x.d<=15).sort((a,b)=>a[f]-b[f]||a.d-b.d):L.slice().sort((a,b)=>a[f]-b[f]);
-  document.getElementById('gsSum').innerHTML=`<b>⛽ ${GSF[f]} en Navarra${EN}</b><div class="kpi" style="margin-top:8px"><div><span class="note">Más barata</span><b style="color:#43a047">${fmtN(min,3)} €</b></div><div><span class="note">Media</span><b>${fmtN(avg,3)} €</b></div></div>
-   <div class="note" style="margin-top:4px">${L.length} gasolineras · la más cara a ${fmtN(max,3)} € · precios ${GSLIVE?'en directo':'de '+(V.gasT||V.t||'')}.</div>`;
+  document.getElementById('gsSum').innerHTML=`<b>⛽ ${GSF[f]} en Navarra${EN}</b>${pr.length?'':'<div class="note">No hay ninguna con esos filtros.</div>'}<div class="kpi" style="margin-top:8px${pr.length?'':';display:none'}"><div><span class="note">Más barata</span><b style="color:#43a047">${fmtN(min,3)} €</b></div><div><span class="note">Media</span><b>${fmtN(avg,3)} €</b></div></div>
+   <div class="note" style="margin-top:4px">${pr.length?`${L.length} gasolineras · la más cara a ${fmtN(max,3)} € · `:''}precios ${GSLIVE?'en directo':'de '+(V.gasT||V.t||'')}.${pr.length>5&&avg-min>.01?` Llenar 50 litros en la más barata son ${fmtN((avg-min)*50,2)} € menos que al precio medio.`:''}</div><button class="btn${GSAB?' on':''}" id="gsAb" aria-pressed="${GSAB}" style="margin-top:8px;min-height:44px;width:100%">🕐 Solo las abiertas ahora</button>${GSAB?'<div class="note" style="margin-top:4px">Según el horario que da el Ministerio. En festivo puede cambiar.</div>':''}`;
+  document.getElementById('gsAb').onclick=()=>{GSAB=!GSAB;GSSEL=null;gsFicha();gsRender();};
   document.getElementById('gsLeg').innerHTML='<b style="color:#43a047">●</b> barata <b style="color:#fdd835">●</b> media <b style="color:#e53935">●</b> cara · toca una para ver sus precios';
   document.getElementById('gsListT').textContent=GSPOS?'📋 Las más baratas a menos de 15 km':'📋 Las más baratas de Navarra';
   /* 8 dic. 2026 (Pedro): solo las 3 más baratas; el resto con «Ver más» */const GSN=window.GSMAS?30:3;
-  document.getElementById('gsList').innerHTML=S.slice(0,GSN).map(x=>`<div class="st" data-i="${V.gas.indexOf(V.gas.find(g=>g.id===x.id))}" style="cursor:pointer"><div><b>${x.n}</b><div class="s">${x.mun} · ${x.dir}</div></div><div style="text-align:right"><b>${fmtN(x[f],3)} €</b>${x.d!=null?`<div class="note">${fmtN(x.d,1)} km</div>`:''}</div></div>`).join('')+(S.length>3?`<div class="row"><button class="btn" id="gsMas" style="flex:1">${window.GSMAS?'Ver solo las 3 más baratas':'Ver más ('+Math.min(30,S.length)+')'}</button></div>`:'')||'<div class="note">No hay gasolineras con este combustible cerca.</div>';
+  document.getElementById('gsList').innerHTML=S.slice(0,GSN).map(x=>`<div class="st" data-i="${V.gas.indexOf(V.gas.find(g=>g.id===x.id))}" style="cursor:pointer"><div><b>${x.n}</b><div class="s">${x.mun} · ${x.dir}</div>${(a=>a==null?'':`<div class="s" style="font-weight:700;color:${a?'#2e7d32':'#b71c1c'}!important">${/^L-D:\s*24H$/i.test(x.h.trim())?'Abierta las 24 horas':a?'Abierta ahora':'Cerrada ahora'}</div>`)(gsAbre(x.h))}</div><div style="text-align:right;white-space:nowrap"><b>${fmtN(x[f],3)} €</b>${x.d!=null?`<div class="note">${fmtN(x.d,1)} km</div>`:''}</div></div>`).join('')+(S.length>3?`<div class="row"><button class="btn" id="gsMas" style="flex:1">${window.GSMAS?'Ver solo las 3 más baratas':'Ver más ('+Math.min(30,S.length)+')'}</button></div>`:'')||'<div class="note">No hay gasolineras con este combustible cerca.</div>';
   {const m=document.getElementById('gsMas');if(m)m.onclick=()=>{window.GSMAS=!window.GSMAS;gsRender();};}
   document.querySelectorAll('#gsList [data-i]').forEach(d=>d.onclick=()=>{GSSEL={g:V.gas[+d.dataset.i]};gsFicha();GSM.fit(GSSEL.g.pt[0]-.03,GSSEL.g.pt[0]+.03,GSSEL.g.pt[1]-.04,GSSEL.g.pt[1]+.04);document.getElementById('gsc').scrollIntoView({behavior:'smooth'});});
   GSM&&GSM.draw();}
@@ -5233,7 +5243,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 </script>
 <script src="om-casa.js?v=10c407f2"></script>
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
-<script src="servicios-ui.js?v=9d936065"></script>
+<script src="servicios-ui.js?v=eb0b2e70"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
 <script src="novedades.js?v=793e93c2"></script>
 <script src="efemerides.js?v=a54b71c7"></script>
@@ -5243,7 +5253,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=57a22c09"></script>
 <script src="claves.js?v=223e9a46"></script>
-<script src="ampliacion.js?v=e6096693"></script>
+<script src="ampliacion.js?v=da845e55"></script>
 <script src="mapas-rutas.js?v=86f362d5"></script>
 <script src="radar-viva.js?v=a98485ee"></script>
 <script src="rios-plus.js?v=791bc593"></script>
