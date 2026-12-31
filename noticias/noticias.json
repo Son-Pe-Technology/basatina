@@ -1,11 +1,32 @@
 {
-"t": "2026-12-31T19:20Z",
+"t": "2026-12-31T19:50Z",
 "items": [
 {
-"t": "Óscar Aguado y María Laínez se imponen en la San Silvestre de Tudela",
+"t": "Villavesa frena en Pamplona y deja dos heridos leves por cruce de patinete",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/dos-heridos-leves-en-pamplona-tras-el-frenazo-de-una-villavesa-por-el-cruce-de-un-patinete/",
+"f": "Pamplona Actual",
+"d": "2026-12-31T19:39Z",
+"c": "Sucesos"
+},
+{
+"t": "Galería revela imágenes impactantes de la San Silvestre 2026 en Pamplona",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/galeria-las-mejores-imagenes-de-la-san-silvestre-2026-de-pamplona/",
+"f": "Pamplona Actual",
+"d": "2026-12-31T19:33Z",
+"c": "Navarra"
+},
+{
+"t": "Tudela ya tiene tricampeón de su San Silvestre",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/31/oscar-aguado-maria-lainez-imponen-san-silvestre-tudela-847795-22.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T18:46Z",
+"c": "Navarra"
+},
+{
+"t": "En Burlada, con ganas de pasarlo bien en la San Silvestre",
+"u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/31/burlada-ganas-pasarlo-847794-51.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T18:41Z",
 "c": "Navarra"
 },
 {
@@ -133,6 +154,13 @@
 "f": "COPE",
 "d": "2026-12-31T13:41Z",
 "c": "Navarra"
+},
+{
+"t": "El Gobierno de Navarra abona 5 millones de euros en ayudas al sector ganadero para paliar el impacto de la sequía",
+"u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-abona-millones-euros-ayudas-sector-ganadero-paliar-impacto-sequia-20261231142650.html",
+"f": "Europa Press",
+"d": "2026-12-31T13:26Z",
+"c": "Economía"
 },
 {
 "t": "Acebedo no da tregua ni en Navidad y vence en la San Silvestre de Olaz",
@@ -373,25 +401,11 @@
 "c": "Economía"
 },
 {
-"t": "Irache prioriza vivienda y sanidad para 2027 en Navarra",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/irache-situa-la-vivienda-y-la-sanidad-como-prioridades-para-2027-en-navarra/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:25Z",
-"c": "Economía"
-},
-{
 "t": "Puro Relajo lleva su música y alegría al Hospital Universitario de Navarra en plenas Navidades",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/puro-relajo-lleva-musica-alegrias-hospital-universitario-navarra-plenas-navidades-847721-15.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T09:10Z",
 "c": "Cultura"
-},
-{
-"t": "Navarra ilumina sus monumentos de azul por el Año Jacobeo 2027 en Nochevieja",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/pamplona-actual-ocio-y-turismo/monumentos-de-toda-navarra-se-tinen-de-azul-esta-nochevieja-para-anunciar-el-ano-jacobeo-2027/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T08:51Z",
-"c": "Navarra"
 },
 {
 "t": "Navarra despide el año con nevadas en el Pirineo y lluvias persistentes en el extremo norte",
@@ -450,15 +464,15 @@
 "c": "Cultura"
 },
 {
-"t": "El regreso inesperado de Arrasate",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/31/regreso-inesperado-arrasate-847653-32.html",
+"t": "La nueva frontera de Rubén García",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/31/nueva-frontera-ruben-garcia-847664-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T04:00Z",
 "c": "Navarra"
 },
 {
-"t": "La nueva frontera de Rubén García",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/31/nueva-frontera-ruben-garcia-847664-32.html",
+"t": "El regreso inesperado de Arrasate",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/31/regreso-inesperado-arrasate-847653-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T04:00Z",
 "c": "Navarra"
@@ -654,9 +668,9 @@
 },
 {
 "t": "Detenidos cuatro varones en Pamplona por un presunto delito de homicidio en grado de tentativa en Navidad",
-"u": "https://www.europapress.es/navarra/noticia-detenidos-cuatro-varones-pamplona-presunto-delito-homicidio-grado-tentativa-navidad-20261230094418.html",
-"f": "Europa Press",
-"d": "2026-12-30T08:44Z",
+"u": "https://cadenaser.com/navarra/2026/12/30/detenidos-cuatro-varones-en-pamplona-por-un-presunto-delito-de-homicidio-en-grado-de-tentativa-en-navidad-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-30T09:22Z",
 "c": "Sucesos"
 },
 {
