@@ -18,7 +18,7 @@ const $=id=>document.getElementById(id);
 const sec=$('t-monte');if(!sec||typeof NavMap!=='function')return;
 const BT_PATH='avisos/batidas.json',BT_DEF={batidas:[]};
 // festivos nacionales y forales de la temporada que no caen ya en jueves, sábado o domingo (los locales no se pueden saber)
-const BT_FEST=['2026-12-08','2026-12-25','2027-01-01','2027-01-06','2027-03-19','2027-04-01','2027-04-02','2027-04-05'];
+const BT_FEST=['2026-12-08','2026-12-25','2027-01-01','2027-01-06','2027-03-19','2027-03-25','2027-03-26','2027-03-29'];
 const CAPAS=[['CAZAPE_Pol_ResaqueCazaM','Resaque de caza mayor (batidas)'],['CAZAPE_Pol_Monterias','Montería de caza mayor']];
 const E=s=>(typeof esc==='function'?esc(s):String(s==null?'':s));
 

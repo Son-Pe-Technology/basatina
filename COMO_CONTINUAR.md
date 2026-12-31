@@ -537,3 +537,8 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - `web/escapadas-plus.js`: albergues por etapa del Camino y avisos de Tráfico en «En moto». Filtros nuevos de bici, picnic y furgo en `ocio-ui.js` y `en-furgo.js`.
 - General: buscadores a 48 px, notas sueltas sobre foto con franja oscura, siglas del Registro de Turismo en palabras (`abCat`, `abCoc`, `abDir` en index.html), cartelera según la fecha de los datos.
 - `carreteras/vialidad.json`: si la DGT no contesta lleva `fallo` y la app no dice «sin avisos».
+
+## Salud: repaso del 31 dic. 2026
+- `web/salud-plus.js`: «¿Dónde voy ahora?» (`saDonde`), 5 centros de urgencias y 45 puntos de atención continuada (`SNU`, `PAC`), limpieza de repetidos y fecha de las guardias. `FEST` lleva los festivos de 2027: renovarlos cada año, también `BT_FEST` en `batidas.js`.
+- La lista de centros usaba el id `ceList`, el mismo que Cerca, y no se veía: ahora es `hsList`. Antes de poner un id nuevo, comprobar que no existe.
+- Guardias: datosabiertos.navarra.es no contesta al robot desde el 25 dic. 2026; hay datos hasta el 3 de enero.
