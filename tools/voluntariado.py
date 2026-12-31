@@ -6,20 +6,25 @@ las quedadas para limpiar…, no solo con qué asociaciones ponerte en contacto�
 
 Fuente: el buscador de acciones de Navarra+Voluntaria (Gobierno de Navarra), el mismo listado que pinta su web
 (ajaxListadoAcciones.php, de 5 en 5). Se piden dos veces: todas, y solo las «puntuales» (jornadas de un día o pocos días).
+Si la web no contesta a GitHub, se usa la copia que baja el HP de casa (raspberry/navarra/datos_navarra.py, 31 dic. 2026).
 Lo ejecuta GitHub Actions (.github/workflows/voluntariado.yml) cada día.
 """
-import html, json, re, sys, time, datetime, urllib.request, urllib.parse
+import html, json, os, re, sys, time, datetime, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import casa
 B = "https://navarramasvoluntaria.navarra.es/"
 UA = {"User-Agent": "Mozilla/5.0 (BasatiNA; +https://github.com/Son-Pe-Technology/basatina)", "X-Requested-With": "XMLHttpRequest", "Referer": B + "es/acciones-de-voluntariado"}
 MES = {m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
 INFO = []
+COPIA = None   # páginas bajadas por el servidor de casa, si hacen falta: {"-1": [...], "1": [...]}
 
 def post(pagina, tipo):
+    if COPIA is not None: P = COPIA.get(tipo, []); return P[pagina - 1] if pagina <= len(P) else ""
     d = dict(pagina=pagina, idLocalidad="", radio="", fecha_inicio="", fecha_final="", hora_inicio="", hora_final="", tipoaccion=tipo, cataccion="0", ods="0", palabraclave="",
              **{"semana_%d" % i: "false" for i in range(1, 8)})
-    for i in range(3):
+    for i in range(2):
         try:
-            b = urllib.request.urlopen(urllib.request.Request(B + "ajaxListadoAcciones.php", data=urllib.parse.urlencode(d).encode(), headers=UA), timeout=90).read()
+            b = urllib.request.urlopen(urllib.request.Request(B + "ajaxListadoAcciones.php", data=urllib.parse.urlencode(d).encode(), headers=UA), timeout=60).read()
             return b.decode("iso-8859-1")   # la página mezcla UTF-8 (textos) y Latin-1 (algunos atributos): se arregla trozo a trozo en arregla()
         except Exception as e: print("reintento", i + 1, e, flush=True); time.sleep(8 * (i + 1))
     return ""
@@ -57,7 +62,7 @@ def todas(tipo):
         if not a: break
         L += a; p += 1
         if len(L) >= tot: break
-        time.sleep(1)
+        if COPIA is None: time.sleep(1)
     INFO.append("tipo %s: %d de %d" % (tipo, len(L), tot)); return L, tot
 
 MARGEN = 10   # días que aguantamos con lo guardado; si pasan más sin poder leer la web, el fallo ya es serio y GitHub nos manda el correo
@@ -73,7 +78,13 @@ def sin_datos(motivo):
     sys.exit(1 if grave else 0)
 
 def main():
-    T, tot = todas("-1")
+    global COPIA
+    dia = datetime.date.today().isoformat(); T, tot = todas("-1")
+    if not T or len(T) < tot:   # la web no contesta a GitHub: la copia de casa, con la fecha en que se bajó
+        try:
+            u = B + "ajaxListadoAcciones.php"; COPIA = json.loads(casa._casa(u)); dia = datetime.date.fromtimestamp(casa._I[u]).isoformat()
+            INFO.clear(); T, tot = todas("-1"); INFO.append("por el servidor de casa, copia del " + dia); print(INFO[-1], flush=True)
+        except Exception as e: print("tampoco por casa:", e, flush=True)
     if not T: sin_datos("Navarra+Voluntaria no responde")
     if len(T) < tot: sin_datos("Navarra+Voluntaria se ha cortado a medias (%d de %d)" % (len(T), tot))
     P = {x["id"] for x in todas("1")[0]}
@@ -88,7 +99,7 @@ def main():
         x["p"] = 1 if corta else 0; x["pu"] = 1 if x["id"] in P else 0
         x = {k: v for k, v in x.items() if v not in ("", None, 0)}; out.append(x)
     out.sort(key=lambda x: (-x.get("p", 0), max(x.get("de", hoy), hoy), x["t"]))
-    res = {"t": time.strftime("%Y-%m-%d"), "a": out}
+    res = {"t": dia, "a": out}
     INFO.insert(0, "Generado %s · %d acciones (%d jornadas de un mes o menos)" % (res["t"], len(out), sum(1 for x in out if x.get("p"))))
     INFO.append("ámbitos: " + ", ".join(sorted(set(x.get("c", "") for x in out))))
     if not out: sin_datos("Navarra+Voluntaria ha venido sin acciones abiertas")
