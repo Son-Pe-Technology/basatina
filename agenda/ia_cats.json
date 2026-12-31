@@ -1,88 +1,4 @@
 {
-"paexposicionfiesta19262026ernesthemingwayb20261209": {
-"cat": "expo",
-"pq": 0
-},
-"pafestivalsantaspascuas2026conciertorepion20261229": {
-"cat": "concierto",
-"pq": 0
-},
-"pateatroflymemoonteatrogayarre20261229": {
-"cat": "teatro",
-"pq": 0
-},
-"panavidadtallerdeartesplasticaspamplonaenc20261229": {
-"cat": "taller",
-"pq": 2
-},
-"panavidadteatrolosladronesdeltiempo20261229": {
-"cat": "teatro",
-"pq": 2
-},
-"panavidadenlacalleactuaciondelaasociaciona20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacomparsadeg20261229": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelcorosantamar20261229": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeerrotazarkoga20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterostxiba20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondehaizaldigaite20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeirunataldeada20261229": {
-"cat": "danza",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeirunataldeafa20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeiturramakoerr20261229": {
-"cat": "otros",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeiturramakogai20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondeoskiatxistula20261229": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadcuentacuentosdenavidad020261229": {
-"cat": "teatro",
-"pq": 2
-},
-"pacuentacuentosloslucandricosbibliotecamen20261229": {
-"cat": "teatro",
-"pq": 2
-},
-"paescaperoomeldetectivecarapatatauncofreen20261229": {
-"cat": "taller",
-"pq": 2
-},
-"panavidad2026conciertovocesporlapaz29122620261229": {
-"cat": "concierto",
-"pq": 0
-},
-"paconciertoalabamagospelchoirbaluarte020261229": {
-"cat": "concierto",
-"pq": 0
-},
 "panavidad2026conciertosenlasiglesias20261212": {
 "cat": "concierto",
 "pq": 0
@@ -259,21 +175,9 @@
 "cat": "concierto",
 "pq": 0
 },
-"panavidadconciertotemporecoroensemble20261229": {
-"cat": "coro",
-"pq": 0
-},
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"panavidad2026tallerinfantiltarjetanavidena20261229": {
-"cat": "taller",
-"pq": 2
-},
-"panavidad2026teatrofamiliarunanochebuenamu20261229": {
-"cat": "teatro",
-"pq": 2
 },
 "patallercollagebibliotecadesanpedro20261230": {
 "cat": "taller",
@@ -379,49 +283,9 @@
 "cat": "concierto",
 "pq": 1
 },
-"rt9603-20261229": {
-"cat": "concierto",
-"pq": 2
-},
-"rt9739-20261229": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9772-20261229": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9826-20261229": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9656-20261230": {
-"cat": "concierto",
-"pq": 2
-},
-"rt9759-20261230": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9827-20261230": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9829-20261230": {
-"cat": "teatro",
-"pq": 2
-},
-"rt9728-20261230": {
-"cat": "teatro",
-"pq": 2
-},
 "rt9830-20270110": {
 "cat": "teatro",
 "pq": 2
-},
-"rt9767-20261230": {
-"cat": "teatro",
-"pq": 1
 },
 "rt9765-20270102": {
 "cat": "concierto",
@@ -616,6 +480,42 @@
 "pq": 1
 },
 "rt9866-20270124": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9868-20270102": {
+"cat": "teatro",
+"pq": 1
+},
+"rt9869-20270104": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9870-20270109": {
+"cat": "teatro",
+"pq": 2
+},
+"rt9871-20270117": {
+"cat": "charla",
+"pq": 0
+},
+"rt9872-20270124": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9873-20270130": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9693-20270213": {
+"cat": "teatro",
+"pq": 2
+},
+"rt9804-20270213": {
+"cat": "teatro",
+"pq": 0
+},
+"rt9781-20270214": {
 "cat": "teatro",
 "pq": 0
 }
