@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "id": "c7864118e681",
+   "pub": "2026-12-31T17:05Z",
+   "titulo": "Navarra distribuye 5 millones de euros en ayudas a ganaderos por la sequía de 2023",
+   "texto": "El Gobierno de Navarra ha entregado este miércoles más de 5 millones de euros a casi 1.811 explotaciones ganaderas para compensar los efectos de la sequía que sufrió la región entre mayo y septiembre de 2023. Las subvenciones, aprobadas en octubre, afectan a más de 371.000 animales de distintas especies.\n\nLa ausencia de precipitaciones durante esos meses provocó que los pastos se secaran. Los ganaderos tuvieron que comprar sustitutos alimenticios como paja y alfalfa para mantener sus rebaños, generando gastos extraordinarios que redujeron significativamente la rentabilidad de las explotaciones. Según el consejero de Desarrollo Rural y Medio Ambiente, José Maria Aierdi, esta intervención pretende aliviar la crisis económica generada.\n\nLas cantidades varían según la especie animal. Las explotaciones de vacuno de carne reciben 50 euros por cabeza, mientras que las de leche perciben 30 euros. Los equinos tienen una dotación de 50 euros cada uno, los ovinos de 10 euros y los caprinos de 8 euros. Cada granja obtiene entre 300 euros como mínimo y 10.000 euros como máximo. Los ganaderos con vacuno de carne suman 848 explotaciones con 32.123 animales. El sector lechero beneficiado comprende 102 granjas y 24.708 vacas. Para equinos, 816 explotaciones con 14.630 cabezas reciben apoyo. El sector ovino es el más numeroso: 1.093 explotaciones y casi 292.000 animales. Los caprinos suman 212 granjas con más de 7.500 animales.\n\nEl plazo de solicitud se abrió el 28 de noviembre y cerró el 14 de diciembre, con resolución en dos semanas. Un total de 123 peticiones fueron rechazadas principalmente por no cumplir con el número mínimo de animales o presentar irregularidades fiscales. Esta selección pretende garantizar que el dinero llegue a quienes cumplen plenamente los requisitos.",
+   "pueblo": "Navarra",
+   "cat": "Economía",
+   "fuentes": [
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-abona-millones-euros-ayudas-sector-ganadero-paliar-impacto-sequia-20261231142650.html"
+    },
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-medio-ambiente/el-gobierno-de-navarra-abona-5-millones-de-euros-en-ayudas-al-sector-ganadero-para-paliar-el-impacto-de-la-sequia-este/"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "id": "1a2cc1740c25",
+   "pub": "2026-12-31T17:05Z",
+   "titulo": "Agresión a tres vecinos en Tudela",
+   "texto": "La Policía Local de Tudela ha condenado una agresión que sufrieron tres vecinos el pasado domingo 27 de diciembre. El cuerpo de seguridad local emitió un comunicado en el que rechaza los hechos ocurridos y pide tranquilidad entre los residentes.\n\nLa Policía Local se ha sumado a las condenas institucionales y ha expresado su oposición a cualquier tipo de violencia. En el comunicado subraya que «Tudela es una ciudad segura» y sostiene que este suceso no refleja la situación habitual en el municipio.\n\nLa Policía Local ha anunciado que reforzará sus tareas de vigilancia y prevención durante el período festivo. Según el comunicado, actuará con firmeza frente a quienes «intenten violentar la convivencia pacífica» del municipio.\n\nEl comunicado concluye deseando una recuperación rápida para los afectados e incluye un saludo de Año Nuevo para la ciudadanía.",
+   "pueblo": "Tudela",
+   "cat": "Sucesos",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-policia-local-de-tudela-condena-la-agresion-a-tres-vecinos-y-recalca-que-la-ciudad-es-segura/"
+    },
+    {
+     "f": "Europa Press",
+     "u": "https://www.europapress.es/navarra/noticia-policia-local-tudela-condena-agresion-tres-vecinos-llama-tranquilidad-tudela-ciudad-segura-20261231124454.html"
+    }
+   ],
+   "auto": true
+  },
+  {
    "id": "87267b83b3ec",
    "pub": "2026-12-31T12:59Z",
    "titulo": "La Policía Foral alerta sobre sumisión química en Nochevieja",
@@ -2569,45 +2607,7 @@
      "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/los-olentzeros-de-los-colegios-toman-las-calles-de-pamplona/"
     }
    ]
-  },
-  {
-   "id": "50e3f32eba37",
-   "pub": "2026-12-22T13:05Z",
-   "titulo": "Comptos avala la estabilidad financiera del Ayuntamiento de Pamplona",
-   "texto": "La Cámara de Comptos ha emitido un dictamen positivo sobre las cuentas municipales de Pamplona correspondientes a 2025, confirmando que el consistorio mantiene una situación económica sólida, aunque con aspectos legales que requieren corrección en materia de contratación pública.\n\nEl balance del ejercicio muestra ingresos por 323 millones de euros, un incremento del 23% respecto a 2024, mientras que los gastos se situaron en 295 millones, prácticamente sin variación. Este crecimiento de ingresos se debe principalmente a dos factores: la venta de tres terrenos en Lezkairu, que generó 39 millones, y la revisión de la contribución territorial al alza, con un aporte adicional de diez millones. El resultado presupuestario final fue positivo, con un remanente de 41 millones de euros.\n\nEn inversiones, el Ayuntamiento destinó 40 millones, siendo destacables los siete millones empleados en reurbanización y mejora de infraestructuras en Txantrea, así como los 2,6 millones en equipamiento para labores de limpieza viaria.\n\nComptos ha identificado irregularidades en dos contratos municipales: uno por cinco millones y otro por 59.000 euros. En ambos casos, las empresas beneficiarias presentaban impedimentos legales para contratar con organismos públicos. Además, advierte de que el mecanismo de revisión de precios del contrato de limpieza viaria, dotado con 153 millones y vigencia de hasta diez años, incumple la normativa aplicable.\n\nRespecto a los recursos humanos, la Cámara constata que de las 1.661 plazas autorizadas, 447 permanecen sin cubrir, siendo la mayoría de las incorporaciones de carácter temporal. La edad promedio de la plantilla fija alcanza los 51 años, con un 38% del personal superando los 55 años.\n\nEn una novedad respecto a ejercicios anteriores, Comptos ha evaluado la gestión de tecnologías de la información, recomendando la designación de un responsable específico en este área y un refuerzo en la supervisión que realiza la Intervención municipal sobre los controles internos.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Cadena SER",
-     "u": "https://cadenaser.com/navarra/2026/12/22/comptos-ve-saneada-la-situacion-financiera-del-ayuntamiento-de-pamplona-pero-salvedades-legales-en-contratacion-radio-pamplona/"
-    },
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/comptos-ve-saneadas-las-cuentas-de-pamplona/"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "67936d20c2d6",
-   "pub": "2026-12-22T13:05Z",
-   "titulo": "Alfonso Urdíroz asume la dirección del Bed4U Pamplona",
-   "texto": "El hotel Bed4U Pamplona ha anunciado un cambio en su equipo directivo. Alfonso Urdíroz se ha incorporado como director del establecimiento, sustituyendo a Pablo Gimeno, quien ha ocupado el cargo durante casi tres años. La compañía ha agradecido públicamente la gestión de Gimeno y ha expresado su confianza en que Urdíroz aportará experiencia al proyecto.\n\nUrdíroz llega con un recorrido consolidado en el sector hotelero. Anteriormente, se desempeñó como subdirector del Hotel Sancho Ramírez y de La Barrica del Sancho, un espacio de restauración integrado en ese complejo. Desde la dirección del Bed4U Pamplona, la cadena ha valorado especialmente su bagaje profesional en el ámbito.\n\nEl Bed4U Pamplona es un establecimiento de tres estrellas situado en la avenida Zaragoza con 75 habitaciones disponibles. La empresa ha subrayado que este cambio busca mantener su compromiso con la calidad en la atención a los clientes, continuando con el objetivo de proporcionar la mejor experiencia posible durante sus estancias.",
-   "pueblo": "Pamplona",
-   "cat": "Economía",
-   "fuentes": [
-    {
-     "f": "Navarra Capital",
-     "u": "https://navarracapital.es/alfonso-urdiroz-releva-a-pablo-gimeno-como-director-del-hotel-bed4u-pamplona/"
-    },
-    {
-     "f": "Diario de Navarra",
-     "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2026/12/22/gonzalo-oliver-director-general-mancomunado-grupo-enhol-incorpora-consejo-apd-navarra-rioja-846787-84.html"
-    }
-   ],
-   "auto": true
   }
  ],
- "t": "2026-12-31T12:59Z"
+ "t": "2026-12-31T17:05Z"
 }
