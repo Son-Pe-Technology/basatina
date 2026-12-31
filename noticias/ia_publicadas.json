@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "15b822740673",
+   "pub": "2026-12-31T19:44Z",
+   "titulo": "Más de 600 personas participan en la primera San Silvestre de Zizur Mayor",
+   "texto": "La primera edición de la Sansil Zizur se ha celebrado esta mañana en Zizur Mayor con una participación que ha superado las expectativas de los organizadores. El Ayuntamiento y el Club Atletismo Ardoi ampliaron el número de plazas disponibles ante la alta demanda vecinal, logrando congregar a cientos de corredores en las calles del municipio para despedir el año.\n\nLa jornada comenzó con la carrera de categoría infantil, donde los más pequeños corrieron arropados por el público en ambos lados de la calle. Posteriormente, fue el turno de los adultos, con participantes que optaron tanto por competir buscando marca como por disfrutar del recorrido sin presiones. Las cuadrillas cruzaron la meta tomadas de la mano, y numerosas familias corrieron juntas. El ambiente festivo quedó patente con disfraces variados: gorros de Papá Noel, tutús, trajes de superhéroes e incluso dinosaurios hinchables.\n\nEn la carrera de adultos masculina, el vencedor logró un tiempo de 16 minutos y 5 segundos. En la categoría femenina, la ganadora completó la prueba en 20 minutos y 17 segundos. Destaca que el primer corredor local en cruzar la meta fue el segundo clasificado en la general.\n\nEl alcalde Jon Gondán calificó el resultado como un éxito total, destacando la alegría de ver a tanta gente celebrando juntos la llegada del nuevo año. La jornada concluyó con la entrega de premios, en la que participaron el concejal de Deportes y Actividad Física, así como representantes de la asociación de comerciantes del municipio.",
+   "pueblo": "Zizur Mayor",
+   "cat": "Deportes",
+   "fuentes": [
+    {
+     "f": "Pamplona Actual",
+     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-zizur/zizur-mayor-despide-el-ano-corriendo-mas-de-500-personas-participan-en-la-i-sansil/"
+    },
+    {
+     "f": "Diario de Navarra",
+     "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/31/brillante-estreno-san-silvestre-zizur-650-participantes-847772-51.html"
+    }
+   ],
+   "rev": {
+    "t": "2026-12-31T19:44Z",
+    "q": "Sonia"
+   }
+  },
+  {
    "id": "cb5cdc8ac5c8",
    "pub": "2026-12-31T19:05Z",
    "titulo": "Sofocado un incendio en la cocina de una vivienda en Milagro",
@@ -2590,25 +2612,6 @@
     {
      "f": "Ayuntamiento de Pamplona",
      "u": "https://www.pamplona.es/actualidad/noticias/nagore-gimenez-pascual-gana-el-concurso-de-fotografia-enfoca-pamplona-con"
-    }
-   ],
-   "auto": true
-  },
-  {
-   "id": "3d4fef20660a",
-   "pub": "2026-12-22T17:05Z",
-   "titulo": "Etxabakoitz abre inscripciones para su comedor comunitario de invierno",
-   "texto": "El Ayuntamiento de Pamplona comienza este miércoles, 23 de diciembre, a recoger solicitudes para participar en el comedor comunitario del barrio de Etxabakoitz. El servicio funcionará entre el 11 de enero y el 24 de marzo de 2027, ofreciendo encuentros alrededor de la mesa a mediodía de lunes a viernes.\n\nLa iniciativa dispone de 24 puestos para vecinos mayores de 60 años que vivan en el barrio y estén censados en Pamplona. Las personas interesadas pueden inscribirse en persona en el local de mayores situado en avenida de Aróstegui, o llamando al 621 24 61 06. El período de registro se extiende hasta el 30 de diciembre, con horarios especiales: de 12:00 a 17:00 en los días 23, 28, 29 y 30, y de 9:00 a 14:00 el 24 y 31. Si las solicitudes superan las 24 plazas disponibles, se realizará un sorteo el 4 de enero.\n\nEl precio total es de 208 euros, dividido en tres pagos mensuales según la cantidad de comidas: 60 en enero, 80 en febrero y 68 en marzo. Cada ración individual cuesta 4 euros. El servicio no funcionará los días festivos del calendario municipal, y solo se devuelven aportaciones cuando el participante falta con justificación documentada.\n\nEl proyecto nació de la Plataforma Vecinal de Etxabakoitz con apoyo del Ayuntamiento. Su objetivo va más allá de la alimentación: pretende crear un espacio donde compartir comida refuerce las relaciones entre vecinos, genere actividades de ocio conjunto y favorezca iniciativas comunitarias adaptadas a las necesidades de la población mayor del barrio.",
-   "pueblo": "Pamplona",
-   "cat": "Sociedad",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-echavacoiz/etxabakoitz-abre-este-miercoles-las-inscripciones-para-las-24-plazas-de-su-comedor-comunitario/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/este-miercoles-se-abren-las-inscripciones-para-el-comedor-comunitario-de"
     }
    ],
    "auto": true
