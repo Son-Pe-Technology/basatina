@@ -43,7 +43,7 @@ if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRend
 (function(){const s=$('t-desaparecidos');if(!s)return;const c=s.querySelector('.card');if(!c)return;
   c.insertAdjacentHTML('beforeend','<div class="row" style="margin-top:8px"><button class="btn pri" id="puDs">📲 Avisarme en el móvil</button></div><div class="note" id="puDsN"></div>');
   const pinta=()=>{const on=P().desaparecidos;$('puDs').textContent=on?'✅ Te avisaremos en el móvil':'📲 Avisarme en el móvil';
-    $('puDsN').textContent=nat()?(on?'Puedes quitarlo en Ajustes → Avisos al momento.':''):'Llega con la app de Android actualizada (versión 5.3 o más).';};
+    $('puDsN').textContent=nat()?(on?'Puedes quitarlo en Ajustes → Avisos importantes.':''):'Llega con la app de Android actualizada (versión 5.3 o más).';};
   $('puDs').onclick=()=>{if(!nat()){pinta();return;}CFG.push=Object.assign(P(),{desaparecidos:!P().desaparecidos});cfgSave();manda();pinta();};
   pinta();if(window.svHook)svHook('desaparecidos',pinta);})();
 

@@ -2,7 +2,7 @@
    😄 NOTICIAS CURIOSAS (17 nov. 2026) — se carga el último, después de juegos-peques.js
    - Pantalla `curiosas` (grupo Servicios, junto a «Titulares de Navarra»).
    - Tarjeta en el Inicio: «La noticia curiosa de la mañana / tarde / noche».
-   - Aviso en el móvil a las 9, 15 y 21 h (Ajustes → «😄 Noticia curiosa»; lo manda RiverJob.checkCuriosa).
+   - El aviso en el móvil y su tarjeta de Ajustes se quitaron el 31 dic. 2026 (Sonia).
    - Datos: noticias/curiosas.json (robot tools/curiosas.py, varias veces al día).
      dest = la noticia elegida de cada turno {k:'AAAA-MM-DD-m|t|n', t, u, f, d}; items = todas las curiosas.
    - Modo Administrador: 🙈 Ocultar una noticia y palabras prohibidas → noticias/curiosas_ocultas.json
@@ -105,13 +105,9 @@ if(typeof cfgApply==='function'){const _ca=cfgApply;window.cfgApply=cfgApply=fun
   // misma lista que la última versión (ampliacion.js) + curiosa
   try{if(APP&&window.AndroidNet.setAlerts)window.AndroidNet.setAlerts(JSON.stringify({on:CFG.avisos,qAma:CFG.qAma,qRoj:CFG.qRoj,subida:CFG.subida,roads:CFG.roads||[],snow:CFG.snow||[],
     finde:CFG.finde?[TOWNS[TOWN][0],TOWNS[TOWN][1],TOWNS[TOWN][2]]:null,dato:!!CFG.dato,datoH:CFG.datoH||9,sismo:CFG.sismo!==false,sismoM:+CFG.sismoM||2.5,curiosa:!!CFG.curiosa}));}catch(e){}};
-  if(CFG.curiosa)cfgApply();}
-if(typeof ajustesRender==='function'){const _aj=ajustesRender;window.ajustesRender=ajustesRender=function(){_aj.apply(this,arguments);
-  const el=$('ajBody');if(!el)return;const nat=typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.setAlerts;
-  el.insertAdjacentHTML('beforeend',`<div class="card"><b>😄 Noticia curiosa</b><div class="note">Una noticia simpática o sorprendente por la mañana, por la tarde y por la noche. Sin política ni noticias tristes.</div>
-   ${nat?`<label style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="checkbox" id="ajCur" ${CFG.curiosa?'checked':''}> Avisarme en el móvil (9:00, 15:00 y 21:00)</label>
-   <div class="note">Android puede retrasarlo unos minutos para ahorrar batería.</div>`:'<div class="note">El aviso en el móvil llega con la app de Android actualizada (versión 4.6 o más). La tarjeta se ve en el Inicio.</div>'}</div>`);
-  const c=$('ajCur');if(c)c.onchange=()=>{CFG.curiosa=c.checked;cfgSave();};};}
+  /* 31 dic. 2026 (Sonia): fuera la tarjeta «Noticia curiosa» de Ajustes; la noticia ya no se ve en la app. A quien tuviera
+     el aviso puesto se le apaga aquí, porque ya no tendría dónde quitarlo. */
+  if(CFG.curiosa){CFG.curiosa=false;cfgSave();}}
 
 /* ---------- traducciones del menú y la tarjeta ---------- */
 try{Object.assign(I18N.eu,{'Noticias curiosas':'Albiste bitxiak','Noticia curiosa':'Albiste bitxia','Otra ›':'Beste bat ›','Otra curiosa':'Beste albiste bitxi bat','Refrán del día':'Eguneko esaera','Envía el tuyo ›':'Bidali zurea ›'});

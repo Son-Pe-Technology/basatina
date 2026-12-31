@@ -121,7 +121,7 @@ try{PVS_ESC.superadm='pueblo';}catch(e){}
 /* 🔔 Probar avisos (26 nov. 2026, lo pidió Pedro): un botón por tipo de aviso → AndroidNet.probarAviso (APK 5.8) */
 const PA=[['lluvia','🌧️ Lluvia'],['tormenta','⛈️ Lluvia fuerte'],['viento','💨 Viento'],['helada','🥶 Helada'],['calor','🥵 Calor y UV'],['niebla','🌫️ Niebla'],
   ['rio','🌊 Río, carreteras y monte'],['sismo','🌍 Terremoto'],['desaparecidos','🆘 Desaparecidos'],['push','📲 Avisos de BasatiNA'],['admin','⭐ Algo por revisar'],
-  ['refran','🗣️ Refrán por revisar'],['dato','💡 Dato del día'],['curiosa','😄 Noticia curiosa']];   // 28 nov. 2026: «Refrán por revisar» (con la app 6.0; antes suena como «Algo por revisar», que es el mismo canal)
+  ['refran','🗣️ Refrán por revisar'],['dato','💡 Dato del día']];   // 28 nov. 2026: «Refrán por revisar» (con la app 6.0; antes suena como «Algo por revisar», que es el mismo canal)
 function abrirMod(){showTab('comunidad');setTimeout(()=>{const b=$('cmModB');if(b)b.click();},250);}
 function abrirIA(){showTab('noticias');setTimeout(()=>{const a=$('iaAdm');if(a)a.scrollIntoView({behavior:'smooth',block:'start'});},900);}
 

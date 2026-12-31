@@ -76,6 +76,13 @@ const st=document.createElement('style');st.textContent=`
 #iaAdm .iaB textarea{min-height:120px}
 #iaAdm .iaD{color:#9a5b00;font-size:13px;margin-top:6px}#iaAdm .iaD li{margin:2px 0}
 #iaAdm .iaF{font-size:12.5px;color:#5b6660;margin-top:6px}#iaAdm .iaF a{color:#3d7031;cursor:pointer}
+/* 31 dic. 2026: enlaces a la noticia en cada medio, al revisar */
+.iaMes{margin:10px 0 4px;padding:10px 12px;border-radius:14px;background:#f3f8f0;border:1px solid #dbe8d3}
+.iaMes>b{font-size:14.5px}.iaMes .iaMe{display:block;padding:8px 0;border-top:1px solid #dbe8d3;cursor:pointer;text-decoration:none}
+.iaMes .note+.iaMe{margin-top:6px}.iaMes .iaMeF{display:block;font-size:12px;font-weight:800;color:#2e6b34}.iaMes .iaMeF i{font-style:normal;font-weight:400;color:#5b6660}
+.iaMes .iaMeT{display:block;font-size:14px;line-height:1.35;color:#1a1f1c;text-decoration:underline;text-decoration-color:#9dbb95;text-underline-offset:2px}
+.iaMes .iaMeS{font-size:12px;font-weight:800;color:#8a5a00;margin:8px 0 4px}.iaMes .iaMeB{width:100%;margin-top:8px}
+.iaMeD summary{cursor:pointer;font-size:14px;font-weight:700;color:#2e6b34;padding:10px 0 2px}
 #iaAdm .iaBt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 /* 28 nov. 2026: Corregir y Retirar, dos botones iguales debajo de quién la publicó */
 #iaPub .iaBt.iaBt2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}#iaPub .iaBt.iaBt2 .iaM{grid-column:1/-1}#iaPub .iaBt.iaBt2 .iaRv{grid-column:1/-1}#iaPub .iaBt.iaBt2 .btn{width:100%;margin:0;justify-content:center;text-align:center}
@@ -85,6 +92,29 @@ const st=document.createElement('style');st.textContent=`
 #iaHoy ul{margin:0;padding-left:18px}#iaHoy li{font-size:14px;line-height:1.4;margin:3px 0;color:#2a302c}
 #iaHoy .iaPie{font-size:11px;color:#7b857f;margin-top:6px}`;
 document.head.appendChild(st);
+
+/* 31 dic. 2026 (Sonia): al revisar una noticia (borrador o ya publicada, solo Administrador), un recuadro con los enlaces
+   a la misma noticia en cada medio, para comparar cómo está contada y distanciarse más del original:
+   1) los medios con los que se hizo, 2) otros titulares de noticias.json que parecen contar lo mismo (los busca el móvil
+   por palabras en común, sin IA) y 3) un botón que la busca en Google Noticias (para los medios que no leemos). */
+const VACM=new Set('sobre entre desde hasta tras ante para como esta este estos estas sera seran segun contra donde cuando navarra navarro navarros navarras pamplona iruna gobierno foral anos nueva nuevo nuevos nuevas primera primer hace ultima ultimo personas todo toda todos todas durante mejor mejores dice millones euros'.split(' '));
+const palM=t=>new Set((String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z0-9]+/g)||[])
+  .filter(w=>w.length>3&&!VACM.has(w)).map(w=>w.replace(/(es|s)$/,'').slice(0,7)));
+let TIT=[];   // titulares de los medios (los mismos de «Titulares de Navarra», último día)
+async function titLoad(){try{TIT=(await jsLoad('noticias/noticias.json',{items:[]})).items||[];}catch(e){TIT=[];}return TIT;}
+function otrosMedios(x){const us=new Set((x.fuentes||[]).map(f=>f.u)),df={},P=TIT.map(n=>palM(n.t));
+  P.forEach(a=>a.forEach(w=>df[w]=(df[w]||0)+1));const peso=w=>Math.log((TIT.length+1)/((df[w]||0)+1));
+  const T=[x.titulo_es||x.titulo].concat((x.fuentes||[]).map(f=>f.t||(TIT.find(n=>n.u===f.u)||{}).t)).filter(Boolean).map(palM);
+  return TIT.map((n,i)=>{let s=0;if(!us.has(n.u))T.forEach(b=>{let k=0,q=0,ta=0,tb=0;P[i].forEach(w=>{ta+=peso(w);if(b.has(w)){k++;q+=peso(w);}});b.forEach(w=>tb+=peso(w));
+      if(k>=3)s=Math.max(s,q/Math.max(1,Math.min(ta,tb)));});return {n,s};})
+    .filter(r=>r.s>=.45).sort((a,b)=>b.s-a.s).slice(0,6).map(r=>r.n);}
+function mediosHTML(x){if(iaDatos(x))return '';   // El tiempo y el empleo salen de datos, no de otros medios
+  const fila=(f,t,u,et)=>`<a class="iaMe" data-u="${X(u)}"><span class="iaMeF">${X(f)}${et?` <i>${et}</i>`:''}</span><span class="iaMeT">${X(t||'Abrir la noticia')}</span></a>`;
+  const vis=new Set(),F=(x.fuentes||[]).filter(f=>f.u&&!vis.has(f.u)&&vis.add(f.u)),O=otrosMedios(x);
+  return `<div class="iaMes"><b>📰 La misma noticia en los medios</b><div class="note">Ábrelas para comparar la estructura y los datos con la nuestra.</div>
+    ${F.map(f=>fila(f.f,f.t||(TIT.find(n=>n.u===f.u)||{}).t,f.u,x.leidas?(x.leidas.includes(f.f)?'texto leído por la IA':'solo el titular'):'')).join('')}
+    ${O.length?`<div class="iaMeS">Parecen contar lo mismo (no se usaron)</div>${O.map(n=>fila(n.f,n.t,n.u,'')).join('')}`:''}
+    <button class="btn iaMeB" data-u="https://news.google.com/search?q=${encodeURIComponent((x.titulo_es||x.titulo||'')+(/navarra|pamplona/i.test(x.titulo||'')?'':' Navarra'))}&hl=es&gl=ES&ceid=ES:es">🔎 Buscar en más medios</button></div>`;}
 
 /* ---------- 1 y 2 · en Noticias ---------- */
 /* 4 dic. 2026 (revisión legal): cada noticia dice quién la ha redactado. Lo pide el art. 50.4 del Reglamento europeo de IA
@@ -146,7 +176,7 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
 window.iaLeer=async id=>{if(!IA_PUB.length){try{IA_PUB=(await jsLoad(PUB_PATH,PUB_DEF)).items||[];}catch(e){}}iaLeer(id);};
 // botón «atrás» del móvil: cierra el lector
 window.addEventListener('popstate',()=>{if($('iaLec'))iaCierra();});
-async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);
+async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(PUB_PATH,PUB_DEF,fresh);if(adminOk())await titLoad();
   try{if(window.tfListo)await tfListo;}catch(e){}   // 9 dic. 2026: esperar a la lista de fotos por temas
   // 8 dic. 2026 (Pedro, «Noticias BasatiNA»): sin apartados ni destacada; todas por orden de publicación (las más
   // nuevas arriba) y cada una desaparece a los 5 días.
@@ -161,7 +191,7 @@ async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
-    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>`:''}</div>`;}).join('')+
+    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>${iaDatos(x)?'':`<details class="tech iaMeD"><summary>📰 Ver la noticia en los medios</summary>${mediosHTML(x0)}</details>`}`:''}</div>`;}).join('')+
     `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios o de datos públicos. Si nadie del equipo la ha revisado, la noticia lo indica al final («hecha con IA»). Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
   IA_PUB=PD.items||[];pub.querySelectorAll('[data-leer]').forEach(e=>e.onclick=()=>iaLeer(e.dataset.leer));
   // Revisada (22 dic. 2026, Pedro): alguien del equipo la ha leído y responde de ella; deja de poner «hecha con IA»
@@ -178,7 +208,7 @@ async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(
       try{await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(it){it.estado='retirada';it.retirada=new Date().toISOString().slice(0,16)+'Z';}},'IA: noticia retirada');}catch(e){}
       toast('↩️ Retirada');pinta(true);}
     catch(e){b.disabled=false;toast('❌ '+e.message);}});
-  pub.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
+  pub.querySelectorAll('[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
   // ✏️ Corregir (24 nov. 2026, Pedro): cambiar titular y texto de una noticia ya publicada (erratas, datos…)
   pub.querySelectorAll('button[data-cor]').forEach(b=>b.onclick=()=>{const id=b.dataset.cor,n=b.closest('.iaN'),x=P.find(y=>y.id===id);if(!x||n.querySelector('.iaEd'))return;
     n.classList.add('abierta');const ed=document.createElement('div');ed.className='iaEd';
@@ -227,6 +257,7 @@ async function pintaAdm(){
   if(!(typeof TECH!=='undefined'&&TECH)||!ghTok()){adm.innerHTML='<b>🤖 Borradores de la IA</b><div class="note">Hace falta la llave de GitHub en este móvil.</div>';return;}
   let D;try{D=await brLoad();}catch(e){adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">❌ ${X(e.message)}</div><button class="btn" id="iaOtra" style="margin-top:8px">🔄 Volver a probar</button>`;
     $('iaOtra').onclick=()=>{adm.innerHTML='<b>🤖 Borradores de la IA</b><div class="note">Cargando…</div>';pinta(true);};return;}
+  await titLoad();
   const L=D.items||[],Pd=L.filter(x=>x.estado==='borrador'||x.estado==='duda');
   adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">${Pd.length?`${Pd.length} pendiente(s) de revisar. Corrige lo que haga falta y dale a Publicar. Las de sucesos, siempre revisadas a mano.`:'No hay borradores pendientes.'}${D.t?' · Última pasada del robot: '+X(cuando(D.t)):''}</div>`+
     Pd.map(x=>`<div class="iaB ${x.estado==='duda'?'duda':''}" data-id="${X(x.id)}">
@@ -235,9 +266,9 @@ async function pintaAdm(){
       ${(x.dudas||[]).length?`<ul class="iaD">${x.dudas.map(d=>`<li>${X(d)}</li>`).join('')}</ul>`:''}
       <div class="iaCpBox">${copiasHTML(x,x.titulo||'',x.texto||'')}</div>
       ${(x.datos||[]).length?`<div class="iaF">Datos comparados: ${x.datos.map(d=>`${d.coinciden===false?'❌':'✅'} ${X(d.dato)}`).join(' · ')}</div>`:''}
-      <div class="iaF">Fuentes (texto leído: ${X((x.leidas||[]).join(', ')||'—')}):<br>${(x.fuentes||[]).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}: ${X(f.t)}</a>`).join('<br>')}</div>
+      ${mediosHTML(x)||`<div class="iaF">Fuentes (texto leído: ${X((x.leidas||[]).join(', ')||'—')}):<br>${(x.fuentes||[]).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}: ${X(f.t)}</a>`).join('<br>')}</div>`}
       <div class="iaBt"><button class="btn pri" data-a="pub">✅ Publicar</button><button class="btn" data-a="gua">💾 Guardar cambios</button><button class="btn" data-a="des">🗑️ Descartar</button></div></div>`).join('');
-  adm.querySelectorAll('a[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
+  adm.querySelectorAll('[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
   // al escribir, se vuelve a comprobar qué frases siguen pareciéndose
   adm.querySelectorAll('.iaB').forEach(c=>{const it=Pd.find(y=>y.id===c.dataset.id);if(!it||!(it.copias||[]).length)return;let tm=null;
     const re=()=>{const b=c.querySelector('.iaCpBox');if(b)b.innerHTML=copiasHTML(it,c.querySelector('.iaIt').value,c.querySelector('.iaIx').value);};
