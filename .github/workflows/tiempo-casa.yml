@@ -18,7 +18,7 @@ on:
     branches: [main]
   push:
     branches: [main]
-    paths: ['raspberry/pueblos/tiempo_pueblos.py', 'raspberry/tiempo3d/tiempo3d.py', '.github/workflows/tiempo-casa.yml']
+    paths: ['raspberry/pueblos/tiempo_pueblos.py', 'raspberry/tiempo3d/tiempo3d.py', 'tools/avisos_json.py', '.github/workflows/tiempo-casa.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,11 +35,12 @@ jobs:
           sparse-checkout: |
             raspberry/pueblos
             raspberry/tiempo3d
+            tools/avisos_json.py
           sparse-checkout-cone-mode: false
       - name: Traer lo que se publicó la última vez (para saber qué toca renovar)
         run: |
           mkdir -p pub
-          for f in pueblos.json tiempo3d.json; do
+          for f in pueblos.json tiempo3d.json avisos.json; do
             curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/tiempo-casa/$f?t=$(date +%s)" -o "pub/$f" || rm -f "pub/$f"
           done
           ls -la pub
@@ -48,6 +49,8 @@ jobs:
         run: BN_SALIDA=pub/pueblos.json BN_REGISTRO=registro.log python3 raspberry/pueblos/tiempo_pueblos.py
       - name: La rejilla del tiempo en 3D (cada 3 horas)
         run: BN_SALIDA=pub/tiempo3d.json BN_REGISTRO=registro.log BN_CADA=10200 python3 raspberry/tiempo3d/tiempo3d.py
+      - name: Los avisos de AEMET en Navarra (para la web y los iPhone)
+        run: BN_SALIDA=pub/avisos.json python3 tools/avisos_json.py
       - name: Publicar en la rama «tiempo-casa»
         run: |
           cat registro.log 2>/dev/null || true
