@@ -1,7 +1,8 @@
 /* =====================================================================
    SAN SILVESTRES DE NAVARRA (30 dic. 2026, lo pidió Pedro): tarjeta en el Inicio con todas las carreras del 31 de diciembre.
    - Datos: hoja de Pedro, Agenda de la app, ayuntamientos y lasterketak.eus.
-   - Sale el 30 y el 31 de diciembre y se quita sola a medianoche. El 31, las que ya han salido pasan al final.
+   - Sale el 30 y el 31 de diciembre y se quita sola a medianoche. El 31, cada carrera se quita sola a su hora de salida (31 dic. 2026, Pedro);
+     si tiene infantil y adultos, sigue hasta que sale la última y enseña solo lo que falta. Sin carreras pendientes, no hay tarjeta.
    - Para otro año: cambiar DIAS, FECHA y la lista R. Para probarla otro día: localStorage.bnaSilvestre='1'.
    - «¿Falta la tuya? Añádela»: usa el camino de eventos-gente.js (panel de administración y correo). Al publicarla en la
      Agenda, sale sola en esta lista (eventos «evg…» del día con «San Silvestre» en el título).
@@ -91,7 +92,6 @@ const st=document.createElement('style');st.textContent=`
 .ssR .d{flex:1;min-width:0;font-size:14px;line-height:1.45;color:#46534d}
 .ssR .d b{display:block;font-size:16.5px;line-height:1.25;color:#1c2723;margin-bottom:2px}
 .ssR .d span{display:block}
-.ssR.ya{opacity:.62}
 .ssR a{display:inline-block;padding:8px 0 4px;font-weight:800;font-size:14px;color:#14598f;text-decoration:underline;text-underline-offset:3px}
 .ssF{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}
 .ssF button{border:1px solid #b9c4cc;background:#fff;color:#22302a;border-radius:11px;padding:9px 12px;font:700 14px system-ui,sans-serif;margin:0}
@@ -111,12 +111,13 @@ const el=document.createElement('div');el.className='ssC';el.id='ssCard';S.prepe
 // dentro de la app de Android los enlaces se abren con su función propia
 el.addEventListener('click',e=>{const l=e.target.closest('a');if(l&&typeof APP!=='undefined'&&APP&&window.AndroidNet&&window.AndroidNet.openUrl){e.preventDefault();e.stopPropagation();window.AndroidNet.openUrl(l.href);}});
 let ab=false,q='',f='Todas';
-const ya=r=>{const [d,h]=hoy();return d===FECHA&&[r.i,r.a].filter(Boolean).sort().pop()<h;};
-const orden=()=>[...R].sort((x,y)=>ya(x)-ya(y)||x.h.localeCompare(y.h)||x.p.localeCompare(y.p,'es'));
-const fila=(r,det)=>{const hs=[r.i&&T('Infantil')+' '+r.i,r.a&&(r.i?T('Adultos')+' ':'')+(r.i?r.a:'')].filter(x=>x&&x.trim()).join(' · ');
+const queda=h=>{const [d,a]=hoy();return !!h&&(d!==FECHA||h>a);};   // esa salida aún no ha llegado
+const prox=r=>[r.i,r.a].filter(queda).sort()[0]||'';   // próxima salida («» = ya han salido todas)
+const orden=()=>R.filter(prox).sort((x,y)=>prox(x).localeCompare(prox(y))||x.p.localeCompare(y.p,'es'));
+const fila=(r,det)=>{const hs=[queda(r.i)&&T('Infantil')+' '+r.i,r.i&&queda(r.a)&&T('Adultos')+' '+r.a].filter(Boolean).join(' · ');
   const lin=[hs,r.k].filter(Boolean).join(' · ');
-  return `<div class="ssR${ya(r)?' ya':''}"><div class="t">${r.h}</div><div class="d"><b>${E(r.p)}</b>${ya(r)?`<span>${T('Ya ha salido')}</span>`:''}${lin?`<span>${E(lin)}</span>`:''}${r.s?`<span>${T('Salida')}: ${E(r.s)}</span>`:''}${det&&r.n?`<span>${E(r.n)}</span>`:''}${det?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.s?r.s.split(' (')[0]+', ':'')+r.p.split(/ \/|,| –| \(/)[0]+', Navarra')}" target="_blank" rel="noopener">${T('Cómo llegar')}</a>`:''}</div></div>`;};
-const lista=()=>{const L=orden().filter(r=>(!q||N(r.p).includes(N(q)))&&(f==='Todas'||(f==='Con infantil'?r.i:f==='Mañana'?[r.i,r.a].some(h=>h&&h<'15:00'):[r.i,r.a].some(h=>h>='15:00'))));
+  return `<div class="ssR"><div class="t">${prox(r)}</div><div class="d"><b>${E(r.p)}</b>${lin?`<span>${E(lin)}</span>`:''}${r.s?`<span>${T('Salida')}: ${E(r.s)}</span>`:''}${det&&r.n?`<span>${E(r.n)}</span>`:''}${det?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((r.s?r.s.split(' (')[0]+', ':'')+r.p.split(/ \/|,| –| \(/)[0]+', Navarra')}" target="_blank" rel="noopener">${T('Cómo llegar')}</a>`:''}</div></div>`;};
+const lista=()=>{const L=orden().filter(r=>(!q||N(r.p).includes(N(q)))&&(f==='Todas'||(f==='Con infantil'?queda(r.i):f==='Mañana'?[r.i,r.a].some(h=>queda(h)&&h<'15:00'):[r.i,r.a].some(h=>queda(h)&&h>='15:00'))));
   el.querySelector('.ssL').innerHTML=L.map(r=>fila(r,true)).join('')||`<p class="ssN">${T('No hay ninguna con ese nombre.')}</p>`;};
 // formulario para mandar la que falta
 function anade(){const G=el.querySelector('.ssG'),A=el.querySelector('.ssA');A.style.display='none';
@@ -146,20 +147,21 @@ async function deGente(){let A=null;try{A=await jsLoad('agenda/cultura.json',{ev
   const L=((A&&A.eventos)||[]).filter(e=>/^evg/.test(e.id)&&e.f===FECHA&&e.h&&/san sil[bv]estre/i.test(e.t)&&!R.some(r=>r.id===e.id));
   L.forEach(e=>R.push({id:e.id,p:e.pueblo||e.t,i:'',a:e.h,k:'',s:e.lugar||'',n:e.desc||'',h:e.h}));
   if(L.length&&!el.querySelector('.ssG h3')){if(ab)lista();else pinta();}}
-function pinta(){
-  el.innerHTML=`<div class="ssH"><small>${T('31 de diciembre')} · ${R.length} ${T('carreras')}</small><b>${T('San Silvestres de Navarra')}</b></div><div class="ssB">
+function pinta(){const cuantas=orden().length;el.style.display=cuantas?'':'none';
+  el.innerHTML=`<div class="ssH"><small>${T('31 de diciembre')} · <span class="ssT">${cuantas}</span> ${T('carreras')}</small><b>${T('San Silvestres de Navarra')}</b></div><div class="ssB">
    ${ab?`<input class="ssQ" type="search" placeholder="${T('Busca tu pueblo')}" aria-label="${T('Busca tu pueblo')}" value="${E(q)}"><div class="ssF">${['Todas','Mañana','Tarde','Con infantil'].map(x=>`<button type="button" data-f="${x}" class="${x===f?'on':''}">${T(x)}</button>`).join('')}</div><div class="ssL"></div>
      <p class="ssN">${T('Los horarios pueden cambiar: mira la web del Ayuntamiento o de la organización antes de ir.')}</p>`:orden().slice(0,3).map(r=>fila(r)).join('')}
-   <button class="ssV" type="button">${ab?T('Recoger la lista'):T('Ver las {n} carreras',R.length)}</button><button class="ssA" type="button">${T('¿Falta la tuya? Añádela')}</button><div class="ssG"></div></div>`;
+   <button class="ssV" type="button">${ab?T('Recoger la lista'):T('Ver las {n} carreras',cuantas)}</button><button class="ssA" type="button">${T('¿Falta la tuya? Añádela')}</button><div class="ssG"></div></div>`;
   el.querySelector('.ssA').onclick=anade;
   if(ab){lista();const i=el.querySelector('.ssQ');i.oninput=()=>{q=i.value.trim();lista();};
     el.querySelectorAll('.ssF button').forEach(b=>b.onclick=()=>{f=b.dataset.f;el.querySelectorAll('.ssF button').forEach(x=>x.classList.toggle('on',x===b));lista();});}
   el.querySelector('.ssV').onclick=()=>{ab=!ab;q='';f='Todas';pinta();if(!ab)el.scrollIntoView({block:'center'});};}
 pinta();setTimeout(deGente,2500);setInterval(deGente,600000);
-let lg=window.LANG,min=hoy()[1].slice(0,4);
+let lg=window.LANG,min=hoy()[1];
 // otras tarjetas se ponen arriba después: esta sube, pero deja delante cumpleaños y comunicados del equipo
 let n=0;const sube=setInterval(()=>{if(!el.isConnected||++n>8){clearInterval(sube);return;}
   const L=S.querySelectorAll(':scope>.znC,:scope>.cmC'),u=L[L.length-1];if((u?u.nextElementSibling:S.firstElementChild)!==el){if(u)u.after(el);else S.prepend(el);}},700);
 const vig=setInterval(()=>{if(!toca()){el.remove();clearInterval(vig);return;}
-  const m=hoy()[1].slice(0,4);if(window.LANG!==lg||(m!==min&&!ab&&!el.querySelector('.ssG h3'))){lg=window.LANG;min=m;pinta();}},5000);
+  const m=hoy()[1];if(window.LANG!==lg||(m!==min&&!ab&&!el.querySelector('.ssG h3'))){lg=window.LANG;min=m;pinta();}
+  else if(m!==min){min=m;const c=orden().length,t=el.querySelector('.ssT');if(t)t.textContent=c;if(ab)lista();if(!c&&!el.querySelector('.ssG h3'))el.style.display='none';}},5000);
 })();
