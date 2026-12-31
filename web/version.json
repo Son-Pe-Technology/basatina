@@ -1,5 +1,5 @@
 {
- "version": 1345,
+ "version": 1346,
  "apk": 47,
  "files": {
   "abiertos.js": "c03400a7b16abf99e0a50441938cddb4955f9cb7",
@@ -69,6 +69,7 @@
   "estilo-cristal.js": "eb6540f77635a9a4b75b945fe97066ad5e3fff3b",
   "eu.js": "e39160a2f51b7f623f94a436ed97522188b79b90",
   "eventos-gente.js": "467e802620273dd681536cfa2e32ac5f5f848d88",
+  "feliz-2027.js": "d1878a9be756ba05e1014f483d270659198cc481",
   "filas-botones.js": "ef77c16c3d44fd2d137ae5d4ce27ab03fb422dd3",
   "filtros-chips.js": "e9124b1257314ebc5ad1923645fcb3c868bce1ce",
   "filtros-hamburguesa.js": "9cd67cd47b79ac4ca7e1162a8c87bf68f65c1c72",
@@ -188,6 +189,7 @@
   "foto-esc-tiempo.webp": "b978667539c57fd4a9ea7a0098da91617cf0b047",
   "foto-esc-topo.webp": "f15845455a959cc827350746511a935acf6dc28e",
   "foto-farmacia-botica.webp": "2199ec6eb0985b330931612542a2edfa215fbf6c",
+  "foto-feliz-2027.webp": "f75932f374731ffcbd74586453416cce3c1fb255",
   "foto-fondo-astro.webp": "fad14a2e725b43f3fdfe4f9d64a1f0205e613e28",
   "foto-fondo-biodiversidad.webp": "e7585d97d9e4c65c10fe0d54627178c5036daf7b",
   "foto-fondo-camaras2.webp": "96da4f8dfb6b9365af4e3eec31aeba2563707252",
@@ -328,7 +330,7 @@
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "f6ef75b1ece938c23e66d294c0d8b2da90ea0be6",
+  "index.html": "91441b225045947e5ec08ecd3380ad3289c3b606",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
