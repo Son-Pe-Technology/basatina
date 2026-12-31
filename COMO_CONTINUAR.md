@@ -554,3 +554,5 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - La copia de seguridad fallaba desde el 6 de diciembre por un nombre con ñ (`tools/firestore_copia.py`).
 - Desde el 21-25 de diciembre, varias webs de navarra.es no contestan a GitHub: guardias, restaurantes y alojamientos, agenda cultural.
 - **Datos de Navarra desde el HP (31 dic. 2026)**: `raspberry/navarra/` (con `instalar.sh`) baja farmacias de guardia, voluntariado y turismo y los deja en `<rutas_casa>/radar/navarra-….dat`. `tools/casa.py` los usa si la web no contesta a GitHub.
+
+**🥂 Vídeo de Año Nuevo (31 dic. 2026, Pedro).** `web/feliz-2027.js`: tarjeta arriba del Inicio con la felicitación de Pedro y Sonia, solo el 31 de diciembre y el 1 de enero; se quita sola. El vídeo está en `docs/video/feliz-2027.mp4` y se pide a basatina.es al tocarla. Pasado el día 2 se pueden borrar los tres archivos (también `web/foto-feliz-2027.webp`) y su `<script>`.
