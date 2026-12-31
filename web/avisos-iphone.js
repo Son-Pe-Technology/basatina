@@ -27,7 +27,7 @@ const RIOS=[['arga','Arga','y afluentes (Ulzama, Arakil, Elorz…)'],['irati','I
   ['aragon','Aragón','con el Esca y el Cidacos'],['ega','Ega','con el Urederra'],['ebro','Ebro','en Navarra, con Queiles y Alhama'],
   ['bidasoa','Bidasoa','con el Baztan y el Urumea']];
 const TEMAS=[['desaparecidos','🔎 Desaparecidos en Navarra','Cuando sale una alerta de «se busca» (personas o animales) en los medios navarros.'],
-  ['avisos','📢 Avisos importantes de BasatiNA','Muy pocos: novedades grandes o algo que debas saber.']];
+  ['avisos','📢 Avisos importantes de BasatiNA','Los avisos de AEMET en Navarra (nieve, viento, lluvia…), una vez cada uno, y muy de vez en cuando alguna novedad.']];
 const lsG=k=>{try{return localStorage.getItem(k);}catch(e){return null;}};
 const lsS=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}};
 const D=()=>({rios:[],temas:[],viento:{on:false,kmh:60,r:10,silOn:true,sil:[23,7]},helada:{on:false,t:0,h:20},calor:{on:false,t:35,uv:true,h:9},niebla:{on:false,m:500,h:7}});

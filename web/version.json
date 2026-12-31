@@ -1,5 +1,5 @@
 {
- "version": 1342,
+ "version": 1343,
  "apk": 47,
  "files": {
   "abiertos.js": "c03400a7b16abf99e0a50441938cddb4955f9cb7",
@@ -17,7 +17,7 @@
   "astrocampo.js": "a5008ce9aaa41b5027c9555aff39495fda1fa4e8",
   "atras.js": "af4b07b0a9ed3f035a6091aa31f8d5ad6dce38d4",
   "avisos-cinta.js": "c8fab009a940c5dfe543851f47bfcc09fb60060a",
-  "avisos-iphone.js": "155ecc35416ca5f7176286ecd3e1c9db36dd8b33",
+  "avisos-iphone.js": "457327fb272530a983563555dadd560f216a377a",
   "baraja.js": "3442aebcdc566f04279ed0ac7b1224c8592a2da0",
   "batidas.js": "437a181adc1cd404c1844621c2306238d6795fda",
   "bici.js": "70a44542b1d5edf72a55ffe20ffd1c4e73997758",
@@ -328,7 +328,7 @@
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "f6ef75b1ece938c23e66d294c0d8b2da90ea0be6",
+  "index.html": "6a09572171571f57c0672cfa8323b1a0720084bf",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
@@ -398,7 +398,7 @@
   "pnoa14.jpg": "f0f3b88c53d5b4d1b7c3c4c6a46279842323a159",
   "portada-mapa.js": "ea03e75328ac7b33f33df99f33e2ac27f25232ab",
   "pueblos.js": "30709b22fd587e33202739919cf9ddd8892104d4",
-  "push.js": "9254f33361279ec97322ff063c41565e65c9c91a",
+  "push.js": "cb548fc2ce08454e08e7b85f9caa8fcf06164b4f",
   "radar-central.js": "b9edd89bcd2289670ef3b1b0d0231e84a5a25699",
   "radar-plus.js": "003dbe2bb02c92640fc69f81c5886cbf76872e1b",
   "radar-viva.js": "a98485eeea6553baac6e2be77263faa5bcc61838",
