@@ -279,6 +279,8 @@
   for (const k in MESL) EU[k[0].toUpperCase() + k.slice(1)] = MESL[k][0].toUpperCase() + MESL[k].slice(1);
   const X = window.I18N || {};
   if (X.eu) for (const k in X.eu) if (!EU[k]) EU[k] = X.eu[k];
+  // 31 dic. 2026: los archivos que se cargan después añaden sus textos a I18N.eu; sin esto, en euskera no se traducían (en inglés y francés sí)
+  if (X.eu) Object.setPrototypeOf(EU, X.eu);
   const D = L === 'eu' ? EU : (X[L] || null);
   window.T = s => (D && D[s]) || s;   // para textos que se dibujan en los mapas
   if (!D) return;
