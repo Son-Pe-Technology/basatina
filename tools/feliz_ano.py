@@ -30,7 +30,7 @@ def main():
             break
         time.sleep(min(falta, 60))
     for _ in range(3):
-        if enviar("avisos", TITULO, TEXTO, ""):
+        if enviar("avisos", TITULO, TEXTO, "", horas=24):
             return 0
         time.sleep(10)
     return 1
