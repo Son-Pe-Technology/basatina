@@ -184,7 +184,7 @@ function dias(){const d=TW.j.daily,hoy=ymd(new Date()),rows=document.querySelect
   d.time.forEach((x,i)=>{if(x<hoy)return;const row=rows[n++];if(!row||row.querySelector('.tdDw'))return;const s=row.querySelector('.s')||row;
     const g=d.wind_direction_10m_dominant[i],k=g==null?-1:dirI(g),ph=d.precipitation_hours?d.precipitation_hours[i]:0;
     const sp=document.createElement('span');sp.className='tdDw';
-    sp.innerHTML=`${ph>0?` · ${Math.round(ph)} <span>h de lluvia</span>`:''}<br><span class="tdW">${flecha(g,13)} <span>viento</span> ${k>=0?D8[k]+' ':''}${Math.round(d.wind_speed_10m_max[i])} km/h · <span>rachas</span> ${Math.round(d.wind_gusts_10m_max[i])}</span>`;
+    sp.innerHTML=`${ph>0?` · ${Math.round(ph)} <span>h de lluvia</span>`:''}${d.wind_speed_10m_max[i]==null?'':`<br><span class="tdW">${flecha(g,13)} <span>viento</span> ${k>=0?D8[k]+' ':''}${Math.round(d.wind_speed_10m_max[i])} km/h · <span>rachas</span> ${Math.round(d.wind_gusts_10m_max[i])}</span>`}`;
     s.appendChild(sp);});}
 
 

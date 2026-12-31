@@ -5,6 +5,11 @@ on:
     paths: ['tools/aludes.py']
   schedule:
     - cron: '43 7,15 * * *'
+  # 31 dic. 2026: también detrás del robot del radar (cada media hora): reintenta si AEMET falló. Si se cambia el «name» de radar.yml, cambiarlo aquí.
+  workflow_run:
+    workflows: ['Radar Rainbow (caché central)']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,6 +23,7 @@ jobs:
       - name: Descargar de AEMET
         env:
           AEMET_KEY: ${{ secrets.AEMET_KEY }}
+          BN_SI_TOCA: ${{ github.event_name == 'workflow_run' && '1' || '' }}
         run: python3 tools/aludes.py
       - name: Guardar en el repositorio
         run: |
