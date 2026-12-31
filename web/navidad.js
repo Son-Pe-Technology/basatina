@@ -36,10 +36,15 @@ document.head.appendChild(css);
 const caja=document.createElement('div');caja.id='nvLuces';
 const COL=['#e5262f','#ffc21a','#20a84a','#1f8fe0','#ff7a1a'];
 let ancho=0;
+// 🍇 el 31 dic. y el 1 ene. las bombillas son racimitos (uva blanca, negra y dorada)
+const COLU=['#8fbf2f','#8a35b5','#f0b21e'];
+const racimito=(q,g)=>{const p=[[-6,7],[0,7],[6,7],[-3,12.2],[3,12.2],[0,17.4]],c=(o,r)=>p.map(([a,b])=>`<circle cx="${a}" cy="${b}" r="${r}" fill="${q}" opacity="${o}"/>`).join('');
+  return `${c(.35,3.5)}<g class="l g${g}"><circle cy="11" r="13" fill="${q}" opacity=".24"/>${c(1,3.5)}${p.map(([a,b])=>`<circle cx="${a-1.1}" cy="${b-1.2}" r=".9" fill="#fff" opacity=".85"/>`).join('')}</g><path d="M0 3C2-2 8-2 10 1C8 5 3 5 0 3Z" fill="#3f8a35"/><rect x="-1.2" y="-1" width="2.4" height="5" rx="1" fill="#6b4c25"/>`;};
 function luces(){const w=Math.round(caja.clientWidth);if(!w||w===ancho)return;ancho=w;
   const util=w-(quieto?0:58),n=Math.max(3,Math.round(util/100)),t=util/n,y0=5,c=13;let cable=`M0 ${y0}`,b='',k=0;
   for(let i=0;i<n;i++){const x=i*t;cable+=` Q${(x+t/2).toFixed(1)} ${y0+c*2} ${(x+t).toFixed(1)} ${y0}`;
     [.17,.5,.83].forEach(u=>{const px=x+t*u,py=y0+4*c*u*(1-u),q=COL[k%5];
+      if(uvas){b+=`<g transform="translate(${px.toFixed(1)} ${py.toFixed(1)})">${racimito(COLU[k%3],k%3)}</g>`;k++;return;}
       b+=`<g transform="translate(${px.toFixed(1)} ${py.toFixed(1)})"><path d="M0 4C5 8 5 14 0 18C-5 14-5 8 0 4Z" fill="${q}" opacity=".3"/><g class="l g${k%3}"><circle cy="11" r="11" fill="${q}" opacity=".24"/><path d="M0 4C5 8 5 14 0 18C-5 14-5 8 0 4Z" fill="${q}"/><ellipse cx="-1.4" cy="9.5" rx="1.1" ry="2.2" fill="#fff" opacity=".75"/></g><rect x="-2.5" y="-1" width="5" height="6" rx="1.2" fill="#23502f"/></g>`;k++;});}
   const v=caja.querySelector('svg');v.setAttribute('viewBox',`0 0 ${w} 42`);v.innerHTML=`<path d="${cable}" fill="none" stroke="#23502f" stroke-width="2"/>${b}`;}
 caja.innerHTML='<svg aria-hidden="true"></svg>'+(quieto?'':'<button id="nvBot" type="button">❄️</button>');
@@ -72,7 +77,7 @@ function pinta(t){raf=requestAnimationFrame(pinta);const dt=t-ant;if(dt<32)retur
   for(let i=0;i<F.length;i++){const f=F[i];f.y+=f.v*s;f.o+=s*.9;if(f.y>H+20){F[i]=nuevo(true);continue;}
     const l=uvas?(f.t?f.r*1.9:f.r*4.2):(f.t?f.r*1.3:f.r*2);x.save();x.globalAlpha=uvas?Math.max(.85,f.p):f.p;x.translate(f.x+Math.sin(f.o)*f.a,f.y);x.rotate(uvas?Math.sin(f.o)*.35:f.o*f.g);x.drawImage((uvas?DU:DB)[f.t],-l/2,-l/2,l,l);x.restore();}}
 const enInicio=()=>sec.offsetParent!==null;
-function mira(){const u=esUvas();if(u!==uvas){uvas=u;F=[];ponBot();}const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
+function mira(){const u=esUvas();if(u!==uvas){uvas=u;F=[];ancho=0;ponBot();}const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
   const si=!quieto&&nieve&&!document.hidden&&enInicio()&&!document.body.classList.contains('aitona')&&toca();
   if(si&&!raf){if(!cv.isConnected)document.body.appendChild(cv);cv.style.display='';if(!F.length||W!==innerWidth||H!==innerHeight)mide();ant=performance.now();raf=requestAnimationFrame(pinta);}
   else if(!si&&raf){cancelAnimationFrame(raf);raf=0;cv.style.display='none';}}
