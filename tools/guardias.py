@@ -9,16 +9,16 @@ En Pamplona, Tudela y Estella la guardia es diaria; en el resto de zonas es sema
 La posición de cada farmacia se saca de web/servicios.js (farmacias de IDENA): misma localidad y la calle más parecida.
 Lo ejecuta GitHub Actions (.github/workflows/guardias.yml) dos veces al día.
 """
-import csv, io, json, re, sys, time, unicodedata, urllib.request, datetime
+import csv, io, json, os, re, sys, time, unicodedata, urllib.request, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import casa
 URL = "https://datosabiertos.navarra.es/dataset/d3445b49-8a64-41bb-ab69-996ce68329d9/resource/e309e89e-d62e-4222-b6fa-e81d0924a086/download/guardias.csv"
 UA = {"User-Agent": "BasatiNA/1.0 (+https://github.com/Son-Pe-Technology/basatina)"}
 INFO = []
 
 def get(u):
-    for i in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
-        except Exception as e: print("reintento", i + 1, e, flush=True); time.sleep(10 * (i + 1))
-    return None
+    try: return casa.baja(u)   # la web y, si no contesta a GitHub, la copia del HP (31 dic. 2026)
+    except Exception as e: print("ni la web ni casa:", e, flush=True); return None
 
 def nrm(s):
     s = unicodedata.normalize("NFD", str(s or "")).encode("ascii", "ignore").decode().lower()

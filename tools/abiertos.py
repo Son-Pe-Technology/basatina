@@ -8,7 +8,9 @@ Datos abiertos del Gobierno de Navarra (datosabiertos.navarra.es, CKAN) para Bas
 Usa la API de CKAN (package_show) para encontrar los archivos de cada conjunto a partir de su nombre,
 así si el Gobierno cambia el archivo no hay que tocar nada aquí.
 """
-import json, sys, time, urllib.request, urllib.parse, io, csv, re
+import json, os, sys, time, urllib.request, urllib.parse, io, csv, re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import casa
 
 UA = {"User-Agent": "BasatiNA/1.0 (+https://github.com/Son-Pe-Technology/basatina)", "Accept": "*/*"}
 API = "https://datosabiertos.navarra.es/api/3/action/"
@@ -26,6 +28,7 @@ CONJ = {
 }
 
 def get(url, tries=4):
+    if url.startswith("https://datosabiertos.navarra.es/"): return casa.baja(url)   # la web y, si no contesta a GitHub, la copia del HP (31 dic. 2026)
     for i in range(tries):
         try:
             return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()

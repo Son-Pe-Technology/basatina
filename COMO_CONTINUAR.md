@@ -553,3 +553,4 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 - `tools/frescura.py` + `frescura.yml`: cada día mira la fecha de los datos y la última copia de seguridad. Si algo está viejo, falla y llega el correo de GitHub.
 - La copia de seguridad fallaba desde el 6 de diciembre por un nombre con ñ (`tools/firestore_copia.py`).
 - Desde el 21-25 de diciembre, varias webs de navarra.es no contestan a GitHub: guardias, restaurantes y alojamientos, agenda cultural.
+- **Datos de Navarra desde el HP (31 dic. 2026)**: `raspberry/navarra/` (con `instalar.sh`) baja farmacias de guardia y turismo y los deja en `<rutas_casa>/radar/navarra-….dat`. `tools/casa.py` los usa si la web no contesta a GitHub.
