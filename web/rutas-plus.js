@@ -68,7 +68,7 @@ async function hoy(r){const el=$('rpHoy');if(!el)return;const k=r.pf.indexOf(r.m
       if(v>=2)L.push(F('❄️',`<b>${E(T('Puede haber nieve arriba'))}</b>: ${E(T('unos {c} cm a {m} m, calculados.',{c:Math.round(v),m:r.mx}))}`));if(c>=1)L.push(F('🌨️',E(T('Pueden caer unos {c} cm de nieve arriba.',{c:Math.round(c)}))));}
     const w=j&&j.daily&&(j.daily.wind_gusts_10m_max||[])[i];if(w>=60)L.push(F('💨',E(T('Rachas de hasta {v} km/h en la parte más alta.',{v:Math.round(w)}))));
     if(x.c&&window.btHabil&&btHabil(d))L.push(F('🐗',`<b>${E(T('Puede haber batidas de jabalí.'))}</b> ${E(T('Es día permitido y {k} km de la ruta van por zonas donde se hacen. Ponte ropa de color vivo y mira los carteles.',{k:ruF(x.c)}))}`));
-    return `<b class="k">${E(T(i?'Mañana':'Hoy'))}</b>${L.join('')||F('👍',E(T('Nada especial que avisar.')))}`;};
+    return `<b class="k">${E(T(i?'Mañana':'Hoy'))}</b>${L.join('')||(j&&j.daily&&j.hourly&&(j.daily.snowfall_sum||[])[i]!=null&&(j.daily.wind_gusts_10m_max||[])[i]!=null?F('👍',E(T('Nada especial que avisar.'))):F('⚠️',E(T('Sin datos ahora: mira la previsión antes de salir.'))))}`;};
   el.innerHTML=`<h3 class="ruSec">${E(T('¿Se puede hoy?'))}</h3>${dia(0)}${dia(1)}<div class="note" style="margin-top:6px">${E(T(j?'Mira también los avisos oficiales y los carteles del camino.':'No hemos podido mirar la luz, la nieve ni el viento. Prueba en un rato.'))} ${fuTxt('Open-Meteo')}</div>`;}
 const fi0=ruFicha;ruFicha=function(r){fi0(r);const a=$('ruAcc');if(!a)return;
   a.insertAdjacentHTML('beforebegin','<div class="rpG" id="rpG"></div>');guardar(r);a.insertAdjacentHTML('afterend','<div class="card rpB" id="rpHoy"></div><div id="rpMas"></div>');

@@ -557,3 +557,10 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
 
 **🥂 Vídeo de Año Nuevo (31 dic. 2026, Pedro).** `web/feliz-2027.js`: tarjeta arriba del Inicio con la felicitación de Pedro y Sonia, solo el 31 de diciembre y el 1 de enero; se quita sola. El vídeo está en `docs/video/feliz-2027.mp4` y se pide a basatina.es al tocarla. Pasado el día 2 se pueden borrar los tres archivos (también `web/foto-feliz-2027.webp`) y su `<script>`.
 - **Precio de la luz detrás del radar (31 dic. 2026)**: `luz.yml` sale también al terminar `radar.yml` (cada 30 min, lo lanza el HP), porque GitHub se saltaba las pasadas de la tarde. Si se cambia el nombre del robot del radar, cambiarlo también ahí.
+
+## Sin datos no se tranquiliza a nadie (31 dic. 2026)
+- Regla: si una fuente falla o llega a medias, la pantalla dice que no hay datos. Nunca «no va a nevar», «sin problemas» o «sin peligro».
+- Nieve (`web/temas.js`): con Open-Meteo en «límite diario superado» decía «No se esperan nevadas». Ahora usa `getJSON` y `nvHay`.
+- Aludes: de diciembre a abril, un boletín vacío en `nieve/aludes.json` es que no ha llegado; se dice así. Pendiente saber por qué AEMET no lo da por `nivologica/1`.
+- El tiempo en las carreteras (`ampliacion.js`), «¿Se puede hoy?» (`rutas-plus.js`), mapa y cota de nieve (`nieve-plus.js`) y viento de los 7 días (`tiempo-detalle.js`): igual.
+- Avisos de AEMET en la web y los iPhone: `tools/avisos_json.py` deja lo de Navarra en `avisos.json` (rama `tiempo-casa`). Con más de 3 horas no vale.

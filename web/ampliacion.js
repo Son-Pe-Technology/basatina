@@ -396,12 +396,13 @@ async function v3Load(){const el=$('v3L');vjLoad(async()=>{const P=puList().filt
   const Z=TOWNS.filter(t=>t[1]>41.9).map(t=>({n:t[0],la:t[1],lo:t[2]}));const L=P.concat(Z).slice(0,70);
   const j=await getJSON(`${OM}?latitude=${L.map(p=>p.la).join(',')}&longitude=${L.map(p=>p.lo).join(',')}&daily=snowfall_sum,precipitation_sum,temperature_2m_min,temperature_2m_max,wind_gusts_10m_max,weather_code&hourly=visibility&forecast_days=3${TZ}`);
   const A=Array.isArray(j)?j:j?[j]:[];if(!A.length){el.innerHTML='<div class="card"><div class="note">❌ No se pudo cargar la previsión. Prueba en un rato.</div></div>';return;}
-  V3={L:L.map((p,i)=>{const d=A[i]&&A[i].daily,h=A[i]&&A[i].hourly;if(!d)return null;
+  V3={L:L.map((p,i)=>{const d=A[i]&&A[i].daily,h=A[i]&&A[i].hourly;if(!d||!['snowfall_sum','precipitation_sum','temperature_2m_min','wind_gusts_10m_max'].every(k=>d[k]&&d[k].length>=3&&d[k].slice(0,3).every(v=>v!=null)))return null;   // sin datos no se dice «sin problemas»
+    
     const R=[0,1,2].map(k=>{const r=[],sn=d.snowfall_sum[k]||0,pr=d.precipitation_sum[k]||0,tmin=d.temperature_2m_min[k],g=d.wind_gusts_10m_max[k]||0;
       const vis=h?Math.min(...h.visibility.slice(k*24,k*24+24).filter(v=>v!=null)):99999;
       if(sn>=0.5)r.push(['nieve',sn>=5?2:1,`${fmtN(sn,1)} cm`]);if(tmin<=0.5&&(pr>0.2||tmin<=-2))r.push(['hielo',tmin<=-3?2:1,`mín ${Math.round(tmin)}°`]);
       if(vis<1000)r.push(['niebla',vis<200?2:1,`visibilidad ${vis<1000?Math.round(vis/50)*50:'—'} m`]);if(g>=60)r.push(['viento',g>=80?2:1,`rachas ${Math.round(g)} km/h`]);
-      if(pr>=20)r.push(['lluvia',pr>=40?2:1,`${Math.round(pr)} mm`]);return r;});return Object.assign(p,{R,dias:d.time});}).filter(Boolean)};v3Render();});}
+      if(pr>=20)r.push(['lluvia',pr>=40?2:1,`${Math.round(pr)} mm`]);return r;});return Object.assign(p,{R,dias:d.time});}).filter(Boolean)};if(!V3.L.length){V3=null;el.innerHTML='<div class="card"><div class="note">❌ No se pudo cargar la previsión. No quiere decir que no haya problemas: prueba en un rato.</div></div>';return;}V3.faltan=L.length-V3.L.length;v3Render();});}
 function v3Render(){if(!V3)return;const dias=V3.L[0].dias;
   $('v3D').innerHTML=dias.map((d,i)=>`<button class="btn${i===V3D?' on':''}" data-d="${i}">${i===0?'Hoy':i===1?'Mañana':new Date(d+'T12:00').toLocaleDateString(LOC,{weekday:'long'})}</button>`).join('');
   $('v3D').querySelectorAll('button').forEach(b=>b.onclick=()=>{V3D=+b.dataset.d;v3Render();});
@@ -410,7 +411,7 @@ function v3Render(){if(!V3)return;const dias=V3.L[0].dias;
   if(!V3M){V3M=NavMap('v3Map',(x,P)=>{V3.L.forEach(p=>{const [px,py]=P(p.la,p.lo),r=p.R[V3D];x.beginPath();x.arc(px,py,p.pu?7:5,0,7);x.fillStyle=col(p);x.fill();x.strokeStyle='#fff';x.lineWidth=1.5;x.stroke();
       if(r.length){x.font='13px system-ui';x.textAlign='center';x.fillText(r.map(z=>V3R.find(v=>v[0]===z[0])[1]).join(''),px,py-9);}});},()=>{});setTimeout(()=>V3M.fit(41.9,43.3,-2.5,-0.7),30);}else V3M.draw();
   $('v3Leg').innerHTML='🟢 sin problemas · 🟡 precaución · 🔴 peligro · '+V3R.map(r=>r[1]+' '+r[2].toLowerCase()).join(' · ');
-  $('v3L').innerHTML=`<div class="card"><b>${C.length?C.length+' sitios con posibles problemas':'✅ No se esperan problemas por el tiempo'}</b>${C.map(p=>`<div class="amRow"><span class="amPill" style="background:${col(p)}">${p.pu?'⛰️':'🏘️'}</span><div style="flex:1"><b>${esc(p.n)}</b>${p.ele?` <span class="note">${Math.round(p.ele)} m</span>`:''}
+  $('v3L').innerHTML=`<div class="card"><b>${C.length?C.length+' sitios con posibles problemas':V3.faltan?'No se esperan problemas en los sitios con datos':'✅ No se esperan problemas por el tiempo'}</b>${V3.faltan?`<div class="note">⚠️ Sin datos de ${V3.faltan} sitios.</div>`:''}${C.map(p=>`<div class="amRow"><span class="amPill" style="background:${col(p)}">${p.pu?'⛰️':'🏘️'}</span><div style="flex:1"><b>${esc(p.n)}</b>${p.ele?` <span class="note">${Math.round(p.ele)} m</span>`:''}
     <div class="note">${p.R[V3D].map(r=>{const v=V3R.find(x=>x[0]===r[0]);return `${v[1]} ${v[2]} (${r[2]})`;}).join(' · ')}</div></div></div>`).join('')}</div>`;}
 svHook('vias3',()=>{if(!V3)v3Load();else v3Render();});
 

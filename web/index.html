@@ -1914,10 +1914,12 @@ document.getElementById('tNear').onclick=async()=>{const b=document.getElementBy
 let AVISOS=null,AVT=0;
 const SEVC={Minor:['🟢','Sin riesgo','#2e7d32'],Moderate:['🟡','Aviso amarillo','#f9a825'],Severe:['🟠','Aviso naranja','#ef6c00'],Extreme:['🔴','Aviso rojo','#c62828']};
 async function avisosFetch(){if(Date.now()-AVT<15*60e3&&AVISOS)return AVISOS;let t='';
-  try{if(APP){const r=await netGet('https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain');t=r.body||'';}else t=await (await fetch('https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain')).text();}catch(e){}
-  if(!t||!/<entry/i.test(t)){AVISOS=null;return null;}
-  const g=(e,tag)=>{const m=e.match(new RegExp('<(?:cap:)?'+tag+'[^>]*>([\\s\\S]*?)</(?:cap:)?'+tag+'>','i'));return m?m[1].replace(/<!\[CDATA\[|\]\]>/g,'').trim():'';};
-  const now=new Date(),L=[];for(const m of t.matchAll(/<entry[\s\S]*?<\/entry>/gi)){const e=m[0],area=g(e,'areaDesc');if(!/navarr/i.test(area))continue;
+  try{if(APP){const r=await netGet('https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain');t=r.body||'';}}catch(e){}
+  // 31 dic. 2026: el navegador no puede leer Meteoalarm; lee la copia de tools/avisos_json.py. Con más de 3 horas no vale: mejor «no se pudieron leer» que un «sin avisos» viejo
+  let J=null;if(!t||!/<entry/i.test(t)){try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-casa/avisos.json?t='+Math.floor(Date.now()/300000));if(r.ok)J=await r.json();}catch(e){}
+    if(!J||!Array.isArray(J.L)||Date.now()/1000-J.gen>3*3600){AVISOS=null;avisoBanner();return null;}}
+  const g=(e,tag)=>{if(J)return e[tag]||'';const m=e.match(new RegExp('<(?:cap:)?'+tag+'[^>]*>([\\s\\S]*?)</(?:cap:)?'+tag+'>','i'));return m?m[1].replace(/<!\[CDATA\[|\]\]>/g,'').trim():'';};
+  const now=new Date(),L=[];for(const e of J?J.L:[...t.matchAll(/<entry[\s\S]*?<\/entry>/gi)].map(m=>m[0])){const area=g(e,'areaDesc');if(!/navarr/i.test(area))continue;
     const sev=g(e,'severity'),exp=new Date(g(e,'expires')),on=new Date(g(e,'onset')||g(e,'effective'));if(!isNaN(exp)&&exp<now)continue;if(sev==='Minor')continue;
     L.push({area,ev:avEs(g(e,'event')||g(e,'title')),sev,on,exp});}
   L.sort((a,b)=>['Extreme','Severe','Moderate'].indexOf(a.sev)-['Extreme','Severe','Moderate'].indexOf(b.sev));AVISOS=L;AVT=Date.now();avisoBanner();return L;}
@@ -5253,7 +5255,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="comunidad.js?v=f3d21bad"></script>
 <script src="cuenta.js?v=57a22c09"></script>
 <script src="claves.js?v=223e9a46"></script>
-<script src="ampliacion.js?v=da845e55"></script>
+<script src="ampliacion.js?v=8e9f8bb3"></script>
 <script src="mapas-rutas.js?v=86f362d5"></script>
 <script src="radar-viva.js?v=a98485ee"></script>
 <script src="rios-plus.js?v=791bc593"></script>
@@ -5261,7 +5263,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="en-furgo.js?v=d2ecd53f"></script>
 <script src="btt-plus.js?v=8ee47242"></script>
 <script src="juegos.js?v=146763b4"></script>
-<script src="temas.js?v=9270f789"></script>
+<script src="temas.js?v=4c88bf25"></script>
 <script src="titulares-fotos.js?v=f53dd89b"></script>
 <script src="juegos2.js?v=a6391aac"></script>
 <script src="juegos-peques.js?v=906c0843"></script>
@@ -5340,7 +5342,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=f4f2a57e"></script>
 <script src="vista3d.js?v=6218ec5d"></script>
-<script src="tiempo-detalle.js?v=015aa1f1"></script>
+<script src="tiempo-detalle.js?v=c8742acc"></script>
 <script src="tiempo-mapa.js?v=21deb063"></script>
 <script src="relieve-inicio.js?v=b3fadec7"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>
@@ -5367,8 +5369,8 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="enp-plus.js?v=6978a789"></script>
 <script src="medic-plus.js?v=a756f13e"></script>
 <script src="setas-plus.js?v=b7c634e0"></script>
-<script src="nieve-plus.js?v=43974019"></script>
-<script src="rutas-plus.js?v=913ef952"></script>
+<script src="nieve-plus.js?v=2d7918e0"></script>
+<script src="rutas-plus.js?v=b5ce1f88"></script>
 <script src="escapadas-plus.js?v=2188d3bf"></script>
 <script src="salud-plus.js?v=4db20a47"></script>
 <script src="turismo-plus.js?v=0a0c2618"></script>

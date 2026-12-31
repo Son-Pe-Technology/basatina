@@ -219,20 +219,24 @@ nuevo('nieve','El tiempo','🏔️ Nieve y aludes','topo','i-nieve','b');
  .nvDia b{display:block;font-size:12.5px}.nvDia.si{background:rgba(66,165,245,.28)}`;document.head.appendChild(st);
   document.querySelectorAll('#t-nieve .nvPlH').forEach(h=>h.onclick=()=>{const c=h.closest('.nvPl'),a=c.classList.toggle('abierto');h.setAttribute('aria-expanded',a?'true':'false');});})();
 $('nvAem').onclick=()=>abre('https://www.aemet.es/es/eltiempo/prediccion/montana');
+const NVFALTA='<div style="padding:8px 10px;border-radius:10px;background:rgba(255,176,32,.2);line-height:1.45"><b>⚠️ Ahora no tenemos la previsión de nieve</b><div class="note">No quiere decir que no vaya a nevar. Mira la predicción de montaña de AEMET antes de salir.</div></div>';
 let NVD=null,NVA=null;window.nvDatos=()=>({P:NV_P,D:NVD,A:NVA});   // lo usa nieve-plus.js
+// ¿trae la previsión de nieve de los 7 días? Sin ella no se puede decir que no va a nevar
+const nvHay=d=>{const s=((d||{}).daily||{}).snowfall_sum;return Array.isArray(s)&&s.length>=7&&s.slice(0,7).every(v=>v!=null);};
 async function nvRender(){
   if(!NVD||Date.now()-NVD.t>30*60e3){$('nvL').innerHTML='<div class="note">Cargando…</div>';
     try{const q=k=>NV_P.map(p=>p[k]).join(',');
-      const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q(1)}&longitude=${q(2)}&elevation=${q(3)}&current=temperature_2m,snow_depth,snowfall,weather_code&hourly=freezing_level_height,precipitation&daily=snowfall_sum,temperature_2m_min,temperature_2m_max&timezone=Europe%2FMadrid&forecast_days=7`);
-      const j=await r.json();NVD={t:Date.now(),d:Array.isArray(j)?j:[j]};}catch(e){NVD=null;}}
+      // 31 dic. 2026: con getJSON (antes fetch): si Open-Meteo contesta con un error da null, y no «no se esperan nevadas»
+      const j=await getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${q(1)}&longitude=${q(2)}&elevation=${q(3)}&current=temperature_2m,snow_depth,snowfall,weather_code&hourly=freezing_level_height,precipitation&daily=snowfall_sum,temperature_2m_min,temperature_2m_max&timezone=Europe%2FMadrid&forecast_days=7`);
+      const d=Array.isArray(j)?j:j?[j]:[];NVD=d.length===NV_P.length&&d.every(x=>nvHay(x)||(x&&x.current&&x.current.snow_depth!=null))&&d.some(nvHay)?{t:Date.now(),d}:null;}catch(e){NVD=null;}}
   if(NVD){const ya=[],pr=[];NV_P.forEach((p,i)=>{const d=NVD.d[i]||{},c=d.current||{},sn=((d.daily||{}).snowfall_sum||[]).slice(0,7);
       if(c.snowfall>0||[71,73,75,77,85,86].includes(c.weather_code))ya.push(p[0].split(' (')[0]);
       const k=sn.findIndex(v=>v>=0.5);if(k>=0)pr.push([k,p[0].split(' (')[0]]);});
     const pk=pr.length?Math.min(...pr.map(x=>x[0])):-1,cu=pk<0?'':pk===0?'hoy':pk===1?'mañana':'dentro de '+pk+' días';
     $('nvAhora').innerHTML=`<div style="padding:8px 10px;border-radius:10px;background:${ya.length?'rgba(30,136,229,.16)':'rgba(127,160,200,.12)'};line-height:1.45">
       <b>${ya.length?'❄️ Nevando ahora en: '+E(ya.join(', ')):'Ahora mismo no nieva en ninguno de estos puntos'}</b>
-      <div class="note">${pk<0?'No se esperan nevadas en los próximos 7 días.':'Próxima nevada prevista: <b>'+cu+'</b> ('+E(pr.filter(x=>x[0]===pk).map(x=>x[1]).join(', '))+').'}</div></div>`;}
-  else $('nvAhora').innerHTML='';
+      <div class="note">${pk<0?(NVD.d.every(nvHay)?'No se esperan nevadas en los próximos 7 días en estos puntos.':'Nos faltan datos de algunos puntos: no podemos asegurar que no vaya a nevar.'):'Próxima nevada prevista: <b>'+cu+'</b> ('+E(pr.filter(x=>x[0]===pk).map(x=>x[1]).join(', '))+').'}</div></div>`;}
+  else $('nvAhora').innerHTML=NVFALTA;
   if(!NVD){$('nvL').innerHTML='<div class="note">No se pudo cargar ahora. Prueba en un rato.</div>';}
   else $('nvL').innerHTML=NV_P.map((p,i)=>{const d=NVD.d[i]||{},c=d.current||{},dl=d.daily||{},sd=c.snow_depth,fl=(d.hourly&&d.hourly.freezing_level_height)||[],h=new Date().getHours();
     const nev=(dl.snowfall_sum||[]).slice(0,7),tot=nev.reduce((a,b)=>a+(b||0),0),nah=c.snowfall>0||[71,73,75,77,85,86].includes(c.weather_code);
@@ -241,7 +245,7 @@ async function nvRender(){
     return `<div class="tmNv"><div><b>${E(p[0])}</b> <span class="note">${fmtN(p[3],0)} m</span>
       <div class="note">🌡️ ${c.temperature_2m!=null?fmtN(c.temperature_2m,0)+' °C':'—'}${fl[h]!=null?' · cota 0 °C: '+fmtN(Math.round(fl[h]/50)*50,0)+' m':''}</div>
       ${nah?'<div class="note" style="color:#1e88e5;font-weight:700">❄️ Está nevando ahora</div>':''}
-      ${tot>=0.5?`<div class="nvDias">${dias}</div>`:'<div class="note">🌨️ Sin nevadas previstas en 7 días</div>'}</div>
+      ${tot>=0.5?`<div class="nvDias">${dias}</div>`:nvHay(d)?'<div class="note">🌨️ Sin nevadas previstas en 7 días</div>':'<div class="note">Sin datos de nevadas ahora</div>'}</div>
       <div class="big">${sd==null?'—':sd<0.01?'<span style="font-size:14px;font-weight:600">sin nieve</span>':fmtN(sd*100,0)+' cm'}</div></div>`;}).join('');
   if(window.nvPlus)nvPlus();
   let A=null;try{A=await jsLoad('nieve/aludes.json',{},true);}catch(e){}
@@ -255,6 +259,7 @@ async function nvRender(){
       n=L.length?Math.max(...L):0,a=ALUD.find(x=>x[0]===n),fr=pt.replace(/\s+/g,' ').trim();
     $('nvA').innerHTML=(a?`<div style="margin-bottom:6px">${new Set(L).size>1?'Hasta':'Nivel'}: <span class="tmLvl" style="background:${a[2]}${n===2?';color:#1d1d1d':''}">${a[0]} · ${a[1]}</span><div style="margin-top:6px;line-height:1.45"><b>${E(fr.length<400?fr:'')}</b></div></div>`:'')+
       `<div class="tmBol">${E(t)}</div><div class="note" style="margin-top:4px">Boletín oficial de AEMET · recogido ${A.t?hace(A.t):''}. Lee el boletín completo: el nivel puede cambiar según la orientación y la altura.</div>`;}
+  else if(!A||!A.t||[11,0,1,2,3].includes(new Date().getMonth()))/* de diciembre a abril, un boletín vacío es que no ha llegado, no que no haya peligro */$('nvA').innerHTML='<div class="note"><b>⚠️ No hemos podido leer el boletín de aludes.</b> No quiere decir que no haya peligro: míralo en AEMET antes de salir.</div>';
   else $('nvA').innerHTML='<div class="note">AEMET publica el boletín de peligro de aludes del Pirineo navarro solo en temporada de nieve (más o menos de diciembre a abril). Ahora mismo no hay boletín en vigor.</div>';
   NVA=A;if(window.nvPlus)nvPlus();
   const M=(A&&A.montana)||[];$('nvM').style.display=M.length?'':'none';
