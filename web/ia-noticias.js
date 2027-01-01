@@ -27,6 +27,24 @@ async function brEdit(fn,msg){await brLoad();fn(BR.d);
     body:JSON.stringify({message:msg+' ('+(edName()||'app')+')',content:b64u(JSON.stringify(BR.d,null,1)),sha:BR.sha||undefined})});
   if(!r.ok)throw new Error('No se pudo guardar ('+r.status+')');BR.sha=(await r.json()).content.sha;}
 const X=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* 1 ene. 2027 (Sonia): negrita en las noticias. En el texto se escribe **Viento** (lo pone solo el botón «Negrita» al corregir)
+   y en el lector sale en negrita; en los resúmenes y en el Inicio se quitan los asteriscos. */
+const NEG=/\*\*(?=\S)([^*\n]*[^*\s])\*\*/g;
+const iaNeg=p=>X(p).replace(NEG,'<b>$1</b>');
+const iaSin=t=>String(t==null?'':t).replace(NEG,'$1');
+window.iaSin=iaSin;
+const NEG_B='<div class="iaNegF"><button type="button" class="btn iaNegB"><b>N</b>&nbsp; Negrita</button><span>Selecciona la palabra o la frase y toca el botón.</span></div>';
+function negrita(ta){let a=ta.selectionStart,b=ta.selectionEnd;const v=ta.value;
+  while(a<b&&/\s/.test(v[a]))a++;while(b>a&&/\s/.test(v[b-1]))b--;
+  if(a===b)return toast('Selecciona primero la palabra o la frase');
+  let s=v.slice(a,b);
+  if(v.slice(a-2,a)==='**'&&v.slice(b,b+2)==='**'){a-=2;b+=2;}   // ya estaba en negrita: se quita
+  else if(s.includes('**'))s=s.replace(/\*\*/g,'');
+  else s=s.split('\n').map(l=>l.trim()?'**'+l.trim()+'**':l).join('\n');
+  ta.value=v.slice(0,a)+s+v.slice(b);ta.focus();ta.setSelectionRange(a,a+s.length);ta.dispatchEvent(new Event('input',{bubbles:true}));}
+document.addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest('.iaNegB'))e.preventDefault();});   // que no se pierda la selección
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.iaNegB');if(!b)return;
+  const c=b.closest('.iaEd,.iaB'),ta=c&&c.querySelector('.iaIx');if(ta)negrita(ta);});
 const abre=u=>{if(window.amAbre)amAbre(u);else if(typeof APP!=='undefined'&&APP&&window.AndroidNet&&AndroidNet.openUrl)AndroidNet.openUrl(u);else window.open(u,'_blank');};
 const cuando=d=>{try{return typeof hace==='function'?hace(d):new Date(d).toLocaleString('es-ES');}catch(e){return '';}};
 const st=document.createElement('style');st.textContent=`
@@ -65,6 +83,8 @@ const st=document.createElement('style');st.textContent=`
 #iaLec .lcM{font-size:13px;color:#7b857f;padding-bottom:14px;border-bottom:1px solid #e7e4dc;margin-bottom:16px}
 #iaLec .lcTx p{font-family:Georgia,'Times New Roman',serif;font-size:17.5px;line-height:1.62;color:#262b28;margin:0 0 14px}
 #iaLec .lcTx.lcVar p:first-child{font-size:19px;line-height:1.5;color:#141816;font-weight:600}
+#iaLec .lcTx p b{font-weight:800;color:#101311}#iaLec .lcTx.lcVar p.lcNg:first-child{font-weight:400}   /* si el primer párrafo lleva negrita, el resto en normal para que destaque */
+.iaNegF{display:flex;align-items:center;gap:10px;margin-top:6px}.iaNegF .btn{flex:none}.iaNegF span{font-size:12.5px;color:#5b6660;line-height:1.35}
 #iaLec .lcRed{font-size:11.5px;color:#8a938d;font-style:italic;margin-top:22px;line-height:1.6}
 #iaLec .lcRed .lcFu{font-style:normal}
 #iaLec .lcRed a{color:#3d7031;font-weight:700;text-decoration:underline;cursor:pointer}
@@ -165,7 +185,7 @@ function iaLeer(id){const x=iaEU(IA_PUB.find(y=>y.id===id));if(!x)return;iaCierr
    <div class="lcIn"><span class="lcK">${X(x.cat||'Navarra')}</span><h1>${X(x.titulo)}</h1>
     <div class="lcM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div>
     ${Array.isArray(x.cifras)&&x.cifras.length?`<div class="lcCi">${x.cifras.map(c=>`<div><b>${X(c[0])}</b><span>${X(c[1])}</span></div>`).join('')}</div>`:''}
-    <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>`<p>${X(p)}</p>`).join('')}</div>
+    <div class="lcTx${iaParr(x.texto).length>1?' lcVar':''}">${iaParr(x.texto).map(p=>{const h=iaNeg(p);return `<p${h.includes('<b>')?' class="lcNg"':''}>${h}</p>`;}).join('')}</div>
     <div class="lcRed">${fu.length?`<span class="lcFu">Fuentes: ${fu.map(g=>`<a data-u="${X(g.u)}">${X(g.f)}</a>`).join(' · ')}</span><br>`:''}${X(iaFirma(x))}</div>
     <div class="lcPie">${iaDatos(x)?'':'La noticia completa está en cada medio. '}¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div></div>`;
   document.body.appendChild(L);document.body.style.overflow='hidden';
@@ -190,7 +210,7 @@ async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(
     return `<div class="iaN${x.id===tiH?' iaTi':''}" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
-      <div class="iaEx">${X(par[0]||'')}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
+      <div class="iaEx">${X(iaSin(par[0]))}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
     ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>${iaDatos(x)?'':`<details class="tech iaMeD"><summary>📰 Ver la noticia en los medios</summary>${mediosHTML(x0)}</details>`}`:''}</div>`;}).join('')+
     `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios o de datos públicos. Si nadie del equipo la ha revisado, la noticia lo indica al final («hecha con IA»). Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
   IA_PUB=PD.items||[];pub.querySelectorAll('[data-leer]').forEach(e=>e.onclick=()=>iaLeer(e.dataset.leer));
@@ -213,7 +233,7 @@ async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(
   pub.querySelectorAll('button[data-cor]').forEach(b=>b.onclick=()=>{const id=b.dataset.cor,n=b.closest('.iaN'),x=P.find(y=>y.id===id);if(!x||n.querySelector('.iaEd'))return;
     n.classList.add('abierta');const ed=document.createElement('div');ed.className='iaEd';
     ed.innerHTML=`<input class="iaIt" value="${X(x.titulo)}" aria-label="Titular" style="width:100%;box-sizing:border-box;margin-top:8px">
-      <textarea class="iaIx" aria-label="Texto" style="width:100%;box-sizing:border-box;min-height:140px;margin-top:6px">${X(x.texto)}</textarea>
+      <textarea class="iaIx" aria-label="Texto" style="width:100%;box-sizing:border-box;min-height:140px;margin-top:6px">${X(x.texto)}</textarea>${NEG_B}
       <div class="iaBt"><button class="btn pri" data-g="1">💾 Guardar</button><button class="btn" data-c="1">Cancelar</button></div><div class="iaM" data-m="1"></div>`;
     n.querySelector('.iaCard').style.display='none';b.closest('.iaBt').before(ed);
     ed.querySelector('[data-c]').onclick=()=>pinta(false);
@@ -262,7 +282,7 @@ async function pintaAdm(){
   adm.innerHTML=`<b>🤖 Borradores de la IA</b><div class="note">${Pd.length?`${Pd.length} pendiente(s) de revisar. Corrige lo que haga falta y dale a Publicar. Las de sucesos, siempre revisadas a mano.`:'No hay borradores pendientes.'}${D.t?' · Última pasada del robot: '+X(cuando(D.t)):''}</div>`+
     Pd.map(x=>`<div class="iaB ${x.estado==='duda'?'duda':''}" data-id="${X(x.id)}">
       <div class="iaM" style="font-size:12.5px;color:#5b6660">${x.auto_motivo?'✋ No publicada sola: '+X(x.auto_motivo)+' · ':''}${x.estado==='duda'?'⚠️ CON DUDAS · ':''}${X([x.cat,x.pueblo].filter(Boolean).join(' · '))} · ${X(cuando(x.creada))}</div>
-      <input class="iaIt" value="${X(x.titulo)}" aria-label="Titular"><textarea class="iaIx" aria-label="Texto">${X(x.texto)}</textarea>
+      <input class="iaIt" value="${X(x.titulo)}" aria-label="Titular"><textarea class="iaIx" aria-label="Texto">${X(x.texto)}</textarea>${NEG_B}
       ${(x.dudas||[]).length?`<ul class="iaD">${x.dudas.map(d=>`<li>${X(d)}</li>`).join('')}</ul>`:''}
       <div class="iaCpBox">${copiasHTML(x,x.titulo||'',x.texto||'')}</div>
       ${(x.datos||[]).length?`<div class="iaF">Datos comparados: ${x.datos.map(d=>`${d.coinciden===false?'❌':'✅'} ${X(d.dato)}`).join(' · ')}</div>`:''}

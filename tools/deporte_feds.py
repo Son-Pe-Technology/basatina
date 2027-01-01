@@ -199,6 +199,7 @@ def vigila():
         L = {}
         for u in re.findall(r"""(?:href|src|data-[a-z-]+)=["']([^"']+?\.(?:pdf|jpe?g|png|xlsx?))["']""", h, re.I):
             u = urllib.parse.urljoin(pag, urllib.parse.unquote(html.unescape(u)))
+            u = re.sub(r"^.*/mini\.ashx\?(?:.*&)?src=", "", u)   # miniatura de la misma imagen (natación): no es un calendario nuevo
             if re.search(r"calendario|egutegia", u.rsplit("/", 1)[-1], re.I) and not re.search(r"-\d+x\d+\.\w+$", u): L[u] = ""
         for u in L:   # tamaño y fecha: así se nota si cambian el archivo sin cambiarle el nombre
             try:

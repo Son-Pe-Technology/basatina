@@ -195,7 +195,7 @@ const esTi=x=>/^tiempo-/.test((x&&x.id)||'');
 function tiempoHoy(){const x=((D||{}).items||[]).find(y=>window.tiVale&&tiVale(y));return x?(window.iaEU?window.iaEU(x):x):null;}
 function tiempoHTML(x){if(!x)return '';const i=x.titulo.indexOf(': '),k=i>0&&i<45?x.titulo.slice(0,i):'El tiempo hoy',t=i>0&&i<45?x.titulo.slice(i+2):x.titulo;
   return `<article class="inTi" data-ti="${X(x.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8A5.5 5.5 0 0 1 18 8.5 3.3 3.3 0 0 1 17.5 15z"/><path d="M8 18l-1 2.5M12.5 18l-1 2.5M17 18l-1 2.5"/></g></svg>
-    <div class="tiK crK">${logoK(x)}<span>${X(k)}</span></div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
+    <div class="tiK crK">${logoK(x)}<span>${X(k)}</span></div><div class="tiT">${X(t.charAt(0).toUpperCase()+t.slice(1))}</div><div class="tiX">${X(window.iaSin?iaSin(x.texto):x.texto)}</div><div class="tiM"><span>Tu comarca, en la noticia completa</span> ›</div></article>`;}
 const esCro=x=>/^(agua|borrasca)-/.test((x&&x.clave)||'');
 function cronica(){const x=((D||{}).items||[]).find(y=>y&&y.titulo&&esCro(y)&&fresca(y.pub));return x?(window.iaEU?window.iaEU(x):x):null;}
 function cronicaHTML(x){if(!x)return '';const C=(Array.isArray(x.cifras)?x.cifras:[]).slice(0,4);
@@ -241,7 +241,7 @@ function grande(x,n){const c=col(x.cat),f=foto(x);
   return `<article class="inL" data-id="${X(x.id)}" style="--c1:${c[0]};--c2:${c[1]}">
     <div class="inF${f?'':' sin'}"><i${f?` style="background-image:url('${X(f)}')"`:''}></i>
      <div class="inTx"><span class="inChip"><span>${X(x.cat||'Navarra')}</span></span><div class="inT">${logo(x)}${X(x.titulo)}</div><div class="inM">${meta(x)}</div></div></div>
-    <div class="inX"><span>${x.med?'<span>Titular de</span> '+X(x.fuente||'un medio')+' ›':X(x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${n>1?'<div class="inBar"><i></i></div>':''}</article>`;}
+    <div class="inX"><span>${x.med?'<span>Titular de</span> '+X(x.fuente||'un medio')+' ›':X(window.iaSin?iaSin(x.texto):x.texto)}</span></div>${(()=>{const k=f&&window.tfCred?tfCred(f):null;return k?`<div class="inCr">${X(k.txt)}</div>`:'';})()}${n>1?'<div class="inBar"><i></i></div>':''}</article>`;}
 function pinta(){const el=sitio();if(!el)return;const L=lista(),TI=tiempoHoy(),CR=cronica(),ES=especial();
   if(!L.length&&!TI&&!CR&&!ES){el.style.display='none';return;}el.style.display='';
   const abreTi=()=>{const b=el.querySelector('.inTi');if(b)b.onclick=()=>abre(b.dataset.ti);const c=el.querySelector('.inCro');if(c)c.onclick=()=>abre(c.dataset.cr);const s=el.querySelector('.inEsp');if(s)s.onclick=()=>abre(s.dataset.es);};
