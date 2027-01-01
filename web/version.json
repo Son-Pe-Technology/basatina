@@ -1,5 +1,5 @@
 {
- "version": 1377,
+ "version": 1379,
  "apk": 47,
  "files": {
   "abiertos.js": "d0add63f20409d3069bcaa21b91b927c5a448196",
@@ -67,6 +67,7 @@
   "enp-textos.js": "9393e0a1489ab4e0a8d9d26e5bf143527b990b1d",
   "escapadas-plus.js": "2188d3bfbb67d371b5e0a338ddc8124a68fb66a6",
   "especies.js": "ce98f314623d5a8df032442a77e9e15e1f2364ba",
+  "estado-datos.js": "9b2f1518605b5d2aa8d4f45a4cd7291f692abf3c",
   "estilo-cristal.js": "771e2f2e4997e38937190fef487a951a02e4f346",
   "eu.js": "9ac3e0bc8b1477303c495d399520253f62d3da41",
   "eventos-gente.js": "467e802620273dd681536cfa2e32ac5f5f848d88",
@@ -331,7 +332,7 @@
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "429eb39e8cc0af610675c4caa947733e1bca739f",
+  "index.html": "cb6c876915309fdb3a2f182bad34833900da867c",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
@@ -387,7 +388,7 @@
   "novedades.js": "01fbb4f63f0e5f744b00df0d8800e7373bb3de44",
   "ocio-ui.js": "022292041f93e55e0d09bd24c327633dc01cfba3",
   "ocio.js": "0dc51f23dcf4ddd2916bac1bdc23e9f5bfe1f385",
-  "oficial.js": "318bb3c021d3dd8e9f67da043b170c401d00aec4",
+  "oficial.js": "f9eb57b28b7057843c7ddcc521cbbfd2d86aacb8",
   "om-casa.js": "10c407f256b2903cc18b25209787e5dda06d5429",
   "ordenar-pantallas.js": "710df35971523dba6a67f4b274b31a9417fa1372",
   "padel-ui.js": "01d5e4f8fe38311537d1ca87866800a44211b38d",

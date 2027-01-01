@@ -6,8 +6,12 @@ on:
   schedule:
     - cron: '52 8 * * *'
   workflow_dispatch:
+    inputs:
+      tarea:
+        description: '«estado»: solo poner al día la lista que ve la gente en la app, sin mandar correo'
+        default: ''
 permissions:
-  contents: read
+  contents: write
   actions: read
 jobs:
   mirar:
@@ -18,4 +22,16 @@ jobs:
       - name: Mirar las fechas de los datos
         env:
           GH_TOKEN: ${{ github.token }}
+          SOLO_ESTADO: ${{ github.event.inputs.tarea == 'estado' && '1' || '' }}
         run: python3 tools/frescura.py
+      - name: Publicar la lista en la rama «estado» (aunque haya algo viejo)
+        if: always()
+        run: |
+          [ -f pub/estado.json ] || exit 0
+          cd pub
+          git init -q -b estado
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Estado de los datos"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" estado
