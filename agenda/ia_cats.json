@@ -1,72 +1,4 @@
 {
-"panavidad2026conciertosenlasiglesias20261212": {
-"cat": "concierto",
-"pq": 0
-},
-"paconciertosuakaiylacomparsanavarraarena20261230": {
-"cat": "concierto",
-"pq": 0
-},
-"pafestivalsantaspascuas2026conciertojumela20261230": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadtallercreativoelarchivodelosrecue20261230": {
-"cat": "taller",
-"pq": 2
-},
-"panavidadteatroelesconditedelaabuela20261230": {
-"cat": "teatro",
-"pq": 2
-},
-"panavidadconciertoensemblevivalma20261230": {
-"cat": "concierto",
-"pq": 0
-},
-"panavidadconciertoasociacionmagnuschorusas20261230": {
-"cat": "coro",
-"pq": 0
-},
-"panavidadenlacalleactuaciondelaacademiadeg20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociaciona20261230": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelacoraloberen20261230": {
-"cat": "coro",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaasociacionc20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondelaescueladejo20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondefanfarronak20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosdonib20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiteroserren20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadenlacalleactuaciondegaiterosherma20261230": {
-"cat": "concierto",
-"pq": 1
-},
-"panavidadcinenavidenoenlacasadelajuventuds20261230": {
-"cat": "cine",
-"pq": 0
-},
 "pacomplejodeportivomunicipalaranzadiysanjo20260101": {
 "cat": "otros",
 "pq": 0
@@ -178,14 +110,6 @@
 "panavidadenlacalleactuaciondelaasociacionb20270102": {
 "cat": "otros",
 "pq": 1
-},
-"patallercollagebibliotecadesanpedro20261230": {
-"cat": "taller",
-"pq": 0
-},
-"panavidad2026tallerinfantilvaritasmagicasd20261230": {
-"cat": "taller",
-"pq": 2
 },
 "panavidad2026ciclodemagiaeilusionismoinvie20270103": {
 "cat": "teatro",
