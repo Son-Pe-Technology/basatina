@@ -1,0 +1,11 @@
+# precio de la luz, hecho también en el HP: lo llama reserva-luz.timer
+[Unit]
+Description=BasatiNA: precio de la luz (HP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/bin/bash /home/basatina/radar/propios.sh luz
+TimeoutStartSec=900

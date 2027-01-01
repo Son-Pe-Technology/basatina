@@ -1,0 +1,11 @@
+# Un cuarto de hora después de las pasadas de GitHub
+[Unit]
+Description=BasatiNA: estaciones y mar de nubes (HP)
+
+[Timer]
+OnCalendar=*-*-* 04,07,10,16,20:40
+AccuracySec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

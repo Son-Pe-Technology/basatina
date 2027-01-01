@@ -1,6 +1,48 @@
 {
-"t": "2027-01-01T08:50Z",
+"t": "2027-01-01T09:50Z",
 "items": [
+{
+"t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2027/01/01/viviendas-quedan-luz-arguedas-incendio-cableado-electrico-847809-22.html",
+"f": "Diario de Navarra",
+"d": "2027-01-01T09:43Z",
+"c": "Sucesos"
+},
+{
+"t": "Los mejores memes del vestido de Cristina Pedroche en las Campanadas 2026",
+"u": "https://www.diariodenavarra.es/noticias/magazine/2027/01/01/mejores-memes-vestido-cristina-pedroche-campanadas-2026-847808-105.html",
+"f": "Diario de Navarra",
+"d": "2027-01-01T09:25Z",
+"c": "Navarra"
+},
+{
+"t": "Álvaro Alduan y Maitane Melero ganan una multitudinaria San Silvestre de Pamplona",
+"u": "https://cadenaser.com/navarra/2027/01/01/alvaro-alduan-y-maitane-melero-ganan-una-multitudinaria-san-silvestre-de-pamplona-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2027-01-01T09:24Z",
+"c": "Navarra"
+},
+{
+"t": "Hombre de 47 años sufre politraumatismos al volcar fuera de la vía en Lodosa",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/un-hombre-de-47-anos-resulta-herido-con-politraumatismos-tras-salirse-de-la-via-y-volcar-en-lodosa/",
+"f": "Pamplona Actual",
+"d": "2027-01-01T09:23Z",
+"c": "Navarra"
+},
+{
+"t": "Navarra arranca 2027 con la incorporación efectiva de la competencia en Investigación, Desarrollo e Innovación",
+"u": "https://www.europapress.es/navarra/noticia-navarra-arranca-2027-incorporacion-efectiva-competencia-investigacion-desarrollo-innovacion-20270101101049.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:10Z",
+"c": "Navarra"
+},
+{
+"t": "Incendio en Arguedas corta electricidad a numerosas viviendas sin causar heridos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-incendio-en-el-cableado-electrico-deja-sin-luz-a-varias-viviendas-en-arguedas-sin-heridos/",
+"f": "Pamplona Actual",
+"d": "2027-01-01T08:52Z",
+"c": "Sucesos"
+},
 {
 "t": "Fotos de los disfraces de Nochevieja 2026 en Pamplona: ¡bienvenido, 2027!",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2027/01/01/fotos-disfraces-nochevieja-2026-pamplona-bienvenido-2027.html",
@@ -205,13 +247,6 @@
 "c": "Navarra"
 },
 {
-"t": "Jesús Vitas Aguirre, del bar Viticas en Tudela: \"Buscamos ofrecer productos de calidad que no se ven en cualquier sitio\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/31/jesus-vitas-aguirre-bar-viticas-tudela-buscamos-ofrecer-productos-calidad-no-ven-sitio-847768-22.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T14:30Z",
-"c": "Navarra"
-},
-{
 "t": "La milla de Buztintxuri celebra los quince años",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/31/milla-buztintxuri-celebra-quince-anos-847765-51.html",
 "f": "Diario de Navarra",
@@ -366,6 +401,13 @@
 "c": "El tiempo"
 },
 {
+"t": "Policía Foral despliega un dispositivo especial de prevención y vigilancia con motivo de la Nochevieja",
+"u": "https://cadenaser.com/navarra/2026/12/31/policia-foral-despliega-un-dispositivo-especial-de-prevencion-y-vigilancia-con-motivo-de-la-nochevieja-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-31T10:52Z",
+"c": "Sucesos"
+},
+{
 "t": "Pamplona impulsa actividades gratuitas para mayores en trece barrios",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/las-redes-de-mayores-de-pamplona-ofrecen-mas-de-un-centenar-de-actividades-gratuitas-en-trece-barrios/",
 "f": "Pamplona Actual",
@@ -398,13 +440,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-advierte-en-nochevieja-sobre-la-sumision-quimica-no-perder-de-vista-la-bebida/",
 "f": "Pamplona Actual",
 "d": "2026-12-31T10:23Z",
-"c": "Sucesos"
-},
-{
-"t": "Policía Foral despliega un dispositivo especial de prevención y vigilancia con motivo de la Nochevieja",
-"u": "https://www.europapress.es/navarra/noticia-policia-foral-despliega-dispositivo-especial-prevencion-vigilancia-motivo-nochevieja-20261231111610.html",
-"f": "Europa Press",
-"d": "2026-12-31T10:16Z",
 "c": "Sucesos"
 },
 {
@@ -457,20 +492,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Gvtarra Magna Xota pierde en Manzanares por un gol en los últimos segundos del partido",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-deportes/magna-xota-se-queda-sin-premio-tras-una-gran-remontada-en-manzanares-4-3/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:33Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra distribuye 5 millones a 1.811 explotaciones por la sequía histórica de 2023",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-medio-ambiente/el-gobierno-de-navarra-abona-5-millones-de-euros-en-ayudas-al-sector-ganadero-para-paliar-el-impacto-de-la-sequia-este/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:30Z",
-"c": "Economía"
-},
-{
 "t": "Puro Relajo lleva su música y alegría al Hospital Universitario de Navarra en plenas Navidades",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/puro-relajo-lleva-musica-alegrias-hospital-universitario-navarra-plenas-navidades-847721-15.html",
 "f": "Diario de Navarra",
@@ -483,13 +504,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-31T08:32Z",
 "c": "El tiempo"
-},
-{
-"t": "La celebración de la San Silvestre de Pamplona provocará cortes y restricciones en el tráfico",
-"u": "https://www.europapress.es/navarra/noticia-celebracion-san-silvestre-pamplona-provocara-cortes-restricciones-trafico-20261231091101.html",
-"f": "Europa Press",
-"d": "2026-12-31T08:11Z",
-"c": "Navarra"
 },
 {
 "t": "'El Partidazo de COPE' elige el momento más especial de 2026: el gol de Ferran Torres que dio a España su segunda estrella",
@@ -543,13 +557,6 @@
 {
 "t": "La última plaza tomada por los coches en Estella busca su espacio",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2026/12/31/ultima-plaza-tomada-coches-estella-busca-espacio-847673-19.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T04:00Z",
-"c": "Navarra"
-},
-{
-"t": "Cuatro alimentos para envejecer más despacio: recomendaciones del nutricionista pamplonés Javier Fernández al hilo del último estudio sobre dietas saludables",
-"u": "https://www.diariodenavarra.es/noticias/vivir/vida-sana/2026/12/31/cuatro-alimentos-envejecer-despacio-recomendaciones-nutricionista-pamplones-javier-fernandez-hilo-ultimo-estudio-sobre-dietas-saludables-847631-115.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T04:00Z",
 "c": "Navarra"
@@ -707,20 +714,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-30T09:51Z",
 "c": "Navarra"
-},
-{
-"t": "Los fármacos para perder peso cambian la cesta de la compra",
-"u": "https://navarracapital.es/los-farmacos-para-perder-peso-cambian-la-cesta-de-la-compra/",
-"f": "Navarra Capital",
-"d": "2026-12-30T09:45Z",
-"c": "Navarra"
-},
-{
-"t": "Detenidos cuatro varones en Pamplona por un presunto delito de homicidio en grado de tentativa en Navidad",
-"u": "https://cadenaser.com/navarra/2026/12/30/detenidos-cuatro-varones-en-pamplona-por-un-presunto-delito-de-homicidio-en-grado-de-tentativa-en-navidad-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-30T09:22Z",
-"c": "Sucesos"
 }
 ]
 }

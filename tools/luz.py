@@ -8,8 +8,12 @@ Se guardan ayer, hoy y (si ya está) mañana. Si Red Eléctrica falla, se conser
 import datetime, json, os, time, urllib.request
 from zoneinfo import ZoneInfo
 PUB = os.environ.get('LUZ_PUB', 'pub')
-VIEJO = 'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/luz/luz.json'
+VIEJO = os.environ.get('LUZ_VIEJO') or 'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/luz/luz.json'
 UA = {'User-Agent': 'BasatiNA/1.0 (https://basatina.es; participa@basatina.es)', 'Accept': 'application/json'}
+
+
+# en el HP, LUZ_VIEJO es su propio archivo (file://…), así no depende de GitHub (raspberry/reserva)
+def viejos(): return baja(VIEJO if VIEJO.startswith('file:') else VIEJO + '?t=%d' % time.time())['dias']
 
 
 def baja(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read().decode('utf-8'))
@@ -30,7 +34,7 @@ def espera(hoy):
     ya = datetime.datetime.now(ZoneInfo('Europe/Madrid')); q = (ya.replace(hour=20, minute=16, second=0) - ya).total_seconds()
     if not os.environ.get('LUZ_ESPERA') or not 0 < q < 5 * 3600: return
     try:
-        if (hoy + datetime.timedelta(days=1)).isoformat() in baja(VIEJO + '?t=%d' % time.time())['dias']: return
+        if (hoy + datetime.timedelta(days=1)).isoformat() in viejos(): return
     except Exception: pass
     print('Espero %d min a que salga el precio de mañana' % (q // 60), flush=True); time.sleep(q)
 
@@ -38,7 +42,7 @@ def espera(hoy):
 def main(n=0):
     if not n: espera(datetime.datetime.now(ZoneInfo('Europe/Madrid')).date())
     hoy = datetime.datetime.now(ZoneInfo('Europe/Madrid')).date()
-    try: viejo = baja(VIEJO + '?t=%d' % time.time())['dias']
+    try: viejo = viejos()
     except Exception as e: viejo = {}; print('Sin archivo anterior:', type(e).__name__)
     out = {}
     for k in (-1, 0, 1):
