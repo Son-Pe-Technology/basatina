@@ -1,6 +1,27 @@
 {
-"t": "2027-01-01T08:50Z",
+"t": "2027-01-01T09:20Z",
 "items": [
+{
+"t": "Navarra arranca 2027 con la incorporación efectiva de la competencia en Investigación, Desarrollo e Innovación",
+"u": "https://www.europapress.es/navarra/noticia-navarra-arranca-2027-incorporacion-efectiva-competencia-investigacion-desarrollo-innovacion-20270101101049.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:10Z",
+"c": "Navarra"
+},
+{
+"t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
+"u": "https://www.europapress.es/navarra/noticia-varias-viviendas-quedan-luz-arguedas-incendio-cableado-electrico-20270101100046.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:00Z",
+"c": "Sucesos"
+},
+{
+"t": "Incendio en Arguedas corta electricidad a numerosas viviendas sin causar heridos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-incendio-en-el-cableado-electrico-deja-sin-luz-a-varias-viviendas-en-arguedas-sin-heridos/",
+"f": "Pamplona Actual",
+"d": "2027-01-01T08:52Z",
+"c": "Sucesos"
+},
 {
 "t": "Fotos de los disfraces de Nochevieja 2026 en Pamplona: ¡bienvenido, 2027!",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/2027/01/01/fotos-disfraces-nochevieja-2026-pamplona-bienvenido-2027.html",
@@ -366,6 +387,13 @@
 "c": "El tiempo"
 },
 {
+"t": "Policía Foral despliega un dispositivo especial de prevención y vigilancia con motivo de la Nochevieja",
+"u": "https://cadenaser.com/navarra/2026/12/31/policia-foral-despliega-un-dispositivo-especial-de-prevencion-y-vigilancia-con-motivo-de-la-nochevieja-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2026-12-31T10:52Z",
+"c": "Sucesos"
+},
+{
 "t": "Pamplona impulsa actividades gratuitas para mayores en trece barrios",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/las-redes-de-mayores-de-pamplona-ofrecen-mas-de-un-centenar-de-actividades-gratuitas-en-trece-barrios/",
 "f": "Pamplona Actual",
@@ -398,13 +426,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/la-policia-foral-advierte-en-nochevieja-sobre-la-sumision-quimica-no-perder-de-vista-la-bebida/",
 "f": "Pamplona Actual",
 "d": "2026-12-31T10:23Z",
-"c": "Sucesos"
-},
-{
-"t": "Policía Foral despliega un dispositivo especial de prevención y vigilancia con motivo de la Nochevieja",
-"u": "https://www.europapress.es/navarra/noticia-policia-foral-despliega-dispositivo-especial-prevencion-vigilancia-motivo-nochevieja-20261231111610.html",
-"f": "Europa Press",
-"d": "2026-12-31T10:16Z",
 "c": "Sucesos"
 },
 {
@@ -464,13 +485,6 @@
 "c": "Navarra"
 },
 {
-"t": "Navarra distribuye 5 millones a 1.811 explotaciones por la sequía histórica de 2023",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-medio-ambiente/el-gobierno-de-navarra-abona-5-millones-de-euros-en-ayudas-al-sector-ganadero-para-paliar-el-impacto-de-la-sequia-este/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:30Z",
-"c": "Economía"
-},
-{
 "t": "Puro Relajo lleva su música y alegría al Hospital Universitario de Navarra en plenas Navidades",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/puro-relajo-lleva-musica-alegrias-hospital-universitario-navarra-plenas-navidades-847721-15.html",
 "f": "Diario de Navarra",
@@ -483,13 +497,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-31T08:32Z",
 "c": "El tiempo"
-},
-{
-"t": "La celebración de la San Silvestre de Pamplona provocará cortes y restricciones en el tráfico",
-"u": "https://www.europapress.es/navarra/noticia-celebracion-san-silvestre-pamplona-provocara-cortes-restricciones-trafico-20261231091101.html",
-"f": "Europa Press",
-"d": "2026-12-31T08:11Z",
-"c": "Navarra"
 },
 {
 "t": "'El Partidazo de COPE' elige el momento más especial de 2026: el gol de Ferran Torres que dio a España su segunda estrella",
