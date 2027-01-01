@@ -1,6 +1,13 @@
 {
-"t": "2027-01-01T19:50Z",
+"t": "2027-01-01T20:20Z",
 "items": [
+{
+"t": "Vehículo impacta contra árbol en Pamplona y deja dos jóvenes heridos en Nochevieja",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/dos-jovenes-heridos-en-la-nochevieja-al-chocar-un-vehiculo-contra-un-arbol-en-la-plaza-de-los-fueros-de-pamplona/",
+"f": "Pamplona Actual",
+"d": "2027-01-01T20:17Z",
+"c": "Sucesos"
+},
 {
 "t": "Estarriaga y Beunza dominan en la San Silvestre más veterana de Navarra, la de Alsasua",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2027/01/01/estarriaga-beunza-dominan-san-silvestre-veterana-navarra-alsasua-847847-51.html",
@@ -14,6 +21,13 @@
 "f": "Pamplona Actual",
 "d": "2027-01-01T19:38Z",
 "c": "Economía"
+},
+{
+"t": "Jagoba Arrasate: “Mañana tenemos un montón de alicientes, es la primera oportunidad y la tenemos que aprovechar”",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-osasuna/jagoba-arrasate-manana-tenemos-un-monton-de-alicientes-es-la-primera-oportunidad-y-la-tenemos-que-aprovechar/",
+"f": "Pamplona Actual",
+"d": "2027-01-01T19:28Z",
+"c": "Navarra"
 },
 {
 "t": "Susto grande para Peio Etxeberria en el Astelena, y Elordi-Zabaleta se meten en el grupo cabecero",
@@ -58,11 +72,11 @@
 "c": "Navarra"
 },
 {
-"t": "30 años de las últimas palabras de Miguel Induráin como ciclista profesional: \"Ya le he dedicado el tiempo suficiente\"",
+"t": "Miguel Induráin, tres décadas de un adiós y una vida pública en retirada",
 "u": "https://www.diariodenavarra.es/noticias/deportes/ciclismo/2027/01/01/30-anos-ultimas-palabras-miguel-indurain-ciclista-profesional-le-he-dedicado-suficiente-847826-42.html",
 "f": "Diario de Navarra",
 "d": "2027-01-01T16:10Z",
-"c": "Deportes"
+"c": "Navarra"
 },
 {
 "t": "Navarra arranca 2027 con la incorporación efectiva de la competencia en Investigación, Desarrollo e Innovación",
@@ -401,13 +415,6 @@
 "c": "Navarra"
 },
 {
-"t": "Fallece Carlos Echeverría, excorredor profesional navarro del histórico equipo KAS",
-"u": "https://www.diariodenavarra.es/noticias/deportes/ciclismo/2026/12/31/fallece-carlos-echeverria-exciclista-estelles-historico-equipo-kas-847753-42.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T12:29Z",
-"c": "Sucesos"
-},
-{
 "t": "La Policía de Tudela afirma seguridad tras agresión a tres vecinos",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-policia-local-de-tudela-condena-la-agresion-a-tres-vecinos-y-recalca-que-la-ciudad-es-segura/",
 "f": "Pamplona Actual",
@@ -427,6 +434,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-31T12:20Z",
 "c": "Sucesos"
+},
+{
+"t": "Fotos de la San Silvestre de Olaz 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-olaz-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T12:15Z",
+"c": "Navarra"
 },
 {
 "t": "Pamplona lanza la licitación para gestionar el Centro EMATIC de formación digital femenina",
@@ -532,20 +546,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-31T10:13Z",
 "c": "Economía"
-},
-{
-"t": "La Guardia Civil arresta en Zuera a un hombre por acosar y amenazar a 33 menores",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/detenido-un-hombre-por-el-acoso-continuado-de-33-menores-y-amenazas-de-muerte-a-sus-progenitores-en-zuera-zaragoza/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:54Z",
-"c": "Sucesos"
-},
-{
-"t": "La Audiencia de Zaragoza absuelve a hombre por reflexiones de su ruptura en redes sociales",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/la-audiencia-de-zaragoza-absuelve-a-un-hombre-acusado-de-vejacion-leve-tras-publicar-en-sus-redes-sociales-reflexiones/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T09:51Z",
-"c": "Navarra"
 },
 {
 "t": "El robo de un altavoz en un bar de Pamplona en julio acaba con dos detenidos en Navidad",
