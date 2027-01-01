@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "id": "5936202c2010",
+   "pub": "2027-01-01T09:53Z",
+   "titulo": "Baztan recibe 43 litros por metro cuadrado mientras los embalses suben moderadamente",
+   "texto": "Entre el miércoles 30 de diciembre y el jueves 31, Navarra ha registrado lluvia muy desigual según la zona. Baztan y Bidasoa fueron las comarcas más húmedas, con Lesaka encabezando las mediciones con 43 litros por metro cuadrado. En el resto llovió mucho menos: 12 litros en Irabia, 2 en Pamplona y nada apreciable en la Zona Media y la Ribera\n\nViento. El jueves 31 de diciembre se registraron rachas máximas de 111 km/h en Gorramendi, 80 km/h en Aralar y 66 km/h en Ujué. Temperaturas. La máxima se midió en Santesteban con 13,5 °C el miércoles 30, y la mínima en Erremendia con −3,5 °C el mismo día.\n\nPantanos. Desde el miércoles 30 de diciembre a las 07:00, los embalses de Navarra han ganado 4,7 hm³ en total, un aumento del 1,1%. Itoiz subió 2,8 hm³ (1,5%) y está al 44,1% de su capacidad. Yesa creció 1,8 hm³ (1,0%) y se encuentra al 41,3%. Alloz aumentó 0,4 hm³ (1,5%) con un llenado del 45,2%. Urdalur ganó 0,7% y mantiene el 77,2%. Mairaga bajó levemente un 0,2% y queda al 76,6%. Eugui descendió un 0,4% hasta el 82,2%. Irabia perdió 0,2 hm³ (1,8%) y está al 79,4%.\n\nRíos. Desde el miércoles 30 a las 07:00, el Aragón en Caparroso subió 0,2 metros, con su caudal aumentando un 110% (de 8,6 a 18,1 m³/s). Alcanzó un máximo de 0,6 metros el miércoles 30 a las 09:00 y ya está bajando. El Arga en Burlada se mantuvo estable sin cambios de nivel ni caudal.\n\nDatos: Meteo Navarra (Gobierno de Navarra), SAIH Ebro (Confederación Hidrográfica del Ebro), Gobierno de Navarra (ríos del norte).",
+   "pueblo": "Navarra",
+   "cat": "Medio ambiente",
+   "fuentes": [
+    {
+     "f": "Meteo Navarra (Gobierno de Navarra)",
+     "u": "https://meteo.navarra.es"
+    },
+    {
+     "f": "SAIH Ebro (Confederación Hidrográfica del Ebro)",
+     "u": "https://www.saihebro.com"
+    },
+    {
+     "f": "Gobierno de Navarra (ríos del norte)",
+     "u": "https://basatina.es"
+    }
+   ],
+   "rev": {
+    "t": "2027-01-01T09:53Z",
+    "q": "Sonia"
+   },
+   "clave": "agua-2027-01-01",
+   "cifras": [
+    [
+     "43 litros",
+     "por metro cuadrado, en Lesaka"
+    ],
+    [
+     "+4,7 hm³",
+     "de agua en los pantanos"
+    ],
+    [
+     "111 km/h",
+     "la racha más fuerte, en Gorramendi"
+    ],
+    [
+     "−3,5 °C",
+     "la mínima, en Erremendia"
+    ]
+   ]
+  },
+  {
    "id": "tiempo-2027-01-01",
    "pub": "2027-01-01T04:40Z",
    "titulo": "El tiempo hoy en Navarra: lluvia en el norte, nubes y viento en el resto",
@@ -2592,25 +2637,6 @@
      "u": "https://www.pamplona.es/actualidad/noticias/el-ayuntamiento-de-pamplona-amplia-el-horario-de-cierre-de-bares-cafeterias"
     }
    ]
-  },
-  {
-   "id": "b52a973a4379",
-   "pub": "2026-12-22T17:05Z",
-   "titulo": "Nagore Giménez gana Enfoca Pamplona con 'Invierno urbano'",
-   "texto": "El concurso de fotografía Enfoca Pamplona ha fallado esta mañana en Civivox Condestable. Nagore Giménez se ha llevado el primer premio de 900 euros con 'Invierno urbano', una imagen en blanco y negro que muestra un árbol en disposición triangular sobre un fondo de tres bandas grises, seleccionada entre 367 fotografías presentadas por 142 autores y autoras.\n\nEl jurado ha valorado cómo la obra transforma lo que podría parecer un tema sencillo en una imagen de gran impacto visual. La geometría que forma el árbol contrasta con las tonalidades del fondo, logrando una composición equilibrada que el jurado ha considerado ganadora.\n\nAntonio Lana Salinas ha obtenido el segundo premio de 600 euros con 'Geltokia', una fotografía nocturna de la estación de tren realizada también en blanco y negro. Naiara Conde Ruiz ha recibido 500 euros por 'Arcoíris en el jardín', que captura el fenómeno óptico generado por los aspersores de riego bajo la luz solar. Mikel Legaristi Arrizabalaga ha conseguido un accésit con 'Campaneros', tomada durante el bandeo de campanas de la Catedral.\n\nTres obras más han sido elegidas como finalistas: 'Un relax en el Camino' de Carlos Jesús Sagüés Moriones, 'Lezkairuko frontoiak/Frontones de Lezkairu' de Pedro Gonzaga Vélez y 'El bosque urbano' de Daniel Andión Espinal. Las imágenes premiadas y finalistas se exhibirán en una exposición abierta al público hasta el 17 de enero en Civivox Condestable, durante su horario habitual de apertura. La concejala de Cultura, Fiestas y Deporte, Maider Beloki Unzu, ha presidido la entrega de premios.",
-   "pueblo": "Pamplona",
-   "cat": "Cultura",
-   "fuentes": [
-    {
-     "f": "Pamplona Actual",
-     "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/invierno-urbano-de-nagore-gimenez-pascual-gana-el-concurso-de-fotografia-enfoca-pamplona/"
-    },
-    {
-     "f": "Ayuntamiento de Pamplona",
-     "u": "https://www.pamplona.es/actualidad/noticias/nagore-gimenez-pascual-gana-el-concurso-de-fotografia-enfoca-pamplona-con"
-    }
-   ],
-   "auto": true
   }
  ],
  "t": "2026-12-31T19:05Z"
