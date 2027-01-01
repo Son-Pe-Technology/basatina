@@ -75,5 +75,5 @@ recetas  productos-t-picos-y-recetas
 
 ================================================================================
 RESUMEN
-alojamientos 2850 · restaurantes 551 · museos 10 · arte 95 · festivos {'2026': 655, '2025': 655} · recetas 43
+alojamientos 2850 · restaurantes 551 · museos 10 · arte 95 · festivos {'2026': 655} · recetas 43
 Sin situar (0): 
