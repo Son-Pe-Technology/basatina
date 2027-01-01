@@ -1,5 +1,5 @@
 {
- "version": 1376,
+ "version": 1377,
  "apk": 47,
  "files": {
   "abiertos.js": "d0add63f20409d3069bcaa21b91b927c5a448196",
@@ -331,7 +331,7 @@
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
   "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "655cf946ccee559bbdf2b6b95e96ec4f94e7d146",
+  "index.html": "429eb39e8cc0af610675c4caa947733e1bca739f",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
@@ -460,7 +460,7 @@
   "tiempo-ahora.js": "74b4b6c6f539c477febb8052592d86574701a450",
   "tiempo-casa.js": "441a1f7b44db4eb6979b9dc589f5c7265da3573f",
   "tiempo-cuadros.js": "485bdaa03eae89621b4568663a72d4360879ee4b",
-  "tiempo-detalle.js": "c8742acc457e8b2006a6cd76fd676398fbe64600",
+  "tiempo-detalle.js": "b5f25e5a7ec624732863cc088388ab5cb439493f",
   "tiempo-mapa.js": "dc8b790594a1308b086aae1cfe75302b814c5034",
   "tiempo-plus.js": "c2a1b9be54ee656acbcbb4b6fa2d56b3929b0ca4",
   "tiendas.js": "6991128944c881ed83c2cd6a1cfdc59ea93ff221",

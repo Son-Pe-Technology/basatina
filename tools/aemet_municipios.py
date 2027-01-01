@@ -15,9 +15,14 @@ las mismas ~550 consultas, tenga la app los usuarios que tenga.
 - AEMET contesta en dos pasos (primero una dirección y luego los datos). Si dice que nos hemos pasado del límite
   por minuto (429), se espera un minuto y se repite.
 - Si AEMET no da un municipio, se deja el archivo anterior de ese municipio (no se borra nada).
+- 1 ene. 2027: AEMET OpenData estuvo caído desde el 31 dic. (404 en todos los municipios) y el robot acababa «bien» con la
+  previsión de ayer. Ahora se lee primero el XML público de aemet.es (/xml/municipios/localidad_31201.xml, sin clave y con una
+  sola consulta por municipio) y OpenData queda de reserva. Si una vía falla 6 veces seguidas, no se insiste más en ella.
+  Si no se renueva ningún municipio, el robot acaba en rojo.
 - Datos de AEMET: uso libre citando la fuente («© AEMET»).
 """
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 
 KEY = os.environ.get('AEMET_KEY', '').strip()
 API = 'https://opendata.aemet.es/opendata/api/'
@@ -120,39 +125,82 @@ def compacta(dato):
             'fuente': '© AEMET', 'web': 'https://www.aemet.es/es/eltiempo/prediccion/municipios'}
 
 
+XML = 'https://www.aemet.es/xml/municipios/localidad_%s.xml'
+
+
+def del_xml(raw):
+    """El XML público de aemet.es, con la misma forma que da compacta()."""
+    R = ET.fromstring(raw); dias = []
+    t = lambda e, q: ((e.findtext(q) if e is not None else None) or '').strip()
+    L = lambda d, q: [[x.get('periodo', '00-24'), num(x.text)] for x in d.findall(q) if (x.text or '').strip()]
+    for d in R.findall('prediccion/dia'):
+        te, hu = d.find('temperatura'), d.find('humedad_relativa')
+        dias.append({
+            'f': (d.get('fecha') or '')[:10], 'tx': num(t(te, 'maxima')), 'tn': num(t(te, 'minima')),
+            'cielo': [[x.get('periodo', '00-24'), x.get('descripcion')] for x in d.findall('estado_cielo') if x.get('descripcion')],
+            'pp': L(d, 'prob_precipitacion'), 'cota': L(d, 'cota_nieve_prov'),
+            'viento': [[x.get('periodo', '00-24'), t(x, 'direccion'), num(t(x, 'velocidad'))] for x in d.findall('viento') if t(x, 'direccion')],
+            'racha': L(d, 'racha_max'), 'hr': [num(t(hu, 'minima')), num(t(hu, 'maxima'))], 'uv': num(t(d, 'uv_max'))})
+    return {'n': t(R, 'nombre'), 'elab': t(R, 'elaborado'), 'dias': dias,
+            'fuente': '© AEMET', 'web': 'https://www.aemet.es/es/eltiempo/prediccion/municipios'}
+
+
+def por_xml(cod):
+    for i in range(2):
+        try:
+            c = del_xml(urllib.request.urlopen(urllib.request.Request(XML % cod, headers={'User-Agent': UA['User-Agent']}), timeout=30).read())
+            if c['elab'] and any(d['tx'] is not None for d in c['dias']): return c
+            return None
+        except Exception as e:
+            if i: print('  ', cod, 'aemet.es:', e)
+            time.sleep(3)
+
+
+def por_api(cod):
+    if not KEY: return None
+    j = aemet('prediccion/especifica/municipio/diaria/' + cod)
+    c = compacta(j) if j else None
+    return c if c and c['dias'] else None
+
+
 def main():
-    if not KEY:
-        print('Sin clave de AEMET: falta el secreto AEMET_KEY en GitHub'); return 0
+    if not KEY: print('Sin clave de AEMET (secreto AEMET_KEY): solo el XML público')
     M = municipios()
     os.makedirs(os.path.join(PUB, 'm'), exist_ok=True)
     bien, t0 = 0, time.time()
     # primero los que no tienen archivo y luego los más viejos
     def edad(k):
-        f = os.path.join(PUB, 'm', '31%03d.json' % k)
-        return os.path.getmtime(f) if os.path.exists(f) else 0
+        # por la hora a la que AEMET la hizo: la fecha del archivo no vale, porque aquí se acaban de copiar todos
+        try: return json.load(open(os.path.join(PUB, 'm', '31%03d.json' % k), encoding='utf-8')).get('elab') or ''
+        except Exception: return ''
     orden = sorted(M, key=edad)
     print(f'{len(M)} municipios; ya había {sum(1 for k in M if edad(k))} archivos de antes')
-    for n, k in enumerate(orden):
+    vias = [['aemet.es', por_xml, 0, 0, 1.0], ['OpenData', por_api, 0, 0, PAUSA]]   # nombre, función, fallos seguidos, buenos, pausa
+    for k in orden:
         if time.time() - t0 > TOPE:
             print(f'Tope de tiempo: se publican los {bien} renovados; el resto, la próxima vez'); break
-        cod = '31%03d' % k
-        j = aemet('prediccion/especifica/municipio/diaria/' + cod)
-        if j:
-            try:
-                c = compacta(j)
-                if c['dias']:
-                    json.dump(c, open(os.path.join(PUB, 'm', cod + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-                    bien += 1
-            except Exception as e:
-                print('  ', cod, M[k], 'no se pudo leer:', e)
-        else:
-            print('  ', cod, M[k], 'sin datos (se queda el de antes)')
-        time.sleep(PAUSA)
+        cod, c = '31%03d' % k, None
+        for v in vias:
+            if v[2] >= 6: continue
+            try: c = v[1](cod)
+            except Exception as e: print('  ', cod, v[0], 'no se pudo leer:', e)
+            time.sleep(v[4])
+            if c: v[2] = 0; v[3] += 1; break
+            v[2] += 1
+            if v[2] == 6: print('   ', v[0], 'ha fallado 6 veces seguidas: no se insiste')
+        if all(v[2] >= 6 for v in vias): print('No contesta ninguna de las dos vías: se para'); break
+        if not c: print('  ', cod, M[k], 'sin datos (se queda el de antes)'); continue
+        if c['elab'] and c['elab'] < edad(k): continue          # nunca cambiar una previsión por otra más vieja
+        json.dump(c, open(os.path.join(PUB, 'm', cod + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        bien += 1
+    print({v[0]: v[3] for v in vias}, '· la más vieja:', min(map(edad, M)))
     json.dump({'gen': int(time.time()), 'municipios': bien, 'total': len(M)}, open(os.path.join(PUB, 'estado.json'), 'w'))
     print(f'Listo: {bien} de {len(M)} municipios renovados en {int(time.time() - t0)} s (AEMET frenó {FRENOS[0]} veces)')
     if bien:
         open('cambio', 'w').write('ok')
-    return 0
+    else:
+        print('::error::AEMET: no se ha renovado ningún municipio')
+    return 0 if bien else 1
 
 
 if __name__ == '__main__':
