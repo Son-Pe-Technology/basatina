@@ -132,7 +132,7 @@ tiempoFetch=async function(){const t=TOWNS[TOWN]||TOWNS[0],now=$('tNow');if(!TW)
     `&past_days=1&forecast_days=7${TZ}`;
   // a la vez, el modelo AROME de Météo‑France (1,5 km y, si no llega, 2,5 km) para las próximas horas
   const ua=`${OM}?latitude=${t[1]}&longitude=${t[2]}&hourly=${AR_V.join(',')}&models=${AR_M.join(',')}&forecast_hours=48${TZ}`;
-  const [j,ja]=await Promise.all([getJSON(u),getJSON(ua,0)]);if(!j||!j.current){now.innerHTML='<div class="note">❌ No se pudo cargar el tiempo ahora. Prueba en un rato.</div>';return;}
+  const [j,ja]=await Promise.all([getJSON(u),getJSON(ua,0)]);if(!j||!j.current){if(!TW||TW.town!==t[0])now.innerHTML='<div class="note"><b>❌ Ahora no podemos darte el tiempo hora a hora.</b> Más abajo tienes la previsión oficial de AEMET, si está disponible. Prueba en un rato.</div>';try{aemetCard();}catch(e){}return;}   // 1 ene. 2027: si fallan Open‑Meteo y Noruega, al menos AEMET
   const ar=arome(j,ja);
   TW={j,town:t[0],la:t[1],ar};tiempoRender();
   try{if(TOWNS[TOWN]===t&&isBna())pvToma(j,t);}catch(e){}   // la tarjeta del Inicio y la cabecera, con el mismo dato
@@ -154,14 +154,14 @@ function ahora(el){const {j,town}=TW,c=j.current,h=j.hourly,la=TW.la!=null?TW.la
   <div class="tdV" style="margin-top:8px"><div class="tdFl">${flecha(g,40)}</div>
    <div class="tdTxt">${k>=0?`<div><span>Viene del</span> <b>${DN[k]}</b> <span class="note">(${D8[k]} · ${Math.round(g)}°)</span></div>`:''}
    ${nv?`<div class="note"><b>${nv}</b></div>`:''}
-   <div><b>${Math.round(v)} km/h</b> <span class="note">de media</span> · <b>${Math.round(r)} km/h</b> <span class="note">en rachas</span></div></div></div>
+   <div><b>${Math.round(v)} km/h</b> <span class="note">de media</span> ${r==null?'<span class="note">· sin dato de rachas</span>':`· <b>${Math.round(r)} km/h</b> <span class="note">en rachas</span>`}</div></div></div>
   <div class="note" style="margin-top:8px"><span>Fuerza</span> <b>${bf}</b> <span>de 12</span> · ${BFN[bf]}</div>
   <div class="tdBf">${[...Array(12).keys()].map(n=>`<i style="${n<bf?`background:${bf>=8?'#c62828':bf>=6?'#ef6c00':V}`:''}"></i>`).join('')}</div>
   <div class="tdG">
    <div><span>Presión</span><b>${c.pressure_msl!=null?Math.round(c.pressure_msl)+' hPa':'—'}</b></div>
    <div><span>Nubes</span><b>${c.cloud_cover!=null?c.cloud_cover+' %':'—'}</b></div>
    <div><span>Visibilidad</span><b>${vis}</b></div>
-   <div><span>Lluvia en la última hora</span><b>${fmtN(c.precipitation||0,1)} mm</b></div>
+   <div><span>Lluvia en la última hora</span><b>${c.precipitation==null?'—':fmtN(c.precipitation,1)+' mm'}</b></div>
    ${cota!=null&&cota<2500?`<div><span>Cota de nieve aprox.</span><b>${cota} m</b></div>`:''}
   </div>`;}
 
@@ -174,7 +174,7 @@ function horas(el){const {j}=TW,h=j.hourly,n=new Date(),key=ymd(n)+'T'+String(n.
     const k=g==null?-1:dirI(g),rc=r>=70?'r2':r>=50?'r1':'';
     filas+=`<tr class="${mm>=.1?'ll':''} ${TW.ar&&TW.ar[t]?'ar':''}"><td><b>${String(H).padStart(2,'0')}h</b></td><td style="font-size:18px">${wxIcon(h.weather_code[i],H)}</td><td><b>${Math.round(h.temperature_2m[i])}°</b></td>
       <td class="mm">${mm>=.1?fmtN(mm,1):'—'}${sn>=.1?` <span class="note">(${fmtN(sn,1)} cm)</span>`:''}</td><td>${pp!=null?pp+' %':'—'}</td>
-      <td><span class="tdW">${flecha(g,15)}${k>=0?D8[k]:''} ${Math.round(v)}</span></td><td class="${rc}">${Math.round(r)}</td><td>${h.relative_humidity_2m&&h.relative_humidity_2m[i]!=null?h.relative_humidity_2m[i]+' %':'—'}</td></tr>`;}
+      <td><span class="tdW">${flecha(g,15)}${k>=0?D8[k]:''} ${Math.round(v)}</span></td><td class="${rc}">${r==null?'—':Math.round(r)}</td><td>${h.relative_humidity_2m&&h.relative_humidity_2m[i]!=null?h.relative_humidity_2m[i]+' %':'—'}</td></tr>`;}
   el.innerHTML=`<b>Hora a hora (próximas 48 horas)</b>
   <div class="note">Lluvia en mm (litros por m²) en cada hora y, si nieva, en cm. Viento y rachas en km/h; la flecha marca hacia dónde sopla. Rachas de 50 o más en naranja y de 70 o más en rojo.</div>${Object.keys(TW.ar||{}).length?`<div class="note" style="margin-top:4px"><span style="display:inline-block;width:4px;height:12px;background:#3d7031;vertical-align:middle;margin-right:5px"></span><span>Las horas con raya verde vienen del modelo AROME de Météo‑France (1,5 km), el más fino para el viento y la lluvia en el monte.</span></div>`:''}
   <div class="tdTab"><table><thead><tr><th>Hora</th><th>Cielo</th><th>Temp.</th><th>Lluvia</th><th>Prob.</th><th>Viento</th><th>Rachas</th><th>Humedad</th></tr></thead><tbody>${filas}</tbody></table></div>`;}
@@ -184,7 +184,7 @@ function dias(){const d=TW.j.daily,hoy=ymd(new Date()),rows=document.querySelect
   d.time.forEach((x,i)=>{if(x<hoy)return;const row=rows[n++];if(!row||row.querySelector('.tdDw'))return;const s=row.querySelector('.s')||row;
     const g=d.wind_direction_10m_dominant[i],k=g==null?-1:dirI(g),ph=d.precipitation_hours?d.precipitation_hours[i]:0;
     const sp=document.createElement('span');sp.className='tdDw';
-    sp.innerHTML=`${ph>0?` · ${Math.round(ph)} <span>h de lluvia</span>`:''}${d.wind_speed_10m_max[i]==null?'':`<br><span class="tdW">${flecha(g,13)} <span>viento</span> ${k>=0?D8[k]+' ':''}${Math.round(d.wind_speed_10m_max[i])} km/h · <span>rachas</span> ${Math.round(d.wind_gusts_10m_max[i])}</span>`}`;
+    sp.innerHTML=`${ph>0?` · ${Math.round(ph)} <span>h de lluvia</span>`:''}${d.wind_speed_10m_max[i]==null?'':`<br><span class="tdW">${flecha(g,13)} <span>viento</span> ${k>=0?D8[k]+' ':''}${Math.round(d.wind_speed_10m_max[i])} km/h${d.wind_gusts_10m_max[i]==null?'':` · <span>rachas</span> ${Math.round(d.wind_gusts_10m_max[i])}`}</span>`}`;
     s.appendChild(sp);});}
 
 
