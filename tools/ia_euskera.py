@@ -33,6 +33,8 @@ moduan (ez hitzez hitzeko itzulpenik). Arauak:
 - Erakundeen izenak: AEMET, Euskalmet, Ebroko Konfederazio Hidrografikoa, Nafarroako Gobernua.
 - Tonu lasaia eta hurbila. Ez erabili emojirik.
 - Titularra 90 karaktere baino gutxiagokoa. Paragrafoak lerro huts batez bereizita, jatorrizkoan bezala.
+- Jatorrizkoan hitz bat edo esaldi bat **izartxo bikoitzen** artean badago (letra lodia), markatu berdin itzulpenean dagokion zatia.
+  Ez erabili izartxorik bestela.
 JSON hau bakarrik itzuli: {"titulo":"…","texto":"…"}"""
 
 

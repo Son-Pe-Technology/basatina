@@ -251,6 +251,37 @@ def fallos(R, datos):
     return raros(t + "\n" + x, datos) + ["«%s»" % f for f in descolocadas(x, datos)]
 
 
+def tabla(datos):
+    """Los datos de la noticia, para contrastarla al revisar (1 ene. 2027, Sonia). Solo lo enseña la app a los administradores:
+    [[título, [[nombre, texto], …]], …]. Sale del mismo JSON que se le pasa a la IA, sin pasar por ella."""
+    c = lambda v: ("%g" % v).replace(".", ",").replace("-", "−")
+    def fila(z):
+        L = []
+        if "minima" in z and "maxima" in z: L.append("de %s a %s °C" % (c(z["minima"]), c(z["maxima"])))
+        elif "maxima" in z: L.append("máxima %s °C" % c(z["maxima"]))
+        elif "minima" in z: L.append("mínima %s °C" % c(z["minima"]))
+        L.append(z["cielo"])
+        ll = "%s litros" % c(z["litros_previstos"])
+        if z.get("lluvia_maximo_en_un_pueblo") is not None: ll += " (hasta %s en algún punto)" % c(z["lluvia_maximo_en_un_pueblo"])
+        if z.get("lluvia_cuando"): ll += ", " + z["lluvia_cuando"]
+        L += [ll, "probabilidad de lluvia %s %%" % c(z["probabilidad_lluvia_pct"])]
+        if z.get("nieve_cm") is not None: L.append("nieve %s cm" % c(z["nieve_cm"]))
+        L.append("rachas de %s km/h" % c(z["rachas_maximas_kmh"]) if z.get("rachas_maximas_kmh") is not None else "rachas de menos de 50 km/h")
+        return " · ".join(L)
+    T, av = [], datos["avisos_aemet"]
+    if isinstance(av, list):
+        T.append(["Avisos de AEMET", [["%s, %s" % (a["aviso"].capitalize(), a["color"]), "%s · de %s a %s" % (a["zona"], a["desde"], a["hasta"])] for a in av]
+                  or [["Ninguno", "no hay avisos para Navarra"]]])
+    else:
+        T.append(["Avisos de AEMET", [["Sin datos", str(av)]]])
+    for k, n in (("tarde", "Tarde (14:00 a 21:00)"), ("noche", "Noche (21:00 a 8:00)")):
+        if any(k in z for z in datos["comarcas"]): T.append([n, [[z["comarca"], fila(z[k])] for z in datos["comarcas"] if k in z]])
+    if len(T) == 1: T.append(["Por comarcas, " + datos["periodo"], [[z["comarca"], fila(z)] for z in datos["comarcas"]]])
+    f, h = datos["mas_frio"], datos["mas_calido"]
+    T.append(["Lo más frío y lo más cálido", [[f["pueblo"], "mínima %s °C" % c(f["minima"])], [h["pueblo"], "máxima %s °C" % c(h["maxima"])]]])
+    return T
+
+
 def main():
     manana = "--manana" in sys.argv
     ya = datetime.datetime.now(MAD)
@@ -321,7 +352,7 @@ def main():
             B = {"items": []}
         B["items"] = [y for y in B.get("items", []) if y.get("id") != idn]
         B["items"].insert(0, {"id": idn, "clave": idn + ("-tarde" if tarde else ""), "creada": ahora, "estado": "duda", "titulo": t, "texto": x,
-                                             "pueblo": "Navarra", "cat": "El tiempo", "fuentes": [dict(f, t="Previsión") for f in fu],
+                                             "pueblo": "Navarra", "cat": "El tiempo", "fuentes": [dict(f, t="Previsión") for f in fu], "tabla": tabla(datos),
                                              "leidas": [], "datos": [], "copias": [], "auto_v": 2,
                                              "auto_motivo": "el tiempo de hoy: alguna cifra no cuadra",
                                              "dudas": ["❌ Cifras que NO cuadran con los datos o están en otra comarca: " + ", ".join(malos)]})
@@ -332,7 +363,7 @@ def main():
     # se publica y sustituye a la anterior (la de ayer, o la de la mañana)
     P["items"] = [y for y in P["items"] if not str(y.get("id", "")).startswith("tiempo-")]
     P["items"].insert(0, {"id": idn, "pub": ahora, "titulo": t, "texto": x, "pueblo": "Navarra", "cat": "El tiempo",
-                          "fuentes": fu, "auto": True, **({"clave": idn + "-tarde"} if tarde else {})})
+                          "fuentes": fu, "tabla": tabla(datos), "auto": True, **({"clave": idn + "-tarde"} if tarde else {})})
     P["items"] = P["items"][:120]
     json.dump(P, open(PUB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("✅ Publicado:", t)

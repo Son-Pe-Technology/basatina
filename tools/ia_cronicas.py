@@ -228,6 +228,48 @@ def resumen_datos(d):
     return [{"dato": x, "coinciden": True} for x in L[:12]]
 
 
+def tabla(d):
+    """Todos los datos del balance del agua, para contrastarlo al revisar (1 ene. 2027, Sonia): [[título, [[nombre, texto], …]], …]."""
+    if d.get("tipo") != "agua":
+        return None
+    n = lambda x: ("%g" % x).replace(".", ",").replace("-", "−")
+    s = lambda x: ("+" if x > 0 else "") + n(x)
+    T, M, R = [], d.get("medidas_estaciones") or {}, d.get("lluvia_por_comarcas_radar") or {}
+    if M.get("lluvia_por_comarcas"):
+        T.append(["Lluvia medida, del %s al %s" % (M["desde"], M["hasta"]),
+                  [[z["comarca"], " · ".join("%s %s litros" % (e["estacion"], n(e["litros_m2"])) for e in z["estaciones"])] for z in M["lluvia_por_comarcas"]]])
+    if R.get("comarcas"):
+        T.append(["Lluvia estimada por el radar, del %s al %s" % (R["desde"], R["hasta"]),
+                  [[z["comarca"], "%s litros de media · donde más, %s: %s" % (n(z["litros_m2_media"]), z["donde_mas"], n(z["litros_m2_donde_mas"]))] for z in R["comarcas"]]])
+    if M.get("rachas_maximas"):
+        T.append(["Viento", [[r["estacion"], "%s km/h · %s" % (n(r["km_h"]), r["dia"])] for r in M["rachas_maximas"]]])
+    t = [[e["estacion"], "%s %s °C · %s" % (q, n(e["grados"]), e["dia"])] for q, e in (("máxima", M.get("temperatura_maxima")), ("mínima", M.get("temperatura_minima"))) if e]
+    if t: T.append(["Temperaturas", t])
+    if d.get("nieve"):
+        T.append(["Nieve", [[d["nieve"]["sitio"], "%s cm a %s m · medida el %s" % (n(d["nieve"]["centimetros"]), n(d["nieve"]["altitud_m"]), d["nieve"]["medida_el"])]]])
+    desde = " desde " + d["embalses_y_rios_medidos_desde"] if d.get("embalses_y_rios_medidos_desde") else ""
+    def emb(e):
+        x = "de %s a %s hm³ (%s hm³" % (n(e["antes_hm3"]), n(e["ahora_hm3"]), s(e["cambio_hm3"]))
+        x += ", %s %%)" % s(e["cambio_pct"]) if e.get("cambio_pct") is not None else ")"
+        return x + (" · lleno al %s %%" % n(e["llenado_ahora_pct"]) if e.get("llenado_ahora_pct") is not None else "")
+    E = [[e["embalse"], emb(e)] for e in d.get("embalses") or []]
+    if d.get("total_embalses"): E.append(["Total", emb(d["total_embalses"])])
+    if E: T.append(["Pantanos" + desde, E])
+    def rio(e):
+        L = []
+        if e.get("subida_m") is not None:
+            L.append("nivel de %s a %s m (%s m), ahora %s m" % (n(e["nivel_antes_m"]), n(e["nivel_maximo_m"]), s(e["subida_m"]), n(e["nivel_ahora_m"])))
+        if e.get("caudal_maximo_m3s") is not None:
+            L.append("caudal de %s a %s m³/s" % (n(e["caudal_antes_m3s"]), n(e["caudal_maximo_m3s"])) + (" (%s %%)" % s(e["caudal_subida_pct"]) if e.get("caudal_subida_pct") is not None else ""))
+        if e.get("cuando_maximo"): L.append("máximo " + e["cuando_maximo"])
+        if e.get("tendencia"): L.append(e["tendencia"])
+        if e.get("aviso_maximo"): L.append("aviso " + str(e["aviso_maximo"]))
+        return " · ".join(L)
+    F = [[e["sitio"], rio(e)] for r in d.get("rios") or [] for e in r["estaciones"]]
+    if F: T.append(["Ríos" + desde, F])
+    return T
+
+
 def main():
     try:
         J = baja(URL)
@@ -263,7 +305,7 @@ def main():
         B["items"].insert(0, {"id": hashlib.sha1(d["clave"].encode()).hexdigest()[:12], "clave": d["clave"],
                               "creada": ahora.strftime("%Y-%m-%dT%H:%MZ"), "estado": "duda",
                               "titulo": t[:120], "texto": x[:4500], "pueblo": "Navarra", "cat": d.get("cat", "El tiempo"),
-                              "fuentes": fu, "leidas": [], "cifras": cifras(d), "datos": resumen_datos(d), "dudas": du, "copias": [],
+                              "fuentes": fu, "leidas": [], "cifras": cifras(d), "datos": resumen_datos(d), "tabla": tabla(d), "dudas": du, "copias": [],
                               "auto_v": 2, "auto_motivo": "crónica con datos propios: siempre revisada a mano" if A_MANO else ""})
         nuevas += 1
         print("  + crónica", d["clave"], "·", t, "· cifras raras:", malos or "ninguna")

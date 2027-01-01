@@ -82,6 +82,9 @@ const sec=svSec('antes',`<div class="card aaCab"><b style="font-size:18px">Ayer 
    <div class="aaAviso" id="aaAviso" style="display:none"></div></div>
   <div class="note aaNota" id="aaNota"></div>
   <div class="note aaPie">Fotos aéreas: © Gobierno de Navarra · IDENA (CC BY 4.0); de repuesto, © Instituto Geográfico Nacional · PNOA histórico (CC BY 4.0). Las más antiguas son «pseudo‑ortofotos»: pueden estar un poco desplazadas.</div>`);
+/* 1 ene. 2027 (Sonia: «de repente se sale a Inicio»): al arrastrar la raya deprisa hacia la derecha, la app lo tomaba por el
+   gesto de «deslizar = atrás» (index.html) y se iba a la pantalla anterior. En esta pantalla no hay gestos de deslizar. */
+sec.setAttribute('data-noswipe','');
 try{Object.assign(TITLES,{antes:'Ayer y hoy'});}catch(e){}
 const st=document.createElement('style');st.textContent=`
 #t-antes .aaCtl .town{margin:0}

@@ -156,10 +156,11 @@ def main():
                'horarios': ('jornada de fútbol sin horarios', 'jornadas de fútbol sin horarios')}
         partes = ['%d %s' % (len(v), NOM[k][len(v) != 1]) for k, v in nuevos.items() if v]
         if nuevos.get('calendarios'):
-            partes[-1] += ' (%s)' % ', '.join(sorted(set(i.split(':')[1] for i in nuevos['calendarios'])))
-        total = len(ahora)
+            partes[[k for k, v in nuevos.items() if v].index('calendarios')] += ' (%s)' % ', '.join(sorted(set(i.split(':')[1] for i in nuevos['calendarios'])))
+        # 1 ene. 2027 (Sonia): el total, solo de lo que se ve en el panel («horarios» es un recordatorio, allí no sale)
+        total = len([i for k, v in G.items() if v and k != 'horarios' for i in v])
         titulo = '⭐ BasatiNA: tienes cosas por revisar'
-        texto = 'Nuevo: ' + ', '.join(partes) + '.' + (' En total hay %d pendientes.' % total if total > n else '') + ' Toca para abrir el panel.'
+        texto = 'Nuevo: ' + ', '.join(partes) + '.' + (' En total hay %d pendientes.' % total if total > sum(len(v) for k, v in nuevos.items() if k != 'horarios') else '') + ' Toca para abrir el panel.'
         if not enviar('admin', titulo, texto, 'superadm'):
             return   # no se marca como avisado: se reintenta en la próxima pasada
         print('Aviso enviado: %d nuevo(s).' % n)
