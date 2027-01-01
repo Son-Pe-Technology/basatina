@@ -1,8 +1,15 @@
 {
-"t": "2027-01-01T10:20Z",
+"t": "2027-01-01T10:50Z",
 "items": [
 {
-"t": "Ibai, el primer navarro de 2027 en la red pública hospitalaria",
+"t": "Heridos dos jóvenes en Pamplona al salirse de la vía el vehículo en el que viajaban y chocar contra un árbol",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/01/heridos-dos-jovenes-pamplona-salirse-vehiculo-viajaban-chocar-arbol-847812-16.html",
+"f": "Diario de Navarra",
+"d": "2027-01-01T10:37Z",
+"c": "Sucesos"
+},
+{
+"t": "Irai, el primer navarro de 2027 en la red pública hospitalaria",
 "u": "https://cadenaser.com/navarra/2027/01/01/ibai-el-primer-navarro-de-2027-en-la-red-publica-hospitalaria-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2027-01-01T10:07Z",
@@ -34,13 +41,6 @@
 "u": "https://www.europapress.es/navarra/noticia-herido-hombre-47-anos-accidente-trafico-lodosa-20270101103016.html",
 "f": "Europa Press",
 "d": "2027-01-01T09:30Z",
-"c": "Sucesos"
-},
-{
-"t": "Heridos dos jóvenes en Pamplona al salirse de la vía el vehículo en el que viajaban y chocar contra un árbol",
-"u": "https://www.europapress.es/navarra/noticia-heridos-dos-jovenes-pamplona-salirse-via-vehiculo-viajaban-chocar-contra-arbol-20270101102635.html",
-"f": "Europa Press",
-"d": "2027-01-01T09:26Z",
 "c": "Sucesos"
 },
 {
@@ -664,13 +664,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/30/aierdi-comparecemos-desconociendo-cuales-son-las-supuestas-irregularidades-que-se-nos-achacan-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-30T12:27Z",
-"c": "Navarra"
-},
-{
-"t": "Nuevos trajes y recorrido en la visita de los Reyes Magos a Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/30/cabalgata-reyes-magos-pamplona-modificara-ano-recorrido-finalizara-plaza-castillo-847648-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-30T12:13Z",
 "c": "Navarra"
 },
 {
