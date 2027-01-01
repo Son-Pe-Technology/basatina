@@ -1123,7 +1123,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
-<script src="fuentes-num.js?v=cb724b00"></script>
+<script src="fuentes-num.js?v=e4c8697b"></script>
 <script src="idiomas.js?v=9f5fa8b1"></script>
 <script src="eu.js?v=9ac3e0bc"></script>
 <script src="plegables.js?v=b6359312"></script>
@@ -1878,7 +1878,7 @@ function tiempoRender(){if(!TW)return;const {j,town}=TW,c=j.current,h=j.hourly,d
   // 7 días
   let rows='';d.time.forEach((x,i)=>{if(x<today)return;const dt=new Date(x+'T12:00');const name=x===today?'Hoy':DOW[dt.getDay()]+' '+dt.getDate();
     const sn=(d.snowfall_sum&&d.snowfall_sum[i])||0;let cota='';if(d.precipitation_sum[i]>0.5&&h.freezing_level_height){const fl=h.time.map((tt,k)=>tt.slice(0,10)===x&&(h.precipitation[k]||0)>0.1?h.freezing_level_height[k]:null).filter(v=>v!=null);if(fl.length){const c=Math.max(0,Math.round((Math.min(...fl)-300)/100)*100);if(c<1800)cota=` · ❄️ cota de nieve ≈ ${c} m`;}}
-    rows+=`<div class="dayr"><b>${name}</b><span style="font-size:24px">${wxIcon(d.weather_code[i],12)}</span><span class="s note">${wDesc(d.weather_code[i])}${` · ☔ ${d.precipitation_probability_max[i]??'?'} %`}${d.precipitation_sum[i]>0.1?` · 💧 ${fmtN(d.precipitation_sum[i],1)} mm`:''}${sn>0?` · ❄️ ${fmtN(sn,1)} cm`:''}${cota}</span><b>${Math.round(d.temperature_2m_max[i])}° <span class="note">${Math.round(d.temperature_2m_min[i])}°</span></b></div>`;});
+    rows+=`<div class="dayr"><b>${name}</b><span style="font-size:24px">${wxIcon(d.weather_code[i],12)}</span><span class="s note">${wDesc(d.weather_code[i])}${d.precipitation_probability_max[i]==null?'':` · ☔ ${d.precipitation_probability_max[i]} %`}${d.precipitation_sum[i]>0.1?` · 💧 ${fmtN(d.precipitation_sum[i],1)} mm`:''}${sn>0?` · ❄️ ${fmtN(sn,1)} cm`:''}${cota}</span><b>${Math.round(d.temperature_2m_max[i])}° <span class="note">${Math.round(d.temperature_2m_min[i])}°</span></b></div>`;});
   document.getElementById('tDays').innerHTML=rows;
   // gráfica 24 h
   const cv=document.getElementById('tH');if(cv.clientWidth<10)return;const x=fitCanvas(cv),W=cv.clientWidth,Hh=LH(cv);cv.style.background='#fff';x.fillStyle='#ffffff';x.fillRect(0,0,W,Hh);
@@ -1998,8 +1998,8 @@ function mtDraw(){const cv=document.getElementById('mtc');if(cv.clientWidth<10)r
   TOWNS.forEach((t,i)=>{let [px,py]=P(t[1],t[2]);if(/^Los Bastanes/.test(t[0])){x.strokeStyle='#ce93d8';x.lineWidth=1;x.beginPath();x.moveTo(px,py);x.lineTo(px-14,py+24);x.stroke();px-=14;py+=24;}const m=MT&&MT[i];let ico='',txt='…',col='rgba(11,17,24,.9)';
     if(m){if(MTL==='tiempo'){if(MTD===0){ico=wxIcon(m.current.weather_code,hh,1);txt=Math.round(m.current.temperature_2m)+'°';}
         else{ico=wxIcon(m.daily.weather_code[MTD],12,1);txt=Math.round(m.daily.temperature_2m_max[MTD])+'°/'+Math.round(m.daily.temperature_2m_min[MTD])+'°';}}
-      else if(MTL==='viento'){const now=MTD===0,v=Math.round(now?m.current.wind_speed_10m:m.daily.wind_speed_10m_max[MTD]),g=Math.round(now?m.current.wind_gusts_10m:m.daily.wind_gusts_10m_max[MTD]);
-        ico=' ';txt=v+' ('+g+')';col=windCol(v);m._dir=now?m.current.wind_direction_10m:m.daily.wind_direction_10m_dominant[MTD];}
+      else if(MTL==='viento'){const now=MTD===0,v=Math.round(now?m.current.wind_speed_10m:m.daily.wind_speed_10m_max[MTD]),g=now?m.current.wind_gusts_10m:m.daily.wind_gusts_10m_max[MTD];
+        ico=' ';txt=v+(g==null?'':' ('+Math.round(g)+')');col=windCol(v);m._dir=now?m.current.wind_direction_10m:m.daily.wind_direction_10m_dominant[MTD];}
       else{const r=m.daily.precipitation_sum[MTD]||0;ico=r>=0.1?'💧':'';txt=fmtN(r,r>=10?0:1);col=rainCol(r);}}
     // el dibujo del tiempo va un poco por debajo del pueblo, para no tapar su nombre en el mapa de fondo
     box(px,py+18,ico,txt,col,['town',i]);
@@ -5243,7 +5243,7 @@ function pvsDrawer(){const h=document.querySelector('#drawer .dhead');if(!h||h.q
   h.insertAdjacentHTML('afterbegin',`<svg class="pvDM" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true"><path d="${pvRidge(7,80,26,10)}" fill="rgba(255,255,255,.16)"/><path d="${pvRidge(31,104,12,2)}" fill="rgba(255,255,255,.22)"/><path d="${pvRidge(97,128,6,0,true)}" fill="#eef4ef"/></svg>`);}
 pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();pvsShow(BNTAB);}catch(e){}};
 </script>
-<script src="om-casa.js?v=10c407f2"></script>
+<script src="om-casa.js?v=39b8352e"></script>
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
 <script src="servicios-ui.js?v=eb0b2e70"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
@@ -5297,7 +5297,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="horas-mapa.js?v=a94cbfd5"></script>
 <script src="mejoras-sonia.js?v=2c7a1864"></script>
 <script src="filtros-chips.js?v=e9124b12"></script>
-<script src="tiempo-ahora.js?v=74b4b6c6"></script>
+<script src="tiempo-ahora.js?v=67e9f23a"></script>
 <script src="accesos-libres.js?v=e8294e54"></script>
 <script src="inicio-fotos.js?v=0632624a"></script>
 <script src="inicio-foto.js?v=722c85b3"></script>
@@ -5343,7 +5343,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="mapas-off.js?v=f2ed3830"></script>
 <script src="mis-rutas.js?v=f4f2a57e"></script>
 <script src="vista3d.js?v=6218ec5d"></script>
-<script src="tiempo-detalle.js?v=b5f25e5a"></script>
+<script src="tiempo-detalle.js?v=141b50d9"></script>
 <script src="tiempo-mapa.js?v=dc8b7905"></script>
 <script src="relieve-inicio.js?v=b3fadec7"></script>
 <script src="portada-mapa.js?v=ea03e753"></script>

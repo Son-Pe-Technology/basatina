@@ -38,7 +38,7 @@ def horas(j):
     """La respuesta de MET, hora a hora: {hora UTC desde 1970: {campo: valor}}"""
     H = {}; S = [(int(datetime.datetime.fromisoformat(x["time"].replace("Z", "+00:00")).timestamp()) // 3600, x["data"]) for x in j["properties"]["timeseries"]]
     K = (("t", "air_temperature", 1), ("ap", "apparent_air_temperature", 1), ("h", "relative_humidity", 1), ("pr", "air_pressure_at_sea_level", 1), ("n", "cloud_area_fraction", 1), ("w", "wind_speed", 3.6))
-    val = lambda d: {k: round(d["instant"]["details"][c] * m, 1) for k, c, m in K if d["instant"]["details"].get(c) is not None}
+    val = lambda d: {k: round(d["instant"]["details"][c] * m, 0 if k in "hn" else 1) for k, c, m in K if d["instant"]["details"].get(c) is not None}
     for i, (h, d) in enumerate(S):
         a = val(d); sig = S[i + 1] if i + 1 < len(S) else None; n = min(sig[0] - h, 6) if sig else 1
         b = val(sig[1]) if sig else {}
@@ -47,7 +47,7 @@ def horas(j):
             if q: break
         s = (q or {}).get("summary", {}).get("symbol_code"); mm = (q or {}).get("details", {}).get("precipitation_amount"); largo = 6 if q and p == "next_6_hours" else 1
         for k in range(n):
-            x = {c: round(v + (b[c] - v) * k / n, 1) if c in b else v for c, v in a.items()}
+            x = {c: round(v + (b[c] - v) * k / n, 0 if c in "hn" else 1) if c in b else v for c, v in a.items()}
             dv = d["instant"]["details"].get("wind_from_direction")
             if dv is not None: x["d"] = round(dv)
             # Open-Meteo da en cada hora la lluvia de la hora ANTERIOR: la de h a h+1 va en h+1
@@ -88,7 +88,7 @@ def uno(i, p):
     if ini in V: N[ini] = {**{c: V[ini][c] for c in ("r", "s") if c in V[ini]}, **N[ini]}   # la lluvia de la hora que acaba ahora
     T.update(N); a, z = min(T), max(T)
     J = {"la": p[0], "lo": p[1], "gen": int(time.time()), "upd": j["properties"]["meta"]["updated_at"], "t0": a,
-         "v": {c: [T.get(h, {}).get(c) for h in range(a, z + 1)] for c in ("t", "ap", "h", "pr", "n", "w", "d", "r", "c", "s")}}
+         "v": {c: [int(v) if c in "hn" and v is not None else v for v in (T.get(h, {}).get(c) for h in range(a, z + 1))] for c in ("t", "ap", "h", "pr", "n", "w", "d", "r", "c", "s")}}
     json.dump(J, open(f, "w"), separators=(",", ":")); return True
 
 

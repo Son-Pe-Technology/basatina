@@ -147,8 +147,8 @@ const _gj=getJSON;getJSON=async function(u){const r=await _gj.apply(this,argumen
 function taExtra(){const el=$('tExtra');if(!el)return;const q=window.TA_AQ,d=TW&&TW.j.daily,today=ymd(new Date()),di=d?d.time.indexOf(today):-1,hm=s=>s?s.slice(11,16):'—',m=moon(new Date());
   let g='';
   // el viento va aquí para que las dos rejillas tengan 4 tarjetas cada una (sin huecos)
-  try{const c=TW.j.current,vi=Math.round(c.wind_speed_10m),ra=Math.round(c.wind_gusts_10m);
-    g+=tarjeta('viento','Viento',vi+' km/h',barra(ra,'#78909c'),`<span>rachas de</span> ${ra} km/h`);}catch(e){}
+  try{const c=TW.j.current,vi=Math.round(c.wind_speed_10m),ra=c.wind_gusts_10m==null?null:Math.round(c.wind_gusts_10m);
+    g+=tarjeta('viento','Viento',vi+' km/h',barra(ra??vi,'#78909c'),ra==null?'<span>sin dato de rachas</span>':`<span>rachas de</span> ${ra} km/h`);}catch(e){}
   if(q&&q.current){const c=q.current,aqi=c.european_aqi,aq=aqi==null?['—','#9e9e9e']:aqi<=20?['Muy buena','#2e7d32']:aqi<=40?['Buena','#7cb342']:aqi<=60?['Moderada','#f9a825']:aqi<=80?['Mala','#ef6c00']:['Muy mala','#c62828'];
     const uv=Math.round((q.daily&&q.daily.uv_index_max&&q.daily.uv_index_max[0])??c.uv_index??0),uvt=uv<=2?'bajo':uv<=5?'moderado':uv<=7?'alto':uv<=10?'muy alto':'extremo';
     const P=[['Gramíneas',c.grass_pollen],['Olivo',c.olive_pollen],['Abedul',c.birch_pollen],['Aliso',c.alder_pollen],['Artemisa',c.mugwort_pollen],['Ambrosía',c.ragweed_pollen]].filter(x=>x[1]!=null);

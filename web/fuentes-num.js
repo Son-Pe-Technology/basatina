@@ -54,7 +54,8 @@ const FU=[null,
  ['Centro Nacional de Desaparecidos','https://cndes-web.ses.mir.es','Alertas oficiales de personas desaparecidas.','Citando la fuente',/desaparecidos/i],
  ['Mancomunidad de la Comarca de Pamplona','https://www.mcp.es','Autobuses de la comarca.',BY,/mancomunidad de la comarca/i],
  ['CARTO','https://carto.com/attributions','Fondo de algunos mapas.','© CARTO',/carto\b/i],
- ['Gran Enciclopedia de Navarra','http://www.enciclopedianavarra.com','Historia de algunos pueblos.','Con derechos de autor: solo se cita',/enciclopedia de navarra/i]];
+ ['Gran Enciclopedia de Navarra','http://www.enciclopedianavarra.com','Historia de algunos pueblos.','Con derechos de autor: solo se cita',/enciclopedia de navarra/i],
+ ['Instituto Meteorológico de Noruega · MET Norway','https://www.met.no/en','El tiempo de reserva, si Open-Meteo no contesta. Adaptado por nosotros.',BY,/noruega|met norway/i]];
 const busca=t=>FU.map((f,i)=>f&&f[4].test(t)?i:0).filter(Boolean);
 const G=[];                                     // lo que se enseña al tocar cada número: {n:[números], t:texto, l:[[nombre,url]]}
 const pon=(N,t,l)=>{const s=JSON.stringify([N,t,l]);let i=G.findIndex(x=>x.s===s);if(i<0)i=G.push({n:N,t,l,s})-1;return N.map(n=>`<button type="button" class="fuN" style="color:#1f5a29!important;background:#e3efe4!important" data-fu="${n}" data-g="${i}" aria-label="${E(T('Fuente'))} ${n}">${n}</button>`).join('');};
