@@ -1,11 +1,46 @@
 {
-"t": "2027-01-01T09:50Z",
+"t": "2027-01-01T10:20Z",
 "items": [
+{
+"t": "Ibai, el primer navarro de 2027 en la red pública hospitalaria",
+"u": "https://cadenaser.com/navarra/2027/01/01/ibai-el-primer-navarro-de-2027-en-la-red-publica-hospitalaria-radio-pamplona/",
+"f": "Cadena SER",
+"d": "2027-01-01T10:07Z",
+"c": "Navarra"
+},
+{
+"t": "Ibai, primer nacimiento de 2027 en la sanidad pública navarra",
+"u": "https://www.europapress.es/navarra/noticia-ibai-primer-nacimiento-2027-sanidad-publica-navarra-20270101105020.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:50Z",
+"c": "Navarra"
+},
+{
+"t": "Herido un hombre de 47 años tras salirse de la vía y volcar su vehículo en Lodosa",
+"u": "https://www.diariodenavarra.es/noticias/navarra/tierra-estella/2027/01/01/herido-hombre-47-anos-salirse-volcar-vehiculo-lodosa-847810-19.html",
+"f": "Diario de Navarra",
+"d": "2027-01-01T09:49Z",
+"c": "Sucesos"
+},
 {
 "t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
 "u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2027/01/01/viviendas-quedan-luz-arguedas-incendio-cableado-electrico-847809-22.html",
 "f": "Diario de Navarra",
 "d": "2027-01-01T09:43Z",
+"c": "Sucesos"
+},
+{
+"t": "Herido un hombre de 47 años en un accidente de tráfico en Lodosa",
+"u": "https://www.europapress.es/navarra/noticia-herido-hombre-47-anos-accidente-trafico-lodosa-20270101103016.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:30Z",
+"c": "Sucesos"
+},
+{
+"t": "Heridos dos jóvenes en Pamplona al salirse de la vía el vehículo en el que viajaban y chocar contra un árbol",
+"u": "https://www.europapress.es/navarra/noticia-heridos-dos-jovenes-pamplona-salirse-via-vehiculo-viajaban-chocar-contra-arbol-20270101102635.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:26Z",
 "c": "Sucesos"
 },
 {
@@ -247,6 +282,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fotos de la San Silvestre de Barañáin 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-baranain-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T14:16Z",
+"c": "Navarra"
+},
+{
 "t": "La milla de Buztintxuri celebra los quince años",
 "u": "https://www.diariodenavarra.es/noticias/deportes/dn-running/2026/12/31/milla-buztintxuri-celebra-quince-anos-847765-51.html",
 "f": "Diario de Navarra",
@@ -314,13 +356,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/policia-foral-refuerza-la-seguridad-en-las-san-silvestres-de-navarra-junto-a-las-policias-locales/",
 "f": "Pamplona Actual",
 "d": "2026-12-31T12:20Z",
-"c": "Sucesos"
-},
-{
-"t": "Policía Foral colabora con las policías locales y municipales para garantizar la seguridad de las San Silvestres",
-"u": "https://www.europapress.es/navarra/noticia-policia-foral-colabora-policias-locales-municipales-garantizar-seguridad-san-silvestres-20261231131816.html",
-"f": "Europa Press",
-"d": "2026-12-31T12:18Z",
 "c": "Sucesos"
 },
 {
@@ -497,13 +532,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-31T09:10Z",
 "c": "Cultura"
-},
-{
-"t": "Navarra despide el año con nevadas en el Pirineo y lluvias persistentes en el extremo norte",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/navarra-despide-ano-nevadas-pirineo-lluvias-persistentes-extremo-norte-847716-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T08:32Z",
-"c": "El tiempo"
 },
 {
 "t": "'El Partidazo de COPE' elige el momento más especial de 2026: el gol de Ferran Torres que dio a España su segunda estrella",
@@ -706,13 +734,6 @@
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/30/cartelera-2027-arranca-angry-birds-ink-escandalo-noticia-perfectos-conocidos-847638-104.html",
 "f": "Diario de Navarra",
 "d": "2026-12-30T11:08Z",
-"c": "Navarra"
-},
-{
-"t": "Un estudio de la Clínica Universidad de Navarra relaciona la inflamación del hígado graso con el daño arterial",
-"u": "https://www.diariodenavarra.es/noticias/vivir/ciencia/2026/12/30/estudio-clinica-universidad-navarra-relaciona-inflamacion-higado-graso-dano-arterial-847625-118.html",
-"f": "Diario de Navarra",
-"d": "2026-12-30T09:51Z",
 "c": "Navarra"
 }
 ]
