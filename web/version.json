@@ -1,5 +1,5 @@
 {
- "version": 1368,
+ "version": 1369,
  "apk": 47,
  "files": {
   "abiertos.js": "d0add63f20409d3069bcaa21b91b927c5a448196",
@@ -322,7 +322,7 @@
   "fuentes-num.js": "cb724b005b9682495a3b4440ebf8d11e20a192fc",
   "furgo.js": "06ef708d7045d49ea3d4c8630b9f8a76a65bbd2d",
   "gps.js": "18b29e6edb52721f84cff0c7ddc447e0ddf9a2fa",
-  "guardias.js": "2f698dabe80ea502c9c98f2851ba3605bef757db",
+  "guardias.js": "bec5b28fa3a3cba968c9bd367471ca1c915840ce",
   "horas-mapa.js": "a94cbfd53247e947e2a8ecd84886b8d55ab07799",
   "ia-noticias.js": "4980177fe204d30ad9533f847cf50039af12b174",
   "icono-180.png": "68ef2e7f6fddad0a76063881ae028c79c5f38bfd",
