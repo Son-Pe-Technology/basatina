@@ -128,10 +128,21 @@
    "d": "2026-12-30",
    "ok": "v1 · noviembre 2026",
    "ts": "2026-12-30T19:28:57.033Z"
+  },
+  {
+   "id": "yqhotjotatgbkib49uci",
+   "url": "https://res.cloudinary.com/ylu8eqgl/image/upload/v1798818284/yqhotjotatgbkib49uci.jpg",
+   "pub": "2027-01-01T15:45:32.956Z",
+   "lugar": "Aoiz",
+   "alias": "Pedrito",
+   "desc": "Calor de leña",
+   "d": "2027-01-01",
+   "ok": "v1 · noviembre 2026",
+   "ts": "2027-01-01T15:44:43.387Z"
   }
  ],
  "descartadas": [
   "g2sxrvsgublbnnqfbmxp"
  ],
- "v": 1798659192568
+ "v": 1798818332957
 }
