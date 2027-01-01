@@ -7660,6 +7660,19 @@
    "desc": "The Immersive Symphony Tour 2028",
    "src": "Navarra Arena",
    "pq": 0
+  },
+  {
+   "id": "evggngdo9FlcSODHL2axKOU",
+   "t": "Exposición de Fotografía",
+   "cat": "expo",
+   "pq": 0,
+   "f": "2027-01-08",
+   "ff": "",
+   "h": "19:00",
+   "lugar": "Casa de Cultura",
+   "pueblo": "Agoitz",
+   "url": "",
+   "desc": ""
   }
  ],
  "act": "2027-01-01 13:56"
