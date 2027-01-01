@@ -1,0 +1,13 @@
+# El precio de mañana sale hacia las 20:15. Si ya lo tiene, las demás pasadas no piden nada a Red Eléctrica.
+[Unit]
+Description=BasatiNA: precio de la luz (HP)
+
+[Timer]
+OnCalendar=*-*-* 20:18,28,48
+OnCalendar=*-*-* 21,22,23:18
+OnCalendar=*-*-* 00,03,07,13:08
+AccuracySec=15s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

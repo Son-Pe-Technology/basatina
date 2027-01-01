@@ -31,7 +31,8 @@ function pinta(){const H=D&&D.dias,man=H&&H[dia(1)],hoy=H&&H[dia(0)];if(!hoy&&!m
    ${L.map(x=>`<div class="lzH${!V&&x[0]<h?' ya':!V&&x[0]===h?' on':''}"><span style="text-align:left">${h2(x[0])} h</span><i style="width:${Math.max(3,x[1]/mx*100)}%;background:${COL[g(x[1])]}"></i><span>${ct(x[1])}</span></div>`).join('')}
    <div class="note" style="margin-top:8px">Para hacerte una idea: una lavadora que gaste 1 kWh cuesta ${ct(mn)} céntimos a las ${hmn} h y ${ct(mx)} a las ${hmx} h, más impuestos. «Barata» y «cara» es comparando las horas del mismo día. «Para la lavadora» son las dos horas seguidas más baratas entre las 8 y las 23 h. ${fuTxt('Red Eléctrica (PVPC, sin impuestos)')}</div>`;
   C.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{V=+b.dataset.v;pinta();});}
-async function ve(){if(D&&Date.now()-at<20*60e3)return pinta();const j=await getJSON(U+'?t='+Math.floor(Date.now()/6e5),0);if(j&&j.dias){D=j;at=Date.now();}pinta();}
+async function ve(){if(D&&Date.now()-at<20*60e3)return pinta();const j=await casaDatos('luz',U,j=>{const n=new Date();return !!(j.dias&&j.dias[dia(0)]&&(n.getHours()*60+n.getMinutes()<20*60+40||j.dias[dia(1)]));});   // si GitHub va tarde, del HP (casa-datos.js)
+  if(j&&j.dias){D=j;at=Date.now();}pinta();}
 const _s=showTab;showTab=function(t){const r=_s.apply(this,arguments);if(t==='energia')ve().catch(()=>{});return r;};
 window.luzPrueba={barato,grupo};
 })();
