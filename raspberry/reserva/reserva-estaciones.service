@@ -1,0 +1,11 @@
+# estaciones y mar de nubes, hecho también en el HP: lo llama reserva-estaciones.timer
+[Unit]
+Description=BasatiNA: estaciones y mar de nubes (HP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/bin/bash /home/basatina/radar/propios.sh estaciones
+TimeoutStartSec=900

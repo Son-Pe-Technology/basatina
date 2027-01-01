@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 PUB = os.environ.get('ESTACIONES_PUB', 'pub')
 WEB = 'https://meteo.navarra.es/estaciones/'
-VIEJO = 'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/estaciones/estaciones.json'
+VIEJO = os.environ.get('ESTACIONES_VIEJO') or 'https://raw.githubusercontent.com/Son-Pe-Technology/basatina/estaciones/estaciones.json'
 UA = {'User-Agent': 'BasatiNA/1.0 (https://basatina.es; participa@basatina.es)'}
 MAD = ZoneInfo('Europe/Madrid')
 
@@ -155,7 +155,7 @@ def mar():
 
 
 def main():
-    try: viejo = json.loads(baja(VIEJO + '?t=%d' % time.time()))
+    try: viejo = json.loads(baja(VIEJO if VIEJO.startswith('file:') else VIEJO + '?t=%d' % time.time()))
     except Exception as e: viejo = {}; print('Sin archivo anterior:', type(e).__name__)
     o, bien = dict(viejo), 0
     try: o.update(medido(viejo)); bien += 1; print('Medido el', o['dia'], '·', len(o['est']), 'estaciones')

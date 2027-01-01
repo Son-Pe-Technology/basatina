@@ -94,7 +94,7 @@ function ropaDet(R,h){return `<div class="card"><b>${R.hoy?'Hoy':'Mañana'}: ${(
 
 /* ---------- 3 y 4 · estaciones y mar de nubes ---------- */
 let ES=null,ESt=0;
-async function estaciones(){if(ES&&Date.now()-ESt<60*60e3)return ES;const j=await getJSON(URL_E+'?t='+Math.floor(Date.now()/18e5),0);if(j&&(j.est||j.mar)){ES=j;ESt=Date.now();}return ES;}
+async function estaciones(){if(ES&&Date.now()-ESt<60*60e3)return ES;const j=await casaDatos('estaciones',URL_E,9*3600);/* si GitHub va tarde, del HP (casa-datos.js) */if(j&&(j.est||j.mar)){ES=j;ESt=Date.now();}return ES;}
 const altPueblo=t=>{const j=TW&&TW.j;return j&&j.elevation!=null?j.elevation:null;};
 // la más cercana, contando la altura: 100 m de desnivel «alejan» 2 km (una cumbre no representa al pueblo de abajo)
 function cercana(t){if(!ES||!ES.est||!ES.dia)return null;const lim=ymd(mas(new Date(),-1));if(ES.dia<lim)return null;
