@@ -103,6 +103,8 @@ const st=document.createElement('style');st.textContent=`
 .iaMes .iaMeT{display:block;font-size:14px;line-height:1.35;color:#1a1f1c;text-decoration:underline;text-decoration-color:#9dbb95;text-underline-offset:2px}
 .iaMes .iaMeS{font-size:12px;font-weight:800;color:#8a5a00;margin:8px 0 4px}.iaMes .iaMeB{width:100%;margin-top:8px}
 .iaMeD summary{cursor:pointer;font-size:14px;font-weight:700;color:#2e6b34;padding:10px 0 2px}
+.iaDat .iaDt{font-size:13px;font-weight:800;color:#8a5a00;margin:14px 0 2px}.iaDat .iaDf{padding:7px 0;border-top:1px solid #dbe8d3}.iaDat .iaDt+.iaDf{border-top:none}
+.iaDat .iaDf b{display:block;font-size:13.5px;color:#1f5f38}.iaDat .iaDf span{display:block;font-size:14px;line-height:1.4;color:#1a1f1c}
 #iaAdm .iaBt{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 /* 28 nov. 2026: Corregir y Retirar, dos botones iguales debajo de quién la publicó */
 #iaPub .iaBt.iaBt2{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}#iaPub .iaBt.iaBt2 .iaM{grid-column:1/-1}#iaPub .iaBt.iaBt2 .iaRv{grid-column:1/-1}#iaPub .iaBt.iaBt2 .btn{width:100%;margin:0;justify-content:center;text-align:center}
@@ -135,6 +137,14 @@ function mediosHTML(x){if(iaDatos(x))return '';   // El tiempo y el empleo salen
     ${F.map(f=>fila(f.f,f.t||(TIT.find(n=>n.u===f.u)||{}).t,f.u,x.leidas?(x.leidas.includes(f.f)?'texto leído por la IA':'solo el titular'):'')).join('')}
     ${O.length?`<div class="iaMeS">Parecen contar lo mismo (no se usaron)</div>${O.map(n=>fila(n.f,n.t,n.u,'')).join('')}`:''}
     <button class="btn iaMeB" data-u="https://news.google.com/search?q=${encodeURIComponent((x.titulo_es||x.titulo||'')+(/navarra|pamplona/i.test(x.titulo||'')?'':' Navarra'))}&hl=es&gl=ES&ceid=ES:es">🔎 Buscar en más medios</button></div>`;}
+
+/* 1 ene. 2027 (Sonia): en las noticias hechas con datos (el tiempo y el agua) los enlaces van a la portada de cada fuente y no
+   sirven para contrastar. El robot guarda en x.tabla los datos que usó ([[título, [[nombre, texto], …]], …]) y aquí se
+   enseñan, solo a los administradores. Los borradores de antes solo traen x.datos (una lista corta). */
+function datosHTML(x,abierto){const T=(Array.isArray(x.tabla)&&x.tabla.length)?x.tabla:iaDatos(x)&&(x.datos||[]).length?[['',x.datos.map(d=>{const m=String(d.dato||'').match(/^([^:]+): (.+)$/);return m?[m[1],m[2]]:[d.dato||'',''];})]]:null;
+  if(!T)return '';
+  return `<details class="tech iaMeD iaDat"${abierto?' open':''}><summary>📊 Datos que usó el robot</summary><div class="iaMes"><div class="note">Son los datos tal cual, sin pasar por la IA. ${x.tabla?'Si una cifra del texto no está aquí, o es de otro sitio, corrígela o quítala.':'Esta noticia solo trae una lista corta: puede haber cifras bien puestas en el texto que aquí no salgan.'}</div>${
+    T.map(([t,F])=>`${t?`<div class="iaDt">${X(t)}</div>`:''}${(F||[]).map(([a,b])=>`<div class="iaDf"><b>${X(a)}</b><span>${X(b)}</span></div>`).join('')}`).join('')}</div></details>`;}
 
 /* ---------- 1 y 2 · en Noticias ---------- */
 /* 4 dic. 2026 (revisión legal): cada noticia dice quién la ha redactado. Lo pide el art. 50.4 del Reglamento europeo de IA
@@ -211,7 +221,7 @@ async function pinta(fresh){if(!sitio())return;pintaAdm();const PD=await jsLoad(
     <div class="iaCard" data-leer="${X(x.id)}"><span class="iaTh${f?'':' sin'}"${f?` style="background-image:url('${X(f)}')"`:''}>${f?'':X((x.cat||'N')[0])}</span>
      <div class="iaCt"><div class="iaK">${X(x.cat||'Navarra')}</div><div class="iaT">${X(x.titulo)}</div>
       <div class="iaEx">${X(iaSin(par[0]))}</div><div class="iaM">${X([x.pueblo,x.pub?iaHace(x.pub):''].filter(Boolean).join(' · '))}</div></div></div>
-    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>${iaDatos(x)?'':`<details class="tech iaMeD"><summary>📰 Ver la noticia en los medios</summary>${mediosHTML(x0)}</details>`}`:''}</div>`;}).join('')+
+    ${adminOk()?`<div class="iaBt tech iaBt2"><span class="iaM">${iaSola(x)?'Publicada sola por la IA, sin revisar':x.rev?'Revisada'+(x.rev.q?' por '+X(x.rev.q):''):'Publicada a mano'}</span>${iaSola(x)?`<button class="btn pri iaRv" data-rev="${X(x.id)}">Revisada</button>`:''}<button class="btn" data-cor="${X(x.id)}">Corregir</button><button class="btn" data-ret="${X(x.id)}">Retirar</button></div>${iaDatos(x)?datosHTML(x0):`<details class="tech iaMeD"><summary>📰 Ver la noticia en los medios</summary>${mediosHTML(x0)}</details>`}`:''}</div>`;}).join('')+
     `<div class="iaPie">Noticias redactadas con inteligencia artificial a partir de lo que cuentan al menos dos medios o de datos públicos. Si nadie del equipo la ha revisado, la noticia lo indica al final («hecha con IA»). Los sucesos graves se revisan siempre a mano. La noticia completa está en cada medio. ¿Ves un error? Escríbenos a participa@basatina.es y lo corregimos.</div>`;
   IA_PUB=PD.items||[];pub.querySelectorAll('[data-leer]').forEach(e=>e.onclick=()=>iaLeer(e.dataset.leer));
   // Revisada (22 dic. 2026, Pedro): alguien del equipo la ha leído y responde de ella; deja de poner «hecha con IA»
@@ -285,7 +295,7 @@ async function pintaAdm(){
       <input class="iaIt" value="${X(x.titulo)}" aria-label="Titular"><textarea class="iaIx" aria-label="Texto">${X(x.texto)}</textarea>${NEG_B}
       ${(x.dudas||[]).length?`<ul class="iaD">${x.dudas.map(d=>`<li>${X(d)}</li>`).join('')}</ul>`:''}
       <div class="iaCpBox">${copiasHTML(x,x.titulo||'',x.texto||'')}</div>
-      ${(x.datos||[]).length?`<div class="iaF">Datos comparados: ${x.datos.map(d=>`${d.coinciden===false?'❌':'✅'} ${X(d.dato)}`).join(' · ')}</div>`:''}
+      ${datosHTML(x,true)||((x.datos||[]).length?`<div class="iaF">Datos comparados: ${x.datos.map(d=>`${d.coinciden===false?'❌':'✅'} ${X(d.dato)}`).join(' · ')}</div>`:'')}
       ${mediosHTML(x)||`<div class="iaF">Fuentes (texto leído: ${X((x.leidas||[]).join(', ')||'—')}):<br>${(x.fuentes||[]).map(f=>`<a data-u="${X(f.u)}">${X(f.f)}: ${X(f.t)}</a>`).join('<br>')}</div>`}
       <div class="iaBt"><button class="btn pri" data-a="pub">✅ Publicar</button><button class="btn" data-a="gua">💾 Guardar cambios</button><button class="btn" data-a="des">🗑️ Descartar</button></div></div>`).join('');
   adm.querySelectorAll('[data-u]').forEach(a=>a.onclick=()=>abre(a.dataset.u));
@@ -303,7 +313,7 @@ async function pintaAdm(){
       if(a==='pub'){const it=((BR.d||{}).items||[]).find(y=>y.id===id);if(!it)throw new Error('No encuentro el borrador; recarga');
         // 1) se copia al archivo público (solo lo que se ve en la app)
         await jsEdit(PUB_PATH,PUB_DEF,d=>{d.items=(d.items||[]).filter(y=>y.id!==id);
-          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u})),rev},it.clave?{clave:it.clave}:{},it.cifras?{cifras:it.cifras}:{},it.hasta?{hasta:it.hasta}:{}));
+          d.items.unshift(Object.assign({id,pub:pubF,titulo:t,texto:x,pueblo:it.pueblo||'',cat:it.cat||'',fuentes:(it.fuentes||[]).map(f=>({f:f.f,u:f.u})),rev},it.clave?{clave:it.clave}:{},it.cifras?{cifras:it.cifras}:{},it.tabla?{tabla:it.tabla}:{},it.hasta?{hasta:it.hasta}:{}));
           d.items=d.items.slice(0,120);},'IA: noticia publicada');}
       // 2) se marca en los borradores (privado)
       await brEdit(d=>{const it=(d.items||[]).find(y=>y.id===id);if(!it)return;it.titulo=t;it.texto=x;
