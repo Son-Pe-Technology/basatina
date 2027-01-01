@@ -138,7 +138,7 @@
   function franja(t){const k=SRC_TAB[t]||[];if(!k.length&&!DATOS[t])return;const sid=(t==='sim'||t==='libre')?'mapa':t;const s=document.getElementById('t-'+sid);if(!s)return;
     const vieja=s.querySelector(':scope>.bnaSrc');if(vieja)vieja.remove();
     let d=s.querySelector(':scope>.bnaPieSrc');if(!d){d=document.createElement('div');d.className='bnaPie bnaPieSrc';
-      d.innerHTML=`${k.length?`🏛️ Fuente oficial: ${k.map(enlace).join(' · ')}<br>`:''}ℹ️ BasatiNA es un proyecto independiente. <a href="#" onclick="showTab('fuentes');return false" style="color:var(--acc);text-decoration:underline">Más información</a>${datosTxt(t)}`;}
+      d.innerHTML=`${k.length?`🏛️ Fuente oficial: ${k.map(enlace).join(' · ')}<br>`:''}ℹ️ BasatiNA es un proyecto independiente. <a href="#" onclick="showTab('fuentes');return false" style="color:var(--acc);text-decoration:underline">Fuentes y si los datos están al día</a>${datosTxt(t)}`;}
     s.appendChild(d);}
   const franjaLuego=t=>{franja(t);setTimeout(()=>franja(t),1500);setTimeout(()=>franja(t),5000);};
 
