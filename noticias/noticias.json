@@ -1,5 +1,5 @@
 {
-"t": "2027-01-01T11:50Z",
+"t": "2027-01-01T12:20Z",
 "items": [
 {
 "t": "Hombre de 44 años sufre contusiones en choque entre coche y patinete en rotonda de Pamplona",
@@ -20,6 +20,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/01/detenida-pamplona-amenazar-arma-blanca-mujer-embarazada-847814-16.html",
 "f": "Diario de Navarra",
 "d": "2027-01-01T11:15Z",
+"c": "Sucesos"
+},
+{
+"t": "Herido un varón de 44 años al colisionar un coche y patinete en Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-herido-varon-44-anos-colisionar-coche-patinete-pamplona-20270101121428.html",
+"f": "Europa Press",
+"d": "2027-01-01T11:14Z",
 "c": "Sucesos"
 },
 {
@@ -338,13 +345,6 @@
 "c": "Navarra"
 },
 {
-"t": "El Gobierno de Navarra abona 5 millones de euros en ayudas al sector ganadero para paliar el impacto de la sequía",
-"u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-abona-millones-euros-ayudas-sector-ganadero-paliar-impacto-sequia-20261231142650.html",
-"f": "Europa Press",
-"d": "2026-12-31T13:26Z",
-"c": "Economía"
-},
-{
 "t": "Fotos de la San Silvestre de Estella 2026",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-estella-2026.html",
 "f": "Diario de Navarra",
@@ -387,6 +387,13 @@
 "c": "Sucesos"
 },
 {
+"t": "Fotos de la San Silvestre de Olaz 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-olaz-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T12:15Z",
+"c": "Navarra"
+},
+{
 "t": "Pamplona lanza la licitación para gestionar el Centro EMATIC de formación digital femenina",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/pamplona-licita-la-gestion-del-centro-ematic-de-formacion-digital-para-mujeres/",
 "f": "Pamplona Actual",
@@ -426,6 +433,13 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/pamplona-actual-casco-viejo/adjudicado-el-contrato-para-ejecutar-las-obras-de-reurbanizacion-de-la-plaza-de-santa-ana-que-se-preven-iniciar-durante/",
 "f": "Pamplona Actual",
 "d": "2026-12-31T11:38Z",
+"c": "Navarra"
+},
+{
+"t": "Fotos de la segunda edición de las 'preúvas' de Tudela",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/31/fotos-segunda-edicion-preuvas-tudela.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T11:35Z",
 "c": "Navarra"
 },
 {
@@ -513,13 +527,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Detenido tras romper de una patada el escaparate de una perfumería de Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/31/detenido-romper-patada-escaparate-perfumeria-pamplona-847726-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T09:51Z",
-"c": "Sucesos"
-},
-{
 "t": "La Audiencia de Zaragoza absuelve a hombre por reflexiones de su ruptura en redes sociales",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-nacional/la-audiencia-de-zaragoza-absuelve-a-un-hombre-acusado-de-vejacion-leve-tras-publicar-en-sus-redes-sociales-reflexiones/",
 "f": "Pamplona Actual",
@@ -569,13 +576,6 @@
 "c": "Navarra"
 },
 {
-"t": "Gracia Tanco, de pastelería Koppo: \"Fuimos de los pocos honestos\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/31/gracia-tanco-pasteleria-koppo-pocos-honestos-847540-15.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Estos son los 96 conciertos que se celebrarán en Navarra en la primera mitad de 2027",
 "u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/31/son-96-conciertos-celebraran-navarra-primera-mitad-2027-847681-104.html",
 "f": "Diario de Navarra",
@@ -618,11 +618,11 @@
 "c": "Navarra"
 },
 {
-"t": "36 horas sin dormir tras los ladrones de hamburgueserías: \"Nos hemos pasado semanas fuera de casa para cogerlos\"",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2026/12/30/36-horas-dormir-ladrones-hamburgueserias-hemos-pasado-semanas-fuera-casa-cogerlos-dnexclusivo-847652-15.html",
+"t": "Fotos del concierto de Suakai y la Comparsa en el Navarra Arena",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/cultura-ocio/cultura/2026/12/30/fotos-concierto-suakai-comparsa-navarra-arena.html",
 "f": "Diario de Navarra",
-"d": "2026-12-30T18:00Z",
-"c": "Navarra"
+"d": "2026-12-30T21:59Z",
+"c": "Cultura"
 },
 {
 "t": "Estas son las 5 queserías de Navarra de Idiazabal que han logrado 11 premios internacionales en 2026",
@@ -678,41 +678,6 @@
 "u": "https://cadenaser.com/navarra/2026/12/30/aierdi-comparecemos-desconociendo-cuales-son-las-supuestas-irregularidades-que-se-nos-achacan-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2026-12-30T12:27Z",
-"c": "Navarra"
-},
-{
-"t": "El grupo vasco Ulma destinará 10,2 millones a una fábrica que creará 50 empleos en Galar",
-"u": "https://navarracapital.es/el-grupo-vasco-ulma-destinara-102-millones-a-una-planta-que-creara-50-empleos-en-galar/",
-"f": "Navarra Capital",
-"d": "2026-12-30T12:07Z",
-"c": "Economía"
-},
-{
-"t": "París 365 apunta al problema de la vivienda como la principal causa de pobreza",
-"u": "https://cadenaser.com/navarra/2026/12/30/paris-365-apunta-al-problema-de-la-vivienda-como-la-principal-causa-de-pobreza-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-30T12:04Z",
-"c": "Economía"
-},
-{
-"t": "Aierdi ve en indefensión al Departamento de Medio Ambiente por la investigación judicial y apoya a su directora general",
-"u": "https://www.europapress.es/navarra/noticia-aierdi-ve-indefension-departamento-medio-ambiente-investigacion-judicial-apoya-directora-general-20261230130027.html",
-"f": "Europa Press",
-"d": "2026-12-30T12:00Z",
-"c": "Navarra"
-},
-{
-"t": "Grupo Virto invertirá 33,4 millones en ampliar y automatizar su planta de Funes",
-"u": "https://navarracapital.es/grupo-virto-invertira-334-millones-en-ampliar-y-automatizar-su-planta-de-funes/",
-"f": "Navarra Capital",
-"d": "2026-12-30T11:56Z",
-"c": "Economía"
-},
-{
-"t": "La banda sonora de los vestuarios navarros: del reguetón de Quevedo al 'Tractor Amarillo'",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/deportes-cope-navarra/noticias/banda-sonora-vestuarios-navarros-regueton-quevedo-tractor-amarillo-20261230_3501644.html",
-"f": "COPE",
-"d": "2026-12-30T11:54Z",
 "c": "Navarra"
 }
 ]
