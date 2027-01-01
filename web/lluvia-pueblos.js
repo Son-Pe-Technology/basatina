@@ -55,7 +55,7 @@ const col=mmh=>mmh<0.2?'#e8ede6':mmh<=2?'#7fb3e8':mmh<=15?'#1e6fd9':mmh<=30?'#f2
 const dist=(a,b,c,d)=>Math.hypot((d-b)*Math.cos(a*Math.PI/180),c-a);
 
 async function carga(){if(J&&Date.now()-JT<10*60e3)return J;
-  try{const r=await fetch(URL_J+'?t='+Math.floor(Date.now()/600000));if(r.ok){J=await r.json();JT=Date.now();}}catch(e){}
+  try{const j=await casaDatos('lluvia',URL_J,80*60);if(j&&(!J||j.gen>=J.gen)){J=j;JT=Date.now();}}catch(e){}   // si GitHub va tarde, del HP (casa-datos.js)
   return J;}
 // serie de un sitio: [{t:Date, mm:mm por cuarto, sn}] desde el cuarto de hora actual
 async function serie(la,lo){const j=await carga(),ahora=Date.now();

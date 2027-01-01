@@ -1,0 +1,11 @@
+# Deja donde los lee la app los datos que ya hace el HP (lluvia, mapa del tiempo y vialidad): lo llama datos-reserva.timer
+[Unit]
+Description=BasatiNA: datos del HP para cuando GitHub falla
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+# se copia a un archivo temporal y se cambia de golpe, para que nadie lea uno a medias. -p conserva la fecha: la app la mira
+ExecStart=/bin/bash /home/basatina/radar/datos_reserva.sh
+TimeoutStartSec=60

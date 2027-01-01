@@ -38,7 +38,8 @@ const zonaDe=(la,lo)=>{let b=0,bd=1e9;ZONAS.forEach((z,i)=>{const d=(la-z[1])**2
 /* ---------- datos ---------- */
 let J=null,JT=0;
 async function datos(){if(J&&Date.now()-JT<20*60e3)return J;
-  try{const r=await fetch(URL_J+'?t='+Math.floor(Date.now()/600e3));if(!r.ok)throw 0;const j=await r.json();
+  try{const j=await casaDatos('tiempo',URL_J,3.5*3600);if(!j)throw 0;   // si GitHub va tarde, del HP (casa-datos.js)
+    
     const vi={};j.v.forEach((k,i)=>vi[k]=4+i);j.P=j.p.map(f=>{const o={n:f[0],la:f[1],lo:f[2],alt:f[3],z:zonaDe(f[1],f[2])};j.v.forEach(k=>o[k]=f[vi[k]]);return o;});
     j.T0=new Date(j.t0);J=j;JT=Date.now();}catch(e){}
   return J;}
