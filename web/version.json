@@ -1,5 +1,5 @@
 {
- "version": 1356,
+ "version": 1357,
  "apk": 47,
  "files": {
   "abiertos.js": "c03400a7b16abf99e0a50441938cddb4955f9cb7",
@@ -428,10 +428,10 @@
   "rios.js": "4d50b340bbe3b5703f78995c5308add42a86273e",
   "ruta-gps.js": "1d0ab98a85e815edc3ede15214fe4a3cf116be45",
   "ruta-trabajo.js": "fdfbe234ad7bcadee3b94f54464a1d302c2c248c",
-  "rutas-extra.js": "4d242a9c19ca9e6092d0da500c1beed8a751f1da",
+  "rutas-extra.js": "86126771662c00eb80f0ac5adda4b8cd83a36eee",
   "rutas-plus.js": "b5ce1f88e281fb209f0666c4d37869dc40833544",
   "rutas-ui.js": "cca4b642734faca52080f39322185931e7ecfe6e",
-  "rutas.js": "2de9bb79932618ba1e982bf74866916729b18472",
+  "rutas.js": "09e72f563c99a58f1ddff2a7ab9ae9f417dff5de",
   "salud-plus.js": "4db20a4772d586da1ec536c94b47235051b13c00",
   "sansilvestres.js": "84c650b3c14a353cbd070bb179354e37b51fe0e0",
   "satelite.js": "50a94cee077bb11529d8b40a696ba7efb07cd19d",
