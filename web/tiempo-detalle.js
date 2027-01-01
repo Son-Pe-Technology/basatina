@@ -210,6 +210,7 @@ async function aemetCard(){const sec=$('t-tiempo'),t=TOWNS[TOWN];if(!sec||!t)ret
     const el2=r.elab?new Date(r.elab).toLocaleString(LOC,{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}):'';
     el.innerHTML=`<b><span>Previsión oficial de AEMET</span> · ${E(fx(r.n||''))}</b>
       <div class="note"><span>Es la del municipio entero, para compararla con la de arriba.</span>${el2?` <span>Elaborada:</span> ${el2}.`:''}</div>
+      ${r.elab&&Date.now()-new Date(r.elab)>30*3600e3?`<div class="note"><b>⚠️ <span>AEMET no nos da una previsión más nueva. Mírala en su web antes de fiarte de esta.</span></b></div>`:''}
       <div class="tdAe">${filas}</div>
       <div class="note" style="margin-top:6px">© AEMET · <a href="#" class="bnaSrcA" data-url="https://www.aemet.es/es/eltiempo/prediccion/municipios/${norm(fx(r.n||'').split('/')[0]).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-id${cod}" style="color:var(--acc);text-decoration:underline">Ver en aemet.es ↗</a></div>`;});}
 
