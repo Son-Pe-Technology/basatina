@@ -1,6 +1,13 @@
 {
-"t": "2027-01-01T12:20Z",
+"t": "2027-01-01T12:50Z",
 "items": [
+{
+"t": "Navarra arranca 2027 con la incorporación efectiva de la competencia en Investigación, Desarrollo e Innovación",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/01/navarra-arranca-2027-incorporacion-efectiva-competencia-investigacion-desarrollo-e-innovacion-847823-15.html",
+"f": "Diario de Navarra",
+"d": "2027-01-01T12:29Z",
+"c": "Navarra"
+},
 {
 "t": "Hombre de 44 años sufre contusiones en choque entre coche y patinete en rotonda de Pamplona",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-barrios/un-hombre-de-44-anos-resulta-herido-con-contusiones-tras-colisionar-un-coche-y-un-patinete-en-una-rotonda-de-pamplona/",
@@ -97,13 +104,6 @@
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/un-hombre-de-47-anos-resulta-herido-con-politraumatismos-tras-salirse-de-la-via-y-volcar-en-lodosa/",
 "f": "Pamplona Actual",
 "d": "2027-01-01T09:23Z",
-"c": "Navarra"
-},
-{
-"t": "Navarra arranca 2027 con la incorporación efectiva de la competencia en Investigación, Desarrollo e Innovación",
-"u": "https://www.europapress.es/navarra/noticia-navarra-arranca-2027-incorporacion-efectiva-competencia-investigacion-desarrollo-innovacion-20270101101049.html",
-"f": "Europa Press",
-"d": "2027-01-01T09:10Z",
 "c": "Navarra"
 },
 {
@@ -345,6 +345,13 @@
 "c": "Navarra"
 },
 {
+"t": "El Gobierno de Navarra abona 5 millones de euros en ayudas al sector ganadero para paliar el impacto de la sequía",
+"u": "https://www.europapress.es/navarra/noticia-gobierno-navarra-abona-millones-euros-ayudas-sector-ganadero-paliar-impacto-sequia-20261231142650.html",
+"f": "Europa Press",
+"d": "2026-12-31T13:26Z",
+"c": "Economía"
+},
+{
 "t": "Fotos de la San Silvestre de Estella 2026",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-estella-2026.html",
 "f": "Diario de Navarra",
@@ -415,13 +422,6 @@
 "c": "Cultura"
 },
 {
-"t": "La Policía Local de Tudela condena la agresión a tres vecinos y llama a la \"tranquilidad\": \"Tudela es una ciudad segura\"",
-"u": "https://www.europapress.es/navarra/noticia-policia-local-tudela-condena-agresion-tres-vecinos-llama-tranquilidad-tudela-ciudad-segura-20261231124454.html",
-"f": "Europa Press",
-"d": "2026-12-31T11:44Z",
-"c": "Sucesos"
-},
-{
 "t": "Pamplona aprueba convocatoria para 24 plazas de Policía Municipal con requisitos únicos",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-pamplona/aprobada-una-convocatoria-para-la-provision-de-24-plazas-de-agente-de-policia-municipal-de-pamplona/",
 "f": "Pamplona Actual",
@@ -454,13 +454,6 @@
 "u": "https://www.diariodenavarra.es/noticias/magazine/2026/12/31/influencer-paga-hipoteca-padres-regalo-navidad-no-hay-mundo-preferiria-gastar-mi-dinero-esto-847745-105.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T11:29Z",
-"c": "Navarra"
-},
-{
-"t": "Las obras de reurbanización de la plaza de Santa Ana comenzarán en febrero y durarán 9 meses",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2026/12/31/obras-reurbanizacion-plaza-santa-ana-comenzaran-febrero-duraran-9-meses-847744-16.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T11:15Z",
 "c": "Navarra"
 },
 {
@@ -664,20 +657,6 @@
 "u": "https://www.cope.es/emisoras/navarra/noticias/economista-alvaro-banon-denuncia-fraude-ayudas-no-sale-cuenta-trabajar-20261230_3501823.html",
 "f": "COPE",
 "d": "2026-12-30T12:53Z",
-"c": "Navarra"
-},
-{
-"t": "¿Por qué Pamplona se disfraza en Nochevieja? El origen de una tradición única que nació en 1982",
-"u": "https://www.cope.es/emisoras/navarra/navarra-provincia/pamplona/noticias/pamplona-disfraza-nochevieja-origen-tradicion-unica-nacio-1982-20261230_3501646.html",
-"f": "COPE",
-"d": "2026-12-30T12:31Z",
-"c": "Navarra"
-},
-{
-"t": "Aierdi: \"Comparecemos desconociendo cuáles son las supuestas irregularidades que se nos achacan\"",
-"u": "https://cadenaser.com/navarra/2026/12/30/aierdi-comparecemos-desconociendo-cuales-son-las-supuestas-irregularidades-que-se-nos-achacan-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-30T12:27Z",
 "c": "Navarra"
 }
 ]
