@@ -1,0 +1,42 @@
+# 🇳🇴 El tiempo de reserva, del Instituto Meteorológico de Noruega (tools/noruega.py). Cada 3 horas, lo lanza el despertador.
+# Lo usa la app solo si Open-Meteo no contesta (web/om-casa.js). Rama «noruega», un solo commit que se sustituye.
+name: Tiempo de reserva (Noruega)
+on:
+  schedule:
+    - cron: '33 1,4,7,10,13,16,19,22 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/noruega.py', '.github/workflows/noruega.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: noruega
+jobs:
+  noruega:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            raspberry/pueblos
+            web/tiempo-detalle.js
+          sparse-checkout-cone-mode: false
+      - name: Recuperar lo publicado antes (para conservar las horas pasadas)
+        run: |
+          git clone -q --depth 1 --branch noruega "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" viejo 2>/dev/null || true
+          mkdir -p pub && [ -d viejo/p ] && cp -r viejo/p viejo/indice.json pub/ || true
+      - name: Pedir la previsión
+        run: python3 tools/noruega.py
+      - name: Publicar en la rama «noruega»
+        if: always()
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b noruega
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Tiempo de reserva (MET Norway)"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" noruega

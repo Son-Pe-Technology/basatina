@@ -17,6 +17,7 @@
   {"robot": "deporte.yml", "minutos": 10080, "desfase": 6180},
   {"robot": "deporte.yml", "minutos": 10080, "desfase": 9060},
   {"robot": "viaje.yml", "minutos": 360, "desfase": 23, "de_a": [6, 22]},
+  {"robot": "noruega.yml", "minutos": 180, "desfase": 33},
   {"robot": "frescura.yml", "minutos": 60, "desfase": 50, "entradas": {"tarea": "estado"}}
  ],
  "fijos": [
