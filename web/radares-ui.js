@@ -77,7 +77,7 @@ const VQ={useSnowChainsOrTyres:'Cadenas o neumáticos de invierno obligatorios',
 const vTxt=r=>{const q=(r.que||[]).map(x=>x.split('=')[1]).filter(k=>VQ[k]&&!/^(poorEnvironment|weather|roadMaintenance)$/.test(k)).map(k=>VQ[k]);
   const veh=(r.veh||[]).filter(v=>v!=='anyVehicle').map(v=>VQ[v]||v);return [...new Set(q)].join(' · ')+(veh.length?' (solo '+veh.join(', ')+')':'')||'Afectada por el tiempo';};
 const vIco=r=>/Chains|Tyres|snow|Snow/i.test((r.que||[]).join())?'❄️':/ice|Ice|frost|Icy/i.test((r.que||[]).join())?'🧊':/fog|Fog/i.test((r.que||[]).join())?'🌫️':'⚠️';
-async function vCarga(){if(V&&Date.now()-VT<5*60e3)return V;try{V=await jsLoad('carreteras/vialidad.json',{L:[]},true);VT=Date.now();}catch(e){V={L:[]};}return V;}
+async function vCarga(){if(V&&Date.now()-VT<5*60e3)return V;try{V=await casaVial()||await jsLoad('carreteras/vialidad.json',{L:[]},true);VT=Date.now();}catch(e){V={L:[]};}return V;}
 function vDibuja(x,P){if(!V)return;(V.L||[]).forEach(r=>{const p=r.pts||[];if(!p.length)return;const Q=p.map(q=>P(q[0],q[1]));
   if(Q.length>1){x.save();x.lineCap='round';x.strokeStyle='#fff';x.lineWidth=VSEL===r?11:9;x.beginPath();x.moveTo(...Q[0]);Q.slice(1).forEach(q=>x.lineTo(...q));x.stroke();
     x.strokeStyle='#1565c0';x.lineWidth=VSEL===r?7:5;x.beginPath();x.moveTo(...Q[0]);Q.slice(1).forEach(q=>x.lineTo(...q));x.stroke();x.restore();}

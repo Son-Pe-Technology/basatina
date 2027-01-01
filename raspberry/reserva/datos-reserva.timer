@@ -1,0 +1,9 @@
+[Unit]
+Description=BasatiNA: datos del HP para la app, cada 5 minutos
+
+[Timer]
+OnCalendar=*:03/5
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

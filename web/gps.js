@@ -420,7 +420,7 @@ async function avisos(Rt){const A=[];
   Rt.rad=((window.RADARES&&RADARES.L)||[]).filter(x=>(x.t==='fijo'||x.t==='tramo')&&x.pt).map(x=>{const [d,at]=enRuta(x.pt,Rt);return d<45?Object.assign({at},x):null;}).filter(Boolean).sort((a,b)=>a.at-b.at)
     .filter((x,i,L)=>!L.slice(0,i).some(y=>Math.abs(y.at-x.at)<150));   // la DGT da uno por sentido: uno por sitio
   if(MODO==='coche'&&Rt.rad.length)A.push(['#fdecea',`📸 <b>${Rt.rad.length} radar${Rt.rad.length>1?'es':''} en tu ruta</b>: `+Rt.rad.slice(0,5).map(x=>`${X(x.car||x.n)}${x.pk?' km '+X(x.pk):''}${x.t==='tramo'?' (tramo)':''}`).join(' · ')+(Rt.rad.length>5?'…':'')]);
-  try{const V=typeof jsLoad==='function'?await jsLoad('carreteras/vialidad.json',{L:[]},true):{L:[]};
+  try{const V=window.vialCarga?await vialCarga():{L:[]};
     (V.L||[]).forEach(v=>{if((v.pts||[]).some(p=>enRuta(p,Rt)[0]<150)){const c=(v.que||[]).join(' ');
       A.push(['#e3f2fd',`❄️ <b>${X(v.car)}</b>${v.mun&&v.mun.length?' ('+X(v.mun.join(', '))+')':''}: ${/Chains/.test(c)?'cadenas o neumáticos de invierno':/snow/i.test(c)?'nieve en la calzada':'tiempo adverso'}. Mira «Tiempo en carretera».`]);}});}catch(e){}
   return A;}
