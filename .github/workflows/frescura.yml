@@ -2,6 +2,7 @@
 name: "Datos al día"
 on:
   push:
+    branches: [main]
     paths: ['tools/frescura.py', '.github/workflows/frescura.yml']
   schedule:
     - cron: '52 8 * * *'
@@ -10,6 +11,7 @@ on:
       tarea:
         description: '«estado»: solo poner al día la lista que ve la gente en la app, sin mandar correo'
         default: ''
+concurrency: frescura   # dos pasadas a la vez se pisaban al publicar la rama «estado»
 permissions:
   contents: write
   actions: read
