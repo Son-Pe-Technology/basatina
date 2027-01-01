@@ -1,6 +1,6 @@
-2027-01-01T09:40Z
+2027-01-01T10:10Z
 Aludes: no publicado (fuera de temporada o sin servicio)
 Montaña día 0: sin datos
-Montaña día 1: sin datos
+Montaña día 1: 668 caracteres
 Aludes: AEMET no contesta, se conserva el boletín del 2026-12-30T21:39Z
 Montaña: AEMET no contesta, se conserva la del 2027-01-01T07:50Z
