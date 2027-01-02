@@ -14,8 +14,11 @@ jobs:
           sparse-checkout: tools
       - run: |
           mkdir -p pub
-          echo "=AVISOS"; date -u; U=www.euskalmet.euskadi.eus/vamet/radar_kapildui_detail/intensity/today/
-          for A in "BasatiNA/1.0" "Mozilla/5.0 (Linux; Android) ControlRioArga/1.0"; do for h in https http; do echo "-- $h · $A"; curl -s -m 30 -A "$A" -D - -o l.html "$h://$U" | grep -iE "^HTTP|^location|^server|access-control"; wc -c l.html; done; done
-          curl -sL -m 30 --max-redirs 5 -A "BasatiNA/1.0" "https://$U" -o l.html -w "%{http_code} %{num_redirects} %{url_effective}\n"
-          sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sed -n '50,80p'; echo; sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sort -k2,3 | tail -4
-          F=$(sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sort -k2,3 | tail -1 | grep -o 'webmet00-[0-9]*.png'); curl -s -m 30 -D - -o i.png "https://$U$F" | grep -iE "^HTTP|^location|last-mod|access-control"; file i.png
+          echo "=AVISOS"; B=https://www.euskalmet.euskadi.eus/vamet/radar_kapildui_detail
+          L(){ curl -s -m 30 "$1" | sed 's/<[^>]*>/ /g'; }
+          for d in intensity/today intensity/yesterday last_accumulated/today intensity last_accumulated ""; do echo "-- $d"; L "$B/$d/" | grep webmet00 | awk '{print $2,$3,$4}' | sort | uniq -c | tail -8; L "$B/$d/" | grep -v webmet00 | grep -E '20[0-9]{2}-' | head -8; done
+          echo "-- lista general"; L https://www.euskalmet.euskadi.eus/vamet/ | grep 20 | head -30
+          curl -s -o i.png "$B/intensity/today/webmet00-1130.png"; pip -q install pillow 2>/dev/null; python3 -c "
+          from PIL import Image; i=Image.open('i.png').convert('RGBA'); print(i.getchannel('A').getbbox(), sorted(i.getcolors(999999),reverse=True)[:6]); i.resize((200,200)).convert('RGB').save('m.jpg',quality=50)"; echo B64; base64 -w0 m.jpg; echo
+          curl -s https://basatina-rutas.tail90d42d.ts.net/radar/lluvia_caida.json | python3 -c "
+          import json,sys; j=json.load(sys.stdin); p=j.pop('p'); print(j,len(p),'con lluvia ahora',sum(1 for x in p if x[3]),'hora',sum(1 for x in p if x[4]),'hoy',sum(1 for x in p if x[5])); print([x for x in p if x[3] or x[4]][:8])"
