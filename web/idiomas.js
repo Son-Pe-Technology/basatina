@@ -2554,6 +2554,7 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
       "Distance and elevation will appear here.",
       "La distance et le dénivelé s’afficheront ici."
     ],
+    "En naranja: ahí el mapa no tiene camino y va como lo has dibujado.": ["Laranjaz: hor mapak ez du biderik eta marraztu duzun bezala doa.", "In orange: the map has no path there, so it follows what you drew.", "En orange : la carte n’a pas de chemin à cet endroit, l’itinéraire suit votre tracé."],
     "Buscando el camino…": [
       "Bidea bilatzen…",
       "Finding the path…",

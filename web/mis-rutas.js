@@ -4,7 +4,8 @@
      verdad entre ellos (a pie o en bici), con distancia, desnivel, perfil y tiempo estimado. Se puede cerrar
      en círculo, exportar a GPX (para el reloj o para compartir) y guardar en «Mis salidas».
      2 ene. 2027 (Pedro: «es muy complicado dibujar una ruta»): se dibuja PASANDO EL DEDO por el mapa (con dos dedos
-     se mueve); al levantarlo, el trazo se resume en unos pocos puntos (simplifica) y el servidor lo pega a las sendas.
+     se mueve). Manda el trazo: «pega» busca la senda que mejor lo sigue y, donde no hay senda en el mapa (o daría un
+     rodeo), deja lo que dibujó el dedo, en naranja.
      «Punto a punto»: tocar = punto nuevo, arrastrar = moverlo, tocar uno (también el último, el rojo) = quitarlo, arrastrar el punto
      flojo de en medio de un tramo = desviar el camino por ahí. «Deshacer» deshace lo último, sea lo que sea.
      Arriba, buscador de sitios (gpsBuscar, de gps.js) y «Estoy aquí».
@@ -55,7 +56,7 @@ function perfil(cv,A,km){if(!cv)return;if(!A||A.length<3){cv.style.display='none
   x.beginPath();A.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(0,py(v)));x.strokeStyle='#2e7d32';x.lineWidth=2;x.stroke();
   x.fillStyle='#555';x.font='11px system-ui';x.textAlign='left';x.fillText(Math.round(mn)+' m',2,H-2);x.textAlign='right';x.fillText(fKm(km),W-2,H-2);}
 function resumen(km,A,modo,dur){const d=A&&A.length>2?desnivel(A):null,h=dur!=null?dur/3600:modo==='moto'?km/55000:modo==='bici'?km/15000+(d?d.s/500:0):km/4000+(d?d.s/400:0);
-  return `<div class="ruTec" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin:8px 0">
+  return `<div class="mrTec" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin:8px 0">
     <div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${d?'↗ '+Math.round(d.s)+' m':'—'}</b><br><small>${T('subida')}</small></div>
     <div><b>${d?'↘ '+Math.round(d.b)+' m':'—'}</b><br><small>${T('bajada')}</small></div><div><b>${fH(h)}</b><br><small>${dur!=null?T('tiempo'):T('estimado')}</small></div></div>`;}
 function gpx(nombre,L,A){const x=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),n=L.length,
@@ -122,7 +123,8 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
   let foto=false;const pon=()=>{bt.textContent=foto?'🗺️ '+T('Mapa'):'🛰️ '+T('Foto aérea');if(m.getLayer('pnoa'))m.setLayoutProperty('pnoa','visibility',foto?'visible':'none');};
   bt.onclick=()=>{foto=!foto;pon();};W.appendChild(bt);
   const M={draw:()=>{const r=m.getSource('ruta'),p=m.getSource('pts');if(!r||!p)return;const L=DB.L||DB.pts,c=DB.recta?'#ef6c00':'#d32f2f';
-      r.setData(L.length>1?{type:'Feature',properties:{c},geometry:{type:'LineString',coordinates:L.map(([a,b])=>[b,a])}}:vacio);
+      const T=DB.L&&DB.tr?DB.tr:[{p:L}];   // en naranja, lo que va como lo dibujó el dedo (sin senda en el mapa)
+      r.setData({type:'FeatureCollection',features:T.filter(t=>t.p.length>1).map(t=>({type:'Feature',properties:{c:t.libre?'#ef6c00':c},geometry:{type:'LineString',coordinates:t.p.map(([a,b])=>[b,a])}}))});
       const n=DB.pts.length,pm=DB.mano==='punto';
       p.setData({type:'FeatureCollection',features:DB.pts.map((q,i)=>({type:'Feature',
         properties:i===0?{c:'#2e9e4f',b:'#fff',r:10}:i===n-1?{c:'#d32f2f',b:'#fff',r:10}:{c:'#fff',b:'#d32f2f',r:7},geometry:{type:'Point',coordinates:[q[1],q[0]]}})).filter((x,i)=>pm||i===0||i===n-1)});
@@ -147,14 +149,15 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
   function mueve(e){if(!G||(e.touches&&e.touches.length>1))return;const c=sitio(e);
     if(G.t==='trazo'){if(lejos(c,G.P[G.P.length-1])<3)return;G.P.push(c);
       m.getSource('trazo').setData({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:G.P.map(q=>ll(q).reverse())}});return;}
-    if(!G.mov){if(lejos(c,G.c0)<8)return;G.mov=true;paso();if(G.k.nuevo)DB.pts.splice(G.k.i,0,ll(c));clearTimeout(tTr);DB.n++;DB.L=null;DB.A=null;DB.med=[];}
+    if(!G.mov){if(lejos(c,G.c0)<8)return;G.mov=true;paso();if(G.k.nuevo)DB.pts.splice(G.k.i,0,ll(c));{const s=DB.pts[G.k.i+1];if(s)s.length=Math.min(s.length,3);}clearTimeout(tTr);DB.n++;DB.L=null;DB.A=null;DB.med=[];DB.tr=null;}
     DB.pts[G.k.i]=ll(c);M.draw();}
   function suelta(nada){const g=G;if(!g)return;G=null;m.dragPan.enable();limpiaTrazo();
     if(g.t==='punto'){if(g.mov)traza();return;}
     if(nada===true)return;let l=0;for(let i=1;i<g.P.length;i++)l+=lejos(g.P[i-1],g.P[i]);if(l<16)return;   // un toque suelto: lo recoge «click»
     const mpp=78271.5*Math.cos(m.getCenter().lat*Math.PI/180)/Math.pow(2,m.getZoom()),rad=Math.round(Math.min(150,Math.max(10,16*mpp)));
-    let Q=simplifica(g.P);const u=DB.pts[DB.pts.length-1];if(u&&Q.length>1&&lejos(px(u),Q[0])<45)Q=Q.slice(1);   // sigue desde donde lo dejó
-    paso();Q.forEach(c=>DB.pts.push([...ll(c),rad]));traza();}
+    const Q=simplifica(g.P),ix=Q.map(q=>g.P.indexOf(q)),G2=g.P.map(ll),u=DB.pts[DB.pts.length-1],sigue=u&&lejos(px(u),Q[0])<45;   // sigue desde donde lo dejó
+    paso();Q.forEach((c,j)=>{if(!j){if(!sigue)DB.pts.push([...G2[0],rad]);return;}
+      const D=G2.slice(ix[j-1],ix[j]+1);if(j===1&&sigue)D[0]=[u[0],u[1]];DB.pts.push([...G2[ix[j]],rad,D]);});traza();}
   W.addEventListener('touchstart',baja,{capture:true,passive:true});W.addEventListener('touchmove',mueve,{capture:true,passive:true});
   W.addEventListener('touchend',e=>{if(!e.touches.length)suelta();},{capture:true,passive:true});W.addEventListener('touchcancel',()=>suelta(true),{capture:true,passive:true});
   const rm=e=>mueve(e),ru=()=>suelta();W.addEventListener('mousedown',baja,true);window.addEventListener('mousemove',rm);window.addEventListener('mouseup',ru);
@@ -163,14 +166,14 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
   m.on('load',()=>{pon();M.draw();pista();});m.on('moveend',()=>{M.draw();pista();});
   m.on('click',e=>{if(DB.mano==='dedo'&&m.getZoom()<LIM)return;
     if(DB.mano==='punto'){const k=bajo(e.point,18),n=DB.pts.length;
-      if(k&&!k.nuevo){if(k.i>0||n===1){paso();DB.pts.splice(k.i,1);traza();}return;}}
+      if(k&&!k.nuevo){if(k.i>0||n===1){paso();const [q]=DB.pts.splice(k.i,1),s=DB.pts[k.i];if(s&&s[3]){if(k.i&&q[3])s[3]=q[3].concat(s[3].slice(1));else s.length=3;}if(!k.i&&s)s.length=Math.min(s.length,3);traza();}return;}}
     paso();DB.pts.push([e.lngLat.lat,e.lngLat.lng]);traza();});
   if(DB.pts.length>1){let s=90,n=-90,w=180,e=-180;(DB.L||DB.pts).forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});m.fitBounds([[w,s],[e,n]],{padding:40,duration:0});}
   else if(!DB.pts.length)myPos().then(p=>{if(!DB.pts.length)m.jumpTo({center:[p.lo,p.la],zoom:14});}).catch(()=>{});
   return M;}
 
 /* ---------- ✏️ DIBUJA TU RUTA ---------- */
-// pts: [lat, lon] o [lat, lon, margen en metros] si salió de pasar el dedo; mano: 'dedo' | 'punto'; med: mitad de cada tramo
+// pts: [lat, lon] o [lat, lon, margen en metros, trazo del dedo desde el punto anterior]; tr: trozos {p, libre}; mano: 'dedo' | 'punto'; med: mitad de cada tramo
 const DB={pts:[],modo:'pie',L:null,A:null,km:0,recta:false,n:0,mano:'dedo',hist:[],med:[],mide:false};
 const paso=()=>{DB.hist.push(DB.pts.map(q=>q.slice()));if(DB.hist.length>60)DB.hist.shift();};
 // de un trazo con el dedo (píxeles) a pocos puntos: se queda con las curvas y, en lo recto, uno cada 110 px como mucho
@@ -187,7 +190,7 @@ function pista(){const el=$('mrPista');if(!el)return;const n=DB.pts.length;let t
   else t=!n?'Toca dónde empieza la ruta.':n<2?'Ahora toca por dónde sigue o dónde acaba.':MAP&&MAP.dedo?'Toca para seguir. Arrastra un punto para moverlo; tócalo para quitarlo.':'Toca para seguir.';
   el.textContent=T(t);}
 async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}</b>
-  <div class="ruBtns" id="mrModo" style="margin:6px 0"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button>${window.CRX&&CRX.ve()?`<button class="btn" data-m="moto">🏍️ ${T('En moto')}</button>`:''}</div>
+  <div class="ruBtns" id="mrModo" style="margin:6px 0;grid-template-columns:repeat(${window.CRX&&CRX.ve()?3:2},1fr)"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button>${window.CRX&&CRX.ve()?`<button class="btn" data-m="moto">🏍️ ${T('En moto')}</button>`:''}</div>
   <div style="display:flex;gap:6px;margin:6px 0"><input id="mrQ" type="search" autocomplete="off" placeholder="${T('Busca un pueblo o un sitio')}" aria-label="${T('Busca un pueblo o un sitio')}" style="flex:1;min-width:0"><button class="btn" id="mrYo" style="white-space:nowrap">📍 ${T('Estoy aquí')}</button></div>
   <div id="mrSug"></div>
   <div class="ruBtns" id="mrMano" style="margin:6px 0"><button class="btn" data-m="dedo">✍️ ${T('Con el dedo')}</button><button class="btn" data-m="punto">👆 ${T('Punto a punto')}</button></div>
@@ -223,7 +226,7 @@ async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}
     if(!DB.pts.length){try{const p=await myPos();MAP.la=p.la;MAP.lo=p.lo;MAP.z=60;MAP.draw();MAP.base();}catch(e){MAP.la=42.82;MAP.lo=-1.64;MAP.z=8;MAP.draw();MAP.base();}}}
   $('mrDes').onclick=()=>{if(!DB.hist.length)return;DB.pts=DB.hist.pop();traza();};
   $('mrCir').onclick=()=>{if(DB.pts.length>1){paso();DB.pts.push(DB.pts[0].slice(0,2));traza();}};
-  $('mrBor').onclick=()=>{if(DB.pts.length&&!confirm(T('¿Borrar la ruta dibujada?')))return;paso();Object.assign(DB,{pts:[],L:null,A:null,km:0});traza();};
+  $('mrBor').onclick=()=>{if(DB.pts.length&&!confirm(T('¿Borrar la ruta dibujada?')))return;paso();Object.assign(DB,{pts:[],L:null,A:null,tr:null,km:0});traza();};
   // 28 dic. 2026: pasa la ruta a «Comparte tu ruta» (comparte-ruta.js)
   $('mrCom').onclick=()=>{if(DB.pts.length<2)return alert(T('Primero dibuja la ruta en el mapa.'));if(!DB.L&&!DB.recta)return alert(T('Espera un momento: se está trazando el camino.'));
     CRX.desde({n:'',tipo:'dibujada',modo:DB.modo,recta:DB.recta,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});};
@@ -234,33 +237,79 @@ async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}
   pinta();}
 let tTr=0;
 const mitad=p=>{let m=largo(p)/2;for(let i=1;i<p.length;i++){const d=dist(p[i-1],p[i]);if(d>=m){const f=d?m/d:0;return [p[i-1][0]+(p[i][0]-p[i-1][0])*f,p[i-1][1]+(p[i][1]-p[i-1][1])*f];}m-=d;}return p[p.length-1];};
-// pide los tramos al servidor, de 40 en 40 puntos. margen=true: los puntos del dedo valen para cualquier senda que tengan cerca
-async function tramos(base,P,modo,margen){const R=[];for(let i=0;i<P.length-1;i+=39){
-    const j=await pide(base+'/route',{locations:P.slice(i,i+40).map(([la,lo,r])=>({lat:la,lon:lo,type:'break',...(margen&&r?{radius:r}:{})})),costing:modo==='bici'?'bicycle':modo==='moto'?'auto':'pedestrian',
-      costing_options:modo==='bici'?{bicycle:{bicycle_type:'Mountain',use_roads:.2}}:modo==='moto'?{auto:{use_highways:.2,use_tolls:0,use_tracks:0}}:{pedestrian:{use_tracks:1}},elevation_interval:20,units:'kilometers'});
+const medio=m=>m==='bici'?{costing:'bicycle',costing_options:{bicycle:{bicycle_type:'Mountain',use_roads:.2}}}:m==='moto'?{costing:'auto',costing_options:{auto:{use_highways:.2,use_tolls:0,use_tracks:0}}}:{costing:'pedestrian',costing_options:{pedestrian:{use_tracks:1}}};
+// pide los tramos entre puntos al servidor, de 40 en 40
+async function tramos(base,P,modo){const R=[];for(let i=0;i<P.length-1;i+=39){
+    const j=await pide(base+'/route',{locations:P.slice(i,i+40).map(([la,lo])=>({lat:la,lon:lo,type:'break'})),...medio(modo),elevation_interval:20,units:'kilometers'});
     ((j.trip&&j.trip.legs)||[]).forEach(g=>R.push({p:poly6(g.shape||''),e:g.elevation}));}
   return R;}
-// une los tramos. En un punto del dedo que cayó en una senda de al lado, el camino entra y sale por el mismo sitio: ese pico se quita
-function une(R,P){let L=[],A=[],corte=false;R.forEach((g,i)=>{let p=g.p;if(!L.length)L=p.slice();else{const r=P[i]&&P[i][2];let k=1,m=0;
-      if(r){while(k<p.length&&k<L.length&&dist(L[L.length-1-k],p[k])<3){m+=dist(p[k-1],p[k]);k++;}if(k>1&&m<=r*2.2){L=L.slice(0,L.length-k+1);corte=true;}else k=1;}
-      L=L.concat(p.slice(k));}
-    if(g.e)A=A.concat(A.length?g.e.slice(1):g.e);});return {L,A,corte};}
-function traza(){clearTimeout(tTr);const n=++DB.n;DB.L=null;DB.A=null;DB.med=[];DB.err='';DB.recta=false;DB.km=largo(DB.pts);DB.mide=DB.pts.length>1;pinta();if(DB.pts.length<2)return;
+// distancia de un punto a una línea
+function aLinea(q,D){const kx=KLO(q[0]);let m=1e9;for(let i=1;i<D.length;i++){const ax=(D[i-1][1]-q[1])*kx,ay=(D[i-1][0]-q[0])*KLA,bx=(D[i][1]-q[1])*kx-ax,by=(D[i][0]-q[0])*KLA-ay,l=bx*bx+by*by,t=l?Math.max(0,Math.min(1,-(ax*bx+ay*by)/l)):0;m=Math.min(m,Math.hypot(ax+bx*t,ay+by*t));}return D.length>1?m:dist(q,D[0]);}
+// quita el temblor del dedo (tolerancia en metros)
+function alisa(D,tol){if(D.length<3)return D;let k=0,d=0;for(let i=1;i<D.length-1;i++){const e=aLinea(D[i],[D[0],D[D.length-1]]);if(e>d){d=e;k=i;}}
+  return d<=tol?[D[0],D[D.length-1]]:alisa(D.slice(0,k+1),tol).slice(0,-1).concat(alisa(D.slice(k),tol));}
+/* 🧲 PEGA EL TRAZO A LAS SENDAS (2 ene. 2027, Pedro: «te coge caminos mal»)
+   1. Se ponen muestras a lo largo del trazo y se pregunta qué sendas hay cerca de cada una (/locate).
+   2. Se pide cuánto hay por camino entre las de una muestra y la siguiente (/sources_to_targets).
+   3. Se elige la cadena más barata: cerca del dedo y con tantos metros como el trazo. Un rodeo sale caro, y entonces
+      gana «libre»: ese trozo se queda como se dibujó.
+   Devuelve trozos {p, libre}. */
+async function pega(base,D0,r,modo){const D=[D0[0]];for(let i=1;i<D0.length;i++){const a=D0[i-1],b=D0[i],n=Math.max(1,Math.ceil(dist(a,b)/(r*.4)));for(let k=1;k<=n;k++)D.push([a[0]+(b[0]-a[0])*k/n,a[1]+(b[1]-a[1])*k/n]);}
+  const total=largo(D),paso1=Math.max(r*1.2,total/80),S=[0];let ac=0;for(let i=1;i<D.length;i++){ac+=dist(D[i-1],D[i]);if(ac>=paso1){S.push(i);ac=0;}}
+  if(S[S.length-1]!==D.length-1){if(S.length>1&&ac<paso1*.4)S.pop();S.push(D.length-1);}
+  const cos=medio(modo),J=await pide(base+'/locate',{locations:S.map(i=>({lat:D[i][0],lon:D[i][1],radius:Math.round(r)})),...cos,verbose:false},15000);
+  const C=S.map((i,k)=>{const o=[];((J[k]&&J[k].edges)||[]).map(e=>({q:[e.correlated_lat,e.correlated_lon]})).filter(c=>isFinite(c.q[0])).forEach(c=>{c.d=dist(c.q,D[i]);if(c.d<=r*1.5)o.push(c);});
+    o.sort((a,b)=>a.d-b.d);const R=[];o.forEach(c=>{if(R.length<4&&!R.some(x=>dist(x.q,c.q)<12))R.push(c);});return R;});
+  // metros por camino entre las sendas de cada muestra y las de la siguiente (en grupos que caben en una petición)
+  const M=[],pet=[];for(let i=0;i<S.length-1;){let j=i,na=0,nb=0;while(j<S.length-1&&na+C[j].length<=40&&nb+C[j+1].length<=40&&j-i<11){na+=C[j].length;nb+=C[j+1].length;j++;}
+    const de=[],a=[];for(let k=i;k<j;k++){C[k].forEach((c,x)=>de.push([k,x,c.q]));C[k+1].forEach((c,x)=>a.push([k,x,c.q]));M[k]=C[k].map(()=>[]);}
+    if(de.length&&a.length)pet.push(pide(base+'/sources_to_targets',{sources:de.map(([,,q])=>({lat:q[0],lon:q[1]})),targets:a.map(([,,q])=>({lat:q[0],lon:q[1]})),...cos,units:'kilometers'},20000).then(R=>{
+      const F=R.sources_to_targets||[];de.forEach(([k,x],u)=>a.forEach(([k2,y],v)=>{const c=Array.isArray(F[u])&&F[u][v];if(k===k2&&c&&c.distance!=null)M[k][x][y]=c.distance*1000;}));}));i=j;}
+  await Promise.all(pet);
+  // la cadena más barata. El último estado de cada muestra es «libre» (el propio trazo). via: 1 por camino, 0 libre
+  const sg=r*.55,LB=2.2,em=(k,x)=>x<C[k].length?.5*(C[k][x].d/sg)**2:LB,tam=S.slice(1).map((i,k)=>largo(D.slice(S[k],i+1)));
+  let V=[...C[0].map((c,x)=>em(0,x)),LB];const B=[];
+  for(let k=1;k<S.length;k++){const N=[],bk=[];for(let y=0;y<=C[k].length;y++){let m=1e18,w=null;for(let x=0;x<V.length;x++){const on=x<C[k-1].length,on2=y<C[k].length;let t=on&&on2?4:on||on2?1.6:0,v=0;
+        if(on&&on2){const d=M[k-1][x]&&M[k-1][x][y];if(d!=null){const z=Math.abs(d-tam[k-1])/r;if(z<t){t=z;v=1;}}}
+        if(V[x]+t<m){m=V[x]+t;w=[x,v];}}N.push(m+em(k,y));bk.push(w);}V=N;B.push(bk);}
+  const E=[];let y=V.indexOf(Math.min(...V));for(let k=S.length-1;k>=0;k--){E[k]={k,y,q:y<C[k].length?C[k][y].q:D[S[k]]};if(k){const w=B[k-1][y];E[k].v=w[1];y=w[0];}}
+  // trozos: los de camino se piden juntos; los libres salen del trazo
+  const T=[],mano=(a,b)=>{const p=alisa([E[a].q,...D.slice(S[a]+1,S[b]),E[b].q],r*.12),u=T[T.length-1];if(u&&u.libre)u.p=u.p.concat(p.slice(1));else T.push({p,libre:true});};
+  for(let i=0;i<E.length-1;){if(!E[i+1].v){mano(i,i+1);i++;continue;}let j=i+1;while(j<E.length-1&&E[j+1].v)j++;
+    const R=await tramos(base,E.slice(i,j+1).map(e=>e.q),modo);
+    for(let k=i;k<j;k++){let p=R[k-i]&&R[k-i].p;if(!p||!p.length){mano(k,k+1);continue;}if(p.length<2)continue;
+      if(p.some(q=>aLinea(q,D)>r*2.2)){mano(k,k+1);continue;}   // se va lejos de lo dibujado
+      const u=T[T.length-1];if(!u||u.libre){T.push({p:p.slice()});continue;}
+      let n=1,m=0;while(n<p.length&&n<u.p.length&&dist(u.p[u.p.length-1-n],p[n])<3){m+=dist(p[n-1],p[n]);n++;}   // pico: entra y sale por el mismo sitio
+      if(n>1&&m<=r*2.5)u.p=u.p.slice(0,u.p.length-n+1);else n=1;u.p=u.p.concat(p.slice(n));}
+    i=j;}
+  return T.filter(t=>t.p.length>1);}
+const PEG=new Map();   // trazos ya pegados: al seguir dibujando no se vuelven a pedir
+// la ruta entera: los tramos del dedo se pegan juntos y los de tocar se piden de punto a punto
+async function calcula(base,P,modo){const T=[];let A=[],solo=true;const fin=()=>{const u=T[T.length-1];return u?u.p[u.p.length-1]:null;};
+  for(let i=1;i<P.length;){let j=i;if(P[i][3]){solo=false;while(j<P.length&&P[j][3])j++;
+      const D=[];for(let k=i;k<j;k++)D.push(...P[k][3].slice(k>i?1:0));const rr=Math.max(20,Math.min(...P.slice(i,j).map(q=>q[2]||60)));
+      const K=modo+rr+JSON.stringify(D);let R=PEG.get(K);if(!R){R=await pega(base,D,rr,modo);PEG.set(K,R);if(PEG.size>12)PEG.delete(PEG.keys().next().value);}
+      R.forEach(t=>T.push({...t,p:t.p.slice()}));}
+    else{while(j<P.length&&!P[j][3])j++;const Q=P.slice(i-1,j).map(q=>q.slice(0,2));if(i>1&&fin())Q[0]=fin();
+      const R=await tramos(base,Q,modo);let p=[];R.forEach(g=>{p=p.concat(p.length?g.p.slice(1):g.p);if(g.e)A=A.concat(A.length?g.e.slice(1):g.e);});if(p.length>1)T.push({p});}
+    i=j;}
+  let L=[];T.forEach(t=>{if(L.length&&dist(L[L.length-1],t.p[0])>1)t.p.unshift(L[L.length-1]);L=L.concat(L.length?t.p.slice(1):t.p);});
+  return {T,L,A:solo?A:await alturas(base,L)};}
+function traza(){clearTimeout(tTr);const n=++DB.n;DB.L=null;DB.A=null;DB.tr=null;DB.med=[];DB.err='';DB.recta=false;DB.km=largo(DB.pts);DB.mide=DB.pts.length>1;pinta();if(DB.pts.length<2)return;
   tTr=setTimeout(async()=>{const P=DB.pts.map(q=>q.slice()),base=await casa();if(n!==DB.n)return;
-    const recto=e=>{DB.recta=true;DB.mide=false;DB.err=e||'';DB.med=P.slice(1).map((q,i)=>mitad([P[i],q]));pinta();};
+    const mit=L=>P.slice(1).map((q,i)=>{const c=mitad(q[3]||[P[i],q]);if(!L)return c;let m=1e9,o=c;L.forEach(z=>{const d=dist(z,c);if(d<m){m=d;o=z;}});return o;});
+    // sin servidor: lo que se dibujó con el dedo, tal cual
+    const recto=e=>{DB.recta=true;DB.mide=false;DB.err=e||'';if(P.some(q=>q[3])){DB.L=[P[0].slice(0,2)];P.slice(1).forEach(q=>DB.L.push(...(q[3]?alisa(q[3],(q[2]||60)*.12).slice(1):[q.slice(0,2)])));DB.km=largo(DB.L);}DB.med=mit();pinta();};
     if(!base)return recto();
-    try{let R=await tramos(base,P,DB.modo,true);
-      // si con el margen dos tramos seguidos no casan (cada uno por una senda), se pide otra vez con los puntos justos
-      if(P.some(q=>q[2])&&R.some((g,i)=>i&&g.p.length&&R[i-1].p.length&&dist(R[i-1].p[R[i-1].p.length-1],g.p[0])>12))R=await tramos(base,P,DB.modo,false);
-      if(n!==DB.n)return;const {L,A,corte}=une(R,P);if(L.length<2)return recto();
-      const H=corte?await alturas(base,L):A;if(n!==DB.n)return;
-      DB.L=L;DB.A=H&&H.filter(v=>typeof v==='number').length>2?H:null;DB.km=largo(L);DB.mide=false;DB.med=R.map(g=>g.p.length>1?mitad(g.p):null);}
+    try{const {T,L,A}=await calcula(base,P,DB.modo);if(n!==DB.n)return;if(L.length<2)return recto();
+      DB.L=L;DB.tr=T;DB.A=A&&A.filter(v=>typeof v==='number').length>2?A:null;DB.km=largo(L);DB.mide=false;DB.med=mit(L);}
     catch(e){if(n===DB.n)recto(String(e&&e.message||e).slice(0,120));return;}
     pinta();},250);}
 function pinta(){if(MAP)MAP.draw();pista();const bd=$('mrDes');if(bd)bd.disabled=!DB.hist.length;const r=$('mrRes');if(!r)return;
   if(DB.pts.length<2){r.innerHTML=`<div class="note" style="margin-top:6px">${T('Aquí saldrán los kilómetros y el desnivel.')}</div>`;perfil($('mrPerf'),null);return;}
   if(DB.mide){r.innerHTML=`<div class="note" style="margin-top:6px">${T('Buscando el camino…')}</div>`;perfil($('mrPerf'),null);return;}
-  r.innerHTML=resumen(DB.km,DB.A,DB.modo)+(DB.recta?`<div class="note">⚠️ ${T('Sin el servidor de rutas: va en línea recta entre los puntos y sin alturas.')}${DB.err?' ('+DB.err.replace(/</g,'&lt;')+')':''}</div>`:'');
+  r.innerHTML=resumen(DB.km,DB.A,DB.modo)+(DB.recta?`<div class="note">⚠️ ${T('Sin el servidor de rutas: va en línea recta entre los puntos y sin alturas.')}${DB.err?' ('+DB.err.replace(/</g,'&lt;')+')':''}</div>`:'')+(DB.tr&&DB.tr.some(t=>t.libre)?`<div class="note"><b style="color:#ef6c00">━</b> ${T('En naranja: ahí el mapa no tiene camino y va como lo has dibujado.')}</div>`:'');
   perfil($('mrPerf'),DB.A,DB.km);}
 
 /* ---------- ⏺️ MIS SALIDAS (grabar) ---------- */
@@ -307,7 +356,7 @@ async function ajusta(id){const S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id)
   const lin=L||C,A=await alturas(base,lin);if(!A&&!L)return;
   Object.assign(s,{lin:r6(aligera(lin)),alt:A?A.map(Math.round):s.alt,km:largo(lin),ajustada:!!A,caminos:!!L});delete s.crudo;ls.set('bnaSalidas',S);}
 function vivo(){const v=$('mrVivo');if(!v||!GR.L)return;const P=GR.L.pts,km=largo(P),s=Math.round((Date.now()-GR.L.t0)/1000);
-  v.innerHTML=`<div class="ruTec" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:8px 0"><div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${fH(s/3600)}</b><br><small>${T('tiempo')}</small></div><div><b>${P.length}</b><br><small>${T('puntos')}</small></div></div>`;
+  v.innerHTML=`<div class="mrTec" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:8px 0"><div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${fH(s/3600)}</b><br><small>${T('tiempo')}</small></div><div><b>${P.length}</b><br><small>${T('puntos')}</small></div></div>`;
   if(MAP){MAP.draw();}}
 function salidas(){const S=ls.get('bnaSalidas',[]),grab=GR.on||(GR.L&&GR.L.pts&&GR.L.pts.length);
   abre(`<div class="card"><b>⏺️ ${T('Grabar una salida')}</b>
