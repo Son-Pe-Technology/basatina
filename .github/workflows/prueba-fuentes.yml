@@ -14,9 +14,8 @@ jobs:
           sparse-checkout: tools
       - run: |
           mkdir -p pub
-          echo "=AVISOS"; BN_SALIDA=pub/avisos.json python3 tools/avisos_json.py; cat pub/avisos.json; echo
-          (cd tools; python3 -c "
-          import avisos_json as a; a.AEMET+='x'; print('sin AEMET', a.avisos())
-          import ia_tiempo as i,datetime; a.AEMET=a.AEMET[:-1]; h=datetime.date.today(); print('IA hoy',i.avisos(h)); a.AEMET+='x'; print('IA sin AEMET',i.avisos(h)); i.METEOALARM+='x'; print('IA sin nada',i.avisos(h))
-          import luz; b=luz.baja; luz.baja=lambda u: (_ for _ in ()).throw(OSError('caída')) if 'esios' in u else b(u); print('LUZ sin ESIOS',luz.precio(h)[:3]); luz.baja=lambda u: (_ for _ in ()).throw(OSError('caída')); print('LUZ sin nada',luz.precio(h))")
-          python3 tools/aire_json.py; head -c 300 pub/aire.json
+          echo "=AVISOS"; date -u; U=www.euskalmet.euskadi.eus/vamet/radar_kapildui_detail/intensity/today/
+          for A in "BasatiNA/1.0" "Mozilla/5.0 (Linux; Android) ControlRioArga/1.0"; do for h in https http; do echo "-- $h · $A"; curl -s -m 30 -A "$A" -D - -o l.html "$h://$U" | grep -iE "^HTTP|^location|^server|access-control"; wc -c l.html; done; done
+          curl -sL -m 30 --max-redirs 5 -A "BasatiNA/1.0" "https://$U" -o l.html -w "%{http_code} %{num_redirects} %{url_effective}\n"
+          sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sed -n '50,80p'; echo; sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sort -k2,3 | tail -4
+          F=$(sed 's/<[^>]*>/ /g' l.html | grep webmet00 | sort -k2,3 | tail -1 | grep -o 'webmet00-[0-9]*.png'); curl -s -m 30 -D - -o i.png "https://$U$F" | grep -iE "^HTTP|^location|last-mod|access-control"; file i.png
