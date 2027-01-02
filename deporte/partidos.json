@@ -235,20 +235,6 @@
    "res": ""
   },
   {
-   "id": "osa20270102",
-   "dep": "futbol",
-   "comp": "LaLiga (Primera División)",
-   "o": 1,
-   "gen": "m",
-   "loc": "Real Sociedad",
-   "vis": "Osasuna",
-   "f": "2027-01-02",
-   "h": "18:30",
-   "lugar": "",
-   "url": "https://www.laliga.com/clubes/c-a-osasuna/proximos-partidos",
-   "res": ""
-  },
-  {
    "id": "aje40889f44e3",
    "dep": "ajedrez",
    "comp": "Campeonatos navarros",
@@ -86254,6 +86240,20 @@
    "org": "Lizarraldea Mtb C.D.",
    "url": "https://fnciclismo.es/",
    "res": ""
+  },
+  {
+   "id": "osa20270102",
+   "dep": "futbol",
+   "comp": "LaLiga (Primera División)",
+   "loc": "Real Sociedad",
+   "vis": "Osasuna",
+   "f": "2027-01-02",
+   "h": "18:30",
+   "lugar": "",
+   "url": "https://www.laliga.com/clubes/c-a-osasuna/proximos-partidos",
+   "res": "1-1",
+   "gen": "m",
+   "o": 1
   }
  ]
 }
