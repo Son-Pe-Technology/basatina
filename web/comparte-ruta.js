@@ -185,14 +185,15 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
     <button type="button" id="crDb">${ruI('map-trifold',26)}<span><b>Dibujarla en el mapa</b><small>Tocas el mapa y el camino se traza solo</small></span></button>
     <button type="button" id="crEl">${ruI('download-simple',26)}<span><b>Subir un archivo GPX</b><small>El que sacas del reloj o de otra app de monte</small></span></button>
     <button type="button" id="crSt" aria-expanded="false" aria-controls="crStP">${ruI('download-simple',26)}<span><b>Traerla de Strava</b><small>Te explicamos cómo, paso a paso</small></span></button></div>
-   <div id="crStP" class="note" hidden style="margin-top:10px;line-height:1.55"><b>La app de Strava no deja sacar el archivo; su web, sí.</b>
-    <div style="margin-bottom:12px"><div style="margin-top:10px"><b>1.</b> Copia esta dirección y pégala en el navegador del móvil (Chrome, por ejemplo):<input id="crStU" class="town" readonly value="https://www.strava.com/athlete/training" aria-label="Dirección de tus actividades en Strava" style="width:100%;box-sizing:border-box;margin:6px 0;padding:10px;font-size:14px"><button type="button" class="btn" id="crStC">Copiar la dirección</button></div>
-    <div style="margin-top:10px"><b>2.</b> Entra con tu cuenta de Strava y abre tu actividad.</div>
-    <div style="margin-top:4px">¿Sale «No es un enlace válido para Strava»? No hagas caso: es la app de Strava. Sigue en el navegador.</div>
-    <div style="margin-top:4px">¿Se te abre la app? Vuelve al navegador y pega la dirección en una pestaña privada o de incógnito.</div>
-    <div style="margin-top:10px"><b>3.</b> Pulsa los tres puntos y elige <b>Exportar GPX</b>.</div>
-    <div style="margin-top:4px">¿No los ves? Añade <b>/export_tcx</b> al final de la dirección y pulsa Intro.</div>
-    <div style="margin-top:10px"><b>4.</b> El archivo se guarda en Descargas. Vuelve aquí y elígelo.</div></div>
+   <div id="crStP" class="note" hidden style="margin-top:10px;line-height:1.55"><div id="crStA"></div><b>La app de Strava no deja sacar el archivo; su web, sí.</b>
+    <div style="margin-bottom:12px"><div style="margin-top:10px"><b>1.</b> Abre Chrome, pega esta dirección y entra con tu cuenta de Strava:<input id="crStU" class="town" readonly value="https://www.strava.com/login" aria-label="Dirección para entrar en Strava" style="width:100%;box-sizing:border-box;margin:6px 0;padding:10px;font-size:14px"><button type="button" class="btn" id="crStC">Copiar la dirección</button></div>
+    <div style="margin-top:4px">¿Sale «No es un enlace válido para Strava»? No hagas caso: es la app de Strava. Sigue en Chrome.</div>
+    <div style="margin-top:10px"><b>2.</b> En la app de Strava, abre tu actividad y pulsa Compartir y <b>Copiar enlace</b>.</div>
+    <div style="margin-top:10px"><b>3.</b> Pega el enlace en Chrome y espera a que se abra la actividad.</div>
+    <div style="margin-top:10px"><b>4.</b> Toca la dirección, borra lo que haya detrás del número y pega esto:<input id="crStV" class="town" readonly value="/export_tcx" aria-label="Texto para añadir a la dirección" style="width:100%;box-sizing:border-box;margin:6px 0;padding:10px;font-size:14px"><button type="button" class="btn" id="crStD">Copiar /export_tcx</button></div>
+    <div style="margin-top:4px">Queda así: strava.com/activities/123456789/export_tcx</div>
+    <div style="margin-top:10px"><b>5.</b> Pulsa Intro y se descarga. <b>No abras el archivo</b>: vuelve aquí y elígelo.</div>
+    <div style="margin-top:4px">¿Estás en un ordenador? Abre tu actividad en strava.com, pulsa los tres puntos y elige Exportar GPX.</div></div>
     <button type="button" class="btn pri" id="crStF" style="width:100%">Ya lo tengo: elegir el archivo</button>
     <div style="margin-top:8px">Solo rutas que hayas hecho tú, no las de otra persona.</div></div>
    <div id="crSL"></div><input type="file" id="crF" accept=".gpx,.tcx,application/gpx+xml,application/vnd.garmin.tcx+xml" style="display:none">
@@ -208,12 +209,12 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
    <label class="ck"><input type="checkbox" id="crB"><span>Tengo 14 años o más y he leído la <a href="#" id="crP">política de privacidad</a>.</span></label>
    <div class="row" style="margin-top:14px"><button class="btn pri" id="crS" style="flex:1">${PRUEBA?'Terminar la prueba':'Enviar para revisar'}</button></div><div class="note" id="crMs" role="status" style="margin-top:8px"></div></div>
   ${PRUEBA?'':'<div class="card"><b>Mis rutas</b><div id="crMi"><div class="note" style="margin-top:4px">Cargando…</div></div></div>'}`;
-  el.querySelectorAll('.crT button').forEach(b=>b.onclick=()=>{TIPO=b.dataset.g;tipo();rehaz();});$('crSb').onchange=()=>{SUB=$('crSb').value;tipo();rehaz();};tipo();
+  el.querySelectorAll('.crT button').forEach(b=>b.onclick=()=>{TIPO=b.dataset.g;tipo();if(COMP)llega();else rehaz();});$('crSb').onchange=()=>{SUB=$('crSb').value;tipo();rehaz();};tipo();
   $('crEl').onclick=()=>{$('crSL').innerHTML='';$('crF').click();};
   $('crSt').onclick=()=>{const c=$('crStP');c.hidden=!c.hidden;$('crSt').setAttribute('aria-expanded',!c.hidden);};
   $('crStF').onclick=()=>$('crEl').onclick();
-  $('crStC').onclick=async()=>{const u=$('crStU');let ok=false;try{await navigator.clipboard.writeText(u.value);ok=true;}catch(e){u.focus();u.select();try{ok=document.execCommand('copy');}catch(_){}}
-    $('crStC').textContent=ok?'Dirección copiada':'Mantén pulsada la dirección para copiarla';};
+  const copia=(b,i,t)=>{$(b).onclick=async()=>{const u=$(i);let ok=false;try{await navigator.clipboard.writeText(u.value);ok=true;}catch(e){u.focus();u.select();try{ok=document.execCommand('copy');}catch(_){}}$(b).textContent=ok?t:'Mantén pulsado el texto para copiarlo';};};
+  copia('crStC','crStU','Dirección copiada');copia('crStD','crStV','Copiado');
   $('crDb').onclick=()=>{if(window.bnDibujaRuta)bnDibujaRuta(TIPO);};
   $('crSa').onclick=()=>{const c=$('crSL');if(c.innerHTML){c.innerHTML='';return;}let S=[];try{S=JSON.parse(localStorage.getItem('bnaSalidas')||'[]');}catch(e){}
     if(!S.length){c.innerHTML='<div class="note" style="margin-top:10px;line-height:1.5">Todavía no tienes ninguna. Graba la próxima en Mi diario, en «Mis salidas con el GPS».</div>';return;}
@@ -223,7 +224,7 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
   $('crF').onchange=async()=>{const f=$('crF').files[0];if(!f)return;R=null;$('crV').innerHTML='';$('crR').style.display='none';const m=t=>{$('crM').textContent=t;};
     if(f.size>25e6){$('crF').value='';return m('❌ El archivo es demasiado grande.');}if(/\.(fit|gz|zip)$/i.test(f.name)){$('crF').value='';pb({fallo:1});return m('❌ Ese archivo es el «original» del reloj y no lo podemos leer. En Strava elige «Exportar GPX».');}m('Preparando la ruta…');
     try{const t=await f.text();$('crF').value='';if(await pon(t))pb({f:/\.tcx$/i.test(f.name)?'TCX':'GPX'});else pb({fallo:1});}catch(e){R=null;m('❌ '+e.message);}};
-  $('crS').onclick=()=>envia(p);mias();if(PEND){const s=PEND;PEND=null;usa(s);}}
+  $('crS').onclick=()=>envia(p);mias();if(PEND){const s=PEND;PEND=null;usa(s);}else if(COMP)llega();}
 // pinta lo que cambia con el tipo elegido
 function tipo(){const g=TIPO;$('crBox').querySelectorAll('.crT button').forEach(b=>{b.classList.toggle('on',b.dataset.g===g);b.setAttribute('aria-pressed',b.dataset.g===g);});
   $('crSbL').style.display=g==='bici'?'':'none';$('crSb').value=SUB;$('crRe').style.display=g?'':'none';
@@ -245,6 +246,21 @@ async function usa(s){const m=t=>{$('crM').textContent=t;};R=null;$('crV').inner
   if(s.tipo==='dibujada'){TIPO=s.modo==='bici'||s.modo==='moto'?s.modo:'pie';tipo();}else if(!TIPO){TIPO='pie';tipo();}
   if(s.recta)return m('❌ Esta ruta va en línea recta entre los puntos, sin seguir los caminos. Dibújala otra vez con conexión.');
   if(await pon(deSalida(s))){if(s.n&&!/^(Mi ruta|Salida)\b/.test(s.n))$('crN').value=s.n.slice(0,80);$('crV').scrollIntoView({behavior:'smooth',block:'center'});}}
+// 2 ene. 2027: BasatiNA en «Compartir» de Strava y en «Abrir con» de los archivos GPX y TCX (necesita la APK que trae takeCompartido).
+// De Strava solo llega el enlace: se abre su descarga en el navegador, con la cuenta de la persona. BasatiNA no lee nada de Strava.
+let COMP=null;
+function crAbrir(){let c=null;try{c=JSON.parse(AndroidNet.takeCompartido()||'null');}catch(e){}if(!c)return;COMP=c;TIPO='';showTab('comparteruta');}
+function llega(){const c=COMP;if(!c||!$('crBox')||!$('crM'))return;
+  if(!TIPO){$('crTN').textContent=c.t==='archivo'?'Ya tenemos tu archivo. Dinos cómo hiciste la ruta para seguir.':'Dinos cómo hiciste la ruta para seguir.';return;}
+  COMP=null;
+  if(c.t==='archivo'){if(/\.(fit|gz|zip)$/i.test(c.n||'')){$('crM').textContent='❌ Ese archivo es el «original» del reloj y no lo podemos leer. Tiene que ser un GPX o un TCX.';return;}pon(c.x);return;}
+  if(c.t!=='strava'){$('crM').textContent=c.t==='grande'?'❌ El archivo es demasiado grande.':c.t==='error'?'❌ No se ha podido leer el archivo. Prueba con «Subir un archivo GPX».':'❌ Eso no es el enlace de una actividad de Strava.';return;}
+  $('crStP').hidden=false;$('crSt').setAttribute('aria-expanded','true');
+  if(!/^\d{1,20}$/.test(c.id||'')){$('crM').textContent='No hemos podido abrir ese enlace. Sigue los pasos de arriba.';return;}
+  $('crStA').innerHTML='<button type="button" class="btn pri" id="crStG" style="width:100%">Descargar mi ruta de Strava</button><div style="margin:8px 0 14px">Se abre el navegador. La primera vez tendrás que entrar con tu cuenta de Strava. Cuando se descargue, vuelve aquí y elige el archivo.</div>';
+  $('crStG').onclick=()=>{let ok=false;try{ok=AndroidNet.abreNavegador('https://www.strava.com/activities/'+c.id+'/export_tcx');}catch(e){}if(!ok)$('crM').textContent='No se ha podido abrir el navegador. Sigue los pasos de arriba.';};
+  $('crStA').scrollIntoView({behavior:'smooth',block:'center'});}
+window.crAbrir=crAbrir;if(window.AndroidNet&&AndroidNet.takeCompartido)addEventListener('load',()=>setTimeout(crAbrir,800));
 function desde(s){PEND=s;showTab('comparteruta');}
 function ver(){$('crV').innerHTML=`<canvas id="crMapa"></canvas><div class="note" style="margin-top:6px;line-height:1.5">En verde, lo que se enviará. En gris, los 200 metros del principio y del final, que se quitan por si empieza en tu casa. ${R.org==='dibujada'?'':'También se han borrado las fechas y las horas.'}</div>
    <div class="crD"><div><b>${ruF(R.km)} km</b>Distancia</div><div><b>${R.up} m</b>Subida</div><div><b>${ruH(horas(R.km,R.up,R.dn,R.tp))}</b>Sin paradas</div></div>`;
