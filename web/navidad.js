@@ -5,14 +5,14 @@
    - No tapan nada: los toques pasan a través. Con el botón ❄️ de la tira se quita y se pone la nieve, y se recuerda.
    - Para gastar poca batería: pocos copos, 30 imágenes por segundo, y parada fuera del Inicio o con la app tapada.
    - Con «reducir movimiento» en el móvil: luces fijas y sin nieve. En el Modo Aitona, sin nieve.
-   Del 24 de diciembre al 6 de enero (incluidos), todos los años. Se quita sola.
+   Del 24 de diciembre al 1 de enero (incluidos), todos los años. Se quita sola. (Hasta el 2 ene. 2027 duraba hasta Reyes; Pedro pidió quitarla ya.)
    🍇 Nochevieja y Año Nuevo (31 dic. 2026, lo pidió Pedro): el 31 de diciembre y el 1 de enero caen racimos y uvas sueltas en vez de copos.
-   El 2 de enero vuelven los copos solos. Para probar las uvas otro día: localStorage.bnaUvas='1'.
+   Para probar las uvas otro día: localStorage.bnaUvas='1'.
    Para probarlo otro día: localStorage.bnaNavidad='1' (y quitarlo luego).
    ===================================================================== */
 (function(){
 const toca=()=>{let p=false;try{p=localStorage.getItem('bnaNavidad')==='1';}catch(e){}
-  const d=new Date(),m=d.getMonth(),n=d.getDate();return p||(m===11&&n>=24)||(m===0&&n<=6);};
+  const d=new Date(),m=d.getMonth(),n=d.getDate();return p||(m===11&&n>=24)||(m===0&&n===1);};
 if(!toca())return;
 const esUvas=()=>{try{if(localStorage.getItem('bnaUvas')==='1')return true;}catch(e){}const d=new Date(),m=d.getMonth(),n=d.getDate();return(m===11&&n===31)||(m===0&&n===1);};
 let uvas=esUvas();
@@ -77,7 +77,7 @@ function pinta(t){raf=requestAnimationFrame(pinta);const dt=t-ant;if(dt<32)retur
   for(let i=0;i<F.length;i++){const f=F[i];f.y+=f.v*s;f.o+=s*.9;if(f.y>H+20){F[i]=nuevo(true);continue;}
     const l=uvas?(f.t?f.r*1.9:f.r*4.2):(f.t?f.r*1.3:f.r*2);x.save();x.globalAlpha=uvas?Math.max(.85,f.p):f.p;x.translate(f.x+Math.sin(f.o)*f.a,f.y);x.rotate(uvas?Math.sin(f.o)*.35:f.o*f.g);x.drawImage((uvas?DU:DB)[f.t],-l/2,-l/2,l,l);x.restore();}}
 const enInicio=()=>sec.offsetParent!==null;
-function mira(){const u=esUvas();if(u!==uvas){uvas=u;F=[];ancho=0;ponBot();}const ini=enInicio();caja.style.display=ini?'':'none';if(ini)luces();
+function mira(){const u=esUvas();if(u!==uvas){uvas=u;F=[];ancho=0;ponBot();}const ini=enInicio()&&toca();caja.style.display=ini?'':'none';if(ini)luces();
   const si=!quieto&&nieve&&!document.hidden&&enInicio()&&!document.body.classList.contains('aitona')&&toca();
   if(si&&!raf){if(!cv.isConnected)document.body.appendChild(cv);cv.style.display='';if(!F.length||W!==innerWidth||H!==innerHeight)mide();ant=performance.now();raf=requestAnimationFrame(pinta);}
   else if(!si&&raf){cancelAnimationFrame(raf);raf=0;cv.style.display='none';}}
