@@ -348,8 +348,12 @@ async function termina(){if(GR.nat){leeNat();clearInterval(GR.poll);try{GB().gra
   const P=(GR.L&&GR.L.pts)||[];if(P.length<3){GR.L=null;ls.set('bnaSalidaActiva',null);salidas();return alert(T('La salida es demasiado corta para guardarla.'));}
   const n=prompt(T('Nombre de la salida'),T('Salida')+' '+new Date(GR.L.t0).toLocaleDateString('es-ES'));
   const s={n:(n||'').trim()||T('Salida'),tipo:'grabada',modo:'pie',crudo:P.map(p=>[p[0],p[1]]),lin:r6(aligera(P.map(p=>[p[0],p[1]]))),km:largo(P),dur:Math.round((P[P.length-1][2]-P[0][2])/1000),f:GR.L.t0,ajustada:false};
-  if(guarda(s)){GR.L=null;ls.set('bnaSalidaActiva',null);}
-  await ajusta(s.id);salidas();}
+  if(!guarda(s))return salidas();
+  GR.L=null;ls.set('bnaSalidaActiva',null);
+  const b=$('mrGr');if(b){b.disabled=true;b.textContent=T('Guardando la salida…');}
+  await ajusta(s.id);if(mr.style.display==='none')return;
+  // 2 ene. 2027 (Pedro): al terminar se ve la salida y se pregunta si la quiere compartir
+  if(window.CRX&&CRX.ve()&&largo(s.lin)>=1400){await ficha(s.id,true);window.scrollTo(0,0);}else salidas();}
 // ajustar a los caminos y poner alturas (si hay servidor y conexión; si no, se reintenta al abrir la salida)
 async function ajusta(id){const S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if(!s||s.ajustada)return;const base=await casa();if(!base)return;
   const C=s.crudo||s.lin;let L=null;
@@ -376,14 +380,19 @@ function salidas(){const S=ls.get('bnaSalidas',[]),grab=GR.on||(GR.L&&GR.L.pts&&
       x.fillStyle='#1e88e5';x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.arc(a,b,7,0,7);x.fill();x.stroke();}});
     const L=GR.L.pts;if(L.length){MAP.la=L[L.length-1][0];MAP.lo=L[L.length-1][1];MAP.z=80;MAP.draw();MAP.base();}else{MAP.z=8;MAP.draw();MAP.base();}vivo();}
   mr.querySelectorAll('.mrS').forEach(d=>d.onclick=()=>ficha(+d.dataset.id));}
-async function ficha(id){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if(!s)return;
+async function ficha(id,nueva){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if(!s)return;
   if(s.tipo==='grabada'&&!s.ajustada){await ajusta(id);S=ls.get('bnaSalidas',[]);s=S.find(x=>x.id===id)||s;}
-  abre(`<div class="card"><b>${s.tipo==='dibujada'?'✏️':'🥾'} ${X(s.n)}</b><div class="note">${new Date(s.f).toLocaleString('es-ES',{dateStyle:'long',timeStyle:'short'})}${s.tipo==='grabada'?(s.caminos?' · '+T('ajustada a los caminos'):s.ajustada?'':' · '+T('sin ajustar (falta conexión o servidor)')):''}</div>
+  const pre=nueva?`<div class="card" id="mrPre" style="border:2px solid #1f5a22"><b style="font-size:19px">${T('¿Quieres compartir esta ruta?')}</b>
+    <div class="note" style="margin:6px 0 10px;line-height:1.5">${T('Ya está guardada en tu móvil. Si la compartes, otras personas podrán hacerla. Dinos cómo has ido:')}</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${[['pie','A pie'],['bici','En bici'],['moto','En moto']].map(([k,t])=>`<button class="btn" data-c="${k}" style="min-height:52px;background:#1f5a22;border-color:#1f5a22;color:#fff;font-weight:800">${T(t)}</button>`).join('')}</div>
+    <button class="btn" id="mrNoC" style="width:100%;margin-top:8px;min-height:46px">${T('No, solo para mí')}</button></div>`:'';
+  abre(pre+`<div class="card"><b>${s.tipo==='dibujada'?'✏️':'🥾'} ${X(s.n)}</b><div class="note">${new Date(s.f).toLocaleString('es-ES',{dateStyle:'long',timeStyle:'short'})}${s.tipo==='grabada'?(s.caminos?' · '+T('ajustada a los caminos'):s.ajustada?'':' · '+T('sin ajustar (falta conexión o servidor)')):''}</div>
     <canvas id="mrMapa" class="amMap" style="height:300px;margin-top:6px"></canvas>${resumen(s.km,s.alt,s.modo,s.dur)}<canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
     <button class="btn" id="mr3d" style="width:100%;margin-top:6px;background:#1f3b57;border-color:#1f3b57;color:#fff;${window.vista3D?'':'display:none'}">🏔️ ${T('Ver en 3D')}</button>
     <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrBorS">🗑️ ${T('Borrar')}</button></div>
-    ${window.CRX&&CRX.ve()?`<button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff">🥾 ${T('Compartir esta ruta')}</button>`:''}</div>`);
+    ${window.CRX&&CRX.ve()&&!nueva?`<button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff">🥾 ${T('Compartir esta ruta')}</button>`:''}</div>`);
   if($('mrCom'))$('mrCom').onclick=()=>CRX.desde(s);
+  if(nueva){mr.querySelectorAll('#mrPre [data-c]').forEach(b=>b.onclick=()=>CRX.desde(s,b.dataset.c));$('mrNoC').onclick=salidas;}
   $('mrVolver').onclick=salidas;
   MAP=mapa('mrMapa',(x,P)=>{linea(x,P,s.lin,s.tipo==='dibujada'?'#d32f2f':'#1e88e5',4);marca(x,P,s.lin[0],'#2e9e4f','S');marca(x,P,s.lin[s.lin.length-1],'#d32f2f','F');},null,s.lin);
   perfil($('mrPerf'),s.alt,s.km);
