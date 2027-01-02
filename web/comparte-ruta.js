@@ -188,6 +188,8 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
    <div id="crStP" class="note" hidden style="margin-top:10px;line-height:1.55"><b>La app de Strava no deja sacar el archivo; su web, sí.</b>
     <div style="margin-bottom:12px"><div style="margin-top:10px"><b>1.</b> Copia esta dirección y pégala en el navegador del móvil (Chrome, por ejemplo):<input id="crStU" class="town" readonly value="https://www.strava.com/athlete/training" aria-label="Dirección de tus actividades en Strava" style="width:100%;box-sizing:border-box;margin:6px 0;padding:10px;font-size:14px"><button type="button" class="btn" id="crStC">Copiar la dirección</button></div>
     <div style="margin-top:10px"><b>2.</b> Entra con tu cuenta de Strava y abre tu actividad.</div>
+    <div style="margin-top:4px">¿Sale «No es un enlace válido para Strava»? No hagas caso: es la app de Strava. Sigue en el navegador.</div>
+    <div style="margin-top:4px">¿Se te abre la app? Vuelve al navegador y pega la dirección en una pestaña privada o de incógnito.</div>
     <div style="margin-top:10px"><b>3.</b> Pulsa los tres puntos y elige <b>Exportar GPX</b>.</div>
     <div style="margin-top:4px">¿No los ves? Añade <b>/export_tcx</b> al final de la dirección y pulsa Intro.</div>
     <div style="margin-top:10px"><b>4.</b> El archivo se guarda en Descargas. Vuelve aquí y elígelo.</div></div>
