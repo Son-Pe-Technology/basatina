@@ -3,12 +3,11 @@
 La app los pide al EMSC (Centro Sismológico Euromediterráneo). Si no contesta, lee esta copia: rama «sismo», vivo.json.
 Este robot pregunta, por orden, a los organismos de FUENTES y se queda con el primero que conteste bien. Todos usan la norma FDSN (texto).
 No se mezclan: cada uno calcula la hora y la magnitud a su manera, y el mismo terremoto saldría dos veces. Se guarda de quién es.
-Si no contesta ninguno, no se publica nada. Formato de q, el de web/sismo.js: [hora UTC, lat, lon, km, magnitud, tipo, id del EMSC o «», zona].
+El IGN no tiene este servicio en la dirección probada (2 ene. 2027: 404). Si no contesta ninguno, no se publica nada. Formato de q, el de web/sismo.js: [hora UTC, lat, lon, km, magnitud, tipo, id del EMSC o «», zona].
 """
-import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 S, W, N, E = 41.7, -2.9, 43.6, -0.4; DIAS = 31
 FUENTES = [("EMSC", "Centro Sismológico Euromediterráneo (EMSC)", "https://www.seismicportal.eu/fdsnws/event/1/query"),
-           ("IGN", "Instituto Geográfico Nacional", "https://fdsnws.sismologia.ign.es/fdsnws/event/1/query"),
            ("RENASS", "Red sísmica francesa (BCSF-Rénass)", "https://api.franceseisme.fr/fdsnws/event/1/query")]
 
 
@@ -26,10 +25,14 @@ def lee(clave, u):
         try: m, la, lo = float(e["magnitude"]), float(e["latitude"]), float(e["longitude"])
         except (KeyError, ValueError): continue
         if not (S <= la <= N and W <= lo <= E) or m < .5: continue
+        z = e.get("eventlocationname", ""); f = re.match(r"(.+?) of magnitude [\d.]+,?\s*(?:near (?:of )?)?(.*?)\s*(?:\(.*\))?$", z, re.I)
+        if f:                                            # red francesa: «Earthquake of magnitude 0.7, near Pau (France)»
+            if not re.search("earthquake", f.group(1), re.I): continue      # voladuras de cantera y similares, no
+            z = "Cerca de " + f.group(2) if f.group(2) else ""
         h = e["time"].rstrip("Z")[:19]; datetime.datetime.fromisoformat(h)
         try: k = round(abs(float(e.get("depth/km") or 0)), 1)
         except ValueError: k = 0
-        out.append([h, round(la, 3), round(lo, 3), k, round(m, 1), e.get("magtype", ""), e.get("eventid", "") if clave == "EMSC" else "", e.get("eventlocationname", "").title()])
+        out.append([h, round(la, 3), round(lo, 3), k, round(m, 1), e.get("magtype", ""), e.get("eventid", "") if clave == "EMSC" else "", z if f else z.title()])
     return sorted(out)
 
 

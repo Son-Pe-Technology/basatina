@@ -1,11 +1,11 @@
-# 🌍 Terremotos del último mes con reservas: EMSC, IGN y red francesa (tools/sismo_vivo.py).
+# 🌍 Terremotos del último mes con reservas: EMSC y red francesa (tools/sismo_vivo.py).
 # Publica vivo.json en la rama «sismo» (un solo commit que se sustituye). Lo lanza el despertador cada 30 minutos.
 name: Terremotos (copia de reserva)
 on:
   schedule:
     - cron: '14,44 * * * *'
   push:
-    branches: [main, sismo-reserva]
+    branches: [main]
     paths: ['tools/sismo_vivo.py', '.github/workflows/sismo-vivo.yml']
   workflow_dispatch:
 permissions:
