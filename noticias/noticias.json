@@ -1,5 +1,5 @@
 {
-"t": "2027-01-02T13:20Z",
+"t": "2027-01-02T13:50Z",
 "items": [
 {
 "t": "Cien euros y una bocina protagonizan insólita historia que sorprende a todos",
@@ -303,13 +303,6 @@
 "c": "Navarra"
 },
 {
-"t": "Susto grande para Peio Etxeberria en el Astelena, y Elordi-Zabaleta se meten en el grupo cabecero",
-"u": "https://www.diariodenavarra.es/noticias/deportes/pelota/2027/01/01/susto-grande-peio-etxeberria-astelena-elordi-zabaleta-meten-grupo-cabecero-847844-47.html",
-"f": "Diario de Navarra",
-"d": "2027-01-01T19:02Z",
-"c": "Navarra"
-},
-{
 "t": "Fotos de las San Silvestre 2026 en varias localidades de Navarra",
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2027/01/01/fotos-san-silvestre-2026-localidades-navarra.html",
 "f": "Diario de Navarra",
@@ -370,6 +363,13 @@
 "u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/01/detenida-pamplona-amenazar-arma-blanca-mujer-embarazada-847814-16.html",
 "f": "Diario de Navarra",
 "d": "2027-01-01T11:15Z",
+"c": "Sucesos"
+},
+{
+"t": "Herido un varón de 44 años al colisionar un coche y patinete en Pamplona",
+"u": "https://www.europapress.es/navarra/noticia-herido-varon-44-anos-colisionar-coche-patinete-pamplona-20270101121428.html",
+"f": "Europa Press",
+"d": "2027-01-01T11:14Z",
 "c": "Sucesos"
 },
 {
@@ -566,13 +566,6 @@
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-baranain-2026.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T14:16Z",
-"c": "Navarra"
-},
-{
-"t": "Gonzalo Miró, y su candidato para el banquillo del Atlético de Madrid por delante de Fernando Torres cuando no esté Simeone: \"Y no digo que Torres no vaya a ser un gran técnico\"",
-"u": "https://www.cope.es/programas/el-partidazo-de-cope/audios/gonzalo-miro-candidato-banquillo-atletico-madrid-delante-fernando-torres-no-simeone-no-digo-torres-no-gran-tecnico-20261231_3502088.html",
-"f": "COPE",
-"d": "2026-12-31T13:41Z",
 "c": "Navarra"
 }
 ]
