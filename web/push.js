@@ -22,8 +22,14 @@ window.puAdmin={puede:()=>{try{return nat()&&!!window.AndroidNet.pushTemas&&JSON
 function manda(){try{if(nat())window.AndroidNet.setPush(JSON.stringify(P()));}catch(e){}}
 
 // pantalla que se abre al tocar un aviso
+/* 2 ene. 2027 (Sonia): takePushTab() solo da la pantalla una vez. Si la app arrancaba despacio y esa pantalla aún no estaba creada, el aviso
+   se perdía y se quedaba en el Inicio. Ahora se guarda y se espera hasta 20 s a que exista, salvo que se toque algo mientras tanto. */
+let PT='',PTiv=0;const ptFin=()=>{clearInterval(PTiv);PTiv=0;PT='';};
+const ptVa=()=>{if(!PT||!document.getElementById('t-'+PT))return false;const t=PT;ptFin();if(typeof menu==='function')menu(false);showTab(t);return true;};
 window.puAbrir=function(){try{if(!nat()||!window.AndroidNet.takePushTab)return;const t=window.AndroidNet.takePushTab();
-  if(t&&/^[a-z0-9_-]{1,30}$/.test(t)&&document.getElementById('t-'+t)){if(typeof menu==='function')menu(false);showTab(t);}}catch(e){}};
+  if(!t||!/^[a-z0-9_-]{1,30}$/.test(t))return;ptFin();PT=t;if(ptVa())return;
+  let n=0;PTiv=setInterval(()=>{try{if(!ptVa()&&++n>80)ptFin();}catch(e){ptFin();}},250);}catch(e){}};
+['touchstart','mousedown'].forEach(e=>addEventListener(e,()=>{if(PTiv)ptFin();},{passive:true,capture:true}));
 setTimeout(window.puAbrir,1500);setTimeout(window.puAbrir,4000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(window.puAbrir,300);});
 
