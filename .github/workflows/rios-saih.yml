@@ -1,12 +1,12 @@
-# 🌊 Los ríos del SAIH Ebro, leídos fuera de casa: tercer camino por si fallan el SAIH en el móvil y el HP (tools/rios_saih.py).
+# 🌊 Los ríos del SAIH Ebro, última lectura del HP guardada fuera de casa: tercer camino de los ríos (tools/rios_saih.py).
 # Publica saih.json en la rama «saih» (un solo commit que se sustituye). Lo lanza el despertador cada 20 minutos.
-name: Ríos del SAIH (reserva)
+name: Ríos (copia de reserva)
 on:
   schedule:
     - cron: '9,39 * * * *'
   push:
     branches: [main, rios-tres]
-    paths: ['tools/rios_saih.py', 'raspberry/rios/rios_avisos.py', '.github/workflows/rios-saih.yml']
+    paths: ['tools/rios_saih.py', '.github/workflows/rios-saih.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,24 +14,16 @@ concurrency: rios-saih
 jobs:
   saih:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            tools
-            raspberry/rios
-      - name: Bajar lo publicado la última vez
-        uses: actions/checkout@v4
-        continue-on-error: true
-        with:
-          ref: saih
-          path: prev
-      - name: Leer el SAIH
+          sparse-checkout: tools
+      - name: Leer el HP
         run: python3 tools/rios_saih.py
       - name: Publicar
         run: |
           [ -f pub/saih.json ] || exit 0
           cd pub && git init -q -b saih && git config user.name "BasatiNA robot" && git config user.email "robot@basatina.es"
-          git add -A && git commit -qm "Ríos del SAIH (reserva)"
+          git add -A && git commit -qm "Ríos (copia de reserva)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saih
