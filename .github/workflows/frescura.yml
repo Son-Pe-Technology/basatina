@@ -24,7 +24,9 @@ jobs:
       - name: Mirar las fechas de los datos
         env:
           GH_TOKEN: ${{ github.token }}
-          SOLO_ESTADO: ${{ github.event.inputs.tarea == 'estado' && '1' || '' }}
+          # Al publicar un cambio («push») tampoco manda correo: el robot que crea un dato nuevo puede tardar unos minutos
+          # más que esta pasada (2 ene. 2027, aire.json). La pasada diaria sí avisa.
+          SOLO_ESTADO: ${{ (github.event_name == 'push' || github.event.inputs.tarea == 'estado') && '1' || '' }}
         run: python3 tools/frescura.py
       - name: Publicar la lista en la rama «estado» (aunque haya algo viejo)
         if: always()
