@@ -1,5 +1,5 @@
 {
- "version": 1425,
+ "version": 1427,
  "apk": 47,
  "files": {
   "abiertos.js": "153f12830bf80884e9676070f44d5d96ef1afd2d",
@@ -332,8 +332,8 @@
   "icono-512-recortable.png": "84768ead211ffa028ab5fac3270bb5f3a87155de",
   "icono-512.png": "bfcc5d0f70efabc25fed3cc844f82f6a1d4e2846",
   "ident-plus.js": "ccb83f974c0396b2acfee5e1ff540e4a1bc1952e",
-  "idiomas.js": "9f5fa8b116beb608c3a6552626e5aa9942c5f590",
-  "index.html": "a361fb34567306edf6993931d03d5da6d7bd1537",
+  "idiomas.js": "6b7cdc97ed774a4b9dd2971ad27095aef295c1a9",
+  "index.html": "2bee4b307a6426640c5a0ae7db949721efaaa8de",
   "inicio-centro.js": "d748e24806cf8defccc6abff4fd38a0da9c3a7d8",
   "inicio-foto.js": "722c85b370e41f0f6ba3d67366a9f47969fd1248",
   "inicio-fotos.js": "0632624a2d0d0c8f22abf8b9226232cde2f6f05e",
@@ -373,7 +373,7 @@
   "menu-emojis.js": "3535bfce76b776301a10afa2cca49d3bc90f95c3",
   "menu-fotos.js": "8859a5719b5cf314507c63b82e544be3579d0778",
   "menu6.js": "5668219c5d05f51a7ee1cc1c38e32a77b2451015",
-  "mis-rutas.js": "f4f2a57e189e4ecdcf2fcd56cf8eb99de830c0da",
+  "mis-rutas.js": "be84e79ddc2f73f49944ffa65fcd2585a446c871",
   "modo-aitona.js": "6164872e88068f8f2cc01801e8218c608cb679ee",
   "montana-datos.js": "c4cae0ff6c122296c4d0a277a4b86a291f2b9970",
   "montana.js": "ce940904dd44eb0cba5734d53a4cea8a46b50ef5",

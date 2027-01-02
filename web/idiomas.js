@@ -2480,3 +2480,96 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
   const R = window.I18N_RU = window.I18N_RU || {}, I = window.I18N || {};
   ['eu', 'en', 'fr'].forEach((l, k) => {R[l] = R[l] || {}; for (const s in T) {if (!(s in R[l])) R[l][s] = T[s][k]; if (I[l] && !(s in I[l])) I[l][s] = T[s][k];}});
 })();
+
+/* 2 ene. 2027 · «Dibuja tu ruta» con el dedo (mis-rutas.js) [euskera, inglés, francés] */
+(function () {
+  const T = {
+    "Busca un pueblo o un sitio": [
+      "Bilatu herri bat edo leku bat",
+      "Search for a town or place",
+      "Cherchez un village ou un lieu"
+    ],
+    "Estoy aquí": [
+      "Hemen nago",
+      "I am here",
+      "Je suis ici"
+    ],
+    "Con el dedo": [
+      "Hatzarekin",
+      "With your finger",
+      "Avec le doigt"
+    ],
+    "Punto a punto": [
+      "Puntuz puntu",
+      "Point by point",
+      "Point par point"
+    ],
+    "No encuentro ese sitio.": [
+      "Ez dut leku hori aurkitzen.",
+      "I can’t find that place.",
+      "Je ne trouve pas ce lieu."
+    ],
+    "No encuentro tu ubicación. Mira si la tienes encendida.": [
+      "Ez dut zure kokapena aurkitzen. Begiratu piztuta duzun.",
+      "I can’t find your location. Check that it is turned on.",
+      "Je ne trouve pas votre position. Vérifiez qu’elle est activée."
+    ],
+    "Busca un sitio arriba o acércate con dos dedos para empezar a dibujar.": [
+      "Bilatu leku bat goian edo hurbildu bi hatzekin marrazten hasteko.",
+      "Search for a place above or zoom in with two fingers to start drawing.",
+      "Cherchez un lieu en haut ou zoomez avec deux doigts pour commencer à dessiner."
+    ],
+    "Pasa el dedo por donde va la ruta: se pega sola a las sendas. Con dos dedos mueves el mapa.": [
+      "Pasatu hatza ibilbidearen gainetik: bakarrik lotzen da bideetara. Bi hatzekin mapa mugitzen duzu.",
+      "Trace the route with your finger: it snaps to the paths by itself. Use two fingers to move the map.",
+      "Tracez l’itinéraire avec le doigt : il se cale tout seul sur les sentiers. Avec deux doigts, vous déplacez la carte."
+    ],
+    "Sigue dibujando desde el punto rojo, o guarda la ruta. Con dos dedos mueves el mapa.": [
+      "Jarraitu marrazten puntu gorritik, edo gorde ibilbidea. Bi hatzekin mapa mugitzen duzu.",
+      "Keep drawing from the red point, or save the route. Use two fingers to move the map.",
+      "Continuez à dessiner depuis le point rouge, ou enregistrez l’itinéraire. Avec deux doigts, vous déplacez la carte."
+    ],
+    "Toca dónde empieza la ruta.": [
+      "Ukitu ibilbidea hasten den lekua.",
+      "Tap where the route starts.",
+      "Touchez l’endroit où commence l’itinéraire."
+    ],
+    "Ahora toca por dónde sigue o dónde acaba.": [
+      "Orain ukitu nondik jarraitzen duen edo non amaitzen den.",
+      "Now tap where it continues or ends.",
+      "Touchez maintenant par où il continue ou se termine."
+    ],
+    "Toca para seguir. Arrastra un punto para moverlo; tócalo para quitarlo.": [
+      "Ukitu jarraitzeko. Arrastatu puntu bat mugitzeko; ukitu kentzeko.",
+      "Tap to continue. Drag a point to move it; tap it to remove it.",
+      "Touchez pour continuer. Faites glisser un point pour le déplacer ; touchez-le pour l’enlever."
+    ],
+    "Toca para seguir.": [
+      "Ukitu jarraitzeko.",
+      "Tap to continue.",
+      "Touchez pour continuer."
+    ],
+    "Aquí saldrán los kilómetros y el desnivel.": [
+      "Hemen agertuko dira kilometroak eta desnibela.",
+      "Distance and elevation will appear here.",
+      "La distance et le dénivelé s’afficheront ici."
+    ],
+    "Buscando el camino…": [
+      "Bidea bilatzen…",
+      "Finding the path…",
+      "Recherche du chemin…"
+    ],
+    "Primero dibuja la ruta en el mapa.": [
+      "Lehenik marraztu ibilbidea mapan.",
+      "Draw the route on the map first.",
+      "Dessinez d’abord l’itinéraire sur la carte."
+    ],
+    "Espera un momento: se está trazando el camino.": [
+      "Itxaron pixka bat: bidea marrazten ari da.",
+      "Wait a moment: the path is being traced.",
+      "Un instant : le chemin est en cours de tracé."
+    ]
+  };
+  const R = window.I18N_RU = window.I18N_RU || {}, I = window.I18N || {};
+  ['eu', 'en', 'fr'].forEach((l, k) => {R[l] = R[l] || {}; for (const s in T) {if (!(s in R[l])) R[l][s] = T[s][k]; if (I[l] && !(s in I[l])) I[l][s] = T[s][k];}});
+})();
