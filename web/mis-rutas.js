@@ -137,14 +137,16 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
     d=r*.8;medios().forEach(({q,i})=>{const e=lejos(px(q),c);if(e<=d){d=e;k={i:i+1,nuevo:1};}});return k;};
   const ll=c=>{const g=m.unproject([c.x,c.y]);return [g.lat,g.lng];};
   // --- el dedo: dibujar («Con el dedo») o arrastrar un punto («Punto a punto»). Se escucha antes que el mapa (captura).
-  let G=null;const LIM=12;   // LIM: ampliación mínima para dibujar con el dedo
+  let G=null;const LIM=12,ROJO=55;   // LIM: ampliación mínima para dibujar con el dedo
   const sitio=e=>{const r=m.getCanvas().getBoundingClientRect(),t=e.touches?e.touches[0]:e;return {x:t.clientX-r.left,y:t.clientY-r.top};};
   const limpiaTrazo=()=>{const t=m.getSource('trazo');if(t)t.setData(vacio);};
   function baja(e){if(!m.getSource('trazo')||!(e.target.closest&&e.target.closest('.maplibregl-canvas-container')))return;
     if(e.touches&&e.touches.length>1){suelta(true);return;}if(e.button)return;
     if(DB.mano==='mover')return;   // un dedo mueve el mapa y no dibuja nada
     const c=sitio(e);
-    if(DB.mano==='dedo'){if(m.getZoom()<LIM)return;G={t:'trazo',P:[c]};}
+    if(DB.mano==='dedo'){if(m.getZoom()<LIM)return;
+      // con la ruta empezada solo se dibuja desde el punto rojo; en otro sitio se mueve el mapa (antes unía el trazo nuevo con la ruta y salían líneas solas)
+      const u=DB.pts[DB.pts.length-1];if(u&&lejos(px(u),c)>ROJO)return;G={t:'trazo',P:[c]};}
     else{const k=bajo(c,24);if(!k)return;G={t:'punto',k,c0:c,mov:false};}
     m.dragPan.disable();}
   function mueve(e){if(!G||(e.touches&&e.touches.length>1))return;const c=sitio(e);
@@ -156,7 +158,7 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
     if(g.t==='punto'){if(g.mov)traza();return;}
     if(nada===true)return;let l=0;for(let i=1;i<g.P.length;i++)l+=lejos(g.P[i-1],g.P[i]);if(l<16)return;   // un toque suelto: lo recoge «click»
     const mpp=78271.5*Math.cos(m.getCenter().lat*Math.PI/180)/Math.pow(2,m.getZoom()),rad=Math.round(Math.min(150,Math.max(10,16*mpp)));
-    const Q=simplifica(g.P),ix=Q.map(q=>g.P.indexOf(q)),G2=g.P.map(ll),u=DB.pts[DB.pts.length-1],sigue=u&&lejos(px(u),Q[0])<45;   // sigue desde donde lo dejó
+    const Q=simplifica(g.P),ix=Q.map(q=>g.P.indexOf(q)),G2=g.P.map(ll),u=DB.pts[DB.pts.length-1],sigue=!!u;   // sigue desde donde lo dejó
     paso();Q.forEach((c,j)=>{if(!j){if(!sigue)DB.pts.push([...G2[0],rad]);return;}
       const D=G2.slice(ix[j-1],ix[j]+1);if(j===1&&sigue)D[0]=[u[0],u[1]];DB.pts.push([...G2[ix[j]],rad,D]);});traza();}
   W.addEventListener('touchstart',baja,{capture:true,passive:true});W.addEventListener('touchmove',mueve,{capture:true,passive:true});
@@ -165,7 +167,7 @@ async function mapaDib(){const W=$('mrMapW');if(!W)return null;
   M.remove=()=>{window.removeEventListener('mousemove',rm);window.removeEventListener('mouseup',ru);try{m.remove();}catch(e){}};
   M.va=(la,lo)=>m.jumpTo({center:[lo,la],zoom:Math.max(14,m.getZoom())});M.cerca=()=>m.getZoom()>=LIM;M.dedo=true;
   m.on('load',()=>{pon();M.draw();pista();});m.on('moveend',()=>{M.draw();pista();});
-  m.on('click',e=>{if(DB.mano==='mover'||DB.mano==='dedo'&&m.getZoom()<LIM)return;
+  m.on('click',e=>{if(DB.mano==='mover'||DB.mano==='dedo'&&(DB.pts.length||m.getZoom()<LIM))return;
     if(DB.mano==='punto'){const k=bajo(e.point,18),n=DB.pts.length;
       if(k&&!k.nuevo){if(k.i>0||n===1){paso();const [q]=DB.pts.splice(k.i,1),s=DB.pts[k.i];if(s&&s[3]){if(k.i&&q[3])s[3]=q[3].concat(s[3].slice(1));else s.length=3;}if(!k.i&&s)s.length=Math.min(s.length,3);traza();}return;}}
     paso();DB.pts.push([e.lngLat.lat,e.lngLat.lng]);traza();});
@@ -188,7 +190,7 @@ function simplifica(P){const dp=(A,tol)=>{if(A.length<3)return A;const a=A[0],b=
 // la frase de ayuda de encima del mapa: dice solo lo que toca hacer ahora
 function pista(){const el=$('mrPista');if(!el)return;const n=DB.pts.length;let t;
   if(DB.mano==='mover')t=!n?'Mueve el mapa hasta donde empieza la ruta y pulsa «Dibujar» o «Punto a punto».':'Mueve el mapa y pulsa «Dibujar» o «Punto a punto» para seguir la ruta.';
-  else if(DB.mano==='dedo'&&MAP&&MAP.dedo)t=!MAP.cerca()?'Acércate más con dos dedos para empezar a dibujar.':n<2?'Pasa el dedo por donde va la ruta: se pega sola a las sendas. Para mover el mapa, pulsa «Mover».':'Sigue dibujando desde el punto rojo, o guarda la ruta. Para mover el mapa, pulsa «Mover».';
+  else if(DB.mano==='dedo'&&MAP&&MAP.dedo)t=!MAP.cerca()?'Acércate más con dos dedos para empezar a dibujar.':n<2?'Pasa el dedo por donde va la ruta: se pega sola a las sendas. Para mover el mapa, pulsa «Mover».':'Sigue dibujando desde el punto rojo. Si arrastras en otro sitio, se mueve el mapa.';
   else t=!n?'Toca dónde empieza la ruta.':n<2?'Ahora toca por dónde sigue o dónde acaba.':MAP&&MAP.dedo?'Toca para seguir. Arrastra un punto para moverlo; tócalo para quitarlo.':'Toca para seguir.';
   el.textContent=T(t);}
 async function dibuja(){DB.mano='mover';abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}</b>
