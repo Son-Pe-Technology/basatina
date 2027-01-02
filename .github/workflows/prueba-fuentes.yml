@@ -14,13 +14,5 @@ jobs:
           sparse-checkout: tools
       - run: |
           mkdir -p pub
-          echo "=AVISOS"; curl -s https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7431_RSS.xml
-          echo; echo "=IGN"; (cd tools; python3 -c "
-          import urllib.request,re,html
-          for p in ('get10dias','get30dias'):
-              t=urllib.request.urlopen(urllib.request.Request('https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/'+p,headers={'User-Agent':'BasatiNA/1.0'})).read().decode('utf-8','replace')
-              F=[[re.sub(r'<[^>]+>|\\s+',' ',c).strip() for c in re.findall(r'<td[^>]*>([\\s\\S]*?)</td>',f)] for f in re.findall(r'<tr[^>]*>([\\s\\S]*?)</tr>',t)]
-              print(p,len(F)); G=[c[:11] for c in F if len(c)>10]
-              print(G[:2],G[-1:]); print([c for c in G if c[4]>'41.3'])
-          ")
-          echo "=RADAR"; for z in za ss; do curl -s -A 'BasatiNA/1.0' "https://www.aemet.es/es/eltiempo/observacion/radar?w=1&p=$z" | grep -oiE '[^"'"'"' ]*(radar)[^"'"'"' ]*\.(gif|png|jpg)' | sort -u | tail -5; done
+          echo "=AVISOS"; curl -s -A 'BasatiNA/1.0' "https://www.aemet.es/es/eltiempo/observacion/radar?w=1&p=za" > r.html; wc -c r.html; grep -oiE '.{0,120}(radar|animac)[^<>]{0,160}' r.html | grep -iE 'js|json|png|gif|tif|ajax|imagenes' | sort -u | head -40
+          for h in 0 10 20 30; do f=$(date -u -d "-$h min" +%Y%m%d%H%M | sed 's/.$/0/'); for n in r8za r8ss r8pb; do curl -s -o /dev/null -w "$f $n %{http_code} %{content_type}\n" "https://www.aemet.es/imagenes_d/eltiempo/observacion/radar/${f}_$n.gif"; done; done
