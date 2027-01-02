@@ -1,6 +1,13 @@
 {
-"t": "2027-01-02T10:50Z",
+"t": "2027-01-02T11:20Z",
 "items": [
+{
+"t": "La pensión media por jubilación en Navarra ha subido un 108% desde 2007, hasta los 1.765 euros",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/pension-media-jubilacion-navarra-subido-108-2007-1-765-euros-847895-15.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T11:02Z",
+"c": "Economía"
+},
 {
 "t": "Miles de personas siguen celebrando Nochevieja en la 'rave' de La Granja d'Escarp (Lleida)",
 "u": "https://www.diariodenavarra.es/noticias/sucesos/2027/01/02/miles-personas-siguen-celebrando-nochevieja-rave-granja-d-escarp-lleida-847886-122.html",
@@ -79,18 +86,18 @@
 "c": "Navarra"
 },
 {
-"t": "Indemnizan a una ciclista que adelantó por la derecha a una furgoneta y chocó con la puerta que abrió el copiloto",
-"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/02/indemnizan-ciclista-adelanto-derecha-furgoneta-choco-puerta-abrio-copiloto-847855-16.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T04:00Z",
-"c": "Deportes"
-},
-{
 "t": "Los proveedores de Volkswagen Navarra necesitan formar y contratar a 1.800 trabajadores a partir de enero: \"Ya tenemos una lista de espera\"",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/proveedores-volkswagen-navarra-necesitan-formar-contratar-1-800-trabajadores-partir-enero-lista-espera-840332-84.html",
 "f": "Diario de Navarra",
 "d": "2027-01-02T04:00Z",
 "c": "Economía"
+},
+{
+"t": "Indemnizan a una ciclista que adelantó por la derecha a una furgoneta y chocó con la puerta que abrió el copiloto",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/02/indemnizan-ciclista-adelanto-derecha-furgoneta-choco-puerta-abrio-copiloto-847855-16.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T04:00Z",
+"c": "Deportes"
 },
 {
 "t": "Dos padres, al mando de Caparroso",
@@ -338,13 +345,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
-"u": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2027/01/01/viviendas-quedan-luz-arguedas-incendio-cableado-electrico-847809-22.html",
-"f": "Diario de Navarra",
-"d": "2027-01-01T09:43Z",
-"c": "Sucesos"
-},
-{
 "t": "Herido un hombre de 47 años en un accidente de tráfico en Lodosa",
 "u": "https://www.europapress.es/navarra/noticia-herido-hombre-47-anos-accidente-trafico-lodosa-20270101103016.html",
 "f": "Europa Press",
@@ -380,6 +380,13 @@
 "c": "Navarra"
 },
 {
+"t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
+"u": "https://www.europapress.es/navarra/noticia-varias-viviendas-quedan-luz-arguedas-incendio-cableado-electrico-20270101100046.html",
+"f": "Europa Press",
+"d": "2027-01-01T09:00Z",
+"c": "Sucesos"
+},
+{
 "t": "Incendio en Arguedas corta electricidad a numerosas viviendas sin causar heridos",
 "u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/un-incendio-en-el-cableado-electrico-deja-sin-luz-a-varias-viviendas-en-arguedas-sin-heridos/",
 "f": "Pamplona Actual",
@@ -401,15 +408,15 @@
 "c": "Navarra"
 },
 {
-"t": "Tras las huellas de los cinco futbolistas polacos de Osasuna: desde las playas del Báltico hasta las minas de Silesia",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/01/huellas-cinco-futbolistas-polacos-osasuna-playas-baltico-minas-silesia-847666-32.html",
+"t": "Real Sociedad - Osasuna: horario y dónde ver en TV el partido de la jornada 18 de LaLiga",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/01/real-sociedad-osasuna-horario-ver-tv-partido-jornada-18-laliga-847771-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T23:05Z",
 "c": "Deportes"
 },
 {
-"t": "Real Sociedad - Osasuna: horario y dónde ver en TV el partido de la jornada 18 de LaLiga",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/01/real-sociedad-osasuna-horario-ver-tv-partido-jornada-18-laliga-847771-32.html",
+"t": "Tras las huellas de los cinco futbolistas polacos de Osasuna: desde las playas del Báltico hasta las minas de Silesia",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/01/huellas-cinco-futbolistas-polacos-osasuna-playas-baltico-minas-silesia-847666-32.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T23:05Z",
 "c": "Deportes"
@@ -623,20 +630,6 @@
 "f": "Diario de Navarra",
 "d": "2026-12-31T11:29Z",
 "c": "Navarra"
-},
-{
-"t": "Navarra cierra el año con aviso amarillo por nevadas en el Pirineo y tormentas en la vertiente cantábrica",
-"u": "https://cadenaser.com/navarra/2026/12/31/navarra-cierra-el-ano-con-aviso-amarillo-por-nevadas-en-el-pirineo-y-tormentas-en-la-vertiente-cantabrica-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-31T10:59Z",
-"c": "El tiempo"
-},
-{
-"t": "Policía Foral despliega un dispositivo especial de prevención y vigilancia con motivo de la Nochevieja",
-"u": "https://cadenaser.com/navarra/2026/12/31/policia-foral-despliega-un-dispositivo-especial-de-prevencion-y-vigilancia-con-motivo-de-la-nochevieja-radio-pamplona/",
-"f": "Cadena SER",
-"d": "2026-12-31T10:52Z",
-"c": "Sucesos"
 }
 ]
 }
