@@ -1131,7 +1131,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
-<script src="fuentes-num.js?v=e4c8697b"></script>
+<script src="fuentes-num.js?v=a2e30146"></script>
 <script src="idiomas.js?v=9f5fa8b1"></script>
 <script src="eu.js?v=9ac3e0bc"></script>
 <script src="plegables.js?v=b6359312"></script>
@@ -1921,19 +1921,33 @@ document.getElementById('tNear').onclick=async()=>{const b=document.getElementBy
 /* ---------- ⚠️ Avisos AEMET (Meteoalarm), aire/polen/UV, sol y luna, nieve ---------- */
 let AVISOS=null,AVT=0;
 const SEVC={Minor:['🟢','Sin riesgo','#2e7d32'],Moderate:['🟡','Aviso amarillo','#f9a825'],Severe:['🟠','Aviso naranja','#ef6c00'],Extreme:['🔴','Aviso rojo','#c62828']};
-async function avisosFetch(){if(Date.now()-AVT<15*60e3&&AVISOS)return AVISOS;let t='';
-  try{if(APP){const r=await netGet('https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain');t=r.body||'';}}catch(e){}
+/* 2 ene. 2027: primero la web de AEMET en directo (canal RSS de Navarra). Meteoalarm los recoge de ahí y va con retraso. Devuelve null si no contesta entera */
+async function avAemet(){try{const r=await Promise.race([netGet('https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7431_RSS.xml'),new Promise(k=>setTimeout(()=>k(null),12000))]),t=r&&r.body||'';return avRss(t);}catch(e){return null;}}
+function avRss(t){const c=t.match(/_(\d{4})(\d\d)(\d\d)(\d\d)(\d\d)\d\d_AFAP7431\.tar\.gz/);
+  if(!/<\/rss>/.test(t)||!c||Date.now()-Date.UTC(c[1],c[2]-1,c[3],c[4],c[5])>30*3600e3)return null;   // AEMET lo rehace al menos una vez al día: uno más viejo no vale
+  const S={amarillo:'Moderate',naranja:'Severe',rojo:'Extreme'},L=[],F=m=>`${m[3]}-${m[2]}-${m[1]}T${m[0]}:00+0${m[4]}:00`;
+  for(const [e] of t.matchAll(/<item>[\s\S]*?<\/item>/g)){const g=k=>{const m=e.match(new RegExp('<'+k+'>([\\s\\S]*?)</'+k+'>'));return m?m[1].trim():'';};
+    if(/^Estado completo/.test(g('title')))continue;const m=g('title').match(/^Aviso\. Nivel (\S+?)\. (.+?)\. (.+)$/),d=[...g('description').matchAll(/(\d\d:\d\d) (\d\d)-(\d\d)-(\d{4}) \S+ \(UTC\+(\d)\)/g)].map(x=>F(x.slice(1)));
+    if(!m||d.length!==2)return null;                       // ha cambiado el formato: mejor Meteoalarm que dejarse un aviso
+    if(S[m[1]])L.push({areaDesc:m[3],severity:S[m[1]],event:m[2],onset:d[0],expires:d[1].replace(/:00\+/,':59+')});}
+  return L;}
+// reserva del aire: la medida de la estación más cercana (MITECO, tools/aire_json.py)
+async function aireMedido(t){try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-casa/aire.json?t='+Math.floor(Date.now()/600000)),j=await r.json();if(Date.now()/1000-j.gen>3*3600)return null;
+  let b=null,D=35;for(const e of j.e){const d=Math.hypot((e[2]-t[2])*Math.cos(t[1]*Math.PI/180)*111,(e[1]-t[1])*111);if(d<D){D=d;b=e;}}
+  return b&&{n:b[0].toLowerCase().replace(/(^|[\s-])\p{L}/gu,c=>c.toUpperCase()).replace(/Upna/,'UPNA'),km:Math.round(D),i:b[3],c:[['Buena','#2e7d32'],['Razonablemente buena','#7cb342'],['Regular','#f9a825'],['Desfavorable','#ef6c00'],['Muy desfavorable','#c62828'],['Extremadamente desfavorable','#6a1b9a']][b[3]-1]};}catch(e){return null;}}
+async function avisosFetch(){if(Date.now()-AVT<15*60e3&&AVISOS)return AVISOS;let t='';const A=APP?await avAemet():null;
+  try{if(APP&&!A){const r=await netGet('https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain');t=r.body||'';}}catch(e){}
   // 31 dic. 2026: el navegador no puede leer Meteoalarm; lee la copia de tools/avisos_json.py. Con más de 3 horas no vale: mejor «no se pudieron leer» que un «sin avisos» viejo
-  let J=null;if(!t||!/<entry/i.test(t)){try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-casa/avisos.json?t='+Math.floor(Date.now()/300000));if(r.ok)J=await r.json();}catch(e){}
+  let J=A?{L:A}:null;if(!J&&(!t||!/<entry/i.test(t))){try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/tiempo-casa/avisos.json?t='+Math.floor(Date.now()/300000));if(r.ok)J=await r.json();}catch(e){}
     if(!J||!Array.isArray(J.L)||Date.now()/1000-J.gen>3*3600){AVISOS=null;avisoBanner();return null;}}
   const g=(e,tag)=>{if(J)return e[tag]||'';const m=e.match(new RegExp('<(?:cap:)?'+tag+'[^>]*>([\\s\\S]*?)</(?:cap:)?'+tag+'>','i'));return m?m[1].replace(/<!\[CDATA\[|\]\]>/g,'').trim():'';};
   const now=new Date(),L=[];for(const e of J?J.L:[...t.matchAll(/<entry[\s\S]*?<\/entry>/gi)].map(m=>m[0])){const area=g(e,'areaDesc');if(!/navarr/i.test(area))continue;
     const sev=g(e,'severity'),exp=new Date(g(e,'expires')),on=new Date(g(e,'onset')||g(e,'effective'));if(!isNaN(exp)&&exp<now)continue;if(sev==='Minor')continue;
     L.push({area,ev:avEs(g(e,'event')||g(e,'title')),sev,on,exp});}
-  L.sort((a,b)=>['Extreme','Severe','Moderate'].indexOf(a.sev)-['Extreme','Severe','Moderate'].indexOf(b.sev));AVISOS=L;AVT=Date.now();avisoBanner();return L;}
+  L.sort((a,b)=>['Extreme','Severe','Moderate'].indexOf(a.sev)-['Extreme','Severe','Moderate'].indexOf(b.sev)||a.on-b.on);AVISOS=L;AVT=Date.now();avisoBanner();return L;}
 /* Meteoalarm da el tipo de aviso en inglés («Moderate wind warning»): lo pasamos a castellano buscando la palabra clave */
-function avEs(ev){const s=(ev||'').toLowerCase(),T=[[/snow|ice/,'nieve y hielo'],[/thunder/,'tormentas'],[/rain.*flood|flood/,'lluvias e inundaciones'],[/rain/,'lluvia'],[/wind/,'viento'],[/fog/,'niebla'],
-  [/high.?temp|heat/,'calor'],[/low.?temp|cold/,'frío'],[/coast/,'fenómenos costeros'],[/forest|fire/,'riesgo de incendios'],[/avalanch/,'aludes'],[/dust/,'polvo en suspensión']];
+function avEs(ev){const s=(ev||'').toLowerCase(),T=[[/snow|ice|nevada/,'nieve y hielo'],[/thunder|tormenta/,'tormentas'],[/rain.*flood|flood/,'lluvias e inundaciones'],[/rain|lluvia/,'lluvia'],[/wind|viento/,'viento'],[/fog|niebla/,'niebla'],
+  [/high.?temp|heat|máxima|calor/,'calor'],[/low.?temp|cold|mínima|frío/,'frío'],[/coast|costero/,'fenómenos costeros'],[/forest|fire/,'riesgo de incendios'],[/avalanch|alud/,'aludes'],[/dust|polvo/,'polvo en suspensión']];
   for(const [r,t] of T)if(r.test(s))return 'Aviso por '+t;return ev;}
 function fmtDT(d){return isNaN(d)?'':d.toLocaleString(LOC,{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});}
 function avisosHTML(L){if(L==null)return '<div class="note">No se pudieron leer los avisos ahora. Consulta aemet.es → Avisos.</div>';
@@ -1959,7 +1973,7 @@ async function extraRender(){const t=TOWNS[TOWN],el=document.getElementById('tEx
     h+=`<div class="kpi"><div><span class="note">🌬️ Calidad del aire</span><b style="color:${aq[1]}">${aq[0]}</b><span class="note">índice europeo ${aqi??'—'}</span></div>
       <div><span class="note">☀️ Índice UV máx. hoy</span><b>${uv}</b><span class="note">${uvt}${uv>=6?' · usa protección':''}</span></div></div>
       <div class="note" style="margin-top:6px">🌼 Polen: ${pol.length?pol.map(x=>`${x[0]} <b>${lv(x[1])}</b>`).join(' · '):'niveles muy bajos o fuera de temporada'}</div>`;}
-  else h+='<div class="note">No se pudo leer la calidad del aire ahora.</div>';
+  else{window.TA_AIRE=await aireMedido(t);h+='<div class="note">No se pudo leer la calidad del aire ahora.</div>';}   // la reserva la pinta tiempo-ahora.js
   h+=`<div class="kpi" style="margin-top:8px"><div><span class="note">🌅 Sol</span><b>${di>=0?hm(d.sunrise[di])+' – '+hm(d.sunset[di]):'—'}</b><span class="note">salida – puesta</span></div>
     <div><span class="note">${m.ico} Luna</span><b>${m.n}</b><span class="note">${m.ill} % iluminada · llena en ${Math.round(m.full)} d · nueva en ${Math.round(m.nw)} d</span></div></div>`;
   el.innerHTML=h;}
@@ -5310,7 +5324,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="horas-mapa.js?v=a94cbfd5"></script>
 <script src="mejoras-sonia.js?v=2c7a1864"></script>
 <script src="filtros-chips.js?v=e9124b12"></script>
-<script src="tiempo-ahora.js?v=67e9f23a"></script>
+<script src="tiempo-ahora.js?v=238697de"></script>
 <script src="accesos-libres.js?v=e8294e54"></script>
 <script src="inicio-fotos.js?v=0632624a"></script>
 <script src="inicio-foto.js?v=722c85b3"></script>

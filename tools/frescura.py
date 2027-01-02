@@ -33,7 +33,7 @@ def _luz(j):   # al día si está el precio de hoy y, desde las 21 h, el de mañ
 gen = lambda j: _ms(j["gen"])
 V = [(["tiempo-casa/pueblos.json"], gen, 3, "El tiempo en los pueblos", "Open-Meteo"), (["tiempo-mapa/tiempo.json", "casa-tiempo.json"], gen, 7, "Mapa del tiempo", "Open-Meteo"),
      (["lluvia/lluvia.json", "casa-lluvia.json"], gen, 2.5, "Lluvia de las próximas horas", "Open-Meteo"), (["radar/rainbow.json"], gen, 2, "Previsión del radar", "Rainbow.ai"),
-     (["tiempo-casa/avisos.json"], gen, 3, "Avisos de mal tiempo", "AEMET · Meteoalarm"), (["aemet/m/31201.json"], lambda j: _iso(j["elab"]), 30, "Previsión oficial de cada municipio", "AEMET"),
+     (["tiempo-casa/avisos.json"], gen, 3, "Avisos de mal tiempo", "AEMET · Meteoalarm"), (["tiempo-casa/aire.json"], gen, 6, "Calidad del aire medida (reserva)", "Ministerio para la Transición Ecológica"), (["aemet/m/31201.json"], lambda j: _iso(j["elab"]), 30, "Previsión oficial de cada municipio", "AEMET"),
      (["noruega/indice.json"], gen, 9, "Previsión de reserva", "Instituto Meteorológico de Noruega"),
      (["estaciones/estaciones.json", "casa-estaciones.json"], lambda j: _iso(j["dia"] + "T12:00"), 54, "Medidas de las estaciones (día anterior)", "Meteo Navarra"),
      (["rios-norte/norte.json", "norte.json"], lambda j: _ms(j["t"]), 3, "Ríos Bidasoa, Baztan y Urumea", "Gobierno de Navarra"),
