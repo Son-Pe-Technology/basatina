@@ -15,12 +15,18 @@
      Las de moto se comprueban con el servidor de rutas: si van por pistas o caminos, no se pueden mandar.
    - Estados: pendiente → publicada | descartada. publicada → quitar (lo pide su autor) → se borra.
    - En la app van aparte de las oficiales: botón «De la gente» (y al buscar), con su etiqueta y el apodo.
+   PRUEBA (2 ene. 2027, Pedro): basatina.es/?prueba=ruta abre la pantalla sin cuenta, para ver si los pasos se entienden. No envía
+   nada: al terminar dice cuánto se ha tardado y deja mandar el resultado por WhatsApp a quien se quiera.
    ABIERTA: con false solo lo ven Pedro y Sonia (no hace falta tocar Firebase: los administradores ya pueden todo).
    Para abrirla: 1) publicar el bloque «rutas_gente» de firestore.rules en Firebase; 2) lanzar «Probar reglas»;
    3) publicar la política de privacidad con su apartado; 4) poner ABIERTA=true.
    ===================================================================== */
 (function(){
 const ABIERTA=false;
+const PRUEBA=/[?&]prueba=ruta\b/.test(location.search);
+// de la prueba: cuándo empezó, qué archivo valió y cuántas veces salió un error (aguanta si el móvil recarga la página)
+const PB=()=>{let o={};try{o=JSON.parse(sessionStorage.getItem('crPB')||'{}');}catch(e){}if(!o.t)o={t:Date.now(),f:'',e:0};return o;};
+const pb=x=>{if(!PRUEBA)return;const o=Object.assign(PB(),x);if(x.fallo){o.e++;delete o.fallo;}try{sessionStorage.setItem('crPB',JSON.stringify(o));}catch(e){}};
 const $=id=>document.getElementById(id);
 const COL='rutas_gente',PATH='rutas/gente.json',DEF={rutas:[]},GR='De la gente',RECORTE=0.2;
 // por tipo: grupo del botón, nombre, km como mucho, salto máximo entre dos puntos, km/h en llano y metros de subida que cuestan una hora
@@ -166,10 +172,11 @@ const tpA=()=>TIPO==='bici'?SUB:TIPO;
 const IC={pie:'<circle cx="13" cy="4" r="2"/><path d="M13 8l-3 5 3 3v5M10 13l-3 8M13 8l2 4 3 1M10 9l-3 2-1 3"/>',bici:'<circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8l4 8H6M9 6h3M15 8l-1-3h3"/>',moto:'<circle cx="5" cy="17" r="3.5"/><circle cx="19" cy="17" r="3.5"/><path d="M19 17L15.500 7.500H13"/><path d="M3 10.500h5.500l2.500-1.800h4.700l1.300 3.600-3 4.700H9.500L8 13.500l-4-1z" fill="currentColor"/>'};
 const icT=g=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[g]}</svg>`;
 function pantalla(){const el=$('crBox');R=null;SRC=null;
-  if(!ve()){el.innerHTML='<div class="card"><div class="note">Esta parte todavía no está abierta.</div></div>';return;}
-  const p=window.CU&&CU.ok()?CU.perfil():null;
+  pb({});
+  if(!ve()&&!PRUEBA){el.innerHTML='<div class="card"><div class="note">Esta parte todavía no está abierta.</div></div>';return;}
+  const p=PRUEBA?{apodo:'Prueba'}:window.CU&&CU.ok()?CU.perfil():null;
   if(!p){el.innerHTML=`<div class="card"><b>Para compartir una ruta necesitas una cuenta</b><div class="note" style="margin-top:6px;line-height:1.5">Es gratis: tu correo y un apodo. La ruta sale con el apodo, nunca con tu correo. Si ya tienes cuenta, entra o confirma el correo.</div><div class="row" style="margin-top:8px"><button class="btn pri" id="crCu">Ir a Mi cuenta</button></div></div>`;$('crCu').onclick=()=>CU.ir('entrar');return;}
-  el.innerHTML=`${ABIERTA?'':'<div class="card" style="border-color:#ffb020"><b>En pruebas</b><div class="note" style="margin-top:4px">Ahora mismo solo la veis Pedro y Sonia.</div></div>'}
+  el.innerHTML=`${PRUEBA?'<div class="card" style="border-color:#ffb020"><b>Esto es una prueba</b><div class="note" style="margin-top:4px;line-height:1.5">Hazla como si fueras a compartir tu ruta de Strava, hasta el botón del final. BasatiNA no guarda ni publica nada.</div></div>':ABIERTA?'':'<div class="card" style="border-color:#ffb020"><b>En pruebas</b><div class="note" style="margin-top:4px">Ahora mismo solo la veis Pedro y Sonia.</div></div>'}
   <div class="card"><b style="font-size:17px">1. ¿Cómo se hace?</b><div class="crT" role="group" aria-label="Tipo de ruta">${['pie','bici','moto'].map(g=>`<button type="button" data-g="${g}">${icT(g)}${DONDE[g]==='Escapadas'?'A pie':DONDE[g]}</button>`).join('')}</div>
    <label class="cr" id="crSbL">¿Por dónde va?<select id="crSb" class="town">${['btt','gravel','carretera'].map(k=>`<option value="${k}">${{btt:'BTT, por monte y senderos',gravel:'Gravel, por pistas y caminos',carretera:'Carretera'}[k]}</option>`).join('')}</select></label>
    <div class="note" id="crTN" style="margin-top:8px;line-height:1.5"></div></div>
@@ -197,8 +204,8 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
    <label class="ck" id="crCaL"><input type="checkbox" id="crCa"><span><b>Se puede ir con carrito</b>: camino ancho y liso, sin escalones.</span></label>
    <label class="ck"><input type="checkbox" id="crA"><span><span id="crAt">He grabado yo esta ruta</span> y dejo que BasatiNA la publique con mi apodo, <b>${E(p.apodo)}</b>. Podré quitarla cuando quiera.</span></label>
    <label class="ck"><input type="checkbox" id="crB"><span>Tengo 14 años o más y he leído la <a href="#" id="crP">política de privacidad</a>.</span></label>
-   <div class="row" style="margin-top:14px"><button class="btn pri" id="crS" style="flex:1">Enviar para revisar</button></div><div class="note" id="crMs" role="status" style="margin-top:8px"></div></div>
-  <div class="card"><b>Mis rutas</b><div id="crMi"><div class="note" style="margin-top:4px">Cargando…</div></div></div>`;
+   <div class="row" style="margin-top:14px"><button class="btn pri" id="crS" style="flex:1">${PRUEBA?'Terminar la prueba':'Enviar para revisar'}</button></div><div class="note" id="crMs" role="status" style="margin-top:8px"></div></div>
+  ${PRUEBA?'':'<div class="card"><b>Mis rutas</b><div id="crMi"><div class="note" style="margin-top:4px">Cargando…</div></div></div>'}`;
   el.querySelectorAll('.crT button').forEach(b=>b.onclick=()=>{TIPO=b.dataset.g;tipo();rehaz();});$('crSb').onchange=()=>{SUB=$('crSb').value;tipo();rehaz();};tipo();
   $('crEl').onclick=()=>{$('crSL').innerHTML='';$('crF').click();};
   $('crSt').onclick=()=>{const c=$('crStP');c.hidden=!c.hidden;$('crSt').setAttribute('aria-expanded',!c.hidden);};
@@ -212,8 +219,8 @@ function pantalla(){const el=$('crBox');R=null;SRC=null;
     c.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{c.innerHTML='';usa(S[+b.dataset.s]);});};
   $('crP').onclick=e=>{e.preventDefault();C().abre(PRIV);};
   $('crF').onchange=async()=>{const f=$('crF').files[0];if(!f)return;R=null;$('crV').innerHTML='';$('crR').style.display='none';const m=t=>{$('crM').textContent=t;};
-    if(f.size>25e6){$('crF').value='';return m('❌ El archivo es demasiado grande.');}if(/\.(fit|gz|zip)$/i.test(f.name)){$('crF').value='';return m('❌ Ese archivo es el «original» del reloj y no lo podemos leer. En Strava elige «Exportar GPX».');}m('Preparando la ruta…');
-    try{const t=await f.text();$('crF').value='';await pon(t);}catch(e){R=null;m('❌ '+e.message);}};
+    if(f.size>25e6){$('crF').value='';return m('❌ El archivo es demasiado grande.');}if(/\.(fit|gz|zip)$/i.test(f.name)){$('crF').value='';pb({fallo:1});return m('❌ Ese archivo es el «original» del reloj y no lo podemos leer. En Strava elige «Exportar GPX».');}m('Preparando la ruta…');
+    try{const t=await f.text();$('crF').value='';if(await pon(t))pb({f:/\.tcx$/i.test(f.name)?'TCX':'GPX'});else pb({fallo:1});}catch(e){R=null;m('❌ '+e.message);}};
   $('crS').onclick=()=>envia(p);mias();if(PEND){const s=PEND;PEND=null;usa(s);}}
 // pinta lo que cambia con el tipo elegido
 function tipo(){const g=TIPO;$('crBox').querySelectorAll('.crT button').forEach(b=>{b.classList.toggle('on',b.dataset.g===g);b.setAttribute('aria-pressed',b.dataset.g===g);});
@@ -253,12 +260,17 @@ async function envia(p){const m=t=>{$('crMs').textContent=t;},n=$('crN').value.t
   if(!$('crA').checked||!$('crB').checked)return m('❌ Marca las dos casillas para poder enviarla.');
   const moto=R.tp==='moto',nin=!moto&&$('crNi').checked,car=R.tp==='pie'&&$('crCa').checked,dif=moto?'':$('crDi').value;
   if((nin||car)&&!/^(Fácil|Moderada)$/.test(dif))return m('❌ Si es apta para niños o para carrito, la dificultad tiene que ser fácil o moderada.');
+  if(PRUEBA)return finPrueba();
   const b=$('crS');b.disabled=true;m('Enviando…');
   try{const u=await C().cmTok(),hora=k=>({fieldPath:k,setToServerValue:'REQUEST_TIME'}),o={n,d,tp:R.tp,nin,car,dif,ap:p.apodo,lin:R.lin,pf:R.pf,km:Math.round(R.km*10)/10,up:R.up,dn:R.dn,circ:R.circ,hor:R.hor,org:R.org,autor:u.uid,estado:'pendiente'};
     await C().fsCommit([{update:{name:C().nom(COL,C().rnd(20)),fields:C().encF(o)},currentDocument:{exists:false},updateTransforms:[hora('creado')]},
       {update:{name:C().nom('limites_rg',u.uid),fields:{}},updateTransforms:[hora('ultimo')]}],u.it);
     toast('✅ ¡Gracias! Hemos recibido tu ruta');pantalla();if(!$('crM'))return;window.scrollTo(0,0);$('crM').textContent='✅ Ruta enviada. La revisamos y, si todo está bien, la publicamos.';
   }catch(e){console.log(COL,e);m('❌ No se pudo enviar. Si acabas de mandar otra, espera un minuto. Si no, revisa la conexión.');b.disabled=false;}}
+function finPrueba(){const o=PB(),min=Math.max(1,Math.round((Date.now()-o.t)/6e4)),t=`Prueba de subir una ruta de Strava a BasatiNA: terminada en ${min} min. Archivo: ${o.f||'ninguno (no usé un archivo)'}. Errores por el camino: ${o.e}. Lo que más me ha costado: `;
+  try{sessionStorage.removeItem('crPB');}catch(e){}
+  $('crBox').innerHTML=`<div class="card"><b style="font-size:18px">Prueba terminada. ¡Gracias!</b><div class="note" style="margin-top:6px;line-height:1.5">Has tardado ${min} min. BasatiNA no ha guardado ni publicado tu ruta.</div>
+   <div class="row" style="margin-top:12px"><a class="btn pri" id="crWa" style="flex:1;text-align:center;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t)}">Contar por WhatsApp cómo me ha ido</a></div></div>`;window.scrollTo(0,0);}
 const EST={pendiente:'Esperando a que la revisemos',publicada:'Publicada',descartada:'No la hemos publicado',quitar:'La estamos quitando'};
 async function mias(){const el=$('crMi');if(!el)return;let L;
   try{const u=await C().cmTok();L=(await C().fsQuery(COL,'autor',u.uid,u.it)).sort((a,b)=>(b.creado||0)-(a.creado||0));}catch(e){el.innerHTML='<div class="note" style="margin-top:4px">Ahora no se han podido mirar.</div>';return;}
@@ -323,6 +335,7 @@ function pinta(caja,lista,hecho){if(!caja)return;
           await publica(o);toast('✅ Publicada en '+donde(o));hecho();}catch(e){m('❌ '+e.message);q('ok').disabled=false;}};};});}
 window.CRX={abierta:ABIERTA,ve,desde,pendientes,pinta,irA,datos,aviso,peques,abre:abreRuta,bici:()=>deGrupo('bici',aBici),moto:()=>deGrupo('moto',aMoto),_t:{fueraDeCarretera,trozos,cod6,pasos,otras,cod,dec,leeGpx,recorta,prepara,aRuta,parecida}};
 svHook('comparteruta',pantalla);
+if(PRUEBA)addEventListener('load',()=>setTimeout(()=>showTab('comparteruta'),300));
 // el mismo botón, en «En bici» y «En moto»
 [['pedalea','bici','en bici'],['moto','moto','en moto']].forEach(([t,g,x])=>{const s=$('t-'+t),c=s&&s.querySelector('.card');if(!c)return;const b=document.createElement('button');b.type='button';b.className='crBt2';b.id='crBt-'+g;b.style.display='none';
   b.innerHTML=`${icT(g).replace('<svg ','<svg width="30" height="30" style="flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round" ')}<span><b>Comparte tu ruta ${x}</b><small>Dibújala en el mapa o sube un archivo.</small></span>`;b.onclick=()=>irA(g);c.after(b);

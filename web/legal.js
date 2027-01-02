@@ -184,7 +184,7 @@
   /* 🍪 4 dic. 2026 (revisión legal): en la WEB se pregunta una vez antes de contar la visita (ley de cookies, art. 22.2 LSSI).
      En la app no sale (allí se desactiva en Preferencias de privacidad). «Sí» y «No» pesan lo mismo, como pide la AEPD. */
   function cartelUso(){try{if(typeof APP!=='undefined'&&APP)return;if(localStorage.getItem('bnaSiUso')||localStorage.getItem('bnaNoUso'))return;}catch(e){return;}
-    if(document.getElementById('bnaUsoQ'))return;
+    if(document.getElementById('bnaUsoQ')||/[?&]prueba=ruta\b/.test(location.search))return;
     // si está abierta otra ventana del primer arranque («proyecto independiente» o la bienvenida de la cuenta), esperar a que se cierre
     if(['bnaOfiModal','cuBv'].some(id=>{const e=document.getElementById(id);return e&&e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';})){setTimeout(cartelUso,1500);return;}
     const q=document.createElement('div');q.id='bnaUsoQ';q.setAttribute('role','dialog');
