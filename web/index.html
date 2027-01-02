@@ -456,6 +456,13 @@ body.bna #pinBox input{background:#F3F6F1!important;border-radius:14px!important
 </head>
 <body>
 <div id="splash" style="position:fixed;inset:0;z-index:100;background:#ffffff;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .6s;overflow:hidden"><img src="sonpe3.jpg" alt="Son&amp;Pe Technology Systems" style="width:92vw;max-width:600px" onerror="this.style.display='none'"></div>
+<script>/* 2 ene. 2027: si la app se recarga sola o Android la cerró hace menos de 10 minutos, ni logo ni Inicio: se sigue donde se estaba (web/donde-estabas.js) */
+(function(){var v=null;try{if(!window.AndroidNet)return;var m=sessionStorage.getItem('bnaTabTras');sessionStorage.removeItem('bnaTabTras');
+var d=JSON.parse(localStorage.getItem('bnaDonde')||'null'),u=+localStorage.getItem('bnaDondeUlt')||0,n=Date.now();
+if(m!==null)v={t:m||'mtiempo',y:d&&d.t===m?d.y:0};
+else if(d&&d.t&&n-d.at<6e5&&n-d.at>=0&&n-u>2e4)v=d;   // si vuelve a caer en menos de 20 s, se empieza por el Inicio (por si falla esa pantalla)
+if(v)localStorage.setItem('bnaDondeUlt',n);}catch(e){v=null;}
+window.BNA_SIGUE=v;if(v){var s=document.getElementById('splash');if(s)s.remove();}})();</script>
 <div class="wrap">
 <header>
   <div class="topbar"><button id="menuBtn" aria-label="Abrir menú">☰</button><img id="logo" alt="" src="logo.png" onerror="this.style.display='none'"><div style="flex:1;min-width:0"><h1>BasatiNA</h1><div id="secTitle" class="note">🏠 Inicio · Navarra</div></div><div id="wx"><div id="wxTop"><span id="wxIco"></span><span id="wxT"></span></div><div id="wxClock"></div><div id="wxDate"></div></div></div>
@@ -5247,7 +5254,7 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <img id="basatina-footer-logo" src="logo.png" alt="BasatiNa" aria-hidden="true">
 <script src="servicios-ui.js?v=eb0b2e70"></script>
 <script src="arbustos.js?v=2c48ced4"></script>
-<script src="novedades.js?v=01fbb4f6"></script>
+<script src="novedades.js?v=92aeb7ec"></script>
 <script src="efemerides.js?v=a54b71c7"></script>
 <script src="rutas-ui.js?v=cca4b642"></script>
 <script src="ruta-gps.js?v=1d0ab98a"></script>
@@ -5398,5 +5405,6 @@ pvsDrawer();const _pvsCA=cfgApply;cfgApply=function(){_pvsCA();try{pvsDrawer();p
 <script src="sansilvestres.js?v=84c650b3"></script>
 <script src="navidad.js?v=2fee8a32"></script>
 <script src="feliz-2027.js?v=d1878a9b"></script>
+<script src="donde-estabas.js?v=031326d6"></script>
 </body>
 </html>

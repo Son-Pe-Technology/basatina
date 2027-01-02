@@ -106,6 +106,8 @@ Propiedad de **Son&Pe Technology Systems** (Sonia y Pedro).
   - **No usar rutas de Wikiloc**: sus condiciones prohíben descargarlas en bloque y volver a publicarlas.
   - **Idiomas**: los textos de esta pantalla van en `window.I18N_RU` (final de `web/idiomas.js`) y se piden con `ruT()`; en euskera, inglés y francés la descripción de la ruta se monta con sus datos (`ruDesc`).
 
+- **↩️ La app ya no se recarga mientras se usa (2 ene. 2027)**: `novedades.js` solo aplica la pantalla nueva al volver tras 30 min (Inicio) o 3 h (otra pantalla; nunca en GPS/diario), o a mano. `donde-estabas.js` + script junto a `#splash` en `index.html`: si se recarga o Android la cierra, antes de 10 min se sigue en la misma pantalla y sin logo. En el manifiesto, `configChanges` ampliado (modo oscuro, tamaño de letra, pantalla partida ya no reinician la app): **entra con la próxima APK (48)**; no se ha subido versionCode.
+
 ### Correcciones del 21 nov. 2026
 - **Titulares que no se mueven en algunos móviles** (los que tienen «reducir animaciones» o ahorro de batería): `temas.js` mueve la cinta con JavaScript cuando el sistema pide menos animación.
 - **Barómetro** (`ampliacion.js`): escala 960–1060 hPa y una frase según la previsión real de lluvia de 3 días (Open‑Meteo), para no decir «buen tiempo» si va a llover.
