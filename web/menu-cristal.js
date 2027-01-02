@@ -104,6 +104,7 @@ html body #mcRoot button.mcB{min-height:64px;padding:0 14px!important}
 html body #mcRoot button.mcB:active,html body #mcRoot button.mcI:active{background:rgba(255,255,255,.3)!important}
 #mcRoot .mcB b{flex:1;font-size:17px;font-weight:800;line-height:1.1;text-transform:uppercase;letter-spacing:.2px;color:#fff}
 #mcRoot .mcAncho{grid-column:1/-1}
+html body #drawer #mcRoot .mcI>span.mcNum{flex:none!important;text-align:center!important;margin:0 10px 0 auto;min-width:26px;box-sizing:border-box;padding:3px 8px;border-radius:13px;font-style:normal;font-size:14px;line-height:20px;text-shadow:none}
 /* el panel que sube */
 html body #drawer #mcRoot .mcP{display:none!important;position:absolute!important;inset:0!important;margin:0!important;padding:0!important;border:0!important;background:none!important;z-index:3;flex-direction:column}
 html body #drawer #mcRoot .mcP.open{display:flex!important}
@@ -187,7 +188,10 @@ function listaDeporte(){
   return h+'</div>';}
 function listaAdmin(){const g=$('dgApp'),sub=g&&g.nextElementSibling;if(!sub)return'';
   const L=[...sub.querySelectorAll('button')].filter(b=>b.style.display!=='none'&&getComputedStyle(b).display!=='none');
-  return '<div class="mcG">'+L.map((b,i)=>`<button class="mcI mcAncho" data-adm="${i}"><span><b>${X((b.textContent||'').replace(/^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+/,'').trim())}</b></span>${FLECHA}</button>`).join('')+'</div>';}
+  // 2 ene. 2027 (Pedro): el número de pendientes salía pegado al nombre («administración0»). Va aparte, en rojo, y solo si hay algo.
+  const nom=b=>{const c=b.cloneNode(true);c.querySelectorAll('.sadN').forEach(x=>x.remove());return (c.textContent||'').replace(/^[^\wÁÉÍÓÚÑáéíóúñ¿¡]+/,'').trim();};
+  const num=b=>{const k=b.querySelector('.sadN'),t=k?k.textContent.trim():'';return t&&t!=='0'?`<span class="sadN mcNum">${X(t)}</span>`:'';};
+  return '<div class="mcG">'+L.map((b,i)=>`<button class="mcI mcAncho" data-adm="${i}"><span><b>${X(nom(b))}</b></span>${num(b)}${FLECHA}</button>`).join('')+'</div>';}
 function lista(g){if(g[3]===DEP)return listaDeporte();
   if(g[0]==='Administrador')return listaAdmin();
   const ts=g[3].filter(t=>existe(t)&&(t!=='enviar'||esAdmin())&&(t!=='comparteruta'||(window.CRX&&CRX.ve())));   // 28 dic. 2026: «Comparte tu ruta», con las demás
