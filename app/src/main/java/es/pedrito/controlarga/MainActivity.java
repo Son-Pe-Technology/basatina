@@ -48,11 +48,81 @@ public class MainActivity extends Activity {
         } catch (Exception ignored) {}
     }
 
+    /* ---------- 🥾 «Compartir → BasatiNA» y «Abrir con BasatiNA» (2 ene. 2027) ----------
+       Strava solo comparte un enlace: se saca el número de la actividad y la página abre su descarga en el navegador.
+       Los GPX y TCX se leen aquí y se entregan a la página (comparte-ruta.js, crAbrir). */
+    private volatile String compartido = "";
+    private static final int MAX_RUTA = 25000000;
+
+    private void guardaCompartido(final Intent i) {
+        if (i == null || (i.getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0) return;
+        final String a = i.getAction();
+        final boolean manda = Intent.ACTION_SEND.equals(a);
+        if (!manda && !Intent.ACTION_VIEW.equals(a)) return;
+        Uri u0 = null; String t0 = null;
+        try { u0 = manda ? (Uri) i.getParcelableExtra(Intent.EXTRA_STREAM) : i.getData(); t0 = i.getStringExtra(Intent.EXTRA_TEXT); } catch (Exception ignored) {}
+        final Uri u = u0; final String texto = t0;
+        new Thread(() -> {
+            JSONObject o = new JSONObject();
+            try {
+                if (u != null) leeRuta(u, o);
+                else { String id = actividadStrava(texto); o.put("t", id == null ? "nada" : "strava"); if (id != null) o.put("id", id); }
+            } catch (Exception e) { try { o.put("t", "error"); } catch (Exception ignored) {} }
+            compartido = o.toString();
+            runOnUiThread(() -> { if (web != null) web.evaluateJavascript("try{window.crAbrir&&crAbrir()}catch(e){}", null); });
+        }).start();
+    }
+
+    private void leeRuta(Uri u, JSONObject o) throws Exception {
+        if (!"content".equals(u.getScheme())) { o.put("t", "error"); return; }   // nunca rutas internas del móvil
+        String n = "";
+        try (android.database.Cursor c = getContentResolver().query(u, new String[]{android.provider.OpenableColumns.DISPLAY_NAME}, null, null, null)) {
+            if (c != null && c.moveToFirst() && c.getString(0) != null) n = c.getString(0);
+        } catch (Exception ignored) {}
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        try (InputStream in = getContentResolver().openInputStream(u)) {
+            byte[] b = new byte[65536]; int k;
+            while ((k = in.read(b)) > 0) { out.write(b, 0, k); if (out.size() > MAX_RUTA) { o.put("t", "grande"); return; } }
+        }
+        o.put("t", "archivo"); o.put("n", n); o.put("x", out.toString("UTF-8"));
+    }
+
+    private static final java.util.regex.Pattern ACTIVIDAD = java.util.regex.Pattern.compile("strava\\.com/activities/(\\d{1,20})");
+
+    /** Número de la actividad. null = no es de Strava; "" = es de Strava pero no se ha podido averiguar cuál */
+    private static String actividadStrava(String texto) {
+        if (texto == null) return null;
+        java.util.regex.Matcher m = ACTIVIDAD.matcher(texto);
+        if (m.find()) return m.group(1);
+        m = java.util.regex.Pattern.compile("https://(?:[a-z0-9-]+\\.)*strava\\.(?:com|app\\.link)/\\S+").matcher(texto);
+        if (!m.find()) return null;
+        String url = m.group();
+        // enlace corto: solo se sigue hasta ver a qué actividad lleva, sin abrir la actividad
+        for (int k = 0; k < 5; k++) {
+            HttpURLConnection c = null;
+            try {
+                c = (HttpURLConnection) new URL(url).openConnection();
+                c.setInstanceFollowRedirects(false); c.setConnectTimeout(8000); c.setReadTimeout(8000);
+                c.setRequestProperty("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) BasatiNA");
+                c.getResponseCode();
+                String l = c.getHeaderField("Location");
+                if (l == null) return "";
+                url = new URL(new URL(url), l).toString();
+                m = ACTIVIDAD.matcher(Uri.decode(url));
+                if (m.find()) return m.group(1);
+                if (!url.matches("https://(?:[a-z0-9-]+\\.)*strava\\.(?:com|app\\.link)/.*")) return "";
+            } catch (Exception e) { return ""; }
+            finally { if (c != null) c.disconnect(); }
+        }
+        return "";
+    }
+
     @Override
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
         guardaPushTab(intent);
+        guardaCompartido(intent);
     }
 
     @Override
@@ -60,6 +130,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         RiverJob.canales(this);   // 22 nov. 2026: canales de avisos con sonido de BasatiNA
         guardaPushTab(getIntent());
+        if (savedInstanceState == null) guardaCompartido(getIntent());
         final Thread.UncaughtExceptionHandler prev = Thread.getDefaultUncaughtExceptionHandler();
         Thread.setDefaultUncaughtExceptionHandler((t, ex) -> {
             java.io.StringWriter sw = new java.io.StringWriter(); ex.printStackTrace(new java.io.PrintWriter(sw));
@@ -615,6 +686,24 @@ public class MainActivity extends Activity {
             // Seguridad: solo webs, correo, teléfono y mapas
             if (url == null || !url.matches("(?i)^(https?|mailto|tel|geo):.*")) return;
             runOnUiThread(() -> { try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (Exception ignored) {} });
+        }
+
+        /** 🥾 Lo que ha llegado por «Compartir» o «Abrir con» (se entrega una vez) */
+        @JavascriptInterface
+        public String takeCompartido() { String c = compartido; compartido = ""; return c; }
+
+        /** Abre una web en el navegador y no en la app de ese sitio (la de Strava se queda con sus enlaces) */
+        @JavascriptInterface
+        public boolean abreNavegador(final String url) {
+            if (url == null || !url.matches("https://www\\.strava\\.com/activities/\\d{1,20}/export_tcx")) return false;
+            java.util.LinkedHashSet<String> nav = new java.util.LinkedHashSet<>();
+            nav.add("com.android.chrome");
+            try {
+                android.content.pm.ResolveInfo d = getPackageManager().resolveActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com/")), android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+                if (d != null && d.activityInfo != null && !"android".equals(d.activityInfo.packageName)) nav.add(d.activityInfo.packageName);
+            } catch (Exception ignored) {}
+            for (String p : nav) try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE).setPackage(p)); return true; } catch (Exception ignored) {}
+            return false;
         }
 
         /** Guarda un archivo que hace la página (p. ej. un PDF) y abre «Compartir» para guardarlo en Drive, enviarlo por correo... */
