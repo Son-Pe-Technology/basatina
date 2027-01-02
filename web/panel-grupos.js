@@ -116,13 +116,16 @@ function monta(){
   grupo('Otros',tarj.filter(c=>!usadas.has(c)&&c.firstElementChild&&c.firstElementChild.tagName==='B').map((c,i)=>{const t=c.firstElementChild.textContent.replace(/^[^\p{L}\p{N}]+/u,'');
     return t==='Herramientas'?null:{k:'otro-'+t,ic:'aj',t,cu:tj(c)};}));
   const nt=document.createElement('div');nt.className='sdNota';nt.textContent='Solo para Pedro y Sonia. El modo Administrador se cierra al salir de vuestra cuenta.';N.appendChild(nt);
-  pon();}
+  vigila();pon();}
 function todo(){try{monta();}catch(e){console.log('panel-grupos',e);const o=$('sdOrig'),n=$('sdN');   // si algo falla, el panel de siempre
   if(o){if(n){n.querySelectorAll('.sdT').forEach(c=>{c.classList.add('card');c.classList.remove('sdT');o.appendChild(c);});n.remove();}[...o.children].forEach(c=>box.appendChild(c));o.remove();MO.disconnect();}}}
 const MO=new MutationObserver(todo);MO.observe(box,{childList:true});
 // los cuadros que llegan después ponen al día el resumen de su fila
 let tm=0;new MutationObserver(()=>{if($('sdN')&&!tm)tm=setTimeout(()=>{tm=0;pon();},50);}).observe(box,{childList:true,subtree:true});
 // al girar el móvil o salir el teclado, la cabecera se vuelve a pintar con el título y el subtítulo de la escena: se repone
-const pv=$('pvSec');if(pv)new MutationObserver(()=>{if(typeof BNTAB==='undefined'||BNTAB!=='superadm'||!window.cfRepinta)return;const b=pv.querySelector('.pvsT b');if(b&&b.textContent!=='Administración')cfRepinta();}).observe(pv,{childList:true,subtree:true,characterData:true});
+// #pvSec no existe hasta que se abre la primera pantalla: se vigila al montar el panel
+let PV=null;
+function vigila(){const pv=$('pvSec');if(!pv||pv===PV)return;PV=pv;
+  new MutationObserver(()=>{if(typeof BNTAB==='undefined'||BNTAB!=='superadm'||!window.cfRepinta)return;const b=pv.querySelector('.pvsT b');if(b&&b.textContent!=='Administración')cfRepinta();}).observe(pv,{childList:true,subtree:true});}
 todo();
 })();
