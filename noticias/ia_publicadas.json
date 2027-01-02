@@ -1,6 +1,99 @@
 {
  "items": [
   {
+   "id": "tiempo-2027-01-02",
+   "pub": "2027-01-02T04:40Z",
+   "titulo": "El tiempo hoy en Navarra: lluvia generalizada y viento fuerte",
+   "texto": "Aviso amarillo por lluvia en la Vertiente cantábrica de Navarra desde las 03:00 hasta las 23:59. Se espera un sábado lluvioso en prácticamente todas las comarcas navarras, con precipitaciones repartidas a lo largo de todo el día.\n\nEn el norte húmedo, la lluvia será más intensa. Baztan y Bidasoa acumularán unos 43,5 litros por metro cuadrado, con máximas locales de 58,7 litros. Sakana y Aralar registrarán unos 38,5 litros. El Pirineo (Roncal y Salazar) y Ultzama, Esteribar y Auritz sumarán alrededor de 29,1 y 35,0 litros respectivamente. En estas zonas soplarán rachas de viento de hasta 74 km/h en Baztan y Bidasoa.\n\nPamplona y Cuenca, junto al Prepirineo, tendrán lluvias más moderadas, con unos 12,6 y 14,0 litros previstos. Tierra Estella presentará llovizna, mientras que la Zona Media verá pocas precipitaciones. La Ribera Alta apenas registrará lluvia, y la Ribera (Tudela, Bardenas) permanecerá nublada con mínimas cantidades. El viento será notorio, especialmente en la Ribera con rachas de hasta 89 km/h y en Tierra Estella con 85 km/h.\n\nLas temperaturas rondarán entre los 2 y 14 grados. En el norte, máximas de 8 a 11 grados; en el sur, de 11 a 14 grados.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
+   "pueblo": "Navarra",
+   "cat": "El tiempo",
+   "fuentes": [
+    {
+     "f": "Open-Meteo",
+     "u": "https://open-meteo.com"
+    },
+    {
+     "f": "AEMET (avisos)",
+     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
+    }
+   ],
+   "tabla": [
+    [
+     "Avisos de AEMET",
+     [
+      [
+       "Aviso por lluvia, amarillo",
+       "Vertiente cantábrica de Navarra · de 03:00 a 23:59"
+      ]
+     ]
+    ],
+    [
+     "Por comarcas, de las 06:00 a medianoche",
+     [
+      [
+       "Pirineo (Roncal y Salazar)",
+       "de 2 a 8 °C · lluvia · 29,1 litros (hasta 46,1 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 63 km/h"
+      ],
+      [
+       "Baztan y Bidasoa",
+       "de 6 a 11 °C · lluvia · 43,5 litros (hasta 58,7 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 74 km/h"
+      ],
+      [
+       "Sakana y Aralar",
+       "de 5 a 10 °C · lluvia · 38,5 litros (hasta 47,2 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 73 km/h"
+      ],
+      [
+       "Ultzama, Esteribar y Auritz",
+       "de 3 a 8 °C · lluvia · 35 litros (hasta 54 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 63 km/h"
+      ],
+      [
+       "Pamplona y Cuenca",
+       "de 5 a 11 °C · lluvia · 12,6 litros (hasta 21,3 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 72 km/h"
+      ],
+      [
+       "Prepirineo (Aoiz, Lumbier, Sangüesa)",
+       "de 4 a 9 °C · lluvia · 14 litros (hasta 25,6 en algún punto), repartida en todo el día · probabilidad de lluvia 100 % · rachas de 66 km/h"
+      ],
+      [
+       "Tierra Estella",
+       "de 5 a 11 °C · llovizna · 9,4 litros (hasta 29,3 en algún punto), repartida en todo el día · probabilidad de lluvia 90 % · rachas de 85 km/h"
+      ],
+      [
+       "Zona Media (Tafalla, Olite)",
+       "de 5 a 11 °C · llovizna · 4,4 litros (hasta 15,1 en algún punto), repartida en todo el día · probabilidad de lluvia 75 % · rachas de 64 km/h"
+      ],
+      [
+       "Ribera Alta (Peralta, Lodosa)",
+       "de 5 a 13 °C · nublado · 0,6 litros · probabilidad de lluvia 60 % · rachas de 67 km/h"
+      ],
+      [
+       "Ribera (Tudela, Bardenas)",
+       "de 6 a 14 °C · nublado · 1,3 litros (hasta 2,7 en algún punto), repartida en todo el día · probabilidad de lluvia 80 % · rachas de 89 km/h"
+      ]
+     ]
+    ],
+    [
+     "Lo más frío y lo más cálido",
+     [
+      [
+       "Pikatua",
+       "mínima −1 °C"
+      ],
+      [
+       "Cortes",
+       "máxima 14 °C"
+      ]
+     ]
+    ]
+   ],
+   "auto": true,
+   "eu": {
+    "titulo": "Nafarroako eguraldia gaur: euri zabaldua eta haize indartsua",
+    "texto": "Euria dela eta, ohar horia dago Nafarroako Kantauri isurialdean 03:00etatik 23:59ra. Larunbat euritsua espero da Nafarroako ia eskualde guztietan, egun osoan zehar banatutako prezipitazioekin.\n\nIparralde hezean, euria indartsuagoa izango da. Baztanen eta Bidasoan 43,5 litro inguru bilduko dira metro koadroko, eta tokian tokiko gehienezkoak 58,7 litrokoak izango dira. Sakanan eta Aralarren 38,5 litro inguru erregistratuko dira. Pirinioak (Erronkari eta Zaraitzu) eta Ultzama, Esteribar eta Auritz aldeek 29,1 eta 35,0 litro inguru bilduko dituzte, hurrenez hurren. Eremu horietan haize-boladak izango dira, Baztanen eta Bidasoan 74 km/h-raino.\n\nIruñean eta Iruñerrian, Pirinioaurrearen ondoan, euri moderatuagoa izango da, 12,6 eta 14,0 litro inguru aurreikusita. Lizarrerrian zirimiria egingo du, eta Erdialdean euri gutxi ikusiko da. Erribera Garaian ia ez du euririk egingo, eta Erribera (Tutera, Bardeak) hodeitsu egongo da, kantitate minimoekin. Haizea nabarmena izango da, batez ere Erriberan, 89 km/h-rainoko boladekin, eta Lizarrerrian, 85 km/h-rekin.\n\nTenperaturak 2 eta 14 gradu artean ibiliko dira. Iparraldean, gehienezkoak 8tik 11 graduraino izango dira; hegoaldean, 11tik 14 graduraino.\n\nOpen-Meteoren iragarpena eta AEMETen oharrak, BasatiNAk bilduta.",
+    "h": "7f6b77eb8e"
+   }
+  },
+  {
    "id": "4f9889533f97",
    "pub": "2027-01-01T21:05Z",
    "titulo": "Navarra asume la gestión de I+D+i con 13,3 millones de presupuesto",
@@ -37,145 +130,6 @@
     }
    ],
    "auto": true
-  },
-  {
-   "id": "tiempo-2027-01-01",
-   "pub": "2027-01-01T13:05Z",
-   "titulo": "El tiempo esta tarde y noche: lluvia en el norte, vientos fuertes en toda Navarra",
-   "texto": "Aviso amarillo por lluvia en la Vertiente cantábrica de Navarra desde las 3 de la madrugada del sábado hasta las 23:59.\n\nEsta tarde se espera llovizna en el Pirineo, con máximas de 4 grados y unos 9,9 litros previstos, aunque localmente se acumularán hasta 16,9 litros. En Baztan y Bidasoa, llovizna ligera con máximas de 11 grados y solo 1,6 litros, con rachas de viento de hasta 63 km/h. Sakana y Aralar permanecerán nublados con 8 grados de máxima y vientos de 73 km/h. En Ultzama, Esteribar y Auritz, llovizna con 6 grados y 4,6 litros previstos, con rachas de 64 km/h. Pamplona y Cuenca estarán nubladas con máximas de 9 grados y vientos de 69 km/h. El Prepirineo tendrá llovizna, 6 grados y 4,8 litros, con rachas de 50 km/h. Tierra Estella y la Zona Media verán cielos nublados, con máximas de 9 y 8 grados respectivamente y vientos de 77 y sin viento en el dato. La Ribera Alta amanecerá nublada con 10 grados y la Ribera, la más seca, con 12 grados de máxima y vientos muy fuertes de 81 km/h.\n\nDurante la noche se espera lluvia moderada en el Pirineo, con unos 20,5 litros previstos y acumulaciones locales de hasta 32,5 litros, con rachas de 50 km/h. Baztan y Bidasoa tendrán llovizna con mínimas de 10 grados y 4,3 litros, con vientos de 68 km/h. Sakana y Aralar registrarán llovizna con 8 grados y 3,6 litros, rachas de 68 km/h. Ultzama, Esteribar y Auritz verán llovizna con 9,5 litros previstos y acumulaciones de hasta 23,4 litros localmente, con vientos de 66 km/h. Pamplona y Cuenca tendrán llovizna ligera, 2 litros y mínimas de 8 grados. El Prepirineo registrará 8,9 litros con máximos locales de 21,6 litros y mínimas de 5 grados, con rachas de 69 km/h. Tierra Estella permanecerá nublada con mínimas de 8 grados y vientos muy fuertes de 79 km/h. La Zona Media y la Ribera Alta amanecerán nubladas con mínimas de 5 y 4 grados respectivamente. La Ribera seguirá nublada con 7 grados y vientos fuertes de 85 km/h.\n\nLa tarde más cálida se prevé en Lesaka con máximas de 13 grados, mientras que Pikatua registrará la mínima más baja de toda Navarra esta noche, con 1 grado.\n\nPrevisión de Open-Meteo y avisos de AEMET, recogidos por BasatiNA.",
-   "pueblo": "Navarra",
-   "cat": "El tiempo",
-   "fuentes": [
-    {
-     "f": "Open-Meteo",
-     "u": "https://open-meteo.com"
-    },
-    {
-     "f": "AEMET (avisos)",
-     "u": "https://www.aemet.es/es/eltiempo/prediccion/avisos"
-    }
-   ],
-   "tabla": [
-    [
-     "Avisos de AEMET",
-     [
-      [
-       "Aviso por lluvia, amarillo",
-       "Vertiente cantábrica de Navarra · de 03:00 del sábado a 23:59 del sábado"
-      ]
-     ]
-    ],
-    [
-     "Tarde (14:00 a 21:00)",
-     [
-      [
-       "Pirineo (Roncal y Salazar)",
-       "máxima 4 °C · llovizna · 9,9 litros (hasta 16,9 en algún punto) · probabilidad de lluvia 100 % · rachas de menos de 50 km/h"
-      ],
-      [
-       "Baztan y Bidasoa",
-       "máxima 11 °C · llovizna · 1,6 litros (hasta 2,8 en algún punto) · probabilidad de lluvia 100 % · rachas de 63 km/h"
-      ],
-      [
-       "Sakana y Aralar",
-       "máxima 8 °C · nublado · 0,5 litros · probabilidad de lluvia 95 % · rachas de 73 km/h"
-      ],
-      [
-       "Ultzama, Esteribar y Auritz",
-       "máxima 6 °C · llovizna · 4,6 litros (hasta 8,8 en algún punto) · probabilidad de lluvia 100 % · rachas de 64 km/h"
-      ],
-      [
-       "Pamplona y Cuenca",
-       "máxima 9 °C · nublado · 0,5 litros · probabilidad de lluvia 85 % · rachas de 69 km/h"
-      ],
-      [
-       "Prepirineo (Aoiz, Lumbier, Sangüesa)",
-       "máxima 6 °C · llovizna · 4,8 litros (hasta 8,4 en algún punto) · probabilidad de lluvia 90 % · rachas de 50 km/h"
-      ],
-      [
-       "Tierra Estella",
-       "máxima 9 °C · nublado · 0,1 litros · probabilidad de lluvia 40 % · rachas de 77 km/h"
-      ],
-      [
-       "Zona Media (Tafalla, Olite)",
-       "máxima 8 °C · nublado · 0,2 litros · probabilidad de lluvia 45 % · rachas de menos de 50 km/h"
-      ],
-      [
-       "Ribera Alta (Peralta, Lodosa)",
-       "máxima 10 °C · nublado · 0 litros · probabilidad de lluvia 10 % · rachas de menos de 50 km/h"
-      ],
-      [
-       "Ribera (Tudela, Bardenas)",
-       "máxima 12 °C · nublado · 0 litros · probabilidad de lluvia 5 % · rachas de 81 km/h"
-      ]
-     ]
-    ],
-    [
-     "Noche (21:00 a 8:00)",
-     [
-      [
-       "Pirineo (Roncal y Salazar)",
-       "mínima 4 °C · lluvia · 20,5 litros (hasta 32,5 en algún punto) · probabilidad de lluvia 100 % · rachas de 50 km/h"
-      ],
-      [
-       "Baztan y Bidasoa",
-       "mínima 10 °C · llovizna · 4,3 litros (hasta 7,4 en algún punto) · probabilidad de lluvia 100 % · rachas de 68 km/h"
-      ],
-      [
-       "Sakana y Aralar",
-       "mínima 8 °C · llovizna · 3,6 litros (hasta 9,7 en algún punto) · probabilidad de lluvia 100 % · rachas de 68 km/h"
-      ],
-      [
-       "Ultzama, Esteribar y Auritz",
-       "mínima 7 °C · llovizna · 9,5 litros (hasta 23,4 en algún punto) · probabilidad de lluvia 100 % · rachas de 66 km/h"
-      ],
-      [
-       "Pamplona y Cuenca",
-       "mínima 8 °C · llovizna · 2 litros (hasta 5,4 en algún punto) · probabilidad de lluvia 100 % · rachas de 62 km/h"
-      ],
-      [
-       "Prepirineo (Aoiz, Lumbier, Sangüesa)",
-       "mínima 5 °C · llovizna · 8,9 litros (hasta 21,6 en algún punto) · probabilidad de lluvia 100 % · rachas de 69 km/h"
-      ],
-      [
-       "Tierra Estella",
-       "mínima 8 °C · nublado · 1,2 litros (hasta 4 en algún punto) · probabilidad de lluvia 85 % · rachas de 79 km/h"
-      ],
-      [
-       "Zona Media (Tafalla, Olite)",
-       "mínima 5 °C · nublado · 1,8 litros (hasta 4 en algún punto) · probabilidad de lluvia 85 % · rachas de menos de 50 km/h"
-      ],
-      [
-       "Ribera Alta (Peralta, Lodosa)",
-       "mínima 4 °C · nublado · 0,2 litros · probabilidad de lluvia 75 % · rachas de menos de 50 km/h"
-      ],
-      [
-       "Ribera (Tudela, Bardenas)",
-       "mínima 7 °C · nublado · 0,4 litros · probabilidad de lluvia 70 % · rachas de 85 km/h"
-      ]
-     ]
-    ],
-    [
-     "Lo más frío y lo más cálido",
-     [
-      [
-       "Pikatua",
-       "mínima 1 °C"
-      ],
-      [
-       "Lesaka",
-       "máxima 13 °C"
-      ]
-     ]
-    ]
-   ],
-   "auto": true,
-   "clave": "tiempo-2027-01-01-tarde",
-   "eu": {
-    "titulo": "Eguraldia arratsaldean eta gauean: euria iparraldean, haize indartsua Nafarroa osoan",
-    "texto": "Euri-abisu horia Nafarroako isurialde kantauriarrean, larunbateko goizaldeko 3etatik 23:59ak arte.\n\nArratsaldean zirimiria espero da Pirinioetan, gehienez 4 gradukin eta 9,9 litro inguru aurreikusita, nahiz eta lokalki 16,9 litro arte metatuko diren. Baztanen eta Bidasoan, zirimiri arina, gehienez 11 gradukin eta 1,6 litro bakarrik, 63 km/h-ko zakuen abiadurarekin. Sakana eta Aralar hodeitsu egongo dira, gehienez 8 gradukin eta 73 km/h-ko haizeekin. Ultzaman, Esteribarren eta Auritzen, zirimiria, 6 graduko tenperaturarekin eta 4,6 litro aurreikusita, 64 km/h-ko zakuekin. Iruña eta Iruñerria hodeitsu egongo dira, gehienez 9 gradukin eta 69 km/h-ko haizeekin. Pirinioaurrean zirimiria egingo du, 6 gradu eta 4,8 litro, 50 km/h-ko zakuekin. Lizarrerrian eta Erdialdean zerua hodeitsu egongo da, gehienez 9 eta 8 gradukin hurrenez hurren; haizea 77 km/h-koa izango da lehenengoan, eta bigarrenean haizearen daturik ez dago. Erribera Garaia hodeitsu esnatuko da, 10 gradukin, eta Erribera, lehorrena, gehienez 12 gradukin eta 81 km/h-ko haize oso indartsuekin.\n\nGauean euri moderatua espero da Pirinioetan, 20,5 litro inguru aurreikusita eta lokalki 32,5 litro arteko metaketekin, 50 km/h-ko zakuekin. Baztanen eta Bidasoan zirimiria egingo du, gutxienez 10 gradukin eta 4,3 litrorekin, 68 km/h-ko haizeekin. Sakanan eta Aralarren zirimiria izango da, 8 gradukin eta 3,6 litrorekin, 68 km/h-ko zakuekin. Ultzaman, Esteribarren eta Auritzen zirimiria egingo du, 9,5 litro aurreikusita eta lokalki 23,4 litro arteko metaketekin, 66 km/h-ko haizeekin. Iruñean eta Iruñerrian zirimiri arina egingo du, 2 litrorekin eta gutxienez 8 gradukin. Pirinioaurrean 8,9 litro izango dira, lokalki gehienez 21,6 litro, eta gutxienez 5 gradu, 69 km/h-ko zakuekin. Lizarrerria hodeitsu egongo da, gutxienez 8 gradukin eta 79 km/h-ko haize oso indartsuekin. Erdialdea eta Erribera Garaia hodeitsu esnatuko dira, gutxienez 5 eta 4 gradukin hurrenez hurren. Erribera hodeitsu jarraituko du, 7 gradukin eta 85 km/h-ko haize indartsuekin.\n\nArratsalde beroena Lesakan aurreikusten da, gehienez 13 gradukin, eta Pikatuak izango du gaur gauean Nafarroa osoko tenperatura minimorik baxuena, gradu 1ekin.\n\nOpen-Meteoren aurreikuspena eta AEMETen abisuak, BasatiNAk bilduta.",
-    "h": "17ca0e1315"
-   }
   },
   {
    "id": "216fe1c31b91",
