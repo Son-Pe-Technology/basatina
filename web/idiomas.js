@@ -2494,10 +2494,40 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
       "I am here",
       "Je suis ici"
     ],
-    "Con el dedo": [
-      "Hatzarekin",
-      "With your finger",
-      "Avec le doigt"
+    "Mover": [
+      "Mugitu",
+      "Move",
+      "Déplacer"
+    ],
+    "Dibujar": [
+      "Marraztu",
+      "Draw",
+      "Dessiner"
+    ],
+    "Mueve el mapa hasta donde empieza la ruta y pulsa «Dibujar» o «Punto a punto».": [
+      "Mugitu mapa ibilbidea hasten den lekuraino eta sakatu «Marraztu» edo «Puntuz puntu».",
+      "Move the map to where the route starts and tap “Draw” or “Point by point”.",
+      "Déplacez la carte jusqu’au départ de l’itinéraire et touchez « Dessiner » ou « Point par point »."
+    ],
+    "Mueve el mapa y pulsa «Dibujar» o «Punto a punto» para seguir la ruta.": [
+      "Mugitu mapa eta sakatu «Marraztu» edo «Puntuz puntu» ibilbidearekin jarraitzeko.",
+      "Move the map and tap “Draw” or “Point by point” to continue the route.",
+      "Déplacez la carte et touchez « Dessiner » ou « Point par point » pour continuer l’itinéraire."
+    ],
+    "Acércate más con dos dedos para empezar a dibujar.": [
+      "Hurbildu gehiago bi hatzekin marrazten hasteko.",
+      "Zoom in more with two fingers to start drawing.",
+      "Zoomez davantage avec deux doigts pour commencer à dessiner."
+    ],
+    "Pasa el dedo por donde va la ruta: se pega sola a las sendas. Para mover el mapa, pulsa «Mover».": [
+      "Pasatu hatza ibilbidetik: bera bakarrik lotzen da bideetara. Mapa mugitzeko, sakatu «Mugitu».",
+      "Run your finger along the route: it snaps to the paths by itself. To move the map, tap “Move”.",
+      "Passez le doigt le long de l’itinéraire : il suit les sentiers tout seul. Pour déplacer la carte, touchez « Déplacer »."
+    ],
+    "Sigue dibujando desde el punto rojo, o guarda la ruta. Para mover el mapa, pulsa «Mover».": [
+      "Jarraitu marrazten puntu gorritik, edo gorde ibilbidea. Mapa mugitzeko, sakatu «Mugitu».",
+      "Keep drawing from the red point, or save the route. To move the map, tap “Move”.",
+      "Continuez à dessiner depuis le point rouge, ou enregistrez l’itinéraire. Pour déplacer la carte, touchez « Déplacer »."
     ],
     "Punto a punto": [
       "Puntuz puntu",
@@ -2513,21 +2543,6 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
       "Ez dut zure kokapena aurkitzen. Begiratu piztuta duzun.",
       "I can’t find your location. Check that it is turned on.",
       "Je ne trouve pas votre position. Vérifiez qu’elle est activée."
-    ],
-    "Busca un sitio arriba o acércate con dos dedos para empezar a dibujar.": [
-      "Bilatu leku bat goian edo hurbildu bi hatzekin marrazten hasteko.",
-      "Search for a place above or zoom in with two fingers to start drawing.",
-      "Cherchez un lieu en haut ou zoomez avec deux doigts pour commencer à dessiner."
-    ],
-    "Pasa el dedo por donde va la ruta: se pega sola a las sendas. Con dos dedos mueves el mapa.": [
-      "Pasatu hatza ibilbidearen gainetik: bakarrik lotzen da bideetara. Bi hatzekin mapa mugitzen duzu.",
-      "Trace the route with your finger: it snaps to the paths by itself. Use two fingers to move the map.",
-      "Tracez l’itinéraire avec le doigt : il se cale tout seul sur les sentiers. Avec deux doigts, vous déplacez la carte."
-    ],
-    "Sigue dibujando desde el punto rojo, o guarda la ruta. Con dos dedos mueves el mapa.": [
-      "Jarraitu marrazten puntu gorritik, edo gorde ibilbidea. Bi hatzekin mapa mugitzen duzu.",
-      "Keep drawing from the red point, or save the route. Use two fingers to move the map.",
-      "Continuez à dessiner depuis le point rouge, ou enregistrez l’itinéraire. Avec deux doigts, vous déplacez la carte."
     ],
     "Toca dónde empieza la ruta.": [
       "Ukitu ibilbidea hasten den lekua.",
