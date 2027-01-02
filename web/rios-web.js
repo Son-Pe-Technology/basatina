@@ -31,10 +31,12 @@ const EST=[['Sin aviso','#43a047'],['Aviso amarillo','#f9a825'],['Aviso naranja'
 let D=null,DT=0,R='arga',P=null;
 
 async function lee(fuerza){if(D&&!fuerza&&Date.now()-DT<5*60e3)return D;if(P)return P;
-  P=(async()=>{try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';
-    if(!b.startsWith('https://'))throw 0;
-    const r=await fetch(b+'/radar/rios_avisos.json?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)throw 0;
-    const j=await r.json();if(!j||!j.est)throw 0;D=j;DT=Date.now();}catch(e){}P=null;return D;})();return P;}
+  P=(async()=>{const t='?t='+Math.floor(Date.now()/60000);let j=null;
+    const pide=async u=>{const c=new AbortController(),tm=setTimeout(()=>c.abort(),8000);try{const r=await fetch(u+t,{cache:'no-store',signal:c.signal});if(!r.ok)return null;const x=await r.json();return x&&x.est&&x.gen?x:null;}catch(e){return null;}finally{clearTimeout(tm);}};
+    try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';if(b.startsWith('https://'))j=await pide(b+'/radar/rios_avisos.json');}catch(e){}
+    // 2 ene. 2027: si el servidor de casa no contesta o lleva más de 30 minutos parado, la copia de fuera (tools/rios_saih.py). Manda la más nueva
+    if(!j||Date.now()/1000-j.gen>1800){const k=await pide('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/saih/saih.json');if(k&&(!j||k.gen>j.gen))j=k;}
+    if(j&&(!D||j.gen>=D.gen)){D=j;DT=Date.now();}P=null;return D;})();return P;}
 const fresca=e=>e.t&&Date.now()-e.t<VIEJO;
 const nom=(k,e)=>NM[k]||e.n;
 
@@ -78,5 +80,5 @@ if(WEB){
 const _t=showTab;showTab=function(t){const x=_t.apply(this,arguments);if(t==='caudal')carga(false);return x;};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&sec.classList.contains('on'))carga(false);});
 setInterval(()=>{if(!document.hidden&&sec.classList.contains('on'))carga(false);},5*60e3);
-window.riosWeb={carga,lee};
+window.riosWeb={carga,lee,ORD};
 })();

@@ -1,0 +1,29 @@
+# 🌊 Los ríos del SAIH Ebro, última lectura del HP guardada fuera de casa: tercer camino de los ríos (tools/rios_saih.py).
+# Publica saih.json en la rama «saih» (un solo commit que se sustituye). Lo lanza el despertador cada 20 minutos.
+name: Ríos (copia de reserva)
+on:
+  schedule:
+    - cron: '9,39 * * * *'
+  push:
+    branches: [main]
+    paths: ['tools/rios_saih.py', '.github/workflows/rios-saih.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: rios-saih
+jobs:
+  saih:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Leer el HP
+        run: python3 tools/rios_saih.py
+      - name: Publicar
+        run: |
+          [ -f pub/saih.json ] || exit 0
+          cd pub && git init -q -b saih && git config user.name "BasatiNA robot" && git config user.email "robot@basatina.es"
+          git add -A && git commit -qm "Ríos (copia de reserva)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saih
