@@ -1,0 +1,43 @@
+name: Prueba de fuentes (temporal)
+on:
+  push:
+    branches: [prueba-fuentes]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          cat > p.py <<'P'
+          import urllib.request,re,io,tarfile,time
+          UA={'User-Agent':'BasatiNA/1.0 (+https://basatina.es)'}
+          def g(n,u,f=None):
+              t=time.time()
+              try:
+                  b=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=35).read()
+                  print('\n== ',n,'OK',len(b),'%.1fs'%(time.time()-t)); print(f(b) if f else b[:500].decode('utf-8','replace'))
+                  return b
+              except Exception as e: print('\n== ',n,'FALLO',type(e).__name__,e,'%.1fs'%(time.time()-t))
+          b=g('AEMET RSS','https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7431_RSS.xml')
+          if b:
+              m=re.search(r'https?://[^<"\s]+AFAP7431\.tar\.gz',b.decode('utf-8','replace'))
+              print('TAR',m and m.group(0))
+              def tar(x):
+                  T=tarfile.open(fileobj=io.BytesIO(x)); N=T.getnames(); s=T.extractfile(N[0]).read().decode('utf-8','replace')
+                  return str(N)+'\n'+s[:6000]
+              if m: g('AEMET TAR',m.group(0),tar)
+          def ma(x):
+              x=x.decode('utf-8','replace'); return '\n'.join(e for e in re.findall(r'<entry[\s\S]*?</entry>',x) if 'avarr' in e)[:3500]
+          g('METEOALARM','https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain',ma)
+          h=time.strftime('%Y-%m-%d')
+          g('REE apidatos','https://apidatos.ree.es/es/datos/mercados/precios-mercados-tiempo-real?start_date=%sT00:00&end_date=%sT23:59&time_trunc=hour&geo_trunc=electric_system&geo_limit=peninsular&geo_ids=8741'%(h,h),lambda x:x.decode()[:1500])
+          g('REE esios','https://api.esios.ree.es/archives/70/download_json?date='+h,lambda x:x.decode()[:900])
+          g('USGS','https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-01&minlatitude=41&maxlatitude=44&minlongitude=-3.5&maxlongitude=1')
+          g('IGN 10 dias','https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/get10dias',lambda x:re.sub(r'\s+',' ',x.decode('utf-8','replace'))[6000:8500])
+          g('IGN RSS','https://www.ign.es/ign/RssTools/sismologia.xml')
+          g('Aire Navarra CKAN','https://datosabiertos.navarra.es/api/3/action/package_search?q=calidad+aire&rows=5')
+          g('Carreteras Navarra CKAN','https://datosabiertos.navarra.es/api/3/action/package_search?q=incidencias+carreteras&rows=5')
+          P
+          python3 p.py
