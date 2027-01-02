@@ -360,6 +360,23 @@ service cloud.firestore {
         && request.resource.data.creado == request.time
         // como mucho una ruta por minuto y cuenta
         && getAfter(doc('limites_rg', request.auth.uid)).data.ultimo == request.time;
+      // «Solo la conozco: te la cuento» (2 ene. 2027): recomendación sin recorrido
+      allow create: if cuenta() && !bloqueado()
+        && request.resource.data.org == 'recomendada'
+        && request.resource.data.keys().hasOnly(['n', 'd', 'y', 'pu', 'tp', 'ap', 'org', 'autor', 'estado', 'creado'])
+        && request.resource.data.keys().hasAll(['n', 'd', 'y', 'pu', 'tp', 'ap', 'org', 'autor', 'estado', 'creado'])
+        && request.resource.data.autor == request.auth.uid
+        && request.resource.data.ap == perfil().apodo
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.n is string && request.resource.data.n.size() >= 4 && request.resource.data.n.size() <= 80
+        && request.resource.data.pu is string && request.resource.data.pu.size() >= 2 && request.resource.data.pu.size() <= 80
+        && request.resource.data.d is string && request.resource.data.d.size() >= 20 && request.resource.data.d.size() <= 500
+        && request.resource.data.y is string && request.resource.data.y.size() <= 300
+        && !textoDudoso(request.resource.data.n) && !textoDudoso(request.resource.data.d) && !textoDudoso(request.resource.data.y)
+        && !textoDudoso(request.resource.data.pu)
+        && request.resource.data.tp in ['pie', 'btt', 'carretera', 'gravel', 'moto']
+        && request.resource.data.creado == request.time
+        && getAfter(doc('limites_rg', request.auth.uid)).data.ultimo == request.time;
       allow get, list: if cuenta() && resource.data.autor == request.auth.uid;
       // su autor puede borrar la que no está publicada y pedir que se quite la que sí
       allow delete: if cuenta() && resource.data.autor == request.auth.uid && resource.data.estado in ['pendiente', 'descartada'];
