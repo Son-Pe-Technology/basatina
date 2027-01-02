@@ -1,5 +1,5 @@
 {
-"t": "2027-01-02T18:50Z",
+"t": "2027-01-02T19:20Z",
 "items": [
 {
 "t": "Cata de roscones antes de la cabalgata",
@@ -9,7 +9,7 @@
 "c": "Navarra"
 },
 {
-"t": "Real Sociedad - Osasuna, en directo: Osasuna manda en Anoeta a pesar del árbitro",
+"t": "Real Sociedad - Osasuna, en directo: ¡Guedes remata al palo!",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/02/real-sociedad-osasuna-directo-anoeta-primera-parada-cuesta-enero-847922-32.html",
 "f": "Diario de Navarra",
 "d": "2027-01-02T16:08Z",
@@ -128,18 +128,18 @@
 "c": "Sucesos"
 },
 {
+"t": "Aviso amarillo por lluvias en la vertiente cantábrica de Navarra",
+"u": "https://www.europapress.es/navarra/noticia-aviso-amarillo-lluvias-vertiente-cantabrica-navarra-20270102100513.html",
+"f": "Europa Press",
+"d": "2027-01-02T09:05Z",
+"c": "El tiempo"
+},
+{
 "t": "Ana Monreal (iAR): \"Hoy todos somos vulnerables, pero la IA también nos da capacidad para protegernos\"",
 "u": "https://cadenaser.com/navarra/2027/01/02/ana-monreal-iar-hoy-todos-somos-vulnerables-pero-la-ia-tambien-nos-da-capacidad-para-protegernos-radio-pamplona/",
 "f": "Cadena SER",
 "d": "2027-01-02T09:02Z",
 "c": "Navarra"
-},
-{
-"t": "Aviso amarillo por lluvias en la vertiente cantábrica de Navarra",
-"u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/aviso-amarillo-lluvias-vertiente-cantabrica-navarra-847882-15.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T08:58Z",
-"c": "El tiempo"
 },
 {
 "t": "Guardia Civil de Navarra lanza campaña de juguetes para 350 menores vulnerables",
@@ -503,20 +503,6 @@
 "u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/navarra/tudela-ribera/2026/12/31/fotos-san-silvestre-tudela-2026.html",
 "f": "Diario de Navarra",
 "d": "2026-12-31T19:24Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos de la San Silvestre de Burlada 2026",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-burlada-2026.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T19:17Z",
-"c": "Navarra"
-},
-{
-"t": "Fotos de la San Silvestre de Lerín 2026",
-"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-lerin-2026.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T19:17Z",
 "c": "Navarra"
 }
 ]
