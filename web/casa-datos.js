@@ -14,8 +14,12 @@ async function pide(u,ms){const c=new AbortController(),tm=setTimeout(()=>c.abor
 async function casa(n){try{const b=typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';
   return b.startsWith('https://')?await pide(b+'/radar/casa-'+n+'.json',8000):null;}catch(e){return null;}}
 const sello=j=>j.gen||Date.parse(j.hecho||'')/1000||0,vale=x=>x&&x.j&&sello(x.j)?x.j:null;
-window.casaDatos=async function(n,url,max){const g=vale(await pide(url,10000));
-  const bien=j=>!!j&&(typeof max==='function'?max(j):Date.now()/1000-sello(j)<max);if(bien(g))return g;
+// 2 ene. 2027: primero nuestra dirección, datos.basatina.es (datos/_worker.js, en Cloudflare). De prueba, solo los de REPARTE.
+// Si no contesta en 5 segundos, falla o su dato ya no vale, se sigue como siempre: GitHub y, después, el HP.
+const REPARTE=new Set(['luz']),GH='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/';
+window.casaDatos=async function(n,url,max){const bien=j=>!!j&&(typeof max==='function'?max(j):Date.now()/1000-sello(j)<max);let d=null;
+  if(REPARTE.has(n)&&url.startsWith(GH)){d=vale(await pide('https://datos.basatina.es/'+url.slice(GH.length),5000));if(bien(d))return d;}
+  let g=vale(await pide(url,10000));if(d&&(!g||sello(d)>sello(g)))g=d;if(bien(g))return g;
   const h=vale(await casa(n));return !g||bien(h)?h:!h||sello(h)<=sello(g)?g:h;};
 window.casaVial=async function(){const h=await casa('vialidad');
   return h&&h.j&&h.j.t&&!h.j.fallo&&Array.isArray(h.j.L)&&h.lm&&Date.now()-h.lm<90*60e3?h.j:null;};
