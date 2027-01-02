@@ -22,6 +22,9 @@
         <package android:name="org.plantnet" />
         <package android:name="org.inaturalist.android" />
         <intent><action android:name="android.media.action.IMAGE_CAPTURE" /></intent>
+        <!-- abrir la descarga de Strava en el navegador -->
+        <package android:name="com.android.chrome" />
+        <intent><action android:name="android.intent.action.VIEW" /><category android:name="android.intent.category.BROWSABLE" /><data android:scheme="https" /></intent>
         <!-- 🧭 GPS: la voz de las indicaciones (Android 11+ necesita poder ver el servicio de voz) -->
         <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
     </queries>
@@ -38,6 +41,24 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- 🥾 Comparte tu ruta (2 ene. 2027): el enlace que comparte Strava, y los archivos GPX y TCX -->
+            <intent-filter android:label="Subir ruta a BasatiNA">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="application/gpx+xml" />
+                <data android:mimeType="application/vnd.garmin.tcx+xml" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <intent-filter android:label="Subir ruta a BasatiNA">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/gpx+xml" />
+                <data android:mimeType="application/gpx" />
+                <data android:mimeType="application/vnd.garmin.tcx+xml" />
+                <data android:mimeType="application/tcx+xml" />
             </intent-filter>
         </activity>
         <!-- buzón para la foto que hace la cámara -->
