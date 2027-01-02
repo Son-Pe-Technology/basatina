@@ -253,6 +253,12 @@ def ficha_datos(url):
 if __name__ == "__main__":
     capas = idena()
     sal = salidas()
+    # si la web de Turismo falla o cambia, no se pierden las que ya había (el 29 dic. 2026 se quedaron en 0 de 27)
+    try:
+        v = open("web/bici.js", encoding="utf-8").read(); v = json.loads(v[v.index("{", v.index("window.BICI=")):v.rindex("}") + 1]).get("salidas") or []
+    except Exception: v = []
+    if len(sal) < len(v) * .6:
+        INFO.append("SALIDAS: solo %d de %d; se quedan las de antes" % (len(sal), len(v))); sal = v
     out = {"t": time.strftime("%Y-%m-%d"), "idena": capas, "salidas": sal}
     INFO.insert(0, "IDENA %s · salidas carretera/gravel %d" % ({k: len(v) for k, v in capas.items()}, len(sal)))
     open("tools/bici_info.txt", "w").write("\n".join(INFO) + "\n")
