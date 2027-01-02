@@ -1,6 +1,34 @@
 {
-"t": "2027-01-02T12:20Z",
+"t": "2027-01-02T12:50Z",
 "items": [
+{
+"t": "Cien euros y una bocina protagonizan insólita historia que sorprende a todos",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/cien-euros-y-una-bocina/",
+"f": "Pamplona Actual",
+"d": "2027-01-02T12:49Z",
+"c": "Economía"
+},
+{
+"t": "El temporal provoca la caída de dos árboles en las carreteras navarras",
+"u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/temporal-provoca-caida-dos-arboles-carreteras-navarras-847906-15.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T12:46Z",
+"c": "El tiempo"
+},
+{
+"t": "Borrasca Eric derriba dos árboles en la N-135 y NA-743 en Navarra",
+"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-merindad-de-estella/intervienen-en-navarra-por-la-caida-de-dos-arboles-en-la-n-135-y-la-na-743-tras-el-paso-de-la-borrasca-eric/",
+"f": "Pamplona Actual",
+"d": "2027-01-02T12:33Z",
+"c": "Navarra"
+},
+{
+"t": "El Arga desborda las pasarelas del Club Natación en Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/navarra/pamplona-comarca/2027/01/02/arga-desborda-pasarelas-club-natacion-pamplona-847905-16.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T12:19Z",
+"c": "Navarra"
+},
 {
 "t": "Detenido en Bilbao por golpear y rociar con gasolina varios coches y prender fuego a un camión",
 "u": "https://www.diariodenavarra.es/noticias/sucesos/2027/01/02/detenido-bilbao-golpear-rociar-gasolina-coches-prender-fuego-camion-847902-122.html",
@@ -135,13 +163,6 @@
 "c": "Navarra"
 },
 {
-"t": "Consultora de profesión y cantante por vocación: las canciones de una 'gacela despistada' que regresó a Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2027/01/02/consultora-profesion-cantante-vocacion-canciones-gacela-despistada-regreso-pamplona-847839-104.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T04:00Z",
-"c": "Navarra"
-},
-{
 "t": "Así será el 2027 en Navarra: 6 referentes del comercio lo analizan",
 "u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/asi-sera-2027-navarra-6-referentes-comercio-analizan-847776-84.html",
 "f": "Diario de Navarra",
@@ -193,6 +214,13 @@
 {
 "t": "Navidad en Pamplona: qué hacer hoy, 2 de enero de 2027",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/navidad-pamplona-hoy-2-enero-2027-847846-15.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Consultora de profesión y cantante por vocación: las canciones de una 'gacela despistada' que regresó a Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2027/01/02/consultora-profesion-cantante-vocacion-canciones-gacela-despistada-regreso-pamplona-847839-104.html",
 "f": "Diario de Navarra",
 "d": "2027-01-02T04:00Z",
 "c": "Navarra"
@@ -345,13 +373,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Herido un varón de 44 años al colisionar un coche y patinete en Pamplona",
-"u": "https://www.europapress.es/navarra/noticia-herido-varon-44-anos-colisionar-coche-patinete-pamplona-20270101121428.html",
-"f": "Europa Press",
-"d": "2027-01-01T11:14Z",
-"c": "Sucesos"
-},
-{
 "t": "Irai, primer nacimiento de 2027 en la sanidad pública navarra",
 "u": "https://www.europapress.es/navarra/noticia-irai-primer-nacimiento-2027-sanidad-publica-navarra-20270101115502.html",
 "f": "Europa Press",
@@ -406,13 +427,6 @@
 "f": "Europa Press",
 "d": "2027-01-01T09:10Z",
 "c": "Navarra"
-},
-{
-"t": "Varias viviendas se quedan sin luz en Arguedas por un incendio en el cableado eléctrico",
-"u": "https://www.europapress.es/navarra/noticia-varias-viviendas-quedan-luz-arguedas-incendio-cableado-electrico-20270101100046.html",
-"f": "Europa Press",
-"d": "2027-01-01T09:00Z",
-"c": "Sucesos"
 },
 {
 "t": "Incendio en Arguedas corta electricidad a numerosas viviendas sin causar heridos",
@@ -574,27 +588,6 @@
 "f": "Cadena SER",
 "d": "2026-12-31T12:55Z",
 "c": "Navarra"
-},
-{
-"t": "La Policía de Tudela afirma seguridad tras agresión a tres vecinos",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-merindades/pamplona-actual-la-ribera/la-policia-local-de-tudela-condena-la-agresion-a-tres-vecinos-y-recalca-que-la-ciudad-es-segura/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T12:29Z",
-"c": "Sucesos"
-},
-{
-"t": "Pamplona roza el lleno hotelero en Nochevieja",
-"u": "https://www.cope.es/emisoras/navarra/noticias/pamplona-roza-lleno-hotelero-nochevieja-20261231_3502374.html",
-"f": "COPE",
-"d": "2026-12-31T12:21Z",
-"c": "Navarra"
-},
-{
-"t": "Policía Foral y locales intensifican seguridad en San Silvestres de Navarra",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-navarra/policia-foral-refuerza-la-seguridad-en-las-san-silvestres-de-navarra-junto-a-las-policias-locales/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T12:20Z",
-"c": "Sucesos"
 }
 ]
 }
