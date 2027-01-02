@@ -244,7 +244,7 @@ try{if(typeof applyIcons==='function')applyIcons((CFG.iconos||'pro')==='pro');}c
 window.CU={ok:verif,sesion:ses,perfil,cargaPerfil,sync:cuSync,ir:v=>{if(v&&!ses())CUV=v;showTab('cuenta');try{menu(false);}catch(e){}}};
 
 /* ---------- 👋 bienvenida (una sola vez por móvil, si no hay sesión) ---------- */
-function bienvenida(){if(ses()||lsGet('cuBienv',0)||$('cuBv'))return;
+function bienvenida(){if(/[?&]prueba=ruta\b/.test(location.search)||ses()||lsGet('cuBienv',0)||$('cuBv'))return;
   if(document.querySelector('#muBox,#nvLang,#pinBox[style*="flex"]'))return setTimeout(bienvenida,8000);   // si hay otra ventana abierta, más tarde
   lsSet('cuBienv',1);const o=document.createElement('div');o.id='cuBv';o.className='nvMu';
   o.innerHTML=`<div><div style="text-align:center"><img src="logo.png" alt="" style="width:72px;height:auto;object-fit:contain"><h2 style="margin:6px 0 2px">Bienvenido a Basati<span style="color:#DD4826">NA</span></h2><div class="note">Navarra en tu bolsillo</div></div>
