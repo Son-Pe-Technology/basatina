@@ -14,15 +14,13 @@ jobs:
           sparse-checkout: tools
       - run: |
           mkdir -p pub
-          echo "=AVISOS"; python3 tools/avisos_json.py --compara
-          echo "=AVISOS sin Meteoalarm"; (cd tools; python3 -c "
-          import avisos_json as a; a.FEED='https://feeds.meteoalarm.org/no-existe'; print(a.avisos())
-          import ia_tiempo as i,datetime; i.METEOALARM=a.FEED; print(i.avisos(datetime.date.today()))")
-          echo "=LUZ"; (cd tools; python3 -c "
-          import luz,datetime; h=datetime.date.today()
-          for k in (-1,0): f=h+datetime.timedelta(days=k); a=luz.lee(luz.baja('https://api.esios.ree.es/archives/70/download_json?date=%s'%f),f); b=luz.redata(f); print(f,len(a),len(b),'IGUALES' if a==b else [(x,y) for x,y in zip(a,b) if x!=y])
-          print('mañana',luz.precio(h+datetime.timedelta(days=1)))")
-          echo "=SISMO"; python3 tools/sismo_vivo.py --todas; (cd tools; python3 -c "
-          import sismo_vivo as s
-          for q in s.ign(s.FUENTES[2][2]): print(q)")
-          echo "=AIRE"; python3 tools/aire_json.py --ver; cat pub/aire.json
+          echo "=AVISOS"; curl -s https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7431_RSS.xml
+          echo; echo "=IGN"; (cd tools; python3 -c "
+          import urllib.request,re,html
+          for p in ('get10dias','get30dias'):
+              t=urllib.request.urlopen(urllib.request.Request('https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/'+p,headers={'User-Agent':'BasatiNA/1.0'})).read().decode('utf-8','replace')
+              F=[[re.sub(r'<[^>]+>|\\s+',' ',c).strip() for c in re.findall(r'<td[^>]*>([\\s\\S]*?)</td>',f)] for f in re.findall(r'<tr[^>]*>([\\s\\S]*?)</tr>',t)]
+              print(p,len(F)); G=[c[:11] for c in F if len(c)>10]
+              print(G[:2],G[-1:]); print([c for c in G if c[4]>'41.3'])
+          ")
+          echo "=RADAR"; for z in za ss; do curl -s -A 'BasatiNA/1.0' "https://www.aemet.es/es/eltiempo/observacion/radar?w=1&p=$z" | grep -oiE '[^"'"'"' ]*(radar)[^"'"'"' ]*\.(gif|png|jpg)' | sort -u | tail -5; done
