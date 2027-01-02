@@ -2529,6 +2529,41 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
       "Keep drawing from the red point. If you drag anywhere else, the map moves.",
       "Continuez à dessiner depuis le point rouge. Si vous faites glisser ailleurs, la carte se déplace."
     ],
+    "¿Quieres compartir esta ruta?": [
+      "Ibilbide hau partekatu nahi duzu?",
+      "Do you want to share this route?",
+      "Voulez-vous partager cet itinéraire ?"
+    ],
+    "Ya está guardada en tu móvil. Si la compartes, otras personas podrán hacerla. Dinos cómo has ido:": [
+      "Zure mugikorrean gordeta dago. Partekatzen baduzu, beste batzuek ere egin ahal izango dute. Esan nola joan zaren:",
+      "It’s saved on your phone. If you share it, other people will be able to do it. Tell us how you went:",
+      "Il est enregistré sur votre téléphone. Si vous le partagez, d’autres personnes pourront le faire. Dites-nous comment vous y êtes allé :"
+    ],
+    "No, solo para mí": [
+      "Ez, niretzat bakarrik",
+      "No, just for me",
+      "Non, seulement pour moi"
+    ],
+    "Guardando la salida…": [
+      "Irteera gordetzen…",
+      "Saving your outing…",
+      "Enregistrement de la sortie…"
+    ],
+    "A pie": [
+      "Oinez",
+      "On foot",
+      "À pied"
+    ],
+    "En bici": [
+      "Bizikletaz",
+      "By bike",
+      "À vélo"
+    ],
+    "En moto": [
+      "Motoz",
+      "By motorbike",
+      "À moto"
+    ],
     "Punto a punto": [
       "Puntuz puntu",
       "Point by point",
