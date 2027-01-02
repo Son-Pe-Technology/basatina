@@ -156,6 +156,8 @@ function taExtra(){const el=$('tExtra');if(!el)return;const q=window.TA_AQ,d=TW&
     g+=tarjeta('sol','Índice UV',`${uv} · <span>${uvt}</span>`,`<div class="taUV"><i style="left:${pc(uv/11*100)}%"></i></div>`,uv>=6?'<span>usa protección</span>':'');
     g+=tarjeta('aire','Calidad del aire',`<span style="color:${aq[1]}">${aq[0]}</span>`,barra(aqi==null?0:aqi,aq[1]),`<span>índice europeo</span> ${aqi??'—'}`);
     g+=tarjeta('flor','Polen',`<span>${lv(mx)}</span>`,barra(mx<1?2:mx/200*100,'#f9a825'),alto.length?alto.map(x=>`<span>${x[0]}</span>`).join(' · '):'<span>fuera de temporada o muy poco</span>');}
+  else if(window.TA_AIRE){const a=window.TA_AIRE;   // 2 ene. 2027: reserva, la medida de la estación más cercana (MITECO)
+g+=tarjeta('aire','Calidad del aire',`<span style="color:${a.c[1]}${a.c[0].length>12?';font-size:.66em;line-height:1.25;display:inline-block':''}">${a.c[0]}</span>`,barra(a.i/6*100,a.c[1]),`<span>🛟 medida en ${E(a.n)}${a.km>=2?' (a '+a.km+' km)':''}, Ministerio para la Transición Ecológica. Sin polen ni índice UV ahora</span>`);}
   else g+=`<div class="taC"><span class="taS">No se pudo leer la calidad del aire ahora.</span></div>`;
   el.innerHTML=`<div class="taG" style="margin-top:10px">${g}</div>
    <div class="taSL"><div>${ic('amanecer',22,'#f5a623')}<div><b>${di>=0?hm(d.sunrise[di])+' – '+hm(d.sunset[di]):'—'}</b><span>salida – puesta</span></div></div>
