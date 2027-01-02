@@ -10,7 +10,7 @@ const REPO = 'Son-Pe-Technology/basatina', FRESCO = 60e3, GUARDA = 7 * 86400, ES
 const CASA = 'https://basatina-rutas.tail90d42d.ts.net/radar/';   // servidor de casa: espejo de estos mismos datos (raspberry/reserva/espejo.py)
 // de la rama principal, solo los datos que lee la app: nunca config/ ni el código
 export const MAIN = /^(noticias\/(noticias|ia_publicadas|navarra_hoy|desaparecidos|desaparecidos_ocultos)|agenda\/(cultura|ajustes|ia_cats)|carreteras\/vialidad|deporte\/(partidos|adaptado|adaptado_resultados|calendarios_pdf)|nieve\/aludes|participa\/refranes|efemerides\/navarra|avisos\/(batidas|escapadas))\.json$/;
-export const RAMAS = new Set(['main', 'aemet', 'clima', 'estaciones', 'estado', 'lluvia', 'luz', 'noruega', 'radar', 'rios-norte', 'satelite', 'tiempo-casa', 'tiempo-mapa']);
+export const RAMAS = new Set(['main', 'aemet', 'clima', 'estaciones', 'estado', 'lluvia', 'luz', 'noruega', 'radar', 'rios-norte', 'saih', 'satelite', 'tiempo-casa', 'tiempo-mapa']);
 const TIPOS = { json: 'application/json; charset=utf-8', png: 'image/png', webp: 'image/webp', jpg: 'image/jpeg' };
 const CORS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'x-origen, x-copia', 'x-content-type-options': 'nosniff' };
 const di = (texto, status) => new Response(texto, { status, headers: { ...CORS, 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });

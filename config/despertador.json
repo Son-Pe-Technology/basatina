@@ -6,6 +6,7 @@
   {"robot": "ia.yml", "minutos": 1440, "desfase": 340, "entradas": {"tarea": "hoy"}},
   {"robot": "admin-avisos.yml", "minutos": 10, "desfase": 3},
   {"robot": "rios-norte.yml", "minutos": 10, "desfase": 3},
+  {"robot": "rios-saih.yml", "minutos": 20, "desfase": 9},
   {"robot": "radar.yml", "minutos": 30, "desfase": 7},
   {"robot": "vialidad.yml", "minutos": 30, "desfase": 7},
   {"robot": "lluvia.yml", "minutos": 60, "desfase": 12},

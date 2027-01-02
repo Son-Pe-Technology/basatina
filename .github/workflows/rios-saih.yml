@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: '9,39 * * * *'
   push:
-    branches: [main, rios-tres]
+    branches: [main]
     paths: ['tools/rios_saih.py', '.github/workflows/rios-saih.yml']
   workflow_dispatch:
 permissions:

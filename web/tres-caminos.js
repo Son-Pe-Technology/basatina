@@ -12,7 +12,7 @@
    ===================================================================== */
 (function(){
 const GH='https://raw.githubusercontent.com/Son-Pe-Technology/basatina/',REP='https://datos.basatina.es/',CASA='https://basatina-rutas.tail90d42d.ts.net';
-const RAMAS=/^(aemet|clima|estaciones|estado|lluvia|luz|noruega|rios-norte|satelite|tiempo-casa|tiempo-mapa)\/[\w\/-]+\.json$/;
+const RAMAS=/^(aemet|clima|estaciones|estado|lluvia|luz|noruega|rios-norte|saih|satelite|tiempo-casa|tiempo-mapa)\/[\w\/-]+\.json$/;
 const MAIN=/^main\/(noticias\/(noticias|ia_publicadas|navarra_hoy|desaparecidos|desaparecidos_ocultos)|agenda\/(cultura|ajustes|ia_cats)|carreteras\/vialidad|deporte\/(partidos|adaptado|adaptado_resultados|calendarios_pdf)|nieve\/aludes|participa\/refranes|efemerides\/navarra|avisos\/(batidas|escapadas))\.json$/;
 const real=window.fetch.bind(window);let malo=0;
 // pide con un tope para EMPEZAR a contestar; respeta además el corte que ponga quien llama
