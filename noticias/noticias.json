@@ -1,6 +1,13 @@
 {
-"t": "2027-01-02T07:50Z",
+"t": "2027-01-02T08:20Z",
 "items": [
+{
+"t": "Luz verde al fichaje de Arambarri",
+"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/02/luz-verde-fichaje-arambarri-847875-32.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T08:13Z",
+"c": "Navarra"
+},
 {
 "t": "Feliz 31 a mi taller",
 "u": "https://www.diariodenavarra.es/contenidos/participacion/cartasaldirector/2027/01/02/feliz-31-mi-taller.html",
@@ -23,13 +30,6 @@
 "c": "Navarra"
 },
 {
-"t": "Los proveedores de Volkswagen Navarra necesitan formar y contratar a 1.800 trabajadores a partir de enero: \"Ya tenemos una lista de espera\"",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/proveedores-volkswagen-navarra-necesitan-formar-contratar-1-800-trabajadores-partir-enero-lista-espera-840332-84.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T04:00Z",
-"c": "Economía"
-},
-{
 "t": "La familia de Mutilva que acoge estudiantes extranjeros en Navidad: \"Es maravilloso no sentirse solo en estos días\"",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/familia-mutilva-acoge-estudiantes-extranjeros-navidad-maravilloso-no-sentirse-sola-dias-847833-15.html",
 "f": "Diario de Navarra",
@@ -44,8 +44,22 @@
 "c": "Deportes"
 },
 {
+"t": "Los proveedores de Volkswagen Navarra necesitan formar y contratar a 1.800 trabajadores a partir de enero: \"Ya tenemos una lista de espera\"",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/proveedores-volkswagen-navarra-necesitan-formar-contratar-1-800-trabajadores-partir-enero-lista-espera-840332-84.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T04:00Z",
+"c": "Economía"
+},
+{
 "t": "Dos padres, al mando de Caparroso",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/02/dos-padres-mando-caparroso-847837-32.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T04:00Z",
+"c": "Navarra"
+},
+{
+"t": "Consultora de profesión y cantante por vocación: las canciones de una 'gacela despistada' que regresó a Pamplona",
+"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2027/01/02/consultora-profesion-cantante-vocacion-canciones-gacela-despistada-regreso-pamplona-847839-104.html",
 "f": "Diario de Navarra",
 "d": "2027-01-02T04:00Z",
 "c": "Navarra"
@@ -56,13 +70,6 @@
 "f": "Diario de Navarra",
 "d": "2027-01-02T04:00Z",
 "c": "Economía"
-},
-{
-"t": "Consultora de profesión y cantante por vocación: las canciones de una 'gacela despistada' que regresó a Pamplona",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2027/01/02/consultora-profesion-cantante-vocacion-canciones-gacela-despistada-regreso-pamplona-847839-104.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T04:00Z",
-"c": "Navarra"
 },
 {
 "t": "El histórico belén de las Recoletas viaja a la catedral",
@@ -455,13 +462,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-31T17:44Z",
 "c": "Sucesos"
-},
-{
-"t": "Horas decisivas por Arambarri: Osasuna y River Plate negocian la operación",
-"u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/31/horas-decisivas-arambarri-osasuna-river-plate-negocian-operacion-847781-32.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T16:24Z",
-"c": "Deportes"
 },
 {
 "t": "Civican proyectará \"Gru, mi villano favorito\" y \"Náufrago\" en el CIDE de enero",
