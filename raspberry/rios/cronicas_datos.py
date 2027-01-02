@@ -294,6 +294,10 @@ def apunta_lluvia(ahora):
             continue
         if ra.es_num(hoy):
             p["%s|%.3f" % (n, lat)] = hoy
+    # 2 ene. 2027: si al radar le faltan horas (lluvia_caida.py lo da vacío), lo apuntado antes ese día se queda corto: fuera
+    if not p and L.get("p") and madrid(L["gen"] * 1000).hour >= 4:
+        try: os.remove(os.path.join(H_LLU, dia + ".json"))
+        except OSError: pass
     if p:
         guarda_json(os.path.join(H_LLU, dia + ".json"), {"t": L["gen"] * 1000, "fuente": L.get("fuente", ""), "p": p})
 
