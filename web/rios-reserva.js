@@ -33,13 +33,15 @@ function mete(D){if(!CAU)CAU={};let n=0;const R={};
   return n;}
 // ¿hay del SAIH una lectura del Arga (Burlada o Pamplona) de la última hora?
 function hay(){const lim=fecha(Date.now()-3600e3).slice(0,16);return ['A313','A323'].some(c=>CAU&&CAU[c]&&Object.values(CAU[c].tags).some(x=>!x._res&&ult(x)>=lim));}
+const st=document.createElement('style');st.textContent='html body .rrAv{background:#fff8e6!important;color:#3d2e00!important;-webkit-text-fill-color:#3d2e00!important;border-left:5px solid #f0a020;border-radius:12px;padding:10px 12px!important;text-shadow:none!important;opacity:1!important}';document.head.appendChild(st);
+const quita=()=>document.querySelectorAll('.rrAv').forEach(x=>x.classList.remove('rrAv'));
 let ocupado=false,t0=0,puesto=false,avisa=()=>{};
 // con los datos de reserva a la vista, un «❌ el SAIH no responde» solo confunde: se dice de dónde salen
 const _rm=rivMsg;rivMsg=function(x){if(/^❌/.test(x)&&puesto&&puesto.gen&&RIVST[RIV]&&RIVST[RIV]._res)return avisa(puesto);return _rm(x);};
 async function mira(fuerza){if(ocupado||(document.hidden&&!fuerza))return false;
-  if(hay()){puesto=false;return false;}
+  if(hay()){if(puesto)quita();puesto=false;return false;}
   avisa=D=>{const h=new Date(D.gen*1000).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'}),s='🛟 El SAIH Ebro no contesta ahora en este móvil. Datos leídos del SAIH por nuestro servidor a las '+h+'.';
-    const i=$('cauInfo');if(i)i.textContent=s;const n=$('rivNote');if(n&&RIV!=='arga')n.textContent=s;};
+    const i=$('cauInfo');if(i){i.textContent=s;i.classList.add('rrAv');}const n=$('rivNote');if(n&&RIV!=='arga'){n.textContent=s;n.classList.add('rrAv');}};
   if(puesto&&!fuerza&&Date.now()-t0<5*60e3){if(puesto.gen)avisa(puesto);return true;}
   ocupado=true;
   try{const D=await riosWeb.lee(true);t0=Date.now();if(!D||!D.est||Date.now()/1000-D.gen>MAX/1000||hay()||!mete(D))return false;puesto=D;
