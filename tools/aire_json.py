@@ -5,7 +5,7 @@ la estación más cercana. Fuente: Índice de Calidad del Aire del Ministerio pa
 redes de cada comunidad. El Gobierno de Navarra (datosabiertos.navarra.es) no contesta a GitHub (probado el 2 ene. 2027).
 Si falla, no se toca el archivo.
 """
-import csv, io, json, os, sys, time, urllib.request
+import calendar, csv, io, json, os, sys, time, urllib.request
 U = "https://ica.miteco.es/datos/ica-ultima-hora.csv"
 
 
@@ -18,7 +18,9 @@ def main():
         if 41.7 < la < 43.5 and -2.7 < lo < -0.6:
             if "--ver" in sys.argv: print(e)
             i = (e.get("indice") or "").strip()
-            if i in "123456" and i: L.append([e["nombre"].strip(), round(la, 4), round(lo, 4), int(i), (e.get("debido_a") or "").strip(), e["fecha"].strip()])
+            try: viejo = time.time() - calendar.timegm(time.strptime(e["fecha"].strip(), "%Y-%m-%dT%H:%M:%S")) > 8 * 3600
+            except ValueError: continue
+            if i in ("1", "2", "3", "4", "5", "6") and not viejo: L.append([e["nombre"].strip(), round(la, 4), round(lo, 4), int(i), (e.get("debido_a") or "").strip(), e["fecha"].strip()])
     if not L: raise ValueError("ninguna estación con dato")
     with open(os.environ.get("BN_SALIDA", "pub/aire.json"), "w", encoding="utf-8") as f: json.dump({"gen": int(time.time()), "e": L}, f, ensure_ascii=False, separators=(",", ":"))
     print("Calidad del aire: %d estaciones" % len(L))

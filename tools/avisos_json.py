@@ -8,8 +8,9 @@ salía siempre «No se pudieron leer los avisos». Este programa la lee desde Gi
 Si Meteoalarm no contesta NO se toca el archivo: la app mira «gen» y, si tiene más de 3 horas, dice que no se han podido leer.
 Nunca se escribe una lista vacía por un fallo: «sin avisos» solo si Meteoalarm ha contestado con su lista entera.
 
-2 ene. 2027 (Pedro: «una principal y dos de reserva»): si Meteoalarm falla, se leen los avisos en la propia web de AEMET (canal RSS de
-Navarra → archivo «Estado completo», un .tar.gz con un CAP por aviso). Son los mismos avisos: Meteoalarm los recoge de ahí.
+2 ene. 2027 (Pedro: «una principal y dos de reserva»): primero se leen en la propia web de AEMET (canal RSS de Navarra → archivo «Estado
+completo», un .tar.gz con un CAP por aviso) y, si falla, en Meteoalarm, que los recoge de ahí y va con retraso: ese día, media hora después,
+le faltaba el aviso de nieve del Pirineo del día 4. La app hace lo mismo en directo (avAemet en index.html) y, si no puede, lee esta copia.
 «python3 tools/avisos_json.py --compara» enseña los dos sin escribir nada.
 """
 import calendar, io, json, os, re, sys, tarfile, time, urllib.request
@@ -53,10 +54,10 @@ def aemet():
 
 
 def avisos():
-    """(de dónde, lista). Meteoalarm y, si falla, AEMET. Si fallan los dos, el error."""
-    try: return "Meteoalarm", meteoalarm()
-    except Exception as e: print("Meteoalarm no vale:", type(e).__name__, e, "→ se pregunta a AEMET")
-    return "AEMET", aemet()
+    """(de dónde, lista). AEMET y, si falla, Meteoalarm. Si fallan los dos, el error."""
+    try: return "AEMET", aemet()
+    except Exception as e: print("La web de AEMET no vale:", type(e).__name__, e, "→ se pregunta a Meteoalarm")
+    return "Meteoalarm", meteoalarm()
 
 
 def lee(t):

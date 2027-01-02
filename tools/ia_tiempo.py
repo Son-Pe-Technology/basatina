@@ -84,15 +84,15 @@ def fecha_txt(d):
 
 def avisos(dia, ini=None, fin=None):
     """Avisos de AEMET (Meteoalarm) para Navarra que tocan ese día: [{"aviso", "color", "zona", "desde", "hasta"}]."""
-    try:
-        t = baja(METEOALARM).decode("utf-8", "replace")
-    except Exception as e:
-        print("Meteoalarm no responde:", e)
-        try:                                             # 2 ene. 2027: los mismos avisos, de la web de AEMET
-            import avisos_json
-            t = "".join("<entry>" + "".join("<%s>%s</%s>" % (k, v, k) for k, v in a.items()) + "</entry>" for a in avisos_json.aemet())
-        except Exception as e2:
-            print("AEMET tampoco:", e2); return None
+    try:                                                 # 2 ene. 2027: primero la web de AEMET, que va por delante de Meteoalarm
+        import avisos_json
+        t = "".join("<entry>" + "".join("<%s>%s</%s>" % (k, v, k) for k, v in a.items()) + "</entry>" for a in avisos_json.aemet())
+    except Exception as e0:
+        print("La web de AEMET no responde:", e0)
+        try:
+            t = baja(METEOALARM).decode("utf-8", "replace")
+        except Exception as e:
+            print("Meteoalarm tampoco:", e); return None
     g = lambda e, tag: (lambda m: re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)).strip() if m else "")(
         re.search(r"<(?:cap:)?" + tag + r"[^>]*>([\s\S]*?)</(?:cap:)?" + tag + ">", e, re.I))
     tipos = [(r"snow|ice", "nieve y hielo"), (r"thunder", "tormentas"), (r"flood", "lluvias e inundaciones"), (r"rain", "lluvia"),

@@ -14,5 +14,9 @@ jobs:
           sparse-checkout: tools
       - run: |
           mkdir -p pub
-          echo "=AVISOS"; curl -s -A 'BasatiNA/1.0' "https://www.aemet.es/es/eltiempo/observacion/radar?w=1&p=za" > r.html; wc -c r.html; grep -oiE '.{0,120}(radar|animac)[^<>]{0,160}' r.html | grep -iE 'js|json|png|gif|tif|ajax|imagenes' | sort -u | head -40
-          for h in 0 10 20 30; do f=$(date -u -d "-$h min" +%Y%m%d%H%M | sed 's/.$/0/'); for n in r8za r8ss r8pb; do curl -s -o /dev/null -w "$f $n %{http_code} %{content_type}\n" "https://www.aemet.es/imagenes_d/eltiempo/observacion/radar/${f}_$n.gif"; done; done
+          echo "=AVISOS"; BN_SALIDA=pub/avisos.json python3 tools/avisos_json.py; cat pub/avisos.json; echo
+          (cd tools; python3 -c "
+          import avisos_json as a; a.AEMET+='x'; print('sin AEMET', a.avisos())
+          import ia_tiempo as i,datetime; a.AEMET=a.AEMET[:-1]; h=datetime.date.today(); print('IA hoy',i.avisos(h)); a.AEMET+='x'; print('IA sin AEMET',i.avisos(h)); i.METEOALARM+='x'; print('IA sin nada',i.avisos(h))
+          import luz; b=luz.baja; luz.baja=lambda u: (_ for _ in ()).throw(OSError('caída')) if 'esios' in u else b(u); print('LUZ sin ESIOS',luz.precio(h)[:3]); luz.baja=lambda u: (_ for _ in ()).throw(OSError('caída')); print('LUZ sin nada',luz.precio(h))")
+          python3 tools/aire_json.py; head -c 300 pub/aire.json
