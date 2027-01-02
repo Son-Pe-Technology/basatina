@@ -1,0 +1,29 @@
+# 🌍 Terremotos del último mes con reservas: EMSC y red francesa (tools/sismo_vivo.py).
+# Publica vivo.json en la rama «sismo» (un solo commit que se sustituye). Lo lanza el despertador cada 30 minutos.
+name: Terremotos (copia de reserva)
+on:
+  schedule:
+    - cron: '14,44 * * * *'
+  push:
+    branches: [main]
+    paths: ['tools/sismo_vivo.py', '.github/workflows/sismo-vivo.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sismo-vivo
+jobs:
+  sismo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Preguntar a los organismos
+        run: python3 tools/sismo_vivo.py ${{ github.ref != 'refs/heads/main' && '--todas' || '' }}
+      - name: Publicar
+        run: |
+          [ -f pub/vivo.json ] || exit 0
+          cd pub && git init -q -b sismo && git config user.name "BasatiNA robot" && git config user.email "robot@basatina.es"
+          git add -A && git commit -qm "Terremotos (copia de reserva)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sismo

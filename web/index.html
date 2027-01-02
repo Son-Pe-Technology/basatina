@@ -1127,7 +1127,7 @@ Los textos, fotos, marcas y logotipos de terceros son de sus dueños; si quieres
 </section>
 </div>
 
-<script src="tres-caminos.js?v=b86cf0b3"></script>
+<script src="tres-caminos.js?v=39dfe70d"></script>
 <script src="rios.js?v=4d50b340"></script>
 <script src="pesca.js?v=fc5edcf7"></script>
 <div id="zfoot"><img src="sonpe3_ico.jpg" alt="" onerror="this.style.display='none'"><span>Propiedad de <b>Son&amp;Pe Technology Systems</b></span></div>
@@ -3008,7 +3008,7 @@ document.querySelectorAll('#drawer button[data-t]').forEach(b=>b.onclick=()=>sho
    - Histórico desde 1990 (web/sismo.js, lo genera tools/sismo.py cada lunes).
    - Últimos 30 días: el móvil los pide al EMSC al abrir la pantalla.
    ===================================================================== */
-let SIQ=[],SIM=null,SISEL=null,SIPER=30,SIMAG=1,SILIVE=0,SILOAD=false;
+let SIQ=[],SIM=null,SISEL=null,SIPER=30,SIMAG=1,SILIVE=0,SILOAD=false,SICOP=null;
 const SIPERS=[[1,'24 h'],[7,'7 días'],[30,'30 días'],[365,'1 año'],[3650,'10 años'],[1e5,'Todo']];
 const SIFC={activa:['#e53935','Falla activa'],debatida:['#ff9800','Falla posiblemente activa (en estudio)'],neotectonica:['#ab47bc','Falla reciente (mapa neotectónico)']};
 const siAge=t=>(Date.now()-Date.parse(t+'Z'))/864e5;
@@ -3016,10 +3016,15 @@ const siCol=d=>d<1?'#ff1744':d<7?'#ff9100':d<30?'#ffd600':d<365?'#00e676':'#90a4
 const siR=m=>Math.max(2.5,2+m*m*.9);
 function siLoad(cb){if(window.SISMO_GEO)return cb();if(SILOAD)return;SILOAD=true;const s=document.createElement('script');s.src='sismo.js';s.onload=()=>{SILOAD=false;cb();};s.onerror=()=>{SILOAD=false;cb();};document.body.appendChild(s);}
 // une el histórico con lo recibido en directo (sin repetir el mismo terremoto)
-function siMerge(live){const H=(window.SISMO_GEO||{}).q||[],seen=new Set(H.map(q=>q[6]));SIQ=H.concat(live.filter(q=>!q[6]||!seen.has(q[6]))).sort((a,b)=>a[0]<b[0]?-1:1);}
+// la red francesa no lleva el número del EMSC: en sus fechas se usa solo su lista, para no enseñar dos veces el mismo
+function siMerge(live){const H=((window.SISMO_GEO||{}).q||[]).filter(q=>!live._desde||q[0]<live._desde),seen=new Set(H.map(q=>q[6]));SIQ=H.concat(live.filter(q=>!q[6]||!seen.has(q[6]))).sort((a,b)=>a[0]<b[0]?-1:1);}
 async function siLive(){const t0=new Date(Date.now()-31*864e5).toISOString().slice(0,10);
   const u=`https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=${t0}&minlat=41.7&maxlat=43.6&minlon=-2.9&maxlon=-0.4&minmag=0.5&limit=2000`;
-  const j=await getJSON(u);if(!j||!j.features){SILIVE=-1;return [];}SILIVE=Date.now();
+  const j=await Promise.race([getJSON(u).catch(()=>null),new Promise(r=>setTimeout(()=>r(null),15000))]);SICOP=null;
+  // 2 ene. 2027: si el EMSC no contesta, la copia de cada 30 minutos (tools/sismo_vivo.py: EMSC y, si también le falla a ella, la red francesa)
+  if(!j||!j.features){try{const r=await fetch('https://raw.githubusercontent.com/Son-Pe-Technology/basatina/sismo/vivo.json?t='+Math.floor(Date.now()/300000)),c=r.ok?await r.json():null;
+    if(c&&Array.isArray(c.q)&&c.q.length&&Date.now()/1000-c.gen<24*3600){SICOP=c;SILIVE=Date.now();const L=c.q.slice();if(c.f!=='EMSC')L._desde=c.q[0][0];return L;}}catch(e){}
+    SILIVE=-1;return [];}SILIVE=Date.now();
   return j.features.filter(f=>f.properties.mag!=null).map(f=>{const p=f.properties,[lo,la]=f.geometry.coordinates;return [p.time.slice(0,19),+la.toFixed(3),+lo.toFixed(3),Math.abs(+(p.depth||0)).toFixed(1)*1,+(+p.mag).toFixed(1),p.magtype||'',p.unid||'',(p.flynn_region||'').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())];});}
 const SIZONA={'Pyrenees':'Pirineos','Spain':'España','Northern Spain':'Norte de España','France':'Francia','Southern France':'Sur de Francia','Bay Of Biscay':'Golfo de Bizkaia'};
 function siVis(){return SIQ.filter(q=>q[4]>=SIMAG&&siAge(q[0])<=SIPER);}
@@ -3055,7 +3060,7 @@ function siRender(){if(SIM)SIM.draw();const V=siVis(),per=SIPERS.find(p=>p[0]===
   document.getElementById('siLeg').innerHTML=`<b>${V.length.toLocaleString(LOC)}</b> terremotos (${per}, magnitud ≥ ${SIMAG}). `+
     [[1,'hoy'],[7,'semana'],[30,'mes'],[365,'año'],[9e9,'antes']].map(([d,l])=>`<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${siCol(d-.5)}"></span> ${l}`).join(' ')+
     ` · tamaño = magnitud<br>`+Object.values(SIFC).map(([c,n])=>`<span style="display:inline-block;width:14px;height:3px;background:${c};vertical-align:middle"></span> ${n}`).join(' · ')+
-    `<br>${SILIVE>0?'🟢 Últimos 30 días en directo':SILIVE<0?'⚠️ No se pudieron cargar los últimos días; se muestra el histórico':'Cargando los últimos días…'}${H?' · histórico hasta '+H.t.split('-').reverse().join('/'):''}`;
+    `<br>${SILIVE>0?(SICOP?'🛟 Últimos 30 días, copia de '+new Date(SICOP.gen*1000).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+SICOP.fuente:'🟢 Últimos 30 días en directo'):SILIVE<0?'⚠️ No se pudieron cargar los últimos días; se muestra el histórico':'Cargando los últimos días…'}${H?' · histórico hasta '+H.t.split('-').reverse().join('/'):''}`;
   const last=V.slice(-12).reverse(),top=[...V].sort((a,b)=>b[4]-a[4]).slice(0,8);
   const row=(q,i,k)=>`<div class="st" data-k="${k}" data-i="${i}" style="cursor:pointer"><span><b style="display:inline-block;min-width:40px;color:${siCol(siAge(q[0]))}">M${fmtN(q[4],1)}</b> ${new Date(q[0]+'Z').toLocaleString(LOC,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}</span><span class="note">${SIZONA[q[7]]||q[7]||''}</span></div>`;
   const R=document.getElementById('siRes');

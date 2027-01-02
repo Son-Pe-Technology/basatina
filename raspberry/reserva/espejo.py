@@ -12,7 +12,7 @@ Prueba sin instalar:  ESPEJO_A=/tmp/espejo python3 espejo.py
 import io, json, os, re, sys, tarfile, time, urllib.error, urllib.request
 REPO = "Son-Pe-Technology/basatina"
 A = os.environ.get("ESPEJO_A", "/datos/radar/publico"); ESTADO = os.environ.get("ESPEJO_E", os.path.expanduser("~/.espejo.json"))
-SUELTOS = ["luz/luz.json", "lluvia/lluvia.json", "lluvia/tiempo_partidos.json", "rios-norte/norte.json", "saih/saih.json", "tiempo-casa/pueblos.json", "tiempo-casa/tiempo3d.json",
+SUELTOS = ["luz/luz.json", "lluvia/lluvia.json", "lluvia/tiempo_partidos.json", "rios-norte/norte.json", "saih/saih.json", "sismo/vivo.json", "tiempo-casa/pueblos.json", "tiempo-casa/tiempo3d.json",
            "tiempo-casa/avisos.json", "tiempo-mapa/tiempo.json", "estaciones/estaciones.json", "estado/estado.json", "satelite/satelite.json"] + ["main/%s.json" % x for x in (
            "noticias/noticias", "noticias/ia_publicadas", "noticias/navarra_hoy", "noticias/desaparecidos", "noticias/desaparecidos_ocultos", "agenda/cultura", "agenda/ajustes", "agenda/ia_cats",
            "carreteras/vialidad", "deporte/partidos", "deporte/adaptado", "deporte/adaptado_resultados", "deporte/calendarios_pdf", "nieve/aludes", "participa/refranes", "efemerides/navarra",
