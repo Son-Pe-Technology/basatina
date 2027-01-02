@@ -353,7 +353,11 @@ window.bnaRecargar=function(){try{if(/android_asset/.test(location.href)&&window
    - al volver a la app después de tenerla 30 segundos o más en segundo plano (recarga y vuelve a la pantalla donde estabas).
    Solo con «Buscar actualizaciones» del menú se aplica al momento. Lo de una APK nueva sigue avisando (hay que instalarla). */
 if(typeof checkUpdate==='function'&&APP&&window.AndroidNet.updateWeb){let PEND=false,LAST=0,OCULTA=0;
-  const ESPERA=3e3;   // 28 nov. 2026: al volver a la app tras unos segundos fuera (antes 30 s)
+  /* 2 ene. 2027 (Pedro): «de repente sale el logo y me lleva al Inicio». Con unas 25-30 pantallas nuevas al día, la app se recargaba
+     al tocar un apartado o al volver tras 3 segundos fuera. Ahora NUNCA se recarga mientras se usa: solo al volver después de
+     30 minutos (si estaba en el Inicio) o de 3 horas (en otra pantalla, salvo el GPS y el diario, que pueden estar grabando).
+     A mano sigue siendo al momento: «Buscar actualizaciones» o deslizar hacia abajo. */
+  const ESPERA=()=>{const s=document.querySelector('section.on[id^="t-"]'),t=s?s.id.slice(2):'mtiempo';return t==='mtiempo'?30*60e3:/gps|diario/.test(t)?Infinity:3*3600e3;};
   const recargar=()=>{PEND=false;try{const sec=document.querySelector('section.on[id^="t-"]');sessionStorage.setItem('bnaTabTras',sec?sec.id.slice(2):'');}catch(e){}bnaRecargar();};
   const _cu=checkUpdate;
   checkUpdate=async function(manual){if(manual){if(PEND){menu(false);toast('✨ BasatiNA actualizada');setTimeout(recargar,1200);return;}return _cu(true);}   // ya descargada: recargar en vez de «Ya tienes la última versión»
@@ -381,18 +385,14 @@ if(typeof checkUpdate==='function'&&APP&&window.AndroidNet.updateWeb){let PEND=f
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden){OCULTA=Date.now();if(!PEND){LAST=0;checkUpdate(false);}return;}
     const fuera=OCULTA?Date.now()-OCULTA:0;OCULTA=0;
-    if(PEND&&fuera>=ESPERA&&!document.querySelector('input:focus,textarea:focus'))recargar();
+    if(PEND&&fuera>=ESPERA()&&!document.querySelector('input:focus,textarea:focus'))recargar();
     else if(!PEND)checkUpdate(false);});
   /* 28 nov. 2026 (Pedro): que las actualizaciones lleguen casi al momento.
      - Se mira si hay pantalla nueva cada 2 minutos si sois vosotros (súper administradores) y cada 10 para el resto.
-     - En cuanto está descargada, se aplica al cambiar de pantalla (tocas otra sección: carga ya con lo nuevo,
-       en un segundo) o al volver a la app. Nunca mientras lees o escribes en la misma pantalla. */
+     - 2 ene. 2027: ya no se aplica al cambiar de pantalla (sacaba el logo en mitad del uso). Ver ESPERA arriba. */
   setInterval(()=>{const adm=!!(window.bnSuper&&window.bnSuper());if(adm||Date.now()-LAST>10*60e3)checkUpdate(false);},2*60e3);
-  const _sTn=showTab;showTab=function(t){
-    if(PEND&&!document.querySelector('input:focus,textarea:focus')){PEND=false;try{sessionStorage.setItem('bnaTabTras',t);}catch(e){}bnaRecargar();return;}
-    return _sTn.apply(this,arguments);};
-  // después de recargar, volver a la pantalla donde estaba
-  try{const t=sessionStorage.getItem('bnaTabTras');if(t){sessionStorage.removeItem('bnaTabTras');if(t!=='mtiempo'&&t!=='mapa')setTimeout(()=>{try{showTab(t);}catch(e){}},300);}}catch(e){}}
+  // volver a la pantalla donde estaba: web/donde-estabas.js
+}
 /* =====================================================================
    6. NA SALUD
    ===================================================================== */
