@@ -2,12 +2,15 @@
    Una dirección nuestra para los datos en vivo, para poder cambiar de proveedor sin tocar la app.
    https://datos.basatina.es/<rama>/<archivo>  →  el mismo archivo de esa rama de GitHub.
    Guarda una copia en Cloudflare. Si la copia tiene menos de un minuto, la da tal cual; si no, pide la nueva. Si GitHub falla o
-   tarda, da la última copia buena. La copia es por centro de datos y Cloudflare puede borrarla: ayuda, pero no es un seguro total.
+   tarda, lo pide al servidor de casa y, si tampoco, da la última copia buena. La copia es por centro de datos y Cloudflare puede borrarla: ayuda, pero no es un seguro total.
    No cambia el contenido: cada archivo lleva dentro su hora, y la app decide con ella si aún vale.
-   Cabeceras: x-origen = github | copia | copia-vieja, y x-copia = cuándo se bajó.
+   Cabeceras: x-origen = github | copia | casa | copia-vieja, y x-copia = cuándo se bajó.
    Solo sirve las ramas de RAMAS. Gratis: 100.000 lecturas al día. Probar: node datos/prueba.mjs */
-const REPO = 'Son-Pe-Technology/basatina', FRESCO = 60e3, GUARDA = 7 * 86400, ESPERA = 8000;
-export const RAMAS = new Set(['aemet', 'clima', 'estaciones', 'estado', 'lluvia', 'luz', 'noruega', 'radar', 'rios-norte', 'satelite', 'tiempo-casa', 'tiempo-mapa']);
+const REPO = 'Son-Pe-Technology/basatina', FRESCO = 60e3, GUARDA = 7 * 86400, ESPERA = 3500;
+const CASA = 'https://basatina-rutas.tail90d42d.ts.net/radar/';   // servidor de casa: espejo de estos mismos datos (raspberry/reserva/espejo.py)
+// de la rama principal, solo los datos que lee la app: nunca config/ ni el código
+export const MAIN = /^(noticias\/(noticias|ia_publicadas|navarra_hoy|desaparecidos|desaparecidos_ocultos)|agenda\/(cultura|ajustes|ia_cats)|carreteras\/vialidad|deporte\/(partidos|adaptado|adaptado_resultados|calendarios_pdf)|nieve\/aludes|participa\/refranes|efemerides\/navarra|avisos\/(batidas|escapadas))\.json$/;
+export const RAMAS = new Set(['main', 'aemet', 'clima', 'estaciones', 'estado', 'lluvia', 'luz', 'noruega', 'radar', 'rios-norte', 'satelite', 'tiempo-casa', 'tiempo-mapa']);
 const TIPOS = { json: 'application/json; charset=utf-8', png: 'image/png', webp: 'image/webp', jpg: 'image/jpeg' };
 const CORS = { 'access-control-allow-origin': '*', 'access-control-expose-headers': 'x-origen, x-copia', 'x-content-type-options': 'nosniff' };
 const di = (texto, status) => new Response(texto, { status, headers: { ...CORS, 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
@@ -16,12 +19,12 @@ const di = (texto, status) => new Response(texto, { status, headers: { ...CORS, 
 export function ruta(p) {
   const m = /^\/([a-z-]+)\/((?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(json|png|webp|jpg))$/.exec(p);
   // la rama del radar lleva también una copia del código: de ella, solo sus datos
-  return m && RAMAS.has(m[1]) && !m[2].includes('..') && (m[1] !== 'radar' || /^(rainbow\.json|radar\/[\w/.-]+\.png)$/.test(m[2])) ? { rama: m[1], archivo: m[2], ext: m[3] } : null;
+  return m && RAMAS.has(m[1]) && !m[2].includes('..') && (m[1] !== 'main' || MAIN.test(m[2])) && (m[1] !== 'radar' || /^(rainbow\.json|radar\/[\w/.-]+\.png)$/.test(m[2])) ? { rama: m[1], archivo: m[2], ext: m[3] } : null;
 }
 function entrega(r, origen, req) {
   const h = new Headers(r.headers);
   h.set('x-origen', origen);
-  h.set('cache-control', origen === 'copia-vieja' ? 'no-store' : 'public, max-age=60');
+  h.set('cache-control', origen === 'copia-vieja' || origen === 'casa' ? 'no-store' : 'public, max-age=60');
   return new Response(req.method === 'HEAD' ? null : r.body, { status: 200, headers: h });
 }
 
@@ -51,6 +54,11 @@ export default {
         return entrega(r, 'github', req);
       }
       motivo = g.status === 404 ? 404 : 502;
+    } catch (e) {}
+    if (R.ext === 'json') try {                                   // GitHub falla: el servidor de casa
+      const c = await fetch(CASA + 'gh-' + R.rama + '-' + R.archivo.replaceAll('/', '_') + '?t=' + Math.floor(ahora / 60e3), { signal: AbortSignal.timeout(4000) });
+      if (c.ok) { const datos = await c.arrayBuffer(); JSON.parse(new TextDecoder().decode(datos));
+        return entrega(new Response(datos, { headers: { ...CORS, 'content-type': TIPOS.json } }), 'casa', req); }
     } catch (e) {}
     if (copia) return entrega(copia, 'copia-vieja', req);
     return di(motivo === 404 ? 'No existe.' : 'Ahora mismo no se puede leer este dato.', motivo);

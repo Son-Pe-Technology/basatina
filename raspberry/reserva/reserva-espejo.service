@@ -1,0 +1,12 @@
+# Espejo en el HP de los datos en vivo de GitHub: lo llama reserva-espejo.timer
+[Unit]
+Description=BasatiNA: espejo de los datos de GitHub
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/radar/espejo.py
+TimeoutStartSec=280

@@ -1,0 +1,10 @@
+# Cada 5 minutos
+[Unit]
+Description=BasatiNA: espejo de los datos de GitHub cada 5 minutos
+
+[Timer]
+OnCalendar=*:02/5
+Persistent=true
+
+[Install]
+WantedBy=timers.target
