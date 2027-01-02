@@ -1,5 +1,5 @@
 {
-"t": "2027-01-02T10:20Z",
+"t": "2027-01-02T10:32Z",
 "items": [
 {
 "t": "Miles de personas siguen celebrando Nochevieja en la 'rave' de La Granja d'Escarp (Lleida)",
@@ -359,13 +359,6 @@
 "c": "Sucesos"
 },
 {
-"t": "Los mejores memes del vestido de Cristina Pedroche en las Campanadas 2026",
-"u": "https://www.diariodenavarra.es/noticias/magazine/2027/01/01/mejores-memes-vestido-cristina-pedroche-campanadas-2026-847808-105.html",
-"f": "Diario de Navarra",
-"d": "2027-01-01T09:25Z",
-"c": "Navarra"
-},
-{
 "t": "Álvaro Alduan y Maitane Melero ganan una multitudinaria San Silvestre de Pamplona",
 "u": "https://cadenaser.com/navarra/2027/01/01/alvaro-alduan-y-maitane-melero-ganan-una-multitudinaria-san-silvestre-de-pamplona-radio-pamplona/",
 "f": "Cadena SER",
@@ -541,6 +534,13 @@
 "c": "Navarra"
 },
 {
+"t": "Fotos de la San Silvestre de Estella 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-estella-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T13:08Z",
+"c": "Navarra"
+},
+{
 "t": "'La Catedral de Pamplona en Joya'",
 "u": "https://cadenaser.com/navarra/2026/12/31/la-catedral-de-pamplona-en-joya-radio-pamplona/",
 "f": "Cadena SER",
@@ -567,6 +567,13 @@
 "f": "Pamplona Actual",
 "d": "2026-12-31T12:20Z",
 "c": "Sucesos"
+},
+{
+"t": "Fotos de la San Silvestre de Olaz 2026",
+"u": "https://www.diariodenavarra.es/multimedia/galerias-imagenes/deportes/dn-running/2026/12/31/fotos-san-silvestre-olaz-2026.html",
+"f": "Diario de Navarra",
+"d": "2026-12-31T12:15Z",
+"c": "Navarra"
 },
 {
 "t": "Pamplona lanza la licitación para gestionar el Centro EMATIC de formación digital femenina",
@@ -637,20 +644,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-31T10:45Z",
 "c": "Navarra"
-},
-{
-"t": "Adiós a Clint Eastwood, Michael Caine, Dolly Parton y Bonnie Tyler: las grandes pérdidas de 2026",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/31/adios-clint-eastwood-michael-caine-dolly-parton-bonnie-tyler-grandes-perdidas-2026-847735-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T10:28Z",
-"c": "Navarra"
-},
-{
-"t": "El cine español logra en 2026 su mejor cuota desde 2014, con un 23,3%, y 'La Bola Negra' como película más vista",
-"u": "https://www.diariodenavarra.es/noticias/cultura-ocio/cultura/2026/12/31/cine-espanol-logra-2026-mejor-cuota-2014-23-3-bola-negra-pelicula-vista-847734-104.html",
-"f": "Diario de Navarra",
-"d": "2026-12-31T10:27Z",
-"c": "Cultura"
 }
 ]
 }
