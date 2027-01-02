@@ -1,5 +1,5 @@
 {
- "version": 1414,
+ "version": 1415,
  "apk": 47,
  "files": {
   "abiertos.js": "153f12830bf80884e9676070f44d5d96ef1afd2d",
@@ -610,7 +610,7 @@
   "titulares-fotos.json": "275546143a840276e964a8848ec87d61927be245",
   "tres-caminos.js": "39dfe70da079b1e450eb1e6dececb2a6391fda73",
   "turismo-plus.js": "0a0c2618b1091b1325c980483133995c9bb9bce3",
-  "viaje.js": "dbb477ebac1ce9cc786f365288587a3af372aca4",
+  "viaje.js": "982539a338ec628b8fac22741dd0db9f1110f6c0",
   "viento3d.js": "fcb991d607aca153e68d812fedc20483ab1119f1",
   "vista3d.js": "6218ec5d345b764087d0735dee391ad568ec08ef",
   "voces.js": "9d250c31598261768e2c13b754d4e6b12760e84a",
