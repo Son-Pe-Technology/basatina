@@ -97,7 +97,8 @@ async function radarJ(){if(RJ&&Date.now()-RJT<5*60e3)return RJ;let base='';
   if(!base)return null;
   try{const r=await fetch(base+'/radar/lluvia_caida.json?t='+Math.floor(Date.now()/300000));if(r.ok){RJ=await r.json();RJT=Date.now();}}catch(e){}
   return RJ;}
-function lineaRadar(R,la,lo){if(!R||!R.p||Date.now()/1000-R.gen>40*60)return '';
+function lineaRadar(R,la,lo){if(!R||!R.p||!R.t_acu||Date.now()/1000-R.gen>40*60)return '';
+  if(!R.horas&&new Date().getHours()>=3)return '';   // 2 ene. 2027: con el radar de Kapildui parado salía «0 mm» en plena lluvia
   let b=null,bd=.05;for(const p of R.p){const d=dist(la,lo,p[1],p[2]);if(d<bd){bd=d;b=p;}}if(!b)return '';
   const f=v=>v==null?'—':v<0.1?'0':v.toFixed(1).replace('.',','),ah=b[3];
   const ahT=ah==null?'—':ah<0.1?'<span>sin lluvia</span>':`<span>${tipo(ah)}</span>`;

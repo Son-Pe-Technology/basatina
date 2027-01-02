@@ -80,6 +80,20 @@ def pueblos():
 DESCONOCIDOS = set()
 
 
+def sin_datos(im):
+    """¿Es la imagen «Sin datos / Ez dago daturik»? Cuando el radar está parado, Euskalmet manda esa para todo el día (2 ene. 2027):
+    un círculo negro medio transparente, que se leía como «0 mm» en todos los pueblos en plena lluvia. La lluvia nunca es negra."""
+    im = im.convert("RGBA"); W, H = im.size
+    return sum(n for n, (r, g, b, a) in im.getcolors(W * H) if a > 60 and max(r, g, b) < 12) > W * H * .04
+
+
+def buena(f):
+    from PIL import Image
+    try: im = Image.open(f).convert("RGBA")
+    except Exception: return None
+    return None if sin_datos(im) else im
+
+
 def valor(px):
     r, g, b, a = px
     if a < 128:
@@ -156,7 +170,6 @@ def escala_aprendida():
 
 
 def main():
-    from PIL import Image
     afinados = escala_aprendida()
     ahora = datetime.datetime.now()
     hoy = ahora.date()
@@ -170,26 +183,27 @@ def main():
         apunta("sin pueblos dentro del alcance del radar"); return
 
     def ultima(informe):
-        L = recientes(informe, ahora)
-        if not L:
-            return None, None
-        f = L[-1]
-        if (ahora - hora_de(f)).total_seconds() > VIEJA_MIN * 60:
-            return None, hora_de(f)
-        return Image.open(f).convert("RGBA"), hora_de(f)
+        for f in reversed(recientes(informe, ahora)):
+            m = (ahora - hora_de(f)).total_seconds() / 60
+            if m < -15: continue                      # hueco que aún no ha pasado
+            if m > VIEJA_MIN: break
+            im = buena(f)
+            if im: return im, hora_de(f)
+        return None, None
 
     im_int, t_int = ultima("intensity")
     im_acu, t_acu = ultima("last_accumulated")
     medianoche = datetime.datetime.combine(hoy, datetime.time())
     # una imagen por hora: la que termina en punto (cubre la hora anterior entera) y desde las 00:00 de aquí
-    horas = [Image.open(f).convert("RGBA") for f in recientes("last_accumulated", ahora)
-             if hora_de(f).minute == 0 and hora_de(f) > medianoche]
+    horas = [im for im in (buena(f) for f in recientes("last_accumulated", ahora)
+             if hora_de(f).minute == 0 and medianoche < hora_de(f) <= ahora + datetime.timedelta(minutes=15)) if im]
+    completo = ahora.hour - len(horas) <= 3           # si faltan horas, la suma de hoy se quedaría corta: no se da
 
     out = []
     for n, la, lo in P:
         a = round(muestra(im_int, la, lo), 2) if im_int else None
         h = round(muestra(im_acu, la, lo), 2) if im_acu else None
-        d = round(sum(muestra(i, la, lo) for i in horas), 1)
+        d = round(sum(muestra(i, la, lo) for i in horas), 1) if completo else None
         out.append([n, la, lo, a, h, d])
     J = {"gen": int(time.time()), "t_int": t_int.strftime("%H:%M") if t_int else None,
          "t_acu": t_acu.strftime("%H:%M") if t_acu else None, "horas": len(horas),
@@ -198,6 +212,7 @@ def main():
     tmp = SALIDA + ".tmp"
     json.dump(J, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     os.replace(tmp, SALIDA)
+    if not im_int: apunta("el radar de Kapildui no da datos ahora: no se dice nada de la lluvia")
     llueve = sum(1 for p in out if (p[3] or 0) >= 0.1)
     apunta("%d pueblos, %d con lluvia ahora, %d horas sumadas hoy" % (len(out), llueve, len(horas)))
     if DESCONOCIDOS:

@@ -1,7 +1,7 @@
 /* =====================================================================
    🛟 RESERVA DEL RADAR (2 ene. 2027, Pedro: «una principal y dos de reserva»)
    1. RainViewer, como siempre. 2. Si no contesta o va con más de una hora de retraso: radar de Kapildui, directo de Euskalmet
-   (eusLoad, index.html; solo en la app, el navegador no puede). 3. Las mismas imágenes guardadas en el servidor de casa:
+   (eusLoad, index.html). 3. Las mismas imágenes guardadas en el servidor de casa:
    «rutas_casa»/radar/radar-kapildui.json (raspberry/reserva/espejo.py). Más de 100 minutos de retraso no vale.
    Kapildui usa otros colores y no ve el extremo este (Roncal y Salazar): se dice en pantalla y se cambia la leyenda.
    La previsión de 4 horas (radar-central.js) se sigue viendo detrás. Se carga después de radar-central.js y radar-viva.js.
@@ -25,7 +25,7 @@ const eus=()=>Promise.race([Promise.resolve(eusLoad()).catch(()=>[]),new Promise
 const _l=rdLoad;
 rdLoad=async function(){await _l.apply(this,arguments);
   const P=RDF.filter(f=>!f.nc&&!f.ek),u=P[P.length-1];if(u&&ya()-u.time<3600){if(RDF.some(f=>f.ek)){RDF=RDF.filter(f=>!f.ek);RDI=RDF.indexOf(u);const s=$('rdT');if(s){s.max=RDF.length-1;s.value=RDI;}if(RDM)rdShow();}aviso('');return;}
-  let de='directo de Euskalmet',K=vale(typeof APP!=='undefined'&&APP?await eus():[]);if(!K){K=vale(await casa());de='guardado en el servidor de BasatiNA';}
+  let de='directo de Euskalmet',K=vale(await eus());if(!K){K=vale(await casa());de='guardado en el servidor de BasatiNA';}
   if(!K){const F=u?'El radar general va con retraso: la última imagen es de las '+hm(u.time)+'.':'El radar de lluvia no contesta ahora. Prueba en unos minutos.';aviso('⚠️ '+F);return;}
   const z=K[K.length-1].time;RDF=K.map(f=>({time:f.time,ek:f})).concat(RDF.filter(f=>f.nc&&f.time>z));
   const s=$('rdT');RDI=K.length-1;if(s){s.max=RDF.length-1;s.value=RDI;}
