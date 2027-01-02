@@ -21,7 +21,7 @@ Necesita la clave de AEMET de ~/.aemet (la misma que radar.py). Datos de AEMET: 
 import datetime, glob, json, math, os, statistics, sys, time, urllib.request, urllib.error
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lluvia_caida import B, CENTRO, ALCANCE_KM, RADAR, km, imagenes
+from lluvia_caida import sin_datos, B, CENTRO, ALCANCE_KM, RADAR, km, imagenes
 
 CARPETA = "/datos/radar/calibracion"
 PAREJAS = os.path.join(CARPETA, "parejas.jsonl")
@@ -109,6 +109,8 @@ def apunta_parejas():
             continue
         if f not in cache:
             cache[f] = Image.open(f).convert("RGBA")
+        if sin_datos(cache[f]):                            # radar parado: no enseña nada
+            continue
         col = color_en(cache[f], la, lo)
         hechas.add((e, t))
         if col == "-" and float(prec) == 0:

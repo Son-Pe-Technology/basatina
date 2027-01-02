@@ -39,21 +39,30 @@ def guarda(p, b):
     os.chmod(t, 0o644); os.replace(t, d)
 
 
+def sin_datos(b):
+    """La imagen «Sin datos» de Euskalmet: un círculo negro medio transparente (ver raspberry/radar/lluvia_caida.py)."""
+    from PIL import Image
+    im = Image.open(io.BytesIO(b)).convert("RGBA"); W, H = im.size
+    return sum(n for n, (r, g, b, a) in im.getcolors(W * H) if a > 60 and max(r, g, b) < 12) > W * H * .04
+
+
 def radar():
     """Copia las últimas imágenes de Kapildui y deja radar-kapildui.json: [[hora en que termina el hueco, archivo]…]. El nombre lleva la hora UTC de inicio."""
     K = os.environ.get("ESPEJO_K", "/datos/radar/kapildui/intensity"); ya = time.time(); L = []
     for d in (ya - 86400, ya): L += glob.glob(os.path.join(K, time.strftime("%Y/%m/%d", time.gmtime(d)), "intensity_*.png"))
     F = []
-    for o in sorted(L)[-13:]:
+    for o in sorted(L)[::-1]:
+        if len(F) == 13: break
         m = re.search(r"_(\d{8})_(\d{4})\.png$", o); t = calendar.timegm(time.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M")) + 600
-        if not ya - 4 * 3600 < t < ya + 900: continue
+        if t > ya + 900: continue
+        if t < ya - 4 * 3600: break
         n = "rk-" + m.group(1) + m.group(2) + ".png"; d = os.path.join(A, n)
         if not os.path.exists(d):
             b = open(o, "rb").read()
-            if b[:8] != b"\x89PNG\r\n\x1a\n" or b[-8:-4] != b"IEND": continue     # a medias, no
+            if b[:8] != b"\x89PNG\r\n\x1a\n" or b"IEND" not in b[-64:] or sin_datos(b): continue     # a medias o sin datos, no
             with open(d + ".tmp", "wb") as f: f.write(b)
             os.chmod(d + ".tmp", 0o644); os.replace(d + ".tmp", d)
-        F.append([t, n])
+        F.insert(0, [t, n])
     for v in glob.glob(os.path.join(A, "rk-*.png")):
         if os.path.basename(v) not in [n for _, n in F] and ya - os.path.getmtime(v) > 3600: os.remove(v)
     d = os.path.join(A, "radar-kapildui.json")
