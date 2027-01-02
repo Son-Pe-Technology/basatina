@@ -1,5 +1,5 @@
 {
- "t": "2027-01-02T18:10Z",
+ "t": "2027-01-02T20:15Z",
  "aludes": "datos expirados",
  "montana": [
   {
@@ -11,5 +11,6 @@
    "txt": "Agencia Estatal de Meteorología - AEMET - Gobierno de España\nPredicción de montaña\n© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.\nEstado del cielo\nPredominio de muy nuboso o cubierto. Visibilidad localmente reducida.\nPrecipitaciones\nSe esperan precipitaciones débiles o moderadas, que podrán ser localmente persistentes. Cota de nieve en ascenso, en torno a 800-1000 metros.\nTormentas\nNo se esperan.\nTemperaturas\nEn descenso, ligero de las mínimas. Heladas moderadas, persistentes y localmente fuertes en cotas altas.\nViento\nModerado o fuerte del noroeste, tendiendo a flojo o moderado de componente oeste en la segunda mitad del día.\nAltitud de la isoterma de 0 ºC en la atmósfera libre\n1200 m\nAltitud de la isoterma de -10 ºC en la atmósfera libre\n2500 m\nViento en atmósfera libre a 1500 metros\nNW 30 km/h\nViento en atmósfera libre a 3000 metros\nNW 50 km/h\n-5\n-1\nRoncesvalles\n940 m\n-1\nIsaba\n820 m\n-7\n-19\n-9\nPico Ori\n2021 m\n-10\n-24\n-3\n-14\nMesa de los Tres Reyes\n2428 m\nPredicción"
   }
  ],
- "aludes_t": "2027-01-02T18:10Z"
+ "aludes_t": "2027-01-02T18:10Z",
+ "falta": true
 }
