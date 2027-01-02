@@ -1,4 +1,4 @@
-IDENA {'btt': 49, 'ev': 13, 'red': 11415, 'riesgo': 174, 'aparca': 1890, 'serv': 4051} · salidas carretera/gravel 0
+IDENA {'btt': 49, 'ev': 13, 'red': 11415, 'riesgo': 174, 'aparca': 1890, 'serv': 4051} · salidas carretera/gravel 27
 IDENA DOTACI_Lin_RutasBTT -> btt: 49 elementos · campos ['FEATURE', 'IDRUTA', 'NOMBRE', 'IMAGEN', 'DESCRIPCIO', 'FUENTE', 'URL', 'LONGITUD', 'DESNIVEL', 'DURACION', 'CIRCULAR', 'DIFICULTAD', 'DESCARGA', 'FECHAREF', 'GEOM_LONG', 'BEGINLIFE'] · ejemplo {"IDRUTA": 1001, "NOMBRE": "La Natxada - Artajona", "IMAGEN": "image_600_auto__https://btt.navarramedia.es/redimensionar.php?f=pictures/artimg/194.jpg&w=600&h=400", "DESCRIPCIO": "Por sendas", "FUENTE": "BTT Zona Media", "URL": "https://btt.navarramedia.es/es/ruta/1-la-natxada/57.html", "LONGITUD": 26.7, "DESNIVEL": 670, "DURACION": "2:40", "CIRCULAR": "Sí", "DIFICULTAD": "Muy difícil", "DESCARGA"
 IDENA DOTACI_Lin_RutasBTT: 32 descartadas a petición de su autor
 IDENA DOTACI_Lin_EuroVelo1 -> ev: 8 elementos · campos ['FEATURE', 'IDRUTA', 'RUTA', 'TRAMO', 'URL', 'DESCARGA', 'GEOM_LONG', 'BEGINLIFE'] · ejemplo {"IDRUTA": "6", "RUTA": "Eurovelo 1", "TRAMO": "(Conexión) Vía Verde Bidasoa", "URL": "https://www.eurovelospain.com/", "DESCARGA": "https://en.eurovelo.com/route/get-gpx/2?developed=1"}
@@ -13,3 +13,4 @@ IDENA INFRAE_Sym_ServSIGMC -> serv: 4051 elementos · campos ['FEATURE', 'MUNICI
   reintento 1 https://www.visitnavarra.es/es/navarra-en-gravel <urlopen error timed out>
   reintento 2 https://www.visitnavarra.es/es/navarra-en-gravel <urlopen error timed out>
   reintento 3 https://www.visitnavarra.es/es/navarra-en-gravel <urlopen error timed out>
+SALIDAS: solo 0 de 27; se quedan las de antes
