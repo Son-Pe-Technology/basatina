@@ -1,0 +1,11 @@
+# Pide el tiempo de toda Navarra para las pantallas 3D (lo llama tiempo3d.timer cada 3 horas)
+[Unit]
+Description=BasatiNA: tiempo de Navarra para las pantallas 3D
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/radar/tiempo3d.py

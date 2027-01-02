@@ -1,0 +1,10 @@
+# Cada 5 minutos
+[Unit]
+Description=BasatiNA: despertador de los robots cada 5 minutos
+
+[Timer]
+OnCalendar=*:00/5
+Persistent=true
+
+[Install]
+WantedBy=timers.target

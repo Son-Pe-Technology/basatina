@@ -1,0 +1,84 @@
+Lugar de Europa en iNaturalist: bien
+Aves (Aves): España 420 · Europa 0 · mundo 2500
+Mamíferos (Mammalia): España 110 · Europa 0 · mundo 1200
+Reptiles (Reptilia): España 90 · Europa 0 · mundo 900
+Anfibios (Amphibia): España 35 · Europa 0 · mundo 500
+Peces (Actinopterygii): España 450 · Europa 0 · mundo 1000
+Tiburones y rayas (Elasmobranchii): España 40 · Europa 0 · mundo 150
+Mariposas y polillas (Lepidoptera): España 1000 · Europa 0 · mundo 1000
+Libélulas (Odonata): España 80 · Europa 0 · mundo 250
+Escarabajos (Coleoptera): España 500 · Europa 0 · mundo 400
+Saltamontes y grillos (Orthoptera): España 200 · Europa 0 · mundo 150
+Abejas, avispas y hormigas (Hymenoptera): España 250 · Europa 0 · mundo 250
+Chinches y cigarras (Hemiptera): España 250 · Europa 0 · mundo 200
+Moscas y mosquitos (Diptera): España 150 · Europa 0 · mundo 150
+Arañas y escorpiones (Arachnida): España 250 · Europa 0 · mundo 300
+Caracoles y babosas (Gastropoda): España 250 · Europa 0 · mundo 250
+Pulpos y calamares (Cephalopoda): España 20 · Europa 0 · mundo 40
+Almejas y mejillones (Bivalvia): España 80 · Europa 0 · mundo 60
+Cangrejos (Malacostraca): España 120 · Europa 0 · mundo 200
+Medusas y corales (Cnidaria): España 60 · Europa 0 · mundo 150
+Estrellas y erizos de mar (Echinodermata): España 40 · Europa 0 · mundo 80
+Plantas con flor (Magnoliopsida): España 3000 · Europa 0 · mundo 2500
+Plantas con flor (Liliopsida): España 900 · Europa 0 · mundo 1000
+Coníferas (Pinopsida): España 45 · Europa 0 · mundo 250
+Helechos (Polypodiopsida): España 80 · Europa 0 · mundo 150
+Musgos (Bryophyta): España 80 · Europa 0 · mundo 80
+Setas (Agaricomycetes): España 2316 · Europa 4564 · mundo 400
+Setas (Pezizomycetes): España 332 · Europa 523 · mundo 40
+Líquenes (Lecanoromycetes): España 100 · Europa 0 · mundo 80
+Otros hongos (Tremellomycetes): España 28 · Europa 56 · mundo 20
+Otros hongos (Dacrymycetes): España 13 · Europa 27 · mundo 20
+Otros hongos (Leotiomycetes): España 251 · Europa 806 · mundo 20
+Otros hongos (Sordariomycetes): España 136 · Europa 598 · mundo 20
+Geoglossomycetes: no encontrado en iNaturalist
+Otros hongos (Ustilaginomycetes): España 22 · Europa 120 · mundo 20
+Famosa sin encontrar en iNaturalist: Vicugna vicugna
+Famosa sin encontrar en iNaturalist: Vicugna pacos
+Famosa sin encontrar en iNaturalist: Chinchilla lanigera
+Famosa sin encontrar en iNaturalist: Equus przewalskii
+Famosa sin encontrar en iNaturalist: Morpho peleides
+Famosa sin encontrar en iNaturalist: Citrus × limon
+Candidatas: 19074 · 471 s
+Setas candidatas: 2875 · sin enlazar en Wikidata: 1028, de ellas encontradas en GBIF: 790
+Sin respuesta de Wikidata: 0 · famosas que se quedan fuera: Strigops habroptilus
+Con artículo en español: 11357 · 1173 s
+Fotos, textos y cantos: 184 por mirar de 11357
+Wikidata: 184 de 184 especies
+iNaturalist: 184 especies (buscadas por nombre: 0)
+Colores calculados al final: 52
+Rasgos de setas: 0 miradas · 0 tóxicas según Wikidata · sin respuesta: 0
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Senegal", "recordedBy": "Bram Piot", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC337857", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "52 s", "creator": "Bram Piot", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "rightsHolder": "Bram Piot", "identifier": "https://xeno-canto.org/sounds/uploaded/RGSEIIJGHA/XC337857-YellowbilledStork_Ziguinchor_161012_1787_edited.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_17_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_17_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_18_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_18_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_19_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_19_short.mp3"}}
+muestra de sonido: {"datasetKey": "b7ec1bf8-819b-11e2-bad2-00145eb45e9a", "behavior": null, "country": "Malaysia", "recordedBy": "Kley, Herdis", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "references": "http://www.tierstimmenarchiv.de/webinterface/contents/showdetails.php?edit=-1&unique_id=TSA:Mycteria_ibis_DIG_144_22_1&autologin=true", "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/", "identifier": "http://www.tierstimmenarchiv.de/recordings/Mycteria_ibis_DIG0144_22_short.mp3"}}
+muestra de sonido: {"datasetKey": "b1047888-ae52-4179-9dd5-5448ea342a24", "behavior": "call", "country": "Kenya", "recordedBy": "Fernand DEROUSSEN", "references": "https://data.biodiversitydata.nl/xeno-canto/observation/XC131912", "occurrenceRemarks": null, "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode", "media": {"type": "Sound", "format": "audio/mpeg", "description": "39 s", "creator": "Fernand DEROUSSEN", "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/", "rightsHolder": "Fernand DEROUSSEN", "identifier": "https://xeno-canto.org/sounds/uploaded/UXGZWVYDFE/XC131912-1997022016_Mycteria%20ibis_colonie_F%20DEROUSSEN.mp3"}}
+Fuera de Navarra: 10551 fichas (4054 de España) · con sonido: 1255 · 1326 s
+  Plantas con flor: 2341
+  Aves: 2015
+  Setas: 1654
+  Peces: 1003
+  Mamíferos: 884
+  Reptiles: 433
+  Otros hongos: 373
+  Anfibios: 324
+  Escarabajos: 273
+  Mariposas y polillas: 237
+  Coníferas: 176
+  Arañas y escorpiones: 147
+  Tiburones y rayas: 119
+  Abejas, avispas y hormigas: 87
+  Cangrejos: 76
+  Medusas y corales: 66
+  Caracoles y babosas: 64
+  Helechos: 51
+  Libélulas: 48
+  Almejas y mejillones: 36
+  Saltamontes y grillos: 35
+  Chinches y cigarras: 28
+  Estrellas y erizos de mar: 27
+  Moscas y mosquitos: 25
+  Pulpos y calamares: 14
+  Líquenes: 12
+  Musgos: 3

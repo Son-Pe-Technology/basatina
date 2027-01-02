@@ -1,0 +1,218 @@
+
+## GEOLOG_Sym_Cuevas: 2475 · campos ['FEATURE', 'CODIGO', 'CUEVA', 'TIPO', 'X25830', 'Y25830', 'COTA', 'CMUNICIPIO', 'MUNICIPIO', 'LUGAR', 'TOPONIMIA', 'LONGITUD', 'PROFUNDIDA', 'ULTIMAGEOR', 'EDAD', 'LITOLOGIA', 'UNIHIDRO', 'SUBUNIHIDR', 'ACUIFERO', 'DESCRIPCIO', 'DISCIPLINA', 'IMAGEN', 'FICHA', 'OBSERVACIO', 'BEGINLIFE']
+- CODIGO: 2505 · [('NA-2461', 1), ('NA-2487', 1), ('NA-0121', 1), ('NA-0529', 1), ('NA-0258', 1), ('NA-0357', 1)]
+- CUEVA: 2434 · [('MORO, DEL', 5), ('CANTERA, DE LA', 4), ('AR-1', 4), ('AR-12', 4), ('AR-2', 4), ('AR-5', 3)]
+- TIPO: 9 · [('SIMA', 1809), ('CUEVA', 624), ('SUMIDERO', 27), ('DOLINA', 15), ('MANANTIAL', 14), ('ABRIGO', 9)]
+- COTA: 879 · [('900.0', 41), ('1000.0', 40), ('800.0', 37), ('700.0', 27), ('1100.0', 23), ('600.0', 21)]
+- CMUNICIPIO: 144 · [('128', 653), ('144', 216), ('692', 206), ('694', 155), ('123', 104), ('91', 73)]
+- MUNICIPIO: 144 · [('Isaba / Izaba', 653), ('Larraun', 216), ('Aralar mendia / Sierra de Aralar', 206), ('Sierra de Urbasa / Urbasa mendia', 155), ('Uharte Arakil', 104), ('Ergoiena', 73)]
+- LUGAR: 133 · [('', 1766), ('Baraibar', 95), ('Bigüézal', 61), ('Unanu', 42), ('Intza', 41), ('Uitzi', 35)]
+- TOPONIMIA: 1263 · [('UKERDI', 140), ('', 127), ('AÑELARRA', 95), ('ZAMPORI/ZANPORI', 60), ('LEIZEROLA', 51), ('ARBAYUN/ARBAIUN, FOZ DE', 44)]
+- LONGITUD: 226 · [('0.0', 1467), ('10.0', 87), ('15.0', 53), ('20.0', 48), ('7.0', 41), ('6.0', 41)]
+- PROFUNDIDA: 212 · [('0.0', 682), ('10.0', 132), ('15.0', 127), ('20.0', 125), ('30.0', 81), ('12.0', 79)]
+- ULTIMAGEOR: 69 · [('', 1488), ('2009 G.E. Satorrak', 83), ('2006 G.E. Satorrak', 60), ('2008 G.E. Satorrak', 56), ('2004 G.E. Satorrak', 52), ('2007 G.E. Satorrak', 46)]
+- EDAD: 85 · [('', 1796), ('Albiense', 98), ('Aptiense', 58), ('Barremiense', 48), ('Mesozoico.', 46), ('Bartoniense', 42)]
+- LITOLOGIA: 130 · [('', 1667), ('Calizas.', 143), ('Caliza Urgoniana Aptense.', 64), ('Calizas arrecifales con corales y rudistas (133)', 53), ('Margas y margocalizas arenosas (139)', 40), ('Arcillas y margas (128)', 39)]
+- UNIHIDRO: 12 · [('Aralar', 813), ('Larra', 649), ('Urbasa', 404), ('Pamplona-Ochagavía', 385), ('Leyre', 102), ('Norte', 59)]
+- SUBUNIHIDR: 9 · [('', 1299), ('Aralar', 608), ('Urbasa', 250), ('Ultzama', 191), ('Andía', 110), ('Andia', 44)]
+- ACUIFERO: 10 · [('', 2490), ('Irañeta', 4), ('IRIBAS', 3), ('IRAÑETA', 2), ('Amurgin', 1), ('ARTETA', 1)]
+- DESCRIPCIO: 2272 · [('', 14), ('Desde la Na 7510   de Lekunberri a Aralar y sobre el punto k', 14), ('En la carretera de Lekumberri a Uitzi, en el km 2.7, parte u', 9), ('En la NA 140 a la salida del pueblo de Abaurrea Alta, en dir', 9), ('Desde las instalaciones de la zona de recreo de los embalses', 9), ('Del pueblo de Etxarri tomamos una pista que sube en direcció', 9)]
+- DISCIPLINA: 578 · [('', 214), ('"Tectónica; Topografía            "', 124), ('Fotografía', 98), ('"Tectónica; Topografía; Fotografía "', 81), ('Cuaternario', 74), ('"Tectónica; Hidrogeología; Topografía "', 63)]
+- IMAGEN: 1 · [('Imagen no disponible', 2505)]
+- FICHA: 1 · [('https://administracionelectronica.navarra.es/geologiaVisor/?', 2505)]
+- OBSERVACIO: 61 · [('', 2409), ('Fuera de Navarra', 30), ('Situación aproximada del conjunto de cuevas', 3), ('Situada en Zaragoza', 3), ('"Código procedente de cavidad anterior, duplicada con NA-013', 2), ('"Coordenadas sustiruidas por las del catálogo; falta informe', 2)]
+
+## DOTACI_Sym_Miradores: 16 · campos ['FEATURE', 'TIPO', 'RECTUR', 'ZONATUR', 'DIRECCION', 'PORTAL', 'PORTAL1', 'CODPOSTAL', 'POBLACION', 'TELEFONO', 'TELEFONO1', 'EMAIL', 'URL', 'BEGINLIFE']
+- TIPO: 1 · [('Miradores', 16)]
+- RECTUR: 16 · [('Mirador Barranco de Peñalén', 1), ('Mirador de Ariztokia', 1), ('Mirador de Azpirotz', 1), ('Mirador de Etxauri', 1), ('Mirador de Gallipienzo', 1), ('Mirador de las Malloas', 1)]
+- ZONATUR: 5 · [('', 7), ('La Ribera', 3), ('Pirineos', 3), ('Zona Media', 2), ('Cuenca de Pamplona', 1)]
+- DIRECCION: 5 · [('', 12), ('A-15 PK', 1), ('Mirador de Etxauri', 1), ('CL Subida al Monumento', 1), ('CR NA-137,', 1)]
+- PORTAL: 2 · [('0', 15), ('131', 1)]
+- PORTAL1: 3 · [('', 14), ('hacia Pamplona', 1), ('km 49-50', 1)]
+- CODPOSTAL: 2 · [('0', 15), ('31000', 1)]
+- POBLACION: 10 · [('', 7), ('Funes', 1), ('Garralda', 1), ('Gallipienzo', 1), ('Betelu', 1), ('Izalzu', 1)]
+- TELEFONO: 1 · [('0', 16)]
+- TELEFONO1: 1 · [('0', 16)]
+- EMAIL: 1 · [('', 16)]
+- URL: 9 · [('', 8), ('http://www.villadefunes.com', 1), ('http://www.aezkoa.net', 1), ('http://www.cfnavarra.es/obraspublicas/carreteras/descanso.ht', 1), ('http://www.betelu.es', 1), ('http://www.tudela.es', 1)]
+
+## FOREST_Sym_AreasRecForest: 306 · campos ['FEATURE', 'IDPUNTO', 'NOMBRE', 'X25830', 'Y25830', 'DEMARCACIO', 'COMARCA', 'BARBACOA', 'DISTFOREST', 'EQUIPAMIEN', 'PARKING', 'IDCAPACIDA', 'USO', 'VEGETACION', 'ELEPAISAJE', 'ENP', 'IMAGEN', 'BEGINLIFE']
+- IDPUNTO: 306 · [('D10AR1', 1), ('D10AR10', 1), ('D10AR12', 1), ('D10AR13', 1), ('D10AR14', 1), ('D10AR15', 1)]
+- NOMBRE: 250 · [('', 52), ('Merendero', 4), ('Auritz', 2), ('Camping ochagavia', 2), ('Campo futbol Unzue', 1), ('Merendero Aibar', 1)]
+- DEMARCACIO: 10 · [('Estella Norte', 52), ('Pamplona-Iruña', 39), ('Estella Sur', 36), ('Bidasoa', 34), ('Tafalla-Sangüesa', 32), ('Roncal-Salazar', 31)]
+- COMARCA: 3 · [('ZONA MEDIA Y RIBERA', 171), ('PIRENAICA', 73), ('CANTÁBRICA', 62)]
+- BARBACOA: 5 · [('No', 141), ('Sí, con al menos 3 paredes', 73), ('Sí', 67), ('Sí, con matachispas y 3 paredes', 20), ('Sí, con matachispas', 5)]
+- DISTFOREST: 7 · [('', 134), ('< 10 m', 111), ('< 100 m', 43), ('< 300 m', 8), ('< 200 m', 5), ('< 500 m', 4)]
+- EQUIPAMIEN: 109 · [('Bancos y mesas', 73), ('Bancos, mesas, fuente y contenedores', 42), ('Sin dotaciones de ningún tipo salvo aparcamiento', 27), ('Bancos, mesas y fuente', 25), ('Bancos, mesas, fuente, contenedores y punto de información', 7), ('', 4)]
+- PARKING: 14 · [('Libre y con firme', 180), ('Libre y sin firme', 90), ('No tiene', 18), ('De pago', 6), ('Sí', 3), ('Parking libre y con firme a 200 m del Central de Betolegi.', 1)]
+- IDCAPACIDA: 85 · [('2 grupos', 40), ('4 grupos', 26), ('1 grupo', 18), ('5 grupos', 18), ('', 18), ('6 grupos', 15)]
+- USO: 16 · [('Uso interno-externo del espacio', 91), ('Área de descanso de carreteras', 77), ('Uso potencial de gran territorio', 58), ('Uso interno del espacio', 57), ('', 9), ('Recreativo', 3)]
+- VEGETACION: 28 · [('Con árboles que dan sombra', 209), ('Sin árboles o con arboles que no dan sombra', 35), ('De ribera', 25), ('Sin árboles', 6), ('Arbolado con sombra. Encinar.', 6), ('Arbolado sin sombra', 2)]
+- ELEPAISAJE: 6 · [('Montaña', 117), ('Campiña agropecuaria', 91), ('Ribera fluvial', 77), ('Lago o embalse', 12), ('', 5), ('Ribera Fluvial', 4)]
+- ENP: 3 · [('No', 208), ('Sí', 92), ('', 6)]
+- IMAGEN: 2 · [('image_200_auto__https://administracionelectronica.navarra.es', 214), ('Imagen no disponible', 92)]
+
+## HIDROG_Sym_ZonaBano: 16 · campos ['FEATURE', 'IDESTACION', 'NOMBRE', 'PTOAGUA', 'FECHAINI', 'TITULAR', 'CODEUROSTA', 'URLFICHA', 'MUNICIPIO', 'X25830', 'Y25830', 'BEGINLIFE']
+- IDESTACION: 16 · [('59-B', 1), ('181-B', 1), ('55-B', 1), ('13-B', 1), ('120-B', 1), ('1202-B', 1)]
+- NOMBRE: 12 · [('Embalse de Alloz', 3), ('Río Urederra', 2), ('Embalse de Itoitz', 2), ('Río Esca', 1), ('Barranco de la Foz de Benasa', 1), ('Río Araxes 1', 1)]
+- PTOAGUA: 11 · [('PISCINA FLUVIAL', 5), ('LA PRESA', 2), ('LA CENTRAL', 1), ('PIEZA REDONDA', 1), ('PLAYA', 1), ('BALSA DE LA MOREA', 1)]
+- FECHAINI: 6 · [('1994', 10), ('2022', 2), ('2008', 1), ('2015', 1), ('2020', 1), ('2005', 1)]
+- TITULAR: 1 · [('GOBIERNO DE NAVARRA', 16)]
+- CODEUROSTA: 16 · [('ES22000059C31059A1', 1), ('ES22000181C31181A1', 1), ('ES22000055C31055A1', 1), ('ES22000013C31013A1', 1), ('ES22000120C31120A1', 1), ('ES22000120C31120A2', 1)]
+- URLFICHA: 13 · [('https://www.navarra.es/documents/48192/21138225/ZBRioUrederr', 2), ('https://www.navarra.es/documents/48192/21138225/ZBEmbalsedeA', 2), ('https://www.navarra.es/documents/48192/21138225/ZBanoEmbalse', 2), ('https://www.navarra.es/documents/48192/21138225/ZBRioEscaBur', 1), ('https://www.navarra.es/documents/48192/21138225/ZBFozdeBenas', 1), ('https://www.navarra.es/documents/48192/21138225/ZBRioAraxesB', 1)]
+- MUNICIPIO: 14 · [('Guesálaz / Gesalatz', 2), ('Arce / Artzi', 2), ('Burgui / Burgi', 1), ('Navascués / Nabaskoze', 1), ('Betelu', 1), ('Améscoa Baja', 1)]
+
+## PATRIM_Sym_BICarquite: 239 · campos ['FEATURE', 'CBIC', 'BIC', 'BIN', 'TIPO', 'CMUNICIPIO', 'MUNICIPIO', 'POBLACION', 'BEGINLIFE']
+- CBIC: 239 · [('2', 1), ('2446', 1), ('2447', 1), ('84', 1), ('98', 1), ('15', 1)]
+- BIC: 232 · [('Iglesia de Santa María', 3), ('Iglesia de San Martín', 2), ('Crucero de Urroz', 2), ('Iglesia de San Esteban', 2), ('Iglesia de la Asunción', 2), ('Iglesia del Santo Sepulcro', 2)]
+- BIN: 2 · [('0', 223), ('1', 16)]
+- TIPO: 4 · [('Monumento', 225), ('Conjunto Histórico', 12), ('Monasterio', 1), ('Sitio Histórico', 1)]
+- CMUNICIPIO: 115 · [('201', 21), ('97', 8), ('191', 8), ('232', 7), ('206', 6), ('216', 6)]
+- MUNICIPIO: 115 · [('Pamplona / Iruña', 21), ('Estella-Lizarra', 8), ('Olite / Erriberri', 8), ('Tudela', 7), ('Puente la Reina / Gares', 6), ('Sangüesa / Zangoza', 6)]
+- POBLACION: 149 · [('Pamplona / Iruña', 21), ('Estella-Lizarra', 8), ('Olite / Erriberri', 8), ('Tudela', 7), ('Sangüesa / Zangoza', 6), ('Puente la Reina / Gares', 5)]
+
+## GEOLOG_Sym_Manantiales: 9323 · campos ['FEATURE', 'CMANANTIAL', 'CUENCA', 'CUNIHIDRO', 'UNIHIDRO', 'MANANTIAL', 'IDTIPO', 'CMUNICIPIO', 'MUNICIPIO', 'LUGAR', 'X25830', 'Y25830', 'COTA', 'RIO', 'RIO2', 'IDPIAS', 'APROXIMADA', 'FICHA', 'BEGINLIFE']
+- CMANANTIAL: 9323 · [('M13426', 1), ('M13618', 1), ('M19893', 1), ('M20824', 1), ('M14713', 1), ('M16404', 1)]
+- CUENCA: 2 · [('Ebro', 6946), ('Norte', 2377)]
+- CUNIHIDRO: 12 · [('7', 2367), ('10', 2032), ('5', 1869), ('2', 1102), ('1', 621), ('0', 600)]
+- UNIHIDRO: 12 · [('Pamplona-Ochagavía', 2367), ('Sur', 2032), ('Norte', 1869), ('Aralar', 1102), ('Urbasa', 621), ('Sin datos', 600)]
+- MANANTIAL: 7316 · [('', 482), ('DEL PUEBLO', 67), ('FUENTE VIEJA', 52), ('TEJERIA', 32), ('LAVADERO', 32), ('FUENTE DEL PUEBLO', 28)]
+- IDTIPO: 3 · [('Manantial', 9236), ('Regata', 73), ('Pozo', 14)]
+- CMUNICIPIO: 260 · [('50', 454), ('149', 247), ('153', 217), ('144', 211), ('98', 197), ('185', 182)]
+- MUNICIPIO: 260 · [('Baztan', 454), ('Leitza', 247), ('Lesaka', 217), ('Larraun', 211), ('Esteribar', 197), ('Ochagavía / Otsagabia', 182)]
+- LUGAR: 513 · [('', 5207), ('ARIZKUN', 93), ('INTZA', 74), ('ERRAZU', 61), ('EUGUI', 55), ('ARRIBE-ATALLU', 54)]
+- COTA: 1141 · [('0', 3794), ('560', 26), ('575', 25), ('580', 22), ('595', 20), ('615', 20)]
+- RIO: 33 · [('BIDASOA', 1496), ('ARGA', 1384), ('EGA', 720), ('SALAZAR', 714), ('ARAKIL', 549), ('ESKA', 490)]
+- RIO2: 88 · [('', 5657), ('BAZTAN', 423), ('SALADO', 248), ('ULTZAMA', 237), ('ARRATA', 195), ('UREDERRA', 181)]
+- IDPIAS: 1378 · [('', 7935), ('26082001', 2), ('23103011', 2), ('26086001', 2), ('25052007', 2), ('27082007', 2)]
+- APROXIMADA: 2 · [('0', 8995), ('1', 328)]
+- FICHA: 1 · [('https://administracionelectronica.navarra.es/geologiaVisor/?', 9323)]
+
+## IDEMUN_Sym_Fuentes: 169 · campos ['FEATURE', 'CMUNICIPIO', 'MUNICIPIO', 'IDOBJECT', 'FUENTE', 'POTABLE', 'TITULAR', 'BEGINLIFE']
+- CMUNICIPIO: 7 · [('88', 59), ('122', 34), ('153', 29), ('258', 22), ('149', 19), ('15', 5)]
+- MUNICIPIO: 7 · [('Valle de Elorz / Elortzibar', 59), ('Huarte / Uharte', 34), ('Lesaka', 29), ('Villava / Atarrabia', 22), ('Leitza', 19), ('Andosilla', 5)]
+- IDOBJECT: 167 · [('153.001', 2), ('088.034', 2), ('015.FU01', 1), ('015.FU04', 1), ('015.FU05', 1), ('015.FU03', 1)]
+- FUENTE: 163 · [('Escuela', 2), ('Cementerio', 2), ('Patxi Arrazolako Jolaslekuko Iturria', 2), ('Frontón', 2), ('Cortes de navarra/Nafarroako gorteak', 2), ('Atargi', 2)]
+- POTABLE: 3 · [('Sí / Bai', 147), ('No / Ez', 17), ('Sí', 5)]
+- TITULAR: 3 · [('Municipal / Udalekoa', 158), ('Mancomunidad / Mankomunitatea', 6), ('Municipal', 5)]
+
+## PATRIM_Sym_Senderismo: 76 · campos ['FEATURE', 'IDRUTA', 'NOMBRE', 'IMAGEN', 'DESCRIPCIO', 'VIDEO', 'DESCARGA', 'URL', 'RUTA2D', 'RUTA3D', 'X25830', 'Y25830', 'LATITUD', 'LONGITUD', 'BEGINLIFE']
+- IDRUTA: 74 · [('113', 2), ('86', 2), ('132', 1), ('131', 1), ('130', 1), ('128', 1)]
+- NOMBRE: 76 · [('Errea - Measkoitz - Castros de Measkoitz y Otamendi', 1), ('Uitzi - Dolmen Goldaburu - Mergelu - Atume', 1), ('Arrarats - Begaña', 1), ('Alto de Moncayuelo', 1), ('Elosta y Malkorraundi desde Gorriti', 1), ('San Cristóbal - Ezkaba desde Berriosuso', 1)]
+- IMAGEN: 76 · [('image_200_auto__https://1.bp.blogspot.com/-PWlOmgjeFI0/YIkqq', 1), ('image_200_auto__https://1.bp.blogspot.com/-e4eWE5Z7YHw/YHK4s', 1), ('image_200_auto__https://1.bp.blogspot.com/-PCXNh3zILBo/YE428', 1), ('image_200_auto__https://1.bp.blogspot.com/-hYKhZ6-VukA/X_M0l', 1), ('image_200_auto__https://1.bp.blogspot.com/-y0IKa6C79A0/X9sav', 1), ('image_200_auto__https://1.bp.blogspot.com/-6PlHEa6uM78/X791c', 1)]
+- DESCRIPCIO: 76 · [('Vértice geodésico en la cima de Measkoitz', 1), ('Vértice geodésico de Atume', 1), ('Cima de Begaña entre las hayas', 1), ('Cima de Moncayuelo', 1), ('Panorámica desde la ladera de Elosta', 1), ('Fuerte de Alfonso XII', 1)]
+- VIDEO: 76 · [('video_200_auto__https://youtu.be/oFWGer9CDRU', 1), ('video_200_auto__https://youtu.be/6qiXT9BCc3U', 1), ('video_200_auto__https://youtu.be/OoWLkjK1vsc', 1), ('video_200_auto__https://youtu.be/NdiIEJIDYTI', 1), ('video_200_auto__https://youtu.be/XhSTK3vazWo', 1), ('video_200_auto__https://youtu.be/skB4dSzSjOA', 1)]
+- DESCARGA: 62 · [('https://pcsitna.navarra.es/documents/35464643/38491466/ruta-', 5), ('https://pcsitna.navarra.es/documents/35464643/38491466/sierr', 4), ('https://pcsitna.navarra.es/documents/35464643/38491466/monte', 3), ('https://pcsitna.navarra.es/documents/35464643/38491466/casti', 3), ('https://pcsitna.navarra.es/documents/35464643/38491466/pena-', 2), ('https://pcsitna.navarra.es/documents/35464643/38491466/alto-', 2)]
+- URL: 76 · [('https://senderismonavarra.blogspot.com/2021/04/errea-measkoi', 1), ('https://senderismonavarra.blogspot.com/2021/04/uitzi-dolmen-', 1), ('https://senderismonavarra.blogspot.com/2021/03/arrarats-bega', 1), ('https://senderismonavarra.blogspot.com/2021/01/moncayuelo.ht', 1), ('https://senderismonavarra.blogspot.com/2020/12/elosta-y-malk', 1), ('https://senderismonavarra.blogspot.com/2020/11/san-cristobal', 1)]
+- RUTA2D: 1 · [('https://tinyurl.com/y9u3g74h?file=https://pcsitna.navarra.es', 76)]
+- RUTA3D: 1 · [('https://tinyurl.com/ydhtufa4?file=https://pcsitna.navarra.es', 76)]
+- LATITUD: 74 · [('42.62961', 2), ('42.7477', 2), ('42.90602', 1), ('43.0251', 1), ('43.0478', 1), ('42.44277', 1)]
+- LONGITUD: 76 · [('-1.48637', 1), ('-1.91964', 1), ('-1.80237', 1), ('-1.74275', 1), ('-1.95951', 1), ('-1.66506', 1)]
+
+## DOTACI_Lin_VVBidasoa: 2 · campos ['FEATURE', 'NOMBRE', 'URL', 'URL1', 'DESCARGA', 'SITUACION', 'GEOM_LONG', 'BEGINLIFE']
+- NOMBRE: 1 · [('Vía Verde del Bidasoa', 2)]
+- URL: 1 · [('https://viasverdes.com/itinerarios/bidasoa/', 2)]
+- URL1: 1 · [('https://www.visitnavarra.es/es/vias-verdes-de-navarra', 2)]
+- DESCARGA: 1 · [('https://viasverdes.com/itinerarios/bidasoa/mapa.asp', 2)]
+
+## DOTACI_Lin_VVVascoNav: 2 · campos ['FEATURE', 'NOMBRE', 'URL', 'URL1', 'DESCARGA', 'SITUACION', 'GEOM_LONG', 'BEGINLIFE']
+- NOMBRE: 1 · [('Vía Verde FC Vasco-Navarro', 2)]
+- URL: 1 · [('https://viasverdes.com/itinerarios/fc-vasco-navarro/', 2)]
+- URL1: 1 · [('https://www.visitnavarra.es/es/vias-verdes-de-navarra', 2)]
+- DESCARGA: 1 · [('https://viasverdes.com/itinerarios/fc-vasco-navarro/mapa.asp', 2)]
+
+## DOTACI_Lin_VVIrati: 2 · campos ['FEATURE', 'NOMBRE', 'URL', 'URL1', 'DESCARGA', 'SITUACION', 'GEOM_LONG', 'BEGINLIFE']
+- NOMBRE: 1 · [('Vía Verde del Irati', 2)]
+- URL: 1 · [('https://viasverdes.com/itinerarios/fc-del-irati/', 2)]
+- URL1: 1 · [('https://www.visitnavarra.es/es/vias-verdes-de-navarra', 2)]
+- DESCARGA: 1 · [('https://viasverdes.com/itinerarios/fc-del-irati/', 2)]
+
+## DOTACI_Lin_VVPlazaola: 2 · campos ['FEATURE', 'NOMBRE', 'URL', 'URL1', 'DESCARGA', 'SITUACION', 'GEOM_LONG', 'BEGINLIFE']
+- NOMBRE: 1 · [('Vía Verde del Plazaola', 2)]
+- URL: 1 · [('https://viasverdes.com/itinerarios/plazaola-leitzaran/', 2)]
+- URL1: 1 · [('https://www.visitnavarra.es/es/vias-verdes-de-navarra', 2)]
+- DESCARGA: 1 · [('https://viasverdes.com/itinerarios/plazaola-leitzaran/mapa.a', 2)]
+
+## DOTACI_Lin_VVTarazoni: 2 · campos ['FEATURE', 'NOMBRE', 'URL', 'URL1', 'DESCARGA', 'SITUACION', 'GEOM_LONG', 'BEGINLIFE']
+- NOMBRE: 1 · [('Vía Verde del Tarazonica', 2)]
+- URL: 1 · [('https://viasverdes.com/itinerarios/tarazonica/', 2)]
+- URL1: 1 · [('https://www.visitnavarra.es/es/vias-verdes-de-navarra', 2)]
+- DESCARGA: 1 · [('https://viasverdes.com/itinerarios/tarazonica/mapa.asp', 2)]
+
+## DOTACI_Lin_GR1: 8 · campos ['FEATURE', 'IDRUTA', 'NOMBRE', 'TRAMO', 'LUGARINI', 'LUGARFIN', 'ALTITUDINI', 'ALTITUDFIN', 'ALTITUDMAX', 'ALTITUDMIN', 'DESNIPOSI', 'DESNINEGA', 'URL', 'URLPDF', 'DESCARGA', 'GEOM_LONG', 'BEGINLIFE']
+- IDRUTA: 1 · [('GR 1', 8)]
+- NOMBRE: 1 · [('Sendero histórico / Ibilbide historikoa', 8)]
+- TRAMO: 8 · [('GR 1. Etapa 1. Sos del Rey Católico / Cáseda', 1), ('GR 1. Etapa 2. Cáseda - Uxue / Ujué', 1), ('GR 1. Etapa 3. Uxue / Ujué - Olite / Erriberri', 1), ('GR 1. Etapa 4. Olite / Erriberri - Larraga', 1), ('GR 1. Etapa 5. Larraga - Allo', 1), ('GR 1. Etapa 6. Allo - Los Arcos', 1)]
+- LUGARINI: 8 · [('Sos del Rey Católico (Torre de Añués en Navarra)', 1), ('Cáseda', 1), ('Uxue / Ujué', 1), ('Olite / Erriberri', 1), ('Larraga', 1), ('Allo', 1)]
+- LUGARFIN: 8 · [('Cáseda', 1), ('Uxue / Ujué', 1), ('Olite / Erriberri', 1), ('Larraga', 1), ('Allo', 1), ('Los Arcos', 1)]
+- ALTITUDINI: 8 · [('595', 1), ('379', 1), ('787', 1), ('387', 1), ('366', 1), ('421', 1)]
+- ALTITUDFIN: 8 · [('379', 1), ('787', 1), ('387', 1), ('366', 1), ('421', 1), ('443', 1)]
+- ALTITUDMAX: 8 · [('605', 1), ('788', 1), ('789', 1), ('467', 1), ('506', 1), ('722', 1)]
+- ALTITUDMIN: 8 · [('380', 1), ('366', 1), ('375', 1), ('310', 1), ('345', 1), ('421', 1)]
+- DESNIPOSI: 8 · [('359', 1), ('316', 1), ('450', 1), ('361', 1), ('183', 1), ('320', 1)]
+- DESNINEGA: 8 · [('150', 1), ('721', 1), ('50', 1), ('340', 1), ('238', 1), ('341', 1)]
+- URL: 8 · [('https://senderos.nafarmendi.org/ruta/ver/10624', 1), ('https://senderos.nafarmendi.org/ruta/ver/10627', 1), ('https://senderos.nafarmendi.org/ruta/ver/10628', 1), ('https://senderos.nafarmendi.org/ruta/ver/10631', 1), ('https://senderos.nafarmendi.org/ruta/ver/10630', 1), ('https://senderos.nafarmendi.org/ruta/ver/10629', 1)]
+- DESCARGA: 8 · [('https://senderos.nafarmendi.org/docs/gpx/10624.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10627.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10628.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10631.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10630.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10629.gpx', 1)]
+
+## DOTACI_Lin_GR12: 13 · campos ['FEATURE', 'IDRUTA', 'NOMBRE', 'TRAMO', 'LUGARINI', 'LUGARFIN', 'ALTITUDINI', 'ALTITUDFIN', 'ALTITUDMAX', 'ALTITUDMIN', 'DESNIPOSI', 'DESNINEGA', 'URL', 'URLPDF', 'DESCARGA', 'GEOM_LONG', 'BEGINLIFE']
+- IDRUTA: 1 · [('GR 12', 13)]
+- NOMBRE: 1 · [('Sendero de Euskal Herria', 13)]
+- TRAMO: 13 · [('GR 12. Etapa 1. Etxegarate - Lizarrusti', 1), ('GR 12. Etapa 2. Lizarrusti - Lekunberri', 1), ('GR 12. Etapa 3. Lekunberri - Gorostieta', 1), ('GR 12. Etapa 4. Gorostieta - Belate', 1), ('GR 12. Etapa 5. Belate - Aztakarri', 1), ('GR 12. Etapa 6. Aztakarri - Azpegi', 1)]
+- LUGARINI: 11 · [('Aztakarri', 3), ('Etxegarate', 1), ('Lizarrusti', 1), ('Lekunberri', 1), ('Gorostieta', 1), ('Belate', 1)]
+- LUGARFIN: 12 · [('Belagua', 2), ('Lizarrusti', 1), ('Lekunberri', 1), ('Gorostieta', 1), ('Belate', 1), ('Aztakarri', 1)]
+- ALTITUDINI: 12 · [('960', 2), ('655', 1), ('621', 1), ('567', 1), ('828', 1), ('823', 1)]
+- ALTITUDFIN: 13 · [('621', 1), ('567', 1), ('828', 1), ('823', 1), ('960', 1), ('1022', 1)]
+- ALTITUDMAX: 13 · [('962', 1), ('1260', 1), ('1157', 1), ('1066', 1), ('1366', 1), ('1433', 1)]
+- ALTITUDMIN: 13 · [('408', 1), ('561', 1), ('574', 1), ('791', 1), ('786', 1), ('967', 1)]
+- DESNIPOSI: 13 · [('762', 1), ('884', 1), ('1012', 1), ('595', 1), ('1312', 1), ('845', 1)]
+- DESNINEGA: 13 · [('789', 1), ('880', 1), ('750', 1), ('577', 1), ('1175', 1), ('751', 1)]
+- URL: 13 · [('http://senderos.nafarmendi.org/detalle.aspx?i=108', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=109', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=110', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=112', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=113', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=114', 1)]
+- DESCARGA: 13 · [('https://senderos.nafarmendi.org/docs/gpx/108.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/109.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/110.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/112.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/113.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/114.gpx', 1)]
+
+## DOTACI_Lin_GR321: 11 · campos ['FEATURE', 'IDRUTA', 'NOMBRE', 'TRAMO', 'LUGARINI', 'LUGARFIN', 'ALTITUDINI', 'ALTITUDFIN', 'ALTITUDMAX', 'ALTITUDMIN', 'DESNIPOSI', 'DESNINEGA', 'URL', 'URLPDF', 'DESCARGA', 'GEOM_LONG', 'BEGINLIFE']
+- IDRUTA: 1 · [('GR 321', 11)]
+- NOMBRE: 1 · [('Camino Real', 11)]
+- TRAMO: 11 · [('GR 321. Etapa 1. Burgui / Burgi - Isaba / Izaba', 1), ('GR 321. Etapa 2. Isaba / Izaba - Refugio Ángel Olorón. Belag', 1), ('GR 321. Etapa D.1. Burgui / Burgi - Vidángoz / Bidankoze', 1), ('GR 321. Etapa D.2. Roncal / Erronkari - Garde', 1), ('GR 321. Etapa D.3. Isaba / Izaba - Uztárroz / Uztarroze', 1), ('GR 321. Etapa 321.1 Ruta de los Contrabandistas / Kontraband', 1)]
+- LUGARINI: 7 · [('Isaba / Izaba', 3), ('Burgui / Burgi', 2), ('Arrako', 2), ('Roncal / Erronkari', 1), ('Llano de Belagua', 1), ('Cruce de Zuriza', 1)]
+- LUGARFIN: 10 · [('Refugio Ángel Olorón. Aterpea - Belagua', 2), ('Isaba / Izaba', 1), ('Refugio Ángel Olorón. Belagua', 1), ('Vidángoz / Bidankoze', 1), ('Garde', 1), ('Uztárroz / Uztarroze', 1)]
+- ALTITUDINI: 11 · [('606', 1), ('797', 1), ('609', 1), ('667', 1), ('773', 1), ('799', 1)]
+- ALTITUDFIN: 11 · [('802', 1), ('1415', 1), ('775', 1), ('732', 1), ('839', 1), ('1427', 1)]
+- ALTITUDMAX: 10 · [('1439', 2), ('960', 1), ('1164', 1), ('927', 1), ('1366', 1), ('1604', 1)]
+- ALTITUDMIN: 10 · [('778', 2), ('603', 1), ('610', 1), ('705', 1), ('774', 1), ('934', 1)]
+- DESNIPOSI: 11 · [('672', 1), ('880', 1), ('678', 1), ('225', 1), ('590', 1), ('1097', 1)]
+- DESNINEGA: 9 · [('0', 3), ('480', 1), ('299', 1), ('535', 1), ('197', 1), ('534', 1)]
+- URL: 11 · [('http://senderos.nafarmendi.org/detalle.aspx?i=10503', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=10504', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=10505', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=10506', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=10507', 1), ('http://senderos.nafarmendi.org/detalle.aspx?i=10524', 1)]
+- DESCARGA: 11 · [('https://senderos.nafarmendi.org/docs/gpx/10503.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10504.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10505.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10506.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10507.gpx', 1), ('https://senderos.nafarmendi.org/docs/gpx/10524.gpx', 1)]
+
+## PATRIM_Lin_CaminoSant: 2 · campos ['FEATURE', 'TRAMO', 'GEOM_LONG', 'BEGINLIFE']
+- TRAMO: 2 · [('Camino de Santiago aragonés', 1), ('Camino de Santiago francés', 1)]
+
+Perfiles de ruta: 108 bien, 0 fallos
+Camino aragonés etapa 1: Entrada en Navarra – Sangüesa/Zangoza: 7.49 km
+Camino aragonés etapa 2: Sangüesa/Zangoza – Monreal/Elo: 25.29 km
+Camino aragonés etapa 3: Monreal/Elo – Puente la Reina/Gares: 30.57 km
+Camino francés etapa 1: Entrada en Navarra – Orreaga/Roncesvalles: 15.77 km
+sin alturas francés etapa 2: HTTP Error 429: Too Many Requests
+Camino francés etapa 2: Orreaga/Roncesvalles – Zubiri: ? km
+Camino francés etapa 3: Zubiri – Pamplona: 19.33 km
+Camino francés etapa 4: Pamplona – Puente la Reina/Gares: 23.82 km
+Camino francés etapa 5: Puente la Reina/Gares – Estella-Lizarra: 20.28 km
+Camino francés etapa 6: Estella-Lizarra – Los Arcos: 19.7 km
+sin alturas francés etapa 7: HTTP Error 429: Too Many Requests
+Camino francés etapa 7: Los Arcos – Viana: ? km
+sin alturas francés etapa 8: HTTP Error 429: Too Many Requests
+Camino francés etapa 8: Viana – Salida de Navarra: ? km
+DOTACI_Lin_VVBidasoa: 41.91 km
+DOTACI_Lin_VVVascoNav: 27.93 km
+DOTACI_Lin_VVIrati: 5.47 km
+DOTACI_Lin_VVPlazaola: 49.95 km
+fallo DOTACI_Lin_VVPlazaola: HTTP Error 429: Too Many Requests
+DOTACI_Lin_VVTarazoni: 13.68 km
+overpass https://overpass-api.de/api/interpreter: HTTP Error 504: Gateway Timeout
+overpass https://overpass.private.coffee/api/interpreter: The read operation timed out
+overpass https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP Error 504: Gateway Time-out
+PETILLA_ANILLOS=[[[42.44871,-1.05458],[42.44812,-1.05421],[42.44755,-1.05459],[42.44657,-1.05444],[42.44535,-1.05247],[42.44334,-1.05376],[42.44309,-1.05303],[42.44231,-1.05281],[42.44165,-1.05172],[42.44077,-1.052],[42.43989,-1.05173],[42.43933,-1.05238],[42.43764,-1.05318],[42.43386,-1.05712],[42.43413,-1.06002],[42.43336,-1.0616],[42.43388,-1.0623],[42.43485,-1.06242],[42.43571,-1.06484],[42.43432,-1.0669],[42.43509,-1.07055],[42.43683,-1.0738],[42.43806,-1.08122],[42.4369,-1.08311],[42.43695,-1.08451],[42.43953,-1.09029],[42.44076,-1.09923],[42.44075,-1.10757],[42.44155,-1.1106],[42.44248,-1.11264],[42.44407,-1.11531],[42.44482,-1.11598],[42.44511,-1.11693],[42.44508,-1.12308],[42.44452,-1.12522],[42.44662,-1.12941],[42.44818,-1.12939],[42.44885,-1.12895],[42.45051,-1.12908],[42.45151,-1.12862],[42.45245,-1.12743],[42.45379,-1.12682],[42.45536,-1.12546],[42.45621,-1.12603],[42.4569,-1.12586],[42.45741,-1.12522],[42.45758,-1.12432],[42.45813,-1.12444],[42.45894,-1.12334],[42.45912,-1.12217],[42.46081,-1.12133],[42.46138,-1.11887],[42.46201,-1.11835],[42.46294,-1.11819],[42.46369,-1.11718],[42.46542,-1.1165],[42.46938,-1.11265],[42.47095,-1.11242],[42.47257,-1.11166],[42.47332,-1.11096],[42.47454,-1.1106],[42.47645,-1.10929],[42.477,-1.10828],[42.47868,-1.10758],[42.4808,-1.10442],[42.48177,-1.10497],[42.48226,-1.10262],[42.48318,-1.10185],[42.48361,-1.10178],[42.48394,-1.10302],[42.48484,-1.10279],[42.48467,-1.10198],[42.48505,-1.10189],[42.48563,-1.10101],[42.48529,-1.09958],[42.48566,-1.09899],[42.48611,-1.09891],[42.48634,-1.09764],[42.48567,-1.09702],[42.48557,-1.0965],[42.48582,-1.09198],[42.48357,-1.0852],[42.47795,-1.08625],[42.47594,-1.08752],[42.47528,-1.08759],[42.47345,-1.08554],[42.47125,-1.0793],[42.46978,-1.07767],[42.46821,-1.07508],[42.46649,-1.06965],[42.45329,-1.06389],[42.45262,-1.06326],[42.45194,-1.06074],[42.45088,-1.06047],[42.4497,-1.05926],[42.44798,-1.05617],[42.44871,-1.05458]],[[42.44174,-1.14522],[42.44121,-1.14904],[42.44206,-1.14957],[42.4422,-1.15032],[42.44202,-1.15227],[42.44163,-1.1527],[42.44142,-1.15415],[42.44058,-1.15538],[42.43756,-1.15677],[42.43671,-1.15866],[42.43461,-1.1598],[42.4325,-1.16255],[42.43224,-1.16344],[42.43246,-1.16695],[42.43079,-1.16984],[42.43041,-1.17126],[42.42832,-1.17524],[42.4279,-1.17681],[42.42594,-1.17953],[42.42509,-1.18247],[42.42397,-1.18322],[42.42371,-1.1828],[42.42271,-1.18284],[42.42198,-1.18342],[42.41989,-1.1828],[42.41845,-1.18141],[42.41734,-1.18099],[42.41678,-1.1816],[42.41548,-1.18177],[42.41405,-1.18246],[42.41387,-1.18301],[42.41274,-1.18382],[42.41016,-1.18424],[42.40797,-1.18515],[42.40794,-1.18621],[42.40701,-1.18662],[42.40543,-1.18807],[42.40486,-1.18813],[42.40418,-1.18899],[42.4025,-1.18864],[42.40304,-1.18673],[42.40085,-1.18467],[42.40343,-1.17465],[42.40653,-1.17169],[42.40721,-1.16856],[42.40671,-1.1677],[42.40657,-1.16587],[42.40763,-1.16511],[42.40831,-1.16386],[42.40921,-1.16176],[42.40946,-1.15928],[42.41176,-1.15702],[42.41232,-1.15696],[42.41378,-1.15471],[42.41764,-1.154],[42.41879,-1.15443],[42.41997,-1.15437],[42.42218,-1.15314],[42.42298,-1.15231],[42.42402,-1.1521],[42.42494,-1.1523],[42.42564,-1.15352],[42.42779,-1.15415],[42.42865,-1.1516],[42.4292,-1.151],[42.42974,-1.1508],[42.43186,-1.15132],[42.43332,-1.14868],[42.4343,-1.14797],[42.43649,-1.1453],[42.43775,-1.14526],[42.43857,-1.14484],[42.43944,-1.14532],[42.4408,-1.14498],[42.44174,-1.14522]]]
+PETILLA enclave: centro 42.4599,-1.0906 · caja 42.4334-42.4863 / -1.1294--1.0517 · 494 puntos
+PETILLA enclave: centro 42.4215,-1.1669 · caja 42.4009-42.4422 / -1.1890--1.1448 · 270 puntos
+
+monte.js: 2128 KB  ·  GEOLOG_Sym_Cuevas:2475, DOTACI_Sym_Miradores:16, FOREST_Sym_AreasRecForest:306, HIDROG_Sym_ZonaBano:16, PATRIM_Sym_BICarquite:239, GEOLOG_Sym_Manantiales:9323, IDEMUN_Sym_Fuentes:169, PATRIM_Sym_Senderismo:76, DOTACI_Lin_VVBidasoa:2, DOTACI_Lin_VVVascoNav:2, DOTACI_Lin_VVIrati:2, DOTACI_Lin_VVPlazaola:2, DOTACI_Lin_VVTarazoni:2, DOTACI_Lin_GR1:8, DOTACI_Lin_GR12:13, DOTACI_Lin_GR321:11, PATRIM_Lin_CaminoSant:2, CAMINO_ETAPAS:11

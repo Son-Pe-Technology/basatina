@@ -1,0 +1,36 @@
+# 🗺️ El tiempo hora a hora de los próximos 3 días en ~130 puntos de Navarra (tools/tiempo_mapa.py). Cada 3 horas.
+# Publica tiempo.json en la rama «tiempo-mapa» (un solo commit que se sustituye cada vez). La app lo lee con web/tiempo-mapa.js.
+name: Mapa del tiempo de Navarra (Open-Meteo)
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/tiempo_mapa.py', '.github/workflows/tiempo-mapa.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: tiempo-mapa
+jobs:
+  tiempo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            web/pueblos.js
+          sparse-checkout-cone-mode: false
+      - name: Pedir la previsión a Open-Meteo
+        run: python3 tools/tiempo_mapa.py
+      - name: Publicar en la rama «tiempo-mapa»
+        run: |
+          [ -f cambio ] || { echo "Nada nuevo que publicar"; exit 0; }
+          cd pub
+          git init -q -b tiempo-mapa
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Mapa del tiempo (Open-Meteo)"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" tiempo-mapa

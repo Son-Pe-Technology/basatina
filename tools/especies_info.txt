@@ -1,0 +1,133 @@
+Navarra en GADM: ESP.9_1
+Aves (Aves, clave 212): 330 especies · 1753683 observaciones en total
+Mamíferos (Mammalia, clave 359): 90 especies · 110029 observaciones en total
+Reptiles (Squamata, clave 11592253): 31 especies · 4452 observaciones en total
+Reptiles (Testudines, clave 11418114): 6 especies · 120 observaciones en total
+Anfibios (Amphibia, clave 131): 23 especies · 3640 observaciones en total
+Peces (Cypriniformes, clave 1153): 25 especies · 114207 observaciones en total
+Peces (Salmoniformes, clave 1313): 3 especies · 15473 observaciones en total
+Peces (Perciformes, clave 587): 8 especies · 84 observaciones en total
+Peces (Esociformes, clave 548): 1 especies · 13 observaciones en total
+Peces (Siluriformes, clave 708): 2 especies · 209 observaciones en total
+Peces (Anguilliformes, clave 495): 1 especies · 309 observaciones en total
+Mariposas y polillas (Lepidoptera, clave 797): 600 especies · 65120 observaciones en total
+Libélulas (Odonata, clave 789): 55 especies · 7538 observaciones en total
+Escarabajos (Coleoptera, clave 1470): 250 especies · 20184 observaciones en total
+Saltamontes y grillos (Orthoptera, clave 1458): 89 especies · 2314 observaciones en total
+Abejas, avispas y hormigas (Hymenoptera, clave 1457): 130 especies · 4511 observaciones en total
+Chinches y cigarras (Hemiptera, clave 809): 100 especies · 8837 observaciones en total
+Moscas y mosquitos (Diptera, clave 811): 80 especies · 15079 observaciones en total
+Arañas y escorpiones (Arachnida, clave 367): 130 especies · 6334 observaciones en total
+Caracoles y babosas (Gastropoda, clave 225): 70 especies · 8719 observaciones en total
+Cangrejos (Malacostraca, clave 229): 15 especies · 4779 observaciones en total
+Plantas con flor (Magnoliopsida, clave 220): 1500 especies · 391123 observaciones en total
+Plantas con flor (Liliopsida, clave 196): 420 especies · 105801 observaciones en total
+Coníferas (Pinopsida, clave 194): 20 especies · 6561 observaciones en total
+Helechos (Polypodiopsida, clave 7228684): 60 especies · 15265 observaciones en total
+Musgos (Bryopsida, clave 327): 60 especies · 993 observaciones en total
+Setas (Agaricomycetes, clave 186): 2501 especies · 53887 observaciones en total
+Setas (Pezizomycetes, clave 316): 219 especies · 1787 observaciones en total
+Líquenes (Lecanoromycetes, clave 180): 60 especies · 3084 observaciones en total
+Otros hongos (Tremellomycetes, clave 149): 14 especies · 697 observaciones en total
+Otros hongos (Dacrymycetes, clave 273): 13 especies · 388 observaciones en total
+Otros hongos (Leotiomycetes, clave 179): 80 especies · 1208 observaciones en total
+Otros hongos (Sordariomycetes, clave 320): 80 especies · 1945 observaciones en total
+Otros hongos (Geoglossomycetes, clave 7371755): 7 especies · 17 observaciones en total
+Otros hongos (Ustilaginomycetes, clave 148): 5 especies · 8 observaciones en total
+Total especies: 5870
+Recuentos por zona y mes: 665 peticiones · fallidas: 0 []
+Fotos, textos y cantos: 1278 por mirar de 5870
+Wikidata: 742 de 900 especies
+iNaturalist: 841 especies (buscadas por nombre: 268)
+Wikidata: 313 de 378 especies
+iNaturalist: 345 especies (buscadas por nombre: 117)
+Colores calculados al final: 215
+Rasgos de setas: 1573 miradas · 75 tóxicas según Wikidata · sin respuesta: 0
+  rasgo P789 · edible mushroom -> : 262
+  rasgo P783 · lamella -> ¿?: 222
+  rasgo P786 · bare stipe -> desnudo: 210
+  rasgo P788 · mycorrhiza -> unida a las raíces de los árboles: 154
+  rasgo P788 · saprobiont -> de restos muertos (madera, hojas o estiércol): 144
+  rasgo P789 · medicinal mushrooms -> : 140
+  rasgo P784 · convex mushroom cap -> ¿?: 136
+  rasgo P787 · white -> blanco: 130
+  rasgo P789 · inedible mushroom -> : 78
+  rasgo P785 · free hymenium attachment -> ¿?: 78
+  rasgo P785 · adnate hymenium attachment -> ¿?: 76
+  rasgo P789 · poisonous mushroom -> : 58
+  rasgo P785 · decurrent hymenium attachment -> ¿?: 55
+  rasgo P787 · brown -> marrón: 52
+  rasgo P786 · ring stipe -> con anillo: 42
+  rasgo P785 · adnexed hymenium attachment -> ¿?: 41
+  rasgo P783 · pores -> poros: 38
+  rasgo P784 · flat mushroom cap -> ¿?: 36
+  rasgo P784 · no mushroom cap -> ¿?: 31
+  rasgo P789 · choice mushroom -> : 30
+  rasgo P783 · smooth -> liso: 27
+  rasgo P785 · no hymenium attachment -> ¿?: 26
+  rasgo P784 · conical mushroom cap -> ¿?: 22
+  rasgo P784 · semi-spherical mushroom cap -> ¿?: 22
+  rasgo P783 · teeth -> aguijones: 20
+  rasgo P783 · gleba -> gleba (masa de esporas por dentro): 19
+  rasgo P784 · depressed mushroom cap -> ¿?: 17
+  rasgo P787 · cream -> crema: 16
+  rasgo P789 · edible when cooked -> : 16
+  rasgo P788 · parasitism -> de otros seres vivos (parásita): 15
+  rasgo P789 · caution mushroom -> : 14
+  rasgo P787 · olive -> oliva: 14
+  rasgo P789 · psychoactive mushroom -> : 14
+  rasgo P787 · yellow -> amarillo: 13
+  rasgo P787 · black -> negro: 13
+  rasgo P784 · infundibuliform mushroom cap -> ¿?: 13
+  rasgo P786 · ring and volva stipe -> con anillo y volva: 12
+  rasgo P787 · pink -> rosa: 11
+  rasgo P787 · olive brown -> ¿?: 11
+  rasgo P787 · ochre -> ocre: 11
+  rasgo P789 · deadly mushroom -> : 9
+  rasgo P787 · bordeaux -> ¿?: 8
+  rasgo P784 · umbonate mushroom cap -> ¿?: 7
+  rasgo P786 · volva stipe -> con volva: 7
+  rasgo P785 · emarginate hymenium attachment -> ¿?: 7
+  rasgo P783 · ridges -> pliegues: 7
+  rasgo P784 · offset mushroom cap -> ¿?: 6
+  rasgo P784 · campanulate mushroom cap -> ¿?: 5
+  rasgo P787 · blackish-brown -> marrón negruzco: 5
+  rasgo P784 · ovate mushroom cap -> ¿?: 4
+  rasgo P787 · buff -> ante: 4
+  rasgo P787 · tan -> tostado: 3
+  rasgo P785 · sinuate hymenium attachment -> ¿?: 3
+  rasgo P786 · cortina stipe -> con cortina (velo fino): 3
+  rasgo P787 · purple-black -> negro violáceo: 2
+  rasgo P787 · salmon -> salmón: 2
+  rasgo P785 · subdecurrent hymenium attachment -> ¿?: 2
+  rasgo P787 · purple-brown -> marrón violáceo: 2
+  rasgo P787 · pinkish-brown -> ¿?: 2
+  rasgo P788 · nematophagous fungus -> ¿?: 1
+  rasgo P788 · saprotrophic fungi -> de restos muertos (madera, hojas o estiércol): 1
+  rasgo P786 · reticulate -> ¿?: 1
+  rasgo P787 · red-orange -> ¿?: 1
+  rasgo P787 · purple -> púrpura: 1
+Nuevas sin foto, que no entran: 406
+Fichas: 5464 · con foto: 5441 · con texto: 2899 (con apartados: 2562) · con sonido: 456 · revisadas: 13
+  Abejas, avispas y hormigas: 128 fichas, 128 con foto, 0 con sonido
+  Anfibios: 20 fichas, 20 con foto, 14 con sonido
+  Arañas y escorpiones: 120 fichas, 120 con foto, 0 con sonido
+  Aves: 328 fichas, 328 con foto, 328 con sonido
+  Cangrejos: 7 fichas, 7 con foto, 0 con sonido
+  Caracoles y babosas: 67 fichas, 67 con foto, 0 con sonido
+  Chinches y cigarras: 98 fichas, 98 con foto, 1 con sonido
+  Escarabajos: 231 fichas, 230 con foto, 0 con sonido
+  Libélulas: 49 fichas, 49 con foto, 0 con sonido
+  Mamíferos: 90 fichas, 89 con foto, 67 con sonido
+  Mariposas y polillas: 568 fichas, 557 con foto, 0 con sonido
+  Moscas y mosquitos: 65 fichas, 65 con foto, 0 con sonido
+  Peces: 32 fichas, 32 con foto, 0 con sonido
+  Reptiles: 32 fichas, 31 con foto, 0 con sonido
+  Saltamontes y grillos: 54 fichas, 54 con foto, 46 con sonido
+  Coníferas: 20 fichas, 20 con foto, 0 con sonido
+  Helechos: 58 fichas, 56 con foto, 0 con sonido
+  Musgos: 60 fichas, 60 con foto, 0 con sonido
+  Plantas con flor: 1861 fichas, 1857 con foto, 0 con sonido
+  Líquenes: 59 fichas, 59 con foto, 0 con sonido
+  Otros hongos: 137 fichas, 137 con foto, 0 con sonido
+  Setas: 1380 fichas, 1377 con foto, 0 con sonido

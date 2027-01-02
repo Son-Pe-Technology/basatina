@@ -1,0 +1,11 @@
+# El tiempo de los 29 pueblos de «El tiempo» para todos los móviles (lo llama tiempo-pueblos.timer)
+[Unit]
+Description=BasatiNA: tiempo de los pueblos para la app
+After=network-online.target
+Wants=network-online.target
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/radar/tiempo_pueblos.py

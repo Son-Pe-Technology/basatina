@@ -1,0 +1,10 @@
+# Cada 5 minutos, a y 2, a y 7… (RainViewer saca radar nuevo cada 10 minutos, unos minutos después de la decena)
+[Unit]
+Description=BasatiNA: vigilante de lluvia cada 5 minutos
+
+[Timer]
+OnCalendar=*:02/5
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

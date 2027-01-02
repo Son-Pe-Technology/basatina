@@ -1,0 +1,29 @@
+# 💊 Farmacias de guardia (tools/guardias.py → web/guardias.js). Dos veces al día, cuando cambia tools/guardias.py o a mano desde la pestaña Actions.
+name: Farmacias de guardia
+on:
+  push:
+    paths: ['tools/guardias.py']
+  schedule:
+    - cron: '23 1 * * *'
+    - cron: '41 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guardias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar
+        run: python3 tools/guardias.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in tools/guardias_info.txt web/guardias.js; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Farmacias de guardia actualizadas" || exit 0
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase -X theirs origin "$B"
+          if [ "$B" = "main" ]; then python3 tools/make_version.py && git add web/version.json && git commit -m "Nueva versión de la pantalla" || true; fi
+          for i in 1 2 3 4 5; do git push origin "HEAD:$B" && break; sleep $((i*15)); git pull --rebase -X theirs origin "$B" || true; done

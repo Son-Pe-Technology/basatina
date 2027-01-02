@@ -1,0 +1,263 @@
+/* =====================================================================
+   ✏️ DIBUJA TU RUTA y ⏺️ MIS SALIDAS (2 dic. 2026, Pedro: «adelante con todas»). En NA a Pie, arriba.
+   - Dibuja tu ruta: tocas puntos en el mapa topográfico y el servidor de casa (Valhalla) traza el camino de
+     verdad entre ellos (a pie o en bici), con distancia, desnivel, perfil y tiempo estimado. Se puede cerrar
+     en círculo, exportar a GPX (para el reloj o para compartir) y guardar en «Mis salidas».
+   - Mis salidas: grabar con el GPS el recorrido que haces. Al terminar, el servidor lo ajusta a los caminos
+     reales (Valhalla trace_route) y le pone las alturas del terreno: distancia, desnivel y perfil.
+     Se guarda en el propio móvil (localStorage «bnaSalidas»), con su GPX.
+   Sin servidor de casa: el dibujo va en línea recta entre los puntos y sin alturas, y la grabación se guarda
+   tal cual (sin ajustar a caminos). Sin conexión se puede grabar igual: se ajusta al volver a tener cobertura.
+   Desde la APK 6.4 (código 44) graba Android (Grabacion.java) y se puede apagar la pantalla. Con APK anteriores,
+   o si aún no hay permiso de ubicación, graba la pantalla: tiene que estar encendida con BasatiNA abierta
+   (se pide al móvil que no la apague).
+   Tiempo estimado (a pie): 1 h cada 4 km más 1 h cada 400 m de subida; en bici: 1 h cada 15 km más 1 h cada 500 m.
+   ===================================================================== */
+(function(){
+const $=id=>document.getElementById(id);
+const box=$('ruBox');if(!box||typeof NavMap!=='function')return;
+const T=s=>typeof ruT==='function'?ruT(s):s;
+const X=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KLA=111320,KLO=la=>111320*Math.cos(la*Math.PI/180);
+const dist=(a,b)=>Math.hypot((a[0]-b[0])*KLA,(a[1]-b[1])*KLO(a[0]));
+const fKm=m=>(m/1000).toFixed(m<10000?2:1).replace('.',',')+' km';
+const fH=h=>{const m=Math.round(h*60);return m<60?m+' min':Math.floor(m/60)+' h '+String(m%60).padStart(2,'0')+' min';};
+const ls={get:(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}};
+async function casa(){try{return typeof keyGet==='function'?String((await keyGet('rutas_casa'))||'').trim().replace(/\/+$/,''):'';}catch(e){return '';}}
+// pide a Valhalla: primero normal (POST); si el móvil lo corta (CORS), por el puente nativo de la app con GET ?json=…, como hace el GPS
+async function pide(url,datos,ms){const ctl=window.AbortController?new AbortController():null,t=setTimeout(()=>ctl&&ctl.abort(),ms||15000);
+  try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(datos),signal:ctl&&ctl.signal});
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error((j.error||'error '+r.status)),{http:1});return j;}
+  catch(e){if(e.http||!window.AndroidNet||typeof netGet!=='function')throw e;
+    const r=await netGet(url+'?json='+encodeURIComponent(JSON.stringify(datos)));let j=null;try{j=JSON.parse(r.body);}catch(x){}
+    if(!j||(r.code&&r.code>=400))throw new Error((j&&j.error)||('error '+r.code));return j;}
+  finally{clearTimeout(t);}}
+function poly6(t){let i=0,la=0,lo=0;const P=[];while(i<t.length){let b,r=0,s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);la+=r&1?~(r>>1):r>>1;
+  r=0;s=0;do{b=t.charCodeAt(i++)-63;r|=(b&31)<<s;s+=5;}while(b>=32);lo+=r&1?~(r>>1):r>>1;P.push([la/1e6,lo/1e6]);}return P;}
+const largo=L=>{let m=0;for(let i=1;i<L.length;i++)m+=dist(L[i-1],L[i]);return m;};
+// subida y bajada (sin contar vaivenes de menos de 3 m, que son ruido del modelo del terreno)
+function desnivel(A){let s=0,b=0,r=A[0];A.forEach(v=>{const d=v-r;if(d>=3){s+=d;r=v;}else if(d<=-3){b-=d;r=v;}});return {s,b,mx:Math.max(...A),mn:Math.min(...A)};}
+// alturas cada 20 m a lo largo de una línea (servidor de casa)
+async function alturas(base,L){if(!base||L.length<2)return null;
+  try{const pts=L.length>800?L.filter((p,i)=>i%Math.ceil(L.length/800)===0||i===L.length-1):L;
+    const j=await pide(base+'/height',{range:false,resample_distance:20,shape:pts.map(([la,lo])=>({lat:la,lon:lo}))},20000);
+    const h=(j.height||[]).filter(v=>typeof v==='number');return h.length>2&&h.some(v=>v)?h:null;}catch(e){return null;}}
+function perfil(cv,A,km){if(!cv)return;if(!A||A.length<3){cv.style.display='none';return;}cv.style.display='';
+  const dp=window.devicePixelRatio||1,W=cv.clientWidth||300,H=90;cv.width=W*dp;cv.height=H*dp;const x=cv.getContext('2d');x.scale(dp,dp);
+  const mx=Math.max(...A),mn=Math.min(...A),lo=mn-(mx-mn)*.1-1,hi=mx+(mx-mn)*.1+1,px=i=>i/(A.length-1)*W,py=v=>H-14-(v-lo)/(hi-lo)*(H-20);
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(46,125,50,.55)');g.addColorStop(1,'rgba(46,125,50,.08)');
+  x.beginPath();x.moveTo(0,H-14);A.forEach((v,i)=>x.lineTo(px(i),py(v)));x.lineTo(W,H-14);x.closePath();x.fillStyle=g;x.fill();
+  x.beginPath();A.forEach((v,i)=>i?x.lineTo(px(i),py(v)):x.moveTo(0,py(v)));x.strokeStyle='#2e7d32';x.lineWidth=2;x.stroke();
+  x.fillStyle='#555';x.font='11px system-ui';x.textAlign='left';x.fillText(Math.round(mn)+' m',2,H-2);x.textAlign='right';x.fillText(fKm(km),W-2,H-2);}
+function resumen(km,A,modo,dur){const d=A&&A.length>2?desnivel(A):null,h=dur!=null?dur/3600:modo==='moto'?km/55000:modo==='bici'?km/15000+(d?d.s/500:0):km/4000+(d?d.s/400:0);
+  return `<div class="ruTec" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;margin:8px 0">
+    <div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${d?'↗ '+Math.round(d.s)+' m':'—'}</b><br><small>${T('subida')}</small></div>
+    <div><b>${d?'↘ '+Math.round(d.b)+' m':'—'}</b><br><small>${T('bajada')}</small></div><div><b>${fH(h)}</b><br><small>${dur!=null?T('tiempo'):T('estimado')}</small></div></div>`;}
+function gpx(nombre,L,A){const x=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),n=L.length,
+  e=i=>A&&A.length>1?`<ele>${Math.round(A[Math.round(i/(n-1)*(A.length-1))])}</ele>`:'';
+  const g=`<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="BasatiNA (basatina.es)" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${x(nombre)}</name></metadata>\n<trk><name>${x(nombre)}</name><trkseg>\n${L.map((q,i)=>`<trkpt lat="${q[0].toFixed(6)}" lon="${q[1].toFixed(6)}">${e(i)}</trkpt>`).join('\n')}\n</trkseg></trk>\n</gpx>\n`;
+  const nom=String(nombre).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)+'.gpx';
+  if(window.AndroidNet&&window.AndroidNet.shareFile){window.AndroidNet.shareFile(nom,btoa(unescape(encodeURIComponent(g))),'application/gpx+xml');return;}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([g],{type:'application/gpx+xml'}));a.download=nom;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);}
+// reduce una línea a unos 1500 puntos como mucho (para guardarla en el móvil)
+const aligera=L=>L.length<=1500?L:L.filter((p,i)=>i%Math.ceil(L.length/1500)===0||i===L.length-1);
+const r6=L=>L.map(([a,b])=>[+a.toFixed(6),+b.toFixed(6)]);
+
+/* ---------- pantalla propia (como la ficha de una ruta) ---------- */
+const lista=$('ruLista');if(!lista)return;
+// 8 dic. 2026 (Pedro): «Dibuja tu ruta» ocupa todo el ancho; «Mis salidas» se va a Mi diario (pestaña Salidas)
+lista.insertAdjacentHTML('afterbegin',`<button class="btn" id="mrDib" style="width:100%;margin-bottom:8px;padding:12px;font-size:16px">✏️ ${T('Dibuja tu ruta')}</button>`);
+box.insertAdjacentHTML('beforeend','<div id="mrBox" style="display:none"></div>');
+const mr=$('mrBox');let MAP=null,SCROLL=0,HOST='rutas';
+// la misma pantalla (grabar, mis salidas, su ficha) se enseña dentro de NA a Pie o dentro de Mi diario
+const DI=$('t-diario');
+document.head.insertAdjacentHTML('beforeend','<style>#t-diario.mrAbierto #diSeg,#t-diario.mrAbierto #diListV,#t-diario.mrAbierto #diCalV,#t-diario.mrAbierto #diNotV,#t-diario.mrAbierto #diRutV,#t-diario.mrAbierto #diFicha,#t-diario.mrAbierto #diMrCard{display:none!important}</style>');
+function anfitrion(h){HOST=h;if(h==='diario'&&DI){const seg=$('diSeg');if(mr.parentNode!==DI){if(seg)seg.after(mr);else DI.prepend(mr);}}else if(mr.parentNode!==box)box.appendChild(mr);}
+// los botones de Mi diario tienen un estilo muy fuerte (retoques-28nov.js): se esconden desde el propio elemento
+const segVe=v=>{const s=$('diSeg');if(s){if(v)s.style.removeProperty('display');else s.style.setProperty('display','none','important');}};
+function abre(html){if(HOST==='diario'&&DI){DI.classList.add('mrAbierto');segVe(false);}try{MAP&&MAP.remove&&MAP.remove();}catch(e){}MAP=null;if(mr.style.display==='none')SCROLL=window.scrollY;lista.style.display='none';const f=$('ruFicha');if(f)f.style.display='none';mr.style.display='';mr.innerHTML=`<button class="btn" id="mrVolver" style="margin-bottom:8px">← ${(HOST==='diario'?T('Volver'):T('Volver a las rutas'))}</button>`+html;
+  $('mrVolver').onclick=cierra;window.scrollTo(0,0);}
+function cierra(){if(GR.on&&!confirm(T('Estás grabando una salida. ¿Salir de todos modos? (la grabación sigue guardada)')))return;
+  try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;lista.style.display='';if(DI)DI.classList.remove('mrAbierto');segVe(true);setTimeout(()=>window.scrollTo(0,SCROLL),20);}
+function mapa(id,dibuja,toca,ini){const M=NavMap(id,dibuja,toca||(()=>{}));if(window.bnFondoChips)setTimeout(()=>bnFondoChips(M,id),0);else if(typeof RU_WMS!=='undefined')M.wms=RU_WMS.topo;
+  if(ini&&ini.length>1){let s=90,n=-90,w=180,e=-180;ini.forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});setTimeout(()=>M.fit(s,n,w,e),30);}
+  return M;}
+function linea(x,P,L,col,w){if(!L||L.length<2)return;x.lineJoin=x.lineCap='round';[['rgba(255,255,255,.9)',w+3],[col,w]].forEach(([c,k])=>{x.strokeStyle=c;x.lineWidth=k;x.beginPath();L.forEach((q,i)=>{const [a,b]=P(q[0],q[1]);i?x.lineTo(a,b):x.moveTo(a,b);});x.stroke();});}
+function marca(x,P,q,col,t){const [a,b]=P(q[0],q[1]);x.fillStyle=col;x.strokeStyle='#fff';x.lineWidth=2.5;x.beginPath();x.arc(a,b,9,0,7);x.fill();x.stroke();
+  x.fillStyle='#fff';x.font='bold 10px system-ui';x.textAlign='center';x.textBaseline='middle';x.fillText(t,a,b+.5);x.textBaseline='alphabetic';}
+
+/* ---------- 🗺️ mapa fluido para dibujar (MapLibre, por teselas) ----------
+   El mapa de siempre (NavMap) pide al IGN una imagen entera nueva cada vez que se amplía o se mueve, y por eso
+   va a tirones. Este va por teselas pequeñas (como Google Maps): se mueve suave, y las teselas salen de la caché
+   del servidor de casa (/ign), así que la segunda vez que se ve una zona ya no se piden al IGN. */
+function carga(src,esCss){return new Promise((ok,ko)=>{const e=document.createElement(esCss?'link':'script');if(esCss){e.rel='stylesheet';e.href=src;}else e.src=src;e.onload=ok;e.onerror=ko;document.head.appendChild(e);});}
+const PNOA_Q='?service=WMTS&request=GetTile&version=1.0.0&format=image/jpeg&layer=OI.OrthoimageCoverage&style=default&tilematrixset=GoogleMapsCompatible&tilematrix={z}&tilerow={y}&tilecol={x}';
+async function mapaDib(){const W=$('mrMapW');if(!W)return null;
+  try{if(!window.maplibregl){await carga('maplibre-gl.css?v=5.24.1',1);await carga('maplibre-gl.js?v=5.24.1');}}catch(e){return null;}
+  if(!window.maplibregl||!$('mrMapW'))return null;
+  const base=await casa(),ign=base?base+'/ign':'https://www.ign.es';
+  const topo=ign+'/wms-inspire/mapa-raster?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=mtn_rasterizado&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/jpeg';
+  const vacio={type:'FeatureCollection',features:[]};
+  let m;try{m=new maplibregl.Map({container:W,attributionControl:{compact:true},dragRotate:false,pitchWithRotate:false,maxZoom:18,minZoom:6,
+    center:DB.pts.length?[DB.pts[0][1],DB.pts[0][0]]:[-1.64,42.82],zoom:DB.pts.length?13:9,
+    style:{version:8,sources:{
+        topo:{type:'raster',tiles:[topo],tileSize:256,maxzoom:17,attribution:'Mapa © IGN'},
+        pnoa:{type:'raster',tiles:[ign+'/wmts/pnoa-ma'+PNOA_Q],tileSize:256,maxzoom:19,attribution:'Foto aérea © IGN (PNOA)'},
+        ruta:{type:'geojson',data:vacio},pts:{type:'geojson',data:vacio}},
+      layers:[{id:'topo',type:'raster',source:'topo'},{id:'pnoa',type:'raster',source:'pnoa',layout:{visibility:'none'}},
+        {id:'rutaB',type:'line',source:'ruta',layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':'#fff','line-width':8,'line-opacity':.9}},
+        {id:'rutaL',type:'line',source:'ruta',layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':['get','c'],'line-width':4.5}},
+        {id:'pts',type:'circle',source:'pts',paint:{'circle-radius':['get','r'],'circle-color':['get','c'],'circle-stroke-color':['get','b'],'circle-stroke-width':2.5}}]}});}
+  catch(e){return null;}
+  m.touchZoomRotate.disableRotation();
+  // botón mapa ↔ foto aérea
+  const bt=document.createElement('button');bt.type='button';bt.className='btn';bt.style.cssText='position:absolute;right:8px;top:8px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)';
+  let foto=false;const pon=()=>{bt.textContent=foto?'🗺️ '+T('Mapa'):'🛰️ '+T('Foto aérea');if(m.getLayer('pnoa'))m.setLayoutProperty('pnoa','visibility',foto?'visible':'none');};
+  bt.onclick=()=>{foto=!foto;pon();};W.appendChild(bt);
+  const M={remove:()=>{try{m.remove();}catch(e){}},
+    draw:()=>{const r=m.getSource('ruta'),p=m.getSource('pts');if(!r||!p)return;const L=DB.L||DB.pts,c=DB.recta?'#ef6c00':'#d32f2f';
+      r.setData(L.length>1?{type:'Feature',properties:{c},geometry:{type:'LineString',coordinates:L.map(([a,b])=>[b,a])}}:vacio);
+      const n=DB.pts.length;p.setData({type:'FeatureCollection',features:DB.pts.map((q,i)=>({type:'Feature',
+        properties:i===0?{c:'#2e9e4f',b:'#fff',r:9}:i===n-1?{c:'#d32f2f',b:'#fff',r:9}:{c:'#fff',b:'#d32f2f',r:5},geometry:{type:'Point',coordinates:[q[1],q[0]]}}))});}};
+  m.on('load',()=>{pon();M.draw();});
+  m.on('click',e=>{DB.pts.push([e.lngLat.lat,e.lngLat.lng]);traza();});
+  if(DB.pts.length>1){let s=90,n=-90,w=180,e=-180;(DB.L||DB.pts).forEach(([a,b])=>{s=Math.min(s,a);n=Math.max(n,a);w=Math.min(w,b);e=Math.max(e,b);});m.fitBounds([[w,s],[e,n]],{padding:40,duration:0});}
+  else if(!DB.pts.length)myPos().then(p=>{if(!DB.pts.length)m.jumpTo({center:[p.lo,p.la],zoom:14});}).catch(()=>{});
+  return M;}
+
+/* ---------- ✏️ DIBUJA TU RUTA ---------- */
+const DB={pts:[],modo:'pie',L:null,A:null,km:0,recta:false,n:0};
+async function dibuja(){abre(`<div class="card"><b>✏️ ${T('Dibuja tu ruta')}</b>
+  <div class="note" style="margin:4px 0">${T('Toca el mapa para poner puntos: el camino se traza solo por sendas y pistas. Mueve el mapa con el dedo, amplía con dos dedos y cambia a foto aérea con el botón de arriba.')}</div>
+  <div class="ruBtns" id="mrModo" style="margin:6px 0"><button class="btn" data-m="pie">🚶 ${T('A pie')}</button><button class="btn" data-m="bici">🚲 ${T('En bici')}</button>${window.CRX&&CRX.ve()?`<button class="btn" data-m="moto">🏍️ ${T('En moto')}</button>`:''}</div>
+  <div class="ruBtns" style="margin-bottom:6px"><button class="btn" id="mrDes">↶ ${T('Deshacer')}</button><button class="btn" id="mrCir">⟳ ${T('Volver al inicio')}</button></div>
+  <div id="mrMapW" style="position:relative;height:${Math.max(360,Math.round(innerHeight*.62))}px;border-radius:14px;overflow:hidden;background:#dfe6ec"></div>
+  <div id="mrRes"></div><canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
+  <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrGua">💾 ${T('Guardar en Mis salidas')}</button></div>
+  <button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff;${window.CRX&&CRX.ve()?'':'display:none'}">🥾 ${T('Compartir esta ruta')}</button>
+  <button class="btn" id="mrBor" style="width:100%;margin-top:6px">🗑️ ${T('Empezar de nuevo')}</button></div>`);
+  const modo=()=>$('mrModo').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.m===DB.modo));modo();
+  $('mrModo').onclick=e=>{const b=e.target.closest('button');if(!b)return;DB.modo=b.dataset.m;modo();traza();};
+  MAP=await mapaDib();
+  if(!MAP&&$('mrMapW')){   // sin MapLibre: el mapa de siempre (más lento)
+    const W=$('mrMapW');W.innerHTML=`<canvas id="mrMapa" class="amMap" height="${W.clientHeight}" data-h="${W.clientHeight}" style="touch-action:none"></canvas>`;W.style.height='';
+    MAP=mapa('mrMapa',(x,P)=>{linea(x,P,DB.L||DB.pts,DB.recta?'#ef6c00':'#d32f2f',4);
+      DB.pts.forEach((q,i)=>{if(i&&i<DB.pts.length-1){const [a,b]=P(q[0],q[1]);x.fillStyle='#fff';x.strokeStyle='#d32f2f';x.lineWidth=2;x.beginPath();x.arc(a,b,5,0,7);x.fill();x.stroke();}});
+      if(DB.pts.length)marca(x,P,DB.pts[0],'#2e9e4f','S');if(DB.pts.length>1)marca(x,P,DB.pts[DB.pts.length-1],'#d32f2f','F');},
+    (px,py,M)=>{const b=M.box();DB.pts.push([b.n-(b.n-b.s)*py/b.H,b.w+(b.e-b.w)*px/b.W]);traza();},DB.L||DB.pts);
+    if(!DB.pts.length){try{const p=await myPos();MAP.la=p.la;MAP.lo=p.lo;MAP.z=60;MAP.draw();MAP.base();}catch(e){MAP.la=42.82;MAP.lo=-1.64;MAP.z=8;MAP.draw();MAP.base();}}}
+  $('mrDes').onclick=()=>{DB.pts.pop();traza();};
+  $('mrCir').onclick=()=>{if(DB.pts.length>1){DB.pts.push(DB.pts[0].slice());traza();}};
+  $('mrBor').onclick=()=>{if(DB.pts.length&&!confirm(T('¿Borrar la ruta dibujada?')))return;Object.assign(DB,{pts:[],L:null,A:null,km:0});traza();};
+  // 28 dic. 2026: pasa la ruta a «Comparte tu ruta» (comparte-ruta.js)
+  $('mrCom').onclick=()=>{if(DB.pts.length<2)return alert(T('Pon al menos dos puntos.'));if(!DB.L&&!DB.recta)return alert(T('Espera un momento: se está trazando el camino.'));
+    CRX.desde({n:'',tipo:'dibujada',modo:DB.modo,recta:DB.recta,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});};
+  $('mrGpx').onclick=()=>{if(DB.pts.length<2)return;gpx(T('Mi ruta')+' '+new Date().toLocaleDateString('es-ES'),DB.L||DB.pts,DB.A);};
+  $('mrGua').onclick=()=>{if(DB.pts.length<2)return;const n=prompt(T('Nombre de la ruta'),T('Mi ruta')+' '+new Date().toLocaleDateString('es-ES'));if(n==null)return;
+    guarda({n:n.trim()||T('Mi ruta'),tipo:'dibujada',modo:DB.modo,recta:DB.recta,lin:r6(aligera(DB.L||DB.pts)),alt:DB.A?DB.A.map(Math.round):null,km:DB.km});salidas();};
+  pinta();}
+let tTr=0;
+function traza(){clearTimeout(tTr);DB.L=null;DB.A=null;DB.km=largo(DB.pts);pinta();if(DB.pts.length<2)return;
+  const n=++DB.n;tTr=setTimeout(async()=>{const base=await casa();
+    if(!base){DB.recta=true;pinta();return;}
+    try{const j=await pide(base+'/route',{locations:DB.pts.map(([la,lo])=>({lat:la,lon:lo,type:'break'})),costing:DB.modo==='bici'?'bicycle':DB.modo==='moto'?'auto':'pedestrian',
+        costing_options:DB.modo==='bici'?{bicycle:{bicycle_type:'Mountain',use_roads:.2}}:DB.modo==='moto'?{auto:{use_highways:.2,use_tolls:0,use_tracks:0}}:{pedestrian:{use_tracks:1}},elevation_interval:20,units:'kilometers'});
+      if(n!==DB.n)return;const legs=(j.trip&&j.trip.legs)||[];let L=[],A=[];
+      legs.forEach(g=>{const p=poly6(g.shape||'');L=L.concat(L.length?p.slice(1):p);if(g.elevation)A=A.concat(A.length?g.elevation.slice(1):g.elevation);});
+      DB.L=L.length>1?L:null;DB.A=A.filter(v=>typeof v==='number').length>2?A:null;DB.km=DB.L?largo(DB.L):largo(DB.pts);DB.recta=!DB.L;DB.err='';}
+    catch(e){if(n!==DB.n)return;DB.recta=true;DB.err=String(e&&e.message||e).slice(0,120);}
+    pinta();},400);}
+function pinta(){if(MAP)MAP.draw();const r=$('mrRes');if(!r)return;
+  if(DB.pts.length<2){r.innerHTML=`<div class="note" style="margin-top:6px">${T('Pon al menos dos puntos.')}</div>`;perfil($('mrPerf'),null);return;}
+  r.innerHTML=resumen(DB.km,DB.A,DB.modo)+(DB.recta?`<div class="note">⚠️ ${T('Sin el servidor de rutas: va en línea recta entre los puntos y sin alturas.')}${DB.err?' ('+DB.err.replace(/</g,'&lt;')+')':''}</div>`:'');
+  perfil($('mrPerf'),DB.A,DB.km);}
+
+/* ---------- ⏺️ MIS SALIDAS (grabar) ---------- */
+const GR={on:false,id:null,L:ls.get('bnaSalidaActiva',null),wl:null,t0:0,tick:0};
+function guarda(s){const S=ls.get('bnaSalidas',[]);s.id=s.id||Date.now();s.f=s.f||Date.now();S.unshift(s);
+  if(!ls.set('bnaSalidas',S.slice(0,60))){alert(T('No queda sitio en el móvil para más salidas: borra alguna.'));return false;}return true;}
+async function despierto(on){try{if(on&&navigator.wakeLock)GR.wl=await navigator.wakeLock.request('screen');else if(!on&&GR.wl){GR.wl.release();GR.wl=null;}}catch(e){}}
+/* ⏺️ APK 6.4 (7 dic. 2026): si la app lo trae, graba Android (Grabacion.java), que sigue con la pantalla apagada.
+   La pantalla solo va leyendo los puntos nuevos (GR.L.nb = cuántos ha leído ya) cada 2 segundos y al volver a la app. */
+// OJO: en la APK 6.4 las funciones de grabar quedaron en el puente «AndroidVoz» (no en «AndroidNet»): se busca en los dos
+const GB=()=>{try{if(typeof APP==='undefined'||!APP)return null;for(const o of [window.AndroidNet,window.AndroidVoz])if(o&&typeof o.grabaInicia==='function')return o;}catch(e){}return null;};
+const NATG=()=>!!GB();
+function leeNat(){try{const A=JSON.parse(GB().grabaPuntos(GR.L.nb||0)||'[]');if(!A.length)return;GR.L.nb=(GR.L.nb||0)+A.length;
+  const P=GR.L.pts;A.forEach(q=>{const u=P[P.length-1];if(!u||dist(u,q)>=6)P.push([+(+q[0]).toFixed(6),+(+q[1]).toFixed(6),+q[2]]);});
+  ls.set('bnaSalidaActiva',GR.L);vivo();}catch(e){}}
+function nativo(){GR.nat=true;clearInterval(GR.poll);GR.poll=setInterval(leeNat,2000);leeNat();}
+// si la app se cerró mientras Android seguía grabando, al volver a abrirla se retoma sola
+try{if(NATG()&&GB().grabando()&&GR.L){GR.on=true;nativo();setTimeout(()=>{clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);},0);}}catch(e){}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&GR.nat)leeNat();});
+function empieza(){if(!navigator.geolocation&&!NATG())return alert(T('Este móvil no deja usar la ubicación'));
+  GR.L=GR.L&&GR.L.pts&&GR.L.pts.length?GR.L:{t0:Date.now(),pts:[]};GR.on=true;
+  // 7 dic. 2026: sin permiso de notificaciones Android graba igual, pero esconde el aviso fijo «Grabando tu salida»
+  if(NATG()){try{if(window.AndroidNet.notifOk&&!window.AndroidNet.notifOk()&&confirm(T('Para que veas el aviso de que BasatiNA está grabando, permite las notificaciones. ¿Abro el ajuste? (la grabación empieza igual)'))&&window.AndroidNet.ajustesNotif)window.AndroidNet.ajustesNotif();}catch(e){}}
+  if(NATG()){try{GB().grabaBorra();GR.L.nb=0;if(GB().grabaInicia()){nativo();clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();return;}}catch(e){}}
+  GR.nat=false;despierto(true);   // sin la app 6.4 (o sin permiso todavía): graba la pantalla, como antes
+  GR.id=navigator.geolocation.watchPosition(p=>{const c=p.coords;if(c.accuracy>35)return;const q=[c.latitude,c.longitude],P=GR.L.pts,u=P[P.length-1];
+      if(!u||dist(u,q)>=6){P.push([+q[0].toFixed(6),+q[1].toFixed(6),Date.now()]);if(P.length%5===0)ls.set('bnaSalidaActiva',GR.L);vivo();}},
+    e=>{const v=$('mrVivo');if(v)v.innerHTML=`<div class="note">📍 ${X(e.message)}</div>`;},{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
+  clearInterval(GR.tick);GR.tick=setInterval(vivo,1000);salidas();}
+async function termina(){if(GR.nat){leeNat();clearInterval(GR.poll);try{GB().grabaPara();GB().grabaBorra();}catch(e){}GR.nat=false;if(GR.L)GR.L.nb=0;}
+  if(GR.id!=null)navigator.geolocation.clearWatch(GR.id);GR.id=null;GR.on=false;clearInterval(GR.tick);despierto(false);
+  const P=(GR.L&&GR.L.pts)||[];if(P.length<3){GR.L=null;ls.set('bnaSalidaActiva',null);salidas();return alert(T('La salida es demasiado corta para guardarla.'));}
+  const n=prompt(T('Nombre de la salida'),T('Salida')+' '+new Date(GR.L.t0).toLocaleDateString('es-ES'));
+  const s={n:(n||'').trim()||T('Salida'),tipo:'grabada',modo:'pie',crudo:P.map(p=>[p[0],p[1]]),lin:r6(aligera(P.map(p=>[p[0],p[1]]))),km:largo(P),dur:Math.round((P[P.length-1][2]-P[0][2])/1000),f:GR.L.t0,ajustada:false};
+  if(guarda(s)){GR.L=null;ls.set('bnaSalidaActiva',null);}
+  await ajusta(s.id);salidas();}
+// ajustar a los caminos y poner alturas (si hay servidor y conexión; si no, se reintenta al abrir la salida)
+async function ajusta(id){const S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if(!s||s.ajustada)return;const base=await casa();if(!base)return;
+  const C=s.crudo||s.lin;let L=null;
+  try{const pts=C.length>1500?C.filter((p,i)=>i%Math.ceil(C.length/1500)===0||i===C.length-1):C;
+    const j=await pide(base+'/trace_route',{shape:pts.map(([la,lo])=>({lat:la,lon:lo})),costing:'pedestrian',shape_match:'map_snap'},30000);
+    const legs=(j.trip&&j.trip.legs)||[];L=[];legs.forEach(g=>{const p=poly6(g.shape||'');L=L.concat(L.length?p.slice(1):p);});
+    if(L.length<2||largo(L)>largo(C)*1.6||largo(L)<largo(C)*.5)L=null;}catch(e){L=null;}   // si el ajuste sale raro, se queda la grabación tal cual
+  const lin=L||C,A=await alturas(base,lin);if(!A&&!L)return;
+  Object.assign(s,{lin:r6(aligera(lin)),alt:A?A.map(Math.round):s.alt,km:largo(lin),ajustada:!!A,caminos:!!L});delete s.crudo;ls.set('bnaSalidas',S);}
+function vivo(){const v=$('mrVivo');if(!v||!GR.L)return;const P=GR.L.pts,km=largo(P),s=Math.round((Date.now()-GR.L.t0)/1000);
+  v.innerHTML=`<div class="ruTec" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;margin:8px 0"><div><b>${fKm(km)}</b><br><small>${T('distancia')}</small></div><div><b>${fH(s/3600)}</b><br><small>${T('tiempo')}</small></div><div><b>${P.length}</b><br><small>${T('puntos')}</small></div></div>`;
+  if(MAP){MAP.draw();}}
+function salidas(){const S=ls.get('bnaSalidas',[]),grab=GR.on||(GR.L&&GR.L.pts&&GR.L.pts.length);
+  abre(`<div class="card"><b>⏺️ ${T('Grabar una salida')}</b>
+    <div class="note" style="margin:4px 0">${NATG()?T('Graba con el GPS el recorrido que haces. Al terminar se ajusta a los caminos y se le ponen las alturas. Puedes apagar la pantalla y guardar el móvil: sigue grabando.'):T('Graba con el GPS el recorrido que haces. Al terminar se ajusta a los caminos y se le ponen las alturas. Mientras grabas, deja la pantalla encendida con BasatiNA abierta.')}</div>
+    ${grab?`<div id="mrVivo"></div><canvas id="mrMapa" class="amMap" style="height:260px"></canvas>`:''}
+    <button class="btn" id="mrGr" style="width:100%;margin-top:6px;${GR.on?'background:#d32f2f;border-color:#d32f2f;color:#fff':'background:#2e7d32;border-color:#2e7d32;color:#fff'}">${GR.on?'⏹️ '+T('Terminar y guardar'):grab?'▶️ '+T('Seguir grabando'):'⏺️ '+T('Empezar a grabar')}</button></div>
+  <div class="card"><b>📒 ${T('Mis salidas')}</b>${S.length?S.map(s=>`<div class="mrS" data-id="${s.id}" style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line);cursor:pointer">
+      <span>${s.tipo==='dibujada'?'✏️':'🥾'} <b>${X(s.n)}</b><br><small>${new Date(s.f).toLocaleDateString('es-ES')}${s.tipo==='grabada'&&!s.ajustada?' · '+T('sin ajustar'):''}</small></span>
+      <span style="text-align:right;white-space:nowrap">${fKm(s.km)}${s.alt&&s.alt.length>2?'<br><small>↗ '+Math.round(desnivel(s.alt).s)+' m</small>':''}</span></div>`).join('')
+    :`<div class="note" style="margin-top:6px">${T('Aún no tienes salidas. Graba una o dibuja una ruta y guárdala.')}</div>`}</div>`);
+  $('mrGr').onclick=()=>GR.on?termina():empieza();
+  if(grab){MAP=mapa('mrMapa',(x,P)=>{const L=(GR.L&&GR.L.pts)||[];linea(x,P,L,'#1e88e5',4);if(L.length){marca(x,P,L[0],'#2e9e4f','S');const u=L[L.length-1],[a,b]=P(u[0],u[1]);
+      x.fillStyle='#1e88e5';x.strokeStyle='#fff';x.lineWidth=3;x.beginPath();x.arc(a,b,7,0,7);x.fill();x.stroke();}});
+    const L=GR.L.pts;if(L.length){MAP.la=L[L.length-1][0];MAP.lo=L[L.length-1][1];MAP.z=80;MAP.draw();MAP.base();}else{MAP.z=8;MAP.draw();MAP.base();}vivo();}
+  mr.querySelectorAll('.mrS').forEach(d=>d.onclick=()=>ficha(+d.dataset.id));}
+async function ficha(id){let S=ls.get('bnaSalidas',[]),s=S.find(x=>x.id===id);if(!s)return;
+  if(s.tipo==='grabada'&&!s.ajustada){await ajusta(id);S=ls.get('bnaSalidas',[]);s=S.find(x=>x.id===id)||s;}
+  abre(`<div class="card"><b>${s.tipo==='dibujada'?'✏️':'🥾'} ${X(s.n)}</b><div class="note">${new Date(s.f).toLocaleString('es-ES',{dateStyle:'long',timeStyle:'short'})}${s.tipo==='grabada'?(s.caminos?' · '+T('ajustada a los caminos'):s.ajustada?'':' · '+T('sin ajustar (falta conexión o servidor)')):''}</div>
+    <canvas id="mrMapa" class="amMap" style="height:300px;margin-top:6px"></canvas>${resumen(s.km,s.alt,s.modo,s.dur)}<canvas id="mrPerf" style="width:100%;height:90px;display:none"></canvas>
+    <button class="btn" id="mr3d" style="width:100%;margin-top:6px;background:#1f3b57;border-color:#1f3b57;color:#fff;${window.vista3D?'':'display:none'}">🏔️ ${T('Ver en 3D')}</button>
+    <div class="ruBtns" style="margin-top:6px"><button class="btn" id="mrGpx">⬇️ GPX</button><button class="btn" id="mrBorS">🗑️ ${T('Borrar')}</button></div>
+    ${window.CRX&&CRX.ve()?`<button class="btn" id="mrCom" style="width:100%;margin-top:6px;background:#1f5a22;border-color:#1f5a22;color:#fff">🥾 ${T('Compartir esta ruta')}</button>`:''}</div>`);
+  if($('mrCom'))$('mrCom').onclick=()=>CRX.desde(s);
+  $('mrVolver').onclick=salidas;
+  MAP=mapa('mrMapa',(x,P)=>{linea(x,P,s.lin,s.tipo==='dibujada'?'#d32f2f':'#1e88e5',4);marca(x,P,s.lin[0],'#2e9e4f','S');marca(x,P,s.lin[s.lin.length-1],'#d32f2f','F');},null,s.lin);
+  perfil($('mrPerf'),s.alt,s.km);
+  $('mrGpx').onclick=()=>gpx(s.n,s.lin,s.alt);
+  $('mr3d').onclick=()=>window.vista3D&&window.vista3D({lin:s.lin,n:s.n,color:s.tipo==='dibujada'?'#ff3d00':'#2196f3'});
+  $('mrBorS').onclick=()=>{if(!confirm(T('¿Borrar esta salida?')))return;ls.set('bnaSalidas',ls.get('bnaSalidas',[]).filter(x=>x.id!==id));salidas();};}
+
+$('mrDib').onclick=()=>{anfitrion('rutas');dibuja();};
+// ---------- en Mi diario: una tarjeta arriba de «Salidas» ----------
+function tarjetaDiario(){const v=$('diListV');if(!v||$('diMrCard'))return;const n=ls.get('bnaSalidas',[]).length,grab=GR.on||(GR.L&&GR.L.pts&&GR.L.pts.length);
+  v.insertAdjacentHTML('afterbegin',`<div class="card" id="diMrCard" style="display:flex;align-items:center;gap:10px;cursor:pointer"><span style="font-size:26px">⏺️</span><span style="flex:1"><b>${T('Mis salidas con el GPS')}</b><br><small class="note">${grab?'<b style="color:#d32f2f">● '+T('Grabando')+'</b> · ':''}${T('Graba tu recorrido o mira los que has guardado')}${n?' ('+n+')':''}</small></span><span style="color:#3d7031;font-size:20px">›</span></div>`);
+  $('diMrCard').onclick=()=>{anfitrion('diario');SCROLL=window.scrollY;salidas();};}
+tarjetaDiario();
+const _dsa=window.diSegApply;if(typeof _dsa==='function')window.diSegApply=function(){const r=_dsa.apply(this,arguments);try{const c=$('diMrCard');if(c){c.remove();}tarjetaDiario();}catch(e){}return r;};
+// al salir de Mi diario con la pantalla abierta, se cierra (si no está grabando)
+if(typeof window.showTab==='function'){const _st=window.showTab;window.showTab=function(t){if(HOST==='diario'&&t!=='diario'&&mr.style.display!=='none'&&!GR.on){try{MAP&&MAP.remove&&MAP.remove();}catch(e){}mr.style.display='none';mr.innerHTML='';MAP=null;if(DI)DI.classList.remove('mrAbierto');segVe(true);}return _st.apply(this,arguments);};}
+// 28 dic. 2026: para comprobar que una ruta en moto va por carretera (comparte-ruta.js)
+window.bnRutaCasa=async(ruta,d)=>{const b=await casa();if(!b)throw new Error('sin servidor');return pide(b+ruta,d,25000);};
+window.bnDibujaRuta=m=>{if(['pie','bici','moto'].includes(m))DB.modo=m;showTab('monte');setTimeout(()=>{anfitrion('rutas');dibuja();},150);};
+window.bnMisSalidas=()=>{showTab('diario');setTimeout(()=>{anfitrion('diario');salidas();},150);};
+})();

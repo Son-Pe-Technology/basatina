@@ -1,0 +1,10 @@
+# Cada 30 minutos (a y 05 y a y 35); el programa decide qué toca renovar
+[Unit]
+Description=BasatiNA: tiempo de los pueblos cada 30 minutos
+
+[Timer]
+OnCalendar=*:05/30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

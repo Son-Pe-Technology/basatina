@@ -1,0 +1,13 @@
+# Vigilante de lluvia: «llueve en X minutos» por aviso push (lo llama lluvia-llega.timer cada 5 minutos)
+[Unit]
+Description=BasatiNA: vigilante de lluvia (avisos push con los minutos que faltan)
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/radar/lluvia_llega.py
+TimeoutStartSec=240

@@ -1,0 +1,10 @@
+# Cada 10 minutos, a y 8, a y 18… (4 minutos después del vigilante de los ríos, que corre a y 4)
+[Unit]
+Description=BasatiNA: datos de las crónicas cada 10 minutos
+
+[Timer]
+OnCalendar=*:08/10
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,13 @@
+# Datos para las crónicas de BasatiNA (ríos, embalses y lluvia): lo llama cronicas-datos.timer cada 10 minutos
+[Unit]
+Description=BasatiNA: historial de ríos, embalses y lluvia para las crónicas
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/rios/cronicas_datos.py
+TimeoutStartSec=600

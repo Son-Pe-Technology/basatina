@@ -1,0 +1,9 @@
+[Unit]
+Description=BasatiNA: ficha de salud de los servidores de casa
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/local/sbin/salud-servidores.sh

@@ -1,0 +1,28 @@
+# 🤝 Acciones de voluntariado (tools/voluntariado.py → web/voluntariado-datos.js). Cada día, cuando cambia tools/voluntariado.py o a mano desde la pestaña Actions.
+name: Voluntariado
+on:
+  push:
+    paths: ['tools/voluntariado.py']
+  schedule:
+    - cron: '53 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voluntariado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar
+        run: python3 tools/voluntariado.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in tools/voluntariado_info.txt web/voluntariado-datos.js; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "Acciones de voluntariado actualizadas" || exit 0
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase -X theirs origin "$B"
+          if [ "$B" = "main" ]; then python3 tools/make_version.py && git add web/version.json && git commit -m "Nueva versión de la pantalla" || true; fi
+          for i in 1 2 3 4 5; do git push origin "HEAD:$B" && break; sleep $((i*15)); git pull --rebase -X theirs origin "$B" || true; done

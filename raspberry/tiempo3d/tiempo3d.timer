@@ -1,0 +1,10 @@
+# Cada 3 horas, a y 40 (00:40, 03:40, 06:40…): AROME saca previsión nueva más o menos cada 3 horas
+[Unit]
+Description=BasatiNA: tiempo para las pantallas 3D cada 3 horas
+
+[Timer]
+OnCalendar=*-*-* 00/3:40
+Persistent=true
+
+[Install]
+WantedBy=timers.target

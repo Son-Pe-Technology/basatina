@@ -1,0 +1,50 @@
+# Datos abiertos del Gobierno de Navarra (alojamientos, restaurantes, museos, monumentos, festivos).
+# Se despierta cada día, pero solo baja los datos si los de la app tienen 7 días o más (tools/abiertos_toca.py).
+# Si la web del Gobierno está caída, para en unos 2 minutos y lo intenta al día siguiente. También a mano, desde Actions.
+name: Datos abiertos de Navarra
+on:
+  push:
+    paths: ['tools/abiertos.py']
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  abiertos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Toca hoy y contesta la web?
+        id: toca
+        run: python3 tools/abiertos_toca.py
+      - name: Preparar
+        if: steps.toca.outputs.seguir == 'si'
+        run: pip install pyproj
+      - name: Explorar (lista de campos)
+        if: steps.toca.outputs.seguir == 'si'
+        run: python3 tools/abiertos.py --explorar
+      - name: Descargar
+        id: baja
+        if: steps.toca.outputs.seguir == 'si'
+        run: |
+          if python3 tools/abiertos.py; then echo "ok=si" >> "$GITHUB_OUTPUT"; else git checkout -- web/abiertos.js; python3 tools/abiertos_toca.py fallo; fi
+      - name: Guardar en el repositorio
+        if: steps.baja.outputs.ok == 'si'
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add tools/abiertos_info.txt
+          [ -f web/abiertos.js ] && git add web/abiertos.js
+          git commit -m "Datos abiertos de Navarra actualizados" || exit 0
+          git pull --rebase -X theirs
+          python3 tools/make_version.py
+          git add web/version.json
+          git commit -m "Nueva versión de la pantalla" || true
+          for i in 1 2 3 4 5 6; do
+            git push && break
+            sleep $((i*15))
+            git pull --rebase -X theirs || true
+            python3 tools/make_version.py && git add web/version.json && git commit -m "Nueva versión de la pantalla" || true
+          done

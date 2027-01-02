@@ -1,0 +1,232 @@
+{
+ "marca": {
+  "nombre": "BasatiNA",
+  "lema": "Navarra en tu bolsillo",
+  "icono": "img/icono-basatina.png",
+  "logo": "img/logo-basatina.png",
+  "empresa": "Son&Pe Technology Systems",
+  "logo_empresa": "sonpe.jpg"
+ },
+ "colores": {
+  "fondo": "#0d151d",
+  "tarjeta": "#16212c",
+  "borde": "#283848",
+  "texto": "#e9f1f7",
+  "suave": "#9fb0c0",
+  "principal": "#29c6f2",
+  "naranja": "#ff8a3d",
+  "azul": "#2f7de1"
+ },
+ "portada": {
+  "titulo": "El río, el tiempo y la naturaleza de *Navarra*, en una app.",
+  "texto": "Caudales en directo, radar de lluvia, avisos, carreteras, cámaras, escapadas, flora y fauna, salud, agenda, energía… Todo con datos oficiales, gratis, sin publicidad y en cuatro idiomas.",
+  "boton": "⬇️ Descargar para Android",
+  "enlace": "https://github.com/Son-Pe-Technology/basatina/releases/latest/download/BasatiNA.apk",
+  "nota": "Archivo APK gratuito · Android 7 o superior · se actualiza solo",
+  "pausada": false
+ },
+ "novedades": [
+  {
+   "fecha": "2026-11-13",
+   "titulo": "",
+   "texto": "",
+   "foto": ""
+  },
+  {
+   "fecha": "2026-11-13",
+   "titulo": "Nueva casa: basatina.es",
+   "texto": "La web de BasatiNA se muda a **basatina.es**: aquí tienes la descarga, las novedades y la versión web. Son&Pe Technology Systems se queda en sonpe-technology.es para lo que esté por venir.",
+   "foto": ""
+  },
+  {
+   "fecha": "2026-11-13",
+   "titulo": "BasatiNA 3.8: NA Salud, idiomas y «Ahora en Navarra»",
+   "texto": "Nuevo apartado **NA Salud**: cómo te puede afectar el tiempo (presión y dolores de cabeza, articulaciones, calor, frío, UV, aire y polen), tu diario de dolores, plantas medicinales, farmacias y teléfonos de urgencia. En el inicio, **«Ahora en Navarra»** va pasando todo lo de hoy, mañana y pasado: conciertos, teatro, exposiciones, partidos, mercados y el cielo. Y ya puedes usar la app en **euskera, inglés y francés**.",
+   "foto": ""
+  },
+  {
+   "fecha": "2026-11-06",
+   "titulo": "¡Estrenamos web!",
+   "texto": "BasatiNA ya tiene su casa en sonpe-technology.es. La versión 3.4 trae fuentes y créditos, aviso de buen finde para el monte, diario de salidas y sitios secretos.",
+   "foto": ""
+  }
+ ],
+ "funciones_titulo": "Qué tiene",
+ "funciones": [
+  {
+   "icono": "🌊",
+   "titulo": "Ríos en directo",
+   "texto": "Caudal del Arga, Irati, Ega, Aragón y Ebro (SAIH Ebro), embalses y mapa de riadas."
+  },
+  {
+   "icono": "🌦️",
+   "titulo": "El tiempo",
+   "texto": "Mapa de Navarra con lluvia, viento y temperatura, avisos de AEMET, aire, polen, UV, sol y luna."
+  },
+  {
+   "icono": "📡",
+   "titulo": "Radar y rayos",
+   "texto": "Dónde llueve ahora, la animación de las últimas horas y los rayos oficiales de AEMET."
+  },
+  {
+   "icono": "🚧",
+   "titulo": "Carreteras",
+   "texto": "Incidencias oficiales, tráfico, puertos de montaña con nieve y cámaras en directo."
+  },
+  {
+   "icono": "⛽",
+   "titulo": "Gasolineras",
+   "texto": "Precios del día de todas las gasolineras de Navarra y puntos de recarga eléctrica."
+  },
+  {
+   "icono": "🥾",
+   "titulo": "Escapadas",
+   "texto": "Rutas, GR, vías verdes, Camino de Santiago, cuevas, cascadas, miradores y fuentes."
+  },
+  {
+   "icono": "🦉",
+   "titulo": "Flora y fauna",
+   "texto": "Más de 1.300 especies de Navarra (fauna, flora, setas y arbustos), setas y frutos de cada mes y espacios protegidos."
+  },
+  {
+   "icono": "🩺",
+   "titulo": "NA Salud",
+   "texto": "Presión y dolores de cabeza, articulaciones, calor, frío, UV, aire y polen. Diario de dolores, plantas medicinales y farmacias de guardia."
+  },
+  {
+   "icono": "🎭",
+   "titulo": "Ahora en Navarra",
+   "texto": "Agenda cultural, deporte navarro, mercados y el cielo de hoy, mañana y pasado, pasando en la pantalla de inicio."
+  },
+  {
+   "icono": "🌐",
+   "titulo": "En tu idioma",
+   "texto": "Castellano, euskera, inglés y francés."
+  },
+  {
+   "icono": "📸",
+   "titulo": "¿Qué planta es?",
+   "texto": "Haz una foto y te dice la especie (Pl@ntNet). Para aves, enlace a Merlin."
+  },
+  {
+   "icono": "📖",
+   "titulo": "Tu diario",
+   "texto": "Apunta tus salidas con fotos y el tiempo que hizo, y guarda tus sitios secretos de setas."
+  },
+  {
+   "icono": "📍",
+   "titulo": "Cerca de mí",
+   "texto": "Lo más cercano a donde estás: pueblos, gasolineras, cámaras, fuentes, puertos…"
+  },
+  {
+   "icono": "⚡",
+   "titulo": "Energía",
+   "texto": "Eólica y solar de Navarra hora a hora y los datos reales de Red Eléctrica."
+  },
+  {
+   "icono": "🔔",
+   "titulo": "Avisos",
+   "texto": "Si sube el río, si cortan tu carretera, si nieva en un puerto o si el finde viene bueno."
+  }
+ ],
+ "apartados": [
+  {
+   "titulo": "📸 Tus fotos en BasatiNA",
+   "texto": "¿Haces fotos bonitas de Navarra? Súbelas a **tu Instagram** con el hashtag **#BasatiNA**.\nSi nos gusta alguna, te escribimos por mensaje privado de Instagram para pedirte permiso. Si nos dices que sí, sale en la app, en «Fotos de la gente», con tu @usuario y un enlace a tu publicación.\nNo te pedimos ningún dato: ni nombre, ni correo.",
+   "foto": ""
+  },
+  {
+   "titulo": "🛡️ ¿Por qué salen avisos de seguridad al instalarla?",
+   "texto": "Son **normales y no significan que la app tenga nada malo**. Android avisa siempre que instalas una app que **no viene de Google Play**, porque Google no la ha revisado.\nBasatiNA no está en Google Play porque es un proyecto **gratuito y sin ánimo de lucro**. La app no pide datos personales, no tiene publicidad y su código es público en GitHub.\nLos avisos salen al instalarla. La primera vez que la app se actualice a una versión nueva, Android puede pedir el mismo permiso para BasatiNA: es el mismo caso y se acepta igual.\nGuía de instalación paso a paso en PDF: https://basatina.es/manuales/BasatiNA_Como_instalarla.pdf\nManual de la app en PDF: https://basatina.es/manuales/BasatiNA_Manual_de_usuario.pdf",
+   "foto": ""
+  }
+ ],
+ "pasos_titulo": "Cómo instalarla",
+ "pasos": [
+  "Desde el móvil o la tablet Android, pulsa **«Descargar para Android»**. Si el navegador avisa de que «este tipo de archivo puede ser dañino», pulsa **Descargar de todas formas**.",
+  "Abre el archivo descargado (**BasatiNA.apk**): está en la notificación de descarga o en la carpeta **Descargas**.",
+  "Si sale «Por tu seguridad, el teléfono no puede instalar apps desconocidas de esta fuente», pulsa **Ajustes**, activa **Permitir desde esta fuente** y vuelve atrás.",
+  "Pulsa **Instalar**. Si aparece **Play Protect** («App no analizada» o «Desarrollador desconocido»), pulsa **Más detalles → Instalar de todas formas**.",
+  "Pulsa **Abrir**. A partir de ahí se actualiza sola. Puedes volver a desactivar el permiso del paso 3 si quieres."
+ ],
+ "fuentes": [
+  {
+   "tema": "🌊 Ríos y embalses",
+   "texto": "SAIH Ebro (Confederación Hidrográfica del Ebro) · Ministerio para la Transición Ecológica (embalses)"
+  },
+  {
+   "tema": "🌦️ Tiempo",
+   "texto": "Open‑Meteo (CC BY 4.0) con modelos de AEMET, ECMWF, Météo‑France y DWD · histórico ERA5 (Copernicus)"
+  },
+  {
+   "tema": "⚠️ Avisos, radar y rayos",
+   "texto": "© AEMET (AEMET OpenData) · Meteoalarm (EUMETNET) · RainViewer · Euskalmet – Gobierno Vasco (CC BY 4.0)"
+  },
+  {
+   "tema": "💨 Aire y polen",
+   "texto": "Copernicus CAMS, vía Open‑Meteo"
+  },
+  {
+   "tema": "🚧 Carreteras",
+   "texto": "Gobierno de Navarra (incidencias y cámaras de tráfico) · tráfico © TomTom · Google Maps (enlace externo)"
+  },
+  {
+   "tema": "📷 Cámaras",
+   "texto": "Gobierno de Navarra · Refugio de Belagua (alberguesyrefugios.com). Las imágenes son de sus dueños."
+  },
+  {
+   "tema": "⛽ Gasolineras",
+   "texto": "Ministerio para la Transición Ecológica (Geoportal de carburantes)"
+  },
+  {
+   "tema": "🔌 Recarga y puertos",
+   "texto": "© colaboradores de OpenStreetMap (ODbL), vía Overpass"
+  },
+  {
+   "tema": "⚡ Energía",
+   "texto": "Red Eléctrica (REData) · parques: Gobierno de Navarra · IDENA"
+  },
+  {
+   "tema": "🗺️ Mapas y terreno",
+   "texto": "Instituto Geográfico Nacional y CNIG (PNOA, MDT25, CC BY 4.0) · IDENA – Gobierno de Navarra (CC BY 4.0) · © OpenStreetMap (ODbL)"
+  },
+  {
+   "tema": "🥾 Monte y naturaleza",
+   "texto": "Gobierno de Navarra · IDENA (rutas, pesca, caza, cuevas, fuentes, miradores, patrimonio)"
+  },
+  {
+   "tema": "📸 Identificar plantas",
+   "texto": "Pl@ntNet (uso no comercial) · aves: enlaces a Merlin (Cornell Lab) y Google Lens"
+  },
+  {
+   "tema": "🌍 Terremotos y fallas",
+   "texto": "EMSC con datos de la Red Sísmica Nacional (IGN) · QAFI del IGME‑CSIC"
+  },
+  {
+   "tema": "🏘️ Pueblos y fiestas",
+   "texto": "datos.gob.es · Gobierno de Navarra · Wikipedia (CC BY‑SA) · aportaciones propias"
+  },
+  {
+   "tema": "🌊 Riadas históricas",
+   "texto": "CHE, Ayuntamiento de Pamplona y prensa local"
+  },
+  {
+   "tema": "🦉 Flora y fauna",
+   "texto": "Observaciones: GBIF.org (CC0 / CC BY) · textos: Wikipedia (CC BY‑SA 4.0) · amenaza: Lista Roja de la UICN"
+  },
+  {
+   "tema": "🎭 Agenda y deporte",
+   "texto": "Cultura Navarra · Ayuntamiento de Pamplona · federaciones deportivas · listas propias"
+  }
+ ],
+ "fuentes_nota": "Datos CC BY 4.0 (IGN, IDENA, Open‑Meteo, Euskalmet) usados citando su origen. «Weather data by Open‑Meteo» y «Weather data by RainViewer». © AEMET. Iconos de la app: Phosphor Icons (licencia MIT). Las marcas y logotipos son de sus dueños. App gratuita, sin publicidad y sin ánimo de lucro.",
+ "privacidad": "BasatiNA no tiene cuentas de usuario y no te pide datos personales para usarla. El diario, el diario de dolores, las fotos, el calendario y los sitios secretos se guardan **solo en tu móvil**. La ubicación se usa en el momento para mostrarte lo cercano y no se guarda. Al consultar datos (tiempo, mapas, tráfico…) el móvil se conecta directamente con esos servicios, que ven la dirección IP de tu conexión; nosotros no la recogemos. El buzón de sugerencias es anónimo (se envía a través de Web3Forms). Puedes ejercer tus derechos escribiendo a participa@basatina.es y reclamar ante la AEPD (aepd.es).",
+ "aviso": "⚠️ **Ante el riesgo, haz caso siempre a los avisos oficiales.** Los datos de esta app pueden variar respecto a los de la fuente original y la información de salud es orientativa, no un consejo médico. Emergencias: 112.",
+ "contacto": "Sugerencias, avisos de errores o si eres dueño de algún dato o imagen y quieres que lo cambiemos: **participa@basatina.es** o el buzón de la app.",
+ "pie": "Propiedad de **Son&Pe Technology Systems** · Sonia y Pedro · Navarra, 2026",
+ "app_web": {
+  "visible": true,
+  "boton": "🌐 Usar en el navegador",
+  "nota": "También funciona en iPhone y ordenador, sin instalar nada."
+ }
+}

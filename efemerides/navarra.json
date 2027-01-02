@@ -1,0 +1,49 @@
+{
+ "_info": "Dato del día de BasatiNA. dias: clave MM-DD (mes-día) con una lista de datos. a = año (opcional), t = título corto, txt = texto, cat = categoría, fuente = enlace para comprobarlo, ok = true cuando esté revisado. semanas = personaje de la semana (desde = el sábado en que empieza, AAAA-MM-DD; dias = 7 datos, de sábado a viernes); tiene prioridad sobre dias. Si un día no tiene dato, sale uno de 'curiosidades'. NADA DE POLÍTICA. 'prohibidas' = palabras que hacen que la app se salte el dato.",
+ "cats": [
+  "naturaleza",
+  "cultura",
+  "música",
+  "deporte",
+  "ciencia",
+  "tradiciones",
+  "personajes",
+  "lugares"
+ ],
+ "prohibidas": [],
+ "semanas": [
+  {
+   "desde": "2026-11-14",
+   "personaje": "Julián Gayarre",
+   "fuente": "https://es.wikipedia.org/wiki/Juli%C3%A1n_Gayarre",
+   "dias": [
+    {
+     "t": "De pastor en Roncal a Pamplona",
+     "txt": "Julián Gayarre nació el 9 de enero de 1844 en una familia humilde de Roncal,sus primeros trabajos fueron de pastor. A los pocos años se fue a Pamplona como dependiente, pero lo despidieron por dejar la tienda sin atender para seguir a una banda de música. Fue su primer contacto con la música.",
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "dias": {
+  "12-10": [
+   {
+    "a": 2021,
+    "t": "La mayor crecida del Arga",
+    "txt": "Tal día como hoy, en 2021, el Arga llegó a unos 608 m³/s en Pamplona, la mayor crecida registrada. Hubo daños en la Rochapea, San Jorge, la Txantrea, Huarte, Villava y Burlada, y río abajo se rompieron motas de Mendigorría a Funes.",
+    "cat": "naturaleza",
+    "ok": false
+   }
+  ],
+  "06-18": [
+   {
+    "a": 2013,
+    "t": "La riada de junio en el Arga",
+    "txt": "Tal día como hoy, en 2013, el Arga bajó con unos 492 m³/s medidos en Burlada. En Huarte llegó a 177 m³/s y 3,38 m de altura, con daños.",
+    "cat": "naturaleza",
+    "ok": false
+   }
+  ]
+ },
+ "curiosidades": []
+}

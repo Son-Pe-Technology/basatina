@@ -1,0 +1,13 @@
+# Avisos de crecidas, viento, helada, calor, niebla y desaparecidos para los iPhone (lo llama avisos-iphone.timer)
+[Unit]
+Description=BasatiNA: los demás avisos para los iPhone
+After=network-online.target
+Wants=network-online.target
+# si el disco duro no está montado, no se lanza
+RequiresMountsFor=/datos
+
+[Service]
+Type=oneshot
+User=basatina
+ExecStart=/usr/bin/python3 /home/basatina/avisos/avisos_iphone.py
+TimeoutStartSec=240

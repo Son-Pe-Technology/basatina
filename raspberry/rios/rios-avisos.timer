@@ -1,0 +1,10 @@
+# Cada 10 minutos, a y 4, a y 14… (el SAIH Ebro saca datos nuevos cada 15 minutos)
+[Unit]
+Description=BasatiNA: vigilante de los ríos cada 10 minutos
+
+[Timer]
+OnCalendar=*:04/10
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

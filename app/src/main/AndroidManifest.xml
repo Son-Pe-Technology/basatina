@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Permiso para conectarse a internet (Open-Meteo y SAIH Ebro) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Avisos en el móvil y comprobación en segundo plano también después de reiniciar -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Android 14 lo exige para tareas en segundo plano que necesitan internet -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- ⏺️ grabar salidas con la pantalla apagada (APK 6.4): servicio en primer plano de tipo «ubicación» -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+    <!-- cámara: hacer fotos de plantas, árboles y salidas -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <!-- apps de identificación que BasatiNA puede abrir -->
+    <queries>
+        <package android:name="com.labs.merlinbirdid.app" />
+        <package android:name="com.google.ar.lens" />
+        <package android:name="org.plantnet" />
+        <package android:name="org.inaturalist.android" />
+        <intent><action android:name="android.media.action.IMAGE_CAPTURE" /></intent>
+        <!-- 🧭 GPS: la voz de las indicaciones (Android 11+ necesita poder ver el servicio de voz) -->
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+
+    <application
+        android:label="BasatiNA"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:hardwareAccelerated="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- buzón para la foto que hace la cámara -->
+        <provider android:name=".FotoProvider" android:authorities="${applicationId}.fotos" android:exported="false" android:grantUriPermissions="true" />
+        <!-- Comprobación periódica del río (cada 15 min) -->
+        <service android:name=".RiverJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false" />
+        <!-- ⏺️ Grabación de «Mis salidas» con la pantalla apagada (solo mientras se graba, con aviso fijo) -->
+        <service android:name=".Grabacion" android:exported="false" android:foregroundServiceType="location" />
+        <!-- 📲 Avisos push (Firebase Cloud Messaging): desaparecidos y avisos de BasatiNA -->
+        <service android:name=".PushService" android:exported="false">
+            <intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT" /></intent-filter>
+        </service>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_stat_river" />
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="push_avisos_2" />
+        <!-- sin estadísticas ni identificador de publicidad -->
+        <meta-data android:name="firebase_analytics_collection_deactivated" android:value="true" />
+        <meta-data android:name="google_analytics_adid_collection_enabled" android:value="false" />
+        <!-- Widget para la pantalla de inicio del móvil -->
+        <receiver android:name=".Arranque" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".RiverWidget" android:label="Río Arga" android:exported="false">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" />
+        </receiver>
+    </application>
+</manifest>

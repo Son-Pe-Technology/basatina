@@ -1,0 +1,44 @@
+[concejo] División Administrativa. Límites catastrales de los Concejos :: ['https://idena.navarra.es/descargas/DIADMI_Pol_Concejo.zip']
+[núcleo] Áreas Núcleo Territoriales. Ayuntamiento de Pamplona / Iruñeko Udala. :: ['https://sig.pamplona.es/descargas/AMBI_Pol_AreaNucleoTerri.zip']
+[núcleo] Áreas Núcleo Urbanas. Ayuntamiento de Pamplona / Iruñeko Udala. :: ['https://sig.pamplona.es/descargas/AMBI_Pol_AreaNucleoUrb.zip']
+[entidades de población] Nomenclátor de Navarra. Delimitación de las Entidades de Población :: ['https://idena.navarra.es/descargas/ESTADI_Pol_EntidadPob.zip']
+[entidades de población] Nomenclátor de Navarra. Etiquetas de las Entidades de Población :: ['https://idena.navarra.es/descargas/ESTADI_Txt_EntidadPob.zip']
+[merindad] Zonificaciones tradicionales. Merindades :: ['https://idena.navarra.es/descargas/PATRIM_Pol_Merindades.zip']
+
+## WMS
+- IDEMUN_Sym_DepenMun :: Dependencias municipales donde se prestan servicios de atención ciudadana (foro EELL-SITNA)
+- 05infraMun :: Delimitación inframunicipal
+- IDEMUN_Pol_InfraMun :: División inframunicipal(foro EELL-SITNA)
+- POLUCI_Pol_MancomuRSU :: Mancomunidades RSU (por municipio)
+- INFOTU_Pol_IndMunPlanGen :: Municipios con planeamiento general
+- INFOTU_Pol_IndDensiPob :: Densidad de población
+- INFOTU_Pol_IndDensiPobUrb :: Densidad de población urbana
+- INFOTU_Pol_IndConsumUrbMuni :: Consumo urbano del término municipal
+- INFOTU_Pol_PlanUrbMun :: Inventario de planeamiento urbanístico municipal vigente
+- ESTADI_Pol_EntidadPob :: Delimitación de los núcleos de población
+- DIADMI_Pol_Concejo :: Concejos
+- DIADMI_Pol_Municipio :: Municipios
+- ESTADI_Txt_EntidadPob :: Etiquetas de las entidades de población
+- DIADMI_Pol_Municipio_DT :: Históricos de municipios (2001 - 2025)
+- DOTACI_Pol_OJM :: Oficinas de Justicia en los Municipios (OJM)
+- DOTACI_Pol_AOJM :: Agrupaciones de Oficinas de Justicia en los Municipios (AOJM)
+- GANADE_Pol_PastosMI :: Mapa índice de los municipios cubiertos en el mapa de pastos
+- ortofoto_500_141_Lapoblacion_2026 :: Ortofoto verdadera Lapoblación 2026 (resolución 3.5 cm)
+- ortofoto_500_Lapoblacion_2026 :: Ortofoto verdadera Lapoblación 2026 (resolución 3.5 cm)
+- CATAST_Pol_Concejo :: Concejos (Catastro)
+- CATAST_Pol_Municipio :: Municipios (Catastro)
+- EDAFOL_Pol_Suelos25mMI :: Mapa índice de los municipios cubiertos en el mapa de suelos (1:25.000)
+- AGRICU_Pol_CAgrol25mMI :: Mapa índice de los municipios cubiertos en el mapa de clases agrológicas 1:25.000
+- REGADI_Pol_Apti25mMI :: Mapa índice de los municipios cubiertos en el mapa de aptitud para el riego 1:25.000
+- PATRIM_Sym_VideosPob :: Videos cortos de poblaciones
+- MEMHCA_Pol_Areas :: Áreas de posible localización de una fosa
+- MAURBA_Pol_MunAL21 :: Municipios con Agenda Local 21 y Red NELS
+- SOCIAL_Pol_MunAgentes :: Municipios con Agentes de Igualdad
+- SOCIAL_Sym_Agentes :: Entidades con Agentes de Igualdad
+- SOCIAL_Pol_MunAsociaciones :: Municipios con asociaciones subvencionadas por proyectos de Igualdad
+- SOCIAL_Pol_MunPactos :: Municipios con pactos locales por la Conciliación
+- SOCIAL_Sym_Pactos :: Entidades firmantes de pactos locales por la Conciliación
+- SOCIAL_Pol_SubvenEntiLGTBI :: Subvenciones a Entidades Locales para el impulso LGTBI+
+- SOCIAL_Sym_EntVoluntariado :: Entidades de voluntariado
+- INFRAE_Pol_NormPlanSIGMC :: Municipios con normativa y/o planes de movilidad (SIGMC)
+- INFRAE_Pol_MuniRecarga :: Municipios con puntos de recarga de vehículos eléctricos

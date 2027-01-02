@@ -1,0 +1,47 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'es.pedrito.controlarga'
+    compileSdk 36
+    defaultConfig {
+        // Identificador en Google Play: es.sonpe.basatina (desde la versión 4.0). NO SE PUEDE CAMBIAR NUNCA MÁS.
+        // La app anterior era es.pedrito.controlarga: para el móvil es otra app (ver «Copia de mis datos» en Ajustes).
+        applicationId "es.sonpe.basatina"
+        minSdk 24
+        targetSdk 36  // Android 16: lo exige Google Play desde el 31/08/2026
+        versionCode 47
+        versionName "6.7"
+    }
+    // Firma fija: así cada versión nueva se instala encima de la anterior sin desinstalar.
+    // La contraseña NO está aquí: GitHub la pasa desde el secreto KEYSTORE_PASS del repositorio.
+    signingConfigs {
+        arga {
+            storeFile file('../keystore/arga2.jks')
+            storePassword System.getenv('KEYSTORE_PASS') ?: ''
+            keyAlias 'arga'
+            keyPassword System.getenv('KEYSTORE_PASS') ?: ''
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.arga }
+        debug { signingConfig signingConfigs.arga }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // Las fotos y mapas ya van comprimidos: no volver a comprimirlos
+    lint { checkReleaseBuilds false; abortOnError false }
+    // ignoreAssetsPattern: los de siempre de Android + la carpeta web/fotos-full (fotos enteras de las cabeceras,
+    // 25 nov. 2026): no van dentro de la APK; la app las pide a GitHub solo cuando alguien toca una cabecera.
+    androidResources { noCompress 'jpg', 'png'; ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:<dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:<dir>fotos-full' }
+    // Los archivos de la pantalla (simulador, fotos, mapas) están en la carpeta web/ del repositorio
+    sourceSets { main { assets { srcDirs = ['../web'] } } }
+}
+
+// 📲 Avisos push (21 nov. 2026): Firebase Cloud Messaging. Sin el plugin google-services:
+// la configuración (pública) está en res/values/firebase.xml y Firebase se inicia solo con ella.
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation 'com.google.firebase:firebase-messaging'
+}
