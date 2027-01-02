@@ -2524,10 +2524,10 @@ Object.assign(window.I18N.fr, {"La Luna y el campo": "La Lune et la campagne", "
       "Run your finger along the route: it snaps to the paths by itself. To move the map, tap “Move”.",
       "Passez le doigt le long de l’itinéraire : il suit les sentiers tout seul. Pour déplacer la carte, touchez « Déplacer »."
     ],
-    "Sigue dibujando desde el punto rojo, o guarda la ruta. Para mover el mapa, pulsa «Mover».": [
-      "Jarraitu marrazten puntu gorritik, edo gorde ibilbidea. Mapa mugitzeko, sakatu «Mugitu».",
-      "Keep drawing from the red point, or save the route. To move the map, tap “Move”.",
-      "Continuez à dessiner depuis le point rouge, ou enregistrez l’itinéraire. Pour déplacer la carte, touchez « Déplacer »."
+    "Sigue dibujando desde el punto rojo. Si arrastras en otro sitio, se mueve el mapa.": [
+      "Jarraitu marrazten puntu gorritik. Beste leku batean arrastatzen baduzu, mapa mugitzen da.",
+      "Keep drawing from the red point. If you drag anywhere else, the map moves.",
+      "Continuez à dessiner depuis le point rouge. Si vous faites glisser ailleurs, la carte se déplace."
     ],
     "Punto a punto": [
       "Puntuz puntu",
