@@ -9,24 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
       - run: |
-          cat > p.py <<'P'
-          import urllib.request,re,io,tarfile,time
-          UA={'User-Agent':'BasatiNA/1.0 (+https://basatina.es)'}
-          def g(n,u,f=None):
-              t=time.time()
-              try:
-                  b=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=35).read()
-                  print('\n== ',n,'OK',len(b),'%.1fs'%(time.time()-t)); print(f(b) if f else b[:500].decode('utf-8','replace'))
-                  return b
-              except Exception as e: print('\n== ',n,'FALLO',type(e).__name__,e,'%.1fs'%(time.time()-t))
-          def ign(x):
-              t=x.decode('utf-8','replace'); i=t.find('<tbody'); o=re.sub(r'[ \t\r\n]+',' ',t[i-1500:i+3500]) if i>0 else 'sin tabla'
-              return o+'\nJS: '+str([re.sub(r'\s+',' ',t[m.start()-50:m.start()+700]) for m in re.finditer(r'(?i)dias10|var dias|geojson',t)][:3])
-          g('IGN 10 dias','https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/get10dias',ign)
-          g('IGN 30 dias','https://www.ign.es/web/ign/portal/ultimos-terremotos/-/ultimos-terremotos/get30dias',ign)
-          g('IGN RSS','https://www.ign.es/ign/RssTools/sismologia.xml',lambda x:x.decode('utf-8','replace')[600:3200]+' ITEMS %d'%x.count(b'<item'))
-          g('ICA MITECO','https://ica.miteco.es/datos/ica-ultima-hora.csv',lambda x:str(len(x))+'\n'+'\n'.join(l for i,l in enumerate(x.decode('utf-8','replace').splitlines()) if i==0 or 'avarra' in l or ',31' in l[:12] or 'ES1' in l and 'PAMPLONA' in l.upper())[:3000])
-          g('ICA pagina','https://ica.miteco.es/',lambda x:str(re.findall(r'(?:src|href)="([^"]+)"',x.decode('utf-8','replace'))[:60]))
-          P
-          python3 p.py
+          mkdir -p pub
+          echo "=AVISOS"; python3 tools/avisos_json.py --compara
+          echo "=AVISOS sin Meteoalarm"; (cd tools; python3 -c "
+          import avisos_json as a; a.FEED='https://feeds.meteoalarm.org/no-existe'; print(a.avisos())
+          import ia_tiempo as i,datetime; i.METEOALARM=a.FEED; print(i.avisos(datetime.date.today()))")
+          echo "=LUZ"; (cd tools; python3 -c "
+          import luz,datetime; h=datetime.date.today()
+          for k in (-1,0): f=h+datetime.timedelta(days=k); a=luz.lee(luz.baja('https://api.esios.ree.es/archives/70/download_json?date=%s'%f),f); b=luz.redata(f); print(f,len(a),len(b),'IGUALES' if a==b else [(x,y) for x,y in zip(a,b) if x!=y])
+          print('mañana',luz.precio(h+datetime.timedelta(days=1)))")
+          echo "=SISMO"; python3 tools/sismo_vivo.py --todas; (cd tools; python3 -c "
+          import sismo_vivo as s
+          for q in s.ign(s.FUENTES[2][2]): print(q)")
+          echo "=AIRE"; python3 tools/aire_json.py --ver; cat pub/aire.json
