@@ -27,6 +27,7 @@ const jwt=t=>{try{return JSON.parse(decodeURIComponent(escape(atob(t.split('.')[
 function yo(){const a=lsGet('cmAuth',null);if(!a||!a.it)return null;const j=jwt(a.it),m=(j.email||'').toLowerCase();
   if(!SA_MAILS[m]||!j.email_verified)return null;return {mail:m,nombre:SA_MAILS[m],a};}
 window.bnSuper=()=>!!yo();
+window.bnSuperQ=()=>yo();   // quién (nombre y correo), para panel-grupos.js
 
 /* ---------- entrar y salir solos ---------- */
 let AVISADO=false;
@@ -76,6 +77,7 @@ async function pendientes(forzar){const s=yo();if(!s||PEND_BUSY)return PEND;if(!
   // 📅 calendarios de federaciones que han cambiado (1 ene. 2027, Sonia): el aviso del móvil los contaba y aquí no salían
   try{P.calL=((await jsLoad(CAL_PATH,{nuevos:[]},true)).nuevos||[]).slice();P.cal=P.calL.length;}catch(e){P.err.push('calendarios: '+e.message);}
   PEND=P;PEND_T=Date.now();PEND_BUSY=false;pinta();return P;}
+window.bnPend=()=>PEND;   // null mientras se mira por primera vez
 const total=()=>PEND?(PEND.alertas||0)+(PEND.denuncias||0)+(PEND.ia||0)+(PEND.refranes||0)+(PEND.eventos||0)+(PEND.rutas||0)+(PEND.fotos||0)+(PEND.cal||0):0;   // 27 nov. 2026: también las fotos
 
 /* ---------- avisos a la vista: Inicio y menú ---------- */
@@ -269,7 +271,7 @@ async function gastoIA(){const el=$('sadIA');if(!el)return;let G={},A={};
     try{const t=await C.cmTok();await C.fsPatch('admin','ia',{cargado:v,cuando:new Date().toISOString()},t.it);gastoIA();gpsUso();}catch(e){$('sadIAm').textContent='❌ '+e.message;}};}
 svHook('superadm',async()=>{panel();claves();gastoIA();gpsUso();
   // subtítulo propio en la cabecera (si no, saldría el de la escena «pueblo»)
-  setTimeout(()=>{document.querySelectorAll('#t-superadm .pvsT small, #pvSec .pvsT small').forEach(e=>{if($('t-superadm').classList.contains('on'))e.textContent='Solo para Pedro y Sonia';});},150);
+  setTimeout(()=>{document.querySelectorAll('#t-superadm .pvsT small, #pvSec .pvsT small').forEach(e=>{if($('t-superadm').classList.contains('on')){const s=yo();e.textContent=s?'Hola, '+s.nombre:'Solo para Pedro y Sonia';}});},150);
   await pendientes(true);});
 
 /* ---------- botón en el menú (grupo Administrador, el primero) ---------- */

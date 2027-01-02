@@ -42,6 +42,7 @@ const CF={
  camino:['foto-cab2-camino.webp','puente de piedra sobre el río',S,PR,''],   // 9 dic. 2026 (Sonia): Camino de Santiago, foto de Sonia
  juegos:['foto-cab2-juegos.webp','fuegos artificiales',S,PR,''],
  sismo:['foto-cab2-sismo.webp','Foz de Lumbier',S,PR,''],
+ superadm:['foto-cab2-comarcas.webp','valle del Pirineo en otoño','Txus',CE,''],   // 2 ene. 2027 (Sonia): panel de administración
  ajustes:['foto-cab2-sismo.webp','Foz de Lumbier',S,PR,''],   // 31 dic. 2026 (Sonia)
  medic:['foto-cab2-medic2.webp','margarita entre la hierba',S,PR,''],
  // 25 nov. 2026 (3.ª tanda): 7 cabeceras más, elegidas por Pedro (Actividad sísmica cambia de foto)
@@ -89,6 +90,7 @@ const CF_SUB={ajustes:'Avisos, letra, aspecto y tus datos',mascotas:'Los de cuat
 const CFK=t=>(t==='pueblos'&&document.querySelector('#pbTabs button.on[data-v="c"]'))?'comarcas':t;
 function cab(t){const el=$('pvSec');if(!el)return;const f=CFX(CFK(t));firma(el,f);
   if(t==='ajustes'){const b=el.querySelector('.pvsT b');if(b&&b.textContent!=='Ajustes')b.textContent='Ajustes';}
+  if(t==='superadm'){const b=el.querySelector('.pvsT b');if(b&&b.textContent!=='Administración')b.textContent='Administración';const q=window.bnSuperQ&&bnSuperQ(),sm=el.querySelector('.pvsT small');if(sm)sm.textContent=q?'Hola, '+q.nombre:'Solo para Pedro y Sonia';}
   if(CF_SUB[t]){const sm=el.querySelector('.pvsT small');if(sm)sm.textContent=CF_SUB[t];}
   if(t==='pueblos'||t==='comarcas'){const b=el.querySelector('.pvsT b'),n=CFK(t)==='comarcas'?'Comarcas y valles':'Localidades';if(b&&b.dataset.cfN!==n){b.dataset.cfN=n;b.textContent=n;}
     const sm=el.querySelector('.pvsT small'),q=CFK(t)==='comarcas'?'Comarcas, Valles y Merindades':'Pueblos y ciudades de Navarra';if(sm&&sm.dataset.cfN!==q){sm.dataset.cfN=q;sm.textContent=q;}}
