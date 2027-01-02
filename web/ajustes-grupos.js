@@ -23,6 +23,7 @@ const IC={rio:'M2 7c3 0 3 2 6 2s3-2 6-2 3 2 6 2M2 12c3 0 3 2 6 2s3-2 6-2 3 2 6 2
  persona:'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-4 3-6 8-6s8 2 8 6',iconos:'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',corazon:'M12 20S4 15 4 9.500A4 4 0 0 1 12 8a4 4 0 0 1 8 1.500C20 15 12 20 12 20z',
  copia:'M12 3v11M8 10l4 4 4-4M4 16v4h16v-4',campana:'M6 17V11a6 6 0 1 1 12 0v6l2 2H4zM10 21h4',carretera:'M8 3L4 21M16 3l4 18M12 4v3M12 11v3M12 18v3',nuevo:'M20 12a8 8 0 1 1-2.500-5.800M20 3v5h-5'};
 const svg=n=>`<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
+window.ajPieza={IC,svg};
 
 const st=document.createElement('style');st.textContent=`
 #ajN{--ajT:#1d2d23;--ajM:#55625a;--ajF:rgba(255,255,255,.92);--ajL:rgba(29,45,35,.1);--ajI:#e6f0e2;--ajV:#2f6b34;color:var(--ajT)}
@@ -49,7 +50,7 @@ html body section.ecOn #ajN .ajG{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.75
 #ajN .ajB input[type=checkbox]{width:19px;height:19px;flex:none;accent-color:#3d7031}
 #ajN .ajB .seg{margin-top:0}#ajN .ajB b{color:var(--ajT)}
 #ajN .ajNo{display:none!important}
-#ajBody>#ntAv{margin-bottom:4px}`;
+#ajBody>#ntAv{margin-bottom:4px}`.replace(/#ajN/g,':is(#ajN,#sdN)');   // #sdN: el panel de administración (panel-grupos.js) lleva el mismo aspecto
 document.head.appendChild(st);
 
 const ABI=new Set();   // filas abiertas (se acuerda mientras la app está abierta)

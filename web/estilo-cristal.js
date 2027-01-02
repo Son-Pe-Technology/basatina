@@ -127,6 +127,7 @@ PROPIA.peques='foto-fondo-peques2.webp';   // 21 dic. 2026, noche (Sonia): foto-
 PROPIA.caudal='foto-fondo-rios.webp';   // 21 dic. 2026 (Sonia): Ríos, foto-subcarpeta-rios.jpg de Drive
 PROPIA.monte='foto-fondo-monte.webp';PROPIA.voces=PROPIA.antes='foto-panel-historia.webp';
 PROPIA.cultura='foto-panel-ocio.webp';
+PROPIA.superadm='foto-fondo-comarcas.webp';   // 2 ene. 2027 (Sonia): panel de administración, con el valle de Txus
 PROPIA.ajustes='foto-fondo-sismo.webp';   // 31 dic. 2026 (Sonia): Ajustes, con la Foz de Lumbier
 window.ecPropia=Object.assign({},PROPIA);   // la lupa de la cabecera: estas se amplían tal cual; las de abajo están recortadas y la lupa sigue enseñando la entera
 /* 21 dic. 2026 (Sonia: «sale una antes y luego otra»): estas enseñaban la pequeña difuminada mientras bajaban la grande de GitHub. Ahora TODAS las grandes van guardadas
