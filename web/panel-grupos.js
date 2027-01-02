@@ -103,7 +103,9 @@ function monta(){
   grupo('Claves y conexiones',[$('sadKeys')&&{k:'claves',ic:'clave',t:'Claves de servicios',sub:sCl,cu:tj($('sadKeys'))},gh&&{k:'gh',ic:'llave',t:'Llave de GitHub',sub:()=>ghTok()?'Este móvil la tiene':'Este móvil no la tiene',cu:tj(gh)},mb('dSaih','saih','Conexión SAIH Ebro',()=>'Datos de los ríos')]);
 
   // pantallas que se quedaron en blanco en este móvil (las apunta retoques-28nov.js)
-  let B=[];try{B=JSON.parse(localStorage.getItem('bnaBlanco')||'[]');}catch(e){}
+  let B=[];try{B=JSON.parse(localStorage.getItem('bnaBlanco')||'[]');
+    // las de antes del 2 ene. 2027 eran de volver a la pantalla donde estabas tras una actualización, antes de que estuviera creada (arreglado en #682): fuera
+    const V=B.filter(x=>x.h>='2027-01-02T05:00');if(V.length<B.length){B=V;localStorage.setItem('bnaBlanco',JSON.stringify(B));}}catch(e){}
   let bl=null;if(B.length){const d=document.createElement('div');d.id='sadBlanco';d.innerHTML='<div class="note">La app os llevó al Inicio porque no se veía ninguna pantalla. Mandad captura de esto a Claude para arreglarlo.</div>'+
     B.map(x=>`<div class="note">${E(new Date(x.h).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))} · pantalla «${E(x.t)}»</div>`).join('');
     bl={k:'blanco',ic:'movil',t:'Pantallas en blanco',sub:()=>B.length+(B.length===1?' apuntada':' apuntadas')+' en este móvil',cu:[d]};}
