@@ -7,9 +7,10 @@ Cada 5 minutos baja a /datos/radar/publico/gh-<rama>-<archivo>.json lo que haya 
 - Un archivo solo se cambia si llega entero y es un JSON bueno: si GitHub falla, se queda el último que valía.
 - Las ramas con muchos archivos (previsión de cada municipio…) se bajan de una vez, comprimidas, cada hora; clima, una vez al día.
 - No usa ninguna llave: todo es público. Nada de config/.
+- Radar de reserva (web/radar-reserva.js): las imágenes de Kapildui de las últimas 2 horas, que ya baja kapildui.py, como rk-AAAAMMDDHHMM.png.
 Prueba sin instalar:  ESPEJO_A=/tmp/espejo python3 espejo.py
 """
-import io, json, os, re, sys, tarfile, time, urllib.error, urllib.request
+import calendar, glob, io, json, os, re, sys, tarfile, time, urllib.error, urllib.request
 REPO = "Son-Pe-Technology/basatina"
 A = os.environ.get("ESPEJO_A", "/datos/radar/publico"); ESTADO = os.environ.get("ESPEJO_E", os.path.expanduser("~/.espejo.json"))
 SUELTOS = ["luz/luz.json", "lluvia/lluvia.json", "lluvia/tiempo_partidos.json", "rios-norte/norte.json", "saih/saih.json", "sismo/vivo.json", "tiempo-casa/pueblos.json", "tiempo-casa/tiempo3d.json",
@@ -38,6 +39,28 @@ def guarda(p, b):
     os.chmod(t, 0o644); os.replace(t, d)
 
 
+def radar():
+    """Copia las últimas imágenes de Kapildui y deja radar-kapildui.json: [[hora en que termina el hueco, archivo]…]. El nombre lleva la hora UTC de inicio."""
+    K = os.environ.get("ESPEJO_K", "/datos/radar/kapildui/intensity"); ya = time.time(); L = []
+    for d in (ya - 86400, ya): L += glob.glob(os.path.join(K, time.strftime("%Y/%m/%d", time.gmtime(d)), "intensity_*.png"))
+    F = []
+    for o in sorted(L)[-13:]:
+        m = re.search(r"_(\d{8})_(\d{4})\.png$", o); t = calendar.timegm(time.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M")) + 600
+        if not ya - 4 * 3600 < t < ya + 900: continue
+        n = "rk-" + m.group(1) + m.group(2) + ".png"; d = os.path.join(A, n)
+        if not os.path.exists(d):
+            b = open(o, "rb").read()
+            if b[:8] != b"\x89PNG\r\n\x1a\n" or b[-8:-4] != b"IEND": continue     # a medias, no
+            with open(d + ".tmp", "wb") as f: f.write(b)
+            os.chmod(d + ".tmp", 0o644); os.replace(d + ".tmp", d)
+        F.append([t, n])
+    for v in glob.glob(os.path.join(A, "rk-*.png")):
+        if os.path.basename(v) not in [n for _, n in F] and ya - os.path.getmtime(v) > 3600: os.remove(v)
+    d = os.path.join(A, "radar-kapildui.json")
+    with open(d + ".tmp", "w") as f: json.dump({"gen": int(ya), "f": F}, f)
+    os.chmod(d + ".tmp", 0o644); os.replace(d + ".tmp", d); return len(F)
+
+
 def main():
     os.makedirs(A, exist_ok=True)
     try: est = json.load(open(ESTADO))
@@ -61,9 +84,12 @@ def main():
             if not n: raise ValueError("vacía")
             est["t|" + rama] = time.time(); nuevos += n
         except Exception as x: mal.append("%s: %s" % (rama, type(x).__name__))
+    rk = 0
+    try: rk = radar()
+    except Exception as x: mal.append("radar: %s %s" % (type(x).__name__, x))
     with open(ESTADO + ".tmp", "w") as f: json.dump(est, f)
     os.replace(ESTADO + ".tmp", ESTADO)
-    print("Espejo: %d archivos nuevos%s" % (nuevos, " · fallos: " + ", ".join(mal) if mal else "")); return 1 if mal else 0
+    print("Espejo: %d archivos nuevos, %d imágenes de radar%s" % (nuevos, rk, " · fallos: " + ", ".join(mal) if mal else "")); return 1 if mal else 0
 
 
 if __name__ == "__main__": sys.exit(main())

@@ -102,9 +102,11 @@ const _d=rdDraw;rdDraw=function(x,P,b){_d.apply(this,arguments);yoDraw(x,P);};
 const zoomYo=M=>{const r=25,deg=2.6*r/(111.32*Math.cos(YO[0]*Math.PI/180));return Math.max(1,Math.min(12,(NB.e-NB.w)/deg));};
 
 // --- hora grande y botón ▶/⏸ ---
+// 2 ene. 2027: «ahora» solo si es reciente; la reserva de Kapildui va con media hora de retraso (radar-reserva.js)
+const hace=f=>{const m=Math.round((Date.now()/1000-f.time)/60);return m>20||f.ek?'hace '+m+' min'+(f.ek?' · Euskalmet':''):'ahora';};
 const _s=rdShow;rdShow=function(){_s.apply(this,arguments);const f=RDF[RDI];if(!f)return;
   $('rdHoraT').textContent=new Date(f.time*1000).toTimeString().slice(0,5);
-  $('rdHoraS').textContent=f.nc?'🔮 previsión':(RDI===RDF.findLastIndex(g=>!g.nc)?'ahora':'');};
+  $('rdHoraS').textContent=f.nc?'🔮 previsión':(RDI===RDF.findLastIndex(g=>!g.nc)?hace(f):'');};
 const playing=()=>$('rdPlay').textContent.includes('⏸');
 const fab=()=>{$('rdFab').textContent=playing()?'❚❚':'▶';};
 $('rdFab').onclick=()=>{$('rdPlay').click();fab();};
@@ -130,11 +132,11 @@ setInterval(()=>{if($('t-radar').classList.contains('on'))fab();},1000);
   mtc.insertAdjacentHTML('afterend',`<div id="mtrBox" style="display:none;position:relative;border-radius:14px;overflow:hidden"><canvas id="mtr" height="${Math.max(360,mtc.clientHeight||400)}"></canvas>
     <div class="rdHora" style="position:absolute;left:0;right:0;bottom:38px;text-align:center;pointer-events:none;color:#fff;font:800 22px/1 'Montserrat',system-ui,sans-serif;text-shadow:0 1px 4px rgba(0,0,0,.8)"><span id="mtrT">--:--</span><small id="mtrS" style="display:block;font-size:11px;margin-top:2px"></small></div>
     <button id="mtrFab" style="position:absolute;right:10px;bottom:40px;width:50px;height:50px;border-radius:14px;border:0;background:#00c4ee;color:#06121d;font-size:22px;font-weight:900;box-shadow:0 4px 12px rgba(0,0,0,.35)">❚❚</button>
-    <div style="position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(9,1fr);font:800 10px/1 system-ui;text-align:center">${LEY.map(l=>`<span style="background:${l[1]};padding:5px 0;color:${l[3]?'#06121d':'#fff'}">${l[2]}</span>`).join('')}</div></div>`);
+    <div id="mtrLey" style="position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(9,1fr);font:800 10px/1 system-ui;text-align:center">${LEY.map(l=>`<span style="background:${l[1]};padding:5px 0;color:${l[3]?'#06121d':'#fff'}">${l[2]}</span>`).join('')}</div></div>`);
   let M=null,I=-1,TM=null,PLAY=true;const T={};
   const vis=()=>MTL==='radar'&&$('t-mtiempo').classList.contains('on');
   const pinta=()=>{const L=RDF;if(!L.length)return;const f=L[I]||L[L.length-1];$('mtrT').textContent=new Date(f.time*1000).toTimeString().slice(0,5);
-    $('mtrS').textContent=f.nc?'🔮 previsión':(I===RDF.findLastIndex(g=>!g.nc)?'ahora':'');M&&M.draw();};
+    $('mtrS').textContent=f.nc?'🔮 previsión':(I===RDF.findLastIndex(g=>!g.nc)?hace(f):'');M&&M.draw();};
   const dib=(x,P,b)=>{const f=RDF[I];x.fillStyle='rgba(8,16,26,.15)';x.fillRect(0,0,b.W,b.H);
     if(f){rdPaint(x,P,b,f.path||f,T,()=>M&&M.draw());}yoDraw(x,P);};
   const anima=()=>{clearInterval(TM);TM=setInterval(()=>{if(!vis()){clearInterval(TM);TM=null;return;}if(!PLAY||!RDF.length)return;
