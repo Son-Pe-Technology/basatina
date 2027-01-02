@@ -1,6 +1,13 @@
 {
-"t": "2027-01-02T15:20Z",
+"t": "2027-01-02T15:50Z",
 "items": [
+{
+"t": "Cada navarro gastará una media de 13 euros en el Sorteo de 'El Niño' de 2027",
+"u": "https://www.europapress.es/navarra/noticia-cada-navarro-gastara-media-13-euros-sorteo-nino-2027-20270102161546.html",
+"f": "Europa Press",
+"d": "2027-01-02T15:15Z",
+"c": "Economía"
+},
 {
 "t": "La afición de Osasuna desafía a la lluvia en San Sebastián",
 "u": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2027/01/02/aficion-osasuna-desafia-lluvia-san-sebastian-847914-32.html",
@@ -177,13 +184,6 @@
 "c": "Deportes"
 },
 {
-"t": "Así será el 2027 en Navarra: 6 referentes del comercio lo analizan",
-"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/asi-sera-2027-navarra-6-referentes-comercio-analizan-847776-84.html",
-"f": "Diario de Navarra",
-"d": "2027-01-02T04:00Z",
-"c": "Economía"
-},
-{
 "t": "El histórico belén de las Recoletas viaja a la catedral",
 "u": "https://www.diariodenavarra.es/noticias/navarra/2027/01/02/historico-belen-recoletas-viaja-catedral-847843-15.html",
 "f": "Diario de Navarra",
@@ -224,6 +224,13 @@
 "f": "Diario de Navarra",
 "d": "2027-01-02T04:00Z",
 "c": "Navarra"
+},
+{
+"t": "Así será el 2027 en Navarra: 6 referentes del comercio lo analizan",
+"u": "https://www.diariodenavarra.es/noticias/negocios/dn-management/2027/01/02/asi-sera-2027-navarra-6-referentes-comercio-analizan-847776-84.html",
+"f": "Diario de Navarra",
+"d": "2027-01-02T04:00Z",
+"c": "Economía"
 },
 {
 "t": "Navidad en Pamplona: qué hacer hoy, 2 de enero de 2027",
@@ -532,20 +539,6 @@
 "f": "Pamplona Actual",
 "d": "2026-12-31T17:44Z",
 "c": "Sucesos"
-},
-{
-"t": "Civican proyectará \"Gru, mi villano favorito\" y \"Náufrago\" en el CIDE de enero",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-sociedad/civican-acogera-el-4-de-enero-la-xv-edicion-del-ciclo-cine-y-dentistas-cide-con-gru-mi-villano-favorito-y-naufrago/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T15:48Z",
-"c": "Navarra"
-},
-{
-"t": "Orkoien critica a Estados Unidos por el ataque a Cuba y pide el fin del bloqueo",
-"u": "https://pamplonaactual.com/pamplona-actual/pamplona-actual-comarca/pamplona-actual-orkoien/orkoien-condena-el-ataque-de-estados-unidos-contra-cuba-y-exige-el-fin-del-bloqueo/",
-"f": "Pamplona Actual",
-"d": "2026-12-31T15:31Z",
-"c": "Navarra"
 }
 ]
 }
