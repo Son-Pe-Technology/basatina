@@ -3788,10 +3788,11 @@ const EUS='https://www.euskalmet.euskadi.eus/vamet/',EUSB={n:43.655708,s:41.8649
 let EUSF=[],EUSAT=0;const EUSI={};
 // lista de imágenes del día (carpeta pública): las que pesan mucho son «sin datos»
 async function eusList(dir){const r=await httpText(EUS+dir+'?t='+Math.floor(Date.now()/60000));const L=[];
-  for(const m of r.body.replace(/<[^>]+>/g,' ').matchAll(/(webmet00-(\d{4})\.png)\s+([\d-]+ [\d:]+)\s+([\d.]+[KM]?)/g)){const sz=m[4],kb=/M/.test(sz)?9999:parseFloat(sz);L.push({f:m[1],hm:m[2],kb});}return L;}
+  for(const m of r.body.replace(/<[^>]+>/g,' ').matchAll(/(webmet00-(\d{4})\.png)\s+([\d-]+ [\d:]+)\s+([\d.]+[KM]?)/g)){const sz=m[4],kb=/M/.test(sz)?9999:parseFloat(sz);L.push({f:m[1],hm:m[2],kb,sz});}return L;}
 async function eusLoad(){if(Date.now()-EUSAT<5*60e3&&EUSF.length)return EUSF;EUSAT=Date.now();
   try{const L=await eusList('radar_kapildui_detail/intensity/today/');const now=new Date(),nowHM=now.getUTCHours()*100+now.getUTCMinutes();
-    const ok=L.filter(x=>x.kb<60&&+x.hm<=nowHM);EUSF=ok.slice(-13).map(x=>{const t=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate(),+x.hm.slice(0,2),+x.hm.slice(2)));return {time:t/1000,src:EUS+'radar_kapildui_detail/intensity/today/'+x.f+'?d='+t.toISOString().slice(0,10)};});}catch(e){EUSF=[];}
+    // 2 ene. 2027: antes se descartaba todo lo de más de 60 KB, y las imágenes con mucha lluvia pesan 66-83. «Sin datos» pesa siempre lo mismo (139K), y es la de los huecos que aún no han llegado
+    const fu=L.filter(x=>+x.hm>nowHM+100),nd=fu.length>5&&fu[0].kb>90&&fu.every(x=>x.sz===fu[0].sz)?fu[0].sz:'139K',ok=L.filter(x=>x.sz!==nd&&+x.hm<=nowHM);EUSF=ok.slice(-13).map(x=>{const t=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate(),+x.hm.slice(0,2),+x.hm.slice(2)));return {time:t/1000,src:EUS+'radar_kapildui_detail/intensity/today/'+x.f+'?d='+t.toISOString().slice(0,10)};});}catch(e){EUSF=[];}
   return EUSF;}
 function eusDraw(x,P,f,redraw){if(!f)return;
   // (20 nov. 2026: sin el recuadro de rayas ni la etiqueta «Euskalmet hh:mm», a petición de Pedro)
